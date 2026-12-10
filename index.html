@@ -16,76 +16,62 @@
 <title>Library</title>
 <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&display=swap" rel="stylesheet">
 <style>
-  html,body{margin:0;background:#ece5d4}
+  html,body{margin:0;background:#e9e6df}
+  /* Верхняя строка шапки — один в один как верхняя строка шапки 94hours.com (Header.astro, .r1): высота 37px на телефоне /
+     61px от 900px, фон #16130f без тени, поля 20px / 40px, слева вордмарк LIBRARY (16px / 18px высотой, как ANDREY STEPIN),
+     справа RU / EN / FR (16px EB Garamond, разрядка .06em, кнопки 46×26 / 46×38, активная — плашка .12 с рамкой .3, радиус 8px).
+     Под строкой — мягкая линия-разделитель (полоса 4px с профилем «приподнятый косинус», гаснет к краям) — та же, что на сайте
+     над строкой меню. */
   .back-bar{
-    position:sticky;top:0;z-index:10;height:52px;
-    display:flex;align-items:center;justify-content:space-between;gap:20px;
-    padding-inline:calc(20px + env(safe-area-inset-left)) calc(20px + env(safe-area-inset-right));
+    position:sticky;top:0;z-index:10;height:37px;
+    display:flex;align-items:flex-start;justify-content:space-between;gap:20px;
+    padding:5px calc(20px + env(safe-area-inset-right)) 0 calc(20px + env(safe-area-inset-left));
     box-sizing:border-box;
-    background:#16130f;
-    box-shadow:0 8px 24px -14px rgba(0,0,0,.5);
-    transition:transform .3s ease, height .2s ease;
+    background:#16130f;color:#f2eee6;
+    transition:transform .3s ease;
   }
-  /* Компактная форма при малой высоте экрана (ландшафт телефона — например
-     iPhone 13 844x390): без этого шапка+панель читалки (.ic-rbar, app.css)
-     вместе отъедают слишком большую долю из 390px высоты. orientation:landscape
-     в паре с max-height — десктопных окон (1440x900 и т.п.) не задевает. */
-  @media (max-height:500px) and (orientation:landscape){
-    .back-bar{height:38px}
-    .back-bar a{font-size:17px}
+  .back-bar::after{
+    content:"";position:absolute;left:0;right:0;top:calc(100% - 1.5px);height:4px;pointer-events:none;
+    background:linear-gradient(to bottom,rgba(236,230,218,0) 0%,rgba(236,230,218,.025) 16.667%,rgba(236,230,218,.075) 33.333%,rgba(236,230,218,.1) 50%,rgba(236,230,218,.075) 66.667%,rgba(236,230,218,.025) 83.333%,rgba(236,230,218,0) 100%);
+    -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 18%,#000 82%,transparent 100%);
+    mask-image:linear-gradient(90deg,transparent 0,#000 18%,#000 82%,transparent 100%);
   }
-  @media (max-width:460px){
-    .back-bar{gap:10px;padding-inline:calc(14px + env(safe-area-inset-left)) calc(14px + env(safe-area-inset-right))}
-    .back-bar-brand{font-size:17px}
-    #back-bar-lang{gap:10px}
+  @media (min-width:900px){
+    .back-bar{height:61px;align-items:center;padding:3px calc(40px + env(safe-area-inset-right)) 0 calc(40px + env(safe-area-inset-left))}
   }
   /* Added by the Cartari chapter reader bar (app.js rbTick): slides this bar
      away together with its own in-chapter nav bar on a scroll down, in sync,
-     so the two disappear and come back as one unit. transform only — this
-     bar is already position:sticky, so hiding it this way frees screen space
-     without reflowing anything underneath. */
+     so the two disappear and come back as one unit. transform only. */
   .back-bar.ic-bb-hidden{transform:translateY(-100%)}
-  /* .back-bar-fixed/.ic-booktabs-fixed — фикс мигания sticky при жесте по
-     рейлу букв указателя/«Имён» (.ic-az-rail) через принудительный
-     position:fixed — убран этим раундом вместе с .ic-rbar-tv (см. app.css):
-     жест уже троттлится через rAF (wireAzRail), и на обычном sticky с этим
-     троттлингом мигание не возвращается (проверено видео-прогоном, см.
-     задание), так что указатель/«Имена» теперь везде обычный sticky, как
-     читалка главы — класс нигде в app.js больше не навешивается. */
-  /* Шапка сайта (round «nav-tabs», решение Андрея): слева только
-     «Библиотека» — тем же шрифтом/размером, каким раньше было "Andrey
-     Stepin" (декоративная антиква 20px) — ведёт на главную библиотеки;
-     на самой главной библиотеки это не ссылка, а обычный текст (span, не
-     a) — заполняется из app.js (renderBackBarBrand), по языку и на каждую
-     навигацию. */
-  .back-bar-brand{
-    font-family:"IM Fell English","Iowan Old Style",Georgia,serif;
-    font-size:20px;letter-spacing:.02em;
-    color:rgba(236,229,212,.86);
-    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;
+  /* Вордмарк (буквы из титула Картари 1626, img/wordmark_library_light.png) — ссылка на главную библиотеки; на самой главной
+     — просто картинка. Область нажатия шире картинки отступами (как .brand на сайте), рамки и заливки нет. */
+  .back-bar-brand{display:block;flex:none;min-width:0}
+  .back-bar-brand .brand{display:block;border-radius:8px;padding:5px 10px;margin:-5px -10px;color:inherit;text-decoration:none}
+  .back-bar-brand .brand img{display:block;height:16px;width:auto;max-width:none}
+  @media (min-width:900px){
+    .back-bar-brand .brand{padding:10px 12px;margin:-10px -12px}
+    .back-bar-brand .brand img{height:18px}
   }
-  .back-bar-brand a{color:inherit;text-decoration:none}
-  .back-bar-brand a:hover{color:#ece5d4}
-  /* Filled in by app.js: the RU/EN switch, always in the corner here instead
-     of scrolling away with the page content. Выбранное состояние — «вариант
-     3» (решение Андрея, round «tabs-selected»): та же плашка, что у
-     book-вкладок и языка в читалке (app.css), а не свой отдельный underline. */
-  #back-bar-lang{display:flex;gap:4px;flex:none}
+  /* RU / EN / FR — переключатель языка; заполняется из app.js. Размеры, шрифт, рамка активного пункта — как EN / FR на сайте. */
+  #back-bar-lang{display:flex;gap:4px;flex:none;margin-top:-5px}
   #back-bar-lang button{
-    font:inherit;font-size:14px;letter-spacing:.08em;text-transform:uppercase;
-    background:none;border:0;border-radius:8px;padding:4px 8px;cursor:pointer;
-    color:rgba(236,229,212,.62);box-shadow:inset 0 0 0 1px transparent;
-    transition:background-color .16s ease,box-shadow .16s ease,color .16s ease,transform .15s ease;
+    font-family:"EB Garamond","Iowan Old Style",Georgia,serif;font-size:16px;letter-spacing:.06em;text-transform:none;line-height:normal;
+    min-width:46px;height:26px;padding:0;display:flex;align-items:center;justify-content:center;
+    background:none;border:0;border-radius:8px;cursor:pointer;
+    color:#bdb6aa;box-shadow:none;position:relative;
   }
-  #back-bar-lang button[aria-pressed="true"]{color:rgb(236,229,212);background:rgba(236,229,212,.14);box-shadow:inset 0 0 0 1px rgba(236,229,212,.28)}
-  #back-bar-lang button:active{transform:scale(.95)}
-  #back-bar-lang button{position:relative}
+  #back-bar-lang button[aria-pressed="true"]{color:#f2eee6;background:rgba(236,230,218,.12);box-shadow:inset 0 0 0 1px rgba(236,230,218,.3)}
   #back-bar-lang button::after{content:"";position:absolute;left:-2px;right:-2px;top:50%;height:44px;transform:translateY(-50%)}
+  @media (min-width:900px){
+    #back-bar-lang{margin-top:0}
+    #back-bar-lang button{height:38px}
+  }
+  @media (hover:hover){#back-bar-lang button:hover{color:#f2eee6}}
 </style>
 </head>
 <body>
 <div class="back-bar"><span class="back-bar-brand" id="back-bar-brand"></span><span id="back-bar-lang"></span></div>
 <div id="iconologie" data-book="library" data-top="52px"></div>
-<script src="app.js?v=275"></script>
+<script src="app.js?v=276"></script>
 </body>
 </html>

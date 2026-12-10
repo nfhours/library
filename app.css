@@ -1,7 +1,7 @@
 /* Иконология Бодуэна. Палитра и шрифты совпадают с 94hours.com, чтобы переход
    с сайта в библиотеку не выглядел сменой продукта. */
 .ic{
-  --paper:#ece5d4; --sheet:#f4efe3; --ink:#1c1813; --soft:#5f584b; --rule:rgba(28,24,19,.16);
+  --paper:#e9e6df; --sheet:#f4efe3; --ink:#1b1915; --soft:#5f584b; --rule:rgba(27,25,21,.16);
   --accent:#8e2b1d; --accent-soft:rgba(142,43,29,.08); --ready:#2F6B4F;
   --serif:"EB Garamond", "Iowan Old Style", Georgia, serif;
   --old:"IM Fell English", "Iowan Old Style", Georgia, serif;
@@ -18,8 +18,8 @@
      iOS Safari дёргалась бы при показе/скрытии адресной строки). */
   min-height:100dvh;
   background:
-    url(img/foxing.png) 220px 140px/1400px repeat,
-    url(img/paper.jpg) 0 0/1024px repeat,
+    url(img/foxing_n.png) 220px 140px/1400px repeat,
+    url(img/paper_n.jpg) 0 0/1024px repeat,
     var(--paper);
   color:var(--ink);
   font-family:var(--serif); font-size:20px; line-height:1.6;
@@ -1068,7 +1068,7 @@ a.ic-ch-btn{display:inline-block;font-size:.78em;letter-spacing:.06em;text-trans
 .ic-toc-drawer{position:fixed;inset:0;z-index:99999;background:none}
 .ic-toc-backdrop{position:absolute;inset:0;background:rgba(28,24,19,.45)}
 .ic-toc-panel{position:absolute;top:0;left:0;bottom:0;width:min(400px,88vw);height:100vh;height:100dvh;display:flex;flex-direction:column;
-  background:url(img/paper.jpg) 0 0/1024px repeat,var(--paper);box-shadow:0 0 40px rgba(28,24,19,.3)}
+  background:url(img/paper_n.jpg) 0 0/1024px repeat,var(--paper);box-shadow:0 0 40px rgba(28,24,19,.3)}
 .ic-toc-head{flex:none;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:calc(14px + env(safe-area-inset-top)) 16px 12px 22px;
   border-bottom:1px solid var(--rule);font-family:var(--old);font-style:italic;font-size:1.15em}
 button.ic-toc-close{width:38px;height:38px;border:1px solid var(--rule);border-radius:50%;background:var(--sheet);cursor:pointer;font-size:1.35em;line-height:1;
@@ -1121,7 +1121,7 @@ button.ic-toc-close{width:38px;height:38px;border:1px solid var(--rule);border-r
 .ic-loading .ic-loading-text{margin:0}
 
 /* главная книги */
-.ic:has(.ic-home){background:url(img/paper.jpg) 0 0/1024px repeat,var(--paper)}
+.ic:has(.ic-home){background:url(img/paper_n.jpg) 0 0/1024px repeat,var(--paper)}
 .ic-home{max-width:900px}
 /* margin-top:0 этим раундом (был 6px, задание пункт 2 — см. комментарий у
    .ic-wrap в начале файла): на обложке первый визуальный элемент —
@@ -1622,11 +1622,9 @@ html.ic-flow-page,html.ic-flow-page body{background:#16130f}
 .ic-rb-sheet-toc .ic-rb-sheet-head{position:static;flex:none;margin:0;padding:12px 16px 10px}
 .ic-rb-sheet-toc .ic-rb-toc-body{position:relative;flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;
   -webkit-overflow-scrolling:touch;padding:0 16px calc(18px + env(safe-area-inset-bottom))}
-/* «Библиотека» в шапке: шапка теперь внутри #iconologie (.ic), и общее .ic a
-   красило ссылку акцентом — возвращаем светлый, при нажатии лёгкая подсветка. */
-.back-bar .back-bar-brand a{color:rgba(236,229,212,.9);text-decoration:none;border-radius:8px;padding:4px 6px;margin:-4px -6px;transition:background .15s}
-.back-bar .back-bar-brand a:active{background:rgba(236,229,212,.14);color:rgba(236,229,212,.9)}
-@media (hover:hover){.back-bar .back-bar-brand a:hover{color:rgba(236,229,212,.9)}}
+/* Вордмарк в шапке — ссылка (index.html, .back-bar-brand .brand): шапка внутри #iconologie (.ic), общее .ic a красило бы её
+   акцентом — возвращаем наследуемый цвет; заливки при нажатии нет (как у имени на 94hours.com). */
+.back-bar .back-bar-brand a.brand{color:inherit;text-decoration:none}
 
 /* Шторки без «Закрыть» (закрытие — своя кнопка, затемнение, Esc, выбор пункта).
    Панель — flex-колонка: сверху (если есть) поле ввода/заголовок, ниже ОДИН

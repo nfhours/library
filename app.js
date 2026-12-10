@@ -9,7 +9,7 @@
   // у iOS Safari он относится к записи истории, и новая запись снова «auto».
   function ensureManual(){ try{ if(history.scrollRestoration !== "manual") history.scrollRestoration = "manual"; }catch(e){} }
   ensureManual();
-  var APP_VER = "275";
+  var APP_VER = "276";
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*$/, "") : "./";
   var root = document.getElementById("iconologie");
@@ -542,10 +542,11 @@
     if(!backBarEl || forcedBook) return;
     var brand = backBarEl.querySelector(".back-bar-brand");
     if(!brand) return;
+    var wm = '<img src="'+BASE+'img/wordmark_library_light.png" alt="'+esc(t("toLibrary"))+'" width="1601" height="237">';
     if(backBarBrandIsHome){
-      brand.innerHTML = '<span>'+esc(t("toLibrary"))+'</span>';
+      brand.innerHTML = '<span class="brand">'+wm+'</span>';
     } else {
-      brand.innerHTML = '<a href="#/">'+esc(t("toLibrary"))+'</a>';
+      brand.innerHTML = '<a class="brand" href="#/" aria-label="'+esc(t("toLibrary"))+'">'+wm+'</a>';
       brand.querySelector("a").addEventListener("click", function(ev){ ev.preventDefault(); location.hash = ""; });
     }
   }
