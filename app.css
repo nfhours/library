@@ -1957,7 +1957,7 @@ html.ic-hs-lock{overflow:hidden !important}
   background:linear-gradient(180deg,#45413a,#2c2923);   /* непрозрачный эквивалент «матового стекла»: backdrop-filter давал на iPhone артефакты композитных слоёв */
   border:1px solid rgba(236,229,212,.26);box-shadow:0 4px 14px rgba(0,0,0,.28);transition:background-color .3s ease,box-shadow .3s ease!important}
 .ic .ic-mot-cap a{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;height:100%;min-width:0;padding:0;border-radius:9px;
-  background:transparent;box-shadow:none;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:rgba(236,229,212,.62);
+  background:transparent;box-shadow:none;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:rgba(236,229,212,.78);
   transition:background-color .3s ease!important}
 .ic .ic-mot-cap a > span{display:block;padding-left:.12em;white-space:nowrap}   /* отступ слева = разрядка: подпись по центру половины */
 .ic .ic-mot-cap a.on{color:rgb(236,229,212);background:transparent!important;box-shadow:none!important}
