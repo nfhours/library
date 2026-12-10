@@ -2244,3 +2244,32 @@ button.ic-gro-nv:disabled{opacity:.35}
   cursor:pointer;-webkit-tap-highlight-color:transparent;color:var(--ic-clr,var(--soft));transition:color .12s}
 .ic button.ic-rbar-findx:active,.ic .ic-rbar .ic-mot-bar button.ic-mot-findx:active{color:var(--ic-clr-a,var(--ink))!important;background:none!important}
 .ic button.ic-rbar-findx[hidden],.ic .ic-rbar .ic-mot-bar button.ic-mot-findx[hidden]{display:none!important}
+
+/* ---- v279: кнопка «домой» на 94hours.com и подпись автора ---- */
+/* Домик — как НЕвыбранный пункт-домик в меню сайта (~/Projects/site/src/components/Header.astro, .r2 a.hm): только значок 16px, без плашки,
+   цвет rgba(236,229,212,.78); наведение (только мышь) — rgb(236,229,212), переход цвета .3s cubic-bezier(.65,0,.35,1); нажатие — без заливки
+   и без сдвига, значок светлеет (у сайта ответ на нажатие — свет самого пункта). Абсолютно, у левого края строки переключателя — капсула
+   строго по центру, её поток не меняется. Зона нажатия 44×44 (сама ссылка), значок в её центре, левый край значка = левый край LIBRARY;
+   z-index 0 — на 375 край зоны заходит на 1–2px под капсулу, капсула (z-index 1) остаётся сверху и своё нажатие не теряет. */
+.ic-booktabs .ic-home{position:absolute;left:6px;top:50%;transform:translateY(-50%);z-index:0;
+  display:flex;align-items:center;justify-content:center;box-sizing:border-box;width:44px;height:44px;padding:0;border-radius:9px;background:transparent;
+  color:rgba(236,229,212,.78);text-decoration:none;-webkit-tap-highlight-color:transparent;transition:color .3s cubic-bezier(.65,0,.35,1)}
+.ic-booktabs .ic-home svg{display:block;width:16px;height:16px}
+.ic-booktabs .ic-home:active{color:rgb(236,229,212);background:transparent}
+@media (hover:hover){ .ic-booktabs .ic-home:hover{color:rgb(236,229,212)} }
+.ic-booktabs .ic-home:focus:not(:focus-visible){outline:none}
+@media (min-width:900px){ .ic-booktabs .ic-home{left:26px} }   /* значок под левым краем LIBRARY: 40px (телефон — 20px) */
+/* подпись автора в конце главной — второстепенная: концовка-гравюра сайта (img/tailpiece.png, ~120px, отступ сверху как у .tailpiece сайта:
+   56px телефон / 80px от 900px), под ней курсив EB Garamond 18px, --ink, по центру; кнопка светлая (вариант A, выбран 2026-12-10). */
+.ic .ic-sig{margin:0;text-align:center;font-family:var(--serif);color:var(--ink)}
+.ic .ic-sig-orn{display:block;width:120px;height:auto;margin:56px auto 0}
+@media (min-width:900px){ .ic .ic-sig-orn{margin-top:80px} }
+.ic .ic-sig p{margin:22px auto 0;max-width:26em;font-style:italic;font-size:18px;line-height:1.55;text-wrap:balance}   /* строки поровну: без висящего последнего слова */
+.ic .ic-sig .ic-nw{white-space:nowrap}   /* «тату-мастер» не рвётся по дефису */
+.ic .ic-sig-btn{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;margin-top:18px;font-family:var(--serif);line-height:1;white-space:nowrap;
+  text-decoration:none;-webkit-tap-highlight-color:transparent}
+/* кнопка светлая: фон светлых карточек сайта (#f2eee6, чуть светлее бумаги), текст --ink 16px, высота 40, скругление 9, без рамки, тень 0 2px 10px .12; нажатие — тень меньше */
+.ic .ic-sig-btn{height:40px;padding:0 20px;border-radius:9px;background:#f2eee6;color:var(--ink);font-size:16px;font-weight:500;letter-spacing:.02em;
+  box-shadow:0 2px 10px rgba(0,0,0,.12);transition:box-shadow .25s ease,background-color .25s ease}
+.ic .ic-sig-btn:active{box-shadow:0 1px 5px rgba(0,0,0,.1);transition-duration:80ms}
+@media (hover:hover){ .ic .ic-sig-btn:hover{background:#f7f4ee} }

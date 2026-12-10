@@ -9,7 +9,7 @@
   // у iOS Safari он относится к записи истории, и новая запись снова «auto».
   function ensureManual(){ try{ if(history.scrollRestoration !== "manual") history.scrollRestoration = "manual"; }catch(e){} }
   ensureManual();
-  var APP_VER = "278";
+  var APP_VER = "279";
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*$/, "") : "./";
   var root = document.getElementById("iconologie");
@@ -136,6 +136,10 @@
   /* ---------- i18n ---------- */
   var DICT = {
     libTitle:     {ru:"Библиотека", en:"Library", fr:"Bibliothèque"},
+    // кнопка «домой» на 94hours.com и подпись автора внизу главной (v279)
+    homeSite:     {ru:"На главную 94hours.com", en:"94hours.com home", fr:"Accueil de 94hours.com"},
+    sigText:      {ru:"Собрал и перевёл Андрей\u00a0Степин, тату-мастер. Оттава, Онтарио.", en:"Collected and translated by Andrey\u00a0Stepin, a tattoo artist based in Ottawa,\u00a0ON.", fr:"Rassemblée et traduite par Andrey\u00a0Stepin, tatoueur établi à\u00a0Ottawa (Ontario)."},
+    sigBtn:       {ru:"Обо мне", en:"About me", fr:"Ma bio"},
     libSub:       {ru:"Старые книги об образах и древностях, с переводом на русский, английский и французский.",
                     en:"Old books on allegory and antiquities, translated into Russian, English and French.",
                     fr:"D'anciens livres sur les emblèmes et les antiquités, traduits en russe, en anglais et en français."},
@@ -410,6 +414,28 @@
     if(vars) for(var k in vars) s = s.replace("{"+k+"}", vars[k]);
     return s;
   }
+  // Кнопка «домой» на 94hours.com: ?from=<путь> (откуда пришли с сайта) запоминается в sessionStorage и убирается из адреса;
+  // кнопка ведёт на https://94hours.com<путь>, без него — на главную сайта (FR — /fr/). Путь только вида /… (не //…).
+  var SITE = "https://94hours.com", homeFrom = null;
+  (function(){
+    var okPath = function(v){ return typeof v === "string" && /^\/(?![\/\\])[^\s]*$/.test(v); };
+    try{ var v = sessionStorage.getItem("lib-from"); if(okPath(v)) homeFrom = v; }catch(e){}
+    try{
+      var u = new URL(location.href), f = u.searchParams.get("from");
+      if(f !== null){
+        if(okPath(f)){ homeFrom = f; try{ sessionStorage.setItem("lib-from", f); }catch(e){} }
+        u.searchParams.delete("from");
+        history.replaceState(history.state, "", u.pathname + u.search + u.hash);
+      }
+    }catch(e){}
+  })();
+  function homeHref(){ return SITE + (homeFrom || (state.lang === "fr" ? "/fr/" : "/")); }
+  var HOME_SVG = '<svg width="16" height="16" viewBox="0 0 22 22" aria-hidden="true"><path d="M3.6 10.2 11 3.8l7.4 6.4M5.6 8.6v8.9c0 .6.4 1 1 1h3.3v-5.1h2.2v5.1h3.3c.6 0 1-.4 1-1V8.6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  function homeBtn(){ return '<a class="ic-home" href="'+esc(homeHref())+'" aria-label="'+esc(t("homeSite"))+'">'+HOME_SVG+'</a>'; }
+  function syncHomeBtns(){ [].forEach.call(document.querySelectorAll("a.ic-home"), function(a){ a.href = homeHref(); a.setAttribute("aria-label", t("homeSite")); }); }
+  function sigHtml(){
+    return '<div class="ic-sig"><img class="ic-sig-orn" src="'+BASE+'img/tailpiece.png" alt="" width="506" height="301"><p>'+esc(t("sigText")).replace(/[^\s\u00a0]+-[^\s\u00a0]+/g, '<span class="ic-nw">$&</span>')+'</p><a class="ic-sig-btn" href="'+SITE+(state.lang === "fr" ? "/fr/about/" : "/about/")+'">'+esc(t("sigBtn"))+'</a></div>';
+  }
   // текст с полки книги: {ru,en} -> строка на текущем языке, с откатом на ru
   function bt(field){ return field ? (field[state.lang] || field.ru || "") : ""; }
   function partLabel(book, n){
@@ -565,6 +591,7 @@
     langKeep = captureBlockPos();
     route();
     langKeep = null;
+    syncHomeBtns();
   }
   // Смена языка внутри главы: блок под верхним краем (под строкой раздела) и
   // его смещение запоминаются до перерисовки, после неё renderChapter
@@ -3641,7 +3668,7 @@
   // Шапка «Мотивов» и главной библиотеки: переключатель «Книги | Мотивы» (одна капсула, подложка выбранной половины переезжает)
   function motTop(active){
     var pos = active === "motifs" ? 1 : 0;
-    return '<nav class="ic-booktabs ic-mot-bt" id="ic-booktabs" aria-label="'+esc(t("hmNavLabel"))+'">'+
+    return '<nav class="ic-booktabs ic-mot-bt" id="ic-booktabs" aria-label="'+esc(t("hmNavLabel"))+'">'+homeBtn()+
       '<div class="ic-mot-cap" data-pos="'+pos+'"><span class="ic-mot-pill" aria-hidden="true"><i></i></span>'+
         '<a href="#/"'+(pos === 0 ? ' class="on"' : "")+'><span>'+esc(t("motTabBooks"))+'</span></a>'+
         '<a href="#/motifs"'+(pos === 1 ? ' class="on"' : "")+'><span>'+esc(t("motTitle"))+'</span></a></div></nav>';
@@ -3685,7 +3712,8 @@
       '<p class="ic-sub ic-lib-sub">'+t("libSub")+'</p>'+
       (ready.length || wip.length ? "" : '<p class="ic-empty">'+t("libEmpty")+'</p>')+
       (ready.length ? '<ul class="ic-lib-list">'+ready.join("")+'</ul>' : "")+
-      (wip.length ? '<h2 class="ic-lib-sect">'+esc(t("libWip"))+'</h2><ul class="ic-lib-list">'+wip.join("")+'</ul>' : "");
+      (wip.length ? '<h2 class="ic-lib-sect">'+esc(t("libWip"))+'</h2><ul class="ic-lib-list">'+wip.join("")+'</ul>' : "")+
+      sigHtml();
     pane.querySelectorAll(".ic-lib-row:not(.ic-lib-wip)").forEach(function(c){
       function go(){ location.hash = "#/"+c.getAttribute("data-slug")+(c.hasAttribute("data-home") ? "/home" : ""); }
       c.addEventListener("click", go);
