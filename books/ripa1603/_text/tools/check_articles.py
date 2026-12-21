@@ -14,6 +14,10 @@ import unicodedata
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FOOT = re.compile(r"^(Колонтитул|Кустод|Сигнатура|Маргиналии|Рукописно|Штамп|Нумерация):")
+# статьи, которых нет в Tavola: добавлены на шаге 2
+ADDED = {"r624a", "r624b"}
+# привязка гравюр (шаг 2) меняет эти поля намеренно
+BIND = {"img", "bind_method", "bind_conf"}
 NEW = {"text_it", "text_it_dipl", "text_src", "head_src", "note_split", "plate_titles"}
 
 
@@ -64,6 +68,7 @@ def main():
     res = {}
     # 1. полнота
     res["n"] = len(E)
+    res["added"] = [(e["id"], e["title"], e.get("note_tavola")) for e in E if e["id"] in ADDED]
     res["empty"] = [e["id"] for e in E if not e.get("text_it") or not e.get("text_it_dipl")]
     res["layers_differ_len"] = [e["id"] for e in E + F + Z if len(e["text_it"]) != len(e["text_it_dipl"])]
     # 2. порядок
@@ -140,8 +145,8 @@ def main():
     # 6. старые поля не изменены
     if arg("--old"):
         O = json.load(open(arg("--old"), encoding="utf-8"))["items"]
-        strip = [{k: x for k, x in e.items() if k not in NEW} for e in E]
-        res["old_fields_intact"] = strip == O
+        cut = lambda L: [{k: x for k, x in e.items() if k not in NEW | BIND} for e in L if e["id"] not in ADDED]
+        res["old_fields_intact"] = cut(E) == cut(O)
     leak = re.compile(r"DI CESARE RIPA|ICONOLOGIA\b|\[ИНИЦИАЛ|\[ЗАГОЛ|\[ГРАВ|\[ВИНЬ|Кустод|Сигнатура|Колонтитул|[{}|*]")
     res["leaks"] = [(e["id"], leak.search(p)[0], p[:60]) for e in E for p in e["text_it"] + e["text_it_dipl"] if leak.search(p)]
     if arg("--json"):

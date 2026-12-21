@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """
-Ripa 1603, этап 2, шаг 1: разрезать готовую транскрипцию (pages/*.md) на 662 статьи.
+Ripa 1603, этап 2, шаг 1: разрезать готовую транскрипцию (pages/*.md) на 664 статьи
+(662 из Tavola + r624a, r624b, которых в Tavola нет: таблица ADDED).
 Чистый код, без вызовов AI/LLM. Повторный запуск даёт тот же результат.
 
     python3 split_articles.py ~/Projects/ripa-1603 [--log split_log.json]
@@ -42,9 +43,19 @@ r657 541:7  r10 33:14  r604 499:8  r292 220:9  r293 221:4  r339 260:8  r341 260:
 r534 450:12  r536 451:7  r536 453:2  r536 453:6  r182 159:19  r180 159:14  r270 209:26
 r270 210:11  r569 473:4  r575 474:12  r549 463:31  r515 436:3  r544 457:8  r544 457:17
 r547 459:5  r168 145:7  r170 146:9  r166 146:11  r233 192:2  r399 345:9  r592 492:4
-r597 497:21  r597 497:27  r645 529:2  r654 538:6  r337 258:8  r621 509:9  r624 513:11
-r624 513:19  r624 513:23  r435 376:10
+r597 497:21  r597 497:27  r645 529:2  r654 538:6  r337 258:8  r621 509:9  r624a 513:11
+r624a 513:19  r624b 513:23  r435 376:10
 """
+# статьи, которых в Tavola нет (решение владельца): после какой вставить -> запись
+ADDED = [
+    ("r624", dict(id="r624a", title="Tribulatione", pages=["492"], printed_pages_raw=None, tavola_scan=None,
+                  page=492, scan=513, has_img=None, img_scan=None, title_printed="TRIBVLATIONE", text_scan=513,
+                  note_tavola="в Tavola отсутствует")),
+    ("r624a", dict(id="r624b", title="Tristitia, ouero Rammarico del ben'altrui", pages=["492"],
+                   printed_pages_raw=None, tavola_scan=None, page=492, scan=513, has_img=None, img_scan=None,
+                   title_printed="TRISTITIA, OVERO Rammarico del ben'altrui.", text_scan=513,
+                   note_tavola="в Tavola отсутствует")),
+]
 # статья начинается на строке без заголовка: название только в колонтитуле или в подписи гравюры
 RUNHEAD = {
     (132, 2): ("r154", "DISPREGIO DEL MONDO.", "колонтитул"),
@@ -123,9 +134,6 @@ NOTES = {
     "r654": "Скан 0538: «Vittoria della Medaglia di Tito» идёт сразу после Vittoria nauale (r655); "
             "отнесена к r654, но может быть вариантом r655.",
     "r621": "Скан 0509: «TORMENTO.» стоит после Tormento d'Amore; в Tavola такой статьи нет, отнесён сюда.",
-    "r624": "Скан 0513: «TRIBVLATIONE», «Tribulatione.» и «TRISTITIA, OVERO Rammarico del ben'altrui» "
-            "в Tavola не названы. Стоят между r624 и r625, по смыслу – отдельные статьи; отнесены сюда, "
-            "чтобы не потерять текст.",
     "r435": "Скан 0376: только общий заголовок «NINFE DE L'ARIA.» без текста; отдельные нимфы – r436–r441.",
     "r180": "Скан 0159: общий заголовок «ETA DELL'ORO, ARGENTO, BRONZO, & ferro; come rappresentate in "
             "Parigi» относится к r180–r183; положен в r180, где серия начинается.",
@@ -554,6 +562,9 @@ def main():
         raw = f.read()
     data = json.loads(raw)
     items = data["items"]
+    for after, rec in ADDED:
+        if not any(it["id"] == rec["id"] for it in items):
+            items.insert(next(i for i, it in enumerate(items) if it["id"] == after) + 1, dict(rec))
     new = ("text_it", "text_it_dipl", "text_src", "head_src", "note_split", "plate_titles")
     for it in items:
         for k in new:
