@@ -1125,6 +1125,19 @@
    ]
   },
   {
+   "scan": 304,
+   "file": "0304_1",
+   "id": "r361",
+   "title": "Corsica",
+   "conf": "однозначно",
+   "method": "колонтитул + описание фигуры",
+   "text_ref": "r361:1",
+   "text": "DONNA di aspetto rozzo sopra di eminente sasso circondato d'acqua, in capo hauerà vna ghirlanda di foglie di viti, sarà armata, & con la destra mano terrà vna c",
+   "candidates": [
+    "r361:1"
+   ]
+  },
+  {
    "scan": 306,
    "file": "0306_1",
    "id": "r362",
@@ -1467,14 +1480,12 @@
    "file": "0409_1",
    "id": "r475",
    "title": "Penitenza",
-   "conf": "сомнение",
-   "method": "колонтитул PENITENZA; описание (терновник и рыба) при нарезке попало в конец r474 Pena",
-   "text_ref": "r474:8",
+   "conf": "однозначно",
+   "method": "колонтитул + описание фигуры",
+   "text_ref": "r475:3",
    "text": "DO N N A con la veste di color berettino , la quale farà tutta rotta, & squarciata,starà questa figura mesta, piangendo, con vn fascetto di spine in vna mano, e",
    "candidates": [
-    "r475:1",
-    "r474:8",
-    "r475:6"
+    "r475:3"
    ]
   },
   {
@@ -1703,6 +1714,19 @@
    ]
   },
   {
+   "scan": 462,
+   "file": "0462_1",
+   "id": "r549",
+   "title": "Sapienza",
+   "conf": "однозначно",
+   "method": "заголовок над гравюрой + описание фигуры",
+   "text_ref": "r549:6",
+   "text": "GIOVANE in vna notte oscura,vestita di color turchino, nella destra mano tiene vna lampada piena d'olio accesa, & nella sinistra[знак] vn Libro Si dipinge gioua",
+   "candidates": [
+    "r549:6"
+   ]
+  },
+  {
    "scan": 471,
    "file": "0471_1",
    "id": "r568",
@@ -1926,15 +1950,15 @@
   {
    "scan": 536,
    "file": "0536_1",
-   "id": "r653",
-   "title": "Vitio",
-   "conf": "сомнение",
-   "method": "напечатана под заголовком VITIO, где только отсылка; карлик с гидрой описан в r552",
+   "id": "r552",
+   "title": "Sceleratezza, ò vitio",
+   "conf": "по описанию",
+   "method": "напечатана под заголовком VITIO (r653), где только отсылка «VEDI à Sceleratezza»; карлик с гидрой описан в r552; решение владельца",
    "text_ref": "r552:1",
    "text": "VN Nano sproportionato, guercio, di carnaggione bruna, di pelo rosso, & che abbracci vn'Hidra .",
    "candidates": [
-    "r653:1",
-    "r552:1"
+    "r552:1",
+    "r653:1"
    ]
   },
   {
@@ -1964,16 +1988,5 @@
    ]
   }
  ],
- "not_cut": [
-  {
-   "scan": 304,
-   "id": "r361",
-   "title": "Corsica"
-  },
-  {
-   "scan": 462,
-   "id": "r549",
-   "title": "Sapienza"
-  }
- ]
+ "not_cut": []
 }

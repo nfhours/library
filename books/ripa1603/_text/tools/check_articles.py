@@ -104,11 +104,8 @@ def main():
         r = dict(src=len(main_src), dst=len(dst))
         r["diffs"] = diff_linear(main_src, dst)
         left_p, left_d, left_a = list(plates), [lay(x) for x in dups], set(exp_add)
-        r["plate_ok"], r["dup_ok"], r["runhead_ok"], r["restored"], r["unexpected"] = 0, 0, 0, [], []
+        r["plate_ok"], r["dup_ok"], r["runhead_ok"], r["unexpected"] = 0, 0, 0, []
         for op, a, b, pre, post in r.pop("diffs"):
-            if b in ("1.", "DonaIoui.") and not a:
-                r["restored"].append(b)
-                continue
             if not b and eat(a, left_p, left_d, r):
                 continue
             if not a and any(rot(b, x) for x in left_a):
@@ -119,7 +116,7 @@ def main():
             r["unexpected"].append((op, a, b, pre, post))
         r["left"] = dict(plates=left_p, dups=left_d, runheads=sorted(left_a))
         r["balance"] = len(main_src) - sum(map(len, plates)) - sum(len(lay(x)) for x in dups if not front_dup(x, log)) \
-            + sum(map(len, exp_add)) + len("1.") + len("DonaIoui.") - len(dst)
+            + sum(map(len, exp_add)) - len(dst)
         for nm, src, items in (("front", front_src, F), ("back", back_src, Z)):
             d = "".join(squeeze(re.sub(r"(^§|¶| / )", " ", p)) for e in items for p in e[fld])
             r[nm] = dict(src=len(src), dst=len(d), diffs=diff_linear(src, d))

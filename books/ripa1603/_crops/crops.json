@@ -185,10 +185,10 @@
   "boxes": [
    {
     "x": 7.02,
-    "y": 16.14,
+    "y": 8.0,
     "w": 85.95,
-    "h": 53.72,
-    "label": "auto"
+    "h": 61.86,
+    "label": "manual"
    }
   ],
   "noPlate": false,
@@ -1203,6 +1203,20 @@
   "flagged": false,
   "updatedAt": null
  },
+ "IA/0304.jpg": {
+  "boxes": [
+   {
+    "x": 5.94,
+    "y": 5.76,
+    "w": 86.56,
+    "h": 62.47,
+    "label": "manual"
+   }
+  ],
+  "noPlate": false,
+  "flagged": false,
+  "updatedAt": null
+ },
  "IA/0306.jpg": {
   "boxes": [
    {
@@ -1813,6 +1827,20 @@
     "w": 87.65,
     "h": 61.45,
     "label": "auto"
+   }
+  ],
+  "noPlate": false,
+  "flagged": false,
+  "updatedAt": null
+ },
+ "IA/0462.jpg": {
+  "boxes": [
+   {
+    "x": 5.16,
+    "y": 5.97,
+    "w": 86.41,
+    "h": 61.41,
+    "label": "manual"
    }
   ],
   "noPlate": false,
