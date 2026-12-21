@@ -378,6 +378,9 @@ def dedupe(tail, head, kust):
     cutted, rest = head[:i], head[i:]
     if tail.endswith("-"):
         tail = tail[:-1]
+    amp = re.match(r"[\s,]*&", rest)
+    if amp and tail.endswith("&"):              # «il corpo, &» | «po, & l'anima»
+        return tail, rest[amp.end():], cutted + amp[0], "head"
     if rest[:1] and rest[0] in ".,;:" and tail.rstrip()[-1:] in ".,;:":
         cutted += rest[0]
         rest = rest[1:]
