@@ -18,8 +18,8 @@ FOOT = re.compile(r"^(Колонтитул|Кустод|Сигнатура|Ма�
 ADDED = {"r624a", "r624b"}
 # привязка гравюр (шаг 2) меняет эти поля намеренно
 BIND = {"img", "bind_method", "bind_conf"}
-# названия (шаг 3, titles.py): title_printed правится у 80 статей, остальные поля новые
-NAMES = {"fr", "name_fr", "ru", "en", "title_printed"}
+# названия (шаг 3, titles.py): title_printed правится у 80 статей, остальные поля новые; text_ru - шаг 4
+NAMES = {"fr", "name_fr", "ru", "en", "title_printed", "text_ru"}
 NEW = {"text_it", "text_it_dipl", "text_src", "head_src", "note_split", "plate_titles"}
 
 
