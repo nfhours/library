@@ -18,6 +18,8 @@ FOOT = re.compile(r"^(Колонтитул|Кустод|Сигнатура|Ма�
 ADDED = {"r624a", "r624b"}
 # привязка гравюр (шаг 2) меняет эти поля намеренно
 BIND = {"img", "bind_method", "bind_conf"}
+# названия (шаг 3, titles.py): title_printed правится у 80 статей, остальные поля новые
+NAMES = {"fr", "name_fr", "ru", "en", "title_printed"}
 NEW = {"text_it", "text_it_dipl", "text_src", "head_src", "note_split", "plate_titles"}
 
 
@@ -142,8 +144,11 @@ def main():
     # 6. старые поля не изменены
     if arg("--old"):
         O = json.load(open(arg("--old"), encoding="utf-8"))["items"]
-        cut = lambda L: [{k: x for k, x in e.items() if k not in NEW | BIND} for e in L if e["id"] not in ADDED]
+        cut = lambda L: [{k: x for k, x in e.items() if k not in NEW | BIND | NAMES} for e in L if e["id"] not in ADDED]
         res["old_fields_intact"] = cut(E) == cut(O)
+        was = {e["id"]: e.get("title_printed") for e in O}
+        res["title_printed_changed"] = sum(e.get("title_printed") != was.get(e["id"]) for e in E if e["id"] not in ADDED)
+    res["names_missing"] = [e["id"] for e in E if not all(e.get(k) for k in ("fr", "name_fr", "ru", "en"))]
     leak = re.compile(r"DI CESARE RIPA|ICONOLOGIA\b|\[ИНИЦИАЛ|\[ЗАГОЛ|\[ГРАВ|\[ВИНЬ|Кустод|Сигнатура|Колонтитул|[{}|*]")
     res["leaks"] = [(e["id"], leak.search(p)[0], p[:60]) for e in E for p in e["text_it"] + e["text_it_dipl"] if leak.search(p)]
     if arg("--json"):
