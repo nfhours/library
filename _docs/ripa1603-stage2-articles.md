@@ -7,7 +7,7 @@
 ## Что решить
 
 1. **Tribulatione и Tristitia (скан 0513).** В книге это отдельные статьи, но в Tavola их нет, поэтому среди 662 записей им нет места. Сейчас их текст лежит в конце r624 (Tranquillità). Можно завести отдельные записи.
-2. **`title_printed` неверен у 23 статей и пуст у 61.** Это поле заполняла прежняя автопривязка. Я его не менял; правильный заголовок стоит первой строкой `text_it`.
+2. **`title_printed` неверен у 19 статей и пуст у 61.** Это поле заполняла прежняя автопривязка. Я его не менял; правильный заголовок стоит первой строкой `text_it`.
 3. **Две правки транскрипции.** На сканах 0070 и 0280 в поле «Маргиналии» попали слова самого текста (подробно ниже). В статьях они уже на месте, в `pages/` – ещё нет.
 4. Остальные неоднозначные границы – в таблице ниже.
 
@@ -48,8 +48,8 @@
 | `text_it` и `text_it_dipl` не пустые | 662 из 662 |
 | одинаковое число абзацев в двух слоях | да, у всех; текст различается в 52 абзацах (опечатки печатника) |
 | порядок статей = порядок в книге | да, кроме 3 мест (ниже) |
-| текст статей = текст книги, reading | 877 705 знаков в книге, 877 330 в статьях; вся разница объяснена, необъяснённых расхождений 0 |
-| то же, diplomatic | 877 698 и 877 323; необъяснённых 0 |
+| текст статей = текст книги, reading | 877 705 знаков в книге, 877 328 в статьях; вся разница объяснена, необъяснённых расхождений 0 |
+| то же, diplomatic | 877 698 и 877 321; необъяснённых 0 |
 | начало и конец книги | 28 228 и 9 794 знаков, расхождений 0 |
 | заголовок = `title_printed` | совпал у 575, не совпал у 87 (ниже) |
 | прежние поля entries.json, включая `img` и `img_candidates` | не изменились |
@@ -59,7 +59,7 @@
 
 ### Из чего складывается разница в знаках
 
-- **Снято 60 повторов на стыке страниц.** Конец страницы был записан в транскрипции вместе с кустодом, и те же буквы шли первыми на следующей странице. Каждый случай сверен с полем «Кустод»; по снимкам проверены четыре (0086, 0095, 0135, 0285), там повтор действительно есть только в транскрипции.
+- **Снято 60 повторов на стыке страниц.** Конец страницы был записан в транскрипции вместе с кустодом, и те же буквы шли первыми на следующей странице. Каждый случай сверен с полем «Кустод»; по снимкам проверены пять (0086, 0095, 0135, 0285, 0315), там повтор действительно есть только в транскрипции.
 - **Вынесено 25 надписей над гравюрами.** Гравюра с названием часто стоит посреди чужого текста. Надпись лежит в поле `plate_titles` своей статьи и в чужой текст не вставлена.
 - **Добавлено 14 заголовков**, которые в книге стоят только в колонтитуле или в подписи гравюры. Они отмечены в поле `head_src`: r154 «DISPREGIO DEL MONDO.», r171 «Eloquenza.», r173 «Equità del Reuerendiss. Padre Fr. Ignatio.», r249 «FVRORE.», r252 «FVROR POETICO.», r318 «INCOSTANZA.», r360 «FRIVLI.», r361 «CORSICA.», r407 «MONDO. Come dipinto nel primo libro de i Commenti Hieroglifici di Pierio Valeriano.», r411 «AMERICA.», r568 «SERVITV'», r581 «SOCCORSO.», r582 «SOLITVDINE.», r584 «SOLSTITIO ESTIVO.».
 - **Возвращены два куска текста**, которые в транскрипции записаны как маргиналии. На снимках это обычный текст: скан 0070 – «Dauid nel suo **1.** Salmo» (r53), скан 0280 – конец стиха «…pascens Meccania Taurum **Dona Ioui.**» (r350). Настоящих помет на полях в основном тексте транскрипция не содержит, поэтому поля для них нет.
@@ -106,7 +106,7 @@
 | 0308/0309 | `come` | … gemme significano, come ‖ come li Sciliani siano d… |
 | 0310/0311 | `che` | …al corpo, di maniera che ‖ che l'vso del ventaglio … |
 | 0314/0315 | `me à` | …lore, & virtù conforme à ‖ me à quello che si è det… |
-| 0315/0316 | `po` | …ro, la fama, il corpo, & ‖ po, & l'anima istessa ci… |
+| 0315/0316 | `po, &` | …ro, la fama, il corpo, & ‖ po, & l'anima istessa ci… |
 | 0321/0322 | `fitio` | …ltà per altrui benefitio ‖ fitio,è non per vanità,&… |
 | 0323/0324 | `te in` | …humida è molte volte in- ‖ te instromento d'accende… |
 | 0324/0325 | `perche` | … à la maledicenza perche ‖ perche come l'ortica pun… |
@@ -182,7 +182,7 @@
 
 ### Заголовок и `title_printed`
 
-**Неверный `title_printed` (23):**
+**Неверный `title_printed` (19):**
 
 | id | в тексте | title_printed | Tavola |
 |---|---|---|---|
@@ -196,21 +196,17 @@
 | r126 | CONTRITIONE. | Contrasto. | Contrittione |
 | r149 | DIALETTICA. | DETRATTIONE. | Dialetica |
 | r279 | GRAMMATICA. | GOVERNO DELLA REPVBLICA. | Gramatica |
-| r337 | INSTABILITA. | Instabilità, ouero Incostanza. | Instabilità, ouero incostanza |
 | r430 | Ninfe di Diana. | Ninnedi, & Napee. | Ninfe de Diana |
 | r433 | THETHI. Ninfa del Mare. | NAIADI. | Theti Ninfa del Mare |
 | r435 | NINFE DE L'ARIA. | RVGIADA. | Ninfe dell'Aria |
-| r441 | COMETA. Ninfa dell'Aria. | COMETA. | Cometa Ninfa dell'aria |
 | r471 | PELLEGRINAGGIO. | PECVNIA. | Peregrinaggio |
 | r491 | PIACERE VANO. | PIACERE HONESTO. | Piacer vano |
 | r523 | PVRITA, ET SINCERITA' D'ANIMO. | PVERITIA. | Purità, & sincerità d'animo |
-| r547 | SALVTE DI PAVSANIA. | SALVTE. | Salute |
 | r573 | SICVREZZA, ET TRANQVILLITA' | Seruitù. | Sicurezza, & tranquillità |
-| r575 | SILENTIO APPVLEIO. | Silentio. | Silentio |
 | r594 | SPERANZA DIVINA, ET CERTA. | SPERANZA. come dipinta da gli antichi. | Speranza diuina, & certa |
 | r627 | VBRIACHEZZA. | VANITA' | Vbriacchezza |
 
-**Мелкие расхождения (3):** r145 «DESIDERIO VERSO IDDIO.» / «DESIDERIO VERS'IDDIO.»; r347 «ITALIA CON LE SVE PROVINCIE, ET PARTI DE L' ISOLE.» / «ITALIA CON LE SVE PROVINCIE, E PARTI DE L' ISOLE.»; r391 «MATHEMATICA.» / «MATEMATICA.».
+**Другой вариант написания или второй заголовок той же статьи (7), в тексте / в `title_printed`:** r145 «DESIDERIO VERSO IDDIO.» / «DESIDERIO VERS'IDDIO.»; r337 «INSTABILITA.» / «Instabilità, ouero Incostanza.»; r347 «ITALIA CON LE SVE PROVINCIE, ET PARTI DE L' ISOLE.» / «ITALIA CON LE SVE PROVINCIE, E PARTI DE L' ISOLE.»; r391 «MATHEMATICA.» / «MATEMATICA.»; r441 «COMETA. Ninfa dell'Aria.» / «COMETA.»; r547 «SALVTE DI PAVSANIA.» / «SALVTE.»; r575 «SILENTIO APPVLEIO.» / «Silentio.».
 
 <details><summary>`title_printed` пуст (61): какой заголовок стоит в тексте</summary>
 
@@ -344,9 +340,9 @@ r48 «Beatitudini», r297/r298 «Hore», r399/r400 «Mesi» и r424 «Muse» д�
 
 - **Курсив снят** в обоих слоях: в эталонах его нет, а сайт показал бы звёздочки буквально.
 - **Двухколоночные стихи** (например, r103–r106, r343, r347) оставлены в порядке транскрипции: две колонки читаются подряд через строку. Переставить их можно только по снимкам, на этом шаге я этого не делал.
-- **Пометки `[?]` (72) и `[знак]` (59) сохранены.** В статьях о часах `[знак]` – знаки планет, а на сканах 0460–0489 это, судя по снимку 0463, просто росчерк последней буквы. Перед публикацией росчерки стоит убрать.
+- **Пометки `[?]` (72) и `[знак]` (59) сохранены.** В статьях о часах `[знак]` – знаки планет, а на сканах 0460–0489 это, судя по снимку 0463, просто росчерк последней буквы (на остальных страницах не сверял). Перед публикацией росчерки стоит убрать.
 - **Абзацы.** На сканах 0280–0299 и 0460–0489 проза была записана построчно, я склеил её в абзацы по концу предложения; по снимкам проверены 0282, 0294, 0296 и 0463, там абзацы совпали. На остальных из этих страниц и на стыках страниц возможен лишний или пропущенный отступ.
-- Замеченные огрехи транскрипции, которые я не правил: 0330 «Ipiedi» (нужно «I piedi»), 0382 «Se conda parte».
+- Замеченные огрехи транскрипции, которые я не правил: 0330 «Ipiedi» (нужно «I piedi»), 0382 «Se conda parte», 0085 «in bianco, & & l’altro» (союз повторён).
 
 ## Начало и конец книги
 
@@ -354,21 +350,21 @@ r48 «Beatitudini», r297/r298 «Hore», r399/r400 «Mesi» и r424 «Muse» д�
 
 **front.json**
 
-- `r1603_title` Titolo – титульный лист, сканы 0002–0002, 469 знаков
-- `r1603_dedic` Dedica a Lorenzo Saluiati – посвящение лоренцо сальвиати, сканы 0004–0005, 1 677 знаков
-- `r1603_sonetti` Sonetti in lode dell'autore – два сонета автору, сканы 0006–0006, 1 161 знаков
-- `r1603_anagramma` Anagramma – анаграмма донноло, сканы 0007–0007, 310 знаков
+- `r1603_title` Titolo – титульный лист, скан 0002, 469 знаков
+- `r1603_dedic` Dedica a Lorenzo Saluiati – посвящение Лоренцо Сальвиати, сканы 0004–0005, 1 677 знаков
+- `r1603_sonetti` Sonetti in lode dell'autore – два сонета автору, скан 0006, 1 161 знаков
+- `r1603_anagramma` Anagramma – анаграмма Донноло, скан 0007, 310 знаков
 - `r1603_proemio` Proemio a' lettori – вступление к читателям, сканы 0008–0015, 16 518 знаков
-- `r1603_avvertimento` Avvertimento – предупреждение об опечатках, сканы 0016–0016, 472 знаков
+- `r1603_avvertimento` Avvertimento – предупреждение об опечатках, скан 0016, 472 знаков
 - `r1603_tavola` Tavola delle figure che si descriuono nell'opera – указатель фигур, сканы 0017–0025, 12 031 знаков
 
 **back.json**
 
-- `r1603_fine` Laus Deo. Finis – конец текста, сканы 0544–0544, 40 знаков
-- `r1603_imprimatur` Imprimatur – одобрение цензуры, сканы 0545–0545, 421 знаков
-- `r1603_errori_intaglio` Errori commessi nell'intaglio – ошибки в гравюрах, сканы 0546–0546, 3 584 знаков
+- `r1603_fine` Laus Deo. Finis – конец текста, скан 0544, 40 знаков
+- `r1603_imprimatur` Imprimatur – одобрение цензуры, скан 0545, 421 знаков
+- `r1603_errori_intaglio` Errori commessi nell'intaglio – ошибки в гравюрах, скан 0546, 3 584 знаков
 - `r1603_errori` Errori di stampa – опечатки, сканы 0547–0548, 6 698 знаков
-- `r1603_registro` Registro – регистр тетрадей и колофон, сканы 0549–0549, 216 знаков
+- `r1603_registro` Registro – регистр тетрадей и колофон, скан 0549, 216 знаков
 
 Скан 0003 – гравюра без текста, поэтому в `front.json` его нет.
 
@@ -378,23 +374,25 @@ r48 «Beatitudini», r297/r298 «Hore», r399/r400 «Mesi» и r424 «Muse» д�
 
 - `fdb308f2` ripa1603: PROVENANCE — рукописные пометы
 - `c369a471` ripa1603: split_articles.py and check_articles.py — cut transcription into 662 articles
+- `828c32fb` ripa1603: split_articles.py — catchword ending in &
 - и коммит с этим отчётом
 
 **nfhours/ripa-1603, ветка `stage2-texts`** (от main 337456d), запушена:
 
 - `30c503a` stage 2: split transcription into 662 articles (text_it, text_it_dipl), front/back matter
+- `68e6109` entries: fix page join 0315/0316 (duplicated catchword with &)
 
 В main ничего не слито, force-push не делался, `~/Projects/library` и ветка `seo-quick` не тронуты.
 
 `git diff --stat origin/main` в library вместе с этим отчётом:
 
 ```
- _docs/ripa1603-stage2-articles.md            |  487 +++++++
+ _docs/ripa1603-stage2-articles.md            |  485 +++++++
  books/ripa1603/_text/PROVENANCE.md           |   11 +
  books/ripa1603/_text/split_log.json          | 1919 ++++++++++++++++++++++++++
  books/ripa1603/_text/tools/check_articles.py |  208 +++
  books/ripa1603/_text/tools/split_articles.py |  608 ++++++++
- 5 files changed, 3233 insertions(+)
+ 5 files changed, 3231 insertions(+)
 ```
 
 В `books/iconologie/`, `books/cartari/`, `app.js`, `app.css`, `index.html`, `library.json`, `motifs.json`, общих `tools/` и других книгах изменений нет.
