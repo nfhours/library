@@ -3343,7 +3343,7 @@ Nihil est Antipho.
 Quin male narrando possit deprauarier
 Tu id, quod boni est, excerpis, dicis, quod mali est.
 
-Il vestimento rotto, & del colore della ruggine mostra, che la mormoratione regna in huomini bassi, vili, & pusillanimi, & come la ruggine rode il ferro, & altri metalli; così la detrattione consuma la buona estimatione altrui. Plauto in capt. assomigliando i detrattori a i sorci, i quali cercono sempre di rodere l'altrui cibo, così disse: *Quasi mures sēper edimus alienū cibū, Vbi res prolatæ sunt, quum rus homines eunt Simul prolatæ res sunt nostris dentibus.*
+Il vestimento rotto, & del colore della ruggine mostra, che la mormoratione regna in huomini bassi, vili, & pusillanimi, & come la ruggine rode il ferro, & altri metalli; così la detrattione consuma la buona estimatione altrui. Plauto in capt. assomigliando i detrattori a i sorci, i quali cercono sempre di rodere l'altrui cibo, così disse: *Quasi mures seper edimus alienū cibū, Vbi res prolatæ sunt, quum rus homines eunt Simul prolatæ res sunt nostris dentibus.*
 Il tenere il pugnale nudo, con la destra mano in atto d'offendere significa che il detrattore è humicidiale, percioche per quanto è in lui, spoglia l'anima di quella virtù, della quale ella viue, onde il Profeta nel Salmo 56. sopra di ciò così disse.
 Filij hominum dentes eorum arma, & sagittæ, lingua eorum gladius acutus.
 [ЗАГОЛОВОК: DIVOTIONE.]
@@ -5731,7 +5731,7 @@ Et Lucano nel lib.1.
 *Quaque dies Medius flagrantibus æstuat horis .*
 Terrà con la destra mano il segno di Gioue ♃ , & con la sinistra vn mazzo d'herba fiorita , chiamata da Greci , & Latini loto ; l'effetto della quale , secondo che narra Plinio nel lib. 13.al cap.17.& 18. & Theofrasto; è marauiglioso , percioche ritrouandosi dett'herba nel fondo del fiume Eufrate , la mattina allo spuntar del Sole , ancor'ella comincia à spuntar fuori dell'acque , & secondo che il Sole si và inalzando , così fà quest'herba , in modo , che quando il Sole è arriuato à mezo il Cielo, ella è in piedi dritta , & hà prodotto , & aperti i suoi fiori . & secondo poiche il Sole dall'altra parte del Cielo verso l'occidente, va calando , così il loto , à imitatione dell'hore va seguitando sino al tramontare del Sole , entrando nelle sue acque , & sino alla meza notte si va profondando . La forma di dett'herba , & fiori , secondo che scriue Plinio nel luogo citato di sopra è simile alla faua , & è folta di gambe , & di foglie : ma più corte , & sottile, i fiori sono bianchi , & il frutto somiglia al papauero .
 [ЗАГОЛОВОК: HORA SETTIMA.]
-[ИНИЦИАЛ: V]ESTITA di colore ranciato , il quale dimostra il principio della declinatione dell'antecedente hora terrà con vna delle mani il segno di Marte ♂ , & con l'altra vn ramo di luperi, con li bacelli atteso che si riuolge al Sole , & ancorche nuuolo sia dimostra l'hore à i Contadini di ciò fa fede Plinio nel libro 18.al cap.14.dicendo : *Nec vllius quæ seruntur natura assensu terræ mirabilior est : primum omnium cum Sole quotidie circumagitur horasque agniolis etiam nubili demonstrat.*
+[ИНИЦИАЛ: V]ESTITA di colore ranciato , il quale dimostra il principio della declinatione dell'antecedente hora terrà con vna delle mani il segno di Marte ♀ , & con l'altra vn ramo di luperi, con li bacelli atteso che si riuolge al Sole , & ancorche nuuolo sia dimostra l'hore à i Contadini di ciò fa fede Plinio nel libro 18.al cap.14.dicendo : *Nec vllius quæ seruntur natura assensu terræ mirabilior est : primum omnium cum Sole quotidie circumagitur horasque agmolis etiam nubili demonstrat.*
 [ЗАГОЛОВОК: HORA OTTAVA.]
 [ИНИЦИАЛ: F]ANCIVLLA , sarà vestita di cangiante bianco , & ranciato, terrà il segno del Sole [знак] , & vn horiolo Solare : ma con gesto differente dell'hora terza , non per significato : ma per rendere vario il gesto, e bella la pittura , & che l'ombra di esso mostri, essere questa l'ottaua hora , essendo che anche la prima, ha il medesimo segno del Sole , denota anco detto oriolo la distintione dell'hore del giorno da quelle della notte .
 Il color del vestimento, dimostra, che quanto più crescono l'hore tanto più il giorno, va declinando , & và perdendo la luce .
@@ -5783,7 +5783,7 @@ Promittebat equis.
 Del vario colore fa testimonianza Seneca in Agamenone così dicendo:
 Suspecta varius Occidens fecit freta.
 Terrà con la destra mano il segno di Gioue [знак], & con la sinistra vna nottola, ouero vespertilio, così detto *à vespertino tempore*, come dice Gieroaldo commentatore d'Apuleio, che è la sera quando questi animali cominciano à comparire, come dottamente descriue Ouid.4.Metam. nella fauola dell'istesso animale, così dicendo:
-Iamque dies exactus erat, tempusque subibat
+Iamque dies exastus erat, tempusque subibat
 Quod tu, nec tenebras, nec posses dicere lucem,
 Sed cum luce tamen dubia confinia noctis
 Tecta repente quati pinguesque ardere videntur
@@ -5806,7 +5806,7 @@ Vertitur interea cœlū,& ruit Oceano nox Inuoluens vmbra magna terramq; polumq;
 Et nel terzo.
 Sol ruit interea, & montes vmbrantur opaci.
 Et questo basterà per i significati de i colori delli vestimenti dell'hore, che hanno da succedere.
-Terrà con la destra mano il segno di Marte [знак], & con la sinistra vna ci
+Terrà con la destra mano il segno di Marte ♀, & con la sinistra vna ci
 
 Колонтитул: ICONOLOGIA 110
 Кустод: uetta
@@ -5919,12 +5919,12 @@ Extulit os sacrum cœlo,tenebrasque resoluit.
 Sil.lib.5.
 Et iam curriculo nigram nox roscida metam
 Stringebat nec se thalamis Tithonia coniux
-Protulerat,stabatque nitens in limine primo
+Protulerat,stabatque nitiens in limine primo
 Cum minus annuerit noctem desisse viator
 Quam cœpisse diem.
 Stat.1.Theb.
 Rarescentibus vmbris longa repercussio nituere crepuscula Phœbo.
-Terrà con la destra mano il segno di Mercurio [знак], & sotto il braccio sinistro con bella gratia vn cigno, per mostrar i primi albori della mattina,
+Terrà con la destra mano il segno di Mercurio [знак], & sotto il braccio sinistro con bella gratia vn cigno, per mostrar i primi alberi della mattina,
 
 Колонтитул: DI CESARE RIPA. 213
 Кустод: auanti
@@ -6683,7 +6683,7 @@ Come rappresentata nelle Medaglie di Commodo, Tito, & Antonino .
 Italia è vna parte dell'Europa , & fù chiamata prima Hesperia da Hespero fratello d'Atlante , il quale cacciato dal fratello , diè il nome , & alla Spagna , & all'Italia , ouero fù detta Hesperia ( secondo Macrobio lib. 1.cap.2. ) dalla stella di Venere , che la sera è chiamata Hespero per esser l'Italia sottoposta all'occaso di questa stella . Si chiamò etiamdio Oenotria , ò dalla bontà del vino che vi nasce , perche οἶνον , chiamano li Greci il vino , ò da Oenotrio che fù Rè de'Sabini . Vltimamente fù detta Italia da Italo Rè di Sicilia , il quale insegnò à gl'Italiani il modo di coltiuare la terra , & vi diede anco le leggi , percioche egli venne à quella parte doue poi regnò Turno , & la chiamò così dal suo nome , come afferma Vergilio nel lib.1.dell'Eneide .
 Est locus,Hesperiam Graij cognomine dicunt
 Terra antiqua,potēs armis,atq;vbere glebæ
-Oenotrij coluere viri,nunc fama, minores
+Oemotrij coluere viri,nunc fama, minores
 Italiam dixisse, Ducis de nomine gentem .
 Hora noi la chiamiamo Italia dal nome di colui che vi regnò : ma Timeo , e Varrone vogliono che sia detta così da i buoi , che in lingua greca anticamente si chiamauano Itali per esserne quantità , & belli .
 Et per non esser io tedioso sopra i nomi che habbia hauto questa nobilissima parte di tutto il mondo sopra di ciò non dirò altro : ma solo con breuità attenderò alla dichiaratione di quello che appartiene all'habito
@@ -6751,7 +6751,7 @@ Sed grauidæ fruges,et Bacchi massicus humor Impleuere:tenent oleæq;armentaq;l�
 
 Hinc bellator equus campo se se arduus infert:
 Hinc albi clitū ne greges: & maxima taurus
-Victima, sæpe tuo pro fusi flumine sacro
+Victima, sampe tuo pro fusi flumine sacro
 Romanos ad templa Deū duxere triūphos.
 Hic ver assiduū, atq; alienis mēsibus æstas,
 Bis grauidæ pecudes, bis pomis vtilis arbos.
@@ -6904,7 +6904,7 @@ Et è di maniera fertile questa Prouincia, che vi sono alcuni luoghi, come quell
 Il medesimo conferma anco il Botero, & gli altri scrittori si antichi, come moderni, & perche Stefano de Vrbino dice, che nell'Vmbria gli animali due volte l'anno partoriscono, & ben spesso gemelli, come anco le donne, & gli arbori duplicatamente producono, & fiori, & frutti, come si vede anco ne i tempi nostri. Però mi pare che li conuenga che il cornocopia sia sostenuto da i Gemini, & che di lei meritamente si possa dire quel verso di Vergilio dell'Italia.
 Bis grauidæ pecudes, bis pomis vtilis arbos.
 Si pone vltimamente il Toro bianco à lato di detta figura; perche in questa prouincia nascono bellissimi tori, & per lo più grandi, & bianchi, i quali appresso de Romani erano in gran stima, percioche di quelli si seruiuano i trionfanti nelli trionfi, & sacrifitij lauandoli prima nell'acqua del fiume Clitunno. Onde Vergilio nella seconda Georgica dice.
-Hinc albi Clitumne greges, & maxima Taurus
+Hinc albi Clitunne greges, & maxima Taurus
 Victima, sæpe tuo perfusi flumine sacro
 Romanos ad templa Deum duxere triumphos.
 Et Silio Italico ancora nel 4.lib. de Bello Punico di questo parlando dice.
@@ -7239,7 +7239,7 @@ ben descriue in vn breue elogio il Signor Isidoro Ruberti nella bellissima,
 gorio XIII. di felicissima memoria, nella qual fù di molto aiuto al Re-
 uerendissimo Padre Ignatio Danti Perugino, & Vescouo d'Alatri, che
 n'hebbe suprema cura da sua Beatitudine, & l'elogio fù questo
-*Ager Picenus, ager dictus est propter fertilitatem, Picenus d Pico Martis [?]aue vt Stra-
+*Ager Picenus, ager dictus est propter fertilitatem, Picenus d Pico Martis aue vt Stra-
 bonis placet, nam annona, & militibus [?] quibus sæpè Romam, cæterasque Italiæ
 Europæque partes iunit.* Et certamente gli huomini di questa Prouincia, non
 solo hanno souuenuto continuamente di grano Roma, & l'altre Prouin-
@@ -7260,7 +7260,7 @@ che Pompeo armò per la Republica numero grandissimo di gente: ma che
 A tempi più moderni quando Papa Clemente vIII. si trouaua assediato
 in Castello S.Angelo da i Spagnoli, & da i Tedeschi, i Marchegiani qua-
 si popularmente s'inuiorono alla volta di Roma, de i quali spingendosi
-auanti il Conte Nicolò Mauritio da Tolentino con alquanti caualli, e con
+auanti il Conte Nicolò Mauritio da Tolentino con alquanti canalli, e con
 esso Tullio Ruberti, si ritrouorono à cauarlo di Castello, quando si andò
 à saluare ad Oruieto.
 [ЗАГОЛОВОК: ROMAGNA.]
@@ -8306,7 +8306,7 @@ Dipingesi la Memoria di mezza età, perche Aristotele nel libro della Memoria , 
 
 L'acconciatura del capo, nel modo che s'è detto , dimostra, che la memoria , è fidelissima ritentrice, & conseruatrice di tutte le cose, che le sono rappresentate da nostri sensi,& dalla fantasia,però è dimandata l'arca delle scienze , e de'Thesori dell'anima.
 
-Vestesi di nero, il qual colore significa fermezza, & stabilità per la ragione detta altroue,essendo proprio della memoria ritener fermamente le forme del senso, come diceuomo rappresentate, & Aristotele l'afferma nel luogo citato di sopra.
+Vestesi di nero, il qual colore significa fermezza, & stabilità per la raragione detta altroue,essendo proprio della memoria ritener fermamente le forme del senso, come diceuomo rappresentate, & Aristotele l'afferma nel luogo citato di sopra.
 
 Tirasi la punta dell'orecchio, in conformità di quel che dice Plinio lib. 11.dell'Istoria naturale con queste parole:
 *Est in aure ima memoriæ locus quem tangentes attestamur.*
@@ -8876,7 +8876,7 @@ Il cornucopia pieno di spighe di grano denota l'abondanza, & fertilità frumenta
 Quicquid de Libycis verritur areis.
 Et Gio: Boemo anch' egli nella descrittione, che fà de'costumi, leggi, & vsanze di tutte le genti, dice che due volte l'anno gl' Africani mietono le biade,hauendo medesimamente due volte nell'anno l'estate. Et Ouidio nel quarto libro delle Metamorfosi anch'egli.
 Cumque super Libycas victor penderet arenas
-Gorgonei capitis guttæ cecidere cruentæ,
+Gorgonei capitis guttæ cecidere crunctæ,
 Quas humus excerptas varios animauit in angues;
 Vnde frequens illa est, infestaque terra colubris.
 
@@ -10345,7 +10345,7 @@ Il capo scapigliato, la veste vile, e rotta , denotano l'infelice conditio-
 
 ## Скан 0425 · с. 404
 
-ne della pigritia, mercè della quale l'huomo pigro per se stesso è sempre pouero,vile, e di niun prezzo quanto all'animo, & quanto al corpo , perche non acquista virtù , ne ricchezze , ne honore ; come ben dice Esiodo in questa sentenza.
+ne della pigritia, mercè della quale l'ssuomo pigro per se stesso è sempre pouero,vile, e di niun prezzo quanto all'animo, & quanto al corpo , perche non acquista virtù , ne ricchezze , ne honore ; come ben dice Esiodo in questa sentenza.
 Non enim piger vir implet domum
 Neq; differens studium sane opus auget
 Semper differens vir damnis luctatur .
@@ -11010,7 +11010,7 @@ Deformat, longa diminuitq; die .
 Hinc velut arboribus late ramalia crescunt
 Nec matura suo tempore poma ferunt.
 Sic vana exurgunt vitiorum germina, & alta
-Virtus humano in pectore pressa iacet.
+Virtus humano in pectore presca iacet.
 Noxia rerum igitur fortis censura recidat
 Vt vitæ redeat splendida forma nouæ .
 [ЗАГОЛОВОК: RIFORMA.]
@@ -12668,7 +12668,7 @@ Si dipinge che porti la corona, & il freno, percioche i Poeti lo chiamano Re de 
 Et Virgilio ancor egli descriuendolo nel primo dell'Eneide così dice.
 
 *Talia flamanti, secum Dea corde volutans*
-*Nimborum in patriam, loca foeta furentibus austris*
+*Nimborum in patriam, loca focta furentibus austris*
 *Aeoliam venit, hic vasto Rex Aeolus antro*
 *Lucrantes ventos, tempestatesq; sonoras.*
 *Imperio præmit ac vinculis, & carcere frenat*
@@ -13322,7 +13322,7 @@ Facciata 12. occhi.legge orecchi. 20.il capo.l.il petto. 23.circonscritti.l.circ
 45.di.l.chi. 53.altri.l.alti. 55.perche.l.ma perche. 57.fascina.l.fascia. 57.dipinto Nettuno.l.è dipinto Nettuno.
 58. Le marine sono salse,& amare ci mancano doppò queste parole, 58. & quelle de i laghi non sono amare.
 59.ghirlanda d'hedera, manca doppò, 49. perilche l'edera è dedicata &c. 60. spenta.l.spinta.
-61.&in vn altro luogo ci manca 61. 3. elegiarum. 73.Comedin.l.Comedia. 74. ch'habbia sadisfare. l. ch babbia à sodisfare.
+61.&in vn altro luogo ci manca 61. 3. elegiarum. 72.Comedin.l.Comedia. 74. ch'habbia sadisfare. l. ch babbia à sodisfare.
 81.tal maniera. l. in tal maniera. 94.armata.l.hornata. 94.veuto.l.vento 94.vn danno.l.vn penar.
 95.l'ordine. l.l'ordire. 95.cupro.l.crepero. 100.consigio.l.consiglio. 108.occopa.l.occupa.
 114.ieresoluto. l.irresoluto. 114 timore.l.timone. 118.quat.l.quattro. 126.inerme.l.inerne. 127. 187.l.sessantesimo.
@@ -13348,10 +13348,10 @@ Facciata 12. occhi.legge orecchi. 20.il capo.l.il petto. 23.circonscritti.l.circ
 và dall'altra parte auanti. Ira è breue furor,e chi no'l frena. 248.larghi.l.laghi. 250.Beuzo.l.beroso. 257.Franceco.l.Francesco.
 258.di Strabone.l.dice Strabone. 258.de Vrbino.l.Vrbibus. 260.dal suo.l.del suo. 260.Ciclo.l.Cielo. 261.fa. l. fu. 270.canalli. l.caualli.
 272.conuesare.l.conuersare. 275.ai quali.l.li quali. 275.hora. l.hoggi. 310.& etano.l.& anco. 313.raragione. l.ragione. 313.Eleoga 6 l. Ecloga.
-315.dipingeuano. l.dipingeremo. 316.reconciglia.l.riconsiglia. 317.la Rip. l.la Rep. 318.Giouane di fiero, l.Giouane alato di fiero.
+315.dipingeuano. l.dipingeremo. 316.rcconciglia.l.riconsiglia. 317.la Rip. l.la Rep. 318.Giouane di fiero, l.Giouane alato di fiero.
 318.consegnato. l.consegrato. 318.offendendo. l. offende. 319.s'esercita la quale. l.s'esercita la caccia la quale. 320.poi. l.che. 321. qual siano. l. quali siano.
 324 formata.l.formato. 325.conuienti. l.conuenienti. 327.Eustatio. l.Eustachio. 327.Eustatio.l Eustachio. 342.Ariosto.l.l'Ariosto. 343.Per lunga fame attenuate , e asciutte ci và doppò. Horribil' d veder più che la morte.
-346. così l'opere.l.così per l'opere. 349.vesi.l.versi. 353.Ninnedi.l.Hinnedi. 353.nifale.l.ninfale. 359.riccam.l.riccamente. 359.Minerba.l.Minerua.
+346. così l'opere.l.così per l'opere. 349.vesi.l.versi. 353.Ninncdi.l.Hinnedi. 353.nifale.l.ninfale. 359.riccam.l.riccamente. 359.Minerba.l.Minerua.
 364.splendor cielo.l.splendor del cielo. 373.frezze. l.sferze. 397.sfaza. l. sferza. 400.s'espone. l. s'espose. 400.funo .l. freno. 402.ostinatione. l. astentatione.
 402.dette. l. detto. 403.pidi. l piedi. 404.l'ssuomo.l.l'huomo. 409.ardore.l.ardere. 419.facciate.l facciata. 420.il quale al collo.l.il quale hauerà al collo.
 429.il Nipio.l.il Nibio. 436.ordinarioni.l.ordinationi. 455.s'arriua cielo.l.s'arriua al cielo 457.fama.l.fame. 461. Capricorno.l.Grancio ouer Cancro.
@@ -13361,11 +13361,11 @@ và dall'altra parte auanti. Ira è breue furor,e chi no'l frena. 248.larghi.l.l
 [ЗАГОЛОВОК: ERRORI NEL TESTO LATINO.]
 Facciata 3.milia milium.legge millia millium. 10. 2 ecloga. l. 4 ecloga. 14.hic. l.hinc. 21.nemus agricolis. l.nemus redit agricolis. 31.ode. l.ode 2.lib.2.
 31. hydropus. l.hydrops. 32.quid tam.l.quid tantum. 32.Qui nec bibit,qui è parola superflua. 32.poma potentia.l.poma patentia. 32.vita.l.vota. 32.fuit.l.erit.
-33.ost.l.est. 33. bestia prauagerunt.l.bestia praua gerit. 34. prædillit.l.prædixit. 34. augores. l.Augures. 34.litous. l.lituus. 34.dixerit.l.direxit. 35.antem.l.autem.
+33.ost.l.est. 33. bestia praua gerunt.l.bestia praua gerit. 34. prædillit.l.prædixit. 34. augores. l.Augures. 34.litous. l.lituus. 34.dixerit.l.direxit. 35.antem.l.autem.
 35.antiqnis.l.antiquis. 53. armentia. l. armenta . 57. Tytiro.l.Tityro. 58. Berecinthia. l. Berecynthia. 58. currum. l. curru. 58.Phrigias.l.Phrygias.
 61.flaua ceres spicis. l.[?] Ceres tenues spicis. 67. ante ait moriar.l. ante ait emoriar. 70.fere.l.feræ. 73 graci.l.græci. 73.ambulatur.l.ambulant
-73.Regi.l.regi. 73.siccarius.l.sicarius. 77.cantus.l.cautus. 81.concordia. l. discordia. 99.voluerts.l.volucris. 99.subis.l.subit. 99.Ere.l.uere. 103.seper.l.semper.
-106.Intre muent.l.Intremuere. 116.non eris.l.non æris. 126.Thea. l. Rhea. 126. in uertice. l. in
+73.Regi.l.regi. 73.siccarius.l.sicarius. 77.cantus.l.cautus. 81.concordia. l. discordia. 99.volueris.l.volucris. 99.subis.l.subit. 99.Ere.l.uere. 103.seper.l.semper.
+106.Intre muent.l.Intremuere. 116.non eris.l.non æris. 126.Phea. l. Rhea. 126. in uertice. l. in
 
 Колонтитул: 
 Кустод: vertice

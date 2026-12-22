@@ -54,7 +54,7 @@ def renumber(text):
             it = items[o]; it[0] = re.sub(r"^- \[\?\d+\]", "- [?" + mp[o] + "]", it[0]); lines += it
         else:
             lines.append("- [?" + mp[o] + "] НЕТ ПОЯСНЕНИЯ")
-    body = "\n".join(lines) if lines else "- нет"
+    body = "\n".join(lines) if lines else "нет"
     return head + "\n## Сомнительные места\n\n" + body + "\n" + sep2 + tail
 
 def main():
