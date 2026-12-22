@@ -4102,7 +4102,7 @@ Hauerà ancora in capo vn basalisco d'oro: quest'animale era appresso à gl'Egit
 *Eternità nella medaglia d'Adriano.*
 [ИНИЦИАЛ: D]Onna, che sostiene due teste coronate, vna per mano con queste lettere AETERNITAS AVGVSTI & S.C. vedi Sebastiano Erizzo.
 *Eternità, ò Perpetuità.*
-[ИНИЦИАЛ: D]Onna, che siede sopra vna sfera celeste, con la destra porga vn Sole, con i suoi raggi, & con la sinistra sostenga vna luna, per mostrare, come ancòra nota Pierio Valeriano ne'suoi Ieroglifici, che il Sole, è la luna sono perpetui genitori delle cose, & per propria virtù generano, e conseruano, & danno il notrimento à tutti li corpi inferiori, il che fu molto bene considerato da gli antichi Egittij, per rappresentare l'eternità, credendo fermamente, che questi due lumi del mondo fussero per durare infiniti secoli, & che fussero conseruatori, & anco nutri-
+[ИНИЦИАЛ: D]Onna, che siede sopra vna sfera celeste, con la destra porga vn Sole, con i suoi raggi, & con la sinistra sostenga vna luna, per mostrare, come ancòra nota Pierio Valeriano ne'suoi Ieroglifici, che il Sole, e la luna sono perpetui genitori delle cose, & per propria virtù generano, e conseruano, & danno il notrimento à tutti li corpi inferiori, il che fu molto bene considerato da gli antichi Egittij, per rappresentare l'eternità, credendo fermamente, che questi due lumi del mondo fussero per durare infiniti secoli, & che fussero conseruatori, & anco nutri-
 
 Колонтитул: DI CESARE RIPA. 141
 Кустод: tori
@@ -4196,10 +4196,10 @@ Et il popolo Romano per honorare Domitiano fece battere in vna Medaglia il Caual
 ## Скан 0166 · с. 145
 
 *De le ginocchia il nodo infuor si stende*
-*E per le secche coscie par gonfiato,*
+*E per le secche coscie par gonfiato.*
 *La poppa che à la costa appesa pende*
-*Sembra vna palla di vento senza fiato*
-*Ventre nel ventre suo non sie comprende*
+*Sembra vna palla à vento senza fiato*
+*Ventre nel ventre suo non si comprende*
 *Ma il loco par che sia già ventre stato*
 *Rasembra in somma l'affamata rabbia*
 *D'ossa vn'anotomia, che l'anima habbia.*
