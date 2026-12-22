@@ -301,3 +301,104 @@ python3 tools/serve_local.py --port 8976 --ripa1603 ~/Projects/ripa-1603
 - ripa-1603: 4d0568b (sweep5), 1b90f34 (поля для сайта).
 
 Обе ветки отправлены, main нигде не тронут, ничего не слито.
+
+
+## Выкладка (шаг 6, 2026-12-22)
+
+Ссылка для владельца: https://library.94hours.com/#/ripa1603
+
+### Правки перед выкладкой (решения владельца)
+
+- «О книге»: утверждённый текст, три абзаца, пометка «Черновик» снята (сборщик удаляет `subtitleDraft` из book.json). Тире в EN/FR нет. Во французском перед «:», «;» и внутри «» стоят неразрывные пробелы.
+- EN/FR без перевода: как в шаге 5 («Italian original» / «Original italien» и строка о готовящемся переводе).
+- Главная: в `LIB_PLACE` добавлен `Roma` → «Рим» / «Rome» / «Rome». Остальные строки главной не изменились.
+- Версия сайта v281. `build_ripa1603.py site`: 664 статьи, 20 букв, 1151 скан, 10 подписей, 24 + 24 ссылки, 250 пояснений; entries.json не изменился.
+- `check_ripa1603.js` (теперь 104 пункта, добавлена проверка «Рим, 1603» на главной): локально ALL OK.
+
+RU:
+
+> Чезаре Рипа, «Иконология», Рим, 1603, у Лепидо Фачи. Первое иллюстрированное издание: пересмотрено автором, дополнено более чем 400 новыми образами и украшено гравюрами. Свод аллегорий, где добродетели, пороки, страсти и отвлечённые понятия представлены фигурами с атрибутами, «для поэтов, живописцев, скульпторов и других».
+>
+> Сканы: экземпляр Библиотеки Гейдельбергского университета (C 5456 A RES; Public Domain Mark 1.0). Текст каждой страницы сверен с экземпляром Университета Дьюка в Internet Archive.
+>
+> Итальянский текст расшифрован по сканам. Перевод на русский готов, английский и французский готовятся.
+
+EN:
+
+> Cesare Ripa, “Iconologia”, Rome, 1603, printed by Lepido Facii. The first illustrated edition: revised by the author, enlarged with more than 400 new images and adorned with engravings. A compendium of allegories in which virtues, vices, passions and abstract ideas are represented by figures with attributes, “for poets, painters, sculptors and others.”
+>
+> Scans: the copy of Heidelberg University Library (C 5456 A RES; Public Domain Mark 1.0). The text of every page has been checked against the Duke University copy in the Internet Archive.
+>
+> The Italian text is transcribed from the scans. The Russian translation is complete; the English and French translations are in preparation.
+
+FR:
+
+> Cesare Ripa, « Iconologia », Rome, 1603, chez Lepido Facii. Première édition illustrée : revue par l'auteur, augmentée de plus de 400 nouvelles images et ornée de gravures. Un recueil d'allégories où vertus, vices, passions et notions abstraites sont représentés par des figures avec leurs attributs, « pour les poètes, peintres, sculpteurs et autres ».
+>
+> Numérisations : exemplaire de la bibliothèque de l'université de Heidelberg (C 5456 A RES ; Public Domain Mark 1.0). Le texte de chaque page a été collationné avec l'exemplaire de l'université Duke sur Internet Archive.
+>
+> Le texte italien est transcrit d'après les numérisations. La traduction russe est achevée ; les traductions anglaise et française sont en préparation.
+
+### Коммиты и слияние
+
+Конфликтов не было: обе ветки содержали `origin/main` целиком, поэтому `main` перемотан вперёд (fast-forward) без merge-коммита, без force.
+
+- `nfhours/ripa-1603`: `main` 337456d → **30fa6b0** (stage2-texts). Последний коммит: `30fa6b0` book.json, утверждённый текст «О книге».
+- `nfhours/library`: `main` 26490837 → **8b3e5cb6** (ripa1603-stage2). Коммиты шага 6: `ce2f53d1` (текст «О книге», Рим/Rome, v281), `8b3e5cb6` (CLAUDE.md, раздел «Метки отката»), затем этот отчёт.
+- `seo-quick` и `~/Projects/library` не тронуты; `git worktree prune` не запускался.
+
+GitHub Pages: `https://nfhours.github.io/ripa-1603/entries.json` отдал поля сайта и `text_ru` у всех 664 статей примерно через минуту; `library.94hours.com/index.html` перешёл на `app.js?v=281` примерно через 2,5 минуты.
+
+### Метки отката
+
+Метка `backup-before-ripa1603-2026-12-22` на прежнем `origin/main` обоих репозиториев, отправлена в origin:
+
+- library: `26490837` (v279; тот же коммит, что `backup-before-seo-2026-12-13`);
+- ripa-1603: `337456d4` (данные без полей сайта и без `text_ru`).
+
+Откат новым коммитом, без переписывания истории (проверен на временном клоне: после `git restore` дерево совпадает с меткой, файлы, добавленные позже, удаляются):
+
+```sh
+# библиотека, в клоне nfhours/library на ветке main
+git fetch origin --tags
+git diff --stat backup-before-ripa1603-2026-12-22 HEAD
+git restore --source=backup-before-ripa1603-2026-12-22 --staged --worktree -- .
+git commit -m "Откат библиотеки к backup-before-ripa1603-2026-12-22"
+git push origin main
+# (только код сайта: git checkout backup-before-ripa1603-2026-12-22 -- app.js app.css index.html)
+
+# данные, в клоне nfhours/ripa-1603 на ветке main
+git fetch origin --tags
+git restore --source=backup-before-ripa1603-2026-12-22 --staged --worktree -- .
+git commit -m "Откат данных к backup-before-ripa1603-2026-12-22"
+git push origin main
+```
+
+Те же команды записаны в `CLAUDE.md` библиотеки (раздел «Метки отката»). В ветке ripa1603-stage2 этого файла не было, поэтому он создан заново и содержит только этот раздел. Теперь `CLAUDE.md` есть в `main`. В `~/Projects/library` лежит свой незакоммиченный `CLAUDE.md`: при переходе этой копии на `main` git откажется перезаписать неотслеживаемый файл, и разделы двух файлов придётся объединить вручную.
+
+### Сравнение эталонов: локально
+
+Набор `shots_refs.js`: Картари, Рипа 1677, главная и мотивы; RU/EN/FR; 390×844 и 1180×820; всего 120 кадров. Сравнение с кадрами «до» из шага 5.
+
+- **Разметка.** Отличается в 24 кадрах (главная и мотивы, где тоже есть список книг), везде одной строкой: «Roma, 1603» → «Рим, 1603» (RU) или «Rome, 1603» (EN/FR). Остальная разметка совпадает.
+- **Пиксели.** Первый прогон дал 5 отличий: cart-plate и icon-cover в одном-двух языках и m390-ru-lib (миниатюра «Пропорций»). Это сглаживание масштабированных картинок, а не содержимое. На глаз кадры одинаковы.
+- **Проверка на старом коде.** Чтобы исключить влияние правок, снял все 120 кадров на старом коде (`app.js`/`app.css`/`index.html` из origin/main, `serve_local.py --overlay`) в том же прогоне. Новый код против старого: **0 пиксельных отличий из 120**. Старый код сейчас даёт те же 5 «шумовых» кадров.
+- **Строка Рипы 1603.** На главной она ниже первого экрана, поэтому её изменение видно только в разметке.
+
+### Проверка живого сайта (WebKit, чистый профиль, https://library.94hours.com)
+
+- `check_ripa1603.js` с `DATA=https://nfhours.github.io/ripa-1603/`: **104 из 104 OK**, оба размера. Что проверено:
+  - главная: Рипа 1603 в «В работе», «Рим, 1603»;
+  - обложка: новый текст, нет пометки «Черновик»;
+  - список 664 и сетка 152;
+  - карточки r184 и r406: «°» с пояснением, ссылка «Смотри»;
+  - «Оригинал» и скан, поиск;
+  - EN/FR: карточка r184.
+- Кадры Рипы 1603 (26 штук) лежат в `_review/ripa1603-live/`. Примеры шума — в `_review/ripa1603-live/refs-noise/`.
+- **Эталоны на живом сайте**, 120 кадров против «до»:
+  - Разметка: те же 24 отличия «Roma → Рим/Rome» и больше ничего (адрес сайта приведён к localhost).
+  - Первый проход: 47 пиксельных отличий, все слабые (≤ 69/255). Это бумага и пятна фона, которые не успели отрисоваться, и сглаживание гравюр. Пересъёмка до 5 раз оставила 9 устойчивых кадров: d1180-en/fr-cart-plate, d1180-fr-icon-card, m390-en/fr-icon-card, m390-ru/fr-icon-cover, m390-fr-cart-search, m390-ru-lib.
+  - Это то же сглаживание масштабированных картинок (гравюра «Abondance», титул Рипы 1677, миниатюры). У cart-plate и icon-cover те же числа пикселей, что у старого кода локально. Сами изображения, `app.css`, `paper_n.jpg` и `foxing_n.png` на живом сайте побайтно совпадают с репозиторием. На глаз кадры одинаковы.
+- **Вывод:** вид эталонов на живом сайте не изменился.
+
+Инструменты: `check_ripa1603.js` получил переменную `DATA` (адрес данных книги), `shots_refs.js` — `SETTLE` (пауза перед кадром; на живом сайте не помогла, в итоге не использовалась).

@@ -9,14 +9,17 @@
 const { webkit } = require('playwright');
 const BASE = process.env.BASE || 'http://localhost:8976/index.html';
 const ORIGIN = BASE.replace(/\/[^/]*$/, '/');
+// адрес данных книги: локальная копия serve_local.py (по умолчанию) или живой сайт — DATA=https://nfhours.github.io/ripa-1603/
+const DATA = process.env.DATA || ORIGIN + '_ripa1603/';
+const reEsc = x => x.replace(/[.*+?^${}()|[\]\\/]/g, '\\$&');
 const W = ms => new Promise(r => setTimeout(r, ms));
 let bad = 0;
 const ok = (n, c, x) => { if (!c) bad++; console.log((c ? 'ok   ' : 'FAIL ') + n + (x !== undefined && !c ? ' :: ' + (typeof x === 'string' ? x : JSON.stringify(x)) : '')); };
 
 (async () => {
   const br = await webkit.launch();
-  const data = await (await fetch(ORIGIN + '_ripa1603/entries.json')).json().catch(() => null);
-  ok('local data served at /_ripa1603/ (serve_local.py --ripa1603)', !!data && data.items.length === 664);
+  const data = await (await fetch(DATA + 'entries.json')).json().catch(() => null);
+  ok('book data served at ' + DATA, !!data && data.items.length === 664);
   const items = data ? data.items : [], byId = {}; items.forEach(i => { byId[i.id] = i; });
   const nImg = items.reduce((n, i) => n + (i.img ? i.img.length : 0), 0);
   ok('data: 152 engravings in entries', nImg === 152, nImg);
@@ -53,7 +56,7 @@ const ok = (n, c, x) => { if (!c) bad++; console.log((c ? 'ok   ' : 'FAIL ') + n
       draft: (document.querySelector('.ic-home-about .ic-home-draft') || {}).textContent, about: [...document.querySelectorAll('.ic-home-about p')].map(x => x.textContent) }));
     ok('cover: title, kicker (it)', cov.h1 === 'Иконология' && cov.kick === 'Iconologia' && cov.kl === 'it', cov);
     ok('cover: tiles Статьи 664 · Гравюры 152, no Motifs', cov.tiles.length === 2 && /list .*664/.test(cov.tiles[0]) && /plates .*152/.test(cov.tiles[1]), cov.tiles);
-    ok('cover: title page image from local data', cov.hero > 0 && /\/_ripa1603\/cover\.webp$/.test(cov.heroSrc), cov.heroSrc);
+    ok('cover: title page image from local data', cov.hero > 0 && new RegExp('^' + reEsc(DATA) + 'cover\\.webp$').test(cov.heroSrc), cov.heroSrc);
     ok('cover: «О книге» — 3 paragraphs, no draft mark', !cov.draft && cov.about.length === 3 && /^Чезаре Рипа, «Иконология», Рим, 1603, у Лепидо Фачи\. /.test(cov.about[0]) && /^Сканы: .*Heidelberg|^Сканы: экземпляр Библиотеки Гейдельбергского/.test(cov.about[1]) && /Internet Archive\.$/.test(cov.about[1]) && cov.about[2] === 'Итальянский текст расшифрован по сканам. Перевод на русский готов, английский и французский готовятся.', cov.about);
 
     // список
@@ -97,7 +100,7 @@ const ok = (n, c, x) => { if (!c) bad++; console.log((c ? 'ok   ' : 'FAIL ') + n
     await p.evaluate(() => document.querySelector('[data-rb="scan"]').click()); await W(1500);
     const o = await p.evaluate(() => ({ open: document.querySelector('.ic-original').open, scan: (document.querySelector('.ic-scan-frame img') || {}).src || '', nav: (document.querySelector('.ic-scan-nav span') || {}).textContent }));
     await p.waitForFunction(() => { const i = document.querySelector('.ic-scan-frame img'); return i && i.naturalWidth > 0; }, null, { timeout: 15000 }).catch(() => {});
-    ok('«Скан» opens Original with the page scan from local scans/', o.open && /\/_ripa1603\/scans\/0159\.webp$/.test(o.scan) && /4/.test(o.nav || ''), o);
+    ok('«Скан» opens Original with the page scan from local scans/', o.open && new RegExp('^' + reEsc(DATA) + 'scans/0159\\.webp$').test(o.scan) && /4/.test(o.nav || ''), o);
     ok('scan image loads', (await p.evaluate(() => (document.querySelector('.ic-scan-frame img') || {}).naturalWidth || 0)) > 0);
     await p.evaluate(() => document.querySelector('.ic-scan-next').click()); await W(500);
     ok('scan: next page 0160', /0160\.webp$/.test(await p.evaluate(() => document.querySelector('.ic-scan-frame img').src)));
@@ -178,7 +181,7 @@ const ok = (n, c, x) => { if (!c) bad++; console.log((c ? 'ok   ' : 'FAIL ') + n
     await open('#/ripa1603/r168');
     ok('r168 (указатель «eodem»): page from scan', /с\. 121/.test(await T('.ic-rbar-pos-pg')));
 
-    ok(vp.n + ': book data requested from the local copy only', urls.some(u => u.indexOf(ORIGIN + '_ripa1603/entries.json') === 0) && !urls.some(u => /nfhours\.github\.io\/ripa-1603\/(entries|book)\.json/.test(u)));
+    ok(vp.n + ': book data requested from the local copy only', urls.some(u => u.indexOf(DATA + 'entries.json') === 0) && (process.env.DATA || !urls.some(u => /nfhours\.github\.io\/ripa-1603\/(entries|book)\.json/.test(u))));
     ok(vp.n + ': console clean', errs.length === 0, errs.slice(0, 3));
     await ctx.close();
   }

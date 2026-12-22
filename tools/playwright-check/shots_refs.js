@@ -1,5 +1,5 @@
 /* Снимки эталонов (Картари, Рипа 1677) до/после правок общего кода: кадр экрана + разметка страницы.
- * Запуск: BASE=http://localhost:8970/index.html OUT=/путь/к/папке node shots_refs.js
+ * Запуск: BASE=http://localhost:8970/index.html OUT=/путь/к/папке node shots_refs.js   [ONLY=рег.выражение] [SETTLE=мс]
  * Пишет OUT/<vp>-<lang>-<страница>.png и .html (outerHTML корня приложения).
  * Сравнение двух папок — cmp_refs.py (рядом).
  */
@@ -8,6 +8,7 @@ const fs = require('fs'), path = require('path');
 const BASE = process.env.BASE || 'http://localhost:8970/index.html';
 const OUT = process.env.OUT || path.join(__dirname, 'out', 'refs'); fs.mkdirSync(OUT, { recursive: true });
 const ONLY = process.env.ONLY ? new RegExp(process.env.ONLY) : null;
+const SETTLE = +process.env.SETTLE || 0;   // доп. пауза перед кадром, мс (для живого сайта)
 const W = ms => new Promise(r => setTimeout(r, ms));
 const VPS = [
   { name: 'm390', viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true },
@@ -71,6 +72,7 @@ const PAGES = [
             await W(1500);
           }
         } catch (e) { errs.push(id + ' action: ' + e.message); }
+        if (SETTLE) await W(SETTLE);   // живой сайт: дать картинкам догрузиться и перерисоваться
         await page.screenshot({ path: path.join(OUT, id + '.png') });
         const html = await page.evaluate(() => { const r = document.getElementById('iconologie'); return (r ? r.outerHTML : '') + '\n<!--body-->' + document.body.className + '\n<!--y-->' + Math.round(window.scrollY) + '\n<!--hash-->' + location.hash; });
         fs.writeFileSync(path.join(OUT, id + '.html'), html);
