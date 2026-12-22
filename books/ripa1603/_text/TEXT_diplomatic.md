@@ -13123,7 +13123,7 @@ Sisifo è (per quanto narra Gio. Battista Rinaldi ne i suoi Teatri) significator
 [ЗАГОЛОВОК: VITTORIA.]
 Nella Medaglia di Domitiano .
 [ИНИЦИАЛ: P]ER la vittoria si dipinge vna donna alata, che nella destra tiene vn cornucopia, & nella sinistra vn ramo di palma .
-Et qui sono le due sorti di bene,che porta seco la vittoria,cioè la fama, ouero
+Et qui sono le due sorti di bene,che porta seco la vittoria,cioè la fama,
 
 Колонтитул: DI CESARE RIPA. 515
 Кустод: ouero
@@ -13148,7 +13148,7 @@ Questo medesimo significa ancora l'Aquila , & però augurando buona fortuna alle
 Il vestimento bianco, dimostra, che deue esser la vittoria senza tintura di biasmo d'alcuna sorte, con prudenza di saperla vsare dopò che si è conseguita, ilche si mostra nel vestimento di giallo .
 [ЗАГОЛОВОК: VITTORIA NAVALE]
 Nella Medaglia di Vespasiano .
-[ИНИЦИАЛ: D]ONNA, alata, in piedi sopra vn rostro di Naue, nella destra mano-
+[ИНИЦИАЛ: D]ONNA, alata, in piedi sopra vn rostro di Naue, nella destra ma-
 
 Колонтитул: 516 ICONOLOGIA
 Кустод: 
@@ -13249,7 +13249,7 @@ Vedi Consuetudine .
 [ЗАГОЛОВОК: VTILITA']
 [ИНИЦИАЛ: D]ONNA vestita di vestimento d'oro, in vna mano terrà vn ramo di quercia con le ghiande , & con le frondi, l'altra mano starà posata sopra la testa d'vna pecora, & in capo porterà vna ghirlanda di spighe di grano .
 Si dimandano vtili le cose che sono di molto vso, per aiuto dell'humana necessità , & queste appartengono, ò al vitto, ò al vestito , che ci tengono securi dal freddo , & dalla fame , ne quali bisogni, quello che più ci riueste, & ci nudrisce con la carne, & con latte proprio . Il medesimo fà l'oro, che si tramuta per tutti gli vsi, & per ogni sorte di vtilità, però si manifesta nel vestimento .
-Et perche il grano è la più vtil cosa, che creasse Dio per l'huomo dalle sue spighe, si corona, & il ramo di quercia con suoi frutti denota questo medesimo, per hauer scampati dalla fame gl'huomini ne primi tempi secondo l'opinione de Poeti, & piacesse al cielo, che non si potesse dire che gli scampa nell'vltimi nostri à tante calamità siamo ridotti per colpa de nostri errori.
+Et perche il grano è la più vtil cosa, che creasse Dio per l'huomo dalle sue spighe, si corona, & il ramo di quercia con suoi frutti denota questo medesimo, per hauer scampati dalla fame gl'huomini ne primi tempi secondo l'opinione de Poeti, & piacesse al cielo, che non si potesse dire che gli scampa nell'vltimi nostri à tante calamità siamo ridotti per colpa de nostri . errori .
 [ВИНЬЕТКА: орнамент-маскарон]
 
 Колонтитул: DI CESARE RIPA. 521

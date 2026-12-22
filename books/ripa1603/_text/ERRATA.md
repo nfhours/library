@@ -392,6 +392,9 @@
 | 0531 | 510 | citrasque; | citraque; | лишняя буква |
 | 0531 | 510 | grotiosa | gratiosa | перепутанная буква |
 | 0532 | 511 | inueechia | inuecchia | перепутанная буква |
+| 0535 | 514 | muoua | nuoua | перепутанная буква |
+| 0537 | 516 | onero | ouero | перепутанная буква |
+| 0539 | 518 | grouane | giouane | перепутанная буква |
 | 0541 | 520 | valontà | volontà | перепутанная буква |
 | 0543 | 522 | iusegnare | insegnare | перепутанная буква |
 | 0544 | 523 | Viginis | Virginis | пропущена буква |

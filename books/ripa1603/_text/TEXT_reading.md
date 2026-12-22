@@ -13103,7 +13103,7 @@ Michel Angelo, come si è detto della attiua, fà vna statua di Rachele , sorell
 [ИНИЦИАЛ: D]ONNA, che si posi co'piedi nel mezzo di vna Ruota di sei raggi, la quale stia in piano rotondo, sopra vn piedestallo in modo formato,che non pieghi, ne dalla destra,ne dalla sinistra parte, terrà in vna mano il Sole, nell'altra la Luna .
 Sono tanti, & tanto varij casi dell'humana vita, che per la moltitudine & nelle penne, che scriuono,& ne gl'intelletti stessi, che discorrono, fanno confusione, parendo impossibile arriuare à tanti indiuidui,che con molti vniformi attioni possono generar scienza di sè stessi ; pur da tutti questi si raccoglie quasi vn'epilogo, che la vita è incerta, volubile , & però si mostrano nella Luna,& nel Sole,le cagioni superiori necessarie, & nella ruota l'inferiori accidentali ; & se bene la sorte, ouero la fortuna non hà cosa alcuna fuor de gli auuenimenti stessi, che vengono di raro,& fuor dell'intentione di chi opera, con tutto ciò l'animo nostro per lo più troppo credulo in quello oue si troua interessato,hà dato facilmente luogo di signoria particolare in sè stesso à questa imaginata deità di quelle cose,alle quali non sà assegnar la cagione,ne dà alla fortuna ò la colpa , ò la lode, & diciamo,che la ruota significa l'auuenimenti, che hanno cagione inferiore , & accidentale,cioè di fortuna, la quale con la ruota si dipengea da gli antichi come colei,che riuolgesse à suo piacere li stati,& le grandezze .
 [ЗАГОЛОВОК: VITA INQVIETA.]
-[ИНИЦИАЛ: L]A vita de mortali esser soggetta ad vna perpetua inquietudine,lo potrà significare la figura di Sisifo , il quale secondo le fintioni de molti Poeti, mai cessa di riuolgere verso la cima di vn gran monte vn graue sasso,& da alto tornando à ricadere, muoua , & perpetua fatica si aggionge al misero huomo , per ricondurre di nuouo in cima al monte il sasso , oue non è bastante di fermarlo, onde Ouidio nel lib.4. così dice .
+[ИНИЦИАЛ: L]A vita de mortali esser soggetta ad vna perpetua inquietudine,lo potrà significare la figura di Sisifo , il quale secondo le fintioni de molti Poeti, mai cessa di riuolgere verso la cima di vn gran monte vn graue sasso,& da alto tornando à ricadere, nuoua , & perpetua fatica si aggionge al misero huomo , per ricondurre di nuouo in cima al monte il sasso , oue non è bastante di fermarlo, onde Ouidio nel lib.4. così dice .
 Sisifo vn graue sasso ogn'hor tormenta .
 Il monte è simbolo della vita nostra .
 La cima di esso, denota la quiete , & tranquillità di quella , alla quale ciascun spira .
@@ -13123,7 +13123,7 @@ Sisifo è (per quanto narra Gio. Battista Rinaldi ne i suoi Teatri) significator
 [ЗАГОЛОВОК: VITTORIA.]
 Nella Medaglia di Domitiano .
 [ИНИЦИАЛ: P]ER la vittoria si dipinge vna donna alata, che nella destra tiene vn cornucopia, & nella sinistra vn ramo di palma .
-Et qui sono le due sorti di bene,che porta seco la vittoria,cioè la fama, ouero
+Et qui sono le due sorti di bene,che porta seco la vittoria,cioè la fama,
 
 Колонтитул: DI CESARE RIPA. 515
 Кустод: ouero
@@ -13132,7 +13132,7 @@ Et qui sono le due sorti di bene,che porta seco la vittoria,cioè la fama, ouero
 
 ## Скан 0537 · с. 516
 
-onero l'honore,& la ricchezza, & l'vna, & l'altra per ragione di guerra, si toglie per forza di mano all'inimico .
+ouero l'honore,& la ricchezza, & l'vna, & l'altra per ragione di guerra, si toglie per forza di mano all'inimico .
 [ЗАГОЛОВОК: Vittoria.]
 [ИНИЦИАЛ: D]Onna vestita d'oro,nella destra mano tiene vn pomo granato,& nella sinistra vn'elmo, così la descriue Eliodoro .
 Perche due cose sono necessarie per conseguir la vittoria, cioè la forza , & la concordia, questa per ritrouar la via che li si nasconde, quella per aprirla con animo coraggioso ; La forza si mostra nell'elmo, che resiste à colpi, che vanno per offendere la testa, & l'ingegni vniti nel pomo granato, il quale è ristretto con l'vnione de suoi granelli,come gl'huomini di valore, restringono in vna sola opinione, tutti i pensieri di molti ingegni .
@@ -13148,7 +13148,7 @@ Questo medesimo significa ancora l'Aquila , & però augurando buona fortuna alle
 Il vestimento bianco, dimostra, che deue esser la vittoria senza tintura di biasmo d'alcuna sorte, con prudenza di saperla vsare dopò che si è conseguita, ilche si mostra nel vestimento di giallo .
 [ЗАГОЛОВОК: VITTORIA NAVALE]
 Nella Medaglia di Vespasiano .
-[ИНИЦИАЛ: D]ONNA, alata, in piedi sopra vn rostro di Naue, nella destra mano-
+[ИНИЦИАЛ: D]ONNA, alata, in piedi sopra vn rostro di Naue, nella destra ma-
 
 Колонтитул: 516 ICONOLOGIA
 Кустод: 
@@ -13194,7 +13194,7 @@ Vittoria nella Medaglia di Domitiano .
 [ИНИЦИАЛ: V]NA donna alata , che tiene vn piede sopra vn'elmo, & scriue entro ad vno scudo appeso ad vn' arbore , & dall'altra parte dell'albore ornato d'vn trofeo , quiui vna donna sedente , che hà vna mano sotto le guancie, mesta in vista .
 Questa medaglia fù battuta in honore di Domitiano quando pigliò la Germania .
 [ЗАГОЛОВОК: VOLONTA'.]
-[ИНИЦИАЛ: V]NA grouane mal vestita di rosso , e giallo, hauerà l'ali alle spalle, & à piedi ; sarà cieca, sporgendo ambedue le mani auanti vna più dell'altra in atto di volersi appigliare ad vna cosa .
+[ИНИЦИАЛ: V]NA giouane mal vestita di rosso , e giallo, hauerà l'ali alle spalle, & à piedi ; sarà cieca, sporgendo ambedue le mani auanti vna più dell'altra in atto di volersi appigliare ad vna cosa .
 La volontà scriuono alcuni, che sia come Regina,la quale sedendo nella più nobil parte dell'huomo , dispensi le leggi sue,secondo l'auuenimenti, ò fauoreuoli, ò contrarij , che ò riporti il senso, ò persuada la ragione : & quando, ò da questa, ò da quello vi è malamente informata, s'inganna nel commandare, & disturba la concordia dell'huomo interiore , la qual si può ancora forse dire ministra dell'intelletto , à cui volentieri si sommette per fuggire il sospetto di contumace, & di sentimenti , i quali và secondando, accioche non diano occasione di tumulto , & però fù dall'auttore di questa, come credo , depinta con vestito pouero, se bene Zenofonte, conforme all'altra opinione, la dipinse molto ricca, come diremo poi .
 Il color rosso, & giallo, cagionati presso el Sole per l'abbondanza della luce, potranno in questo luogo , secondo quella corrispondenza dimostrar la verità, che è chiarezza, lume, & splendore dell'intelletto .
 Si depinge con l'ali, perche si dimanda col nome di volontà ,& perche con vn perpetuo volo discorrendo inquieta se stessa per cercar la quiete , la qual non ritrouando, con volo ordinario vicino alla terra , ingagliardisce il suo moto in verso il cielo , & verso Iddio, & però ancora à piedi
@@ -13249,7 +13249,7 @@ Vedi Consuetudine .
 [ЗАГОЛОВОК: VTILITA']
 [ИНИЦИАЛ: D]ONNA vestita di vestimento d'oro, in vna mano terrà vn ramo di quercia con le ghiande , & con le frondi, l'altra mano starà posata sopra la testa d'vna pecora, & in capo porterà vna ghirlanda di spighe di grano .
 Si dimandano vtili le cose che sono di molto vso, per aiuto dell'humana necessità , & queste appartengono, ò al vitto, ò al vestito , che ci tengono securi dal freddo , & dalla fame , ne quali bisogni, quello che più ci riueste, & ci nudrisce con la carne, & con latte proprio . Il medesimo fà l'oro, che si tramuta per tutti gli vsi, & per ogni sorte di vtilità, però si manifesta nel vestimento .
-Et perche il grano è la più vtil cosa, che creasse Dio per l'huomo dalle sue spighe, si corona, & il ramo di quercia con suoi frutti denota questo medesimo, per hauer scampati dalla fame gl'huomini ne primi tempi secondo l'opinione de Poeti, & piacesse al cielo, che non si potesse dire che gli scampa nell'vltimi nostri à tante calamità siamo ridotti per colpa de nostri errori.
+Et perche il grano è la più vtil cosa, che creasse Dio per l'huomo dalle sue spighe, si corona, & il ramo di quercia con suoi frutti denota questo medesimo, per hauer scampati dalla fame gl'huomini ne primi tempi secondo l'opinione de Poeti, & piacesse al cielo, che non si potesse dire che gli scampa nell'vltimi nostri à tante calamità siamo ridotti per colpa de nostri . errori .
 [ВИНЬЕТКА: орнамент-маскарон]
 
 Колонтитул: DI CESARE RIPA. 521
