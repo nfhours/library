@@ -88,6 +88,9 @@ def main():
                 d = dec.get((a["id"], n))
                 if d and d[0] == "отклонено":
                     res = "отклонено: " + d[1]; stat["отклонено"] += 1
+                elif old in ("–", "-", "") and new.startswith("- [?") and not d:
+                    text = text.replace("## Сомнительные места\n\n", "## Сомнительные места\n\n" + new + "\n", 1)
+                    res = "принято (пояснение пометы)"; stat["принято"] += 1
                 elif typ == "итальянский" and old in ("–", "-", "") and not d:
                     res = "итальянский: см. раздел «Итальянский текст»"; stat["итальянский"] += 1
                 else:

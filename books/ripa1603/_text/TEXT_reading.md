@@ -2246,7 +2246,7 @@ Erras non tuus est natus Cytheræa Cupido
 Stulta tibi matri, nilque patri est similis,
 Is nempe est cæcus, nitido tu lumine fulges;
 Volcanusque pater claudicat, ille volat.
-Tityrus est oculis similis tibi totus, & ore,\nVtque tuus comux claudicat ipse pede:\nNatus hic esto tuus, cæcum iam desere natū
+Tityrus est oculis similis tibi totus, & ore,\nVtque tuus coniux claudicat ipse pede:\nNatus hic esto tuus, cæcum iam desere natū
 Est claudus cæco pulchrior iste tuo.
 La quale imperfettione appresso Vulcano significa, che la fiamma del fuoco tende allo in sù inegualmente.
 Nudo, & con il cappello turchino si dipinge, per dimostrare, che il foco è puro, & sincero.
@@ -2286,7 +2286,7 @@ Sta a sedere sopra d'vn carro quadrato da quattro ruote, & sopra del medesimo ca
 La corona in forma di torre dimostra douer esser intesa per la terra, essendo il circuito della terra a guisa di Diadema ornato de'Città, Torri, Castelli, & ville.
 La veste con i ricami, l'herbe, & i fiori, denotano le selue, & infinite spetie delle cose, delle quali la superficie della terra è coperta.
 Lo scettro, che tiene con la destra mano significa i Reami, le ricchezze, & la potenza de'Signori della terra.
-Le chiaue, secondo che racconta Isidoro, è per mostrare, che la terra al tempo dell' Inuerno si serra, & si nasconde il seme sopra lei sparso, quale germogliando vien fuora poi al tempo della rimauera, & allora si dice, aprirsi la terra.
+Le chiaue, secondo che racconta Isidoro, è per mostrare, che la terra al tempo dell' Inuerno si serra, & si nasconde il seme sopra lei sparso, quale germogliando vien fuora poi al tempo della Primauera, & allora si dice, aprirsi la terra.
 I leoni, che guidano il carro dimostrano l'vsanza della agricoltura nel seminar la terra, perche i leoni ( come dice Solino nel lib. delle cose marauigliose) sono auezzi se fanno il lor viaggio per la poluere, con la coda guastano le vestigie de suoi piedi, accioche i cacciatori da quell'orme non possano hauere inditio del suo camino.
 
 Колонтитул: 58 ICONOLOGIA
@@ -2353,7 +2353,7 @@ Le si danno li sopradetti animali, per dimostrare li torti solchi, che fanno i b
 La ghirlanda delle spighe del grano significa, che Cerere sia la terra piena, & larga produttrice di grano, & per il papauero la fertilità d'essa.
 Per l'ardente facella, credo, che si debba intendere il tempo dell'Estate, quando più ardono i raggi del Sole, i quali fanno maturare le biade, & anco quando s'abrugiano gli sterpi, & stoppie de i campi, onde i contrarij humori, che sono d'intorno alla superficie della terra esalano, & ella per tale effetto diuiene grassa, & rende abondanza grandissima.
 [ЗАГОЛОВОК: CARRO DELL' OCEANO.]
-[ИНИЦИАЛ: V]N vecchio ignudo di venerando aspetto, & del colore dell'acqua marina, con la barba, & capelli longhi pieni d'alega, & di chiocciolette, & [?] cose simiglianti a quelle, che nascono in mare, starà sopra d'vn carro fatto a guisa d'vno scoglio pieno di tutte quelle cose, che nascono in su gli scogli, & come narra il Boccaccio lib.7. della genealogia de gli Dei, è tirato da due grandissime balene, [?]nelle mani hauerà vn vecchio marino.
+[ИНИЦИАЛ: V]N vecchio ignudo di venerando aspetto, & del colore dell'acqua marina, con la barba, & capelli longhi pieni d'alega, & di chiocciolette, & altre cose simiglianti a quelle, che nascono in mare, starà sopra d'vn carro fatto a guisa d'vno scoglio pieno di tutte quelle cose, che nascono in su gli scogli, & come narra il Boccaccio lib.7. della genealogia de gli Dei, è tirato da due grandissime balene, nelle mani hauerà vn vecchio marino.
 Vecchio, & di venerando aspetto si dipinge, percioche (secondo, che dice il Boccaccio nel sopradetto lib.) l'Oceano è Padre de gli Dei, & di tutte le cose, & Homero nell'Iliade, doue induce Giunone, dice, che l'Oceano è la natione di tutti gli Dei.
 Il carro dimostra, che l'Oceano và intorno alla terra, la rotondità della quale è mostrata per le ruote del carro, & lo tirano le balene, perche
 
@@ -2386,7 +2386,7 @@ Mille modis læthi miseros, mors vna fatigat
 Ferro, peste, fame, vinclis, ardore, calore, Mille modis miseros mors capit vna homines.
 [ЗАГОЛОВОК: CARRO DELLA FAMA.]
 Del Petrarca.
-[ИНИЦИАЛ: L]A Fama nella guisa che habbiamo depinta al suo luogo: ma che stia sopra d'vn carro tirato da due Elefanti, hauendola [?] altroue, quì non mi stenderò a dirne altro.
+[ИНИЦИАЛ: L]A Fama nella guisa che habbiamo depinta al suo luogo: ma che stia sopra d'vn carro tirato da due Elefanti, hauendola dichiarata altroue, quì non mi stenderò a dirne altro.
 [ЗАГОЛОВОК: CARRO DEL TEMPO.]
 Come dipinto dal Petrarca.
 [ИНИЦИАЛ: V]N vecchio con due grand'ali alle spalle, appoggiato à due crocciole, & tiene in cima del capo vn'horlogio da poluere, e starà sopra vn carro tirato da due velocissimi cerui.
@@ -2534,7 +2534,8 @@ La saetta nel modo che dicemmo è segno di Clemenza , non operando-
 ## Скан 0094 · с. 69
 
 [ГРАВЮРА: без подписи]
-si in pregiuditio di quelli che sono degni di castigo ; onde sopra di ciò Seneca nel libro de Clemenza così dice : *Clementia est lenitas superioris aduersus inferiorem in constituendis poenis.* Clemenza .
+si in pregiuditio di quelli che sono degni di castigo ; onde sopra di ciò Seneca nel libro de Clemenza così dice : *Clementia est lenitas superioris aduersus inferiorem in constituendis pœnis.*
+[ЗАГОЛОВОК: Clemenza.]
 [ИНИЦИАЛ: D]Onna che calchi vn monte d'armi, & con la destra mano porga vn ramo d'oliuo , apoggiandosi con il braccio sinistro ad vn tronco del medesimo albero, dal quale pendano i fasci consolari.
 La Clemenza non è altro, che vn' astinenza da correggere i rei col debito castigo , & essendo vn temperamento della seruitù, viene à comporre vna perfetta maniera di Giustitia, & à quelli che gouernano , è molto necessaria.
 Appoggiasi al tronco dell'oliuo, per mostrare , che non è altro la Clemenza , che inclinatione dell'animo alla misericordia.
