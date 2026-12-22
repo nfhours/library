@@ -69,16 +69,15 @@ BOOK = {
     "pagesDir": "scans/",
     "coverTitle": {"ru": "Иконология", "en": "Iconologia", "fr": "Iconologie"},
     "coverKicker": "Iconologia",
-    "subtitleDraft": {"ru": "Черновик", "en": "Draft", "fr": "Brouillon"},
     "subtitle": {
-        "ru": "Чезаре Рипа, «Иконология», Рим, 1603, у Лепидо Фачи — первое иллюстрированное издание: пересмотренное автором, дополненное более чем 400 новыми образами и украшенное гравюрами. Свод аллегорий — добродетели, пороки, страсти и отвлечённые понятия в виде фигур с атрибутами — «для поэтов, живописцев, скульпторов и других».",
-        "en": "Cesare Ripa, Iconologia, Rome, 1603, printed by Lepido Facii — the first illustrated edition: revised by the author, enlarged by more than 400 new images and adorned with engravings. A compendium of allegories — virtues, vices, passions and abstract ideas given the form of figures with attributes — “for poets, painters, sculptors and others.”",
-        "fr": "Cesare Ripa, Iconologia, Rome, 1603, chez Lepido Facii — la première édition illustrée : revue par l'auteur, augmentée de plus de 400 nouvelles images et ornée de gravures. Un recueil d'allégories — vertus, vices, passions et notions abstraites figurés sous forme de personnages avec leurs attributs — « pour les poètes, peintres, sculpteurs et autres ».",
+        "ru": "Чезаре Рипа, «Иконология», Рим, 1603, у Лепидо Фачи. Первое иллюстрированное издание: пересмотрено автором, дополнено более чем 400 новыми образами и украшено гравюрами. Свод аллегорий, где добродетели, пороки, страсти и отвлечённые понятия представлены фигурами с атрибутами, «для поэтов, живописцев, скульпторов и других».",
+        "en": "Cesare Ripa, “Iconologia”, Rome, 1603, printed by Lepido Facii. The first illustrated edition: revised by the author, enlarged with more than 400 new images and adorned with engravings. A compendium of allegories in which virtues, vices, passions and abstract ideas are represented by figures with attributes, “for poets, painters, sculptors and others.”",
+        "fr": "Cesare Ripa, « Iconologia », Rome, 1603, chez Lepido Facii. Première édition illustrée : revue par l'auteur, augmentée de plus de 400 nouvelles images et ornée de gravures. Un recueil d'allégories où vertus, vices, passions et notions abstraites sont représentés par des figures avec leurs attributs, « pour les poètes, peintres, sculpteurs et autres ».",
     },
     "subtitleMore": {
-        "ru": "Сканы — экземпляр Библиотеки Гейдельбергского университета (Universitätsbibliothek Heidelberg, C 5456 A RES; Public Domain Mark 1.0). Текст каждой страницы сверен с экземпляром Университета Дьюка в Internet Archive.\nИтальянский текст расшифрован по сканам; русский перевод сделан для всех 664 статей, английский и французский готовятся.",
-        "en": "Scans: the copy of Heidelberg University Library (Universitätsbibliothek Heidelberg, C 5456 A RES; Public Domain Mark 1.0). The text of every page has been checked against the Duke University copy in the Internet Archive.\nThe Italian text is transcribed from the scans; the Russian translation covers all 664 articles, the English and French translations are in preparation.",
-        "fr": "Numérisations : l'exemplaire de la bibliothèque de l'université de Heidelberg (Universitätsbibliothek Heidelberg, C 5456 A RES ; Public Domain Mark 1.0). Le texte de chaque page a été collationné avec l'exemplaire de l'université Duke sur Internet Archive.\nLe texte italien est transcrit d'après les numérisations ; la traduction russe couvre les 664 articles, les traductions anglaise et française sont en préparation.",
+        "ru": "Сканы: экземпляр Библиотеки Гейдельбергского университета (C 5456 A RES; Public Domain Mark 1.0). Текст каждой страницы сверен с экземпляром Университета Дьюка в Internet Archive.\nИтальянский текст расшифрован по сканам. Перевод на русский готов, английский и французский готовятся.",
+        "en": "Scans: the copy of Heidelberg University Library (C 5456 A RES; Public Domain Mark 1.0). The text of every page has been checked against the Duke University copy in the Internet Archive.\nThe Italian text is transcribed from the scans. The Russian translation is complete; the English and French translations are in preparation.",
+        "fr": "Numérisations : exemplaire de la bibliothèque de l'université de Heidelberg (C 5456 A RES ; Public Domain Mark 1.0). Le texte de chaque page a été collationné avec l'exemplaire de l'université Duke sur Internet Archive.\nLe texte italien est transcrit d'après les numérisations. La traduction russe est achevée ; les traductions anglaise et française sont en préparation.",
     },
     "trPending": {
         "en": {"head": "Italian original", "note": "The English translation is in preparation; the original Italian text of 1603 is shown below."},
@@ -172,7 +171,7 @@ def site():
     tail = raw[len(raw.rstrip("\n")):]
     open(path, "w", encoding="utf-8").write(json.dumps(data, ensure_ascii=False, indent=1) + tail)
     bp = OUT + "book.json"; braw = open(bp, encoding="utf-8").read(); b = json.loads(braw)
-    b.update(BOOK)
+    b.update(BOOK); b.pop("subtitleDraft", None)  # пометка «черновик» снята (шаг 6)
     open(bp, "w", encoding="utf-8").write(json.dumps(b, ensure_ascii=False, indent=1) + braw[len(braw.rstrip("\n")):])
     print("статей", len(items), "| букв", len(set(groups)), "| сканов в статьях", st["scans"], "| подписей", st["caption"],
           "| ссылок ru", st["links"], "it", st["links_it"], "| пояснений к °", st["qm"])

@@ -42,6 +42,8 @@ const ok = (n, c, x) => { if (!c) bad++; console.log((c ? 'ok   ' : 'FAIL ') + n
     await p.waitForFunction(() => document.querySelector('.ic-lib-row[data-slug="ripa1603"]'), null, { timeout: 20000 }).catch(() => {});
     const row = await p.evaluate(() => { const r = document.querySelector('.ic-lib-row[data-slug="ripa1603"]'); return r && { wip: r.classList.contains('ic-lib-wip'), tag: !!r.querySelector('.ic-lib-tag'), dis: r.getAttribute('aria-disabled') }; });
     ok('library: ripa1603 row is "wip"', row && row.wip && row.tag && row.dis === 'true', row);
+    const place = await p.evaluate(() => (document.querySelector('.ic-lib-row[data-slug="ripa1603"]') || {}).textContent || '');
+    ok('library: ripa1603 place «Рим, 1603»', /Рим, 1603/.test(place) && !/Roma/.test(place), place);
 
     // обложка
     await open('#/ripa1603');
@@ -52,7 +54,7 @@ const ok = (n, c, x) => { if (!c) bad++; console.log((c ? 'ok   ' : 'FAIL ') + n
     ok('cover: title, kicker (it)', cov.h1 === 'Иконология' && cov.kick === 'Iconologia' && cov.kl === 'it', cov);
     ok('cover: tiles Статьи 664 · Гравюры 152, no Motifs', cov.tiles.length === 2 && /list .*664/.test(cov.tiles[0]) && /plates .*152/.test(cov.tiles[1]), cov.tiles);
     ok('cover: title page image from local data', cov.hero > 0 && /\/_ripa1603\/cover\.webp$/.test(cov.heroSrc), cov.heroSrc);
-    ok('cover: «О книге» marked as draft, edition + sources', cov.draft === 'Черновик' && cov.about.length === 4 && cov.about[0] === 'Черновик' && /1603/.test(cov.about[1]) && /Heidelberg/.test(cov.about[2]) && /Internet Archive/.test(cov.about[2]), cov.about);
+    ok('cover: «О книге» — 3 paragraphs, no draft mark', !cov.draft && cov.about.length === 3 && /^Чезаре Рипа, «Иконология», Рим, 1603, у Лепидо Фачи\. /.test(cov.about[0]) && /^Сканы: .*Heidelberg|^Сканы: экземпляр Библиотеки Гейдельбергского/.test(cov.about[1]) && /Internet Archive\.$/.test(cov.about[1]) && cov.about[2] === 'Итальянский текст расшифрован по сканам. Перевод на русский готов, английский и французский готовятся.', cov.about);
 
     // список
     await open('#/ripa1603/list');
