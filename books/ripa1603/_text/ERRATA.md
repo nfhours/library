@@ -337,6 +337,9 @@
 | 0457 | 436 | Percunt | Pereunt | перепутанная буква |
 | 0457 | 436 | presca | pressa | перепутанная буква |
 | 0457 | 436 | ordinarioni | ordinationi | перепутанная буква |
+| 0459 | 438 | seconda | secondo | перепутанная буква |
+| 0463 | 442 | muttiale | nuttiale | перепутанная буква |
+| 0466 | 445 | Salone | Solone | перепутанная буква |
 | 0476 | 455 | cielo | al cielo | прочее |
 | 0478 | 457 | fama | fame | перепутанная буква |
 | 0482 | 461 | Capricorno | Grancio ouer Cancro | прочее |

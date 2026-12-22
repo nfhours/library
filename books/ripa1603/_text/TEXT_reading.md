@@ -11048,7 +11048,7 @@ I Prati si suol dire, che ridono quando verdeggiano, & i fiori quando si aprono 
 [ИНИЦИАЛ: H]VOMO armato ,che mandi saette ; cosi lo dipingeuano gli Egittij in Oro Apolline .
 [ЗАГОЛОВОК: SALVTE DI PAVSANIA.]
 [ИНИЦИАЛ: D]ONNA à sedere sopra vn'alto seggio, con vna tazza in mano,& à canto vi sarà vn'Altare, sopra al quale sia vna serpe raccolta con la testa alta .
-Questa figura, è formata seconda la più antica intelligenza, dalla quale s'impara facilmente,che sia salute, & in che consista .
+Questa figura, è formata secondo la più antica intelligenza, dalla quale s'impara facilmente,che sia salute, & in che consista .
 Primieramente l'Altare presso gli Antichi, era vltimo rifugio di quelli, che non haueuano altro modo per scampar dall'ira dell'inimico , & se ad esso alcuno s'auuicinaua, non si trouaua huomo tanto prosontuoso,ò di sì poca religione, che l'offendesse ; & però Virgilio introducendo Priamo
 
 Колонтитул: 438 ICONOLOGIA
@@ -11059,23 +11059,23 @@ Primieramente l'Altare presso gli Antichi, era vltimo rifugio di quelli, che non
 ## Скан 0460 · с. 439
 
 nell'vltima necessità senza alcuna speranza humana, finse che da Creusa
-fosse esortato à star vicino all'Altare', con ferma credenza di conseruar la
+fosse esortato à star vicino all'Altare , con ferma credenza di conseruar la
 vita per mezzo della religione ; Adunque esser saluo come di quì si raccoglie, non è altro,che esser libero di graue pericolo soprastante, per opra ò
 di sè, ò d'altri .
 Il seggio, & il sedere, dimostra, che la salute partorisce riposo , il quale
 è fine d'essa, ouero di quello, che la riceue . Però Numa Pompilio primo
 introduttore delle cerimonie sacre in Roma, volse,che doppo che il sacrificio fosse compito , il Sacerdote sedesse , dando indicio della ferma fede
 del popolo, per ottenimento delle gratie dimandata nel sacrificare .
-La tazza dimostra, che per mezzo del beuere si riceue la salute molte[знак]
+La tazza dimostra, che per mezzo del beuere si riceue la salute molte
 volte, con le medicine, & con medicamenti pigliati per bocca .
 Il Serpe ancora,è segno di salute,perche ogn'anno si rinoua, & ringiouanisse, è tenacissimo della vita, forte, & sano, & buono per moltissime medicine . Si scriue,che per sè stesso troua vn'herba da consolidar la vista,&
 vn'altra , che è molto più da suscitar sè stesso ancora morto . Et nelle sacre lettere misteriosamente dal Sig. Iddio fù ordinato à Mosé , che fabricasse vn Serpente di bronzo su'l legno,nel qual guardando , chi si trouaua
 ferito, riceueua solo con lo sguardo la sanità .
 Si notano adunque in questa figura quattro cagioni , onde nasce la salute , le quali sono prima Iddio , dal quale dipende principalmente ogni
 bene, & si dimostra con l'altare ; Poi le medicine, & le cose necessarie alla
-vita per nutrimento , & si significano con la tazza , l'altra l'euacuatione[знак]
+vita per nutrimento , & si significano con la tazza , l'altra l'euacuatione
 de gli humori souerchi mostrati nel Serpente , il qual si spoglia della propria pelle per ringiouenire . Il quarto è il caso accidétale nato senz'opra
-ò pensamento alcuno,ilche si mostra nel seder otioso,come auenne à quello , che si risanò della pugnalata dell'inimico , che gli franse la cruda postema[знак] .
+ò pensamento alcuno,ilche si mostra nel seder otioso,come auenne à quello , che si risanò della pugnalata dell'inimico , che gli franse la cruda postema .
 Et perche si distingue la salute de sacri Theologi in salute d'anima,& di
 corpo,diremo quella dell'anima possedersi,quando si spoglia l'huomo delle proprie passioni, & cerca in tutte le cose conformarsi con la volontà di
 Dio,& quella del corpo quando si hà commodità da nodrirsi in quiete , &
@@ -11085,7 +11085,7 @@ senza fastidio . Il che si mostra nella tazza, & nella seggia .
 [ИНИЦИАЛ: F]ANCIVLLA , che nella destra mano tiene vna tazza,con la quale porge da beuere ad vn Serpe, & nella sinistra vna verga,col titolo,
 *Salus publica Aug.*
 *Salute .*
-[ИНИЦИАЛ: I]N vn'altra del medesimo, si vede vna Donna, la quale con la sinistra[знак]
+[ИНИЦИАЛ: I]N vn'altra del medesimo, si vede vna Donna, la quale con la sinistra
 mano tiene vn'hasta, & con la destra vna tazza,dando da bere ad vna
 Serpe inuolta ad vn piedestallo .
 L'hasta,& il piedestallo, mostrano la fermezza,& stabilità in luogo della seggia detta di sopra, perche non si può dimandare salute , quando non
@@ -11098,7 +11098,7 @@ L'hasta,& il piedestallo, mostrano la fermezza,& stabilità in luogo della seggi
 ## Скан 0461 · с. 440
 
 sia sicura, & stabile , ò che habbia pericolo di sinistro accidente, ò pur di
-cadere[знак] . Dal che l'assicura l'hasta , sopra alla quale si sostenga questa figura[знак] .
+cadere . Dal che l'assicura l'hasta , sopra alla quale si sostenga questa figura .
 [ЗАГОЛОВОК: SANITA'.]
 Vedi Gagliardezza .
 *Sanità .*
@@ -11106,7 +11106,7 @@ Vedi Gagliardezza .
 Il Gallo, è consecrato ad Esculapio inuentore della medicina,per la vigilanza,che deue hauere continuamente il buon Medico . Questo animale da gli Antichi era tenuto in tanta veneratione,che gli faceuano sacrificio come à Dio ; Socrate , come si legge presso à Platone , quando si trouaua vicino alla morte, lasciò per testamento vn Gallo ad Esculapio, volendo significare,che come saggio Filosofo rendeua gratie alla diuina bontà, la quale medica facilmente tutte le nostre molestie;& però è intesa per
 Esculapio la participatione della vita presente .
 Il serpe, nel modo detto , è segno di sanità per esser sanissimo , & molto
-più de gli altri animali, che vanno per terra ; & posti insieme il bastone[знак] ,
+più de gli altri animali, che vanno per terra ; & posti insieme il bastone ,
 & il serpe che lo circonda, significano la sanità del corpo mantenuta per
 vigore dell'animo, & de gli spiriti .
 Et così si dichiara ancora da alcuni, il serpente di Mosè posto medesimamente sopra il legno .
@@ -11130,11 +11130,11 @@ per essere proprio suo il contemplare la diuinità , al che sono d'impedimento l
 
 [ЗАГОЛОВОК: SAPIENZA.]
 [ГРАВЮРА: без подписи]
-[ИНИЦИАЛ: G]IOVANE in vna notte oscura,vestita di color turchino, nella destra mano tiene vna lampada piena d'olio accesa, & nella sinistra[знак]
+[ИНИЦИАЛ: G]IOVANE in vna notte oscura,vestita di color turchino, nella destra mano tiene vna lampada piena d'olio accesa, & nella sinistra
 vn Libro
 Si dipinge giouane, perche hà dominio sopra le stelle , che non l'inuecchiano , ne gli tolgano l'intelligenza de secreti di Dio, i quali sono viui,
-& veri eternamente[знак] .
-La lampada accesa, è il lume dell'intelletto , il quale per particolare[знак]
+& veri eternamente .
+La lampada accesa, è il lume dell'intelletto , il quale per particolare
 dono di Dio, arde nell'anima nostra senza mai consumarsi , ò sminuirsi ;
 solo auuiene per nostro particolare mancaméto, che venga spesso in gran
 parte offuscato , & ricoperto da vitij , che sono le tenebre , le quali soprabondano nell'anima , & occupando la vista del lume , fanno estinguere la
@@ -11149,35 +11149,35 @@ sapienza , & introducono in suo luogo l'ignoranza , & i cattiui pensieri ;
 
 Quindi è, che non essendo pratichi poi per le vie del Cielo , le quali sono
 aspre , & difficili , insieme con le cinque vergini incaute , & imprudenti ,
-restiamo serrati fuora della casa muttiale .
+restiamo serrati fuora della casa nuttiale .
 Il libro si pone per la Bibia , che vuol dir libro de libri, perche in esso
 s'impara tutta la sapienza, che è necessaria per farci salui .
 *Sapienza humana .*
 [ИНИЦИАЛ: V]N Giouane ignudo con quattro mani,& quattro orecchi,con la man
 destra distesa con la Tibia istromento musicale consacrato ad Apollo, & con la faretra al fianco .
-Questa fù inuentione de Lacedemoni, i quali volsero dimostrare, che[знак]
+Questa fù inuentione de Lacedemoni, i quali volsero dimostrare, che
 non bastaua per essere sapiente la contemplatione,ma vi era necessario il
 molto vso, & la pratica de negotij, significata per le mani, & l'ascoltare i
-consigli altrui, ilche s'accenna per gli orecchi, così fortificandosi,& allettato dal suono delle proprie lodi, come dimostra l'istromento musicale[знак] ,
+consigli altrui, ilche s'accenna per gli orecchi, così fortificandosi,& allettato dal suono delle proprie lodi, come dimostra l'istromento musicale ,
 con la faretra appresso, s'acquista, & ritiene il nome di sapiente .
 [ЗАГОЛОВОК: SAPIENZA VERA.]
-[ИНИЦИАЛ: D]ONNA quasi ignuda, la quale stende le mani,& il viso in alto,mirando vna luce, che gli soprastà ; hauerà i piedi eleuati da terra[знак] ,
+[ИНИЦИАЛ: D]ONNA quasi ignuda, la quale stende le mani,& il viso in alto,mirando vna luce, che gli soprastà ; hauerà i piedi eleuati da terra ,
 mostrando essere assorta in Dio , & spogliata delle cose terrene .
 Non è la sapienza numerata fra gli habiti virtuosi acquistati con vso ,
 & esperienza ; ma è particolar dono dello Spirito santo, il quale spira doue gli piace , senza eccettione di persona . Et gli Antichi che parlauano
 d'essa, & discorreuano non hauendo lume di cognitione di Christo Signor
 nostro vera Sapienza del Padre eterno, con tutto ciò ne ragionauano con
-gran religione, molto cautamente , & voleuano, che il nome di sapiente[знак]
+gran religione, molto cautamente , & voleuano, che il nome di sapiente
 non si potesse dare ad alcun'huomo mortale, se non fosse compito,& irreprensibile . Quindi è, che in tutta la Grecia madre delle scienze , & delle
-virtù, sette huomini solo seppero sciegliere per dar loro questo nome, reputando , che ò fosse cosa maggiore di virtù , ò almeno virtù dalla quale[знак]
+virtù, sette huomini solo seppero sciegliere per dar loro questo nome, reputando , che ò fosse cosa maggiore di virtù , ò almeno virtù dalla quale
 l'altre virtù deriuassero,essendo ella ab eterno generata, come dice Salomone , inanzi alla terra , & inanzi al cielo , godendo nel seno dell'eterno
 Dio,& quindi secondo i giusti giuditii di lui,communicandosi particolarmente nel petto di pochi mortali . Però si dipinge eleuata da terra , con
 la luce, che le scende nel viso , dimostrando che sia il sapiente distaccato
 col core da gli affetti terreni, & illuminato dalla diuina gratia, & che chi
 la ritroua , senza confondersi fra la finta sapienza de gli sciocchi, ritroua
-la vita, & ne conseguisce lã salute .
+la vita, & ne conseguisce la salute .
 *Sapienza .*
-[ИНИЦИАЛ: E] commune opinione che gli Antichi nell'imagine di Minerua con[знак]
+[ИНИЦИАЛ: E] commune opinione che gli Antichi nell'imagine di Minerua con
 l'oliua appresso, volessero rappresentare la Sapienza, secondo il modo,che era conosciuta da essi , & però finsero , che fosse nata dalla testa di
 Gioue, come cosa conosciuta per molto più perfetta , non sapendo errare
 in cosa alcuna,di quel che comporta la potenza dell'huomo, & fingeuano
@@ -11192,27 +11192,27 @@ che hauesse tre teste,per consigliare altrui,intender per sè,& operare vir-
 
 tuosamente ; il che più chiaro si comprende per l'armatura, & per l'hasta,
 con le quali si resiste ageuolmente alla forza esteriore d'altrui, essendo
-l'huomo fortificato in sè stesso, & si gioua à chi è debole , & impotente[знак] ,
+l'huomo fortificato in sè stesso, & si gioua à chi è debole , & impotente ,
 come si è detto in altro proposito.
 Lo Scudo con la testa di Medusa, dimostra che il sapiente deue troncare tutti gli habiti cattiui da sè stesso, & dimostrarli, insegnando à gl'ignoranti , accioche li fuggano, & che si emendino.
-L'oliua dimostra, che dalla sapienza nasce la pace interiore,& esteriore, & però ancora interpretano molti, che il ramo finto necessario da Virgilio all'andata di Enea à i campi Elisij, non sia altro che la sapienza, la[знак]
+L'oliua dimostra, che dalla sapienza nasce la pace interiore,& esteriore, & però ancora interpretano molti, che il ramo finto necessario da Virgilio all'andata di Enea à i campi Elisij, non sia altro che la sapienza, la
 qual conduce,& riduce l'huomo à felice termine in tutte le difficoltà.
-Alcuni la figurauano col cribro, ouero criuello,per dimostrare,che è effetto di sapienza saper distinguere, & separar il grano, dal gioglio , & la[знак]
+Alcuni la figurauano col cribro, ouero criuello,per dimostrare,che è effetto di sapienza saper distinguere, & separar il grano, dal gioglio , & la
 buona, dalla cattiua semenza ne'costumi, & nell'attione dell'huomo .
 [ЗАГОЛОВОК: SCELERATEZZA, O VITIO.]
 [ИНИЦИАЛ: V]N Nano sproportionato, guercio, di carnaggione bruna, di pelo
 rosso, & che abbracci vn'Hidra .
 Le sproportioni del corpo si domandano vitij della natura , perche come in vn'huomo atto ad operare bene, che s'impiega al male,quel male si
 domanda vitio, & sceleratezza ; perche pende dalla volontà per elettione male habituata .
-Così si chiama vitio tutto quello , che non è secondo la sua proportione in vn corpo, che perciò si dipinge la forma d'esso, che habbia vitij della natura , come al contrario si fà per significare la virtù , essendo che secondo il Filosofo,la proportione di belli lineamenti del corpo , arguisce[знак]
-l'animo bello,& bene operante ; stimandosi,che come i panni s'acconciano al dosso, così i lineamenti, e le qualità del corpo si conformino con le[знак]
+Così si chiama vitio tutto quello , che non è secondo la sua proportione in vn corpo, che perciò si dipinge la forma d'esso, che habbia vitij della natura , come al contrario si fà per significare la virtù , essendo che secondo il Filosofo,la proportione di belli lineamenti del corpo , arguisce
+l'animo bello,& bene operante ; stimandosi,che come i panni s'acconciano al dosso, così i lineamenti, e le qualità del corpo si conformino con le
 perfettioni dell'anima ; però Socrate fù anch'egli d'opinione, che le qualità del corpo, & dell'anima, habbino insieme conuenienza .
 Guercio,brutto,e di pelo rosso si rappresenta,percioche queste qualità
 sono stimate communemente vitiose, onde à questo proposito disse Martiale xij. de suoi epigrammi .
 *Crine ruber, niger ore, breuis pede, lumine læsus ,*
 *Rem magnam præstas, Zoile , si bonus es .*
-Si dipinge, che abbracci l'Hidra la quale hà sette teste , & vien messa[знак]
-per i sette peccati mortali ; percioche s'auuiene, che alcuna d'esse teste[знак]
+Si dipinge, che abbracci l'Hidra la quale hà sette teste , & vien messa
+per i sette peccati mortali ; percioche s'auuiene, che alcuna d'esse teste
 sia tagliata, si come in essa rinascono dell'altre , & acquista maggior forza, con chi gli s'oppone, così il vitio in vn corpo, il quale tutto che venga
 combattuto dalla virtù , nondimeno per hauer egli più capi in esso per la
 volontà habituata nel male, tosto per essa risorge più vigoroso , & ostinato nelle peruerse operationi, ma al fine conuiene che resti superato,& vinto con resisterli,ò fuggirlo, come quello che sin dal principio del mondo ,
@@ -11247,13 +11247,13 @@ EPIGRAMMA.
 & con la sinistra vna palla sopra della quale sia vn triangolo .
 Scienza, è habito dell'intelletto speculatiuo di conoscere,& considerar
 le cose per le sue cause .
-Si dipinge con l'ali, perche non è scienza doue l'intelletto non s'alza[знак]
+Si dipinge con l'ali, perche non è scienza doue l'intelletto non s'alza
 alla contemplatione delle cose ; onde sopra di ciò ben disse Lucretio nel
 lib. 4. della natura delle cose .
 *Nam nihil egregius quam res discernere apertas*
 *At dubijs animi quas ab se protinus abdit .*
 Lo specchio dimostra quel che dicono i Filosofi, che *scientia fit abstrahendo* , perche il senso nel capire gli accidenti ,porge all'intelletto la cognitione delle sostanze ideali;come vedendosi nello specchio la forma accidentale delle cose esistenti si considera la loro essenza .
-La palla dimostra,che la scienza non hà contrarietà d'opinioni, come[знак]
+La palla dimostra,che la scienza non hà contrarietà d'opinioni, come
 l'orbe non hà contrarietà di moto .
 Il triangolo mostra, che si come i tre lati fanno vna sola figura, così tre
 termini nelle propositioni causano la dimostratione, & scienza .
@@ -11261,7 +11261,7 @@ In scientiam ab eodem descriptam .
 *Cæsar scientiam pinxit mulierem ferre*
 *Alatam in capite desuper cristam ,*
 *Et in dextera recte continere speculum*
-*Conspicuis è longe imaginibus splendem .*
+*Conspicuis è longe imaginibus splendens .*
 *In alia vero orbem manu apparere ,*
 *Et super orbem figura triangularis inest .*
 *Hæc scientiæ imago . at si aspicias*
@@ -11280,28 +11280,28 @@ d'oro da tre piedi , perche senza libri solo con la voce del Maestro
 difficilmente si può capire,& ritenere gran copia di cose, che partoriscono la cognitione,& la scienza in noi stessi .
 Il deschetto,ouero tripode, è indicio della scienza, & per la nobiltà del
 metallo,col quale adornandosi le cose più care, si honorano ; & per lo numero de piedi , essendo il numero ternario perfetto , come racconta Aristotile nel primo del Cielo, per esser primo numero , à cui conuiene il nome del tutto come la scienza è perfetta, & perfettione dell'anima nostra ;
-& però racconta Plutarco nella vita di Salone , che hauendo alcuni Milesij à rischio comperata vna tirata di rete di certi pescatori nella Città di
+& però racconta Plutarco nella vita di Solone , che hauendo alcuni Milesij à rischio comperata vna tirata di rete di certi pescatori nella Città di
 Coo, i quali hauendo tirato in luogo del pesce vn desco d'oro,dubitandosi
-poi fra di loro di chi douesse essere tal pescaggione,& nascédo per ciò nella Città molto disturbo,fecero finalmente conuentione, che si douesse andare all'Oracolo d'Apolline Pitheo,& che da lui si aspettasse risolutione[знак],
-il quale rispose douersi dar in dono al più sauio della Grecia; Onde di comun consenso fù portato à Socrate, il quale essendo consapeuole del significato d'esso,subito lo rimandò all'Oracolo,dicendo,che fuor di lui medesimo non si doueua ad alcuno , perche solo Dio penetra , sà, & conosce[знак]
+poi fra di loro di chi douesse essere tal pescaggione,& nascédo per ciò nella Città molto disturbo,fecero finalmente conuentione, che si douesse andare all'Oracolo d'Apolline Pitheo,& che da lui si aspettasse risolutione,
+il quale rispose douersi dar in dono al più sauio della Grecia; Onde di comun consenso fù portato à Socrate, il quale essendo consapeuole del significato d'esso,subito lo rimandò all'Oracolo,dicendo,che fuor di lui medesimo non si doueua ad alcuno , perche solo Dio penetra , sà, & conosce
 tutte le cose .
 [ЗАГОЛОВОК: SCIOCCHEZZA.]
 [ИНИЦИАЛ: D]ONNA mal vestita, la quale ride di vna girella che tiene in mano
-di quelle,che fanno voltare i fanciulli al vento,cō vna massa di piombo in capo, alludendosi al detto latino , *Plumbeum ingenium* , perche come[знак]
+di quelle,che fanno voltare i fanciulli al vento,cō vna massa di piombo in capo, alludendosi al detto latino , *Plumbeum ingenium* , perche come
 il piombo è greue, & se ne stà di sua natura al basso,così ancora è lo sciocco,che non alza mai l'ingegno,ò la mente à termine di discorso, ouero perche come il piombo acquista lo splendore,& tosto lo perde,così lo sciocco
 facilmente s'allontana da buoni propositi .
-Il riso senza occasione, è effetto di sciocchezza ; però disse Salomone[знак],
+Il riso senza occasione, è effetto di sciocchezza ; però disse Salomone,
 Molto riso abonda nella bocca delli sciocchi .
-La girella, dimostra, che come i suoi pensieri, così l'opre sono di nissun[знак]
+La girella, dimostra, che come i suoi pensieri, così l'opre sono di nissun
 valore, & si girano continuamente .
 [ЗАГОЛОВОК: SCOLTVRA.]
 [ИНИЦИАЛ: G]IOVANE bella, con l'acconciatura della testa semplice , & negligente, sopra la quale sarà vn ramo di lauro verde, si farà vestita
-di drappo di vago colore,con la destra mano sopra al capo di vna statua[знак]
+di drappo di vago colore,con la destra mano sopra al capo di vna statua
 di sasso,nell'altra tenghi varij istrométi necessarij per l'essercitio di quest'
 arte, co'piedi posati sopra vn ricco tapeto .
-Si dipinge la scoltura di faccia piaceuole,ma poco ornata,perche mentre con la fantasia l'huomo s'occupa in conformare le cose dell'arte con[знак]
+Si dipinge la scoltura di faccia piaceuole,ma poco ornata,perche mentre con la fantasia l'huomo s'occupa in conformare le cose dell'arte con
 quelle della natura, facendo l'vna , & l'altra somigliante, non può impiegarsi molto nella cura del cose del corpo .
-Il ramo del lauro ,che nella seuerità del verno conserua la verdezza[знак]
+Il ramo del lauro ,che nella seuerità del verno conserua la verdezza
 
 Колонтитул: DI CESARE RIPA. 445
 Кустод: nelle
@@ -11316,30 +11316,30 @@ Il vestito di drappo di vago colore , sarà conforme alla scoltura istessa ,
 la quale si esercita per diletto, & si mantiene per magnificenza .
 La mano ancora sopra alla statua , dimostra , che se bene la scoltura è
 principalmente oggetto dell'occhi, può esser medesimamente ancor del
-tatto, perche la quantità soda circa la quale artificiosamente composta[знак]
+tatto, perche la quantità soda circa la quale artificiosamente composta
 dalla natura si essercita quest'arte, può esser egualmente oggetto dell'occhio, & del tatto . Onde sappiamo,che Michel Angelo Buonaruota,lume
 & splendore di essa , essendogli in vecchiezza per lo continuo studio mancata quasi affatto la luce, soleua col tatto palpeggiando le statue , ò antiche, ò moderne che si fossero, dar giuditio, & del pezzo , & del valore .
 Il tapeto sotto i piedi,dimostra come si è detto, che dalla magnificenza
 vien sostenuta la scoltura, & che senza essa sarebbe vile, ò forse nulla .
 [ЗАГОЛОВОК: SCORNO.]
-[ИНИЦИАЛ: H]VOMO con vn Gufo in capo, & con la veste mal composta, & discinta[знак] .
+[ИНИЦИАЛ: H]VOMO con vn Gufo in capo, & con la veste mal composta, & discinta .
 Lo scorno è vna subita offesa nell'honore, & si dipinge col Gufo, il quale è vccello di cattiuo augurio , secondo l'opinione sciocca de Gentili, &
 notturno , perche fà impiegar gli animi facilmente à cattiui pensieri .
 [ЗАГОЛОВОК: SDEGNO.]
 [ИНИЦИАЛ: H]VOMO armato, & vestito di rosso, con alcune fiamme di fuoco ,
-starà con le braccia ignude , porterà ricoperte le gambe con due[знак]
+starà con le braccia ignude , porterà ricoperte le gambe con due
 pelle di piedi di Leoni fatte à vso di calza, tenendo in capo vna testa d'Orso, dalla quale esca fiamma, & fumo .
 Il suo viso sarà rosso,& sdegnoso, & in mano porterà alcune catene rotte in pezzi .
 Il vestimento rosso, & le fiamme, mostrano, che lo sdegno è vn viuace
 ribollimento del sangue .
 Le gembe, & le braccia , nel modo detto, danno indicio , che lo sdegno
-può esser sì potente nell'huomo per opra delle passioni menó nobili, che si
+può esser sì potente nell'huomo per opra delle passioni meno nobili, che si
 renda simile à gli animali brutti , & alle fiere seluaggie. Et però ancora vi
 si dipinge la pelle dell'Orso, il quale è incitatissimo allo sdegno .
 Le catene rotte mostrano,che lo sdegno suscita la forza,& il vigore per
 superar tutte le difficoltà .
 [ЗАГОЛОВОК: SECRETEZZA.]
-[ИНИЦИАЛ: D]ONNA, che non solo habbia cinta la bocca con vna benda,ma anco sigillata, & il resto della persona sia da vn gran manto tutta coperta[знак] .
+[ИНИЦИАЛ: D]ONNA, che non solo habbia cinta la bocca con vna benda,ma anco sigillata, & il resto della persona sia da vn gran manto tutta coperta .
 Soleuono gl'Antichi con la bocca legata,& sigillata rappresentare Angerona Dea della secretezza, per denotare l'obligo di tacere i suoi, & gli
 altrui secreti .
 Si dipinge con il manto nella guisa c'habbiam detto, percioche si com'
@@ -11355,13 +11355,13 @@ egli ricuopre tutte le parti del corpo , così la secretezza cela , & tiene oc-
 culte tutte quelle cose, che gli vengono confidate .
 [ЗАГОЛОВОК: SECOLO.]
 [ИНИЦИАЛ: H]VOMO vecchio con vna Fenice in mano,che si arde, & stà dentro
-alla nona sfera[знак] .
+alla nona sfera .
 Si fà vecchio , perche il secolo , è lo spatio della più longa età dell'huomo, ouero di cent'anni, & lo spatio della vita della Fenice ; ouero il moto
 d'vn grado della nona sfera .
 [ЗАГОЛОВОК: SENTIMENTI.]
 [ЗАГОЛОВОК: VISO.]
 [ИНИЦИАЛ: G]IOVANETTO, che nella destra mano tenga vn'Auoltoio, così
-lo rappresentauano gl'Egittij,come racconta Oro Apolline,nella[знак]
+lo rappresentauano gl'Egittij,come racconta Oro Apolline,nella
 sinistra terrà vno specchio,& sotto al braccio, & à canto si vedrà vno Scudo oue sia dipinta vn'Aquila con due, ò tre Aquilette,che guardino il Sole, col moto che dica, *cognitionis via* .
 Lo specchio dimostra , che questa nobil qualità non è altro , che vn'apprensione,che fà l'occhio nostro, il quale è risplendente come lo specchio,
 ouero diafane come l'acqua delle forme accidentali, visibili de corpi naturali, & le riceue in sè non altrimenti, che le riceue lo specchio, porgendole al senso commune, & quindi alla fantasia, le quali fanno l'apprensione , se bene molte volte falsa ; & di quì nasce la difficoltà nelle scienze , &
@@ -11374,10 +11374,10 @@ da che s'impara questa singolar potenza quando non serua per fin nobile,
 & per essercitio di operationi lodeuoli, torna in danno , & in vituperio di
 chi l'adopra; Et forse à questo fine durò nell'Italia,& nell'Europa per molti anni, mentre durorno le seditioni di Vandali,che i Signori principali, i
 quali hauessero mancato di debito, ò con Dio, ò con gli huomini, si faceuano accecare, accioche viuessero in quella miseria .
-Si può ancora vicino à questo imagine dipingere il Lupo ceruiero, da[знак]
+Si può ancora vicino à questo imagine dipingere il Lupo ceruiero, da
 Latini dimandato Lincio, per l'acutezza del suo vedere .
 [ЗАГОЛОВОК: VDITO.]
-[ИНИЦИАЛ: V]OLENDO gli Egittij significar l'vdito, dipingeuano l'orecchia[знак]
+[ИНИЦИАЛ: V]OLENDO gli Egittij significar l'vdito, dipingeuano l'orecchia
 del Toro , perche quando la Vacca appetisce il coito ( il che è solo
 per termine di tre hore) manda fuori grandissimi mugiti, nel qual tempo
 non soprauenendo il Toro ( il che rare volte auuiene ) non si suol piegare
@@ -11402,9 +11402,9 @@ destra vn mazzo di fiori,con vn Bracco a'piedi, & sarà vestito di color verde d
 Il vaso significa l'odore artificiale, & il mazzo di fiori il naturale .
 Il Cane bracco si pone, perche la virtù di questo sentimento, come in
 tutti i cani è di molto vigore,così è di grandissimo ne'Bracchi,che col solo
-odorato ritrouano le fiere ascose molte volte in luoghi secretissimi , & all'odore si sono veduti spesso fare allegrezza de Padroni vicini, che altramente non si vedeuano
+odorato ritrouano le fiere ascose molte volte in luoghi secretissimi , & all'odore si sono veduti spesso fare allegrezza de Padroni vicini, che altramente non si vedeuano .
 Si veste di color verde, perche dalla verdura delle frondi , si tolgono i
-fiori teneri, & odoriferi[знак] .
+fiori teneri, & odoriferi .
 [ЗАГОЛОВОК: GVSTO.]
 [ИНИЦИАЛ: D]ONNA, che con la destra tenga vn cesto pieno di diuersi frutti, &
 nella sinistra vn persico .
@@ -11539,7 +11539,7 @@ Et sicurtà si dice,quella fermezza,che sente l'huomo nello stato suo,come in og
 [ЗАГОЛОВОК: SILENTIO APPVLEIO.]
 [ИНИЦИАЛ: H]VOMO senza faccia, con vn capelletto in testa , ignudo, con vna pelle di Lupo à trauerso, & tutto il corpo suo sarà pieno d'occhi, & d'orecchi.
 Questo huomo senza faccia, dimostra, che con tutto il viso si parla , prestamente con la lingua, tacitamente con gli occhi, con la fronte,& con le ciglia ; & però per dar ad intendere il silentio Appuleio formò questa imagine .
-Il capello sopra alla testa, significa la libertà , che l'huomo hà di parlare,& di tacere, ma sopra d'vna testa senza lingua dimostra esser meglio il tacere, che il parlare, quando non sia necessario, perche gli occhi, & gli orecchi per la veste, auertiscano, che molto si deue vedere , & vdire, ma parlar poco, come accenna la pelle del Lupo, perche il Lupo , se vede alcuno auanti,che sia veduto da lui, gli fà perdere subito la parola,in modo che con gran sforzo quello, che è veduto, à pena può mandar fuori vn debolisimo suono, & tacendo, à gran passi questo animale se ne fugge con la preda rapita . Però giudicorno gl'antichi, che si douesse adoprare per memoria del silentio .
+Il capello sopra alla testa, significa la libertà , che l'huomo hà di parlare,& di tacere, ma sopra d'vna testa senza lingua dimostra esser meglio il tacere, che il parlare, quando non sia necessario, perche gli occhi, & gli orecchi per la veste, auertiscano, che molto si deue vedere , & vdire, ma parlar poco, come accenna la pelle del Lupo, perche il Lupo , se vede alcuno auanti,che sia veduto da lui, gli fà perdere subito la parola,in modo che con gran sforzo quello, che è veduto, à pena può mandar fuori vn debolissimo suono, & tacendo, à gran passi questo animale se ne fugge con la preda rapita . Però giudicorno gl'antichi, che si douesse adoprare per memoria del silentio .
 [ЗАГОЛОВОК: Silentio.]
 [ИНИЦИАЛ: D]Onna con vna benda legata à trauerso del viso , che le ricuopra la bocca .
 E sentenza di Macrobio , che la figura di Angenora con la bocca lega-
@@ -11628,7 +11628,7 @@ Il Soccorso hà due parti principali, l'vna aiuta , & soccorre altrui con vettou
 *Solo è pensoso i più diserti campi*
 *Vò misurando à passi tardi , e lenti .*
 Il color bianco del vestimento, significa l'intentione di colui,che habita nella solitudine , che è di mantenersi candido , & puro da ogni sorte di macchia, che possa imbrattare l'anima, ò da negotij , che la coloriscono , ò da gl'amori mondani, che la rendono fosca ; onde il Petrarca nel Sonetto 222. sopra di ciò così dice .
-*Cercato hò sempre sol'taria vita*
+*Cercato hò sempre solitaria vita*
 *Le riue il sanno le campagne , e i boschi ,*
 *Per fuggir questi ingegni sordi , e loschi ,*
 *Che la strada del Cielo hanno smarrita .*
