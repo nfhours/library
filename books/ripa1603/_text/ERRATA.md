@@ -343,6 +343,8 @@
 | 0476 | 455 | cielo | al cielo | прочее |
 | 0478 | 457 | fama | fame | перепутанная буква |
 | 0482 | 461 | Capricorno | Grancio ouer Cancro | прочее |
+| 0482 | 461 | mazo | mano | перепутанная буква |
+| 0484 | 463 | effetro | effetto | перепутанная буква |
 | 0487 | 466 | reperit | repperit | пропущена буква |
 | 0491 | 470 | spirandosi | sperandosi | перепутанная буква |
 | 0494 | 473 | gauido | grauido | пропущена буква |
@@ -350,6 +352,8 @@
 | 0496 | 475 | viuenta | iuuenta | перестановка/замена букв |
 | 0497 | 476 | Socrate | Soracte | перестановка/замена букв |
 | 0497 | 476 | meum | merum | пропущена буква |
+| 0497 | 476 | Metamof. | Metamorf. | пропущена буква |
+| 0497 | 476 | figure figure | figure | прочее |
 | 0499 | 478 | nisi hoc sciat | nisi te scire hoc sciat | прочее |
 | 0500 | 479 | quattro | altri | прочее |
 | 0501 | 480 | tiranno | tirando | перепутанная буква |

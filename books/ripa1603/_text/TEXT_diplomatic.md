@@ -11822,7 +11822,7 @@ Riposo de la luce, & de la notte ,
 Fido compagno, tu non più riguardi
 Al Re , che al seruo, ma vieni egualmente
 A l'vno, & l'altro ; e ne le stanche membra
-Placido entrando la stanchezza facci.
+Placido entrando la stanchezza sacci.
 E à quel , che tanto temono i mortali
 Li auezzi sì , che imparino il morire .
 Et queste cose non hanno bisogno di dichiaratione per esser ampla descrittione poetica,tirata da gl'effetti che si vedono,& si trouano del sōno.
@@ -11867,7 +11867,7 @@ meriti .
 I venti che gonfiano la veste, dimostrano, che la sorte viene aiutata
 dalle parole, & dal fauore de gli huomini efficaci, ouero dall'aura popolare, & porta il grembo pieno di gemme, perche la si essercita in far abondare gl'huomini de beni non aspettati , & si dice tal'hora sorte ancora , il
 successo de gli auenimenti cattiui.
-[ЗАГОЛОВОК: SOSTITIONE.]
+[ЗАГОЛОВОК: SOSPITIONE.]
 [ИНИЦИАЛ: D]ONNA vecchia, magra, armata, & per cimiero portarà vn Gallo,sarà vestita sotto dall'armatura d'vna trauersina di color turchino, & giallo ; nel sinistro braccio porterà vn Scudo, nel quale sia dipinta
 vna Tigre, porgerà il detto braccio in fuori in atto di guardia, & con la
 destra terrà vna spada ignuda in atto di ferire .
@@ -11936,7 +11936,7 @@ La ghirlanda de fiori, per la ragione detta del giglio nell'altra figura, signif
 Amore,che prende il latte dal petto di questa,è vno inditio , che dimostra la speranza esser vero fomento d'amore,& che doue manca la speranza,amore in vn subito sparisce, perche essendo vna passione alteratiua del desiderio per possedere vna cosa amata,non è dubio , che ne senza amore ella,ne amor senza lei, può durare lungo tempo . Et come non si desidera già mai il male, cosi sempre si spera il bene da vn'huomo , che viue con la guida della natura , & della ragione , & per essere il bene ageuolmente conosciuto,facilmente muoue ad amare,& à sperare d'essere posseduto,& goduto . Però disse S. Agostino nel Salmo 104. che l'amore senza la speranza,non può venir'à fine de desiderij .
 [ЗАГОЛОВОК: Speranza.]
 [ИНИЦИАЛ: D]Onna vestita di gialdo,con vn'arboscello fiorito in capo, la veste sarà tutta piena di varie piante,& nella sinistra terrà vn'anchora .
-Due sono le qualità del bene,che si può desiderare,vna è l'honestà,l'altra l'vtilità,quella si accenna con la pianta fiorita,che sono gl'ornament d'honore ; l'altro con l'ancora che aiuta ne i pericoli maggiori della fortuna .
+Due sono le qualità del bene,che si può desiderare,vna è l'honestà,l'altra l'vtilità,quella si accenna con la pianta fiorita,che sono gl'ornamenti d'honore ; l'altro con l'ancora che aiuta ne i pericoli maggiori della fortuna .
 Si veste di gialdo la speranza , & di tal colore vestasi l'Aurora , & non senza ragione gl'Atheniesi addimandorno Aurora speranza , perche nel nascer di quella insieme col giorno,ogni cosa si rinouella,& si incomincia nouamente à sperare alcuna cosa già persa .
 [ЗАГОЛОВОК: Speranza.]
 [ИНИЦИАЛ: D]Onna vestita di verde,con la sinistra mano alzi vn lembo della veste, & nella destra tenga vna tazza dentro alla quale sia vn giglio , cosi si vede scolpita in vna Medaglia d'oro d'Adriano Imperatore con queste lettere P. R.
@@ -12105,7 +12105,7 @@ L'habito de panni , di pelle, & la tauola apparecchiata appresso al fuoco , sign
 
 ## Скан 0497 · с. 476
 
-è la quiete doppo i molti trauagli dell'Estate, & le ricchezze datecci dalla terra, pare che ci inuitiamo à viuere più lautamente di quello che si è fatto delle stagioni antecedenti ; & Oratio nell'Ode 9. lib.primo, cosi dice .
+è la quiete doppo i molti trauagli dell'Estate, & le ricchezze dateci dalla terra, pare che ci inuitiamo à viuere più lautamente di quello che si è fatto delle stagioni antecedenti ; & Oratio nell'Ode 9. lib.primo, cosi dice .
 *Vides , vt alta stet niue candidum*
 *Socrate : nec iam sustineant onus*
 *Syluæ laborantes ; geluque*
@@ -12129,7 +12129,7 @@ Dipingesi anco per l'Inuerno Vulcano alla fucina,come anco Eolo co i venti, perc
 Il primo porta sopra le spalle vna cesta piena di fiori .
 Il secondo tiene con la destra mano vna falce .
 Il terzo con la sinistra porta vn cesto pieno de varij frutti, & con la destra vn'animale morto,& questi tre fanciulli sono ignudi .
-Il quarto è vestito, & hà veiato il capo , & porta sopra le spalle vn bastone, dal quale pende vn'vccello morto , & con la sinistra mano parimente porta vn'altro vccello morto vn differente dall'altro .
+Il quarto è vestito, & hà velato il capo , & porta sopra le spalle vn bastone, dal quale pende vn'vccello morto , & con la sinistra mano parimente porta vn'altro vccello morto vn differente dall'altro .
 [ЗАГОЛОВОК: Stagioni . Come rappresentate in Fiorenza da Francesco Gran Duca di Toscana in vn bellissimo apparato .]
 [ЗАГОЛОВОК: PRIMAVERA.]
 [ИНИЦИАЛ: T]RE Fanciulle con bionde, & crespe treccie, sopra le quali vi erano bellissimi adornamenti di perle,& altre gioie,ghirlandate di varij,
@@ -12153,7 +12153,7 @@ La terza Agosto, & portaua la Vergine ; il colore del vestimento era giallo, con
 [ИНИЦИАЛ: T]RE Donne d'età virile,che per acconciatura del capo haueuano adornamenti di gioie , & ghirlandate di foglie di vite, con vue , & altri frutti .
 La prima era Settembre, & per il segno haueua la Libra .
 La seconda Ottobre con il Scorpione .
-La terza Nouembre,& haueua il Sagittario; il colore del vestimento era cangiante rosso, & turchino fregiato delli medesimi frutti delle ghirlan con stiualetti d'oro alli piedi .
+La terza Nouembre,& hauea il Sagittario; il colore del vestimento era di cangiante rosso, & turchino fregiato delli medesimi frutti delle ghirlande, con stiualetti d'oro alli piedi .
 [ЗАГОЛОВОК: INVERNO.]
 [ИНИЦИАЛ: T]RE vecchie per acconciatura del capo portauano veli paonazzi, & vedeuansi sopra di essi la brina, & neue, & chiarissimi cristalli somiglianti per il ghiaccio .
 La prima era Decembre, & haueua il segno di Capricorno .
@@ -12203,7 +12203,7 @@ Il Gallo si pone da diuersi per la sollecitudine, & per la vigilanza, ambedue co
 Hauendo i Romani in vso per supplicare i Dij, i letti sternij,che erano alcuni letti,i quali stendeuano ne i tempij, quando voleuano pregare gli Dij,gli fossero propitij,& queste supplicationi,& letti sternij si faceuano, ò per allegrezza , ò per placare l'ira delli Dei, nel qual tempo li Senatori con le moglie , & figliuoli andauano à i tempij , & alli altari delli Dei, & alcune volte soleuano anco in tale occasione andare i nobili fanciulli,& li libertini,& anco le vergine tutte coronate, portando la laurea , hauendo seco con pompa i sacri Carri delli Dei, & soleuano dimandare, & pregare con sacri versi la pace à quelli, & si stendeuano i letti sternij appresso gli altari delli Dei con varij ornamenti, & spargeuano, come habbiamo detto verde,& odorifere frondi,& fiori d'ogni sorte , & le verbene auanti , & dentro delli tempij .
 [ЗАГОЛОВОК: SVPERBIA.]
 [ИНИЦИАЛ: D]ONNA bella,& altera,vestita nobilmente di rosso , coronata d'oro,di gemme in gran copia , nella destra mano tiene vn pauone , & nella sinistra vn specchio nel quale miri,& contempli se stessa .
-La superbia,come dice S. Bernardo è vn'appetito disordinato della pria eccellenza,& però suol cadere per lo più ne gli animi gagliardi, l'ingegno instabile,quindi è che si dipinge bella,& altera, & riccamente vestita .
+La superbia,come dice S. Bernardo è vn'appetito disordinato della propria eccellenza,& però suol cadere per lo più ne gli animi gagliardi, l'ingegno instabile,quindi è che si dipinge bella,& altera, & riccamente vestita .
 Lo specchiarsi dimostra,che il superbo si rappresenta buono, & bello,à se stesso vagheggiando in quel bene, che è in se,col quale fomenta l'ardire senza volger giamai gl'occhi all'imperfettione che lo possono molestare, però si assomiglia al pauone,il quale compiacendosi della sua piuma esteriore,non degna la compagnia de gli quattro vccelli .
 La corona nel modo detto , dimostra che il superbo è desideroso di regnare,e dominare a gl'altri,& che la superbia è regina, ouero radice, come dice Salamone,di tutti vitij,& che fu fra le corone , & nelle grandezze s'acquista,& si conserua principalmente la superbia ; di che porge manifesto essempio Lucifero,che nel colmo delle sue felicità cadde nelle miserie della superbia . Però disse Dante nel 29. del Paradiso .
 Principio del cader fù il maledetto
@@ -12258,7 +12258,7 @@ L'Elefante dal Pierio nel 2. libro, è posto per la temperanza, perche essendo a
 
 ueua, il seruitore per molti giorni fece stare detto animale solo con mezza misura, & essendoui vna volta il Padrone presente gli diede il seruitore tutta la misura insieme, di che l'Elefante auedutosi,diuise in due parti l'orzo con la proboscide,& lasciatane vna,mangiò l'altra secondo il suo ordinario; dal che il Padrone venne in cognitione facilmente di quello,ch'era, prendendo sdegno dell'ingordigia del seruitore poco fedele,& marauiglia della temperanza dell'Elefante molto contenente .
 Temperanza .
-[ИНИЦИАЛ: B]Ella giouane, vestita di tela d'argento, con Clamideta d'oro , sopra la testa per acconciatura portarà vna Testudine; nella destra mano vn freno d'argento, & nella sinistra vn'ouato oue sia dipinto vn paro di celte, con motto che dica *Virtutis instrumentum* .
+[ИНИЦИАЛ: B]Ella giouane, vestita di tela d'argento, con Clamideta d'oro , sopra la testa per acconciatura portarà vna Testudine; nella destra mano vn freno d'argento, & nella sinistra vn'ouato oue sia dipinto vn paro di ceste, con motto che dica *Virtutis instrumentum* .
 Temperanza .
 [ИНИЦИАЛ: D]Onna di bello aspetto, con capelli lunghi, & biondi, nella destra mano terrà vna tenaglia cō vn ferro infocato,& nella sinistra vn'vaso di acqua, nel quale tempera quel ferro ardente, & sarà vestita di veluto rosso, con lacci d'oro .
 [ЗАГОЛОВОК: TEMPESTA NINFA DELL'ARIA.]
