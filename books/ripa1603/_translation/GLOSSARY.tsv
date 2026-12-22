@@ -188,7 +188,7 @@ Progne	Прокна	Procne	Procné	сестра Филомелы	мифолог�
 Filomena	Филомела	Philomela	Philomèle	печатное «Filomena»	мифология и имена, которых у Картари нет или пишутся иначе	ripa1603
 Tereus, Tereo	Терей	Tereus	Térée		мифология и имена, которых у Картари нет или пишутся иначе	ripa1603
 Bathyllo	Бафилл	Bathyllus	Bathylle	у Анакреонта	мифология и имена, которых у Картари нет или пишутся иначе	ripa1603
-Olimpia	Олимпия	Olimpia	Olimpia	героиня Ариосто	мифология и имена, которых у Картари нет или пишутся иначе	ripa1603
+Olimpia	Олимпия	Olimpia	Olimpia	героиня Ариосто; мать Александра – Олимпиада (отдельная строка)	мифология и имена, которых у Картари нет или пишутся иначе	ripa1603
 Gerione	Герион	Geryon	Géryon		мифология и имена, которых у Картари нет или пишутся иначе	ripa1603
 Fetonte	Фаэтон	Phaethon	Phaéton		мифология и имена, которых у Картари нет или пишутся иначе	ripa1603
 Tantalo	Тантал	Tantalus	Tantale		мифология и имена, которых у Картари нет или пишутся иначе	ripa1603
@@ -446,7 +446,7 @@ Theletusa	Телетуса	Telethusa	Téléthuse	мать Ифиса у Овид
 Inaco	Инах	Inachus	Inachos	отец Ио	герой	cartari
 Anubi	Анубис	Anubis	Anubis	египетский бог	бог	cartari
 Bubaste	Бубастис	Bubastis	Bubastis	египетская богиня	бог	cartari
-Api	Апис	Apis	Apis	египетский бог-бык	бог	cartari
+Api	Апис	Apis	Apis	египетский бог-бык; у Рипы «api» обычно пчёлы (r5) – переводить по смыслу	бог	cartari
 Osiri	Осирис	Osiris	Osiris	египетский бог, муж Исиды	бог	cartari
 Martiano	Марциан	Martianus Capella	Martianus Capella	автор	автор	cartari
 Filologia	Филология	Philologia	Philologie	аллегорическая персонификация у Марциана Капеллы	герой	cartari
@@ -1381,3 +1381,44 @@ Morali	«Нравственные сочинения» (Аристотеля)	Mo
 Conuiuio (di Platone)	«Пир» (Платона)	Symposium		Cartari: “nel suo conuiuio”	сочинение	cartari
 Achilleide	«Ахиллеида»	Achilleid		Statius	сочинение	cartari
 Apoforeti	«Апофореты»	Apophoreta		Martial	сочинение	cartari
+panico	чумиза	foxtail millet	panic	злак Setaria italica (r1)	животные и растения	ripa1603
+Torpedine	электрический скат	electric ray	torpille	рыба; не «торпедо» (r2)	животные и растения	ripa1603
+ilice	каменный дуб	holm oak	yeuse	Quercus ilex; не «падуб» (r26)	животные и растения	ripa1603
+gramigna	пырей	couch grass	chiendent	осадный венец из пырея (r26)	животные и растения	ripa1603
+boragine	огуречник	borage	bourrache	(r13)	животные и растения	ripa1603
+assentio	полынь	wormwood	absinthe	(r6, r15)	животные и растения	ripa1603
+pelicano	пеликан	pelican	pélican	(r23, r53)	животные и растения	ripa1603
+tirso	тирс	thyrsus	thyrse	(r12)	атрибуты и предметы	ripa1603
+roncio, roncetto	садовый нож	pruning hook	serpe	(r11)	атрибуты и предметы	ripa1603
+corona Ciuica	гражданский венец	civic crown	couronne civique	(r26)	атрибуты и предметы	ripa1603
+corona Obsidionale	осадный венец	siege crown	couronne obsidionale	(r26)	атрибуты и предметы	ripa1603
+corona Murale	стенной венец	mural crown	couronne murale	(r26)	атрибуты и предметы	ripa1603
+corona Castrense	лагерный венец	camp crown	couronne castrense	(r26)	атрибуты и предметы	ripa1603
+corona Nauale	корабельный венец	naval crown	couronne navale	(r26)	атрибуты и предметы	ripa1603
+lionato scuro	тёмно-рыжий	dark tawny	fauve foncé	цвет (r29)	одежда и цвета	ripa1603
+Copia	Обилие (Copia)	Copia	Copia	олицетворение; толкование держится на латинском слове – латынь в скобках (r1)	понятия	ripa1603
+forma sustantiale	субстанциальная форма	substantial form	forme substantielle	(r28)	понятия	ripa1603
+Giustitia, Prudenza, Fortezza, Temperanza	Справедливость, Благоразумие, Мужество, Умеренность	Justice, Prudence, Fortitude, Temperance	Justice, Prudence, Force, Tempérance	кардинальные добродетели (r21)	понятия	ripa1603
+Dominicus Ancaianus	Доменико Анкаяни	Domenico Ancaiani	Domenico Ancaiani	автор латинской эпиграммы; итальянец из Сполето – итальянская форма (r1)	автор	ripa1603
+Hermogene	Гермоген	Hermogenes	Hermogène	автор книги о Фригии, по Конти (r1)	автор	ripa1603
+Eucherio	Эвхерий	Eucherius	Eucher	(r5)	автор	ripa1603
+Taddeo Donnola	Таддео Доннола	Taddeo Donnola	Taddeo Donnola	автор анаграммы (r16)	автор	ripa1603
+Daniel (Barbaro)	Даниэле	Daniele Barbaro	Daniele Barbaro	комментатор Витрувия, у Рипы «Daniel» (r30)	автор	ripa1603
+Eunuco	«Евнух»	The Eunuch	L’Eunuque	Теренций (r5)	сочинения	ripa1603
+Morali (di S. Gregorio)	«Моралии»	Moralia	Morales	Григорий Великий; не путать с «Нравственными сочинениями» Аристотеля (r12, r16, b02)	сочинения	ripa1603
+de corona Militis	«О венке воина»	De corona militis	De la couronne du soldat	Тертуллиан (r12)	сочинения	ripa1603
+de benef.	«О благодеяниях»	De beneficiis	Des bienfaits	Сенека (r2)	сочинения	ripa1603
+de ira	«О гневе»	De ira	De la colère	Сенека (r16)	сочинения	ripa1603
+Stilicon. laudem	«Похвала Стилихону»	In Praise of Stilicho	Éloge de Stilicon	Клавдиан (r16)	сочинения	ripa1603
+Arte amandi, de arte amandi	«Наука любви»	The Art of Love	L’Art d’aimer	Овидий (r18, b02)	сочинения	ripa1603
+Trionfo del tempo	«Триумф Времени»	Triumph of Time	Triomphe du Temps	Петрарка (r27)	сочинения	ripa1603
+Soliloquij	«Монологи»	Soliloquies	Soliloques	(r2)	сочинения	ripa1603
+Pylades	Пилад	Pylades	Pylade	(r18)	герой	ripa1603
+Olimpia (madre d'Alessandro)	Олимпиада	Olympias	Olympias	мать Александра Великого; не путать с Олимпией Ариосто (r17)	герой	ripa1603
+Alessandro Magno	Александр Великий	Alexander the Great	Alexandre le Grand	(r17, r31)	герой	ripa1603
+Agatocle	Агафокл	Agathocles	Agathocle	отец Лисимаха (r31)	герой	ripa1603
+Narciso	Нарцисс	Narcissus	Narcisse	(r24)	герой	ripa1603
+Aaron	Аарон	Aaron	Aaron	(r16)	герой	ripa1603
+Ammone	Аммон	Ammon	Ammon	(r16)	бог	ripa1603
+Domenica delle Palme	Пальмовое воскресенье	Palm Sunday	dimanche des Rameaux	(r12)	понятия	ripa1603
+Etna	Этна	Etna	Etna	(r16)	место	ripa1603
