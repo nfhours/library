@@ -6070,7 +6070,7 @@ Modica, & Modestæ melius est tamen ita viuere*
 [ИНИЦИАЛ: D]ONNA pallida, & macilente, con il petto nudo, & le mammelle lunghe, & asciutte, tenghi in braccio vn fanciullo magro, mostrando dolore di non poterlo alimentare, per il mancamento di latte, & essendo senza la mano del braccio sinistro lo stenda in atto di pietosa compassione, hauendo il vestimento stracciato in molti luoghi.
 Con quanto si è detto, si dimostra, il mancamento de i beni della natura, & della Fortuna, da i quali la quiete, & tranquillità nostra dipende.
 [ЗАГОЛОВОК: INGEGNO.]
-[ИНИЦИАЛ: V]N giouane d'aspetto feroce, & ardito, farà nudo, hauerà in capo vn elmo, & per cimiero vn'Aquila à gl'homeri l'ali di diuersi colori.
+[ИНИЦИАЛ: V]N giouane d'aspetto feroce, & ardito, sarà nudo, hauerà in capo vn elmo, & per cimiero vn'Aquila à gl'homeri l'ali di diuersi colori.
 Terrà con la sinistra mano vn'arco, & con la destra vna frezza, stando con attentione in atto di tirare.
 Ingegno è quella potenza di spirito, che per natura rende l'homo pronto, e capace di tutte quelle scienze, ond'egli applica il volere, e l'opera.
 Giouane si dipinge, per dimostrare, che la potenza intellettiua non inuecchia mai.
@@ -6187,7 +6187,7 @@ Tiene nella destra mano vna facella accesa, abbrugiando il Pellicano; perche l'o
 
 [ГРАВЮРА: без подписи]
 [ИНИЦИАЛ: D]ONNA che passi co' piedi sopra vn Granchio grande, fatto come quello, che si dipinge nel Zodiaco; sia vestita di color torchino, & in mano tenga la luna.
-Il Granchio è animale, che camina inanzi, & in dietro, con eguale dispositione, come fanno quelli che essendo irresoluti, hor lodano la cōtemplatione, hora l'attione, hora la guerra, hora la pace, hor la scienza, hor l'ignoranza, hor la conuersatione, & hora la solitudine, acciòche non resti cosa alcuna intentata al biasmo, nato, & nudrito nelle loro lingue, & all'incostanza, disseminata in tutto quello che fanno: Questa sorte di huomini è molto dannata da Gionanni Scholastico, anzi da Christo nostro Signore; con l'essempio di quel che pone le mani all'aratro, & si pente.
+Il Granchio è animale, che camina inanzi, & in dietro, con eguale dispositione, come fanno quelli che essendo irresoluti, hor lodano la cōtemplatione, hora l'attione, hora la guerra, hora la pace, hor la scienza, hor l'ignoranza, hor la conuersatione, & hora la solitudine, acciòche non resti cosa alcuna intentata al biasmo, nato, & nudrito nelle loro lingue, & all'incostanza, disseminata in tutto quello che fanno: Questa sorte di huomini è molto dannata da Giouanni Scholastico, anzi da Christo nostro Signore; con l'essempio di quel che pone le mani all'aratro, & si pente.
 Il vestimento torchino, è posto per la similitudine dell'onde marine,
 
 Колонтитул: DI CESARE RIPA. INCOSTANZA. 225
@@ -6207,7 +6207,7 @@ Vedi à giuditio d'Amore.
 [ИНИЦИАЛ: D]ONNA giouane, & ignuda con l'elmo in capo, & hauendo intorno al braccio sinistro riuolto vn manto bianco, dipinto di verde frondi, vi sia scritto per motto nel lembo: Proprio Marte; nella mano destra terrà vna spada ignuda, dimostrandosi ardita, & pronta, à combattere.
 L'Industria è parte del valore; & però l'imagine sua, alla imagine di esso si assomiglia,
 Si dipinge ignuda, per dimostrare, che ella per lo più nasce da bisogni, & dalle scommodità.
-Tien l'elmo in capo, percioche la principal parte sua, è l'ingegno, & la prudenza, che la tiene fortificata; stà con la spada ignuda prontamente per combattere; perche industria è star desto, saperli difendere con auantaggio, ne' duelli della Fortuna.
+Tien l'elmo in capo, percioche la principal parte sua, è l'ingegno, & la prudenza, che la tiene fortificata; stà con la spada ignuda prontamente per combattere; perche industria è star desto, sapersi difendere con auantaggio, ne' duelli della Fortuna.
 Il manto bianco, dipinto à verde frondi, è la speranza fondata nella candidezza de costumi, & della dritta intentione, non potendo essere industria lodeuole, se non doue il fine dell'efficacia, & sagacità humana sia reale, honesto, & virtuoso: si conosce ancora per questa figura che l'industria consiste in prouedersi del bene, co' commodi, & in liberarsi dal male co' pericoli; però gran vantaggio nella vita politica si stimano hauere coloro, che per propria virtù, con la cappa, & con la spada, si sono acquistati la fama vniuersale de gl'huomini, & qualche commodità da mantenersene in pace.
 *Industria.*
 [ИНИЦИАЛ: D]Onna con vestimento trapunto, & ricamato con molto artifitio; nella destra tenga vn sciamo d'Api, l'altra mano sia posata sopra vn argano, di quelli che si adoprano per mouere i pesi; sia scalza, hauendo in capo vna statuetta di Pluto.
@@ -6663,7 +6663,7 @@ Spesso à vergogna , e à morte tal'hor mena .
 [ЗАГОЛОВОК: INTERESSE PROPRIO.]
 [ИНИЦИАЛ: H]VOMO vecchio,vestito di nero,che tenga con vna mano vna canna con l'hamo da pescare,e con l'altra vn rastello, da vn canto vi sia vn gallo , & da l'altro vn lupo .
 Interesse è vn'appetito disordinato del proprio commodo, e si stende à molti , e diuersi obietti secondo gli appetiti de gli huomini: ma volgarmente all'acquisto,& conseruatione della robba , che però si dipinge vecchio ( come dice Aristotele nella Poetica ) essendo quest'età naturalmente molto inclinata all'Auaritia capo particolare dell'interesse . La canna con l'amo mostra,che l'interesse sforza spesse volte à far benefitio altrui : ma con intention di giouamento proprio,e non per la sola virtù, che non può hauer fine meno nobile di se stessa,perche cō la canna i pescatori pongono il cibo al pesce, cō intētione di prenderlo,e tirarlo fuori dell'acqua.
-Questo medesimo affetto di propria affettione , si dimostra nel rastello instrumen-
+Questo medesimo affetto di propria affettione , si dimostra nel rastello
 
 Колонтитул: DI CESARE RIPA. 245
 Кустод: instrumen-

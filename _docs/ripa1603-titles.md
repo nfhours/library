@@ -81,7 +81,7 @@
 | r287 | Grauità nell'huomo | Степенность в человеке | Gravity in Man | Gravité dans l'homme | p1-74 Gravité / Степенность | другой оттенок или частный случай |
 | r288 | Grauita dell'oratione | Степенность речи | Gravity of Speech | Gravité du discours | p1-60 Fermeté de langage / Твёрдость речи | другой оттенок или частный случай |
 | r310 | Ignoranza in vn ricco senza lettere | Невежество необразованного богача | Ignorance in an Unlettered Rich Man | Ignorance d'un riche sans lettres | p2-207 Ignorance / Невежество | другой оттенок или частный случай |
-| r311 | Ignoranza come depinta dall'Alciati | Невежество по Альчиато | Ignorance, after Alciato | Ignorance, d'après Alciat | p2-207 Ignorance / Невежество | другой оттенок или частный случай |
+| r311 | Ignoranza come depinta dall'Alciati | Невежество по Альциато | Ignorance, after Alciato | Ignorance, d'après Alciat | p2-207 Ignorance / Невежество | другой оттенок или частный случай |
 | r334 | Innocenza, ò purità | Невинность, или чистота | Innocence, or Purity | Innocence, ou pureté | p2-143 Innocence / Невинность | Фигура та же, что в p2-143; своё название, чтобы отличить от r333, как в книге |
 | r337 | Instabilità, ouero incostanza | Неустойчивость, или непостоянство | Instability, or Inconstancy | Instabilité, ou inconstance | p1-80 Inconstance / Непостоянство | другой оттенок или частный случай |
 | r340 | Intrepidità, & costanza | Неустрашимость и постоянство | Intrepidity and Constancy | Intrépidité et constance | p1-31 Constance / Постоянство | другой оттенок или частный случай |
@@ -453,7 +453,7 @@
 | r308 | Ingegno | Дарование | Wit | Esprit | нет |  |
 | r309 | Ignoranza | Невежество | Ignorance | Ignorance | та же | p2-207 Ignorance / Невежество |
 | r310 | Ignoranza in vn ricco senza lettere | Невежество необразованного богача | Ignorance in an Unlettered Rich Man | Ignorance d'un riche sans lettres | похожая | p2-207 Ignorance / Невежество |
-| r311 | Ignoranza come depinta dall'Alciati | Невежество по Альчиато | Ignorance, after Alciato | Ignorance, d'après Alciat | похожая | p2-207 Ignorance / Невежество |
+| r311 | Ignoranza come depinta dall'Alciati | Невежество по Альциато | Ignorance, after Alciato | Ignorance, d'après Alciat | похожая | p2-207 Ignorance / Невежество |
 | r312 | Imitatione | Подражание | Imitation | Imitation | нет |  |
 | r313 | Immortalità | Бессмертие | Immortality | Immortalité | нет |  |
 | r314 | Immutatione | Перемена | Change | Changement | нет |  |
