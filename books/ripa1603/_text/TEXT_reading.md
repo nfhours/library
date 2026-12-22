@@ -4965,7 +4965,7 @@ L'amaranto è vna spica perpetua , la quale fuor de l'vso de gl'altri fiori,sign
 
 ## Скан 0202 · с. 181
 
-tanto , acciòche mancando gl'altri fiori questo, che presto si rinuerdisce fusse in difesa della loro diligenza , coronandosi con esso la testa nel fare l'oblationi . Per questo è detto fiore immortale, & si dedica all' immortalità col ramo d'oliuo , & il fauo di mele , allude à quella risposta , che fece Diogene Cinico ad alcuni , che gli dimandarono in che modo si potesse allungare il filo della vita humana . Dicendo , che le parti interiori si doueuano irrigar di mele , & l'esteriori vngerle con l'olio , & voleua intendere costui sotto oscurità , come era il solito suo , che per viuere sano , & gagliardo bisogna stare con il core allegro , & pieno di dolci , & suaui pensieri continouamente , & per lo corpo hauer la commodità necessaria tenendolo in essercitio , acciòche non sia consumato , e guastato dall'otio : ma aiutato , & consolidato . Dice oltre à ciò Atheneo , che chi vsa li cibi conditi con il mele , viue molto più di quelli , che vsano li cibi composti di cose forti . Et in questo proposito adduce l' essempio di alcuni popoli detti Cirnei, nell'Isola di Corsica , li quali viueuano longhissimo tempo, perche si pasceuano di cibi dolci , e composti di mele . Et.Diaphe , il quale scrisse dell' Agricoltura , afferma , che il cibo di mele vsato di continuo , non solo fà giouamento grandissimo alla viuacità dell' intelletto : ma conserua ancora li sensi sani , & interi .
+ranto , acciòche mancando gl'altri fiori questo, che presto si rinuerdisce fusse in difesa della loro diligenza , coronandosi con esso la testa nel fare l'oblationi . Per questo è detto fiore immortale, & si dedica all' immortalità col ramo d'oliuo , & il fauo di mele , allude à quella risposta , che fece Diogene Cinico ad alcuni , che gli dimandarono in che modo si potesse allungare il filo della vita humana . Dicendo , che le parti interiori si doueuano irrigar di mele , & l'esteriori vngerle con l'olio , & voleua intendere costui sotto oscurità , come era il solito suo , che per viuere sano , & gagliardo bisogna stare con il core allegro , & pieno di dolci , & suaui pensieri continouamente , & per lo corpo hauer la commodità necessaria tenendolo in essercitio , acciòche non sia consumato , e guastato dall'otio : ma aiutato , & consolidato . Dice oltre à ciò Atheneo , che chi vsa li cibi conditi con il mele , viue molto più di quelli , che vsano li cibi composti di cose forti . Et in questo proposito adduce l' essempio di alcuni popoli detti Cirnei, nell'Isola di Corsica , li quali viueuano longhissimo tempo, perche si pasceuano di cibi dolci , e composti di mele . Et.Diaphe , il quale scrisse dell' Agricoltura , afferma , che il cibo di mele vsato di continuo , non solo fà giouamento grandissimo alla viuacità dell' intelletto : ma conserua ancora li sensi sani , & interi .
 
 [ЗАГОЛОВОК: GELOSIA.]
 
@@ -5291,7 +5291,7 @@ Diuina in Cœlo gloria sola manet
 
 ## Скан 0213 · с. 192
 
-Pyramidis Thariæ moles operosa Puellæ
+Pyramidis Phariæ moles operosa Puellæ
 Cur se sublimem tollit ad astra manu?
 Gloria sic pingi voluit, quæ vertice Cœlum
 Contingens magno parta labore venit
@@ -5301,10 +5301,10 @@ Sic se Cæsareo celari iussit in ære
 Gloria, qua Regum nomina clara vigent
 Nempe operum ætérnam famam monumenta merentur
 Quæ decorant ripas vndiq; Nile tuas,
-Illa tamen Tharijs humana superbia sua sit
+Illa tamen Pharijs humana superbia sua sit
 Solis & indigno fecit honore coli
 Quanto igitur melius fulciret dextera vero
-Quæ Saluiate Deo tu monumenta locas;
+Quod Saluiate Deo tu monumenta locas;
 Seu quas in Campo castæ das Virginis Aedes
 Seu quæ Flaminiæ stant regione viæ
 Siue lares media surgentes Vrbe superbos
@@ -5313,7 +5313,7 @@ Adde etiam hospitijs Sedem magna Atria Vulgi,
 Adde & Pierio tecta dicata Choro.
 Non tamen hæc forsam maiori robore digna
 Sustinet imbelli gloria vana manu.
-Pone manu Thariam gestas quam Gloria molem
+Pone manu Phariam gestas quam Gloria molem
 Et lege Saluiati qualibet acta Patris,
 Siue placet celsa surgens testudine Templum
 Flaminiæ cernis quæ regione Viæ,
@@ -5322,7 +5322,7 @@ Aut grata Aonio tecta dicata Choro
 Siue vbi Romuleus spectauit Equiria sanguis
 Virginis æthereæ nobilis Ara placet
 Ponderibus nimium si tantis dextra grauatur
-Forte [?] patrios quos nouat ille lares
+Forte geres patrios quos nouat ille lares
 Quid si cincta nouis dentur vetera oppida muris,
 Non indigna tua sint monumenta manu,
 Quicquid Saluiati sumes, illustrius isto

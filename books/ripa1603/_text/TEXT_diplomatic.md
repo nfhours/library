@@ -5291,7 +5291,7 @@ Diuina in Cœlo gloria sola manet
 
 ## Скан 0213 · с. 192
 
-Pyramidis Thariæ moles operosa Puellæ
+Pyramidis Phariæ moles operosa Puellæ
 Cur se sublimem tollit ad astra manu?
 Gloria sic pingi voluit, quæ vertice Cœlum
 Contingens magno parta labore venit
@@ -5301,7 +5301,7 @@ Sic se Cæsareo celari iussit in ære
 Gloria, qua Regum nomina clara vigent
 Nempe operum ætérnam famam monumenta merentur
 Quæ decorant ripas vndiq; Nile tuas,
-Illa tamen Tharijs humana superbia sua sit
+Illa tamen Pharijs humana superbia sua sit
 Solis & indigno fecit honore coli
 Quanto igitur melius fulceret dextera vero
 Quæ Saluiate Deo tu monumenta locas;
@@ -5313,7 +5313,7 @@ Adde etiam hospitijs Sedem magna Atria Vulgi,
 Adde & Pierio tecta dicata Choro.
 Non tamen hæc forsam maiori robore digna
 Sustinet imbelli gloria vana manu.
-Pone manu Thariam gestas quam Gloria molem
+Pone manu Phariam gestas quam Gloria molem
 Et lege Saluiati qualibet acta Patris,
 Siue placet celsa surgens testudine Templum
 Flaminiæ cernis quæ regione Viæ,
@@ -5322,7 +5322,7 @@ Aut grata Aonio tecta dicata Choro
 Siue vbi Romuleus spectauit Equiria sanguis
 Virginis æthereæ nobilis Ara placet
 Ponderibus nimium si tantis dextra grauatur
-Forte [?] patrios quos nouat ille lares
+Forte geres patrios quos nouat ille lares
 Quid si cincta nouis dentur vetera oppida muris,
 Non indigna tua sint monumenta manu,
 Quicquid Saluiati sumes, illustrius isto

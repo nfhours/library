@@ -211,7 +211,7 @@ scan,label,printed_number,state,unclear,engravings,note,method,discrepancies,err
 0210,189,198,done,0,4,,triple,4,1,2,0,0,1,0,0,1,,,
 0211,190,,done,0,1,,triple,1,0,0,0,1,0,0,0,0,,,
 0212,191,191,done,0,0,,triple,7,3,1,0,0,1,1,0,0,,,
-0213,192,,done,1,1,,triple,15,9,3,0,1,4,0,0,4,,,
+0213,192,,done,0,1,,triple,15,9,3,0,1,4,0,0,4,,,
 0214,193,193,done,0,6,,triple,4,3,1,0,0,2,0,0,2,,,
 0215,194,,done,0,4,,triple,1,1,0,0,0,1,0,0,1,,,
 0216,195,195,done,0,3,,triple,3,3,0,0,0,1,0,0,1,,,

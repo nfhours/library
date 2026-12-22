@@ -139,12 +139,12 @@
 | 0194 | 173 | discoueniente | disconueniente | пропущена буква |
 | 0196 | 175 | in habito | in atto | прочее |
 | 0196 | 175 | serpentici | serpentini | перепутанная буква |
-| 0202 | 181 | ranto | tanto | перепутанная буква |
 | 0205 | 184 | peruisor | prouisor | перестановка/замена букв |
 | 0212 | 191 | Fuluia | Fulgens | пропущена буква |
 | 0212 | 191 | pondera | vis pondera | прочее |
 | 0213 | 192 | letere | latere | перепутанная буква |
 | 0213 | 192 | fulceret | fulciret | перепутанная буква |
+| 0213 | 192 | Quæ | Quod | пропущена буква |
 | 0217 | 196 | piccla | picciola | прочее |
 | 0218 | 197 | æqui | equi | перепутанная буква |
 | 0219 | 198 | Epitetto | Epiteto | лишняя буква |
