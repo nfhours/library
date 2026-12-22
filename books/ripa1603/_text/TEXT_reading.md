@@ -9005,7 +9005,7 @@ La Sfinge, secondo la fauola che si racconta, staua vicino à Thebe, sopra d'vna
 
 *Erano sette in vna schiera, e tutte*
 *Volto di donna hauean pallide, e smorte*
-*Per lunga fame attenuate, e asciutte,*
+*Per lunga fame attenuate, e asciutte, / Horribil' à veder più che la morte,*
 *L'alaccie grandi hauean difform' e brutte*
 *Le man rapaci, e l'vgne incurue, e torte*
 *Grand' e fetido il ventre, e lunga coda*
@@ -9036,7 +9036,7 @@ Et anco Dante così dice:
 *Soura la gente, che quiui è sommersa*
 *Gl'occhi vermigli, la barba vnta, & atra*
 *Il ventre largo, & onghiate le mani*
-*Graffi i gli spirti, gl'ingoia, & squarta.*
+*Graffia gli spirti, gl'ingoia, & squarta.*
 Alcuni dicono che Cerbero si intenda per la terra, la quale diuora li corpi morti.
 
 Колонтитул: DI CESARE RIPA. 343
@@ -9055,7 +9055,7 @@ E Gioue scampato sano dalle mani di Saturno, quella più pura parte del Cielo in
 Furno alcuni de'Gentili, che dissero i Dei esser composti di numeri, & armonie, come l'homini d'anima, e corpo, e che però ne i lor sacrifitij sentiuano volentieri la musica, & la dolcezza de'suoni, & di questo tutto dà cenno, & inditio la figura, che siede, & si sostenta sopra il Cielo.
 Il libro di musica mostra la regolavera da far participar altrui l'armonie in quel modo che si può per mezo de gl'occhi.
 Le bilancie mostrano la giustezza ricercarsi nelle voci per giuditio de l'orecchi, non meno che nel peso per giuditio de gl'altri sensi.
-L'incudine si pone, perche li scriue, & crede quindi hauere hauto origine quest'arte, & si dice che Auicenna con questo mezo venne in cognitione, & si diede à scriuere della conuenienza, & misura de' tuoni musicali, & delle voci, & così vn leggiadro ornamento accrebbe al consortio, & alla conuersatione de gl'huomini.
+L'incudine si pone, perche si scriue, & crede quindi hauere hauto origine quest'arte, & si dice che Auicenna con questo mezo venne in cognitione, & si diede à scriuere della conuenienza, & misura de' tuoni musicali, & delle voci, & così vn leggiadro ornamento accrebbe al consortio, & alla conuersatione de gl'huomini.
 
 Колонтитул: 344 ICONOLOGIA.
 Кустод: Musi-
@@ -9160,7 +9160,7 @@ Erato, è detta dalla voce Greca ἔρος, significante amore, il che mostrà O
 *Nunc Erato nam tu nomen amoris habes.*
 Li si dà corona di mirto, & di rose, percioche trattando questa musa di cose amorose, gli si conuien à canto il Cupido, il mirto, & la rosa. Essendo che siano in tutela di Venere madre delli amori, onde Ouidio 4. Fast. così dice.
 *Leuiter mea tempora mirto*
-*Tontano beauit Veneris sapora mirtus.*
+*Pontano beauit Veneris sapora mirtus.*
 Et Anacheonte nell'ode della rosa dice.
 *Rosam amoribus dicatam.*
 La Lira, & il plettro gli si dà per l'auttorità del Poeta che così dice nell'opusc. & de Musis.
@@ -9181,12 +9181,12 @@ Gli si dà la ghirlanda, come si è detto, sì perche soleuano gli antichi tal'h
 Significano anco dette penne l'agilità, & moto di detta Musa, essendo Terpsicore sopra i balli.
 [ЗАГОЛОВОК: VRANIA.]
 [ИНИЦИАЛ: H]AVERA' vna ghirlanda di lucenti stelle, sarà vestita di azurro, & hauerà in mano vn globo rappresentante le sfere celesti.
-La presente Musa è detta da Latini celeste, significando ὀρανός, che è l'istesso che il Cielo. Vogliono alcuni che ella sia cosi detta, perche inalza al cielo gl'huomini dotti.
+La presente Musa è detta da Latini celeste, significando οὐρανός, che è l'istesso che il Cielo. Vogliono alcuni che ella sia cosi detta, perche inalza al cielo gl'huomini dotti.
 Se gli dà la corona di stelle, & il vestimento azurro in conformità del suo significato, & globo sferico, dicendo cosi, Virg. in opusc. de Musis.
 *Vrania cœli motus scrutatur, & astra.*
 [ЗАГОЛОВОК: CALLIOPE.]
 [ИНИЦИАЛ: G]IOVANE ancor'ella, & hauerà cinta la fronte di vn cerchio d'oro, nel braccio sinistro terrà molte ghirlande di lauro; & con la destra mano tre libri, in ciascan de'quali apparirà il proprio titolo, cioè in vn'Odissea, nell'altro Ilias, & nel terzo Eneide.
-Calliope è detta dalla bella voce, quasi [?] donde anco Homero lo chiama Deam clamantem.
+Calliope è detta dalla bella voce, quasi ἀπὸ τ' δαλῆς ὄπος donde anco Homero lo chiama Deam clamantem.
 Se gli cinge la fronte con il cerchio d'oro, perche secondo Hesiodo, è la più degna, & la prima tra le sue compagne, come anco dimostra Ouidio lib.5. Fasti. *Prima sui cœpit Calliopæ chori.*
 Et Lucano, & Lucretio lib.6.
 *Calliope requies hominum, diuumque voluptas.*
@@ -9292,7 +9292,7 @@ Il Nibbio vccello rapace, & ingordo, si pone con l'autorità di Plinio nella nat
 [ЗАГОЛОВОК: NINFE IN COMMVNE.]
 [ИНИЦИАЛ: D]ALLE fintioni de gl'Antichi non è dubbio alcuno, che molte, & diuerse vtilità si possino raccorre, dimostrando la potenza, & prouidenza di Dio; perche altri ne insegnano precetti di Religione, moralità, & altri simili beneficij, si come hora particolarmente con l'allegoria delle Ninfe si dinota l'opera della natura, significandosi per esse Ninfe la virtù vegetatiua consistente nell'humore preparato, per la quale si fà la generatione, nutritione, & aumento delle cose; onde si dice le Ninfe esser figliuole dell'Oceano, madri del fiume, nutrici di Bacco, si dicono fruttifere, vaghe di fiori, che pascano gli armenti, mantengono la vita de'mortali, & che in lor tutela, & cura i monti, le valli, i prati, i boschi, & gl'alberi, & ciò non per altra cagione, che per esser detta virtù dell'humore sparsa in tutte le sudette cose, & operare simili effetti naturali, si come intese Orfeo celebrando in vn suo hinno le dette Ninfe, in questa sentenza.
 *Nutrices Bacchi, quibus est occulta domus*
-*Quæ fructiferæ, & lætæ pratorum floribus æstis,*
+*Quæ fructiferæ, & latæ pratorum floribus estis,*
 *Pascitis, & pecudes, & opem mortalibus ipsæ.*
 
 Колонтитул: 352 ICONOLOGIA
@@ -9305,7 +9305,7 @@ Il Nibbio vccello rapace, & ingordo, si pone con l'autorità di Plinio nella nat
 *Cum Cerere, & Bacco vitam portastis alumnæ.*
 Le quali cose siano dette qui in commune delle Ninfe per non hauere à replicare l'istesse cose nella esplicatione delle particolari figure, che seguiranno appresso.
 [ЗАГОЛОВОК: Ninnedi, & Napee.]
-[ИНИЦИАЛ: S]Aranno donzelle gratiose, il lor habito succinto, & come dir si suole nitale, di color verde, l'acconciatura della testa adornaranno varie sorti di fiori con loro mischiati, & varij colori, mostraranno anco gran quantità di herbette, e fiori nel grembo raccolti, tenendolo con ambi le mani di quà, & di là con bell'atto spaso.
+[ИНИЦИАЛ: S]Aranno donzelle gratiose, il lor habito succinto, & come dir si suole ninfale, di color verde, l'acconciatura della testa adornaranno varie sorti di fiori con loro mischiati, & varij colori, mostraranno anco gran quantità di herbette, e fiori nel grembo raccolti, tenendolo con ambi le mani di quà, & di là con bell'atto spaso.
 Il Boccaccio nel libro della Geneologia de li Dei riferisce le Ninfe de prati, & de fiori chiamarsi Hinnedi: ma Natale Comite lib. 5. de le mythologie al cap.12. de le Ninfe, dice tali Ninfe chiamarsi Napee voce deriuata dalla Greca, napos, che significa colliua, & pascolo.
 Il verde colore del vestimento, le tenere herbette, & fiori dimostrano quel che è lor naturale.
 [ЗАГОЛОВОК: Driadi, & Hamadriadi.]
@@ -9359,7 +9359,7 @@ Da Theti tiene il cognome in Perugia mia patria l'antica famiglia
 
 ## Скан 0376 · с. 355
 
-honorata hoggi nẽ la persona del Signor Girolamo Tetij gentil'huomo di rarissime qualità.
+honorata hoggi ne la persona del Signor Girolamo Tetij gentil'huomo di rarissime qualità.
 Il color de le carni, e del velo di Teti dimostrano quel de l'acque marine.
 Le gongole, le chiocciole, & la pianta de coralli sono cose di mare atte à far più manifesta la nostra figura.
 [ЗАГОЛОВОК: Galatea.]
@@ -13350,7 +13350,7 @@ và dall'altra parte auanti. Ira è breue furor,e chi no'l frena. 248.larghi.l.l
 272.conuesare.l.conuersare. 275.ai quali.l.li quali. 275.hora. l.hoggi. 310.& etano.l.& anco. 313.raragione. l.ragione. 313.Eleoga 6 l. Ecloga.
 315.dipingeuano. l.dipingeremo. 316.rcconciglia.l.riconsiglia. 317.la Rip. l.la Rep. 318.Giouane di fiero, l.Giouane alato di fiero.
 318.consegnato. l.consegrato. 318.offendendo. l. offende. 319.s'esercita la quale. l.s'esercita la caccia la quale. 320.poi. l.che. 321. qual siano. l. quali siano.
-324 formata.l.formato. 325.conuienti. l.conuenienti. 327.Eustatio. l.Eustachio. 327.Eustatio.l Eustachio. 342.Ariosto.l.l'Ariosto. 343.Per lunga fame attenuate , e asciutte ci và doppò. Horribil' d veder più che la morte.
+324 formata.l.formato. 325.conuienti. l.conuenienti. 327.Eustatio. l.Eustachio. 327.Eustatio.l Eustachio. 342.Ariosto.l.l'Ariosto. 343.Per lunga fame attenuate , e asciutte ci và doppò. Horribil' à veder più che la morte.
 346. così l'opere.l.così per l'opere. 349.vesi.l.versi. 353.Ninncdi.l.Hinnedi. 353.nifale.l.ninfale. 359.riccam.l.riccamente. 359.Minerba.l.Minerua.
 364.splendor cielo.l.splendor del cielo. 373.frezze. l.sferze. 397.sfaza. l. sferza. 400.s'espone. l. s'espose. 400.funo .l. freno. 402.ostinatione. l. astentatione.
 402.dette. l. detto. 403.pidi. l piedi. 404.l'ssuomo.l.l'huomo. 409.ardore.l.ardere. 419.facciate.l facciata. 420.il quale al collo.l.il quale hauerà al collo.

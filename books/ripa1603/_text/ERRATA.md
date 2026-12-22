@@ -287,6 +287,7 @@
 | 0353 | 332 | saranco | saranno | перепутанная буква |
 | 0358 | 337 | crunctæ | cruentæ | перестановка/замена букв |
 | 0363 | 342 | Ariosto | L'Ariosto | прочее |
+| 0364 | 343 | asciutte, | asciutte, / Horribil' à veder più che la morte, | прочее |
 | 0367 | 346 | così l'opere | così per l'opere | прочее |
 | 0368 | 347 | Cur | Cui | перепутанная буква |
 | 0368 | 347 | Tragedia | Tragædia | перепутанная буква |
@@ -294,6 +295,7 @@
 | 0370 | 349 | requier | requies | перепутанная буква |
 | 0370 | 349 | dicumque | diuumque | перепутанная буква |
 | 0372 | 351 | mauo | mano | перепутанная буква |
+| 0374 | 353 | nifale | ninfale | пропущена буква |
 | 0374 | 353 | Ninnedi | Hinnedi | перепутанная буква |
 | 0376 | 355 | extaurata | exsaturata | пропущена буква |
 | 0380 | 359 | riccam | riccamente | прочее |
