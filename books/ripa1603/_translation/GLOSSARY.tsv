@@ -1465,7 +1465,7 @@ socchi	сокки	socks	socques	комическая обувь (r99)	одежд
 tibia	тибия	tibia	tibia	духовой инструмент (r99)	атрибуты и предметы	ripa1603
 trinci	прорези	slashes	crevés	разрезы на одежде (r76)	одежда и цвета	ripa1603
 Alba, Vermiglia, Rancia	Белая, Алая, Оранжевая	White, Vermilion, Orange	Blanche, Vermeille, Orangée	три имени Авроры, итальянское в скобках (r76)	понятия	ripa1603
-habito (della volontà)	навык	habit	habitus	схоластический habitus, не «одежда» (r89)	понятия	ripa1603
+habito (della volontà)	навык	habit	habitus	схоластический habitus, не «одежда» и не «свойство»; habito dell'intelletto – «навык разума» (r89, r227, r553; sweep4)	понятия	ripa1603
 elementato	вещественный	elemental	élémenté	ignis elementatus (r70)	понятия	ripa1603
 Reuerendissimo	высокопреподобный	Most Reverend	Révérendissime	титул (r77)	понятия	ripa1603
 N.S. (Nostro Signore)	Его Святейшество	His Holiness	Sa Sainteté	о папе: «palazzo di N.S.» (r39, r115); о Христе – «Господь наш»	понятия	ripa1603
@@ -1877,8 +1877,8 @@ Alcione	алкиона	halcyon	alcyon	птица; «алкионовы дни» 
 Castoro	бобр	beaver	castor	(r463)	животные и растения	ripa1603
 Ilioneo	Илионей	Ilioneus	Ilionée	спутник Энея (r463)	мифология и имена, которых у Картари нет или пишутся иначе	ripa1603
 Sapore	Сапор	Shapur	Sapor	персидский царь (r463)	мифология и имена, которых у Картари нет или пишутся иначе	ripa1603
-verga	жезл	wand	baguette	(r465)	атрибуты и предметы	ripa1603
-torchio	факел	torch	torche	как torcia (r466)	атрибуты и предметы	ripa1603
+verga	жезл	wand	baguette	(r465); fascio di verghe – «пучок прутьев» (r109, r270), verga incurua – «палка» (r45), verga pastorale – «посох» (r407)	атрибуты и предметы	ripa1603
+torchio	факел	torch	torche	как torcia (r466); в значении пресса – «пресс» (r400); не путать с torchino (цвет)	атрибуты и предметы	ripa1603
 Corte di Roma	Римский двор	Roman Curia	Cour de Rome	папский двор (r466)	места	ripa1603
 Incoronat. del Petrarcha	«Увенчание Петрарки»	Petrarch's Coronation	Couronnement de Pétrarque	источник не установлен, с пометой (r467)	сочинения	ripa1603
 torsello	верхний штемпель	upper die	trousseau	чеканка монет (r470)	атрибуты и предметы	ripa1603
