@@ -4359,7 +4359,7 @@ Si legge anco in Erasto d'vn Cauallier Romano,che haueua vn figliuolo vnico nell
 ## Скан 0174 · с. 153
 
 [ГРАВЮРА: без подписи]
-sua moglie interuenire alla festa , & hauendo serrato il fanciullo col cane in vna medesia stanza, conducendo seco tutte le sue serue , se ne andò sopra vn palco della casa , donde si poteua hauer della festa trattenimento; vscì in quel tempo per vna fissura della muraglia vn'horribil serpente , & andatosene alla culla per vccider il bambino,fù dal cane assalito,e vcciso, restando esso solo insanguinato per alcuni morsi del serpe , à caso in quel combattimento del cane,& del serpe la culla si voltò sottosopra ; la Balia allo spettacolo del sangue , & della culla riuersata , riaornata che fù conietturando la morte del fanciullo, portò con lagrime al padre la falsa noua:egli infuriato per tali parole corse alla stãza,&cõō vn colpo della spa da l'innocentiss. cane per merito di fideltà diuise in due parti , poi piangendo andò verso la culla , & credendo vedere le tenere membra sbra-
+sua moglie interuenire alla festa , & hauendo serrato il fanciullo col cane in vna medesia stanza, conducendo seco tutte le sue serue , se ne andò sopra vn palco della casa , donde si poteua hauer della festa trattenimento; vscì in quel tempo per vna fissura della muraglia vn'horribil serpente , & andatosene alla culla per vccider il bambino,fù dal cane assalito,e vcciso, restando esso solo insanguinato per alcuni morsi del serpe , à caso in quel combattimento del cane,& del serpe la culla si voltò sottosopra ; la Balia allo spettacolo del sangue , & della culla riuersata , riaornata che fù conietturando la morte del fanciullo, portò con lagrime al padre la falsa noua:egli infuriato per tali parole corse alla stãza,&cõ vn colpo della spada l'innocentiss. cane per merito di fideltà diuise in due parti , poi piangendo andò verso la culla , & credendo vedere le tenere membra sbra-
 
 Колонтитул: DI CESARE RIPA. FEDE NELL' AMICITIA. 153
 Кустод: nate
@@ -4466,13 +4466,13 @@ Potrassi anco far il velo di color flauo , perche così lo dipinge Virgilio nel 
 La ghirlanda di canna che gli da Virgilio conuiene à tutti i fiumi, perche facilmente nascono in luoghi acquosi .
 [ЗАГОЛОВОК: ARNO.]
 [ИНИЦИАЛ: V]N vecchio con barba,e con capelli longhi, che giacendo sia posato con vn gomito sopra vn'vrna , dalla quale esca acqua , hauerà questa figura cinto il capo da vna ghirlanda di faggio, & à canto vi sarà à giacere vn leone,il quale tenghi con le zampe vn giglio rosso, che d'vno, e l'altro dinotano l'antica arme di Fiorenza principal Città della Toscana, per mezo della quale passa l'Arno .
-Dicesi che altre volte i Fiorentini si elessero per loro insegna [?] tutti i fiori il giglio bianco in campo rosso : ma poi per alcune discordie nate tra di loro, come racconta Cristoforo Landini, elessero il giglio rosso in campo bianco .
+Dicesi che altre volte i Fiorentini si elessero per loro insegna frà tutti i fiori il giglio bianco in campo rosso : ma poi per alcune discordie nate tra di loro, come racconta Cristoforo Landini, elessero il giglio rosso in campo bianco .
 Elessero parimente fra gl'animali il leone, si come Rè di tutti l'animali , e fra gl'huomini eccellenti per il lor maggior sigillo Hercole.
 Gli si da la ghirlanda del faggio per dinotare,che l'Arno, secondo che racconta Strabone , esce dal lato destro del monte Apennino da vn luogo chiamato Falterona,oue è gran copia di faggi.
 Scende questo fiume dal sopradetto luogo, da principio come vn ruscello d'acqua fra strani balzi,& straboccheuoli luoghi,& valli verso l'Occidente , & poi entrandoui molte sorgiue d'acqua,torrenti, & fiumi si ingrossa,& lassando alla sinistra Arezzo, entra nel Fiorentino, & passa à Firenze , & la partisce in due parti, & quindi scendendo à Pisa parimente quella diuide,& poi corre alla marrana,oue finisce il suo corso.
 Si può anco dipingere detta figura con il cornucopia , atteso, che doue egli passa sono luoghi fertili di Toscana.
 [ЗАГОЛОВОК: PO.]
-[ИНИЦИАЛ: D]A diuersi , & in particolare da Probo è stato dipinto il Pò , non solo che si appoggi,come gl'altri fiumi all'vrna,e che habbia cinto il capo di ghirlanda di canne,ma c'habbia la faccia di toro con [?] corna .
+[ИНИЦИАЛ: D]A diuersi , & in particolare da Probo è stato dipinto il Pò , non solo che si appoggi,come gl'altri fiumi all'vrna,e che habbia cinto il capo di ghirlanda di canne,ma c'habbia la faccia di toro con le corna .
 
 Колонтитул: 158 ICONOLOGIA
 Кустод: Dipin-
@@ -4519,7 +4519,7 @@ Dicesi,c'hebbe questo nome di Tigre per la velocità , come anco , perche nel lu
 *Nella medaglia di Traiano .*
 [ИНИЦИАЛ: V]N vecchio,che si appoggi come gl'altri all'vrna, la quale versi acqua , & che tenghi coperta la testa con velo .
 Copresi il capo con velo, percioche non si sapeua di certo l'origine del suo nascimento , onde Ausonio.....così dice :
-Danubius perit[?] caput occultatus in ore.
+Danubius perit caput occultatus in ore.
 
 Колонтитул: 160 ICONOLOGIA
 Кустод: ACHE
@@ -4532,7 +4532,7 @@ Danubius perit[?] caput occultatus in ore.
 [ИНИЦИАЛ: D]A Ouidio nel lib. 9. delle Metamorfosi vien descritto con barba , e capegli longhi, hà da vna banda della fronte vn corno , & dall'altra banda non vi essendo l'altro , si veda la rottura di esso , è ghirlandato di salce , & di canne ; Et Ouidio nel luogo detto di sopra così fa mentione , quando esso fiume di se stesso dice doppò l'esser stato abbattuto da Hercole .
 Io mi trouai scornato,e senza moglie
 Con doppio dishonor,con doppio affanno
-Ben c'hoggi con corone, e canne, e foglie .
+Ben c'hoggi con corone, e canne, e foglie
 Di salce ascondo à la mia fronte il danno.
 Tiene sotto all'vn de bracci doi vrne , da vna delle quali esce acqua , & dall'altra no.
 Acheolo è fiume famosissimo della Grecia , & nasce nel monte Pindo,& diuidendo la Etolia dall'Arcadia , finalmente descende con il mare in Malia .
@@ -4699,7 +4699,7 @@ Il leone azzuffato con il cignale,dice Pierio Valeriano lib. 2. che significa la
 [ЗАГОЛОВОК: Fortezza, & valore del corpo congionto con la prudenza, & virtù dell'animo.]
 [ИНИЦИАЛ: D]Onna armata di corazza, elmo, & scudo, nella destra mano habbia vna spada ignuda, intorno alla quale vi sia con bei giri auuolto vn serpe,&sopra l'elmo habbia vna corona di lauro cõ oro intrecciata, con vn motto per cimiero, che dica: *HIS FRVGIBVS*. La spada significa la fortezza,& valor del corpo,e la serpe la prudenza, & virtù dell'animo, cõ le quali due virtù spesse volte si vedono salire l'huomini di vile conditione alla trionfal corona d'alloro,cioè ad alti honori della militia.
 [ЗАГОЛОВОК: Fortezza del corpo congiunta con la generosità dell'animo.]
-[ИНИЦИАЛ: D]Onna armata,come s'è detto;nella destra tega la claua d'Hercole,in capo per elmo vna testa di leone,si come si vede nelle statue antiche.
+[ИНИЦИАЛ: D]Onna armata,come s'è detto;nella destra tẽga la claua d'Hercole,in capo per elmo vna testa di leone,si come si vede nelle statue antiche.
 [ЗАГОЛОВОК: FORTVNA.]
 [ИНИЦИАЛ: D]ONNA con gl'occhi bendati,sopra vn'albero,con vn'asta assai lunga percuota i rami d'esso,& ne cadano varij istromenti appartenenti à varie professioni,come scettri, libri, corone, gioie,armi,&c.Et così la dipinge il Doni. Alcuni dimandano Fortuna quella virtù operatrice delle stelle,le quali variamente dispongono le nature de gl'huomini, mouendo l'appetito sensitiuo, & per mezo di quello inclinado anco in certo modo senza sforzarlo l'appetito ragioneuole, in modo che non ne senta violenza nell'operare:ma in questa figura si pigli solo per quel successo casuale, che può essere nelle cose, che senza intentione dell'agente rarissime volte suol auuenire,il quale per apportare spesse volte,ò gran bene, ò gran male, gli huomini che non sanno comprendere, che cosa alcuna si possa fare senza l'intentione di qualche agente, hanno con l'imaginatione fabricata come signora di quest'opre questa che dimandano Fortuna ; & è per le bocche dell'ignoranti continuamente. Si dipinge cieca communemente da tutti gl'autori gentili,per mostrare che non fauorisce più vn'huomo che vn'altro,ma tutti indifferemente ama,& odia,mostrandone que'segni che'l caso le appresenta, quindi è ch'essalta bene spesso a'primi honori vn scelerato,che sarebbe degno di supplicio,& vn'altro meriteuole lascia cadere in miseria,e calamità.Però questo dico secondo l'opinione de'gentili,e che suole seguir il volgo ignorante,che non sa più oltre: ma la verità è,che il tutto dispone la diuina prouidenza,come insegna S.Tomaso lib.3. contra gentes cap.92.citato di sopra. Gli huomini che stanno intorno all'albero danno testimonio di quel detto antico che dice: *Fortuna sua quisque faber*,perche se bene alcuno potesse esser(come si dice)ben fortunato,nondimeno s'egli non è giuditioso in drizzare il camino della vita sua per loco conueniente,non è possibile,che venga à quel fine,che desideraua nelle sue operationi.
 [ЗАГОЛОВОК: Fortuna.]
@@ -4746,7 +4746,7 @@ Questa è quella Fortuna aurea , che in camera de gl'Imperadori si soleua ponere
 [ИНИЦИАЛ: D]ONNA robusta,con le corna di toro in testa,à canto terrà vn'elefante,con la probosside dritta; perche volendo l'Egittij significare vn'huomo forte lo dimostrauano con quest'animale, come si legge in Oro Egittio nel lib.secondo de'suoi Ieroglifici;le corna ancora,e spetialmente il toro,mostrano questo medesimo;onde Catone presso à Cicerone nel libro della vecchiezza dice che quando egli era giouane non desideraua le forze ne d'vn toro,ne d'vn elefante, prendendo questi due animali come più forti , & gagliardi de gl'altri .
 [ЗАГОЛОВОК: Forza d'Amore .]
 [ИНИЦИАЛ: C]Vpido con l'ali alle spalle , con l'arco, & le saette in mano , & con la faretra al fianco,la mano sinistra alzata verso il Cielo , donde scendono alcune fiamme di fuoco , insieme con molte saette spezzate, che gli piouano intorno da tutte le bande,mostrandosi così, che Amore può tanto che rompe la forza di Gioue,& incende tutto il mondo , così è dipinto dall'Alciato in vno Emblema , così dicendo :
-Aligerum fulmen fregit Deus aliger,igne Dum demostrat [?][?] est,fortior ignis Amor ,
+Aligerum fulmen fregit Deus aliger,igne Dum demostrat vti est,fortior ignis Amor ,
 Per significare questo medesimo,l'istesso auttore descriue Amore in vn carro tirato da leoni,come si vede nell'istesso luogo .
 [ЗАГОЛОВОК: Forza d'Amore si nell'acqua come in terra .]
 [ИНИЦИАЛ: F]Anciullo ignudo , con l'ali à gl'omeri, con la destra mano tiene vn pesce , & con la sinistra vn mazzo di fiori , così l' Alciati dal Greco lo tradusse .
@@ -4828,7 +4828,7 @@ Attossicato hauea sempre il coltello.
 [ИНИЦИАЛ: D]Onna vestita leggiermente , alata , in atto di fuggire , con le treccie sparse , & che volti la schiena.
 Dipingesi alata, perche la Fuga non è Fuga se non con prontezza .
 Li capelli sparsi dinotano la poca cura , che si tiene di se stesso in caso di subita Fuga .
-Si veste d'habito leggiero, perche non deuo hauere cosa alcuna, che gli dia impedimento .
+Si veste d'habito leggiero, perche non deue hauere cosa alcuna, che gli dia impedimento .
 Si fa con la schiena riuolta,perche in latina locutione voltar la schiena non vuol dir altro che fuggire .
 [ЗАГОЛОВОК: Fuga Popolare .]
 [ИНИЦИАЛ: D]Onna che similmente fugga : ma tenga con ambe le mani vno sciamo d'api, sotto il quale vi sia vn grandissimo fumo .

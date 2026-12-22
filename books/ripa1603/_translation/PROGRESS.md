@@ -16,8 +16,8 @@
 | b03 | r61–r99 | 39 | 49577 | готово | 157 (126/2/1; итальянский 28) | 7 (r70 coniux, r73 Primauera, r81 ×2 и r85 — места «[?]» по H, r95 pœnis и заголовок «Clemenza» второй фигуры; ещё 23 места — так напечатано) | library b85f8458; ripa-1603 8780493 |
 | b04 | r100–r138 | 38 | 49092 | готово | 112 (85/2/0; итальянский 25) | 7 (r100 chorusq;, r116 начало греческой надписи вместо «[?]», r123 poco, r126 Sẽbri, r134 ×2; ещё около 25 мест — так напечатано) | library 69859d98; ripa-1603 e6a4bfa |
 | b05 | r139–r170 | 32 | 46748 | готово | 124 (105/1/0; итальянский 18) | 8 (r139 «?», r140 cupidine ceci и tibi … Verè, r147 labijs, deprauarier с разбиением стиха, sēper, r164 concordes; r170 {dell egioie|delle gioie}); остальное — так напечатано. Попутно в pages исправлены места b06 (0148, 0154, 0172) | library b37ebaaf; ripa-1603 70c559b |
-| b06 | r171–r202 | 29 | 47748 | готово | 111 (93/0/1; итальянский 17) | 13: ошибки чтения 8 (r171 perciòche, r176 sorte и alli 23., r185 e la luna, r192 palla à vento, gonfiato., si comprende, r200 cap.10.) + по errata книги 5 в r192 ({deya|della}, {sciolta|scossa}, {seppulto|sepolto}, {modi|nodi}, {nodi|modi}) | library: этот коммит; ripa-1603 4718dcc |
-| b07 | r203–r246 | 40 | 44335 | ожидает | | | |
+| b06 | r171–r202 | 29 | 47748 | готово | 111 (93/0/1; итальянский 17) | 13: ошибки чтения 8 (r171 perciòche, r176 sorte и alli 23., r185 e la luna, r192 palla à vento, gonfiato., si comprende, r200 cap.10.) + по errata книги 5 в r192 ({deya|della}, {sciolta|scossa}, {seppulto|sepolto}, {modi|nodi}, {nodi|modi}) | library 17fe0fe9; ripa-1603 4718dcc |
+| b07 | r203–r246 | 40 | 44335 | готово | 102 (73/1/1; итальянский 27) | 8 (r203 cõ … spada, r212 frà, r213 le corna, r217 perit, r218 foglie, r232 tẽga, r240 vti, r246 deue); 12 мест из errata книги — перевод по исправлению, разметка {…|…} в сквозной проверке | library: этот коммит; ripa-1603 173603d |
 | b08 | r247–r287 | 40 | 43404 | ожидает | | | |
 | b09 | r288–r305 | 18 | 49941 | ожидает | | | |
 | b10 | r306–r346 | 40 | 49169 | ожидает | | | |
