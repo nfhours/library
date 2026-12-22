@@ -2273,3 +2273,13 @@ button.ic-gro-nv:disabled{opacity:.35}
   box-shadow:0 2px 10px rgba(0,0,0,.12);transition:box-shadow .25s ease,background-color .25s ease}
 .ic .ic-sig-btn:active{box-shadow:0 1px 5px rgba(0,0,0,.1);transition-duration:80ms}
 @media (hover:hover){ .ic .ic-sig-btn:hover{background:#f7f4ee} }
+
+/* ---------- Рипа 1603 (ripa1603): новые классы, у других книг их нет ---------- */
+/* обложка: пометка «черновик» над текстом «О книге» и его второй абзац (источник сканов) */
+.ic-home-about p{margin:0 0 .8em}
+.ic-home-about p:last-child{margin-bottom:0}
+.ic-home-about .ic-home-draft{margin-bottom:.5em;font-size:.78em;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+/* EN/FR, пока нет перевода: строка-пояснение над итальянским оригиналом */
+.ic-rp .ic-tr-pending{margin:0 0 1em;font-style:italic;color:var(--soft)}
+/* отсылка «Смотри «…»» — ссылка на статью */
+.ic-rp .ic-text a.ic-see{color:var(--accent);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.15em;text-decoration-color:rgba(142,43,29,.45)}

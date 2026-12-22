@@ -9,7 +9,7 @@
   // у iOS Safari он относится к записи истории, и новая запись снова «auto».
   function ensureManual(){ try{ if(history.scrollRestoration !== "manual") history.scrollRestoration = "manual"; }catch(e){} }
   ensureManual();
-  var APP_VER = "279";
+  var APP_VER = "280";
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*$/, "") : "./";
   var root = document.getElementById("iconologie");
@@ -257,6 +257,7 @@
     rbTopShort:   {ru:"Начало", en:"Start", fr:"Début"},
     rbPosLabel:   {ru:"Открыть содержание", en:"Open the contents", fr:"Ouvrir le sommaire"},
     qmLabel:      {ru:"Пояснение к неясному месту", en:"Note on an unclear passage", fr:"Note sur un passage obscur"},
+    qmIt:         {ru:"Это место в экземпляре оригинала пропечатано неясно; чтение не установлено.", en:"This passage is poorly printed in the copy of the original; the reading is uncertain.", fr:"Ce passage est mal imprimé dans l'exemplaire de l'original ; la lecture est incertaine."},
     qmDefault:    {ru:"Место в оригинале неясно, переведено по смыслу.", en:"The passage is unclear in the original; translated by sense.", fr:"Le passage est obscur dans l'original ; traduit selon le sens."},
     // hmReadSub — теперь подпись карточки раздела «Текст» на обложке
     // (bkTabText выше задаёт заголовок) — плитки «Читать»/«Продолжить»
@@ -377,6 +378,7 @@
     audUnitsFt:   {ru:"Цифры на гравюре — размеры частей тела. Эта небольшая статуя обмерена в футах, дюймах (p.) и линиях (l.): вся фигура — 45 дюймов 7 линий, что равно 30 частям головы.", en:"The figures on the engraving are the sizes of the parts of the body. This small statue is measured in feet, inches (p.) and lines (l.): the whole figure is 45 inches 7 lines, which equals 30 parts of the head.", fr:"Les chiffres de la gravure donnent la taille des parties du corps. Cette petite statue est mesurée en pieds, pouces (p.) et lignes (l.) : la figure entière fait 45 pouces 7 lignes, ce qui égale 30 parties de tête."},
     rpTabArticles:{ru:"Статьи", en:"Articles", fr:"Articles"},
     rpArtSub:     {ru:"Все статьи в двух частях: {n}", en:"All articles in two parts: {n}", fr:"Tous les articles en deux parties : {n}"},
+    r3ArtSub:     {ru:"Все статьи книги: {n}", en:"All the articles of the book: {n}", fr:"Tous les articles du livre : {n}"},
     rpPart:       {ru:"Часть", en:"Part", fr:"Partie"},
     rpOrder:      {ru:"Порядок", en:"Order", fr:"Ordre"},
     rpOrdBook:    {ru:"Книга", en:"Book", fr:"Livre"},
@@ -732,6 +734,7 @@
   // used (e.g. Alciato, translated from Latin) distinct from the original-
   // language text_fr shown separately in the "Original" panel.
   function textFor(it, book){
+    if(trPending(book, it)) return it[book.meta.origField] || [];
     if(state.lang==="fr"){
       if(it.text_frtrans && it.text_frtrans.length) return it.text_frtrans;
       if(book && book.meta && (book.meta.frIsTranslation || book.meta.sourceIsFrench) && it.text_fr && it.text_fr.length) return it.text_fr;
@@ -739,6 +742,17 @@
     if(state.lang==="en" && it.text_en && it.text_en.length) return it.text_en;
     return it.text_ru;
   }
+  // Перевода на язык интерфейса ещё нет (book.json trPending[lang], Рипа 1603: EN/FR): вместо русского показывается
+  // оригинал (origField) с пояснением trPending[lang].note; null — перевод есть или книга так не размечена.
+  function trPending(book, it){
+    var p = book && book.meta && book.meta.trPending;
+    if(!p || !p[state.lang] || !book.meta.origField) return null;
+    var k = "text_"+state.lang;
+    return it && it[k] && it[k].length ? null : p[state.lang];
+  }
+  // книги с итальянским (или иным не французским) оригиналом: текст оригинала — поле book.meta.origField, а не text_fr
+  function origTextOf(it, book){ return book && book.meta && book.meta.origField ? it[book.meta.origField] : it.text_fr; }
+  function bookBase(book){ return book.dir || BASE+"books/"+book.slug+"/"; }
   // True when the "Original" text_fr panel would just repeat what textFor()
   // is already showing in the Translation section (lang is fr, no genuine
   // text_frtrans, and text_fr is being reused as the French original-as-
@@ -951,7 +965,9 @@
       });
     }
 
-    trackedFetch(BASE+"books/"+slug+"/book.json", "book")
+    // каталог данных: для книги из отдельного репозитория (library.json path = https://…) — её адрес, иначе books/<slug>/
+    var libEntry = (library||[]).filter(function(b){ return b.slug===slug; })[0], dataDir = libEntry ? bookDir(libEntry) : BASE+"books/"+slug+"/";
+    trackedFetch(dataDir+"book.json", "book")
       .then(function(meta){
         var ornCfg = meta.ornaments;
         var ornSlug = (ornCfg && ornCfg.enabled) ? (ornCfg.source || slug) : null;
@@ -960,7 +976,7 @@
         stageBHeadersExpected = 1 + (ornSlug ? 3 : 0);
         return Promise.all([
           Promise.resolve(meta),
-          trackedFetch(BASE+"books/"+slug+"/entries.json", "stageB"),
+          trackedFetch(dataDir+"entries.json", "stageB"),
           ornSlug ? trackedFetch(BASE+"books/"+ornSlug+"/ornaments.json", "stageB").catch(function(){ return []; })
             : Promise.resolve(null),
           ornSlug ? Promise.all([
@@ -980,10 +996,10 @@
         it.key = norm([it.fr,it.ru,it.en||"",it.group,it.group_fr,it.group_en||"",it.num,it.caption||"",
           it.legend_ru||"",it.legend_en||"",it.legend_fr||"",
           (it.attrs||[]).map(function(a){return a.what+" "+a.meaning+" "+(a.what_en||"")+" "+(a.meaning_en||"");}).join(" "),
-          (it.text_ru||[]).join(" "),(it.text_en||[]).join(" "),(it.text_fr||[]).join(" ")].join(" "));
+          (it.text_ru||[]).join(" "),(it.text_en||[]).join(" "),(it.text_fr||[]).join(" ")].join(" ")+(it.text_it ? " "+it.text_it.join(" ") : ""));
       });
       var ornSlug = meta.ornaments && meta.ornaments.source || slug;
-      var book = {slug:slug, meta:meta, items:items, byId:byId,
+      var book = {slug:slug, meta:meta, items:items, byId:byId, dir:dataDir,
         ornaments:groupOrnaments(ornList, ornSlug),
         engravings:groupEngravings(engRes, ornSlug)};
       books[slug] = book;
@@ -1151,7 +1167,7 @@
       slug = segs[0]; rest = segs.slice(1);
     }
     if(!rest.length) return {slug:slug};
-    if((slug==="iconologie" || slug==="alciato") && rest[0]==="list") return {slug:slug, view:"list"};
+    if((slug==="iconologie" || slug==="alciato" || slug==="ripa1603") && rest[0]==="list") return {slug:slug, view:"list"};
     if(slug==="audran" && rest[0]==="preface") return {slug:slug, view:"preface"};
     if(slug==="grosson" && rest[0]==="items") return {slug:slug, view:"items"};
     if(rest[0]==="about") return {slug:slug, view:"about"};
@@ -2357,7 +2373,7 @@
       if(state.filter==="withimg" && it.textOnly) return false;
       if(state.filter==="noimg" && !it.textOnly) return false;
       if(!nq) return true;
-      var k = isRipa(book) || isAlc(book) ? ripaFindKey(it) : it.key;
+      var k = isRipa(book) || isAlc(book) || isR3(book) ? ripaFindKey(it) : it.key;
       return nq.split(/\s+/).every(function(w){ return wsFind(k, w) > -1; });
     });
     if(state.sort==="ru") res.sort(function(a,b){ return titleOf(a).localeCompare(titleOf(b),state.lang==="ru"?"ru":state.lang); });
@@ -2610,7 +2626,9 @@
   function isAud(book){ return !!book && book.slug==="audran"; }
   // Альчато: тот же каркас, что у Рипы (обложка, «Эмблемы · Гравюры», лупа); данные — text.json + _translation_v2 (alcLoad).
   function isAlc(book){ return !!book && book.slug==="alciato"; }
-  function isRpLayout(book){ return isRipa(book) || isAud(book) || isAlc(book); }
+  // Рипа 1603 (ripa1603, данные — отдельный репозиторий ripa-1603): тот же каркас, что у Рипы 1677; оригинал — итальянский (book.json origField/origLang)
+  function isR3(book){ return !!book && book.slug==="ripa1603"; }
+  function isRpLayout(book){ return isRipa(book) || isAud(book) || isAlc(book) || isR3(book); }
   // Гроссон: viewer "plate" в общем каркасе книги (Таблицы · Текст · Поиск; карточка таблицы — renderGroCard)
   function isGro(book){ return !!book && book.slug==="grosson"; }
   var RIPA_CTX = {ripa:1};
@@ -2694,6 +2712,7 @@
     });
     if(it.alcTr) alcSnipParts(it).forEach(function(p){ parts.push(p); });
     else (textFor(it, book)||[]).forEach(function(p){ parts.push(p); });
+    if(isR3(book) && !trPending(book, it)) (origTextOf(it, book)||[]).forEach(function(p){ parts.push(p); });   // Рипа 1603: и итальянский оригинал
     for(var i=2;i<parts.length;i++){
       var raw = String(parts[i]||"").replace(/¶/g," "), nr = norm(raw);
       for(var k=0;k<words.length;k++){
@@ -2762,6 +2781,11 @@
       author: {ru:"Жерар Одран", en:"Gérard Audran", fr:"Gérard Audran"},
       edition: {ru:"Париж, 1683", en:"Paris, 1683", fr:"Paris, 1683"}
     },
+    ripa1603: {
+      heroPath: "cover.webp", // титульный лист издания 1603 (Heidelberg), из репозитория ripa-1603
+      author: {ru:"Чезаре Рипа", en:"Cesare Ripa", fr:"Cesare Ripa"},
+      edition: {ru:"Рим, 1603 · Лепидо Фачи", en:"Rome, 1603 · Lepido Facii", fr:"Rome, 1603 · Lepido Facii"}
+    },
     alciato: {
       heavyHero: "plates/fm0007.webp", // титульный лист (кадр 7), из репозитория nfhours/alciato (book.json heavy)
       author: {ru:"Андреа Альчато", en:"Andrea Alciato", fr:"André Alciat"},
@@ -2772,8 +2796,9 @@
     var gen = renderGen, rbSheets = [];
     restoreState(book.slug);
     var RIPA_COVER = RIPA_COVERS[book.slug] || RIPA_COVERS.iconologie;
-    var it = book.byId[RIPA_COVER.plate], hero = RIPA_COVER.heavyHero ? alcHeavy(book)+RIPA_COVER.heavyHero : RIPA_COVER.heroPath ? BASE+"books/"+book.slug+"/"+RIPA_COVER.heroPath : RIPA_COVER.hero ? BASE+"books/"+book.slug+"/img/"+RIPA_COVER.hero : (it && it.img && it.img[0] ? BASE+"books/"+book.slug+"/img/"+it.img[0].replace(/\.(jpe?g|webp)$/i,"")+"_display.webp" : "");
+    var it = book.byId[RIPA_COVER.plate], hero = RIPA_COVER.heavyHero ? alcHeavy(book)+RIPA_COVER.heavyHero : RIPA_COVER.heroPath ? bookBase(book)+RIPA_COVER.heroPath : RIPA_COVER.hero ? BASE+"books/"+book.slug+"/img/"+RIPA_COVER.hero : (it && it.img && it.img[0] ? BASE+"books/"+book.slug+"/img/"+it.img[0].replace(/\.(jpe?g|webp)$/i,"")+"_display.webp" : "");
     var nPl = book.items.filter(function(x){ return !x.textOnly && x.img && x.img.length; }).length;
+    if(isR3(book)) nPl = book.items.reduce(function(n, x){ return n+(x.img ? x.img.length : 0); }, 0);   // Рипа 1603: в сетке каждая гравюра отдельно
     var secs = isGro(book)
       ? [homeTile(hrefFor(book,"plates"), t("audTables"), t("audTablesSub",{n:groPlates(book).list.length}), false),
          homeTile(hrefFor(book,"items"), t("grItems"), t("grItemsSub",{n:book.items.length}), false),
@@ -2784,22 +2809,26 @@
       : isAud(book)
       ? [homeTile(hrefFor(book,"plates"), t("audTables"), t("audTablesSub",{n:nPl}), false),
          homeTile(hrefFor(book,"preface"), t("audPreface"), t("audPrefaceSub"), false)]
-      : [homeTile(hrefFor(book,"list"), t("rpTabArticles"), t("rpArtSub",{n:book.items.length}), false),
-         homeTile(hrefFor(book,"plates"), t("hmGallery"), t("hmGallerySub",{n:nPl}), false)].concat(forcedBook ? [] : [homeTile(motHref(book.slug), t("motTitle"), t("motSub"), false)]);
+      : [homeTile(hrefFor(book,"list"), t("rpTabArticles"), t(isR3(book) ? "r3ArtSub" : "rpArtSub",{n:book.items.length}), false),
+         homeTile(hrefFor(book,"plates"), t("hmGallery"), t("hmGallerySub",{n:nPl}), false)].concat(forcedBook || isR3(book) ? [] : [homeTile(motHref(book.slug), t("motTitle"), t("motSub"), false)]);
     var L = state.lang;
     root.innerHTML = ripaShell(book, null, "")+
       '<div class="ic-wrap ic-home ic-home-rp">'+
         '<div class="ic-top-row">'+langSwitch()+'</div>'+
         '<header class="ic-home-hero">'+
           '<div class="ic-home-txt">'+
-            '<p class="ic-kicker" lang="'+(isAlc(book) ? "la" : "fr")+'">'+esc(book.meta.title.original||"")+'</p>'+
-            '<h1 class="ic-title">'+esc(bt(isGro(book) && book.meta.libTitle ? book.meta.libTitle : book.meta.title))+'</h1>'+
+            '<p class="ic-kicker" lang="'+(isAlc(book) ? "la" : (book.meta.origLang || "fr"))+'">'+esc(book.meta.coverKicker || book.meta.title.original||"")+'</p>'+
+            '<h1 class="ic-title">'+esc(bt(book.meta.coverTitle ? book.meta.coverTitle : isGro(book) && book.meta.libTitle ? book.meta.libTitle : book.meta.title))+'</h1>'+
             '<p class="ic-home-author">'+esc(RIPA_COVER.author[L]||RIPA_COVER.author.ru)+'</p>'+
             '<p class="ic-home-ed"><span>'+esc(RIPA_COVER.edition[L]||RIPA_COVER.edition.ru)+'</span></p>'+
           '</div>'+
           '<nav class="ic-home-tiles" aria-label="'+esc(t("hmNavLabel"))+'">'+secs.join("")+'</nav>'+
           (hero ? '<figure class="ic-home-fig"><div class="ic-fig ic-fig-eng" data-src="'+esc(hero)+'"><img class="ic-eng-display" src="'+esc(hero)+'" alt="'+esc(t("engravingAlt",{title:bt(book.meta.title)}))+'"></div></figure>' : "")+
-          '<p class="ic-home-blurb">'+esc(bt(book.meta.libDesc && isGro(book) ? book.meta.libDesc : book.meta.subtitle))+'</p>'+
+          (book.meta.subtitleMore || book.meta.subtitleDraft
+            // Рипа 1603: «О книге» в несколько абзацев с пометкой «черновик» — одним блоком в той же области сетки
+            ? '<div class="ic-home-blurb ic-home-about">'+(book.meta.subtitleDraft ? '<p class="ic-home-draft">'+esc(bt(book.meta.subtitleDraft))+'</p>' : "")+
+                [bt(book.meta.subtitle)].concat(book.meta.subtitleMore ? bt(book.meta.subtitleMore).split("\n") : []).map(function(x){ return '<p>'+esc(x)+'</p>'; }).join("")+'</div>'
+            : '<p class="ic-home-blurb">'+esc(bt(book.meta.libDesc && isGro(book) ? book.meta.libDesc : book.meta.subtitle))+'</p>')+
         '</header>'+
       '</div>';
     ripaBind(book, gen, rbSheets);
@@ -2869,7 +2898,7 @@
     function rowHtml(it, showPart){
       var ttl = titleOf(it), r = null, f = null;
       if(hmW.length){
-        f = [{t:ttl, vis:true, lang:state.lang}, {t:it.fr||"", vis:alc || state.lang!=="fr", lang:alc ? "la" : "fr"}];
+        f = [{t:ttl, vis:true, lang:state.lang}, {t:it.fr||"", vis:alc || state.lang!=="fr" || !!book.meta.origLang, lang:alc ? "la" : (book.meta.origLang || "fr")}];
         var seen = {}; seen[norm(ttl)] = 1; seen[norm(it.fr||"")] = 1;
         [["ru", it.ru], ["en", it.en], ["fr", it.name_fr]].forEach(function(p){ var k = norm(p[1]); if(p[1] && !seen[k]){ seen[k] = 1; f.push({t:p[1], vis:false, lang:p[0]}); } });
         r = hfMatch(f, hmW.length, norm, function(s, w){ var p = wsFind(s, hmW[w]); return p >= 0 ? [p, hmW[w].length] : null; });
@@ -2882,7 +2911,7 @@
             (it.fr ? '<span class="ic-alc-rla" lang="la">'+(r ? hfMark(it.fr, r.sp[1]) : esc(it.fr))+'</span>' : "")+(r && r.cap >= 0 ? hfCaption(f[r.cap], r.sp[r.cap]) : "")+'</span>'+
           '<span class="ic-rp-pg">'+esc(alcPageLbl(it))+'</span></li>';
       }
-      var fr = state.lang!=="fr" && it.fr ? ' <span class="ic-tv-it ic-rp-fr" lang="fr">'+(r ? hfMark(it.fr, r.sp[1]) : esc(it.fr))+'</span>' : "";
+      var fr = (state.lang!=="fr" || book.meta.origLang) && it.fr ? ' <span class="ic-tv-it ic-rp-fr" lang="'+(book.meta.origLang || "fr")+'">'+(r ? hfMark(it.fr, r.sp[1]) : esc(it.fr))+'</span>' : "";
       return '<li class="ic-row-item" tabindex="0" role="link" data-id="'+it.id+'" data-anchor="'+it.id+'">'+
         '<span class="ic-rp-t"><span class="ic-tv-ru">'+(r ? hfMark(ttl, r.sp[0]) : esc(ttl))+ripaFlag(it)+'</span>'+fr+(r && r.cap >= 0 ? hfCaption(f[r.cap], r.sp[r.cap]) : "")+'</span>'+
         '<span class="ic-rp-pg">'+(showPart ? '<small>'+esc(t("partN",{n:it.part}))+'</small>' : "")+esc(it.page)+'</span></li>';
@@ -2902,7 +2931,7 @@
     }
     function fillRaw(){
       var res = filtered(book), nq = state.q.trim(), grouped = state.sort==="book" && !nq;
-      hmW = isRipa(book) || alc ? norm(nq).split(/\s+/).filter(Boolean) : [];
+      hmW = isRipa(book) || alc || isR3(book) ? norm(nq).split(/\s+/).filter(Boolean) : [];
       var showPart = multi && (state.sort==="ru" || (!grouped && state.filter!=="1" && state.filter!=="2"));
       findCount = res.length;
       // «Найдено: N» — только при активном фильтре или выбранной части
@@ -2986,9 +3015,9 @@
   /* ----- «Гравюры» ----- */
   // Миниатюр у Рипы пока нет (см. отчёт): сетка берёт готовые *_display.webp, ленивая загрузка;
   // рамка фиксированной пропорции, чтобы lazy-картинки вне экрана не грузились разом.
-  function ripaThumb(book, it){
-    var src = (it.img||[])[0]; if(!src) return "";
-    return BASE+"books/"+book.slug+"/thumb/"+src.replace(/\.(jpe?g|webp)$/i,"")+"_t.webp";
+  function ripaThumb(book, it, k){
+    var src = (it.img||[])[k||0]; if(!src) return "";
+    return bookBase(book)+"thumb/"+src.replace(/\.(jpe?g|webp)$/i,"")+"_t.webp";
   }
   /* ----- Одран: «Предисловие» (предисловие + предуведомление): текст на языке интерфейса, сканы и транскрипция — как у глав Картари ----- */
   function loadAudPreface(book, cb){
@@ -3039,18 +3068,20 @@
       var k = alc ? it.sec : aud ? (it.group || "") : it.part;   // Альчато: по разделам, только вырезанные гравюры   // Одран: группы по статуям, в порядке книги
       if(!byPart[k]){ byPart[k] = []; order.push(k); }
       byPart[k].push(it);
+      if(isR3(book)) for(var g = 1; g < it.img.length; g++) byPart[k].push({it:it, k:g});   // Рипа 1603: вторая гравюра статьи — своей плиткой
     });
     if(!aud && !alc) order = Object.keys(byPart).sort();
     var html = order.map(function(pn){
       var head = alc ? '<h2 class="ic-pl-h">'+esc(alcSecName(book, byPart[pn][0]))+'</h2>' : aud ? '<h2 class="ic-pl-h">'+esc(groupOf(byPart[pn][0]))+'</h2>' : (multi ? '<h2 class="ic-pl-h">'+esc(partLabel(book,+pn))+'</h2>' : "");
       return head+'<ul class="ic-gal ic-gal-grid'+(aud ? " ic-gal-aud" : "")+(alc ? " ic-gal-alc" : "")+'">'+byPart[pn].map(function(it){
-        return '<li><a class="ic-gal-item" href="'+esc(hrefFor(book,it.id))+'" data-id="'+esc(it.id)+'" data-anchor="'+esc(it.id)+'"><span class="ic-gal-img ic-rp-gimg"><img loading="lazy" decoding="async" src="'+esc(alc ? alcThumbSrc(book,it) : ripaThumb(book,it))+'" alt=""></span>'+
+        var gk = it.it ? it.k : 0; if(it.it) it = it.it;
+        return '<li><a class="ic-gal-item" href="'+esc(hrefFor(book,it.id))+'" data-id="'+esc(it.id)+'" data-anchor="'+esc(it.id+(gk ? "-"+gk : ""))+'"><span class="ic-gal-img ic-rp-gimg"><img loading="lazy" decoding="async" src="'+esc(alc ? alcThumbSrc(book,it) : ripaThumb(book,it,gk))+'" alt=""></span>'+
           '<span class="ic-gal-cap">'+esc(titleOf(it))+'<small class="ic-gal-pg">'+(aud ? esc(t("audTblAbbr"))+' '+esc(it.num) : esc(t("pageAbbr"))+' '+esc(alc ? alcPageLbl(it) : it.page))+'</small></span></a></li>';
       }).join("")+'</ul>';
     }).join("");
     root.innerHTML = ripaShell(book, "plates", "")+
       '<div class="ic-wrap ic-rp'+(aud ? " ic-rp-aud" : "")+'"><div class="ic-top-row">'+langSwitch()+'</div>'+
-        '<header class="ic-head"><p class="ic-kicker">'+esc(bt(book.meta.title))+'</p><h1 class="ic-h-fr">'+esc(aud ? t("audTables") : t("hmGallery"))+'</h1>'+(aud ? '<p class="ic-sub ic-aud-intro">'+esc(t("audUnits"))+'</p>' : "")+'</header>'+html+'</div>';
+        '<header class="ic-head"><p class="ic-kicker">'+esc(bt(book.meta.coverTitle || book.meta.title))+'</p><h1 class="ic-h-fr">'+esc(aud ? t("audTables") : t("hmGallery"))+'</h1>'+(aud ? '<p class="ic-sub ic-aud-intro">'+esc(t("audUnits"))+'</p>' : "")+'</header>'+html+'</div>';
     ripaBind(book, gen, rbSheets);
     root.querySelectorAll(".ic-gal").forEach(function(g){ g.addEventListener("click", function(e){
       var a = e.target.closest(".ic-gal-item");
@@ -4217,7 +4248,39 @@
       th.onload = function(){ if(th.naturalWidth && !im.getAttribute("width")){ im.setAttribute("width", th.naturalWidth); im.setAttribute("height", th.naturalHeight); } fin(); };
       th.onerror = fin;
       if(!src){ fin(); return; }
-      th.src = BASE+"books/"+book.slug+"/thumb/"+src.replace(/\.(jpe?g|webp)$/i,"")+"_t.webp";
+      th.src = bookBase(book)+"thumb/"+src.replace(/\.(jpe?g|webp)$/i,"")+"_t.webp";
+    });
+  }
+  // Рипа 1603: в тексте статьи отсылки «Смотри «…»» / «Vedi …» — ссылки на статью (entries.json links_ru/links_it:
+  // [до, слово, id] — ссылкой становится «слово», найденное после «до»), пометы [?N]/[?] — значок «°» с пояснением,
+  // как у Картари (openQm): по-русски — из «Сомнительных мест» перевода (qm_ru), в итальянском — t("qmIt").
+  function r3Decorate(book, it, box, lang){
+    if(!box) return;
+    var links = (lang === "it" ? it.links_it : it.links_ru) || [];
+    function textNodes(){ var w = document.createTreeWalker(box, NodeFilter.SHOW_TEXT, null), n, a = []; while((n = w.nextNode())){ if(!n.parentNode.closest("a,.ic-qm")) a.push(n); } return a; }
+    links.forEach(function(l){
+      if(!book.byId[l[2]]) return;
+      var nodes = textNodes();
+      for(var i = 0; i < nodes.length; i++){
+        var ix = nodes[i].data.indexOf(l[0]+l[1]); if(ix < 0) continue;
+        var r = document.createRange(); r.setStart(nodes[i], ix+l[0].length); r.setEnd(nodes[i], ix+l[0].length+l[1].length);
+        var a = document.createElement("a"); a.className = "ic-see"; a.href = hrefFor(book, l[2]); r.surroundContents(a);
+        return;
+      }
+    });
+    textNodes().forEach(function(n){
+      var rx = /\[\?(\d*)\]/g, m, last = 0, s = n.data, frag = null;
+      while((m = rx.exec(s))){
+        frag = frag || document.createDocumentFragment();
+        if(m.index > last) frag.appendChild(document.createTextNode(s.slice(last, m.index)));
+        var note = lang === "it" ? t("qmIt") : ((it.qm_ru || {})[m[1]] || "");
+        var b = document.createElement("button"); b.type = "button"; b.className = "ic-qm"; b.textContent = "°";
+        b.setAttribute("aria-label", t("qmLabel")); b.setAttribute("aria-expanded", "false"); b.setAttribute("data-qm", note);
+        frag.appendChild(b); last = rx.lastIndex;
+      }
+      if(!frag) return;
+      if(last < s.length) frag.appendChild(document.createTextNode(s.slice(last)));
+      n.parentNode.replaceChild(frag, n);
     });
   }
   function ripaAnchors(){
@@ -4417,8 +4480,8 @@
     }
     if(mctx){ prev = mctx.prev ? mctx.prev.it : null; prevB = mctx.prev ? mctx.prev.book : book; next = mctx.next ? mctx.next.it : null; nextB = mctx.next ? mctx.next.book : book; }
     var pos = it.part ? t("position",{part:it.part,page:it.page}) : t("positionPage",{page:it.page});
-    var imgBase = BASE+"books/"+book.slug+"/img/";
-    var pagesBase = BASE+"books/"+book.slug+"/"+(book.meta.pagesDir || "pages/");
+    var imgBase = bookBase(book)+"img/";
+    var pagesBase = bookBase(book)+(book.meta.pagesDir || "pages/");
     // A cut engraving (books/<slug>/engravings/, matched to this article by
     // printed page) replaces the old page-scan figure when there is one:
     // the "_display.webp" file (real transparency: paper clear, line opaque)
@@ -4452,7 +4515,9 @@
       var meaning = state.lang==="fr" ? (a.meaning_frtrans || a.meaning_en || a.meaning) : state.lang==="en" && a.meaning_en ? a.meaning_en : a.meaning;
       return '<li><b>'+esc(what)+'</b><span>'+esc(meaning)+'</span></li>';
     }).join("");
-    var translArr = textFor(it, book);
+    var translArr = textFor(it, book), pend = trPending(book, it);
+    // Рипа 1603: первый абзац текста — «§заголовок статьи», он уже стоит в шапке карточки
+    if(isR3(book) && translArr && translArr[0] && String(translArr[0]).charAt(0)==="§") translArr = translArr.slice(1);
     var headHtml = headpieceHtml(book, it);
     var tailHtml = tailpieceHtml(book, it);
     var dropHtml = translArr && translArr.length ? dropcapFor(book, it, translArr[0]) : null;
@@ -4461,7 +4526,7 @@
     if(chEx) transl = chEx.html;
     var showOrig = book.meta.showOriginal !== false;
     var hasScans = showOrig && it.scans && it.scans.length;
-    var hasFr = showOrig && !book.meta.frIsTranslation && it.text_fr && it.text_fr.length && !fuOrigIsDup(it, book);
+    var hasFr = showOrig && (book.meta.origField ? !!(origTextOf(it, book)||[]).length && !pend : !book.meta.frIsTranslation && it.text_fr && it.text_fr.length && !fuOrigIsDup(it, book));
     var plateLink = (book.meta.viewer==="plate" && it.plate!=null)
       ? '<p class="ic-plate-link"><a href="'+esc(hrefFor(book,"plate/"+it.plate))+'">'+t("plateLink")+'</a></p>' : "";
     var fieldsHtml = "";
@@ -4511,7 +4576,7 @@
         (fieldsHtml?'<section class="ic-sec"><h3>'+t("infoSec")+'</h3><ul class="ic-attrs">'+fieldsHtml+'</ul></section>':"")+
         (attrs?'<section class="ic-sec"><h3>'+t("whatSec")+'</h3><ul class="ic-attrs">'+attrs+'</ul></section>':"")+
         (isRipa(book) ? motCardSection(book, it, renderGen) : "")+
-        (transl?'<section class="ic-sec"><h3>'+t("translSec")+'</h3><div class="ic-text">'+transl+'</div>'+(chEx?chEx.more:"")+(groNoteOf(it)?'<p class="ic-gro-note"><b>'+esc(t("grNote"))+'.</b> '+esc(groNoteOf(it))+'</p>':"")+'</section>':"")+
+        (transl?'<section class="ic-sec"><h3>'+(pend ? esc(pend.head) : t("translSec"))+'</h3>'+(pend ? '<p class="ic-tr-pending">'+esc(pend.note)+'</p>' : "")+'<div class="ic-text"'+(pend ? ' lang="'+esc(book.meta.origLang || "it")+'"' : "")+'>'+transl+'</div>'+(chEx?chEx.more:"")+(groNoteOf(it)?'<p class="ic-gro-note"><b>'+esc(t("grNote"))+'.</b> '+esc(groNoteOf(it))+'</p>':"")+'</section>':"")+
         ((hasScans||hasFr)?renderOriginal(it,book):"")+
         (!imgs && !transl ? '<div class="ic-missing"><b>'+t("missing")+'</b><br>'+t("missingAt",{part:it.part,page:esc(it.page)})+'</div>':"")+
         (transl?tailHtml:""))+
@@ -4538,7 +4603,8 @@
       if(alc && e.target.closest && e.target.closest(".ic-alc-fld")) return; // текст перевода выделяется, не открывает просмотр
       if(alc){ openImgFull((book.alc.pages[it.id]||[]).map(function(pg){ return alcHeavy(book)+"pages/"+pg[0]+"_full.webp"; }), titleOf(it), {at:+f.getAttribute("data-k"), cls:"ic-svx-alc"}); return; }
       if(rp) openImgFull(f.getAttribute("data-src"), titleOf(it)); else lightbox(f.getAttribute("data-src")); }); });
-    if(showOrig && (hasScans||hasFr)) bindOriginal(it, pagesBase);
+    if(showOrig && (hasScans||hasFr)) bindOriginal(it, pagesBase, null, book);
+    if(isR3(book)) r3Decorate(book, it, root.querySelector(".ic-rp .ic-sec .ic-text"), pend ? "it" : "ru");
     if(rp){
       var gen = renderGen;
       // «Скан» в строке раздела: раскрывает/сворачивает панель оригинала (скан/текст) и показывает её
@@ -6651,7 +6717,7 @@
   /* ---------- раздел «Оригинал»: скан / французский текст ---------- */
   function renderOriginal(it,book){
     var hasScans = it.scans && it.scans.length;
-    var hasFr = !(book && book.meta && book.meta.frIsTranslation) && it.text_fr && it.text_fr.length && !fuOrigIsDup(it, book);
+    var hasFr = book && book.meta && book.meta.origField ? !!(origTextOf(it, book)||[]).length && !trPending(book, it) : !(book && book.meta && book.meta.frIsTranslation) && it.text_fr && it.text_fr.length && !fuOrigIsDup(it, book);
     var defaultView = hasScans ? "scan" : "text";
     return '<details class="ic-details ic-original"><summary>'+t("originalSec")+'</summary>'+
       '<div class="ic-orig-body" data-loaded="0">'+
@@ -6663,13 +6729,14 @@
       '</div>'+
     '</details>';
   }
-  function bindOriginal(it, pagesBase, container){
+  function bindOriginal(it, pagesBase, container, book){
     var det = (container||root).querySelector(".ic-original");
     if(!det) return;
     var body = det.querySelector(".ic-orig-body");
     var view = det.querySelector(".ic-orig-view");
     var page = 0;
     function textHtml(){
+      if(book && book.meta && book.meta.origField) return '<div class="ic-text ic-fr-text" lang="'+esc(book.meta.origLang || "it")+'">'+paraHtml(origTextOf(it, book))+'</div>';
       return '<div class="ic-text ic-fr-text">'+paraHtml(it.text_fr)+'</div>';
     }
     function scanHtml(){
@@ -6691,6 +6758,7 @@
     function draw(v){
       view.setAttribute("data-view", v);
       view.innerHTML = v==="scan" ? scanHtml() : textHtml();
+      if(v!=="scan" && isR3(book)) r3Decorate(book, it, view.querySelector(".ic-text"), "it");
       if(v==="scan"){
         var frame = view.querySelector(".ic-scan-frame");
         if(frame) frame.addEventListener("click",function(){ lightbox(frame.getAttribute("data-src")); });

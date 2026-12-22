@@ -21,6 +21,8 @@ BIND = {"img", "bind_method", "bind_conf"}
 # названия (шаг 3, titles.py): title_printed правится у 80 статей, остальные поля новые; text_ru - шаг 4
 NAMES = {"fr", "name_fr", "ru", "en", "title_printed", "text_ru"}
 NEW = {"text_it", "text_it_dipl", "text_src", "head_src", "note_split", "plate_titles"}
+# поля для сайта (tools/build_ripa1603.py site) — пересобираются из text_ru и прочего, в сверку «старые поля» не входят
+SITE = {"part", "num", "flag", "group", "group_fr", "group_page", "scans", "caption", "qm_ru", "links_ru", "links_it", "page_site"}
 
 
 def book(name):
@@ -144,7 +146,7 @@ def main():
     # 6. старые поля не изменены
     if arg("--old"):
         O = json.load(open(arg("--old"), encoding="utf-8"))["items"]
-        cut = lambda L: [{k: x for k, x in e.items() if k not in NEW | BIND | NAMES} for e in L if e["id"] not in ADDED]
+        cut = lambda L: [{k: x for k, x in e.items() if k not in NEW | BIND | NAMES | SITE} for e in L if e["id"] not in ADDED]
         res["old_fields_intact"] = cut(E) == cut(O)
         was = {e["id"]: e.get("title_printed") for e in O}
         res["title_printed_changed"] = sum(e.get("title_printed") != was.get(e["id"]) for e in E if e["id"] not in ADDED)
