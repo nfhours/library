@@ -5,8 +5,8 @@
     python3 build_ru.py ~/Projects/ripa-1603 [--check] [id ...]
 
 Без id - все файлы ru/r*.md. --check - только проверка, ничего не пишет. Статьи без файла не трогаются.
-Проверяется по RULES.md: абзацы 1 к 1 с text_it, заголовок = ru из entries.json, оригинал цитат дословно,
-число строк стиха, сплошная нумерация помет [?N] и пояснения к ним, запрещённая разметка.
+Проверяется по RULES.md: абзацы 1 к 1 с text_it, заголовок = ru из entries.json, на каждую цитату ¶ один блок
+только с переводом (правило 12), число строк стиха, сплошная нумерация помет [?N] и пояснения к ним, запрещённая разметка.
 """
 import json
 import os
@@ -39,12 +39,12 @@ def check(e, nums, ru, marks, stray):
         if a.startswith("§") != b.startswith("§"):
             err.append(f"[{n}] знак § не совпадает")
         qa, qb = a.split("¶")[1:], b.split("¶")[1:]
-        if len(qb) != 2 * len(qa):
-            err.append(f"[{n}] цитат в оригинале {len(qa)}, блоков ¶ в переводе {len(qb)} (нужно {2 * len(qa)})")
+        if len(qb) != len(qa):
+            err.append(f"[{n}] цитат в оригинале {len(qa)}, блоков ¶ в переводе {len(qb)} (нужно {len(qa)}, только перевод)")
             continue
-        for q, (o, t) in zip(qa, zip(qb[::2], qb[1::2])):
-            if q.strip() != o.strip():
-                err.append(f"[{n}] оригинал цитаты изменён: «{o.strip()[:50]}»")
+        for q, t in zip(qa, qb):
+            if q.strip() and q.strip() == t.strip():
+                err.append(f"[{n}] оригинал цитаты вместо перевода: «{t.strip()[:50]}»")
             lt = t.strip().split(" / ")
             if AUTHOR.match(lt[-1]):
                 lt.pop()

@@ -12,6 +12,7 @@
 | 0023 | Tavola_08 | Perseucranza | Perseueranza | перепутанная буква |
 | 0038 | 13 | Annone | Ammone | перестановка/замена букв |
 | 0063 | 38 | couosciuta | conosciuta | перепутанная буква |
+| 0067 | 42 | delle le | delle | прочее |
 | 0067 | 42 | qnel | quel | перепутанная буква |
 | 0078 | 53 | dannno | danno | лишняя буква |
 | 0097 | 72 | Comedin | Comedia | перепутанная буква |
@@ -19,6 +20,8 @@
 | 0158 | 137 | tartarco | tartareo | перепутанная буква |
 | 0161 | 140 | trattaio | trattato | перепутанная буква |
 | 0161 | 140 | done | doue | перепутанная буква |
+| 0163 | 142 | grand'lai | grand'ali | перестановка букв |
+| 0165 | 144 | del | de | лишняя буква |
 | 0171 | 150 | oon | con | перепутанная буква |
 | 0183 | 162 | qeustion | question | перестановка букв |
 | 0189 | 168 | apparentenente | apparentemente | перепутанная буква |
@@ -30,6 +33,7 @@
 | 0244 | 223 | souo | sono | перепутанная буква |
 | 0251 | 230 | iugiuria | ingiuria | перепутанная буква |
 | 0254 | 233 | sosteguo | sostegno | перепутанная буква |
+| 0265 | 244 | visi | vrsi | перепутанная буква |
 | 0271 | 250 | Genona | Genoua | перепутанная буква |
 | 0278 | 257 | Franceco | Francesco | пропущена буква |
 | 0278 | 257 | Imperaratrici | Imperatrici | прочее |
@@ -39,10 +43,9 @@
 | 0310 | 289 | riccameute | riccamente | перепутанная буква |
 | 0316 | 295 | lusuria | lussuria | пропущена буква |
 | 0321 | 300 | alcuaa | alcuna | перепутанная буква |
-| 0340 | 319 | faettando | saettando | перепутанная буква |
-| 0340 | 319 | faettatori | saettatori | перепутанная буква |
 | 0342 | 321 | hauese | hauesse | пропущена буква |
 | 0345 | 324 | l'inueruo | l'inuerno | перепутанная буква |
+| 0349 | 328 | diasono | diafano | перестановка/замена букв |
 | 0369 | 348 | connien | conuien | перепутанная буква |
 | 0372 | 351 | mauo | mano | перепутанная буква |
 | 0380 | 359 | Minerba | Minerua | перепутанная буква |

@@ -1566,7 +1566,7 @@ Il pauone significa l'arroganza essere vna spetie di superbia, & il dito alto l'
 [ЗАГОЛОВОК: ARITMETICA.]
 [ИНИЦИАЛ: D]ONNA di bello aspetto,nella destra mano tiene vn vncino di ferro , nella sinistra vna tauola imbiancata , & nell'estremo del vestimento vi sarà scritto PAR, & IMPAR.
 La bellezza sarà inditio della perfettione de i numeri , de i quali credeuano alcuni Filosofi , che tutte le cose si componessero,& Dio, dal quale non può proceder cosa , che non sia perfetta, il tutto fece in numero,in peso , & in misura , & questo è il vero soggetto dell'Aritmetica.
-L'vncino di ferro , & la tauola imbiancata dimostrano , che con quelli istromenti si fa la cagione in diuersi generi d'essere , & le cose composte per lo numero, peso , & misura de gli Elementi.
+L'vncino di ferro , & la tauola imbiancata dimostrano , che con quelli istromenti si sa la cagione in diuersi generi d'essere , & le cose composte per lo numero, peso , & misura de gli Elementi.
 Il motto *Par, & Impar* dichiara che cosa sia quella che dà tutta la diuersità de gli accidenti à quest'arte, & tutte le dimostrationi.
 [ЗАГОЛОВОК: Aritmetica.]
 [ИНИЦИАЛ: D]Onna,che in ambedue le mani tenga vna Tauola da numeri , & vna altra vicino à i piedi per terra.
@@ -1642,7 +1642,7 @@ E ancora la pallidezza effetto di timore , il quale sta sempre abondan-
 
 tissimo nelle viscere dell'huomo auaro, non si fidando d'alcuno, & molte volte a pena di se medesimo per la gelosia,che hà di non perdere vna minima particella di quello, che possiede.
 L'habito seruile , & sozzo, & la catena d'oro acconcia nella maniera , che dicemmo,è segno manifesto dell'ignobile, & vil seruitù dell'auaro.
-La scritta della fronte , ci dichiara , che l'huomo auaro in tutte le sue attioni si scuopre per quello,che è,ne si fa celare in alcuna cosa . Et per osseruarsi questo costume ne gli schiaui, si mostra la conditione de gl'auari, medesimamente schiaui della ricchezza .
+La scritta della fronte , ci dichiara , che l'huomo auaro in tutte le sue attioni si scuopre per quello,che è,ne si sa celare in alcuna cosa . Et per osseruarsi questo costume ne gli schiaui, si mostra la conditione de gl'auari, medesimamente schiaui della ricchezza .
 La catena dell'oro , che si tira dietro,ci mostra , che i tesori, & le gran facoltà , a chi ben considera , sono peso faticosissimo , & impaccio molto noioso , & il fanciullo scacciato mostra , che non è alcuno veramente auaro , che non sia insieme crudele . Et essendo la Maestà di Dio solita d'arricchire più l'vno,che l'altro, acciò non manchi l'occasione d'operare virtuosamente in tutti li stati , secondo la vocatione di ciascuno , l'auaro preuertendo quest'ordine , più tosto lascia marcire con ingordi disegni quello, che hà, che l'adoprarlo, a souuenimento de'bisognosi.
 [ЗАГОЛОВОК: Auaritia.]
 [ИНИЦИАЛ: D]Onna mal vestita , scapigliata , & scalza,nella destra mano terrà vn rospo, & con la sinistra vna borsa serrata.
@@ -1663,7 +1663,7 @@ Il lupo, come racconta Christofaro Landino,è animale auido, & vora-
 
 [ЗАГОЛОВОК: AVARITIA.]
 [ГРАВЮРА: без подписи]
-ce , il quale non solamente fa preda aperta dell'altrui , ma ancora con aguati, & insidie furtiuamente, & se non è scoperto da pastori, ò da cani, non cessa fino à tanto,che tutto il gregge rimanga morto,dubitando sempre di nó hauere preda à bastanza,così l'auaro hora con fraude,& inganno, hora con aperte rapine toglie l'altrui, ne però puo accumular tanto, che la voglia si satij .
+ce , il quale non solamente fa preda aperta dell'altrui , ma ancora con aguati, & insidie furtiuamente, & se non è scoperto da pastori, ò da cani, non cessa sino à tanto,che tutto il gregge rimanga morto,dubitando sempre di nó hauere preda à bastanza,così l'auaro hora con fraude,& inganno, hora con aperte rapine toglie l'altrui, ne però puo accumular tanto, che la voglia si satij .
 Dipingesi a guisa dell'idropico ; perche , si come questo non ammorza mai la sete per lo bere,ma l'accresce,così l'auaritia tanto cresce nell'huomo, quanto crescano i tesori,però disse Oratio nell'Ode.
 Crescit indulgens sibi dirus hydropus
 Nec sitim pellit, nisi causa morbi
@@ -1690,7 +1690,7 @@ Non nisi qui frugi est , possidet ullus opes
 Tu mihi diues eris, qui nequo tẽpore partis
 Diuitijs egeas, Pontice semper eges.
 [ЗАГОЛОВОК: Auaritia.]
-[ИНИЦИАЛ: S]I dipinge da gli antichi Tantalo in vn fiume coperto dall' acqua fino alla gola , al quale sopra la testa pende vn'albero carico di frutti, in modo ch'egli non possa arriuare con le mani a i frutti per satiar la fame , ne al fiume per smorzarsi la sete, secondo il detto d'Oratio.
+[ИНИЦИАЛ: S]I dipinge da gli antichi Tantalo in vn fiume coperto dall' acqua sino alla gola , al quale sopra la testa pende vn'albero carico di frutti, in modo ch'egli non possa arriuare con le mani a i frutti per satiar la fame , ne al fiume per smorzarsi la sete, secondo il detto d'Oratio.
 *Tantalus à labris sitiens fugientia captat,* *Flumina* ; con quel che segue, & similmente Petronio Poeta, come riferisce Pierio Valeriano nel libro 35. nella parola pedes , così dice.
 Qui nec bibit inter aquas, nec poma potentia carpit
 Tantalus infelix,quem sua vita premunt.
@@ -1728,9 +1728,9 @@ Pierio Valeriano nel 44.libro dice , che quelli,che anticamente operauano gl'Aug
 Però à noi Christiani non è lecito credere alle vanità de gl'auguri.
 [ЗАГОЛОВОК: Augurio cattiuo.]
 *Secondo la medesima opinione.*
-[ИНИЦИАЛ: H]Vomo vecchio , vestito del color,che hanno le foglie, quando l'albero da segno di seccarsi,in mano terrà vna mustela,& per l'aria dalla sinistra banda vi farà vna cornacchia.
+[ИНИЦИАЛ: H]Vomo vecchio , vestito del color,che hanno le foglie, quando l'albero da segno di seccarsi,in mano terrà vna mustela,& per l'aria dalla sinistra banda vi sarà vna cornacchia.
 Il color del vestito dimostra, che il cattiuo augurio si stima, che venga per la vicinanza di qualche mal soprastãte, come le foglie de l'alberi, che perdon'il colore,quando il troco perde le virtù; della mustela disse l'Alc.
-Quicquid agis mustela tibi si occurrat,omitte; Signa malę hęc fortus bestiæ praua gerunt.
+Quicquid agis mustela tibi si occurrat,omitte; Signa malę hęc sortus bestiæ praua gerunt.
 
 Колонтитул: DI CESARE RIPA. 33
 Кустод: Il me-
@@ -1777,7 +1777,7 @@ Si rappresenta Matrona, perche l'età matura hà in se propriamente auttorità; 
 
 ## Скан 0061 · с. 36
 
-Si pinge sedendo, perche il sedere è proprio de'Prencipi, e Magistrati, per il qual atto si mostra auttorità, & insieme quiete, e tranquillità d'animo, percioche le cose, che ricercano grauità, non si deuono trattare, se non con matura sessione, così auuiene ne'Giudici, i quali hauendo potestà, & auttorità di decidere, assoluere, e condannare, ciò non possono legitimamente esseguire per sentenza, se non sedono, come dice la legge 2. §. in bonorum ff. quis ordo in bon. poss. feru.
+Si pinge sedendo, perche il sedere è proprio de'Prencipi, e Magistrati, per il qual atto si mostra auttorità, & insieme quiete, e tranquillità d'animo, percioche le cose, che ricercano grauità, non si deuono trattare, se non con matura sessione, così auuiene ne'Giudici, i quali hauendo potestà, & auttorità di decidere, assoluere, e condannare, ciò non possono legitimamente esseguire per sentenza, se non sedono, come dice la legge 2. §. in bonorum ff. quis ordo in bon. poss. seru.
 Si veste d'habito pomposo, e risplendente, perche tale è chi ha potestà sopra gl'altri nel conspetto de gl'huomini, oltre che le vesti, e pietre pretiose per se dimostrano auttorità, & honore in chi le porta.
 Le chiaui denotano l'auttorità, e potestà spirituale, come benissimo lo dimostra Christo Nostro Signore, & Redentore, quando per mezzo d'esse diede quella suprema auttorità a San Pietro dicendo: *Et tibi dabo claues regni Cœlorum, & quodcumque ligaueris super terram, erit ligatum & in Cœlis, & quodcumque solueris super terram, erit solutum, & in Cœlis. Matth. cap. 16.*
 Tiene dette chiaui nella destra, perche la potestà spirituale è la principale, è più nobile di tutte l'altre, quanto è più nobile l'anima del corpo, & non è alcuno, che non sia suddito a quella del sommo Pontefice Vicario di Christo in terra, il quale: *dicitur habere plenitudinem potestatus*, secondo il Canone al cap. *qui se scit 2. q. 6.*
@@ -1826,7 +1826,7 @@ Lo stare inginocchione, & con le mani giunte, mostra, che questo pianto, & quest
 E la fame, & la fete della Giustitia.
 *Beati, qui esuriunt, & sitiunt iustitiam.* Cioè, che sono molto desiderosi del viuere virtuoso, & del ben oprare, di ministrare Giustitia à ciascuno, facendo opera, che gli empij siano puniti, & essaltati i buoni.
 [ИНИЦИАЛ: S]I farà donzella, che tenga vn paio di bilancie & vgualmente pesando, & vi sia vn diauolo in atto di volerle prendere, & ella con vna spada, che tiene dall'altra mano lo scaccia, il motto sarà: *Esurientes impleuit bonis*, parole di Maria Vergine nella sua canzone.
-La Giustitia è vna costante, & perpetua volontà di rendere a ciascuno quello, che gli si deue. Però appartiene a questa beatitudine tanto la fete della giustitia legale, che è bene euidentissimo, & che abbraccia tutti gl'altri beni; quanto il desiderio di vedere esseguita quella, che s'aspetta da legittimi Tribunali, & così l'insegna Nostro Signore, per virtù degna della beatitudine eterna.
+La Giustitia è vna costante, & perpetua volontà di rendere a ciascuno quello, che gli si deue. Però appartiene a questa beatitudine tanto la sete della giustitia legale, che è bene euidentissimo, & che abbraccia tutti gl'altri beni; quanto il desiderio di vedere esseguita quella, che s'aspetta da legittimi Tribunali, & così l'insegna Nostro Signore, per virtù degna della beatitudine eterna.
 Le bilancie notano per se stesse metaforicamente la giustitia, perche, come esse aggiustano le cose graui, & materiali, così ella, che è virtù, aggiusta i beni dell'animo, & pon regola all'attioni dell'huomo.
 Nella donzella si notano le qualità di quella giustitia, della quale si deue hauere fame, & sete.
 Et si fa giouane, per mostrare, che non si deue molto tardare, ma metterla in esecutione, oue, & come bisogna. Il diauolo si figura per lo vitio che ci stimola continuamente per farci torcere dalla via della giustitia, ma facilmente si scaccia con la tagliente spada del Zelo di Dio, & il pre-
@@ -1843,7 +1843,7 @@ mio di questi, secondo che ci esprime il motto, è l'essere satiati di cibi che 
 E la mondezza di cuore, cioè hauere il cuore libero dalle passioni, & dalle disordinate affettioni.
 *Beati mundo corde, quoniam ipsi Deum videbunt.*
 [ИНИЦИАЛ: V]Na donna, che sparga lagrime di pianto, sopra vn cuore, che tiene in mano.
-La mondezza del cuore fu presa da Christo N. S. per l'innocenza, la quale è mondezza dell'anima, & si dice esser nel cuore, quando esso non è occupato da mali pensieri, ouero da affetti contrarij alla virtù, & si mostra, che non possa intendere della mondezza esteriore con le lagrime, le quali sono la vera medicina de gl'vlceri dell'anima, come si ha per molti luoghi della Sacra Scrittura. Il premio della mondezza del cuore farà vedere Dio inuisibile à gli occhi corporali, li quali quando sono ben purgati vedono solo gl'accidenti sensibili, oue quelli della mente s'abbassano, come nel motto s'accenna.
+La mondezza del cuore fu presa da Christo N. S. per l'innocenza, la quale è mondezza dell'anima, & si dice esser nel cuore, quando esso non è occupato da mali pensieri, ouero da affetti contrarij alla virtù, & si mostra, che non possa intendere della mondezza esteriore con le lagrime, le quali sono la vera medicina de gl'vlceri dell'anima, come si ha per molti luoghi della Sacra Scrittura. Il premio della mondezza del cuore sarà vedere Dio inuisibile à gli occhi corporali, li quali quando sono ben purgati vedono solo gl'accidenti sensibili, oue quelli della mente s'abbassano, come nel motto s'accenna.
 [ЗАГОЛОВОК: BEATITVDINE SESTA.]
 E la Misericordia.
 *Beati Misericordes.* Cioè quelli, che hanno compassione alle miserie de'prossimi, & potendo le solleuano.
@@ -1864,7 +1864,7 @@ pane, & ne fà parte a i fanciulli, per se stessi impotenti a procurarselo per a
 E l'esser pacifico.
 *Beati pacifici, quoniam filij Dei vocabuntur.*
 [ИНИЦИАЛ: D]Onna, che sotto a i piedi tenga alcune spade, elmi, scudi, & altre armi rotte, con vna mano tiene vn ramo d'oliuo col motto: *Confregit arcum, scutum, gladium, & bellum.*
-Grado di Beatitudine assai grande è di coloro, che non pure si dilettano di viuere nella pace, & nella quiete (il che pare appetito vniuersale, di tutti gl'huomini, & fin'onde viene commendata la guerra per se stessa biasimeuole) ma per mezo delle tribulationi fanno ristorarla, quando sia persa, & per se, & per l'altri, non solo nel corpo con gl'inimici esteriori: ma nell'anima, che maggiormente importa; con le potenze dell'inferno.
+Grado di Beatitudine assai grande è di coloro, che non pure si dilettano di viuere nella pace, & nella quiete (il che pare appetito vniuersale, di tutti gl'huomini, & fin'onde viene commendata la guerra per se stessa biasimeuole) ma per mezo delle tribulationi sanno ristorarla, quando sia persa, & per se, & per l'altri, non solo nel corpo con gl'inimici esteriori: ma nell'anima, che maggiormente importa; con le potenze dell'inferno.
 Et si fa la pace con l'armi sotto à i piedi, per mostrare, che deue esser acquistata, & mantenuta per virtù propria, per essere tanto più meriteuole, & commendabile.
 L'oliua si da in segno di pace, per vnita testimonianza de gl'antichi, e moderni, così leggiamo ch' Enea essendo per smontare nelle terre di Euandro in Italia, per assicurare il figliuolo del Rè, che sospettoso gli veniua incontro, si fece fuora con vn ramo di oliuo in mano, & il giouane subito si quietò, oltre ad infinitissimi altri esempij, per li quali tutti basti questo. Il premio di costoro è l'essere del numero de' figliuoli di Dio, eletti all'eterna Beatitudine.
 [ЗАГОЛОВОК: BEATITVDINE OTTAVA.]
@@ -2033,7 +2033,7 @@ accendere il fuoco delle discordie, & delle ruine di tutti i Regni.
 Il tirarsi dietro il giouine, che hà le mani giunte, ci fa conoscere, che il calunniatore non è altro, che lacerare la fama de gl'innocenti.
 Gli si dipinge a canto il basalisco, perciòche, come narra Pierio Valeriano nel lib. 14. I sacerdoti Egittij poneuano questo animale per la calunnia, perche si come il basalisco senza mordere è pernitioso all'huomo co'l sguardo, così il calunniatore sparlando di nascosto all' orecchie de' Prencipi, & altri, induce fraudolentemente l'accusato, che riceua danni, disagij, tormenti, finalmente la morte, e senz'onde potersi aiutare, non sapendo il torto, perche gli vien fatto, come si vede bene spesso auuenire in molte corti, & Herodoto sopra la calunnia nel lib. 7. così dice: *Calumniator iniuriam facit accusato, non præsentem accusans.*
 [ЗАГОЛОВОК: CAPRICCIO.]
-[ИНИЦИАЛ: G]Iouinetto vestito di varij colori in capo porterà vn cappelletto simile al vestimento, sopra il quale vi faranno penne diuerse, nella destra mano terrà vn mantice, & nella sinistra vn sperone.
+[ИНИЦИАЛ: G]Iouinetto vestito di varij colori in capo porterà vn cappelletto simile al vestimento, sopra il quale vi saranno penne diuerse, nella destra mano terrà vn mantice, & nella sinistra vn sperone.
 Capricciosi si dimandano quelli, che con Idee dall'ordinarie de gl'altri huomini diuerse, fanno pendere le proprie attioni, ma con la mobiltà dal l'vna all'altra pur del medesimo genere, & per modo d'Analogia si dicono capricci le idee, che in pittura, ò in musica, ò in altro modo si manifestano lontane dal modo ordinario: l'inconstanza si dimostra nell'età fanciullesca, la varietà nella diuersità de i colori.
 Il cappello con le varie penne, mostra che principalmente nella fantasia sono poste queste diuersità d'attioni non ordinarie.
 Lo sperone, & il mantice mostrano il capriccioso pronto all'adulare l'altrui virtù, ò al pungere i vitij.
@@ -2070,8 +2070,8 @@ Mostra ancor il lume, che fa alli pastori, i quali amano assai la Luna, percioch
 Oltre ciò s'intende ancora per il lume l'humidità sua, che presta fauore alle piante, che germinano sopra la terra, & alle radici di sotto dona aiuto.
 La dipinsero gl'antichi, come habbiamo detto, con l'arco, & con la faretra, perche intendeuano la Luna essere arciera de'suoi raggi, li quali sono alle volte nociui a i mortali, & per dimostrare ancora le ponture, che sentono le donne nel partorire, essendo questa Dea sopra il parto delle donne.
 [ЗАГОЛОВОК: CARRO DI MERCVRIO.]
-[ИНИЦИАЛ: V]N giouine ignudo con vn sol panno ad armacollo, hauerà i capegli d'oro, & fra essi vi faranno penne parimente d'oro congiunte insieme, ouero vn cappelletto con due alette, cioè vna per banda, in mano porterà il Caduceo, & alli piedi i Talari, che così si truoua dipinto da i pittori, & descritto in molti libri da' Poeti, & in particolare nelle trasformationi d'Apuleo.
-Sarà detta Imagine sopra d'vn Carro, & vi faranno molti sassi, per accennare il costume de gl'antichi, che quando passauano vicino alle statue di Mercurio, ciascun li gittaua vn sasso a i piedi, di maniera, che sempre alli piedi della statua di Mercurio erano molti monti di sassi, e ciò riferisce Phornuto nel libro della natura de gli Dei.
+[ИНИЦИАЛ: V]N giouine ignudo con vn sol panno ad armacollo, hauerà i capegli d'oro, & fra essi vi saranno penne parimente d'oro congiunte insieme, ouero vn cappelletto con due alette, cioè vna per banda, in mano porterà il Caduceo, & alli piedi i Talari, che così si truoua dipinto da i pittori, & descritto in molti libri da' Poeti, & in particolare nelle trasformationi d'Apuleo.
+Sarà detta Imagine sopra d'vn Carro, & vi saranno molti sassi, per accennare il costume de gl'antichi, che quando passauano vicino alle statue di Mercurio, ciascun li gittaua vn sasso a i piedi, di maniera, che sempre alli piedi della statua di Mercurio erano molti monti di sassi, e ciò riferisce Phornuto nel libro della natura de gli Dei.
 Sarà questo carro tirato da due cicogne vcelli consecrati a Mercurio, perche quello vcello, ch'è chiamato Ibide, e vna spetie di cicogna, la quale nasce in Egitto, come scriue Aristotele nel libro della natura de gl'animali, doue che Mercurio (secondo che narrono gl'Istorici) regnò, dando a quei popoli le leggi, & insegnò loro le lettere, come scriue Marco Tullio nel 3. libro della natura de gli Dei, & volse, che la prima lettera dell' alfabeto fosse l'Ibi, si come dice Plutarco nel libro de Iside, & Osiride, & Ouidio nel 2. libro delle trasformationi scriue, che Mercurio fuggendo insieme con gli altri Dei l'impeto di Tipheo gigante si conuerse in vna Cicogna.
 Potrebbesi in luogo ancora delle Cicogne dipingere due Galli, per la conuenienza che hà Mercurio Dio della facondia, & del parlare, con la vigilanza, la quale si dinota con il gallo.
 Con il Caduceo si dice che Mercurio (secondo i Gentili) suscitasse i morti, come l'eloquenza suscita le memorie de gl'huomini.
@@ -2174,7 +2174,7 @@ Si danno i neri boui al suo Carro, perche tali à lui sacrificauano, come raccon
 Si può anco dire, che hauendo esso insegnato l'agricoltura per arare, & coltiuare i campi, non si potesse, se non con scōmodità far senza questi animali, & però i boui si pongono come inditio d'agricoltura.
 Il Tritone sopra il Carro con le code sepolte significa, che l'historia cominciò ne i tempi di Saturno, & che da lui indietro tutte le cose erano incerte, & oscure, il che significano le code di Tritone fitte, & nascoste in terra, perche innanzi al tempo non v'era materia d'historia.
 [ЗАГОЛОВОК: CARRO DI MINERVA.]
-[ИНИЦИАЛ: D]A Pausania è descritta Minerua nell'Attica sopra vn carro in forma di triangolo da tutti tre i lati vguali, tirato da doi ciuette, è armata all'antica, con vna veste sotto l'armatura longa fino a i piedi, nel petto ha scolpita la testa di Medusa, in capo porta vna celata, che per cimiero ha vna sfinge, & da ciascun de'lati vn griffo, in mano tiene vn'hasta, che nell'vltima parte vi è auuolto vn drago, & a i piedi di detta figura è vno scudo di cristallo, sopra del quale ha appoggiata la sinistra mano.
+[ИНИЦИАЛ: D]A Pausania è descritta Minerua nell'Attica sopra vn carro in forma di triangolo da tutti tre i lati vguali, tirato da doi ciuette, è armata all'antica, con vna veste sotto l'armatura longa sino a i piedi, nel petto ha scolpita la testa di Medusa, in capo porta vna celata, che per cimiero ha vna sfinge, & da ciascun de'lati vn griffo, in mano tiene vn'hasta, che nell'vltima parte vi è auuolto vn drago, & a i piedi di detta figura è vno scudo di cristallo, sopra del quale ha appoggiata la sinistra mano.
 Il carro in forma triangolare significa (secondo gl'antichi) che à Minerua s'attribuisce l'inuentione dell'armi, dell'arte di tessere, ricamare, & l'Architettura.
 Dipingesi armata, perche l'animo del sapiente sta ben preparato contro i colpi di fortuna.
 La lancia significa l'acutezza dell'ingegno.
@@ -2287,7 +2287,7 @@ La corona in forma di torre dimostra douer esser intesa per la terra, essendo il
 La veste con i ricami, l'herbe, & i fiori, denotano le selue, & infinite spetie delle cose, delle quali la superficie della terra è coperta.
 Lo scettro, che tiene con la destra mano significa i Reami, le ricchezze, & la potenza de'Signori della terra.
 Le chiaue, secondo che racconta Isidoro, è per mostrare, che la terra al tempo dell' Inuerno si serra, & si nasconde il seme sopra lei sparso, quale germogliando vien fuora poi al tempo della rimauera, & allora si dice, aprirsi la terra.
-I leoni, che guidano il carro dimostrano l'vsanza della agricoltura nel feminar la terra, perche i leoni ( come dice Solino nel lib. delle cose marauigliose) sono auezzi se fanno il lor viaggio per la poluere, con la coda guastano le vestigie de suoi piedi, accioche i cacciatori da quell'orme non possano hauere inditio del suo camino.
+I leoni, che guidano il carro dimostrano l'vsanza della agricoltura nel seminar la terra, perche i leoni ( come dice Solino nel lib. delle cose marauigliose) sono auezzi se fanno il lor viaggio per la poluere, con la coda guastano le vestigie de suoi piedi, accioche i cacciatori da quell'orme non possano hauere inditio del suo camino.
 
 Колонтитул: 58 ICONOLOGIA
 Кустод: Il che
@@ -2321,11 +2321,11 @@ dosi, che il Lupo Ceruiero hà la vista acutissima.
 Le Tigre che tirano il Carro, dimostrano la crudeltà de gl'imbriachi, perche il carico del vino non perdona ad alcuno.
 [ЗАГОЛОВОК: CARRO DELL' AVRORA.]
 [ИНИЦИАЛ: V]NA Fanciulla di quella bellezza, che i Poeti s'ingegnano d'esprimere con parole, componendola di rose d'oro, di porpora, di rugiada, & simili vaghezze, & questo sarà quanto ai colori, & carnagione.
-Quant' all'habito, s'hà da considerare, che ella, come hà trè stati, & hà trè colori distinti, così ha trè nomi, Alba, Vermiglia, & Rancia, sì che per questo gli farei vna veste fino alla cintura, candida, sottile, e come trasparente, dalla cintura fino alle ginocchia vna sopraueste di scarlatto con certi trinci, & gruppi, che imitassero quei reuerberi nelle nuuole, quando è vermiglia, dalle ginocchia fino à i piedi di color d'oro, per rappresentarla, quando è rancia, auertendo, che questa veste deue essere fessa, cominciando dalle coscie per fargli mostrare le gambe ignude, & così la veste, come la sopraueste sieno mosse dal vento, & faccino pieghe, & suolazzi.
+Quant' all'habito, s'hà da considerare, che ella, come hà trè stati, & hà trè colori distinti, così ha trè nomi, Alba, Vermiglia, & Rancia, sì che per questo gli farei vna veste sino alla cintura, candida, sottile, e come trasparente, dalla cintura fino alle ginocchia vna sopraueste di scarlatto con certi trinci, & gruppi, che imitassero quei reuerberi nelle nuuole, quando è vermiglia, dalle ginocchia sino à i piedi di color d'oro, per rappresentarla, quando è rancia, auertendo, che questa veste deue essere fessa, cominciando dalle coscie per fargli mostrare le gambe ignude, & così la veste, come la sopraueste sieno mosse dal vento, & faccino pieghe, & suolazzi.
 Le braccia vogliano essere nude ancor esse, di carnagione di rose, & spargerà con l'vna delle mani diuersi fiori, perche al suo apparire s'aprono tutti, che per la notte erano serrati.
 Hauerà a gl'homeri l' ali di varij colori dimostrando con esse la velocità del suo moto, percioche spenta da i raggi solari tosto sparisce.
 In capo porterà vna ghirlanda di rose, & con la sinistra mano vna facella accesa, la quale significa quello splendore matutino, per lo quale veggiamo auanti, che si leui il sole il Cielo biancheggiare; ouero gli si mandi auanti vn Amore, che porti vna face, & vn altro dopò, che con vn altra suegli Titone.
-Sia posta a sedere con vna sedia indorata, sopra d'vn carro tirato dal cauallo pegaseo, per esser l'Aurora amica de i poeti, & di tutti gli studiosi, ouero da doi caualli, l'vno de quali farà di colore splendente in bianco, &
+Sia posta a sedere con vna sedia indorata, sopra d'vn carro tirato dal cauallo pegaseo, per esser l'Aurora amica de i poeti, & di tutti gli studiosi, ouero da doi caualli, l'vno de quali sarà di colore splendente in bianco, &
 & l'altro splendente in rosso, il bianco ( secondo, che racconta il Boccaccio lib. 4. della geneologia de gli Dei ) denota, che nascendo l'Aurora dal Sole procede quella chiarezza del Cielo, che si chiama Aurora, & il cauallo rosso il principio della mattina, che ostando i vapori, che si leuano dalla terra, mediante la venuta del Sole, l'Aurora parte, siche dalla venuta del Sole, & la partenza dell'Aurora il Ciel rosseggia.
 [ЗАГОЛОВОК: CARRO DEL GIORNO NATVRALE]
 Del Reuerendissimo Danti Perugino Vescouo d'Alatri.
@@ -2411,7 +2411,7 @@ Dipingesi appresso la vacca magra, per segno di carestia, & questo significato l
 La Carità è habito della volontà infuso da Dio, che ci inclina ad amar lui come nostro vltimo fine, & il prossimo come noi stessi, così la descriuono i Sacri Theologi.
 Et si dipinge co'l cuore ardente in mano, & co'l fanciullo in braccio, per notare, che la carità è vno effetto, & puro, & ardente nell' animo verso Dio, & verso le creature. Il cuore si dice ardere quando ama, perche mouendosi gli spiriti di qualche oggetto degno, fanno restringere il sangue al cuore, il quale per la calidità d'esso alterandosi, si dice che arde per similitudine. Però i due Discepoli di Christo S. N. diceuano, che ardeua loro il cuore, mentre egli parlaua, & si è poi comunemente vsurpata questa traslatione da i Poeti nell'amor lasciuo.
 Il fanciullo si dipinge à conformità del detto di Christo: *Quod vni ex minimis meis fecistis, mihi fecistis.*
-Il vestimento rosso, per la simiglianza che hà co'l colore del sangue, mostra che fino all'effusione d'esso si stende la vera carità, secondo il testimonio di S. Paolo.
+Il vestimento rosso, per la simiglianza che hà co'l colore del sangue, mostra che sino all'effusione d'esso si stende la vera carità, secondo il testimonio di S. Paolo.
 [ЗАГОЛОВОК: Carità.]
 [ИНИЦИАЛ: D]Onna vestita di rosso, che in cima del capo habbia vna fiamma di fuoco ardente, terrà nel braccio sinistro vn fanciullo, al quale dia il latte, & due altri gli staranno scherzando a' piedi, vno d'essi terrà alla detta figura abbracciata la destra mano.
 Senza carità vn seguace di Christo, è come vn armonia dissonante d'vn Cimbalo discorde, & vna sproportione, ( come dice S. Paolo ) però la carità si dice esser cara vnità, perche con Dio, & con gl'huomini ci vnisce in amore, & in affettione, che accrescendo poi i meriti, col tempo ci fa degni del Paradiso.
@@ -2462,7 +2462,7 @@ Scaccia, e di te sol mi riscalda il petto
 
 so vsciua vn liquore, che daua nodrimento ad alcune herbe ,e alboretti, parte de quali vsciuano dalle radici dell'arbor grande,e parte d'essi più di lontano. Credo vogli significare,che la carità, & colui, che la vuol vsare deue toglier del nodrimento a se,per compartirlo ad altri , e prima a più prossimi , e poi a più lontani. Quell'herbette credo significhino alcuni aiuti,che da a maritar Zitelle secondo intendo, & gl'alboretti certo sono alcuni Giouani, che a sue spese tiene qui in Roma a studio, tra quali sono Ludouico,& Marc'Antonio Ruberti, vno Nipote del Signor Gio. Matteo Ruberti, che fu Secretario di Paolo IV. e poi di Pio V. l'altro Nepote del Sig. Francesco Ruberti,che fu Secretario di Sisto V. mentre erano Cardinali, i quali restati poco commodi sono dal detto Sig.Isidoro, in tutto nodriti. Et perche sopra l'arbore vi è vn motto, che dice : *Moriens reuiuiscit,* par che anche voglia dire, che mentre egli inuecchia, & va alla fine, nodrendo quelli giouani in esso rinasca.
 [ЗАГОЛОВОК: CASTITA']
-[ИНИЦИАЛ: D]ONNA vestita di bianco s'appoggi ad vna colonna, sopra la quale vi farà vn criuello pieno d'acqua, in vna mano tiene vn ramo di cinnamomo, nell'altra vn vaso pieno d'anella,sotto alli piedi vn serpente morto,& per terra vi saranno danari, & gioie.
+[ИНИЦИАЛ: D]ONNA vestita di bianco s'appoggi ad vna colonna, sopra la quale vi sarà vn criuello pieno d'acqua, in vna mano tiene vn ramo di cinnamomo, nell'altra vn vaso pieno d'anella,sotto alli piedi vn serpente morto,& per terra vi saranno danari, & gioie.
 Vestesi questa donna di bianco per rappresentare la purità dell'animo, che mantiene questa virtù , & s'appoggia alla colonna, perche non è finto, & apparente, ma durabile , & vero.
 Il criuello sopra detta colonna per lo gran caso , che successe alla Vergine Vestale è inditio ò simbolo di castità.
 Il Cinnamomo odorifero, & pretioso dimostra,che non è cosa della castità più pretiosa, & suaue, & nascendo quest'albero nelle rupi, & nelle spine mostra, che fra le spine della mortificatione di noi stessi nasce la castità , & particolarmente la verginale.
@@ -2470,7 +2470,7 @@ L'anella sono indicio della castità matrimoniale.
 Il serpente è la concupiscenza che continouamente ci stimola per mezo d'amore.
 Le monete che si tiene sotto a'piedi danno segno , che il fuggir l'auaritia è conueniente mezo per conseruar la castità.
 [ЗАГОЛОВОК: Castità.]
-[ИНИЦИАЛ: D]Onna bella , d'honesta faccia, nella destra mano terrà vna sferza alzata in atto di battersi, & vn cupido con gl'occhi bendati gli stia sotto a i piedi, farà vestita di lungo, come vna Vergine vestale , & cinta nel mezo d'vna fascia,come hoggi inRoma vsano le vedoue,sopra la quale vi sia scritto il detto di S.Paolo : *Castigo corpus meum.*
+[ИНИЦИАЛ: D]Onna bella , d'honesta faccia, nella destra mano terrà vna sferza alzata in atto di battersi, & vn cupido con gl'occhi bendati gli stia sotto a i piedi, sarà vestita di lungo, come vna Vergine vestale , & cinta nel mezo d'vna fascia,come hoggi inRoma vsano le vedoue,sopra la quale vi sia scritto il detto di S.Paolo : *Castigo corpus meum.*
 [ЗАГОЛОВОК: Castità Matrimoniale.]
 [ИНИЦИАЛ: V]NA donna vestita di bianco, in capo hauerà vna ghirlanda di ruta, nella destra mano tenga vn ramo d'alloro , & nella sinistra vna tortora.
 La ruta ha proprietà di raffrenare la libidine , per l'acutezza del suo
@@ -2495,7 +2495,7 @@ Il vestimento bianco denota , che la castità deue esser pura, & netta da ogni m
 Lo stare in atto di caminare dimostra, che non bisogna stare in otio causa,& origine d'ogni male,& però ben disse Ouidio de remedio amoris.
 *Otia si tollas periere cupidinis arcus.*
 Le tortori sono come riferisce Pierio Valeriano nel lib. 22. de gli suoi Ieroglifici,il simbolo della castità, percioche la tortora, perduto che hà la compagna, non si congiunge mai più.
-Lo scettro significa il dominio che hà sopra di se il casto, percioche sebene la carne è principalmente nemica dello spirito, nondimeno quando egli vole non può esser mai abbattuto,ne vinto da quello, & se bene è scritto.*Continua pugna,rara victoria* nondimeno come fiè detto di sopra,quando l'huomo hà saldoproponimento,in contrario non può esser superato in alcun modo , &prima si deue mettere in essecutione quel verso d'Ouidio nel terzo librodelle Metamorfosi , quando dice.
+Lo scettro significa il dominio che hà sopra di se il casto, percioche sebene la carne è principalmente nemica dello spirito, nondimeno quando egli vole non può esser mai abbattuto,ne vinto da quello, & se bene è scritto.*Continua pugna,rara victoria* nondimeno come siè detto di sopra,quando l'huomo hà saldoproponimento,in contrario non può esser superato in alcun modo , &prima si deue mettere in essecutione quel verso d'Ouidio nel terzo librodelle Metamorfosi , quando dice.
 *Ante ait morian quam sit tibi copia nostri.*
 Che miseramente traboccare nel vitio delle carnali concupiscenze.
 
@@ -2648,7 +2648,7 @@ Vltimo,c'habbia sodisfare , come parimente si promette per la destra alta,& pron
 [ЗАГОЛОВОК: COMPLESSIONI.]
 [ЗАГОЛОВОК: COLERICO PER IL FVOCO.]
 [ИНИЦИАЛ: V]N giouane magro di color gialliccio,& con sguardo fiero, che essendo quasi nudo tenghi con la destra mano vna spada nuda , stando con prontezza di voler combattere .
-Da vn lato ( cioè per terra ) farà vno scudo in mezo del qual sia dipinta vna gran fiamma di fuoco,& dall'altro lato vn feroce leone.
+Da vn lato ( cioè per terra ) sarà vno scudo in mezo del qual sia dipinta vna gran fiamma di fuoco,& dall'altro lato vn feroce leone.
 Dipingesi magro,perche(come dice Galeno nel 4.delli aphorismi nel commento 6.)in esso predomina molto il calore , il qual essendo cagione della siccità si rappresenta con la fiamma nello scudo.
 
 Колонтитул: 74 ICONOLOGIA / COMPVNTIONE.
@@ -2688,7 +2688,7 @@ Denota anco il leone esser il colerico di natura magnanima, & liberale, anzi che
 *Hirsutus,fallax,irascens,prodigus,audax ,*
 *Astutus,gracilis,siccus,croceiq;coloris .*
 [ЗАГОЛОВОК: SANGVIGNO PER L' ARIA.]
-[ИНИЦИАЛ: V]N giouane allegro , ridente , con vna ghirlanda di varij fiori in capo , di corpo carnoso , & oltre i capelli biondi hauerà il color della faccia rubicondo misto con bianco , & che sonando vn leuto dia segno con riuolgere gl'occhi al Cielo , che gli piaccia il suono , & il canto , da vna parte d'essa figura vi farà vn montone , tenendo in bocca vn grappo d'vua & da l'altra banda vi farà vn libro di musica aperto .
+[ИНИЦИАЛ: V]N giouane allegro , ridente , con vna ghirlanda di varij fiori in capo , di corpo carnoso , & oltre i capelli biondi hauerà il color della faccia rubicondo misto con bianco , & che sonando vn leuto dia segno con riuolgere gl'occhi al Cielo , che gli piaccia il suono , & il canto , da vna parte d'essa figura vi sarà vn montone , tenendo in bocca vn grappo d'vua & da l'altra banda vi sarà vn libro di musica aperto .
 Giouane, allegro , con la ghirlanda di fiori, & ridente si dipinge il sanguigno , perche ( secondo Hippocrate ) in quelli che abondano di sangue temperato, & perfetto ; si generano spiriti vitali puri , & sottili , da quali nasce il riso , & l'allegrezza ; onde questi sono piaceuoli , faceti , & amano i suoni , & i canti .
 L'esser di corpo carnoso , secondo Galeno nel 2.libro del temperamento al cap.9.& Auicenna nel lib.1 significa , che dalla virtù assimulatiua , che ne i sanguigni è molto potente , nasce l'habito del corpo carnoso .
 Dipingesi rubicondo misto con bianco , perche (secondo Auicenna nel 2.del 1.)questo colore denota abondanza di sangue , & però dice Galeno nel 2.de gli Aphorismi nel commento 2.che l'humore , che nel corpo predomina , da il colore alla carne .
@@ -2787,7 +2787,7 @@ Le due mani nella guisa che dicemmo, dimostrano la Concordia l'insegna , & il ro
 [ИНИЦИАЛ: D]ONNA, che tiene in mano vn fascio di verghe strettamente legato.
 La Concordia è vna vnione di volere , & non volere di molti, che viuono , & conuersano insieme . Però si rappresenta con vn fascio di verghe, delle quali ciascuna per se stessa è debile, ma tutte insieme sono forti, & dure, onde disse Salamone : *Funiculus triplex, difficile rumpitur*. Et mediante l'vnione si stabilisce maggior forza nell'operationi de gli huomini, come dimostra Salustio in bello Iugurtino : *Concordia paruæ res crescunt, concordia maximę dilabuntur.*
 [ЗАГОЛОВОК: Concordia.]
-[ИНИЦИАЛ: D]Onna bella, che mostri grauità, nella destra mano tenghi vna tazza, nella quale vi farà vn pomo granato, nella sinistra vno scettro che in cima habbia fiori, & frutti di varie sorti : in capo ancora hauerà vna ghirlanda di mele granate, con le foglie, & con frutti, insieme con la ghirlanda, per acconciatura vi farà vna mulachia , & così nelle medaglie antiche si vede scolpita .
+[ИНИЦИАЛ: D]Onna bella, che mostri grauità, nella destra mano tenghi vna tazza, nella quale vi sarà vn pomo granato, nella sinistra vno scettro che in cima habbia fiori, & frutti di varie sorti : in capo ancora hauerà vna ghirlanda di mele granate, con le foglie, & con frutti, insieme con la ghirlanda, per acconciatura vi sarà vna mulachia , & così nelle medaglie antiche si vede scolpita .
 [ЗАГОЛОВОК: Concordia .]
 [ИНИЦИАЛ: D]Onna, che nella destra mano tiene vn pomo granato, & nella sinistra vn mazzo di mortella,e si fabrica tal maniera, secondo il detto di Pierio Valeriano , con l' autorità di Democrito, dicendo, che la mortella, & i pomi granati s'amano tanto, che se bene le radici di dette piante sono poste alquanto lontane l'vna dall'altra, si auuicinano nondimeno, & s'intrecciano insieme .
 [ЗАГОЛОВОК: Concordia.]
@@ -3073,7 +3073,7 @@ La volpe per lo più si pone per l'astutia, & perciò è conueniente a questo vi
 Vestesi di verde per li fondamenti della speranza,che stanno nell'hauere, come detto habbiamo di sopra .
 [ЗАГОЛОВОК: CORTE.]
 [ИНИЦИАЛ: D]ONNA giouine, con bella acconciatura di testa, vestita di verde, & di cangiante,con ambe le mani,s'alzi il lembo della veste dinanzi in modo, che scuopra le ginocchia, portando nella veste alzata molte ghirlande di varie sorti di fiori, & con vna di dette mani terrà anco de gli ami legati in filo di seta verde,hauerà a i piedi vna statuetta di Mercurio, alla quale s'appoggiarà alquanto , & dall'altra banda vn paro di ceppi di oro, ouero i ferri, che si sogliono mettere ad ambi li piedi, & che vi sieno con essi le catene parimente d'oro: sarà la terra , oue si posa sassosa , ma sparsa di molti fiori,che dalla veste le cadano ; ne piedi hauerà le scarpe di piombo.
-La corte è vna vnione d'huomini di qualità alla seruitù di persona segnalata , & principale, & se bene io d'essa posso parlare con qualche fondamento, per lo tempo,che vi ho consumato dal principio della mia fanciullezza fino a quest'hora , nondimeno racconterò solo l'Encomio d'alcuni , che dicono la corte esser gran maestà del viuere humano, sostegno della politezza,scala dell'eloquenza,teatro de gl'honori,scala delle grandezze, & campo aperto delle conuersationi , & dell'amicitie: che impara d'obedire, & di commandare, d'esser libero, & seruo, di parlare , & di tacere , di secondar le voglie altrui, di dissimular le proprie, d'occultar gli odij, che non nuocono, d'ascondere l'ire, che non offendono, che insegna esser graue, & affabile, liberale , & parco, seuero, & faceto, delicato, & patiente, che ogni cosa fà,& ogni cosa intende de'secreti de Prencipi,delle forze de Regni, de prouedimenti della Città, dell'elettioni de partiti, della conseruatione delle fortune, & per dirla in vna parola sola, di tutte le cose più honorate , & degne in tutta la fabrica del mondo, nel quale si fonda, & afferma ogni nostro oprare, & intendere .
+La corte è vna vnione d'huomini di qualità alla seruitù di persona segnalata , & principale, & se bene io d'essa posso parlare con qualche fondamento, per lo tempo,che vi ho consumato dal principio della mia fanciullezza sino a quest'hora , nondimeno racconterò solo l'Encomio d'alcuni , che dicono la corte esser gran maestà del viuere humano, sostegno della politezza,scala dell'eloquenza,teatro de gl'honori,scala delle grandezze, & campo aperto delle conuersationi , & dell'amicitie: che impara d'obedire, & di commandare, d'esser libero, & seruo, di parlare , & di tacere , di secondar le voglie altrui, di dissimular le proprie, d'occultar gli odij, che non nuocono, d'ascondere l'ire, che non offendono, che insegna esser graue, & affabile, liberale , & parco, seuero, & faceto, delicato, & patiente, che ogni cosa sà,& ogni cosa intende de'secreti de Prencipi,delle forze de Regni, de prouedimenti della Città, dell'elettioni de partiti, della conseruatione delle fortune, & per dirla in vna parola sola, di tutte le cose più honorate , & degne in tutta la fabrica del mondo, nel quale si fonda, & afferma ogni nostro oprare, & intendere .
 Però si dipinge con varie sorti di ghirlande nella veste alzata , le
 
 Колонтитул: DI CESARE RIPA. 93
@@ -3149,7 +3149,7 @@ Appar qui gloria: ahi secolo? ahi costume?
 [ИНИЦИАЛ: D]ONNA vestita d'oro, coronata a guisa di Regina, e che sparge collane, danari, & gioie.
 La Cortesia è virtù, che serra spesso gli occhi ne demeriti altrui, per non serrar il passo alla propria benignità.
 [ЗАГОЛОВОК: CREPVSCVLO DELLA MATTINA.]
-[ИНИЦИАЛ: F]ANCIVLLO di carnagione bruna, c'habbia l'ali a gli omeri del medesimo colore, stando in atto di volare in alto, hauerà in cima del capo vna grande, & rilucente stella, & che con la sinistra mano tenghi vn'vrna riuolta all'ingiù versando con essa minutissime gocciole d'acqua & có la destra vna facella accesa, riuolta da la parte di dietro, e per l'aria vna rondinella.
+[ИНИЦИАЛ: F]ANCIVLLO di carnagione bruna, c'habbia l'ali a gli omeri del medesimo colore, stando in atto di volare in alto, hauerà in cima del capo vna grande, & rilucente stella, & che con la sinistra mano tenghi vn'vrna riuolta all'ingiù versando con essa minutissime gocciole d'acqua & cō la destra vna facella accesa, riuolta da la parte di dietro, e per l'aria vna rondinella.
 Crepusculo (per quello che riferisce il Boccaccio nel primo libro della Geneologia de gli Dei) viene detto da cupro che significa dubbio, conciosia che pare si dubiti, se quello spatio di tempo sia da concedere alla notte passata, o al giorno venente, essendo ne li confini tra l'vno, & l'altro. Onde per tal cagione dipingeremo il crepusculo di color bruno.
 Fanciullo alato lo rappresentiamo, come parte del tempo, e per significare la velocità di questo interuallo che presto passa.
 Il volare all'in su dimostra, che il crepusculo della mattina s'alza spento dall'alba che appare in Oriente.
@@ -3187,11 +3187,11 @@ Te plectam hirundo poenis?
 Vtrum ne vis volucres,
 Alas tibi recidam
 Imam secemue linguam?
-Tibi, quod ille Tercus
-Fecisse fertur olim ??
+Tibi, quod ille Tereus
+Fecisse fertur olim ?
 Nam tu quid ante lucem
 Meas strepens ad aures
-E somnijs beatus
+E somnijs beatis
 
 Колонтитул: 96 ICONOLOGIA / CREPVSCVLO DELLA MATTINA.
 Кустод: Mihi
@@ -3201,7 +3201,7 @@ E somnijs beatus
 ## Скан 0122 · с. 97
 
 *Mihi rapis bathyllum.* Ilche fu imitato dal Signor Filippo Alberti in quelli suoi quadernali.
-Te, che io pianga al tuo pianto
+Perche io pianga al tuo pianto
 Rondinella importuna innanzi al die
 Da le dolcezze mie
 Tu pur cantando mi richiami al pianto.
@@ -3309,7 +3309,7 @@ L'asino nel modo detto fù adoprato da gl'antichi in questo proposito, come ne f
 Terrà la sinistra mano al petto, & il braccio destro disteso, il viso riuolto al Cielo, & hauerà a canto vn ceruo, che beua l'acqua d'vn ruscello, secondo il detto di Dauid nel Salmo 41. doue assomigliò il desiderio dell'anima sua verso Iddio, al desiderio, che ha vn ceruo assetato d'auuicinarsi a qualche limpida fontana.
 La sinistra mano al petto, & il braccio destro disteso, & il viso riuolto al Cielo è per dimostrare, che deuono l'opere, gl'occhi, il cuore, & ogni cosa essere in noi riuolte verso Iddio.
 [ЗАГОЛОВОК: DESIDERIO.]
-[ИНИЦИАЛ: D]ONNA ignuda, che habbia ad armacollo vn velo di varij colori, farà alata, & che mandi fuora dal cuore vna fiamma ardente.
+[ИНИЦИАЛ: D]ONNA ignuda, che habbia ad armacollo vn velo di varij colori, sarà alata, & che mandi fuora dal cuore vna fiamma ardente.
 Il desiderio è vn intenso volere d'alcuna cosa, che all'intelletto per buona si rappresenti, & però tale operatione ha assai dell'imperfetto, e all'intelletto della materia prima s'assomiglia, la quale dice Aristotele desiderare la forma nel modo, che la femina desidera il maschio, & con ragione: essendo l'appetito di cose future, & che non si possedono, però il desiderio sotto forma di donna si rappresenta.
 
 Колонтитул: DI CESARE RIPA. 101
@@ -3367,7 +3367,7 @@ Il medesimo dimostra lo stocco da due pūte, e la sinistra mano alta con le dita
 Diligenza è vn desiderio efficace di far qualche cosa per vedern'il fine.
 L'horologio, & lo sperone mostrano i due effetti della diligenza, l'vn de'quali è il tempo auanzato, l'altro è lo stimolo, dal quale vengono incitati gl'altri a fare il medesimo, & perche il tempo è quello, che misura la diligenza, & lo sperone quello che la fa nascere, si dipinge detta figura con queste due cose.
 [ЗАГОЛОВОК: DISCORDIA.]
-[ИНИЦИАЛ: D]ONNA in forma di furia infernale, vestita di varij colori, farà scapigliata, li capelli faranno di più colori, & vi faranno mescolati di molti serpi, hauerà cinta la fronte d'alcune bende insanguinate, nella destra mano terrà vn fucile d'accendere il fuoco, & vna pietra focaia, & nella sinistra vn fascio di scritture, sopra le quali vi siano scritte citationi, esamini, procure, & cose tali.
+[ИНИЦИАЛ: D]ONNA in forma di furia infernale, vestita di varij colori, sarà scapigliata, li capelli saranno di più colori, & vi saranno mescolati di molti serpi, hauerà cinta la fronte d'alcune bende insanguinate, nella destra mano terrà vn fucile d'accendere il fuoco, & vna pietra focaia, & nella sinistra vn fascio di scritture, sopra le quali vi siano scritte citationi, esamini, procure, & cose tali.
 Discordia è vn moto alteratiuo dell'animo, & de'sensi, che nasce dalle varie operationi de gl'huomini, & gl'induce à nimicitia: le cause sono ambitione, sete d'hauere, dissimilitudine di nature, stati, professioni, complessioni, & nationi. I varij colori della veste sono i varij pareri de gli huomini, da'quali nasce la discordia, & come non si trouano due persone del medesimo parere in tutte le cose, così ne anche è luogo tanto solitario,
 
 Колонтитул: 104 ICONOLOGIA
@@ -3417,9 +3417,9 @@ Il mantice, che tiene, con il vaso di fuoco, mostrano, ch'ella deriua dal soffio
 *Atque inter toto laceratam pectore vestē,*
 *Sāguineā tremula quatiebat lāpade dextra*
 [ЗАГОЛОВОК: DISPERATIONE.]
-[ИНИЦИАЛ: D]ONNA vestita di berrettino, che tiri al bianco, nella sinistra mano tenga vn ramo di cipresso, con vn pugnale dentro al petto, ouero vn coltello, starà in atto quasi di cadere,& in terra vi farà vn compasso rotto.
+[ИНИЦИАЛ: D]ONNA vestita di berrettino, che tiri al bianco, nella sinistra mano tenga vn ramo di cipresso, con vn pugnale dentro al petto, ouero vn coltello, starà in atto quasi di cadere,& in terra vi sarà vn compasso rotto.
 Il color berrettino significa disperatione.
-Il ramo dei cipresso ne dimostra, che si come il detto albero tagliato non riforge, ò de'virgulti, così l'huomo datosi in preda alla disperatione, estingue in se ogni seme di virtù, & di operationi degne, & illustri.
+Il ramo dei cipresso ne dimostra, che si come il detto albero tagliato non risorge, ò de'virgulti, così l'huomo datosi in preda alla disperatione, estingue in se ogni seme di virtù, & di operationi degne, & illustri.
 Il compasso rotto, il quale è per terra, mostra la ragione nel disperato essere venuta meno, nè hauer più l'vso retto, & giusto, & perciò si rappresenta col coltello nel petto.
 
 Колонтитул: 106 ICONOLOGIA
@@ -3444,7 +3444,7 @@ Si dipinge armato, perche non s'arriua a tanta perfettione senza la guerra,che f
 
 gl'huomini scelerati lor ministri, de'quali al fine restando vittorioso meritamente si corona d'alloro, hauendo lasciato adietro di gran lunga coloro, che per vie torte s'affrettano a peruenire alla felicità falsamente,credendo, che essa sia posta in vna breue, e vana rappresentatione di cose piaceuoli a gusti loro, onde l'Apostolo ben disse: *Non coronabitur nisi qui legitime certauerit.*
 [ЗАГОЛОВОК: DISPREGIO DELLA VIRTV.]
-[ИНИЦИАЛ: H]VOMO vestito di color di verderame,nella sinistra mano tien'vn ardiolo,e con la destra li fa carezze,a canto vi farà vn porco,il quale calpestri rose, & fiori.
+[ИНИЦИАЛ: H]VOMO vestito di color di verderame,nella sinistra mano tien'vn ardiolo,e con la destra li fa carezze,a canto vi sarà vn porco,il quale calpestri rose, & fiori.
 Il color del vestimento significa malignità della mente, la qual'è radice del dispregio della virtù, & di amare il vitio, il che chiaro si dimostra per le carezze, che fa all'ardiolo, il quale è vcello colmo d'inganno, & d'infiniti vitij, come ne fa testimonio l'Alciato ne l'emblemi, da noi spesso citato per la diligẽza dell'auttore, & per l'esquisitezza delle cose a nostro proposito. Fù vsanza presso a gl'Egitij, quando voleuano rappresentare vn mal costumato dipingere vn porco, che calpestrasse le rose. alche si conforma la sacra Scrittura in molti luoghi, ponendo le rose, & altri odori per la sincerità della vita,& de'costumi. Però la sposa nella cantica diceua,che l'odore del sposo, cioè dell'huomo virtuoso, che viue secondo Dio, era simile all'odore d'vn campo pieno di fiori.
 [ЗАГОЛОВОК: DISEGNO.]
 [ИНИЦИАЛ: S]I potrà dipingere il disegno ( per esser padre della scoltura, pittura, & architettura, con tre teste vguali, e simili, & che con le mani tenghi diuersi istromenti conueneuoli alle sopradette arti, & perche questa pittura per se stessa è chiara, mi pare sopra di essa non farci altra dichiaratione.
@@ -3480,7 +3480,7 @@ Così la depinse Gio. Battista Giraldi, perche Cicerone fa mentione di due manie
 riscono l'interpretationi de gl'oracoli,de gl'auguri,de'folgori,delle stelle dell'interiori de gl'animali,& de prodigij,le quali cose accennano la stella,& il lituo. La Diuinatione fù attribuita ad Apolline, perche il Sole illustra gli spiriti, & li fa atti a preuedere le cose future con la contemplatione dell'incorrottibili, come stimorno i gentili, però noi Christiani ci douemo con ogni diligenza guardare da queste superstitioni.
 [ЗАГОЛОВОК: DOLORE.]
 [ГРАВЮРА: без подписи]
-[ИНИЦИАЛ: H]VOMO mezzo ignudo con le mani,& piedi incatenati,& circondato da vn serpente, che fieramente gli morda il lato manco, farà in vista molto malinconoso.
+[ИНИЦИАЛ: H]VOMO mezzo ignudo con le mani,& piedi incatenati,& circondato da vn serpente, che fieramente gli morda il lato manco, sarà in vista molto malinconoso.
 Le mani, & piedi incatenati,sono l'intelletto,con cui si camina,discorrendo l'opere, che danno effetto, & discorso, & vengono legati dall'acer-
 
 Колонтитул: 102 ICONOLOGIA
@@ -3586,7 +3586,7 @@ La lucerna accesa dimostra,che come da vn lume s'accēde l'altro, senza diminuti
 L'oliua per corona del capo, dimostra quella misericordia, che muoue l'huomo à far elemosina , quando vede, che vn pouero n'habbia bisogno. però disse Dauid nel Salmo 51. *Oliua fructifera est in domo Domini.* Et Hesichio Gierosolimitano,interpretando nel Leuitico : *Superfusum oleum*, dice significare Elemosina.
 [ЗАГОЛОВОК: ELEMENTI.]
 [ЗАГОЛОВОК: FVOCO.]
-[ИНИЦИАЛ: D]ONNA che con ambe le mani tenga vn bel vaso pieno di foco, da vna parte vi farà vna salamandra in mezo d'vn foco,e dall'altra vna fenice parimente in vna fiamma,sopra la quale sia vn risplendente Sole, ouero in cambio della fenice il pirale,che è animale con le penne,il quale (come scriue Plinio,& riferisce il Thomai nella sua idea del Giardino del mondo al cap.51.)viue tanto,quanto sta nel fuoco, & spengendosi quello, vola poco lontano , & subito si muore.
+[ИНИЦИАЛ: D]ONNA che con ambe le mani tenga vn bel vaso pieno di foco, da vna parte vi sarà vna salamandra in mezo d'vn foco,e dall'altra vna fenice parimente in vna fiamma,sopra la quale sia vn risplendente Sole, ouero in cambio della fenice il pirale,che è animale con le penne,il quale (come scriue Plinio,& riferisce il Thomai nella sua idea del Giardino del mondo al cap.51.)viue tanto,quanto sta nel fuoco, & spengendosi quello, vola poco lontano , & subito si muore.
 Della salamandra Plinio nel lib.10.cap.67.dice , che è animale simile alla lucertola,pieno di stelle,il quale non vien mai,se non à tempo di lunghe pioggie , & per sereno manca .
 Questo animale è tanto freddo, che spegne il fuoco tocco non altrimente , che farebbe il ghiaccio , & dicesi anco, che quest'animale sta , & viue nel fuoco , & più tosto l'estingue, che da quello riceua nocumento alcuno , come dicono Aristotele , & altri scrittori delle cose naturali
 
@@ -3598,12 +3598,12 @@ Questo animale è tanto freddo, che spegne il fuoco tocco non altrimente , che f
 ## Скан 0142 · с. 121
 
 [ЗАГОЛОВОК: ARIA.]
-[ИНИЦИАЛ: D]ONNA con i capelli solleuati, & sparsi al vento, che sedendo sopra le nuuole, tenga in mano vn bel pauone , come animale consecrato à Giunone Dea dell'aria,& si vedranno volare per l'aria varij vccelli , & a i piedi di detta figura vi farà vn camaleonte , come animale, che non mangia cosa alcuna, ne beue : ma solo d'aria si pasce , & viue. Ciò riferisce Plinio nel lib.8.cap.33.
+[ИНИЦИАЛ: D]ONNA con i capelli solleuati, & sparsi al vento, che sedendo sopra le nuuole, tenga in mano vn bel pauone , come animale consecrato à Giunone Dea dell'aria,& si vedranno volare per l'aria varij vccelli , & a i piedi di detta figura vi sarà vn camaleonte , come animale, che non mangia cosa alcuna, ne beue : ma solo d'aria si pasce , & viue. Ciò riferisce Plinio nel lib.8.cap.33.
 [ЗАГОЛОВОК: ACQVA.]
-[ИНИЦИАЛ: D]ONNA nuda,ma che le parti vergognose sieno coperte con bella gratia da vn panno ceruleo, & che sedendo à piè di vno scoglio circondato dal mare,in mezo del quale siano vno, ò due mostri marini , tenghi con la destra mano vno scettro , & appoggiandosi con il gomito sinistro sopra d'vn'vrna,& che da detta vrna esca copia d'acqua , & varij pesci, in capo hauerà vna ghirlanda di canne palustre , ma meglio farà, che porti vna bella corona d'oro.
+[ИНИЦИАЛ: D]ONNA nuda,ma che le parti vergognose sieno coperte con bella gratia da vn panno ceruleo, & che sedendo à piè di vno scoglio circondato dal mare,in mezo del quale siano vno, ò due mostri marini , tenghi con la destra mano vno scettro , & appoggiandosi con il gomito sinistro sopra d'vn'vrna,& che da detta vrna esca copia d'acqua , & varij pesci, in capo hauerà vna ghirlanda di canne palustre , ma meglio sarà, che porti vna bella corona d'oro.
 A quest'elemento dell'acqua si da lo scettro,& la corona, perche non si troua elemento alla vita humana,e al compimento del mondo più necessario dell'acqua, della quale scriuendo Hesiodo Poeta, & Talete Milesio , dissero ,che essa non solamente era principio di tutte le cose, ma Signora di tutti gl'Elementi, percioche questa consuma la terra, spegne il fuoco , saglie sopra l'aria , & cadendo dal Cielo quà giù , è cagione , che tutte le cose necessarie all'huomo nascano in terra . Onde fu anticamente appresso i Gentili in tanta stima , & veneratione , che temeuano giurare per quella , & quando giurauano , era segno ( come dice Virgilio nel sesto libro dell'Eneide ) d'infallibile giuramento , come anco riferisce , & approua Tomasso Tomai nell' idea del Giardino del Mondo , al capitolo quarantaquattro .
 [ЗАГОЛОВОК: TERRA.]
-[ИНИЦИАЛ: V]NA matrona à sedere, vestita d'habito pieno di varie herbe, e fiori , con la destra mano tenghi vn globo , in capo vna ghirlanda di fronde, fiori,e frutti,& de i medesimi ne farà pieno vn corno di douitia, il quale tiene con la destra mano,& à canto vi farà vn leone,& altri animali terrestri .
+[ИНИЦИАЛ: V]NA matrona à sedere, vestita d'habito pieno di varie herbe, e fiori , con la destra mano tenghi vn globo , in capo vna ghirlanda di fronde, fiori,e frutti,& de i medesimi ne sarà pieno vn corno di douitia, il quale tiene con la destra mano,& à canto vi sarà vn leone,& altri animali terrestri .
 Si fà matrona , per essere ella da i Poeti chiamata gran madre di tutti gl'animali,come bene trà gl'altri disse Ouidio nel 1. della Metamorfosi così . *Ossaq. post tergum magnæ iactata parentis.* Et in altro luogo del medesimo 1. lib. disse anco .
 Magna parens terra est , lapidesq. in corpore Terræ ,
 Ossa reor dici iacere hos post terga iubemur .
@@ -3647,7 +3647,7 @@ Il Ciel à sostener le stelle , e i Dei .
 [ЗАГОЛОВОК: ELEMENTI.]
 [ИНИЦИАЛ: I] Quattro Elementi,per compositione de i quali si fanno le generationi naturali,participano in sommo grado delle quattro prime qualità, & con tal rispetto si trouano nell'huomo quattro complessioni, quattro virtù, quattro sciẽze principali,quattro arti le più nobili nel mōdo, quattro tempi dell'anno , quattro siti , quattro venti, quattro differenze locali , & quattro cause, ò cagioni delle humane scienze . Et verranno questi quattro Elementi bene, & piaceuolmente rappresentati co i loro visibili effetti, senza hieroglifico metaforico , hauendo fatto così per rappresentare alla vista l'istesse cose visibili, molte volte ancora gli antichi, & però con l'aiuto solo della definitione materiale si farà prima la terra.
 [ЗАГОЛОВОК: TERRA.]
-[ИНИЦИАЛ: D]ONNA vecchia, vestita di manto lungo, & fosco, si sostenti in aria sopra vn bastone , il quale pendendo egualmente alla figura dall'vna , & dall'altra parte , habbia nell'vna , & nell'altra sommità vna stella, attrauersi detto bastone la figura fin doue possono arriuar le braccia stese all'in giù, stando la figura dritta, e posandosi con le mani in detto bastone , la testa alzata in alto , & a foggia di treccie , hauerà vna selua d'arbori , & nelle spalle si vederanno come monili due piramidi, che rappresentino Città , & tenendo le mammelle fuori del petto, getti fuora acqua, che si raccoglia sopra il lembo della veste, & sopra al detto bastone si vedano pendere grappi d'vue ,& spighe di grano , & tenga detta figura al collo vn monile di foglie d'oliue .
+[ИНИЦИАЛ: D]ONNA vecchia, vestita di manto lungo, & fosco, si sostenti in aria sopra vn bastone , il quale pendendo egualmente alla figura dall'vna , & dall'altra parte , habbia nell'vna , & nell'altra sommità vna stella, attrauersi detto bastone la figura sin doue possono arriuar le braccia stese all'in giù, stando la figura dritta, e posandosi con le mani in detto bastone , la testa alzata in alto , & a foggia di treccie , hauerà vna selua d'arbori , & nelle spalle si vederanno come monili due piramidi, che rappresentino Città , & tenendo le mammelle fuori del petto, getti fuora acqua, che si raccoglia sopra il lembo della veste, & sopra al detto bastone si vedano pendere grappi d'vue ,& spighe di grano , & tenga detta figura al collo vn monile di foglie d'oliue .
 Così si rappresentano i tre frutti principali della terra , il deriuar che fa il mare da i fonti, la stabilità della terra librata dal proprio peso,& sostenuta , per dir così , dalle lationi celesti , mostrate nelle due stelle , che
 
 Колонтитул: 122 ICONOLOGIA
@@ -3695,7 +3695,7 @@ Vulcano, & la Dea Vesta furono da gli antichi creduti Dei del fuoco , & da i sap
 [ИНИЦИАЛ: L]A Terra è vn'elemento il più infimo, il più graue , & minimo di tutti, situato in mezo del mondo tra l'vno , e l'altro Polo , per natura graue, & immobile sostenuta dalla propria grauezza, restringendosi verso il centro , quale sta in mezo d'essa , perche tutte le cose graui vanno al centro,& perciò essendo graue,hauendo il centro in se,sta per se stessa intorno al suo centro .
 Hauendosi à far figura , che ne rappresenti la terra , sarà impossibile darli tutte le sue qualità,perche sono infinite,se ne piglierà dunque delle più proprie,& più à proposito nostro con farla
 Donna d'età matura , non molto grande , con vna veste berrettina del color della terra,nella quale vi saranno alcuni rospi,& sopra la detta veste hauerà vn manto verde con diuerse herbette, fiori, & spighe di grano, & vue bianche,e negre,con vna mano terrà vn fanciullo che zinna,& con l'altra abbracciato vn'huomo morto,dall'altra zinna ne scatorirà vn fonte,quale anderà sotto li piedi,nel quale vi saranno diuersi serpenti, sopra la testa terrà vna Città, hauerà al collo dell'oro, & dell egioie alle mani , & a i piedi ancora .
-Si farà donna attempata,per esser come madre di tutta la generatione, d'età matura, per esser creata dal principio del mondo,e da durare fin' al fine,non molto grande,per esser il minimo tra l'altri elemēti,la veste berrettina significa l'istessa terra,có i rospi sopra,perche il rospo viue di terra
+Si farà donna attempata,per esser come madre di tutta la generatione, d'età matura, per esser creata dal principio del mondo,e da durare sin' al fine,non molto grande,per esser il minimo tra l'altri elemēti,la veste berrettina significa l'istessa terra,có i rospi sopra,perche il rospo viue di terra
 
 Колонтитул: 124 ICONOLOGIA
 Кустод: Il manto
@@ -3706,7 +3706,7 @@ Si farà donna attempata,per esser come madre di tutta la generatione, d'età ma
 
 Il manto verde con herbe,fiori,spighe di grano, e vue bianche,e negre, è il proprio vestimento della terra , percioche , secondo le stagioni ella si veste,con dare abondantemente tutti quei beni,che sono necessarij a tutti li viuenti .
 Il fanciullo che tiene nella destra zinnando, ci mostra, come lei è nostra nutrice , somministrandoci il vitto .
-L'huomo morto,che tiene abbracciato dall'altro lato, ne significa, come i viui sostenta , & i morti abbraccia , tenendoci in deposito fino alla Resurretione .
+L'huomo morto,che tiene abbracciato dall'altro lato, ne significa, come i viui sostenta , & i morti abbraccia , tenendoci in deposito sino alla Resurretione .
 La zinna,che scatorisce acqua , ne rappresenta i fonti, & i fiumi, che ella scatorisce .
 L'acqua che ella tiene sotto a i piedi con i serpenti, sono l'aque sotterranee nelli meati della terra con i serpenti, che si rinchiudono nelle cauerne d'essa .
 La Città , che tiene in testa,ne dinota , come la terra è sostentamento nostro,& di tutte le nostre habitationi .
@@ -3749,7 +3749,7 @@ Nestis,& in lacrimis funditus interijt .
 Extinctam lento combussit Iuppiter æstu.
 In viuo tumulo sic tumulata fuit .
 [ЗАГОЛОВОК: ELOQVENZA.]
-[ИНИЦИАЛ: G]IOVANE bella,col petto armato,& con le braccia ignude,in capo hauerà vn'elmo circondato di corona d'oro, al fianco hauerà lo stocco,nella mano destra vna verga, nella sinistra vn fulmine, & farà vestita di porpora .
+[ИНИЦИАЛ: G]IOVANE bella,col petto armato,& con le braccia ignude,in capo hauerà vn'elmo circondato di corona d'oro, al fianco hauerà lo stocco,nella mano destra vna verga, nella sinistra vn fulmine, & sarà vestita di porpora .
 Giouane bella,& armata si dipinge, percioche l' eloquenza non hà altro fine,ne altro intento, che persuadere , & non potendo far cio senz' allettare,& muouere,però si dee rappresentare vaghissima d'aspetto, essendo l'ornamento,& la vaghezza delle parole,delle quali deue esser fecondo chi vuole persuadere altrui, però ancora gl' antichi dipinsero Mercurio giouane,piaceuole,& senza barba,i costumi della quale età sono ancora conformi allo stile dell'eloquenza,che è piaceuole,audace,altera, lasciua, & confidente .
 La delicatura delle parole s'insegna ancora nelle braccia ignude , le quali escono fuora dal busto armato , perche senza i fondamenti di salda dottrina , & di ragione efficace,l'eloquenza sarebbe inerme , & impotente à conseguire il suo fine.Però si dice,che la dottrina è madre dell'eloquēza,& della persuasione ; ma perche le ragioni della dottrina sono per la difficultà mal volentieri vdite , & poco intese , però adornandosi con parole , si lasciano intendere , & partoriscono spesse volte effetti di persuasioni , & cosi si souuiene alla capacità , & a gl'effetti dell'animo mal composto,però si vede,che,ò per dichiarare le ragioni difficili,& dubbie,o per
 
@@ -3765,9 +3765,9 @@ La veste di porpora con la corona d'oro in capo, dà chiaro segno,come ella risp
 [ЗАГОЛОВОК: Eloquenza.]
 [ИНИЦИАЛ: D]Onna vestita di rosso,con ghirlanda in capo d'herba chiamata iride, nella mano destra tiene vn folgore,& nella sinistra vn libro aperto.
 La ghirlanda della sopradetta herba,significa come narra il Pierio Valeriano nel lib.187.de i suoi Ieroglifici,eloquenza,percioche Homero volendo dimostrare, che gl'ambasciatori Troiani fossero eloquentissimi,disse, che hauessero mangiato l'iride,i fiori della quale , si come sono di varij colori,così l'oratione deue essere vestita,& di più concetti ornata,& iride viene anco detto da gl'antichi l'arco celeste , il quale dicesi essere Dea de l'eloquenza, per essere messaggiera,& ambasciatrice di Giunone .
-Per lo libro si mostra , che cosa sia eloquenza , che è l'effetto di molte parole acconcie insieme con arte, & è in gran parte scritta,perche si conserui à posteri , & per lo fulmine si mostra , come narra Pierio Valeriano nel lib. 43. che non con minore forza l'eloquenza d'vn huomo facondo,& sapiente, batte à terra la pertinacia fabricata , & fondata dall'ignoranza nelle menti de gli stolidi profuntuosi, che il fulmine percuote , & abbatte le torri,che s'inalzano sopra gl'alti edifitij .
+Per lo libro si mostra , che cosa sia eloquenza , che è l'effetto di molte parole acconcie insieme con arte, & è in gran parte scritta,perche si conserui à posteri , & per lo fulmine si mostra , come narra Pierio Valeriano nel lib. 43. che non con minore forza l'eloquenza d'vn huomo facondo,& sapiente, batte à terra la pertinacia fabricata , & fondata dall'ignoranza nelle menti de gli stolidi prosuntuosi, che il fulmine percuote , & abbatte le torri,che s'inalzano sopra gl'alti edifitij .
 [ЗАГОЛОВОК: Eloquenza.]
-[ИНИЦИАЛ: D]Onna vestita di rosso, nella man destra tiene vn libro, con la sinistra mano alzata , & con l'indice, che è il secondo dito dell'istessa mano steso,& presso à suoi piedi vi farà vn libro,& sopra esso vn'orologio da poluere,vi farà ancora vna gabbia aperta con vn papagallo sopra .
+[ИНИЦИАЛ: D]Onna vestita di rosso, nella man destra tiene vn libro, con la sinistra mano alzata , & con l'indice, che è il secondo dito dell'istessa mano steso,& presso à suoi piedi vi sarà vn libro,& sopra esso vn'orologio da poluere,vi sarà ancora vna gabbia aperta con vn papagallo sopra .
 Il libro,& l'orologio,come si è detto è indicio,che le parole sono l'istromento dell'eloquente : le quali però deuono essere adoprate in ordine , & misura del tempo , essendo dal tempo solo misurata l'oratione , & da esso riceuendo i numeri,lo stile,la gratia,& parte dell'attitudine à persuadere.
 Il papagallo , è simbolo dell'eloquente , perche si rende marauiglioso con la lingua , & con le parole , imitando l'huomo , nella cui lingua solamente consiste l'essercitio dell'eloquenza .
 Et si dipinge il papagallo fuora della gabbia, perche l'eloquenza non è ristretta à termine alcuno , essendo l'offitio suo di saper dire probabilmente di qualsiuoglia materia proposta,come dice Cicerone nella Rettorica, & gl'altri, che hanno scritto prima, & dopoi.
@@ -3948,7 +3948,7 @@ Notria con aura tepida,e leggiera
 Stillaua il miel da gl'elci,e da gl'oliui
 Correan nettare,e latte i fiumi,e i riui.
 [ЗАГОЛОВОК: ETA DELL' ARGENTO.]
-[ИНИЦИАЛ: V]NA giouane , ma non tanto bella, come quella di sopra, stando appresso d'vna capanna,sarà vestita d'argento,il quale vestimento farà adorno con qualche bel ricamo , & anco artificiosamente acconcia la testa con belli giri di perle ; con la destra mano s'appoggiarà sopra d'vn'aratro , & con la sinistra mano tenghi vn mazzo di spighe di grano , & nelli piedi portarà stiualetti d'argento .
+[ИНИЦИАЛ: V]NA giouane , ma non tanto bella, come quella di sopra, stando appresso d'vna capanna,sarà vestita d'argento,il quale vestimento sarà adorno con qualche bel ricamo , & anco artificiosamente acconcia la testa con belli giri di perle ; con la destra mano s'appoggiarà sopra d'vn'aratro , & con la sinistra mano tenghi vn mazzo di spighe di grano , & nelli piedi portarà stiualetti d'argento .
 L'esser questa giouane men bella di quella dell'età dell' oro , & vestita nella guisa che dicemmo;& con la conciatura del capo, mostra la varietà di questa alla prima età dell'oro , onde sopra di ciò per dichiaratione seguitaremo quanto dice il sopradetto Anguillara nel libro citato .
 
 Колонтитул: 136 ICONOLOGIA
@@ -3997,12 +3997,12 @@ Al'huom, che già viuea del suo sudore
 S'aggiunse noia,incommodo,& affanno
 Pericol nella vita,e nell'honore,
 Espesso in ambidue vergogna,e danno.
-Ma se ben v'era riffa,odio,e rumore
+Ma se ben v'era rissa,odio,e rumore
 Non v'era falsità,non v'era inganno,
 Come fur nella quarta età più dura,
 Che dal ferro pigliò nome,e natura.
 [ЗАГОЛОВОК: ETA DEL FERRO.]
-[ИНИЦИАЛ: D]ONNA d'aspetto terribile,armata,& il vestimento farà del color del ferro , hauerà in capo vn'elmo con vna testa di lupo, con la destra mano terrà vna spada nuda in atto di combattere, & con la sinistra scudo,in mezo del quale vi sia depinta la fraude,cioè con la faccia d'huomo giusto,& il resto del corpo di serpente,con diuerse macchie, & colori, ouero in luoco di questo mostro vi si potrà dipingere vna sirena,& à canto della sopradetta figura vi saranno diuerse armi , & insegne, tamburi, trombe , & simili.
+[ИНИЦИАЛ: D]ONNA d'aspetto terribile,armata,& il vestimento sarà del color del ferro , hauerà in capo vn'elmo con vna testa di lupo, con la destra mano terrà vna spada nuda in atto di combattere, & con la sinistra scudo,in mezo del quale vi sia depinta la fraude,cioè con la faccia d'huomo giusto,& il resto del corpo di serpente,con diuerse macchie, & colori, ouero in luoco di questo mostro vi si potrà dipingere vna sirena,& à canto della sopradetta figura vi saranno diuerse armi , & insegne, tamburi, trombe , & simili.
 Il mostro,ouero la sirena l'vno,e l'altro son il simbolo,della fraude, come si può vedere , doue in altri luoghi io ho parlato d'essa, & per gl'effetti,e natura della sopradetta età seguitaremo per dichiaratione il piuvolte nominato Ouidio, che di ciò così parla .
 Il ver, la fede, e ogni bontà del mondo
 Fuggirn'e vers'il Ciel spiegaron l'ali
@@ -4058,7 +4058,8 @@ Il cerchio è simbolo dell'eternità, per non hauere principio ne fine, & per es
 *Nella medaglia di Faustina.*
 [ИНИЦИАЛ: D]ONNA in piedi, & in habito di matrona, tiene nella mano destra il mondo, & in capo vn velo che le cuopra le spalle.
 Lo star in piedi senza alcuna dimostratione di mouimento, ci fa comprendere, che nell'eternità non vi è moto, ne mutatione del tempo, ò delle cose naturali, ò dell'intelligibili. però disse il Petrarca del tempo dell'eternità.
-*Qual marauiglia hebb'io, quando restare* *Vidi in vn piè colui, che mai non stette*
+*Qual marauiglia hebb'io, quando restare*
+*Vidi in vn piè colui, che mai non stette*
 *Ma discorrendo suol tutto cangiare.*
 La ragione, perche questa figura non si faccia à sedere, essendo il sedere inditio di maggior stabilità, è che il sedere si suol notare quasi sempre quella quiete, che è correlatiua del moto, & senza il quale non si può esso intendere, & non essendo compresa sotto questo genere la quiete dell'eternità, nè anche si deue esprimere in questa maniera, ancorche da tutti questo non sia osseruato, come si dirà qui di sotto.
 Si fa donna per la conformità del nome, Matrona per l'età stabile.
@@ -4117,7 +4118,7 @@ Il papauero si prende per lo sonno, & per la quiete, nel che ancora si scuopre, 
 Il falso amante sotto la delicatura d'vna leggiadra apparenza, & sotto la dolcezza delle finte parole, tiene per ingannare ascose le parti più deformi de suoi pensieri maluaggi, & per i piedi, & per l'estremità, come habbiamo detto altre volte, si prendono, & però gl'antichi dipingeuano la serena in questo proposito.
 Lo specchio è vero simbolo di falsità, perche se bene pare, che in esso specchio siano tutte quelle cose, che li sono poste innanzi, è però vna sola similitudine, che non ha realità, & quello, che gli si appresenta alla sinistra, viene alla destra mano, & medesimamente quello, che è dalla destra viene alla sinistra; il che è tutto quello, che importa questo nome di falsità, come benissimo racconta il Pierio nel lib. 42.
 [ЗАГОЛОВОК: FAMA.]
-[ИНИЦИАЛ: D]ONNA vestita d'vn velo sottile succinto à trauerso, raccolto à mezza gamba, che mostri correre leggiermente, hauerà due grand'ali, farà tutta pennata, & per tutto vi saranno tant' occhi, quante penne, & tra questi vi saranno molte bocche, & orecchie, nella destra mano terrà vna tromba, così la descrisse Virgilio, & per piu chiarezza scriueremo le sue parole medesime, tradotte in lingua nostra, così:
+[ИНИЦИАЛ: D]ONNA vestita d'vn velo sottile succinto à trauerso, raccolto à mezza gamba, che mostri correre leggiermente, hauerà due grand'lai, sarà tutta pennata, & per tutto vi saranno tant' occhi, quante penne, & tra questi vi saranno molte bocche, & orecchie, nella destra mano terrà vna tromba, così la descrisse Virgilio, & per piu chiarezza scriueremo le sue parole medesime, tradotte in lingua nostra, così:
 *La fama è vn mal, di cui non piu veloce*
 *E nessun altro, e di volubilezza*
 *Sol viue, & caminando acquista forze,*
@@ -4128,7 +4129,7 @@ Et poco poi soggiunge.
 *E veloce di piedi, & leggier d'ale*
 *Vn mostro horrẽdo, e grande, al quale quāte*
 *Sono nel corpo piume, son tant' occhi,*
-*Di sotto vigilanti, & tanti lingue,*
+*Di sotto vigilanti, & tante lingue,*
 
 Колонтитул: 142 ICONOLOGIA.
 Кустод: Mara
@@ -4229,7 +4230,7 @@ massime, che si fanno nella stagione ardentissima dell'estate, nella quale ogni 
 *Æstate laborem experiuntur.*
 Il bue, essendo posto da molti per simbolo della fatica, sarà maggiormente nota la nostra figura.
 [ЗАГОЛОВОК: Fato.]
-[ИНИЦИАЛ: H]Vomo vestito, con amplissimo vestimento di panno di lino, starà riguardando nel cielo vna stella, che risplenda in mezzo à molta luce, la quale sia terminata da alcune nuuole da tutte le bande, dalle quali cada in giro fino à terra vna catena d'oro, così è descritta nell'ottauo libro dell'Iliade, & significa, secondo che riferiscono Macrobio, & Luciano, la cognuntione, & il legamento delle cose humane con le diuine, & vn vincolo dell'humana generatione col sommo fattore suo, il quale, quando li piace tira à se, & fà inalzare le nostre menti al più alto cielo, oue mai altrimente non potremo arriuare al nostro sforzo terreno; però il diuin Platone volse, che questa catena fusse la forza dello spirito diuino, & del suo ardore celeste, dal quale sono bene spesso rapiti gl'animi di gran valore à segnalate imprese.
+[ИНИЦИАЛ: H]Vomo vestito, con amplissimo vestimento di panno di lino, starà riguardando nel cielo vna stella, che risplenda in mezzo à molta luce, la quale sia terminata da alcune nuuole da tutte le bande, dalle quali cada in giro sino à terra vna catena d'oro, così è descritta nell'ottauo libro dell'Iliade, & significa, secondo che riferiscono Macrobio, & Luciano, la cognuntione, & il legamento delle cose humane con le diuine, & vn vincolo dell'humana generatione col sommo fattore suo, il quale, quando li piace tira à se, & fà inalzare le nostre menti al più alto cielo, oue mai altrimente non potremo arriuare al nostro sforzo terreno; però il diuin Platone volse, che questa catena fusse la forza dello spirito diuino, & del suo ardore celeste, dal quale sono bene spesso rapiti gl'animi di gran valore à segnalate imprese.
 Si veste di lino, perche, come racconta il Pierio Valeriano nel lib. 40. gl'antichi Sacerdoti Egittij poneuano il lino per lo fato, rendendone ragione, che come il lino è frutto, & parto della luna, così anco sono li mortali soggetti alle mutationi del cielo. Et questa come anco la seguente imagine, habbiamo descritta conforme alla superstitione de gentili, essendo cosa illecita à noi Christiani credere il fato, come diffusamente insegna S. Tomasso contra gentiles lib. 3. cap. 93.
 [ЗАГОЛОВОК: Fato.]
 [ИНИЦИАЛ: H]Vomo vestito di panno di lino, per la ragione sopradetta, hauerà in capo vna stella, nella man destra il Caduceo di Mercurio, nella sinistra vna cornacchia col fuso, ma che il filo sia tronco nel mezzo.
@@ -4336,7 +4337,7 @@ Il cuore in mano con la candela accesa mostra l'illuminatione della mente nata p
 ## Скан 0173 · с. 152
 
 [ЗАГОЛОВОК: FEDE NELL' AMICITIA.]
-[ИНИЦИАЛ: D]ONNA vecchia,& canuta coperta di velo bianco, col braccio destro disteso,& d'vn altro velo farà coperta la destra mano.
+[ИНИЦИАЛ: D]ONNA vecchia,& canuta coperta di velo bianco, col braccio destro disteso,& d'vn altro velo sarà coperta la destra mano.
 Tiene coperta la mano destra , secondo l'ordine di Numa Pompilio Rè de'Romani nel sacrifitio da farsi alla Fede,per dare ad intendere,che si ha da seruare la Fede con ogni sincerità all'amico, poiche : *Fides* ( come dice Pitagora ) *est amoris fundamentum, qua sublata tota amicitiæ lex, ius, vis, ac ratio peribit* .
 Rappresentasi canuta,e vecchia,perche così la chiamò Virgilio , ilche dichiara vn'interprete, dicendo, che si troua più fede ne gl'huomini, che hanno per molti anni maggiore esperienza ; & aggiunge per mostrare , che non basta conseruare la Fede per alcun tempo : ma bisogna che sia perpetua .
 Racconta di più Acrone, che sacrificando alla Fede il Sacerdote, si copriua non solo la destra mano con bianco velo,ma il capo ancora, e quasi tutto il corpo, per dimostrare la candidezza dell'animo, che deue essere compagna della Fede nell'amicitia.
@@ -4486,7 +4487,7 @@ E questo fiume notissimo in Lombardia, il quale nasce nel grembo dell'altissimo 
 Per il cornucopia racconta Plinio nel 3. lib. che il Pò ingrossa nel nascimento della canicula,quando si strugono le neui,& è più rapido per li campi , che per li nauilij, ma non però si appropria nulla di quello che toglie, & doue passa,quiui rimane più grasso,& diuitioso .
 Per dichiaratione del ramo,che stilla l'humor sopradetto,il Boccaccio nel 7. lib. della Genealogia delli Dei , dice che d' intorno al Pò nascono diuerse spetie di arbori per la forza del sole senza esser piantati,onde circa il fine dell'estate,mentre che il sole comincia à declinare, sudano vn certo humore giallo in modo di lagrime , il quale si raccoglie con artificio,& si compone in ambra .
 [ЗАГОЛОВОК: ADIGE.]
-[ИНИЦИАЛ: V]N vecchio , come gli altri,à giacere appoggiato ad vn'vrna,dalla quale eschi copia d'acqua, farà coronato di vna ghirlanda di diuersi fiori,& frutti,& con la destra mano tenghi vn remo.
+[ИНИЦИАЛ: V]N vecchio , come gli altri,à giacere appoggiato ad vn'vrna,dalla quale eschi copia d'acqua, sarà coronato di vna ghirlanda di diuersi fiori,& frutti,& con la destra mano tenghi vn remo.
 L'Adige hà la sua fontana,dalla quale esce nell'Alpi di Trento ( secondo Plinio) & mette il capo nel mare Adriatico alle fossoni,oue è assai bel porto .
 Gli si dà la bella ghirlanda de varij fiori,& frutti , per dimostrare che per doue egli passa,è ameno , & fruttifero , come bene dimostra Virgilio nella Buccolica,& nel nono lib. dell'Eneide quando dice .
 Siue Padi ripis,Athesim seu propter amœnum .
@@ -4682,7 +4683,7 @@ L'asta significa,che non solo si deue oprar forza in ribattere i danni,che ponno
 L'asta nota maggioranza,e signoria,la quale vien facilmente acquistata per mezo della Fortezza . I segni di fisonomia son tratti da Aristotile per non mancar di diligenza in qnel che si può fare à proposito .
 Il leone azzuffato con il cignale,dice Pierio Valeriano lib. 2. che significa la fortezza dell'animo,e quella delcorpo accompagnate,percioche il leone va con modo,e con misura nelle attioni,& il cignale senza altrimenti pensare si fa innanzi precipitosamente si fa innanzi ad ogni impresa.
 [ЗАГОЛОВОК: Fortezza.]
-[ИНИЦИАЛ: D]Onna che con vna mazza simile à quella d'Hercole suffoghi vn gran leone,& a'piedi vi sia la faretra con le faette,& arco. questa figura è cauata da vna bellissima medaglia,vedi Pierio nel lib.1.
+[ИНИЦИАЛ: D]Onna che con vna mazza simile à quella d'Hercole suffoghi vn gran leone,& a'piedi vi sia la faretra con le saette,& arco. questa figura è cauata da vna bellissima medaglia,vedi Pierio nel lib.1.
 [ЗАГОЛОВОК: Fortezza d'animo , & di corpo .]
 [ИНИЦИАЛ: D]Onna armata di corazza,elmo,spada,e lancia,nel braccio sinistro,tenendo vno scudo con vna testa di leone dipintaui,sopra alla qual stà vna mazza,per questo s'intende la fortezza del corpo,& per il capo di leone,la generosità dell'animo, e si vede così in vna medaglia molto antica .
 
@@ -4783,7 +4784,7 @@ quali auuicinate alle penne de gl'altri vcelli,fanno che si tarmano,& vanno in p
 [ЗАГОЛОВОК: FRAVDE.]
 [ИНИЦИАЛ: D]ANTE dipinge nel suo inferno la fraude con la faccia di huomo giusto,& con tutto il resto del corpo di serpente,distinto con diuerse macchie,e colori,e la sua coda ritirata in punta di scorpione,ricoperta nell'onde di Cocito,ouero in acqua torbida,e nera,così dipinta la dimãda Gerione,e per la faccia d'huomo giusto si comprende l'estrinseco de gli homini fraudolenti,essendo di volto,& di parole benigne,nell'habito modesti,nel passo graui,ne'costumi,& in ogn'altra cosa piaceuoli; nell'opere poi nascoste sotto il finto zelo di religione, & di charità, sono armati d'astutia,& tinti di macchie di sceleragine,talmente,che in ogni loro operatione alla fine si scopre piena di mortifero veleno,& si dice esser Gerione, perche regnando costui presso à l'Isole Baleari,con benigno volto,cõ parole carezzeuoli,e con ogni familiarità,era vso à riceuere i viandanti,e li amici,poi sotto color di quella cortesia,quando dormiuano l'vccideua,come raccontano molti scrittori antichi,e fra'moderni il Boccaccio nella geneologia de i Dei .
 [ЗАГОЛОВОК: Fraude.]
-[ИНИЦИАЛ: D]Onna cõ due faccie,vna di giouane bella,l'altra di vecchia brutta,farà nuda fino alle mãmelle,farà vestita di giallolino fin'à meza gãba , haurà i piedi simili all'aquila,e la coda di scorpione, vedẽdosi al par delle
+[ИНИЦИАЛ: D]Onna cõ due faccie,vna di giouane bella,l'altra di vecchia brutta,sarà nuda sino alle mãmelle,sarà vestita di giallolino sin'à meza gãba , haurà i piedi simili all'aquila,e la coda di scorpione, vedẽdosi al par delle
 
 Колонтитул: DI CESARE RIPA. 173
 Кустод: gambe,
@@ -5072,7 +5073,7 @@ Il vestimento ricco , dimostra , che l'ostentatione de'beni è propria di questa
 [ИНИЦИАЛ: D]Onna di bella età inghirlandata di fiori , & nella destra mano tenga vna coppa d'oro,perche da'Poeti è detta fior de l'anni,& è pretiosa , come la coppa dell'oro , & così fù dipinta Hebe Dea della giouentù.
 *Giouentù.*
 
-[ИНИЦИАЛ: V]N giouine altiero,vestito di varij colori, con ghirlanda di semplici fiori,da vna parte vi farà vn cane da caccia, & dall'altra vn cauallo ben guarnito , e con la destra stia in atto di sparger danari.
+[ИНИЦИАЛ: V]N giouine altiero,vestito di varij colori, con ghirlanda di semplici fiori,da vna parte vi sarà vn cane da caccia, & dall'altra vn cauallo ben guarnito , e con la destra stia in atto di sparger danari.
 
 Giouentù,e quella età,che tien da vent'anni fin'à trentacinque, secondo Aristotile,nella quale l'huomo intende,e può operare , secondo la virtù:ma per la nouità,& caldezza del sangue è tutto intento all'attioni sensibili , ne opera la ragione nel giouane senza gran contrasto, ò della concupiscenza,ò del desio dell'honore , & questo ancora si chiama augumento , altri dicono stato .
 
@@ -5152,11 +5153,11 @@ I libri aperti dimostrano , che il vero , & perfetto Giudice deue essere
 
 ## Скан 0208 · с. 187
 
-molto ben perito , circunspetto , integro , & vigilante , che perciò gli si dipinge à canto l'orologio , acciò non mai per qualsiuoglia accidente rimoua gl'occhi dall'equità , & dal giusto , & come l'aquila posta da gl'antichi per vcello di acutissima vista , deue il giudice vedere, & penetrar sino alla nascosta , & occulta verità rappresentata per la pietra del paragone , nella guisa,che si è detto,la quale ne significa la cognitione del vero , & del falso.
+molto ben perito , circunspetto , integro , & vigilante , che perciò gli si dipinge à canto l'orologio , acciò non mai per qualsiuoglia accidente rimoua gl'occhi dall'equità , & dal giusto , & come l'aquila posta da gl'antichi per vcello di acutissima vista , deue il giudice vedere, & penetrar fino alla nascosta , & occulta verità rappresentata per la pietra del paragone , nella guisa,che si è detto,la quale ne significa la cognitione del vero , & del falso.
 
 [ЗАГОЛОВОК: GIVOCO DALL' ANTICO.]
 
-[ИНИЦИАЛ: V]N fanciullo nudo alato,con ambedue le mani distese in alto, prendendo vna di due treccie che pendono da vna testa di donna , che sia posta in qualche modo alta , che il fanciullo non vi possa arriuar à fatto . Sia questa testa ornata d'vn panno , che discenda insino al mezo di dette treccie , & vi farà scritto . IOCVS.
+[ИНИЦИАЛ: V]N fanciullo nudo alato,con ambedue le mani distese in alto, prendendo vna di due treccie che pendono da vna testa di donna , che sia posta in qualche modo alta , che il fanciullo non vi possa arriuar à fatto . Sia questa testa ornata d'vn panno , che discenda insino al mezo di dette treccie , & vi sarà scritto . IOCVS.
 
 Si fa alato perche il giuoco consiste nella velocità del moto cõ scherzo.
 
@@ -5233,7 +5234,7 @@ Il fascio di verghe con la scure,era portato anticamente in Roma da littori inan
 La fiamma mostra, che la mente del giudice deue esser sempre drizzata verso il Cielo.
 Per lo struzzo s'impara,che le cose, che vengono in giuditio, per intricate che sieno non si deue mancare di strigarle,& isnodarle, senza perdonare à fatica alcuna,con animo patiente, come lo struzzo digerisce il ferro,ancorche sia durissima materia,come raccontano molti scrittori.
 [ЗАГОЛОВОК: Giustitia retta, che non si pieghi per amicitia, né per odio.]
-[ИНИЦИАЛ: D]Onna con la spada alta , coronata nel mezo di corona regale, & con la bilancia da vna banda li farà vn cane significatiuo dell'amicitia & dall'altra vna serpe posta per l'odio.
+[ИНИЦИАЛ: D]Onna con la spada alta , coronata nel mezo di corona regale, & con la bilancia da vna banda li sarà vn cane significatiuo dell'amicitia & dall'altra vna serpe posta per l'odio.
 La spada alta nota, che la Giustitia non si deue piegare da alcuna banda , ne per amicitia, ne per odio di qualsiuoglia persona, & all'hora è lodeuole , & mantenimento dell'imperio.
 Per le bilancie ne seruirà quanto per dichiaratione habbiamo detto nella quarta Beatitudine.
 [ЗАГОЛОВОК: Giustitia rigorosa.]
@@ -5345,7 +5346,7 @@ la signoria,che hà il benefattore sopra di coloro,che hanno da lui riceuuti ben
 [ЗАГОЛОВОК: Gloria.]
 [ИНИЦИАЛ: D]Onna,che con la destra mano tiene vn'Angioletto,& sotto al piè destro vn cornucopia pieno di frondi ,fiori,& frutti.
 [ЗАГОЛОВОК: Gloria .]
-[ИНИЦИАЛ: D]Onna, che mostra le mammelle,& le braccia ignude, nella destra mano tiene vna figuretta succintamente vestita , la quale in vna mano porta vna ghirlanda,& nell'altra vna palma,nella sinistra poi della gloria farà vna Sfera, con segni del Zodiaco . Et in questi quattro modi si vede in molte monete,& altre memorie de gli antichi.
+[ИНИЦИАЛ: D]Onna, che mostra le mammelle,& le braccia ignude, nella destra mano tiene vna figuretta succintamente vestita , la quale in vna mano porta vna ghirlanda,& nell'altra vna palma,nella sinistra poi della gloria sarà vna Sfera, con segni del Zodiaco . Et in questi quattro modi si vede in molte monete,& altre memorie de gli antichi.
 [ЗАГОЛОВОК: GOLA.]
 [ИНИЦИАЛ: D]Onna vestita del color della ruggine,col collo lungo, come la grue , & il ventre assai grande.
 La Gola secondo che narra S. Tomasso 2. 2. questione 148. Art. 1. è vn disordinato appetito delle cose,che al gusto s'appartengono, & si dipinge col collo così lungo,per la memoria di Filostene Ericinio, tanto goloso,che desideraua d'hauere il collo simile alle grue , per più lungamente godere del cibo,mentre scendeua nel ventre .
@@ -5401,7 +5402,7 @@ Il ramo di Oliuo significa la pace , che in virtù della Gratia il peccatore ric
 La tazza ancora dinota la gratia , secondo il detto del Profeta. *Calix meus inebrians quàm præclarus est .*
 Vi si potranno scriuere quelle parole . *Bibite , & inebriamini ,* Perche chi è in gratia di Dio , sempre sta ebrio delle dolcezze dello amore suo , percioche questa imbriachezza è sì gagliarda , & potente, che fa scordar la sete delle cose mondane , & senza alcun disturbo da perfetta , & compita satietà .
 [ЗАГОЛОВОК: GRATIA DI DIO.]
-[ИНИЦИАЛ: V]NA bellissima , e gratiosa giouanetta , ignuda , con bellissima , & vaga acconciatura di capo . Li capelli faranno biondi , & ricciuti , & faranno circondati da vn gran splendore , terrà con ambe le mani vn corno di douitia , che gli coprirà d'auanti , acciò non mostri le parti meno honeste , & con esso verserà diuerse cose per l'vso humano sì Ecclesiastiche , come anco d'altra sorte , & nel Cielo sia vn raggio, il qual risplenda fino à terra .
+[ИНИЦИАЛ: V]NA bellissima , e gratiosa giouanetta , ignuda , con bellissima , & vaga acconciatura di capo . Li capelli saranno biondi , & ricciuti , & saranno circondati da vn gran splendore , terrà con ambe le mani vn corno di douitia , che gli coprirà d'auanti , acciò non mostri le parti meno honeste , & con esso verserà diuerse cose per l'vso humano sì Ecclesiastiche , come anco d'altra sorte , & nel Cielo sia vn raggio, il qual risplenda sino à terra .
 
 Колонтитул: DI CESARE RIPA. 195
 Кустод: GRA-
@@ -5416,7 +5417,7 @@ Vi si potranno scriuere quelle parole . *Bibite , & inebriamini ,* Perche chi è
 [ИНИЦИАЛ: D]ONNA ch'in mano tenghi vna Cicogna , & vn ramo di lupini , ò di faua,Oro Apolline dice,che questo animale più d'ogn'altro ristora i suoi genitori in vecchiezza , & in quel luogo medesimo, oue da essi è stato nutrito, apparecchia loro il nido, gli suelle le penne inutili , & le dà da mangiare sino che siano nate le buone , & che da se stessi possano trouare il cibo , però gl'Egittij ornauano li scettri con questo animale , & lo teneuano in molta consideratione scriue Plinio nel lib. 18. al cap. 14. che come il lupino , & la faua ingrassano il campo , doue sono cresciute , così noi per debito di gratitudine dobbiamo sempre duplicare la buona fortuna à quelli, che à noi la megliorano .
 Si potrà fare ancora à canto à questa figura vn'Elefante , il quale dal Pierio Valeriano nel 1. lib. vien posto per la gratitudine , & cortesia : Et Eliano scriue d'vn'elefante che hebbe animo d'entrare à combattere per vn suo Padrone , il quale essendo finalmente dalla forza de gl'inimici superato, & morto,con la sua proboside lo prese, & lo portò alla sua stalla, mostrandone grandissimo cordoglio, & amaritudine .
 [ЗАГОЛОВОК: GRAVITA.]
-[ИНИЦИАЛ: D]ONNA vestita nobilmente di porpora, con vna scrittura sigillata al collo insino al petto pendẽte, nell'acconciatura del capo farà vna Colonna con vna piccla statuetta sopra: & la veste tutta aspersa d'occhi di pauone, con vna lucerna accesa fatta secondo l'vsanza de gl'antichi nella destra mano .
+[ИНИЦИАЛ: D]ONNA vestita nobilmente di porpora, con vna scrittura sigillata al collo insino al petto pendẽte, nell'acconciatura del capo sarà vna Colonna con vna piccla statuetta sopra: & la veste tutta aspersa d'occhi di pauone, con vna lucerna accesa fatta secondo l'vsanza de gl'antichi nella destra mano .
 La porpora è vestimento commune à questa,& all'honore,come à qualità Regali , & nobilissime .
 Il breue è autentico segno di nobiltà,la quale,è vera nudrice di grauità d'altierezza di gloria , & di fausto .
 La colonna s'acconcierà in capo per le mascherate à piedi,ò à cauallo; ma per statua di scoltura,ò pittura si potrà fare à canto , & che co'l braccio sinistro se posi sopra d'essa per memoria delle gloriose attioni che fomentano la grauità .
@@ -5508,7 +5509,7 @@ Il porgere la moneta ad vn pouero,nella guisa che si è detto , dimostra la vana
 Le gambe , & i piedi simili al lupo significano come dice S. Mattheo al 7.che gl'Hippocriti nell'esteriore sono agnelli,& di dentro lupi rapaci.
 
 [ЗАГОЛОВОК: HOMICIDIO.]
-[ИНИЦИАЛ: H]VOMO bruttissimo armato,co'l manto di color rosso, per cimiero porterà vna testa di tigre,farà pallido,terrà con la sinistra mano per i capelli vna testa humana tronca dal busto , & con la destra vna spada ignuda insanguinata : Bruttissimo si rapresenta l'homicidio,percioche non solo è abomineuole alle persone, ma quello che molto più importa al sommo Iddio, ilquale trà gl'altri comandamenti che ci hà dati,ci prohibisce l'homicidio come cosa molto dannosa , & à lui tanto odiosa , che come si vede nell'Exodo 21. comanda che non si lasci accostare al suo altare l'homicida .
+[ИНИЦИАЛ: H]VOMO bruttissimo armato,co'l manto di color rosso, per cimiero porterà vna testa di tigre,sarà pallido,terrà con la sinistra mano per i capelli vna testa humana tronca dal busto , & con la destra vna spada ignuda insanguinata : Bruttissimo si rapresenta l'homicidio,percioche non solo è abomineuole alle persone, ma quello che molto più importa al sommo Iddio, ilquale trà gl'altri comandamenti che ci hà dati,ci prohibisce l'homicidio come cosa molto dannosa , & à lui tanto odiosa , che come si vede nell'Exodo 21. comanda che non si lasci accostare al suo altare l'homicida .
 *Si quis per industriam occiderit proximum suum , & per insidias , ab altari meo auelles eum , &c.*
 Si dipinge armato, perche l'homicidio genera il pericolo della vendetta,alla quale si prouede con la custodia di se stesso .
 La Tigre significa fierezza , & crudeltà le quali danno incitamento , & spronano l'homicidia la pallidezza è effetto, dell'ira che conduce all'homicidio , & del timore che chiama à penitenza ; Però si dice nel Genesi che Caim hauendo vcciso il fratello, andò fuggendo,temendo il castigo della giustitia di Dio .
@@ -5529,7 +5530,7 @@ Il velo in testa,è inditio d'honestà, per antico,& moderno costume, per esser 
 [ЗАГОЛОВОК: HONORE.]
 [ИНИЦИАЛ: G]IOVANE bello,vestito di Porpora,& coronato d'Alloro , con vn'asta nella mano destra,& nella sinistra con vn Cornucopia, pieno di frutti, fiori,& fronde:Honore è nome di possessione libera , & volontaria de gl'animi virtuosi , attribuita all'huomo per premio d'essa virtù, & cercata co'l fine dell'honesto;& S.Tomaso 2.2.q.129.ar.4.dice che *honor est cuiuslibet virtutis præmium* .
 Si fà giouane,& bello,perche per se stesso,senza ragioni,ò sologismi,alletta ciascuno,& si fà desiderare.Si veste della Porpora perche è ornamento Regale,& inditio di honor supremo .
-L'hasta,& il Cornucopia, & la Corona d'Alloro significano le trè cagioni principali,onde gl'huomini sogliono essere honorati, cioè, la scienza , la ricchezza,& l'armi , & l'alloro significa la scienza, perche come questo albero hà le foglie perpetuamente verdi,ma amare al gusto,così la scienza,se bene fà immortale la fama di chi la possiede , nondimeno non si acquista senza molta fatica,& sudore. Però disse Efiodo , che le Muse gli haueuano donato vno scettro di lauro,essendo egli in bassa fortuna,per mezo delle molte fatiche ariuato alla scienza delle cose, & alla immortalità del suo nome .
+L'hasta,& il Cornucopia, & la Corona d'Alloro significano le trè cagioni principali,onde gl'huomini sogliono essere honorati, cioè, la scienza , la ricchezza,& l'armi , & l'alloro significa la scienza, perche come questo albero hà le foglie perpetuamente verdi,ma amare al gusto,così la scienza,se bene fà immortale la fama di chi la possiede , nondimeno non si acquista senza molta fatica,& sudore. Però disse Esiodo , che le Muse gli haueuano donato vno scettro di lauro,essendo egli in bassa fortuna,per mezo delle molte fatiche ariuato alla scienza delle cose, & alla immortalità del suo nome .
 
 [ЗАГОЛОВОК: Honore.]
 [ИНИЦИАЛ: H]Vomo d'aspetto venerãdo,& coronato di palma,con vn collar d'oro al collo,& manigli medesimamẽte d'oro alle braccia, nella man destra terrà vn'asta, & nella sinistra vno scudo , nel quale siano dipinti due Tempij co'l motto : *Hic terminus hæret,* alludendo à tempij di Marcello detti da noi poco inanzi .
@@ -5549,7 +5550,7 @@ Le maniglie alle braccia , & il collaro d'oro al collo , erano antichi segni d'h
 [ЗАГОЛОВОК: Honore nella Medaglia d'Antonino Pio .]
 [ИНИЦИАЛ: V]N Giouane vestito di veste lunga , & leggiera, con vna ghirlanda d'Alloro in vna mano,& nell'altra con vn Cornucopia pieno di frondi, fiori, & frutti .
 [ЗАГОЛОВОК: Honore nella Medaglia di Vitellio .]
-[ИНИЦИАЛ: G]Iouane con vn'asta nella destra mano, col petto mezo ignudo , & col Cornucopia nella sinistra;al piè manco hà vn'Elmo, & il suo capo farà ornato con bella acconciatura de' suoi capelli medesimi .
+[ИНИЦИАЛ: G]Iouane con vn'asta nella destra mano, col petto mezo ignudo , & col Cornucopia nella sinistra;al piè manco hà vn'Elmo, & il suo capo sarà ornato con bella acconciatura de' suoi capelli medesimi .
 L'asta,& le mammelle scoperte,dimostrano che con la forza si deue difendere l'honore, & con la candidezza conseruare .
 Il Cornucopia, & l'Elmo,dimostrano due cose,le quali facilmente trouano credito da esser honorati;l'vna è la robba; l'altra l'essercitio militare; quella genera l'honore con la benignità, questa con l'alterezza; quella con la possibilità di far del bene ; questa col pericolo del nocumento; quella perche fà sperare;questa perche fà temere : ma l'vna mena l'honore per mano piaceuolmente; l'altra se lo tira dietro per forza .
 
@@ -5669,7 +5670,7 @@ Et Stat.1.Achill.
 *Sublatum curru pelagus cadit*
 Terrà con la destra mano il segno di Venere ♀ in bella attitudine , & con la sinistra vn mazzo d'elitropio,ouero cicoria con i fiori , i quali per antica osseruanza,si sà,& si vede che continuamente seguitano il giro che fa il Sole,& per hauer'io alla prima hora dichiarato, che significano i capelli,& l'ali mi pare superfluo sopra di ciò dir'altro , anzi detta dichiaratione , seruirà anco alle altre hore,che ci restano à dipingere .
 [ЗАГОЛОВОК: HORA TERZA.]
-[ИНИЦИАЛ: F]ANCIVLLA anch'ella , con la forma de i capelli già detti : ma quelli d'auanti faranno trà il biondo , & negro .
+[ИНИЦИАЛ: F]ANCIVLLA anch'ella , con la forma de i capelli già detti : ma quelli d'auanti saranno trà il biondo , & negro .
 Sarà alata,& come l'altre in atto gratioso di volare,con habito succinto,e spedito,di color cangiante, cioè doi parte di bianco , & vna di rosso , percioche quanto più il Sole s'inalza dall'Oriente,la luce vien maggiore, & di quest'hora intende Ouidio nel 6.delle Metam.quando dice:
 *vt solet aer Purpureus fieri,cum primum Aurora mouetur;*
 *Et breue post tempus candescere Solis ab ortu.*
@@ -5688,7 +5689,7 @@ Terrà con la destra mano con bellissimo gesto il segno di Mercurio ☿ e con la
 *Redditur ex templo flagrantur æthere lampas*
 *Et tremula infuso resplendent cærula Phœbo .*
 Terrà con la destra mano il segno della luna ☽ auertendo il diligente Pittore rappresentarlo in modo, che si conosca il segno in prima vista .
-Porgerà con la sinistra mano,in atto gratioso,& bello, vn Giacinto fiore quale per quanto narra Ouid.nel lib. 10.fù vn putto amato da Appolline,& hauendolo egli per disgratia vccifo, lo mutò in fiore .
+Porgerà con la sinistra mano,in atto gratioso,& bello, vn Giacinto fiore quale per quanto narra Ouid.nel lib. 10.fù vn putto amato da Appolline,& hauendolo egli per disgratia vcciso, lo mutò in fiore .
 Ilche dimostra,che la virtù del Sole, la mattina, và purgando ne i semplici la souerchia humidità della notte; Onde per essersi con quest'hora risoluta,è proprio suo cogliere i semplici,essendo,che non sono troppo morbidi,per la souerchia humidità, ne troppo asciutti per lo souerchio ardore de' raggi del Sole .
 [ЗАГОЛОВОК: HORA QVINTA.]
 [ИНИЦИАЛ: F]ANCIVLLA alata in atto di volare, con i capelli nella guisa dell'altre,& con habito succinto di color cangiante,in bianco, & ranciato,essendo che il Sole , quanto più s'auuicina al mezo giorno più risplende . Terrà con vna delle mani il segno di Saturno ♄ & con l'altra l'Elitropio del quale Plinio nel lib. 2. cap. 41. così dice .
@@ -5726,11 +5727,11 @@ Et Martiale nel lib.3.
 *Interiungit equos meridiana.*
 Et Lucano nel lib.1.
 *Quaque dies Medius flagrantibus æstuat horis .*
-Terrà con la destra mano il segno di Gioue ♃ , & con la sinistra vn mazzo d'herba fiorita , chiamata da Greci , & Latini loto ; l'effetto della quale , secondo che narra Plinio nel lib. 13.al cap.17.& 18. & Theofrasto; è marauiglioso , percioche ritrouandosi dett'herba nel fondo del fiume Eufrate , la mattina allo spuntar del Sole , ancor'ella comincia à spuntar fuori dell'acque , & secondo che il Sole si và inalzando , così fà quest'herba , in modo , che quando il Sole è arriuato à mezo il Cielo, ella è in piedi dritta , & hà prodotto , & aperti i suoi fiori . & secondo poiche il Sole dall'altra parte del Cielo verso l'occidente, va calando , così il loto , à imitatione dell'hore va seguitando fino al tramontare del Sole , entrando nelle sue acque , & fino alla meza notte si va profondando . La forma di dett'herba , & fiori , secondo che scriue Plinio nel luogo citato di sopra è simile alla faua , & è solta di gambe , & di foglie : ma più corte , & sottile, i fiori sono bianchi , & il frutto somiglia al papauero .
+Terrà con la destra mano il segno di Gioue ♃ , & con la sinistra vn mazzo d'herba fiorita , chiamata da Greci , & Latini loto ; l'effetto della quale , secondo che narra Plinio nel lib. 13.al cap.17.& 18. & Theofrasto; è marauiglioso , percioche ritrouandosi dett'herba nel fondo del fiume Eufrate , la mattina allo spuntar del Sole , ancor'ella comincia à spuntar fuori dell'acque , & secondo che il Sole si và inalzando , così fà quest'herba , in modo , che quando il Sole è arriuato à mezo il Cielo, ella è in piedi dritta , & hà prodotto , & aperti i suoi fiori . & secondo poiche il Sole dall'altra parte del Cielo verso l'occidente, va calando , così il loto , à imitatione dell'hore va seguitando sino al tramontare del Sole , entrando nelle sue acque , & sino alla meza notte si va profondando . La forma di dett'herba , & fiori , secondo che scriue Plinio nel luogo citato di sopra è simile alla faua , & è folta di gambe , & di foglie : ma più corte , & sottile, i fiori sono bianchi , & il frutto somiglia al papauero .
 [ЗАГОЛОВОК: HORA SETTIMA.]
-[ИНИЦИАЛ: V]ESTITA di colore ranciato , il quale dimostra il principio della declinatione dell'antecedente hora terrà con vna delle mani il segno di Marte ♂ , & con l'altra vn ramo di luperi, con li bacelli atteso che si riuolge al Sole , & ancorche nuuolo sia dimostra l'hore à i Contadini di ciò fa fede Plinio nel libro 18.al cap.14.dicendo : *Nec vllius quæ feruntur natura assensu terræ mirabilior est : primum omnium cum Sole quotidie circumagitur horasque agniolis etiam nubili demonstrat.*
+[ИНИЦИАЛ: V]ESTITA di colore ranciato , il quale dimostra il principio della declinatione dell'antecedente hora terrà con vna delle mani il segno di Marte ♂ , & con l'altra vn ramo di luperi, con li bacelli atteso che si riuolge al Sole , & ancorche nuuolo sia dimostra l'hore à i Contadini di ciò fa fede Plinio nel libro 18.al cap.14.dicendo : *Nec vllius quæ seruntur natura assensu terræ mirabilior est : primum omnium cum Sole quotidie circumagitur horasque agniolis etiam nubili demonstrat.*
 [ЗАГОЛОВОК: HORA OTTAVA.]
-[ИНИЦИАЛ: F]ANCIVLLA , farà vestita di cangiante bianco , & ranciato, terrà il segno del Sole [знак] , & vn horiolo Solare : ma con gesto differente dell'hora terza , non per significato : ma per rendere vario il gesto, e bella la pittura , & che l'ombra di esso mostri, essere questa l'ottaua hora , essendo che anche la prima, ha il medesimo segno del Sole , denota anco detto oriolo la distintione dell'hore del giorno da quelle della notte .
+[ИНИЦИАЛ: F]ANCIVLLA , sarà vestita di cangiante bianco , & ranciato, terrà il segno del Sole [знак] , & vn horiolo Solare : ma con gesto differente dell'hora terza , non per significato : ma per rendere vario il gesto, e bella la pittura , & che l'ombra di esso mostri, essere questa l'ottaua hora , essendo che anche la prima, ha il medesimo segno del Sole , denota anco detto oriolo la distintione dell'hore del giorno da quelle della notte .
 Il color del vestimento, dimostra, che quanto più crescono l'hore tanto più il giorno, va declinando , & và perdendo la luce .
 Et questo basterà per dichiaratione de i colori de'vestimenti, che mancano all'hore sequenti.
 
@@ -5773,7 +5774,7 @@ Terrà con la destra mano il segno di Saturno [знак], & con l'altra vn ramo 
 
 [ЗАГОЛОВОК: HORE DELLA NOTTE.]
 [ЗАГОЛОВОК: HORA PRIMA.]
-[ИНИЦИАЛ: F]ANCIVLLA alata, & parimente con capelli, come le altre hore del giorno, ma il colore di quelli dalla parte d'auanti farà negro. L'habito farà succinto, & di varij colori, percioche essendo il Sole tramontato nell'Occidente tale si dimostra, per la ripercussione de i soi raggi molti colori, come dice Statio 2.Achille.
+[ИНИЦИАЛ: F]ANCIVLLA alata, & parimente con capelli, come le altre hore del giorno, ma il colore di quelli dalla parte d'auanti sarà negro. L'habito sarà succinto, & di varij colori, percioche essendo il Sole tramontato nell'Occidente tale si dimostra, per la ripercussione de i soi raggi molti colori, come dice Statio 2.Achille.
 Frangebat radios humili iampronus olympo.
 Phæbus,et Oceani penetrabile litus anhelis
 Promittebat equis.
@@ -5839,7 +5840,7 @@ Ignauus bubo dirum mortalibus omen.
 Di questo animale così dice Plinio, nel libro decimo al capitolo 12.
 Bubo funebris, & maximè abominans publicis præcipue auspicijs deserta incolit, nec tantum desolata sed dura etiam, & inacessa, noctis monstrum nec cantu aliquo vocali, sed gemitu.
 [ЗАГОЛОВОК: HORA QVARTA.]
-[ИНИЦИАЛ: F]ANCIVLLA alata in atto di volare, farà il suo vestimento di color lionato.
+[ИНИЦИАЛ: F]ANCIVLLA alata in atto di volare, sarà il suo vestimento di color lionato.
 Con la destra mano terrà il segno di Venere [знак], & con la sinistra vno horiolo da poluere.
 
 Колонтитул: DI CESARE RIPA. 211
@@ -5850,7 +5851,7 @@ Con la destra mano terrà il segno di Venere [знак], & con la sinistra vno h
 ## Скан 0233 · с. 212
 
 [ЗАГОЛОВОК: HORA QVINTA.]
-[ИНИЦИАЛ: F]ANCIVLLA alata, come l'altre il color del vestimento farà di lionato che tiri al negro.
+[ИНИЦИАЛ: F]ANCIVLLA alata, come l'altre il color del vestimento sarà di lionato che tiri al negro.
 Con l'vna delle mani terrà il segno di Mercurio [знак], & con l'altra vn mazo di papauero, essendo, che di questa pianta si corona la notte, come dice Ouidio lib.4.fast.6.
 Interea placidam redimita papauere frontem Nox venit, & secum somnia nigra trahit.
 Et hà proprietà di far dormire, come operatione notturna, laonde Virgilio lo chiama soporifero nel 4.dell'Eneide.
@@ -5871,7 +5872,7 @@ Cum graue nocturna cœlum subtexitur vmbra.
 Et nel libro secondo.
 Ast vbi prona dies lōgos super æquora fines Exiget,atq;ingēs medio natat vmbra profūdo
 [ЗАГОЛОВОК: HORA SETTIMA.]
-[ИНИЦИАЛ: F]ANCIVLLA alata, farà il suo vestimento di color cangiante, ceruleo, & negro. Terrà con la destra mano il segno di Saturno [знак], e con il braccio sinistro vn tasso, per mostrare, ch'essendo quest'hora nel profondo della notte, ad altro non si attende, che à dormire, come fà quest'animale, il che dottamente descriuono i poeti. Virg.4.Eneid.
+[ИНИЦИАЛ: F]ANCIVLLA alata, sarà il suo vestimento di color cangiante, ceruleo, & negro. Terrà con la destra mano il segno di Saturno [знак], e con il braccio sinistro vn tasso, per mostrare, ch'essendo quest'hora nel profondo della notte, ad altro non si attende, che à dormire, come fà quest'animale, il che dottamente descriuono i poeti. Virg.4.Eneid.
 Nox erat, & placidū carpebant fessa soporem
 Corpora,per terras syluæq, & sæua quierant
 Æquora cū medio voluūtur sydera lapsu
@@ -5897,7 +5898,7 @@ Iā pecudes volucresq;tacēt,iā somnus auaris
 Inserpit curis pronusque per aera nutat
 Grata laboratæ referens obliuia vitæ.
 [ЗАГОЛОВОК: HORA OTTAVA.]
-[ИНИЦИАЛ: F]ANCIVLLA alata, in atto di volare, il colore del vestimento farà ceruleo oscuro. Con vna delle mani terrà il segno di Gioue, [знак], & perche questa è trà l'hore del più profondo sonno, con l'altra mano gli si farà tenere, con bella gratia, vn Ghiro, come animale sonnacchioso, della qual cosa ne fa testimonianza Martiale nel libro 5. così dicendo.
+[ИНИЦИАЛ: F]ANCIVLLA alata, in atto di volare, il colore del vestimento sarà ceruleo oscuro. Con vna delle mani terrà il segno di Gioue, [знак], & perche questa è trà l'hore del più profondo sonno, con l'altra mano gli si farà tenere, con bella gratia, vn Ghiro, come animale sonnacchioso, della qual cosa ne fa testimonianza Martiale nel libro 5. così dicendo.
 Somniculosos ille porrigit ghires
 Et nel libro 13. parlando il ghiro.
 Tota mihi dormitur hiems, & pinguior illo Tempore sum quod me nil nisi solus alit.
@@ -5907,7 +5908,7 @@ Tota mihi dormitur hiems, & pinguior illo Tempore sum quod me nil nisi solus ali
 [ИНИЦИАЛ: F]ANCIVLLA alata, & il color del vestimento, sarà alquanto più chiaro dell'hora sopradetta.
 Terrà il segno del Sole [знак], nella guisa che habbiamo detto della prima hora della notte, per la medesima ragione, & con l'altra mano vn'horiolo in forma di vn bel tempietto, con la sfera che mostri l'hora decima, & sopra la campana da sonare l'hore, essendo, che il suono dispone, & chiama ogn'vno al suo esercitio, come dice Gieroaldo Commentatore d'Apuleio, lib.5.& massime all'hora decima, essendo già passato il tempo di dormire.
 [ЗАГОЛОВОК: HORA VNDECIMA.]
-[ИНИЦИАЛ: F]ANCIVLLA alata, farà vestita di turchino. Terrà con la destra mano il segno di Venere [знак], & con l'altra mano vn'horiolo da poluere, nel quale si veda la diuisione dell'hora, con il segno, & mostri, che la poluere sia giunta all'hora vndecima.
+[ИНИЦИАЛ: F]ANCIVLLA alata, sarà vestita di turchino. Terrà con la destra mano il segno di Venere [знак], & con l'altra mano vn'horiolo da poluere, nel quale si veda la diuisione dell'hora, con il segno, & mostri, che la poluere sia giunta all'hora vndecima.
 [ЗАГОЛОВОК: HORA DVODECIMA.]
 [ИНИЦИАЛ: F]ANCIVLLA alata, & come l'altre in atto di volare, il color del vestimento sarà ceruleo, & bianco, percioche auuicinandosi il giorno l'oscurità della notte è in declinatione, come dice Virg.8.Eneide.
 Vbi Oceani perfusus lucifer vnda
@@ -5940,7 +5941,7 @@ L'agnello è il vero ritratto dell'huomo 'mansueto, & humile, per questa cagione
 [ИНИЦИАЛ: D]ONNA che nella spalla destra porti vn sacchetto pieno, & con la sinistra mano vna sporta di pane, sarà vestita di sacco, & calpestrarà diuersi vestimenti di valore.
 L'humiltà deue esser vna volontaria bassezza di pensieri di se stesso per amor di Dio, dispregiando l'vtili, e l'honori. Ciò si mostra con la presente figura, che potendosi vestire riccamente s'elegge il sacco, il pane è indicio che si procura miseramente il vitto, senza esquisitezza di molte delicature, per riputarsi indegna de i commodi di questa vita. Il sacchetto che aggraua, è la memoria de'peccati, ch'abbassa lo spirto de gl'humili.
 [ЗАГОЛОВОК: Humiltà.]
-[ИНИЦИАЛ: D]ONNA con la sinistra mano al petto, e con la destra distesa, & aperta; farà la faccia volta verso il Cielo, & con vn piede calchi vna vipera meza morta, auuitichiata intorno à vn specchio tutto rotto, e spezzato, & con vna testa di leone ferito pur sotto à piedi.
+[ИНИЦИАЛ: D]ONNA con la sinistra mano al petto, e con la destra distesa, & aperta; sarà la faccia volta verso il Cielo, & con vn piede calchi vna vipera meza morta, auuitichiata intorno à vn specchio tutto rotto, e spezzato, & con vna testa di leone ferito pur sotto à piedi.
 La mano al petto, mostra, ch'il core è la vera stanza d'humiltà.
 La destra aperta è segno che l'humiltà, deue essere reale, & patiente, & non simile à quella del lupo vestito di pelle pecorina, per diuorare gli agnelli.
 Per la vipera s'interpreta l'odio, e l'inuidia, per il specchio l'amor di se stesso, e per il leone la superbia; l'amor di se stesso fa poco pregiar l'humiltà; l'odio, e l'ira son'effetti che tolgon le forze, e la superbia, l'estingue; però si deuon queste tre cose tener sotto i piedi, cõ salda, e santa risolutione.
@@ -6017,10 +6018,10 @@ Si rappresenta, che scriua nella guisa che si è detto, percioche l'historie scr
 Pandolfo mio quest'opere son frali
 A lungo andar: ma il nostro studio è quello
 Che fà per fama gl'huomin'immortali.
-Tiene posato il piede sopra il quadrato, perche l'Historia deue star sempre salda, nè lassarsi corrompere, ò fuggiacere da alcuna banda con la bugia per interesse, che perciò si veste di bianco.
+Tiene posato il piede sopra il quadrato, perche l'Historia deue star sempre salda, nè lassarsi corrompere, ò suggiacere da alcuna banda con la bugia per interesse, che perciò si veste di bianco.
 Gli si mette à canto il Saturno, perche l'historia è detta da Marco Tullio, testimonia de i tempi, maestra della vita, luce della memoria, & spirito dell'attioni.
 [ЗАГОЛОВОК: HISTORIA.]
-[ИНИЦИАЛ: S]I potrà dipingere vna donna, che volgendo il capo guardi dietro alle spalle, & che per terra, doue ella guarda, vi siano alcuni fasci di scritture meze auuoltate, tenghi vna penna in mano, & farà vestita di verde, essendo detto vestimento contesto tutto di quei fiori, li quali si chiamano sempreuiui, & dall'altra parte vi si dipingerà vn Fiume torto, si come era quello chiamato Meandro, nella Phrigia, il quale si raggiraua in se stesso.
+[ИНИЦИАЛ: S]I potrà dipingere vna donna, che volgendo il capo guardi dietro alle spalle, & che per terra, doue ella guarda, vi siano alcuni fasci di scritture meze auuoltate, tenghi vna penna in mano, & sarà vestita di verde, essendo detto vestimento contesto tutto di quei fiori, li quali si chiamano sempreuiui, & dall'altra parte vi si dipingerà vn Fiume torto, si come era quello chiamato Meandro, nella Phrigia, il quale si raggiraua in se stesso.
 [ЗАГОЛОВОК: IATTANZA.]
 [ИНИЦИАЛ: D]ONNA di superba apparenza, vestita di penne di pauone, nella sinistra mano tenga vna tromba, & la destra sarà alzata in alto.
 La iattanza, secondo S.Tomasso, è vitio di coloro, che troppo più di quel che sono inalzandosi, ouero che gl'huomini stessi credono, con le parole si gloriano, & però si finge donna con le penne di pauone, perche la iattanza è compagna, ò come dicono alcuni Teologi, figliuola della Superbia, la quale si dimostra per lo pauone, perche come esso si reputa assai, per la bella varietà delle penne, che lo ricuoprono senza vtile, così i superbi fomentano l'Ambitione con le gratie particolari di Dio, che possiedono senza merito proprio, & come il pauone spiega la sua super-
@@ -6086,7 +6087,7 @@ Et gl'Egittij, & Greci, per Hieroglifico dell'Ingegno, & della forza dell'intell
 
 [ГРАВЮРА: без подписи]
 [ЗАГОЛОВОК: IGNORANZA.]
-[ИНИЦИАЛ: D]ONNA con faccia carnosa, difforme, & cieca, in capo hauerà vna ghirlanda di Papauero, caminando scalza, in campo pieno di Pruni, & triboli, fuori di strada, vestita sontuosamente d'oro, & di gemme, & à canto vi farà per l'aria vn Pipistrello ouero vna Nottola.
+[ИНИЦИАЛ: D]ONNA con faccia carnosa, difforme, & cieca, in capo hauerà vna ghirlanda di Papauero, caminando scalza, in campo pieno di Pruni, & triboli, fuori di strada, vestita sontuosamente d'oro, & di gemme, & à canto vi sarà per l'aria vn Pipistrello ouero vna Nottola.
 Per la presente figura, non si rappresenta il semplice non sapere, ma il vitio dell'ignoranza, che nasce dal dispreggio della scienza di quelle cose, che l'huomo, è tenuto d'imparare; & però si dipinge scalza, che camina liberamente fuor di via, & trà le spine; si fà senza occhi perche l'ignoranza è vno stupore, & vna cecità di mente nella quale l'huomo fonda vn'opinione di se stesso, & crede essere quello che non è in ogni cosa, ouero per le molte difficultà, che l'ignorante, trauiando dal dritto sentiero della
 
 Колонтитул: DI CESARE RIPA. INGEGNO. 221
@@ -6170,7 +6171,7 @@ Le mani, che, tirando in contrario luogo, squarciano il panno, sono le contrarie
 Il color del giallolino si scopre in molte cose imperfette, al tempo, che s'incominciano à corrompere. Però si prende in questo significato.
 Le Rane parimente, come animali, che si generano di putredine, sono da Oro Apolline per l'imperfettione assegnate. Imperfetto è ancora il parto dell'Orsa, per essere solo vn pezzo di carne senza forma d'animale, mà con la lingua, per continua diligenza prende poi la sua forma, come ogni nostra attione nel principio imperfetta, se non manca la diligenza, in virtù del buon principio si compie.
 [ЗАГОЛОВОК: IMPIETA.]
-[ИНИЦИАЛ: D]ONNA vestita del colore del verderame, farà in vista crudele, terrà nel braccio sinistro l'ippopotamo, & con la destra mano vna facella accesa riuolta in giù, con la quale abbrugia vn Pellicano co' suoi figli: che faranno in terra.
+[ИНИЦИАЛ: D]ONNA vestita del colore del verderame, sarà in vista crudele, terrà nel braccio sinistro l'ippopotamo, & con la destra mano vna facella accesa riuolta in giù, con la quale abbrugia vn Pellicano co' suoi figli: che saranno in terra.
 L'impietà, è vitio contrario alla pietà, non pure alla giustitia, & si esercita in danno di se stesso, della Patria di Padre, & di Madre, & si rappresenta vestita di colore di verderame, che è indicio di natura maligna, & nociua, la quale si ritroua in coloro, che drizzano le proprie operationi à danno de benefattori.
 Nel sinistro braccio tiene l'Ippopotamo; perche come esso, quando è cresciuto in età, per desiderio di congiungersi con la madre, vccide il proprio genitore, che gli fà resistenza, così l'empio per secondare i suoi sfrenati appetiti, condescende sceleratamente alla ruina de' suoi maggiori, & benefattori.
 Tiene nella destra mano vna facella accesa, abbrugiando il Pellicano; perche l'operationi dell'empio, non sono volte altroue, che al distruggimento della Carità, & Pietà, la quale assai bene per lo significato del Pellicano, si dichiara come racconta il Ruscello, nel secondo libro delle sue impre se, & noi diremo più diffusamente in altra occasione.
@@ -6225,7 +6226,7 @@ L'occhio dimostra, la Prudenza, per la quale l'Industria si deue reggere; & l'al
 *Industria.*
 [ИНИЦИАЛ: N]Ell'imagine di Mercurio, che nella destra tiene il Caduceo, & con la sinistra vn Flauto; gli Antichi figurarono, le due cagioni, che generano l'industria, cioè l'vtile per se, & il diletto per altri, quello si mostra nel Caduceo col quale fingono i Poeti, che Mercurio suscitasse gl'huomini già morti, questo col Flauto istrumento atto per adolcire gl'animi, & sminuir le molestie.
 [ЗАГОЛОВОК: INFAMIA.]
-[ИНИЦИАЛ: D]ONNA brutta con l'ali negre alle spalle, & ricoperta di piume di vcello Ardiolo infino alla cintola, & dalla cintola in giù farà vestita d'vna trauersina di giallolino fregiata del colore del verderame, mà stracciata, & in braccio terrà l'Ibis vcello.
+[ИНИЦИАЛ: D]ONNA brutta con l'ali negre alle spalle, & ricoperta di piume di vcello Ardiolo insino alla cintola, & dalla cintola in giù sarà vestita d'vna trauersina di giallolino fregiata del colore del verderame, mà stracciata, & in braccio terrà l'Ibis vcello.
 L'Infamia è il concetto cattiuo, che si hà delle persone, di mala vita; però si dipinge con l'ali nere, notandosi, che il suo è volo di fama, mà infelice, & cattiuo.
 Le piume dell'vcello detto mostrano, che l'infamia nasce in gran parte dall'incostanza; perche questa è indicio di pazzia, & si vede in questo vcello, che è incostantissimo, Però Martiale dimandò Ardiolo, vno che andaua da vna all'altra attione senza far cosa buona.
 Il color giallo, & il verderame si adoprano per l'inganno, & per l'infamia vniuersalmente, & ancora l'vcello Ibis, il quale è sordidissimo, come scriuono alcuni, & si adopra in simil proposito; & come la veste stracciata infama gli huomini appresso al volgo; così i vitij dell'anima tolgono il credito presso a' sapienti, & rendono l'huomo dispiaceuole à Dio doue principalmente, si sostenta la nostra bona fama.
@@ -6245,7 +6246,7 @@ Il motto scritto in fronte ci dichiara, che l'infamia, da tutti è meglio veduta
 [ЗАГОЛОВОК: INFERMITA.]
 [ИНИЦИАЛ: D]ONNA pallida, & magra, con vn ramo d'Anemone in mano, & vna ghirlanda della medesima herba; perche scriue, Oro Egittio ne' suoi Hieroglifici, che gl'Antichi per quest'herba significauano la malatia, & è quella, nella qual fingono i Poeti essersi tramutato Adone, drudo di Venere, essendo al Cignale amazzato, come racconta Teocrito, fà il fior purpureo, & bello, mà poco dura il fiore, & l'herba, & forse per questo significa l'infermità.
 [ЗАГОЛОВОК: INFORTVNIO.]
-[ИНИЦИАЛ: H]VOMO con vna vesta di Taneto scuro, & dipinta di rouine di case, le giunga fino al ginocchio, con le braccia, le gambe, & i piedi nudi, senza cosa alcuna in capo, nella destra tenga vn Cornucopia riuolto verso la terra, che sia voto, & nella sinistra vn Coruo.
+[ИНИЦИАЛ: H]VOMO con vna vesta di Taneto scuro, & dipinta di rouine di case, le giunga sino al ginocchio, con le braccia, le gambe, & i piedi nudi, senza cosa alcuna in capo, nella destra tenga vn Cornucopia riuolto verso la terra, che sia voto, & nella sinistra vn Coruo.
 L'Infortunio, come si raccoglie d'Aristotele è vn euente contrario al bene, che l'huomo per conseguire s'adopraua, & però si dipinge la veste sparsa di rouine con le braccia ignude.
 Il Cornucopia riuolto, & i piedi scalzi, dimostrano la priuatione del bene, & d'ogni contento: & il coruo non per esser vcello di mal augurio, mà per esser celebrato per tale da Poeti, ci può seruire per segno dell'infortunio: si come spesse volte, vn tristo auuenimento è presaggio di qualche maggior male soprastante, & si deue credere, che vengano gl'infelici successi, & le ruine per Diuina permissione, come gli Auguri antichi credeuano, che i loro augurij fussero inditio della volontà di Gioue. Quindi siamo ammoniti à riuolgerci dal torto sentiero dell'attioni cattiue, al sicuro della virtù, con la quale si placa l'ira di Dio, & cessano gl'infortunij.
 [ЗАГОЛОВОК: INGANNO.]
@@ -6284,7 +6285,7 @@ Si dipinge con gli hami in mano,come quelli,che coperto dall'esca pungono,& tira
 *Occultum visus decurrere piscis ad hamum.*
 Il mazzo di fiori co'l serpe in mezzo, significa l'odor finto della bontà, donde esce il veleno vero de gli effetti nociui.
 [ЗАГОЛОВОК: INGIVRIA.]
-[ИНИЦИАЛ: D]ONNA giouane, d'aspetto terribile, con gl'occhi infiammati,vestita di rosso, con la lingua fuori della bocca, la quale sarà simile à quella del serpe, & dall'vna, & l'altra parte hauerà molta saliua. In mano tenga vn mazzo di spine, & sotto i piedi vna bilancia, Aristotile nella sua Rettorica dice, che è proprio de giouani, per l'abondanza del sangue, & per lo calor naturale esser arditi, & confidenti nell'ingiuriare altrui, come anco, perche amando i giouani l'eccellenza,vogliano soprastare à gli altri, nel modo, che possono, & però giouane l'ingiuria si rappresenta,col brutto aspetto, & gl'occhi infiammati mostrano,che l'ingiuria nasce da perturbatione d'animo, la quale perturbatione si mostra particolarmente nel viso: la lingua simile à quella del serpe, è segno, che l'ingiuria consiste in gran parte nelle parole, le quali pungono, non altrimenti, che se fossero spine; sono segno ancora le bilancie sotto à i piedi, che iugiuria, è atto d'ingiustitia, dandosi altrui quei biasmi, che ò non si meritano,ò non si fanno.
+[ИНИЦИАЛ: D]ONNA giouane, d'aspetto terribile, con gl'occhi infiammati,vestita di rosso, con la lingua fuori della bocca, la quale sarà simile à quella del serpe, & dall'vna, & l'altra parte hauerà molta saliua. In mano tenga vn mazzo di spine, & sotto i piedi vna bilancia, Aristotile nella sua Rettorica dice, che è proprio de giouani, per l'abondanza del sangue, & per lo calor naturale esser arditi, & confidenti nell'ingiuriare altrui, come anco, perche amando i giouani l'eccellenza,vogliano soprastare à gli altri, nel modo, che possono, & però giouane l'ingiuria si rappresenta,col brutto aspetto, & gl'occhi infiammati mostrano,che l'ingiuria nasce da perturbatione d'animo, la quale perturbatione si mostra particolarmente nel viso: la lingua simile à quella del serpe, è segno, che l'ingiuria consiste in gran parte nelle parole, le quali pungono, non altrimenti, che se fossero spine; sono segno ancora le bilancie sotto à i piedi, che iugiuria, è atto d'ingiustitia, dandosi altrui quei biasmi, che ò non si meritano,ò non si sanno.
 [ЗАГОЛОВОК: Ingiustitia.]
 [ИНИЦИАЛ: D]Onna vestita di bianco tutta macchiata, tenendo nella destra mano vna spada,& vn rospo nella sinistra; per terra vi saranno le tauole della legge rotte in pezzi, sarà cieca dall'occhio destro,& sotto alli piedi terrà le bilancie.
 Il vestimento bianco macchiato, dimostra non essere altro l'ingiustitia, che corrottione, & macchia dell'anima, per la inosseruanza della legge, la quale viene sprezzata,& spezzata dalli malfattori, & però si dipinge, con la tauola della legge, & con le bilancie al modo detto.
@@ -6313,7 +6314,7 @@ La scimitarra significa il giuditio torto; & il vestimento Barbaro la crudeltà,
 
 ritia riuolti, alla vaghezza dell'oro solamente perche non potendo insieme sostenere le bilancie, & la ragione, cadono, onde vengono calpestrate come se cosa fossero di minor prezzo.
 [ЗАГОЛОВОК: INGORDIGIA.]
-[ИНИЦИАЛ: D]ONNA vestita del color della ruggine, nella sinistra mano tenga vn Folpo, & à canto vi farà vn struzzo.
+[ИНИЦИАЛ: D]ONNA vestita del color della ruggine, nella sinistra mano tenga vn Folpo, & à canto vi sarà vn struzzo.
 L'Ingordigia propriamente detta, è vn disordinato appetito delle cose,che al nutrimento si appartengono,più vitioso di quello, che dimandiamo gola, ò Crapula, & si dipinge vestita del color della ruggine, perche diuora questa il ferro senza suo vtile, come l'ingordo ogni cosa trangugia senza gusto, al che appartiene ancora lo struzzo, che il ferro diuora, & digerisce.
 Il folpo,in Oro Apolline,significa il medesimo perche mancandogli i cibi si nudrisce della carne medesima.
 [ЗАГОЛОВОК: Ingordigia.]
@@ -6571,7 +6572,7 @@ La mano alla bocca è per segno ch'ella non noce ad altri:ma à se stessa, e che
 Il veleno,e l'inuidia, che diuora
 Le midolle,& il sangue tutto lugge,
 Onde l'inuido n'hà debita pena
-Perche mentre l'altrui forte l'accora
+Perche mentre l'altrui sorte l'accora
 Sospira , freme , e come leon rugge
 Mostrando c'hà la misera alma piena
 D'odio crudel che'l mena
@@ -6610,7 +6611,7 @@ E in tal forma l'Inuidia si dipinge .
 L'Inuocatione si fà chiamando, & aspettando con gran desiderio il diuino aiuto .
 Però si dipinge conuenevolmente con due fiamme , che gli escono vna dalla bocca , e l'altra dalla cima del capo, che dimostrano la vera, e profitteuole inuocatione consistere non solo nella voce , ma anco nell'intention della mente , con che chiedendosi cosa giusta , & ispediente dalla diuina benignità facilmente s'impetra .
 [ЗАГОЛОВОК: IRA.]
-[ИНИЦИАЛ: D]ONNA giouane , di carnagione rossa, oscura , & perche appartiene a l'habitudine del corpo de gl'iracondi, come dice Aristotele al sesto,e nono capitolo della Fisonomia hauer le spalle grande , la faccia gonfia , gli occhi rossi, la fronte rotonda , il naso acuto, & le narici aperte si potrà osseruare ancora questo ; farà armata , e per cimiero portarà vna testa d'orso,dalla quale n'esca fiamma,e fumo ; terrà nella destra ma-
+[ИНИЦИАЛ: D]ONNA giouane , di carnagione rossa, oscura , & perche appartiene a l'habitudine del corpo de gl'iracondi, come dice Aristotele al sesto,e nono capitolo della Fisonomia hauer le spalle grande , la faccia gonfia , gli occhi rossi, la fronte rotonda , il naso acuto, & le narici aperte si potrà osseruare ancora questo ; sarà armata , e per cimiero portarà vna testa d'orso,dalla quale n'esca fiamma,e fumo ; terrà nella destra ma-
 
 Колонтитул: DI CESARE RIPA. 243
 Кустод: no vna
@@ -6636,7 +6637,7 @@ La facella accesa è il core dell'homo irato,che di continuo s'accende, e consum
 Hà la faccia gonfia , perche l'Ira spesso si muta , & cambia il corpo per lo ribollimento del sangue che rende ancora gli occhi infiammati.
 [ЗАГОЛОВОК: Ira .]
 [ИНИЦИАЛ: D]Onna vestita di rosso ricamato di nero,sarà cieca,con la schiuma alla bocca, haurà in capo per acconciatura vna testa di rinoceronte,e appresso vi sarà vn cinocephalo.Stat.7.Theb.descriuendo la casa di Marte nel paese de'Traci dice,che vi era frà molti l'Ira , & la chiama rossa dicendo :
-E feribus cæcumque nefas iræque rubentes.
+E foribus cæcumque nefas iræque rubentes.
 perche nasce dal moto del sangue , e procura sempre la vendetta col danno,e con la morte altrui, però và ricamato il vestimento di nero .
 Il Rinoceronte è animale che tardi s'adira , e bisogna irritarlo inanzi gran pezzo : ma quando è adirato diuiene ferocissimo;però Martiale nel 1.lib. de suoi Epigrammi disse .
 Sollicitant pauidi rinocerota magistri Seque diu magnæ colligit ira feræ .
@@ -6855,7 +6856,7 @@ Et il Mantuano Poeta similmente.
 O memorande senex, quo se vetus Vmbria tantum Iactat
 Si fa con l'elmo in testa, perche gli Vmbri furono molto potenti, & formidabili ne l'armi, intanto dice Tito Liuio nel lib.9. che minacciauano i Romani, ancorche trionfante disposti di volerla prendere, il che viene anco affermato da Giouanni Botero nel primo libro delle sue Relationi Vniuersali, dicendo, che gl'Vmbri sono popoli de'più guerrieri d'Italia, di ciò fa fede anco Virgilio nel 7. & Silio Italico nel 4. & 8. libro de bello Punico, & il Mantuano mentre dice.
 Priscis oriundus ab Vmbris Fortis equus.
-Di questa Prouincia fù Q.Sertorio, non men dotto, che brauo, & esperto Duce nell'arte militare, come attesta Suida, lasciando da banda infiniti altri guerrieri, & valorosi Capitani de'tempi nostri, de'quali sono piene l'Istorie, come fa, chi si diletta di leggerle.
+Di questa Prouincia fù Q.Sertorio, non men dotto, che brauo, & esperto Duce nell'arte militare, come attesta Suida, lasciando da banda infiniti altri guerrieri, & valorosi Capitani de'tempi nostri, de'quali sono piene l'Istorie, come sa, chi si diletta di leggerle.
 Si rappresenta in mezo à le radici di più monti per due ragioni, l'vna è per dimostrare, che è natural de'monti render ombrose quelle parti alle quali soprastanno, che perciò anche parte del corpo gli si fà adombrato, onde poi è stata chiamata Vmbria, come si è detto di sopra. L'altra ragione è per significare, che questa Prouincia è nel mezo d'Italia, la quale essendo tramezata tutta da i monti Apennini, sta in mezo à tali mon-
 
 Колонтитул: 256 ICONOLOGIA
@@ -7003,15 +7004,15 @@ Ne fù solamente la detta selua, che in altri luoghi se ne fecero molt'altre che
 & che non si discerna auantaggio di forza più in vno, che nell'altra.
 Hauerà Bacco in capo vna ghirlanda di vite, con pampani, & vue, & 
 Cerere parimente anch'ella vna ghirlanda di spighe di grano.
-Dalla parte di Bacco faranno olmi grandissimi con verdeggianti viti,
-che saliscano fino alla cima di essi arbori cariche di vue, & per più vaghezza vi si potrà anco mettere à canto vna tigre, come animale dedicato à
+Dalla parte di Bacco saranno olmi grandissimi con verdeggianti viti,
+che saliscano sino alla cima di essi arbori cariche di vue, & per più vaghezza vi si potrà anco mettere à canto vna tigre, come animale dedicato à
 lui, & dall'altro lato di Cerere vna campagna di alti, & spigati grani, & vn
 gran serpe, anch'egli animale di Cerere.
 Felice veramente si può chiamare questa Prouincia, poiche ella abonda di molti beni, & specialmente di quelli che sono alla natura humana
 necessarij, come il pane, & il vino. Et venendo in cognitione i Greci antichi della felicità di questa fertilissima Prouincia con appropriata, & gioconda fauola finsero, come racconta Plinio lib. 3. che questa campagna
 fosse lo steccato doue di continuo combattano Cerere, & Bacco alla lotta
 per dimostrare che Cerere in produr grani non ceda alla fecondità di Bacco in produr vini, & altresi Bacco anch'egli non ceda all'abondanza di
-Cerere, in produr grani; doue che per questa riffa è tanta la fertilità dell'vna, & dell'altro, che dal tempo de Greci in fin'hora stanno combattendo, non essendo ancora nessun di essi stracchi, ne che voglia cedere per honor del lor frutto per vtilità del genere humano ne lasciano la facoltà
+Cerere, in produr grani; doue che per questa rissa è tanta la fertilità dell'vna, & dell'altro, che dal tempo de Greci in sin'hora stanno combattendo, non essendo ancora nessun di essi stracchi, ne che voglia cedere per honor del lor frutto per vtilità del genere humano ne lasciano la facoltà
 
 Колонтитул: DI CESARE RIPA. 261
 Кустод: di po-
@@ -7267,10 +7268,10 @@ to, & con la sinistra panocchie di miglio, panico, bacelli di faue, e fagioli.
 Hebbe questa Prouincia diuersi nomi, vno de'quali fù Flaminia, & di-
 cesi, che habbia ottenuto questo nome dalla via Silicata, & rassettata da
 C.Flaminio Console Romano, come narra Strabone nel lib. 5. & P.Liuio
-nel 9.delle guerre de'Macedoni, dicendo, che Flaminio hauendo foggio-
+nel 9.delle guerre de'Macedoni, dicendo, che Flaminio hauendo soggio-
 gato i Liguri, & fatto pace con vicini Popoli, non potendo patire che i
 vittoriosi soldati fossero otiosi, vi fece silicare, & rassettare la via da Ro-
-ma per Toscana, & l'Vmbria fino à Rimino. Fù poi detta Emilia da M.
+ma per Toscana, & l'Vmbria sino à Rimino. Fù poi detta Emilia da M.
 Lepido Emilio, il qual fece vna strada che veniua da Piacenza à congiun-
 
 Колонтитул: 170 ICONOLOGIA
@@ -7509,7 +7510,7 @@ corso di questo fiume, è simile al mugito de'buoi, come anco perche le
 sue ripe sono incuruate à guisa di corna.
 Il cornucopia nella guisa che dicemmo, significa l'abondanza grande
 causata da questo celebre fiume, essendo che nel tempo della canicola,
-come narra Plinio nel lib.3.cap.16. quando fù l' Alpi si struggono le neui
+come narra Plinio nel lib.3.cap.16. quando sù l' Alpi si struggono le neui
 ingrossandosi, & spargendosi da torno, lascia poi quei luochi tocchi da
 lui fertilissimi, & diuidendo la Prouincia in due parti con sette bocche
 entra nel mare Adriatico con tanta copia d'acqua che ( come dice Plinio
@@ -7518,7 +7519,7 @@ nel luoco citato ) fà sette mari.
 [ИНИЦИАЛ: V]NA donna leggiadra, & bella che habbia tre faccie, hauerà il ca-
 po ornato à guisa di Berecintia madre de gli Dei antichi, di coro-
 na turrita con otto torri d'intorno, & nel mezo vna più eminente de l'al-
-tre, farà vestita sotto di color azurro, hauerà vna sopraueste ò manto di
+tre, sarà vestita sotto di color azurro, hauerà vna sopraueste ò manto di
 oro ricamato di spighe, & fregiato di verdeggianti, & fruttifere viti.
 Starà à sedere sopra il dorso di vn'alato leone, terrà la destra mano ap-
 
@@ -7607,7 +7608,7 @@ La sopraueste ò manto d'oro ricamato di spighe, & fregiato di verdegianti, & fr
 Siede sopra il dorso dell'alato leone per alludere all'insegna della Republica di Venegia.
 Il tener la destra mano appoggiata alla quercia dalla quale penda il rostro di naue, ouer di galera, dimostrà che questa Prouincia e forte, & potentissima in Italia, & per terra, & per mare mantiene in se quella grandezza, che da tutti li Prencipi de Christiani vien molto stimata, & insieme temuta, & rispettata per il dominio che ella hà di questa Prouincia percioche nell'armate di mare, con le quali essa hà ottenuto vittorie segnalatissime in ogni tempo per il numero grande de nauilij, & galere che può fare: & se hà sempre seruito di questa Prouincia così d'huomini di battaglia per armarle, traendone sempre di essa quanti gli sono stati à bastanza per ogni grand'armata; come anco per ogni sorte di materia necessaria per il fabricare, & armeggiare i legni, essendo in essa Prouincia molti boschi d'arbori à cotal fabrica bene appropriati, & specialmente nel Treuisano, doue si vede à gran commodo della Republica il celebre, & famoso bosco dalla natura prodotto ne' colli del Montello tutto di altissime, grosse, & dure querce lungo dieci miglia, & sei largo, da Treuigi lontano dieci miglia, & dalle lagune di Vinegia venti, si come nel Bellunese altri boschi di altissimi abeti, larici, & faggi per fabricare antenne, arbori, & remi; & nel Veronese, Vicentino, & nel Padouano grandissima copia de' canapi per fare le vele, le gomone, & ogni altro necessario armigio.
 Oltre che in questa istessa regione ne i monti di sopra, che sono nel Veronese, nel Trentino, & nel Bellunese se ne caua il ferro in tanta quantità quanto può bastare per rendere perfetta tutta la fabrica dello armamento marinareccio, il quale nell'Arsenale di Vinegia con grandissima copia di eccelentissimi Maestri del continuo si tratta.
-Il libro, che tiene con la finistra mano, significa, non solo gli huomini celebri nelle lettere: ma ancora il nobilissimo studio di Padoua, fecondissimo Seminario di ogni virtù, che quiui fiorisce, dal quale sono in ogni tempo riusciti sapientissimi Theologi, Philosophi, Medici, Iurisconsulti, Oratori, & infiniti professori delle Arti Liberali, che hanno apportato sempre splendore non pure alla Prouincia, ma à tutta l'Italia insieme.
+Il libro, che tiene con la sinistra mano, significa, non solo gli huomini celebri nelle lettere: ma ancora il nobilissimo studio di Padoua, fecondissimo Seminario di ogni virtù, che quiui fiorisce, dal quale sono in ogni tempo riusciti sapientissimi Theologi, Philosophi, Medici, Iurisconsulti, Oratori, & infiniti professori delle Arti Liberali, che hanno apportato sempre splendore non pure alla Prouincia, ma à tutta l'Italia insieme.
 Il ramo dell'oliuo che tiene insieme con il libro, significa la pace, che gli conserua il suo Principe, & Signore.
 
 Колонтитул: DI CESARE RIPA. 279
@@ -7630,14 +7631,14 @@ Sono tante, & sì diuerse le qualità, & conditioni che si scorgono nel Friuli, 
 
 ## Скан 0302 · с. 281
 
-figura in disegno non mai basteuolmête esplicare, percioche nel circuito di ducento, & cinquãta miglia che lo cóprende si trouano prima altissime balze, & dirupate; poi monti men'aspri, & più vtili per gran copia di legni & per pastura d'animali, indi fertili, & ameni colli, & finalmente grandissima, & ampijssima pianura, che si stende fin'al mar adriatico. In questo spatio ci sono, & torrenti, & fiumi, & laghi, & paludi, & porti di mare, & de' fiumi, altri sono rapidi, e veloci come il tagliamento, il turro, e'l naticone, altri quieti, & nauigabili come il timauo, la natessa, il lisonzo, & altri, ne i fiumi, & ne i laghi, & altre acque si pescano varie spetie di pesci, de' quali ve ne hà molti, & buonissimi, come lamprede, marsioni, temoli, & anco trutte, & queste pur'anche più d'vna sorte, poiche di bianche, & rosse se ne trouano assai, per lasciare i gamberi, che in gran quantità tutto l'anno si prendono, & oltre il pesce maritimo, che da Marano, & da Monfalcone luoghi del paese si conducono à Vdine, & altroue per l'vso de gli habitatori; ne di minor diuersità si troua anco nella terra istessa, essendouene di leggiera, di greue, di mezana di più, & di manco fecondo.
+figura in disegno non mai basteuolmête esplicare, percioche nel circuito di ducento, & cinquãta miglia che lo cóprende si trouano prima altissime balze, & dirupate; poi monti men'aspri, & più vtili per gran copia di legni & per pastura d'animali, indi fertili, & ameni colli, & finalmente grandissima, & ampijssima pianura, che si stende sin'al mar adriatico. In questo spatio ci sono, & torrenti, & fiumi, & laghi, & paludi, & porti di mare, & de' fiumi, altri sono rapidi, e veloci come il tagliamento, il turro, e'l naticone, altri quieti, & nauigabili come il timauo, la natessa, il lisonzo, & altri, ne i fiumi, & ne i laghi, & altre acque si pescano varie spetie di pesci, de' quali ve ne hà molti, & buonissimi, come lamprede, marsioni, temoli, & anco trutte, & queste pur'anche più d'vna sorte, poiche di bianche, & rosse se ne trouano assai, per lasciare i gamberi, che in gran quantità tutto l'anno si prendono, & oltre il pesce maritimo, che da Marano, & da Monfalcone luoghi del paese si conducono à Vdine, & altroue per l'vso de gli habitatori; ne di minor diuersità si troua anco nella terra istessa, essendouene di leggiera, di greue, di mezana di più, & di manco fecondo.
 L'habito sontuoso, & vario dinota la diuersità delle qualità di che questa Prouincia è habitata, come si dirà.
 Si gli mette la corona di torri in capo, perche in questa Prouincia vi sono molti castelli, & alcune terre situate d'ogn'intorno sopra i monti, e colli del paese, come ne fà fede Virg. nel 3. della Georg. dicendo.
 *Castella in tumulis, & lapidis arua Timaui.*
 Le quali possegono giurisdittioni separate con nobilissimi priuilegij, & di Imperatori antichi, & di patriarchi d'Aquileia, ch'vn tempo ne furno padroni, & finalmente anco del dominio Veneto, c'hora possiede quasi tutta laProuincia, e certo questa qualità è molto singolar in lei, poiche si numerano fin'à settantadue giurisditioni, le quali han voce in parlamento, che è vn consiglio vniuersale, il qual ogn'anno si fà vna, e più volte à la presenza del Luogotenente generale residente in Vdine, oltre à molt'altre che non vi interuengono, oue per tal'effetto si vede chiaro che gli si conuien detta corona di torri in capo, come anco ben il dimostra Virg. nel 6. dell'Eneide volendo somigliare questa Prouincia à Roma, & non per altro ciò fece se non per i sette colli che in essa Città si rinchiudono, onde disse:
 *Qualis Berecynthia mater*
 *Inuehitur curru Phrygias turrita per Vrbes.*
-Il che tanto più conuiensi, perche così si viene leggiadramente ad esprimere anco la Città d'Vdine, c'hora è la Metropoli, & capo del Friuli, contenendo in mezo di se vn erto colle, & sopra d'esso vn grande, & molto riguardeuole castello, onde si scuopre tutto il paese per fino alla marina.
+Il che tanto più conuiensi, perche così si viene leggiadramente ad esprimere anco la Città d'Vdine, c'hora è la Metropoli, & capo del Friuli, contenendo in mezo di se vn erto colle, & sopra d'esso vn grande, & molto riguardeuole castello, onde si scuopre tutto il paese per sino alla marina.
 Il braccio armato con la lancia, e priuilegi, dimostrano che le sopradette giurisdittioni son in obligo à tempi di guerra di contribuire alcuni canalli con huomini armati per seruigio del Principe, che perciò han priuilegij, come han hauto anticamête (come s'è detto) da Imperatori, & altri.
 Sta appoggiata à la verdeggiante, e feconda vite, perche la qualità de i
 
@@ -7650,7 +7651,7 @@ Sta appoggiata à la verdeggiante, e feconda vite, perche la qualità de i
 
 vini è tanto abôdante in questa Prouincia, ch'in essi cõsiste il maggior neruo delle sue ricchezze, percioche oltre la quantità sufficiente non solo per i suoi popoli: ma per gran parte ancora dell'Alemagna, & Venetia, & sono talmente nominati, & pretiosi, che Plinio nel libro decimo quarto al capitolo sesto disse: *Augusta lxxxij. annos vitæ Lucilio retulit acceptos non alio vsu gignitur in sinu Adriatici maris non procul à Timauo fonte saxeo colle maritimo à flatu paucas coquente amphoras, nec aliud aptius medicamentis indicatur. Hoc esse crediderim quod Græci celebrantes miris laudibus Pictano appellauerunt ex Adriatico sinu.*
 Non mi estenderò à far mentione de i luoghi in particolare: ma solo dirò che il vino del vipaco non lontano da Gloriatia hà virtù di rendere le donne alla generatione, onde nella vicina Germania, che tutto quasi ve l'assorbe, è nato il prouerbio. Vipocher chender mocher.
-Siede in mezo à i due cornucopia, come dicemmo, percioche è commune conditione di produrre tutte le sorti di biade, legumi, e per fino à risi, che se bene non rende questa terra tanti per vno quanto le fertilissime, tutta volta in alcuna parte di lei non cede à molt' altre: ma questo è marauiglioso in essa, & gli si può ascriuere à singolar fertilità, poiche in quei medesimi campi, oue le vigne porgono le loro vue si semina il formento, e dopo quello il miglio, ouero il formentone, doue che tutte tre queste raccolte si fanno in vn'anno medesimo; di maniera, che se in altre regioni la terra produce più grano, hà bisogno poi di riposarsi, nè suole in quell'anno istesso d'altre biade caricar i granai del padrone: ma questa con tutto che rade volte gli si dia tregua, non suole ( essendo debitamente lauorata) defraudare la speranza de l'agricoltore.
+Siede in mezo à i due cornucopia, come dicemmo, percioche è commune conditione di produrre tutte le sorti di biade, legumi, e per sino à risi, che se bene non rende questa terra tanti per vno quanto le fertilissime, tutta volta in alcuna parte di lei non cede à molt' altre: ma questo è marauiglioso in essa, & gli si può ascriuere à singolar fertilità, poiche in quei medesimi campi, oue le vigne porgono le loro vue si semina il formento, e dopo quello il miglio, ouero il formentone, doue che tutte tre queste raccolte si fanno in vn'anno medesimo; di maniera, che se in altre regioni la terra produce più grano, hà bisogno poi di riposarsi, nè suole in quell'anno istesso d'altre biade caricar i granai del padrone: ma questa con tutto che rade volte gli si dia tregua, non suole ( essendo debitamente lauorata) defraudare la speranza de l'agricoltore.
 Genera parimente tutte le sorte de' frutti d'alberi, & si ad ogni artificio, che in questo genere vsar si può, si ancora alle piante peregrine si proua essere molto arendeuole, intanto che è per copia, & per bontà si può aguagliare à qualnnque altra, & pur di sopra à molt'altre ancora, come ne rende testimonio Atheneo nel lib. 3. che parlando de' pomi così dice.
 *Ego vero viri amici maxime omnium ea mala quæ Romæ venduntur Mutiana dicta sum admiratus quæ ex pago quodam in Alpibus Aquileiæ constituto as portari dicuntur.*
 Il libro che tiene con la destra mano, ne dimostra, che questa Prouincia è feconda di belli ingegni, li quali, & in prosa, & in verso, & in tutte le facoltà sono stati celebri, & ne gli scritti loro hanno lasciato nobilissima testimonianza della loro dottrina, come furono i Paoli Veneti, i Diaconi, gli Alberti, i Moroni, gli Amasei, i Robertelli, i Deciani, i Gratiani, i Cortoni, i Candidi, i Susani, i Lusini, gli Aregoni, i Rorai, gli Astemij, i Parthenij, i Valscasoni, i Frangipani, & altri infiniti per lasciar da parte quelli che sono in vita.
@@ -7881,7 +7882,7 @@ Gli si da il cappello come dicemmo, perciòche quando voleuano i Romani dare lib
 
 [ГРАВЮРА: без подписи]
 creduta protettrice di quelli ch'acquistauano la libertà, & la dimãdauano Feronia però si dipinge ragioneuolmente con il cappello.
-Il gatto ama molto la Libertà, & perciò gl'antichi Alani, i Borgognoni, & i Sueri, secondo che scriue Metodico lo portauono nelle loro insegne dimostrando, che come detto animale non può comportare di essere riferrato nell'altrui forza, così loro erano impatientissimi di seruitù.
+Il gatto ama molto la Libertà, & perciò gl'antichi Alani, i Borgognoni, & i Sueri, secondo che scriue Metodico lo portauono nelle loro insegne dimostrando, che come detto animale non può comportare di essere riserrato nell'altrui forza, così loro erano impatientissimi di seruitù.
 *Libertà.*
 [ИНИЦИАЛ: D]Onna che nella sinistra mano tiene vna mazza, come quella d'Hercole, & nella destra mano tiene vn cappello con lettere.
 LIBERTAS AVGVSTI ex S. C.
@@ -7896,7 +7897,7 @@ Il che significa libertade acquistata per proprio valore, & virtù confor-
 
 me à quello che si è detto di sopra, & si vede così scolpita nella medaglia di Antonino Eliogabalo.
 *Libertà.*
-[ИНИЦИАЛ: D]Onna che nella mano destra tenga vn cappello, & per terra vi farà vn giogo rotto.
+[ИНИЦИАЛ: D]Onna che nella mano destra tenga vn cappello, & per terra vi sarà vn giogo rotto.
 [ЗАГОЛОВОК: LIBIDINE.]
 [ИНИЦИАЛ: D]ONNA bella, & di bianca faccia, con i capelli grossi, & neri, ribuffati all'in sù, & folti nelle tempie, con occhi grassi, lucenti, & lasciui; mostrano questi segni abondanza di sangue, il quale in buona temperatura è cagione di Libidine, & il naso riuolto in sù, è segno di questo istesso per segno del becco animale molto libidinoso, come disse Aristotele de fisonomia al capitolo 69. hauerà in capo vna ghirlanda di edera, sarà lasciuamente ornata, porterà in trauerso vna pelle di pardo, e per terra à canto vi sarà vna pantera tenendole detta figura la sinistra mano sopra il capo.
 L'hedera da li Greci è chiamato cisso, & cissare (tirando le loro parole al nostro proposito) significa essere dato alla Libidine; però Eustachio dice che fù data l'hedera à Bacco per segno di Libidine, cagionata dal vino.
@@ -7915,7 +7916,7 @@ Il che è molto simile alla libidine, la quale con la bellezza, e lusinga ci tir
 
 po, & l'anima istessa ci macchia, e ci auuilisce, facendola serua del peccato, e del demonio.
 *Libidine.*
-[ИНИЦИАЛ: D]Onna lasciuamente ornata, sedendo appoggiata sopra il gomito sinistro, nella man destra terrà vn scorpione, à canto vi farà vn becco acceso alla libidine, & vna vite con alcuni grappi d'vue.
+[ИНИЦИАЛ: D]Onna lasciuamente ornata, sedendo appoggiata sopra il gomito sinistro, nella man destra terrà vn scorpione, à canto vi sarà vn becco acceso alla libidine, & vna vite con alcuni grappi d'vue.
 Racconta il Pierio Valeriano nel libro decimosesto, che lo scorpione significa Libidine, ciò può esser perche le pudende parti del corpo humano sono dedicate da gl'astrologi allo scorpione.
 Medesimamente s'intende il becco per la libidine, essendo ne gli atti di Venere molto potente, & dedito à tale inclinatione souerchiamente, come si vede nel luoco citato nell'altra figura à questo proposito.
 Sta à sedere, & appoggiata sù'l braccio per mostrar l'otio, del quale si fomenta in gran parte la libidine, secondo il detto.
@@ -8008,7 +8009,7 @@ I fiori son segno,che per industria di questa professione si vede il vero appari
 Il serpente c'insegna la prudentia necessarijssima à professione,come à tutte l'altre non s'affaticando in altro, l'humana industria, che in distinguere il vero dal falso,& secondo quella distintione saper poi operare con proportionata conformità al vero conosciuto, & amato. Scuopre ancora il serpente,che la logica è stimata velenosa materia, & inaccessibile à chi non hà grande ingegno,& è amara à chi la gusta,& morde, & vccide quelli che con temerità le si oppongono.
 [ЗАГОЛОВОК: LONGANIMITA.]
 [ИНИЦИАЛ: V]N A matrona assai attempata,à sedere sopra d'un sasso, con l'occhi verso il cielo, con le braccia aperte, & mani alzate.
-La longanimità, è annouerata dall'Apostolo al cap. 4. de' Galati trà li dodici frutti dello Spirito santo,& S.Tomaso nella 2.2.q.136. art.5. è vna virtù mediante la quale la persona hà in animo d'arriuare à qualche cosa assai ben discosta,ancorche ci andassi ogni longo tempo.Et S.Anselmo sopra il detto c.5.à Galati, dice la longanimità essere vna longhezza d'animo, che tollera patientemente le cose contrarie, & che stà longo tempo aspettando li premij eterni, & se ben pare,che sia l'istessa virtù, che la patientia,tutta via sono differenti trà loro, perche come dicano li suddetti Auttori,& Dionisio Certosino sopra l'istesso cap.5.à Galati la longanimità,è accompagnata dalla speranza, che fà che stiamo aspettando fino alla fine li beni promessici da Dio Nostro Signore, & però questa virtù pare
+La longanimità, è annouerata dall'Apostolo al cap. 4. de' Galati trà li dodici frutti dello Spirito santo,& S.Tomaso nella 2.2.q.136. art.5. è vna virtù mediante la quale la persona hà in animo d'arriuare à qualche cosa assai ben discosta,ancorche ci andassi ogni longo tempo.Et S.Anselmo sopra il detto c.5.à Galati, dice la longanimità essere vna longhezza d'animo, che tollera patientemente le cose contrarie, & che stà longo tempo aspettando li premij eterni, & se ben pare,che sia l'istessa virtù, che la patientia,tutta via sono differenti trà loro, perche come dicano li suddetti Auttori,& Dionisio Certosino sopra l'istesso cap.5.à Galati la longanimità,è accompagnata dalla speranza, che fà che stiamo aspettando sino alla fine li beni promessici da Dio Nostro Signore, & però questa virtù pare
 
 Колонтитул: DI CESARE RIPA. 299
 Кустод: che
@@ -8021,10 +8022,10 @@ che guardi più la speranza, e'l bene che la paura, ò l'audacia, ò la malincon
 Si dipinge con gl'occhi verso il Cielo questa virtù,al quale s'appropria come costa nel Salmo : *Deus longanimis, & multum misericors,* per il fine che sono li beni eterni promessici da Dio.
 Si rappresenta con le mani alzate per la speranza che accompagna, e fa parer breue l'aspettare in questo mondo.
 [ЗАГОЛОВОК: MACHINA DEL MONDO.]
-[ИНИЦИАЛ: D]O N N A c'habbia intorno al capo i giri de i sette pianeti,& in luogo di capelli faranno fiamme di fuoco, il suo vestimento sarà compartito in tre parti, & di tre colori.
+[ИНИЦИАЛ: D]O N N A c'habbia intorno al capo i giri de i sette pianeti,& in luogo di capelli saranno fiamme di fuoco, il suo vestimento sarà compartito in tre parti, & di tre colori.
 Il primo che cuopre il petto, & parte del corpo sarà azurro con nuuoli.
 Il secondo ceruleo con onde d'acqua.
-Il terzo fin'à piedi sarà verde con monti,città, & castella, terrà in vna mano il serpe riuolto in circolo che si tenga la coda in bocca,il che significa,che il mōdo da se stesso,& per se stesso si nutrisce, & in se medesimo,& per se medesimo si riuolge sempre con temperato, & ordinato moto, & il principio corre dietro al fine,& il fine ritorna al suo stesso principio, per questo ancora vi si dipingono i sette pianeti.
+Il terzo sin'à piedi sarà verde con monti,città, & castella, terrà in vna mano il serpe riuolto in circolo che si tenga la coda in bocca,il che significa,che il mōdo da se stesso,& per se stesso si nutrisce, & in se medesimo,& per se medesimo si riuolge sempre con temperato, & ordinato moto, & il principio corre dietro al fine,& il fine ritorna al suo stesso principio, per questo ancora vi si dipingono i sette pianeti.
 Il fuoco che ha in cima del capo, & il color del vestimento, significa li quattro Elementi, che sono le parti minori della grandissima machina vniuersale.
 [ЗАГОЛОВОК: MAGNANIMITA.]
 [ИНИЦИАЛ: D]O N N A bella,con fronte quadrata, & naso rotondo, vestita di oro con la corona imperiale in capo,sedendo sopra vn leone, nella man destra terrà vn scettro,& nella sinistra vn cornucopia,dal quale versi monete d'oro.La Magnanimità è quella virtù, che consiste in vna nobile moderatione d'affetti,& si troua solo in quelli che conoscendosi degni d' esser honorati da gl'huomini giuditiosi,e stimando i giuditij del volgo contrarij alla verità spesse volte,ne per prospera troppo fortuna s'inalza, ne per contraria si lasciano sottomettere in alcuaa parte,ma ogni loro mutatione con egual'animo sostengono, & aborriscono far cosa brutta per non violar la legge dell'honestà.
@@ -8099,7 +8100,7 @@ L'ortiche come à questa figura,così anco conuengono à la maledicenza
 
 ## Скан 0325 · с. 304
 
-perche come l'ortica punge lasciando dolore senza ferita,così il maledicente non pregiudica nella vita, ò nella robba,ma nell'honore,che à pena si fà quelche sia secondo alcuni Filosofi,& pur cuoce, & dispiace à tutti sentirsi offeso doue si scuopra pur vn poco questo particolar interesse.
+perche come l'ortica punge lasciando dolore senza ferita,così il maledicente non pregiudica nella vita, ò nella robba,ma nell'honore,che à pena si sà quelche sia secondo alcuni Filosofi,& pur cuoce, & dispiace à tutti sentirsi offeso doue si scuopra pur vn poco questo particolar interesse.
 [ЗАГОЛОВОК: MANSVETVDINE.]
 [ИНИЦИАЛ: D]O N N A coronata d'oliuo,con vn Elefante accanto , sopra del quale posi la man destra.
 La mansuetudine secondo Aristotele nell'Etica lib. 4. è vna mediocrità determinata con vera raggione circa la passione dell'ira fuggirla principalmente,& in seguirla ancora in quelle cose , con quelle persone come,& quando,& doue conuiene per amore del buono, & bello,e pacifico viuere.
@@ -8274,7 +8275,7 @@ E arte la medicina nata dall'esperienza nell'altrui infermità, & aiutata con la
 
 E vestita di verde per la speranza,che porta seco all'infermi,& per lo vigore che rende alla vita che andaua mancando.
 
-Con l'origano la cicogna aiuta la debolezza del proprio stomacho,e però fù da gli Egittij adoperata nel modo detto per Hieroglifico di medicina. A questo proposito vsorno ancora l'vcello Ibi, ilquale come s'è detto altroue col rostro da se stesso si purga il ventre, come il Ceruo il quale dopò che hà vccifo il camaleonte smorza il veleno masticando le frondi dell'alloro, ilche fà ancora la colomba per risanarsi nell'Infermità.
+Con l'origano la cicogna aiuta la debolezza del proprio stomacho,e però fù da gli Egittij adoperata nel modo detto per Hieroglifico di medicina. A questo proposito vsorno ancora l'vcello Ibi, ilquale come s'è detto altroue col rostro da se stesso si purga il ventre, come il Ceruo il quale dopò che hà vcciso il camaleonte smorza il veleno masticando le frondi dell'alloro, ilche fà ancora la colomba per risanarsi nell'Infermità.
 
 Il Sole mostra,che la virtù naturale del cuore,è fauorita dal calor di esso Sole per lo quale si mantiene, & conserua la sanità in tutte le membra del corpo, & oltre acciò molte virtù, & proprietà all'herbe infonde per mezo delle quali la medicina s'essercita.
 
@@ -8501,7 +8502,7 @@ Dipingesi con lo scorpione, perche in questo mese il Sole si ritroua sotto detto
 La cestella sopradetta,contiene i frutti che porta seco esso mese.
 [ЗАГОЛОВОК: NOVEMBRE.]
 [ИНИЦИАЛ: G]IOVANE vestito di colore delle foglie, quando incominciano à seccarsi, & cadono da gli alberi, alato, hauerà cinto il capo d'vna ghirlanda d'oliuo con il suo frutto, porterà nella destra mano il segno del Sagittario, & con la sinistra vna tazza piena di rape, radice,cauoli, & altri frutti che il mese di Nouembre porta seco.
-Il tenere il Sagittario nella destra mano ci significa, che il Sole in questo mese regna, & passa sotto questo segno il quale è detto Sagittario, sì dalla figura delle stelle, come anco da gli effetti che produce, poiche in questo tempo faettando dal Cielo grandine, pioggie, folgori, arrecano non poco spauento, come anco in questo mese più s'esercita la quale si fa per li faettatori.
+Il tenere il Sagittario nella destra mano ci significa, che il Sole in questo mese regna, & passa sotto questo segno il quale è detto Sagittario, sì dalla figura delle stelle, come anco da gli effetti che produce, poiche in questo tempo saettando dal Cielo grandine, pioggie, folgori, arrecano non poco spauento, come anco in questo mese più s'esercita la quale si fa per li saettatori.
 Lo ghirlanda di oliuo con il frutto è segno di questo tempo, nel quale l'oliua già matura si coglie per farne l'olio, liquore vtilissimo per più cose alla vita humana.
 Si chiama Nouembre dal numero, per esser il nono, si come anco il seguente per esser il decimo si chiama Decembre.
 
@@ -8608,7 +8609,7 @@ Secondo Palladio lib. 13. de re rustica essendo Decembre principio de l'inueruo,
 [ЗАГОЛОВОК: MESI.]
 [ЗАГОЛОВОК: Come dipinti da Eustachio Filosofo.]
 [ЗАГОЛОВОК: Marzo principio dell'Anno, secondo gli Antichi.]
-[ИНИЦИАЛ: V]N soldato tutto vestito di ferro , con la lancia, & scudo alludendo al nome del mese formata da Marte, perche in questo mese , come dice Eustachio si finiscono i fuernarmenti della Militia , & si ritorna à gli esercitij della guerra vigorosamente.
+[ИНИЦИАЛ: V]N soldato tutto vestito di ferro , con la lancia, & scudo alludendo al nome del mese formata da Marte, perche in questo mese , come dice Eustachio si finiscono i suernarmenti della Militia , & si ritorna à gli esercitij della guerra vigorosamente.
 [ЗАГОЛОВОК: Aprile.]
 [ИНИЦИАЛ: S]I dipinge il mese d'Aprile in forma di pastore con le braccia, e gambe nude , hauendo appresso vna capra con doi capretti nuouamente partoriti, & che detto pastore mostri di sonare vna sampogna .
 Così si dipinge da Eustachio, & dichiara che si nota in particolare che Aprile moltiplica con il parto gl'armenti.
@@ -8658,7 +8659,7 @@ Ciò dimostra il tempo delle semente , le quali si sogliono con l'autorità del 
 [ИНИЦИАЛ: V]N giouane , il quale mostra d'andar à caccia con diuersi cani, tien con vna mano vn corno da sonare , & in spalla vn bastone , con il quale porta vn lepre con altri animali.
 Con questo si mostra il tempo d'andar à caccia,percioche essendo riposto il grano, & il vino, & raccolte tutte l'altre cose che sono vtili alla vita humana,l'huomo se ne va in questo mese di Gennaro à caccia.
 [ЗАГОЛОВОК: Febraro.]
-[ИНИЦИАЛ: V]N vecchio crespo, canuto , vestito di pelle fin'a i piedi , sta à sedere appresso vn gran fuoco , & mostra scaldarsi .
+[ИНИЦИАЛ: V]N vecchio crespo, canuto , vestito di pelle sin'a i piedi , sta à sedere appresso vn gran fuoco , & mostra scaldarsi .
 Questa figura mostra non pur l'asprezza de l'inuerno , ma il freddo de l'istessa vecchiezza , si come si suol dire.
 *La stagion fredda , e i piacer amorosi*
 *Dal vigor natural costui spogliando*
@@ -8708,7 +8709,7 @@ Vedi à Calamità.
 [ИНИЦИАЛ: D]Onna che tenga la testa dentro ad vna palla di vetro, & che sia trasparente, & con vna borsa versi denari, & gioie.
 La testa ne la palla di vetro facilmente per la continoa esperienza de le vanità di questa vita,si comprende quel che significhi,e ciascun per se stesso nel peregrinaggio di questi pochi giorni , che stiamo sopra la terra , sa quanto vani siano li nostri desiderij, & corte le nostre speranze .
 La testa si piglia per il pensiere , effetto dell'anima in essa.
-Il vetro mostra la vanità delle cose mondane per la fragiltà sua, ouero perche la miseria humana consiste in veder in qual parte l'huomo si volta alle cose maggiori di quel che sonno , stimando gran cosa gli honori , le ricchezze , & cose simili , che poi senza il vetro , si vede che sono vanità , & miseria, ouero che come il vetro non termina la vista di quello , che vi guarda per esser corpo diafono , così le ricchezze , & beni del mondo non danno mai termine à nostri pensieri, anzi che tutta via accrescono il desiderio di passar auanti,e con questo infelice continuo stimulo si conducemo miseramente alla morte.
+Il vetro mostra la vanità delle cose mondane per la fragiltà sua, ouero perche la miseria humana consiste in veder in qual parte l'huomo si volta alle cose maggiori di quel che sonno , stimando gran cosa gli honori , le ricchezze , & cose simili , che poi senza il vetro , si vede che sono vanità , & miseria, ouero che come il vetro non termina la vista di quello , che vi guarda per esser corpo diasono , così le ricchezze , & beni del mondo non danno mai termine à nostri pensieri, anzi che tutta via accrescono il desiderio di passar auanti,e con questo infelice continuo stimulo si conducemo miseramente alla morte.
 La borsa che ella versa , mostra che come volgarmente si crede essere felice chi hà gran facoltà , così si vede esser priuo di gran commodi chi ne è senza , il che facilmente può succedere à ciascuno.
 [ЗАГОЛОВОК: MISERICORDIA.]
 Vedi alle Beatitudini.
@@ -8814,7 +8815,7 @@ Mostra con il dito indice della sinistra mano Regni, Corone, Scettri, Ghirlande,
 ## Скан 0355 · с. 334
 
 quale per gratia del Signor Iddio hoggi è peruenuta fin al nouo mondo.
-Il cauallo,le più forti d'armi, la ciuetta sopra il libro, & li diuersi strumenti musicali,dimostrano che è stata sempre superiore à l'altre parti del mondo,ne l'armi, ne le lettere, & in tutte l'arti liberali.
+Il cauallo,le più sorti d'armi, la ciuetta sopra il libro, & li diuersi strumenti musicali,dimostrano che è stata sempre superiore à l'altre parti del mondo,ne l'armi, ne le lettere, & in tutte l'arti liberali.
 Le squadre, pennelli, & i scarpelli, significano hauer hauti, & hauere huomini illustri, & d'ingegno prestantissimi, sì de Greci, Latini, & altri eccellentissimi nella pittura, scoltura, & architettura.
 [ЗАГОЛОВОК: ASIA.]
 [ИНИЦИАЛ: D]ONNA coronata di vna bellissima ghirlanda di vaghi fiori, & di diuersi frutti contesta, sarà vestita di habito ricchissimo, tutto ricamato d'oro, di perle, & altre gioie [?]; di stima nella mano destra hauerà ramuscelli con foglie, & frutti di cassia, di pepe, & di garofani,le cui forme si potranno vedere nel Matthiolo, nella sinistra terrà vn bellissimo, & artificioso incensiero dal qual si veggia esalare assai fumo.
@@ -9120,7 +9121,7 @@ Perciò li stà bene il volto allegro, & lasciuo, come anco la ghirlanda di hede
 La maschera ridicolosa, significa la rappresentatione del soggetto rideuole per proprio della Comedia.
 Li socchi essendo calciamenti, che vsauano anticamente portare i recitanti di Comedia, dichiarano di vantaggio la nostra figura.
 [ЗАГОЛОВОК: MELPOMENE.]
-[ИНИЦИАЛ: D]ONZELLA d'aspetto, & vestito graue, con ricca, & vaga acconciatura di capo, terrà con la sinistra mano scettri, & corone alzate in alto, & parimente faranno altri scettri, & corone auanti lei gittate per terra, & con la destra mano terrà vn pugnale nudo, & ne i piedi i coturni. Virgilio attribuisce à questa Musa l'opera della Tragedia con questo verso.
+[ИНИЦИАЛ: D]ONZELLA d'aspetto, & vestito graue, con ricca, & vaga acconciatura di capo, terrà con la sinistra mano scettri, & corone alzate in alto, & parimente saranno altri scettri, & corone auanti lei gittate per terra, & con la destra mano terrà vn pugnale nudo, & ne i piedi i coturni. Virgilio attribuisce à questa Musa l'opera della Tragedia con questo verso.
 *Melpomene tragico proclamat mœsta boatu.*
 Benche altri la facciano inuentrice del canto, donde anco hà riceuuto il nome, peròche vien detta dal nome Greco μολπὴ, che vuol dire Cantilena, & melodia, per la quale sono addolciti gli auditori. Di quì dice Horatio ode 24. lib. 1.
 *Cur liquidam pater vocem cum cithara dedit.*
@@ -9151,7 +9152,7 @@ Le perle, & le gioie che tiene attorno le chiome, denotono le doti, & virtù sue
 L'habito bianco, denota la purità, & sinceritá, cose che fanno all'Oratore sicura fede intorno à quello che dice più d'ogn'altra cosa.
 Il volume, col motto suadere è per dichiarare compitamente la somma della Rhetorica, hauendo per vltimo fine il persuadere.
 [ЗАГОЛОВОК: ERATO.]
-[ИНИЦИАЛ: D]ONZELLA gratiosa, & festeuole, harà cinte le tempie con vna corona di mirto, & di rose, con la sinistra mano terrà vna lira, & con l'altra il plettro, & appresso à lei farà vn'Amorino alato con vna facella in mano, con l'arco, & faretra.
+[ИНИЦИАЛ: D]ONZELLA gratiosa, & festeuole, harà cinte le tempie con vna corona di mirto, & di rose, con la sinistra mano terrà vna lira, & con l'altra il plettro, & appresso à lei sarà vn'Amorino alato con vna facella in mano, con l'arco, & faretra.
 Erato, è detta dalla voce Greca ἔρος, significante amore, il che mostrà Ouidio nel 2. de Arte amandi così dicendo.
 *Nunc mihi quando Puer, & Citherea fauore*
 *Nunc Erato nam tu nomen amoris habes.*
@@ -9335,7 +9336,7 @@ Si fan con braccia, gambe, e piedi nudi, per significare la semplicità de l'acq
 Li capelli chiari, lucenti, & sparsi significano l'acque correnti.
 Il vaso, & la ghirlanda di canne son per segno de la loro podestà ne le acque, & per quella ragione per la quale si danno l'vrne, & le ghirlande à i fiumi.
 [ЗАГОЛОВОК: MARE.]
-[ИНИЦИАЛ: V]N vecchio con crini longhi, barba folta, inordinata, farà nudo, & orrido, ma à torno si vedrà cortina, che suolazzando gli copra le parti dinanzi, sotto vn piede si vedrà vn delfino, e sotto l'altro vna conchiglia marina, & in mano vn timon di naue, ò d'altri vasselli da solcar il mare.
+[ИНИЦИАЛ: V]N vecchio con crini longhi, barba folta, inordinata, sarà nudo, & orrido, ma à torno si vedrà cortina, che suolazzando gli copra le parti dinanzi, sotto vn piede si vedrà vn delfino, e sotto l'altro vna conchiglia marina, & in mano vn timon di naue, ò d'altri vasselli da solcar il mare.
 Si dipinge il mare huomo vecchio, per esser egli antichissimo, & coetaneo de la nostra madre terra.
 Si fa horrido, e spauenteuole per le sue commotioni.
 Il lenzuolo d'atorno gli fa vela, & il timone che tiene con la mano, essendo istromenti significanti l'operationi di nauigare dichiarano la conditione di esso mare.
@@ -9360,7 +9361,7 @@ honorata hoggi nẽ la persona del Signor Girolamo Tetij gentil'huomo di rarissi
 Il color de le carni, e del velo di Teti dimostrano quel de l'acque marine.
 Le gongole, le chiocciole, & la pianta de coralli sono cose di mare atte à far più manifesta la nostra figura.
 [ЗАГОЛОВОК: Galatea.]
-[ИНИЦИАЛ: D]Onna giouane bianchissima, le chiome faran sparse, rilucenti, quasi fila d'argento, terrà à l'orecchie pendenti di chiarissime, & finissime perle, de le quali hauerà vna collana, & per vestimento vn velo candido come latte, parte à torno il corpo rauuolto, & à l'aria spiegato, con vna mano terrà il velo, & con l'altra vna spugna, i piedi si poseranno sopra vna bianchissima conchiglia.
+[ИНИЦИАЛ: D]Onna giouane bianchissima, le chiome saran sparse, rilucenti, quasi fila d'argento, terrà à l'orecchie pendenti di chiarissime, & finissime perle, de le quali hauerà vna collana, & per vestimento vn velo candido come latte, parte à torno il corpo rauuolto, & à l'aria spiegato, con vna mano terrà il velo, & con l'altra vna spugna, i piedi si poseranno sopra vna bianchissima conchiglia.
 Galatea è detta da gada, che significa latte, però la candidezza de la carne, & del velo rispondono al significato del nome, & à l'esser suo.
 Le perle, & le conchiglie sono per segno che è Deità del mare.
 Quanto à la spugna narra il Boccaccio nel 7. lib. de la geneol. de i Dei, che per Galatea Dea de la bianchezza si dinota la schiuma, che da l'onde marine sbattute accogliente fra loro l'aere si genera, la qual è bianchissima, da la qual poi si generano le spugne.
@@ -9461,7 +9462,7 @@ volgarmente quando non è più tempo da determinare vna cosa con consiglio,esser
 [ЗАГОЛОВОК: Necessità.]
 [ИНИЦИАЛ: D]Onna sopra d'vno alto piedestallo , che tenga vn gran fuso di Diamante,come si legge nelli scritti di Platone .
 [ЗАГОЛОВОК: NEGLIGENZA.]
-[ИНИЦИАЛ: D]ONNA vestita di habito tutto squarciato,& rotto,farà scapigliata , stando à giacere con vno horologgio da poluere di trauerso in mano,ò per terra .
+[ИНИЦИАЛ: D]ONNA vestita di habito tutto squarciato,& rotto,sarà scapigliata , stando à giacere con vno horologgio da poluere di trauerso in mano,ò per terra .
 Dipingesi la Negligenza scapigliata , & mal vestita , per segno , che il negligente non è compito nelle sue attioni,& spiace generalmēte à tutti .
 Lo stare à giacere,significa desiderio di riposo,d'onde è cagionato questo vitio .
 L'horologgio posto in modo , che non corra l'arena , dinota il tempo perso,& è questo vitio figliuolo dell'Accidia , ouero nato ad vn parto con essa ; però si potrà dipingere con vna testudine, che gli cammini su per la veste,per esser lenta,& negligente nelle sue operationi per il peso della viltà dell'animo, che non la lascia vscire dalla sua natural sordidezza .
@@ -9474,7 +9475,7 @@ La stella in capo posta,& lo scetro in mano,mostrano che è attione d'animo nobi
 La grauità dell'habito significa le maniere,& i costumi graui, che nella persona nobile si ricercano .
 L'asta , & il simolacro di Minerba,dimostrano,che per la fama , ò delle scienze,ò dell'armi,la nobiltà si acquista; essendo Minerua protettrice,secondo il credere de Poeti de gli vni,& dell'altri vgualmente; per esser nata dal capo di Gioue , che è il discorso , & l'intelletto per mezzo del quale questi hanno il valore , & la fama .
 [ЗАГОЛОВОК: Nobiltà.]
-[ИНИЦИАЛ: D]Onna di matura età mostrandosi nella faccia alquanto robusta , & ben disposta di corpo : farà vestita di nero honestamente,portarà in mano due corone l'vna d'oro, l'altra d'argento .
+[ИНИЦИАЛ: D]Onna di matura età mostrandosi nella faccia alquanto robusta , & ben disposta di corpo : sarà vestita di nero honestamente,portarà in mano due corone l'vna d'oro, l'altra d'argento .
 Si fà di età matura; per dimostrare che nelli principij di nobiltà,ne anche il fine, che si notarebbe con l'età senile cioè quell'antichità de Casati, che non ritiene altro che il nome si possono dire vera nobiltà , come nota l'Arnigio nelle sue viglie . Il vestito nero conuiene al nobile per mostrare che senza splendore de vestimenti, è chiaro,& illustre per se medesimo.
 
 Колонтитул: DI CESARE RIPA. 359
@@ -9488,7 +9489,7 @@ Per le due Corone si notano i beni dell'anima , & quelli del corpo, che insieme 
 [ЗАГОЛОВОК: NOBILTA.]
 [ГРАВЮРА: без подписи]
 [ЗАГОЛОВОК: NOTTE.]
-[ИНИЦИАЛ: D]ONNA vestita d'vn manto azurro tutto pieno di stelle , & habbia alle spalle due grande ali in atto di volare , farà di carnaggione fosca,& hauerà in capo vna ghirlanda di papauero, & nel braccio destro terrà vn fanciullo bianco, & nel sinistro vn'altro fanciullo nero , & hauerà i piedi storti ; & ambidue detti fanciulli dormiranno . Quasi tutto questo scriue Hesiodo;& il vestimento del colore del Cielo con l'ornamento delle stelle si dipinge, perche apparisce solo la notte .
+[ИНИЦИАЛ: D]ONNA vestita d'vn manto azurro tutto pieno di stelle , & habbia alle spalle due grande ali in atto di volare , sarà di carnaggione fosca,& hauerà in capo vna ghirlanda di papauero, & nel braccio destro terrà vn fanciullo bianco, & nel sinistro vn'altro fanciullo nero , & hauerà i piedi storti ; & ambidue detti fanciulli dormiranno . Quasi tutto questo scriue Hesiodo;& il vestimento del colore del Cielo con l'ornamento delle stelle si dipinge, perche apparisce solo la notte .
 La ghirlanda di papauero per la sua singolare proprietà di fare dormire significa il sonno figliuolo, & effetto della notte ; il quale è notato
 
 Колонтитул: 360 ICONOLOGIA
@@ -9504,7 +9505,7 @@ più particolarmente nel fanciullo tenuto da la sinistra mano dormendo , come l'
 [ИНИЦИАЛ: M]Acrobio nel primo libro de i Saturnali al cap.3. diuide la notte in sette tempi, altri nondimeno son stati che l'han diuisa in quattro , fingendo la notte hauer vn carro con quattro rote , intendendo per esse le quattro parti de la notte,& questa diuisione , come dice il Boccaccio nel primo libro de la geneologia de li Dei,è stata osseruata da i Soldati, & da i nocchieri ne le guardie loro .
 Per tanto anco à noi è piaciuto diuider la notte similmente in quattro tempi,non per rappresentar le vigilie de'soldati,ò le guardie de'nocchieri ma per descriuer in genere queste parti mediante i segni, e effetti loro più noti,& conuenienti.Dico dunque che la prima parte de la notte la rappresentaremo in vna donna vestita di color bertino, vedendosi sopra la sua testa alcune stelle,& per l'aria vna nottola volante .
 Terrà con la sinistra mano vna pietra da far fuoco,sopra la quale sia vn pezzo di esca,& con la sinistra tenga vn'accialino, col quale mostri hauer percosso detta pietra,& si vedano per aria molte fauille,& l'esca accesa .
-Appresso à la detta figura vi farà vn candelieri con vna candela per accenderla .
+Appresso à la detta figura vi sarà vn candelieri con vna candela per accenderla .
 Il color del vestimento bertino mostra la declinatione de la luce à le tenebre de la notte .
 Le stelle , come detto habbiamo , significano come riferisce il Boccaccio nel primo libro de la Geneologia , la prima parte,essendo che in questo tempo le stelle cominciano ad apparire.
 La nottola volante, denota similmente questo tempo, perche questo animal nemico de la luce,subito che comincia à imbrunir l'aria esce fuora del suo albergo , & va volando à torno.
@@ -9529,8 +9530,8 @@ Si veste di color negro, essendo che in questo tempo la notte è più oscura,& p
 *Alituum , pecudumque genus sopor altus habebat :*
 [ЗАГОЛОВОК: Quarta parte della notte .]
 [ИНИЦИАЛ: D]Onna vestita di cangiante, cioè bianche,è torchino, & che dalla cinta in giù del detto vestimento siano alcune stelle , ma picciole , & poco rilucenti.
-Cóme anco sopra il capo della parte del viso vna bellissima, & rilucente stella grande, & che stando detta figura à federe mostri con bellissima gratia cusciendo di far vn vaghissimo ricamo d'oro, & di seta di varij colori,ouero tenghi vn libro aperto, & mostri di studiare .
-Gli farà a cāto vn gallo con l'ali aperte,& il capo alto in atto di cātare.
+Cóme anco sopra il capo della parte del viso vna bellissima, & rilucente stella grande, & che stando detta figura à sedere mostri con bellissima gratia cusciendo di far vn vaghissimo ricamo d'oro, & di seta di varij colori,ouero tenghi vn libro aperto, & mostri di studiare .
+Gli sarà a cāto vn gallo con l'ali aperte,& il capo alto in atto di cātare.
 Si veste di cangiante bianco,e torchino,& con le stelle picciole, & poco rilucenti dalla cinta in giù , per mostrare che in questo tempo comincia à cangiarsi la notte declinando le stelle,come mostra Virg.lib.8.dell'Eneid.
 *Surge,age,Nate Dea,primisque cadentibus astris*   *Iunoni ferrite preces , &c.*
 Gli si dipinge la bella,& chiara stella, come dicemmo;percioche in questo tempo ella ci porta la luce, & da i Poeti,& altri Scrittori vien chiamata Fosforo,ò lucifero,che tanto vol dire fosforo in lingua greca quanto lucifero nella latina,& portatore di luce,nell'Italiana.Onde Ouidio facendo mentione di questa stella nel primo lib.de Tristibus eleg.3. così dice.
@@ -9614,7 +9615,7 @@ Tiene il rasoio in mano perche deue essere subito à troncare ogni sorte d'imped
 *Tu quoque dum rogitas ; dum percunctando moraris ,*
 *Elapsam dices me tibi de manibus .*
 [ЗАГОЛОВОК: ODIO CAPITALE.]
-[ИНИЦИАЛ: H]VOMO vecchio armato,che per cimiero porti due vcelli, cioè vn cardellino , & vn Egitale ambedue con l'ali aperte stando in atto di combattere insieme,nella destra mano terrà vna spada ignuda,& nel braccio sinistro vn scudo , in mezo del quale farà dipinta vna canna con le foglie, & vn ramo di felce .
+[ИНИЦИАЛ: H]VOMO vecchio armato,che per cimiero porti due vcelli, cioè vn cardellino , & vn Egitale ambedue con l'ali aperte stando in atto di combattere insieme,nella destra mano terrà vna spada ignuda,& nel braccio sinistro vn scudo , in mezo del quale sarà dipinta vna canna con le foglie, & vn ramo di felce .
 L'odio secondo S.Tomasso è vna ripugnanza , & alienatione di volontà da quello che si stima come cosa contraria, & nociua .
 Si dipinge vecchio perche negli anni in vecchiati suole star radicato come all'incontro l'ira nei giouani armati per difender se, & offender altrui.
 Gli vcelli del cimiero si fanno per l'odio che frà di loro essercitano,perche come riferisce Plutarcho negli opusculi trattando della differenza
@@ -9753,7 +9754,7 @@ E' opinione d'Aristotile , che questo animale nella fisonomia sia il più incapa
 siuoglia disciplina ; & si come questo istesso animale ad altro non attende che à sodisfare l'appetito della gola , & di Venere ; così l'huomo dall'otio dominato, si dà tutto à contentare sè stesso, sodisfacendo a'proprij appetiti con perdita della propria fama .
 Si gratta il capo come quello à guisa di coloro , che mal sanno prender consiglio,non hauendo imparato la prudenza,spendendo la maggior parte del tempo nella deliberatione delle attioni ; le quali se sono buone non le mandano à fine, se ree le pregiudicano all'honore,& alla fama .
 [ЗАГОЛОВОК: Otio.]
-[ИНИЦИАЛ: G]Iouane grasso,& corpolento,farà à giacere per terra, per vestimento portarà vna pelle di porco,& per terra vi farà vn vomere istromento di ferro da arare la terra, ma tutto pieno di ruggine .
+[ИНИЦИАЛ: G]Iouane grasso,& corpolento,sarà à giacere per terra, per vestimento portarà vna pelle di porco,& per terra vi sarà vn vomere istromento di ferro da arare la terra, ma tutto pieno di ruggine .
 Per dichiaratione della giouentù,& della grassezza, del giacere in terra,& del vestimento della pelle di porco,di questa figura seruirà la dechiaratione fatta della figura di sopra : solo diremo che è significatiuo dell'otio il vomere arruginito come de negotij,& dell'attioni,questo medesimo chiaro,& netto, essendo il più importante negotio nostro far cose appartenenti al viuere , & come non adoprandosi il vomere viene rugginoso ; così l'huomo che tralascia il ben'oprare , dandosi in preda all' otio si cuopre,& empie d'infamie , & di vitij , che lo rendono poi dispiaceuole à Dio,& à gli huomini,& questo otio non è altro che vna quiete dell' intelletto , il quale non mostrando la strada di oprare virtuosamente a' sensi , anch'essi se ne stanno sopiti,ò quel ch'è peggio discacciati dalla via conueniente . Per questo disse S.Gregorio l'otio esser vna sepoltura dell'huomo viuo,& la Scrittura,che tutti i mali del mondo gli hà insegnati l'otio . Ne si prende in questo luogo l'otio per contemplatione ; come lo pigliò scherzando con parole Scipione il grande,dicendo di sè stesso, che all'hora hauea men'otio che mai,quando ne hauea più abondanza ; per dir che quanto meno era impiegato nell'attioni, tanto era più intento al contemplare,perche di questo otio godono solo quelli,che con la lettione de molti libri,& con l'intendere cose alte, & nobili,mantengono senza che muouere altro che la lingua,ò la penna ; la pietà,la religione, il zelo di Dio,il consortio de gli huomini,& in somma quanto è bene fra le miserie di questa vita mortale .
 [ЗАГОЛОВОК: Otio.]
 [ИНИЦИАЛ: H]Vomo vecchio,vestito di giallo dipinto à Maschare, & à trauerso hauerà vna banda berettina con vn Fagiano per cimiero, nella destra mano vna facella di color bigio spenta,& nella sinistra vn'ouato in campo d'oro,nel quale sia dipinto vn giro col motto *In quiete voluptas* .
@@ -9802,7 +9803,7 @@ L'Vliuo, per non replicare molte volte la medesima cosa , si dice essere ritroua
 [ИНИЦИАЛ: D]Onna, che nella destra mano tiene vna face accesa riuolta in giù , & sotto à quella vi è vn monte di arme di più sorte,& appresso vn Leone,& vn'Agnello giacendo insieme .
 Pace si dice con eguaglianza di molte volontà mostrata con segni esteriori,il che si mostra nello stare insieme il Leone,& la Pecora, che per natura sono diuersissimi di costume,& si prende da Vergilio, il quale volendo augurare pace al tempo di Pollione,disse che gli Agnelli,& i Leoni haurebbono insieme habitato .
 [ЗАГОЛОВОК: Pace .]
-[ИНИЦИАЛ: D]Onna, la quale tenga in grembo l'vccello chiamato Alcione,& in terra à canto d'essa vi farà vn Castoro in atto di strapparsi con denti i genitali .
+[ИНИЦИАЛ: D]Onna, la quale tenga in grembo l'vccello chiamato Alcione,& in terra à canto d'essa vi sarà vn Castoro in atto di strapparsi con denti i genitali .
 L'Alcione è vn picciolo vccello,il quale fà il nido alla riua del Mare, & per quei pochi giorni,che quiui si trattiene,cessa ogni vento, & ogni tempesta,restando il Mare,& il Cielo tranquillo , & sereno ; però è indicio di tranquillità, & di pace ; onde metaforicamente giorni Alcionij si dimandano da gli Antichi, ne'quali il Tribunale si quietaua, & si posauano li Litiganti .
 
 Колонтитул: 376 ICONOLOGIA
@@ -9815,7 +9816,7 @@ L'Alcione è vn picciolo vccello,il quale fà il nido alla riua del Mare, & per 
 Il castore,il quale perseguitato da cacciatori, come scriuono alcuni , con denti si mozza i genitali,sapendo per questi esser da loro seguitato,è indicio di gran desiderio di pace,& ammonitione à serrar gl'occhi alla perdita di qualche bene , & di qualche vtile, per amor suo . Et si legge à questo proposito vna lettera di Sapore scritta à Costantino,la quale lo esorta à lasciare vna parte del Regno dell'Asia per viuere in pace , con l'essempio di questo animale irragioneuole , il quale per priuarsi del sospetto , si taglia quel membro, che lo fà stare inquieto .
 [ЗАГОЛОВОК: Pace .]
 [ИНИЦИАЛ: D]Onna giouane à sedere,con la destra mano tiene legati insieme vn lupo , & vn Agnello sotto ad vn giogo medesimo , & nella sinistra porta vn ramo d'vliuo .
-Questa figura mostra la pace esser cagionata dal reggimento de' Prencipi,che fanno abbassare l'arroganza de' superbi,& farli viuere sotto il medesimo giogo con più humili,& meno potenti per mostrare che è sola, e propria virtù de' Prencipi saper far nascere,& mantenere la pace nelle Città, & ne' Regni,la qual viene spesse volte perturbata dall'alterezza de' superbi,& però Ilioneo orãdo à Didone presso Virgilio nel primo lib.dell'Eneide la loda di questo capo particolare. Et la pace di noi stessi che nella medesima figura si può intendere ; non è altro che la concordanza de' sensi del corpo con le potenze dell'anima rendendo egualmente obedienza alla ragione chi domina,& da leggi ad vne, & a gl'altri . Et per significare l'imperio del Prencipe si fà la figura che siede ; non si potendo dar giuditio publico senza star à sedere forse per conformità del detto d'Aristotele che dice , che la prudenza nell'anima s'introduce per mezo del sedere, della quiete .
+Questa figura mostra la pace esser cagionata dal reggimento de' Prencipi,che sanno abbassare l'arroganza de' superbi,& farli viuere sotto il medesimo giogo con più humili,& meno potenti per mostrare che è sola, e propria virtù de' Prencipi saper far nascere,& mantenere la pace nelle Città, & ne' Regni,la qual viene spesse volte perturbata dall'alterezza de' superbi,& però Ilioneo orãdo à Didone presso Virgilio nel primo lib.dell'Eneide la loda di questo capo particolare. Et la pace di noi stessi che nella medesima figura si può intendere ; non è altro che la concordanza de' sensi del corpo con le potenze dell'anima rendendo egualmente obedienza alla ragione chi domina,& da leggi ad vne, & a gl'altri . Et per significare l'imperio del Prencipe si fà la figura che siede ; non si potendo dar giuditio publico senza star à sedere forse per conformità del detto d'Aristotele che dice , che la prudenza nell'anima s'introduce per mezo del sedere, della quiete .
 [ЗАГОЛОВОК: Pace .]
 *Nella medaglia di Filippo .*
 [ИНИЦИАЛ: D]Onna,che nella destra mano tiene vn ramo d'oliuo , & con la sinistra vn'hasta.Per questa figura si dipinge la pace acquistata per propria virtù , & valore, & ciò denota l'hasta che tiene in mano .
@@ -9855,7 +9856,7 @@ Il cuoprirsi gli occhi col velo per non vedere il serpe , dimostra che la guerra
 [ЗАГОЛОВОК: PACIFICO.]
 Vedi alle Beatitudini la settima .
 [ЗАГОЛОВОК: PASSIONE D'AMORE.]
-[ИНИЦИАЛ: D]ONNA, che con vna mano tiene vna verga,& con l'altra vna tazza,& appresso di se da vn lato vi faranno Leoni,Orsi,Lupi, Cignali, Cani , & simili ; & dall'altra parte molti sassi . Si prende per la passione d'Amore Circe,come narra Ouidio , & dissero gli Antichi esser vna Maga potentissima,che trasformaua gli huomini à sua voglia,& volsero, come habbiamo detto significare con essa la passione d'Amore .
+[ИНИЦИАЛ: D]ONNA, che con vna mano tiene vna verga,& con l'altra vna tazza,& appresso di se da vn lato vi saranno Leoni,Orsi,Lupi, Cignali, Cani , & simili ; & dall'altra parte molti sassi . Si prende per la passione d'Amore Circe,come narra Ouidio , & dissero gli Antichi esser vna Maga potentissima,che trasformaua gli huomini à sua voglia,& volsero, come habbiamo detto significare con essa la passione d'Amore .
 Tiene la verga , perche Homero nel lib.x. dell'Odyss. finge che la detta donna hauendo dato à bere vn suo liquore à i compagni di Vlisse , toccatoli
 
 Колонтитул: 378 ICONOLOGIA
@@ -9873,7 +9874,7 @@ La tazza, è per dinotare quei sughi d'herbe,& beuande, coi quali si dice che fa
 *Adijcit ; accipimus sacra data pocula dextra .*
 Et Virgilio nel 7.
 *Hinc exaudiri gemitus, iraq; Leonum*
-*Vincla recusantum, & fera sub nocte rudentum*
+*Vincla recusantum, & sera sub nocte rudentum*
 *Setigeriq, sues, atq; in praesepibus Vrsi*
 *Saeuire, ac formae magnorum vlulare Luporum :*
 *Quos hominum ex facie Dea saeua potentibus herbis*
@@ -9896,7 +9897,7 @@ suo giogo era soaue per il premio , che s'aspetta doppo [?] l'osseruanza de suoi
 [ЗАГОЛОВОК: Patienza.]
 [ИНИЦИАЛ: D]Onna con vn torchio acceso in vna mano, con la quale versi la cera liquefatta sopra l'altro braccio ignudo, & à piedi per terra vi saranno alcune lumache, le quali si pongono per la patienza, per secondar i tempi,& starsi molti giorni rinchiuse nelle loro cocciole finche viene il tempo à proposito di vscir fuora .
 [ЗАГОЛОВОК: Patienza.]
-[ИНИЦИАЛ: D]Onna vestita di berettino con le mani ligate da vn paro di manette di ferro,& à canto vi farà vno scoglio, dal quale esca acqua à goccia, à goccia,& cada sopra le manette di detta figura .
+[ИНИЦИАЛ: D]Onna vestita di berettino con le mani ligate da vn paro di manette di ferro,& à canto vi sarà vno scoglio, dal quale esca acqua à goccia, à goccia,& cada sopra le manette di detta figura .
 Per la quale si mostra che ad vn'huomo che sà aspettare ogni cosa succede felicemente , & ancorche i principij di fortuna siano cattiui, aiutati poi da qualche fauore del Cielo,che non lascia mai senza premio,i meriti dell'huomo,in vn punto nasce quel bene,che molti anni si era in vano desiderato. Di questa sorte di patienza,& dell'esito felice, habbiamo de nostri memorabili essempij nella Corte di Roma , essendo solo per la patienza d'vna assidua seruitù, molti arriuati all'honor del Cardinalato, & d'altri gradi in portanti della Hierarchia Ecclesiastica; oue come Città fabricate nell'alte montagne , sono esposti à gl'occhi de tutto il mondo , & hanno occasione di farsi chiari per la virtù dell'animo , come sono celebri per la dignità , & grandezza esteriore .
 Ma quando bene non succedesse , che alla patienza fusse guiderdone la libertà in questa vita, come si vede cosi spesso, che la forza dell'acqua consumi il ferro;non dobbiamo però perderci d'animo , parlando con quelli, che drizzano la loro seruitù à buon fine & nō all'ambitione,viuẽdo virtuosamente,sapendo le promesse fatteci,per la bocca di Christo N.S.che consistono in beni non corrottibili, dicendo *In patientia vestra possidebitis animas vestras* , & che è solito castigare , & correggere in questa vita quelli che ama,& desidera premiare nell'altra .
 [ЗАГОЛОВОК: Patienza.]
@@ -10035,7 +10036,7 @@ Hà la penitenza tre parti principali,che sono, contritione,confessione, & sodis
 ## Скан 0409 · с. 388
 
 [ГРАВЮРА: без подписи]
-[ИНИЦИАЛ: D]O N N A con la veste di color berettino , la quale farà tutta rotta, & squarciata,starà questa figura mesta, piangendo, con vn fascetto di spine in vna mano, e nell'altra con vn pesce , perche la penitenza deue essere condita col digiuno, e col ramarico .
+[ИНИЦИАЛ: D]O N N A con la veste di color berettino , la quale sarà tutta rotta, & squarciata,starà questa figura mesta, piangendo, con vn fascetto di spine in vna mano, e nell'altra con vn pesce , perche la penitenza deue essere condita col digiuno, e col ramarico .
 [ЗАГОЛОВОК: Penitenza.]
 [ИНИЦИАЛ: D]Onna vecchia,& canuta vestita d'vn panno di color bianco,ma tutto macchiato,& stia à sedere in luogo solitario sopra vna pietra,donde esca vn fonte,nel quale specchiandosi col capo chino versi molte lachrime stando in atto di spogliarsi .
 La penitenza è vn dolore de peccati più per amor di Dio, che per timor delle pene ; il qual dolore nascendo dal core scerne sè stesso,& la bruttura delle sue attioni passate ; e però si rappresenta questa Donna che mi-
@@ -10289,7 +10290,7 @@ La Rondine,si pone per lo pianto, essendo il suo canto molto lamentenole;onde i 
 
 ## Скан 0423 · с. 402
 
-[ИНИЦИАЛ: G]IOVANE, di carnaggione bianca, di bello aspetto, con gl'occhi grassi, e con il naso aquilino, hauerà l'ali alle spalle, farà vestita di rosso, con vna fiamma in cima del capo, si tenga la man sinistra sopra il cuore, e con la destra versi vn Cornucopia, pieno di diuerse cose vtili alla vita humana.
+[ИНИЦИАЛ: G]IOVANE, di carnaggione bianca, di bello aspetto, con gl'occhi grassi, e con il naso aquilino, hauerà l'ali alle spalle, sarà vestita di rosso, con vna fiamma in cima del capo, si tenga la man sinistra sopra il cuore, e con la destra versi vn Cornucopia, pieno di diuerse cose vtili alla vita humana.
 Si dipinge di carnaggione bianca , di bello aspetto, occhi grassi, e col naso aquilino,perche in questo modo la descriuano i Fisognomici.
 Vestisi di rosso, perche è compagna , e sorella della carità , alla quale conuiene questo colore, per le ragioni dette al suo luogo.
 Porta l'ali, perche tra tutte le virtù , questa principalmente si dice volare ; perche vola à Dio, alla patria, e dalla patria à parenti, e da parenti à noi stessi, continuamente .
@@ -10602,7 +10603,7 @@ Il Serpe quando è combattuto, oppone tutto il corpo alle percosse, armandosi la
 [ИНИЦИАЛ: D]Onna con l'elmo dorato in capo, circondato da vna ghirlanda delle foglie del moro; hauerà due faccie, come s'è detto di sopra, nella destra mano terrà vna frezza, intorno alla quale vi sarà riuolto vn pesce detto Ecneide, ouero Remora, che così è chiamato da Latini, il quale scriue Plinio, che attaccandosi alla Naue, hà forza di fermarla, & perciò è posto per la tardanza; nella sinistra terrà lo specchio, nel quale mirando, contempla se stessa, & à piedi vi sarà vn Ceruo di lunghe corna, & che rumini.
 La Prudenza, secondo Aristotile, è vn'habito attiuo con vera ragione, circa cose possibili, per conseguire il bene, & fuggire il male, per fine della vita felice; & per la vita felice si deue intendere quella, che si aspetta doppo il pellegrinaggio di questa presente, secondo i Theologi, & secondo vna parte di Filosofi, quella che si puol hauere, & partecipare nel tempo dell' vnione dell'anima, col corpo, per li quali ambidoi fini, si può, & si deue adoprare la prudenza, come pare, che mostri Christo Signor nostro, dicendo nel Vangelo *Prudentiores sunt filij huius saeculi filijs lucis.* Ne vien distinta la qualità dell'attione, dalla diuersità de fini, quando sieno insieme ordinati, come è la felicità politica, con la quale ordinatamente viuendo, si può fare scala per salire alla felicità preparataci in cielo; la quale è più, & meno conosciuta, secondo che minori, ò maggiori sono i doni della natura, ò della gratia.
 Per dichiaratione delli visi, basterà quello che si è detto auanti.
-L'Elmo dorato, che tiene in capo, significa l'ingegno dell'huomo prudente, & accorto, armato di saggi consigli, che facilmente si difende da ciò, che fia per fargli male, & tutto risplende nelle belle, & degne opere che fà.
+L'Elmo dorato, che tiene in capo, significa l'ingegno dell'huomo prudente, & accorto, armato di saggi consigli, che facilmente si difende da ciò, che sia per fargli male, & tutto risplende nelle belle, & degne opere che fà.
 La ghirlanda delle foglie del moro, che circonda l'elmo, dinota, che l'huomo sauio, & prudente non deue fare le cose inanzi tempo, ma ordinarle con giuditio; & però l'Alciato disse.
 *Non germina giamai il tardo moro*
 *Fin che'l freddo non è mancato, e spento:*
@@ -10696,7 +10697,7 @@ Per lo velo si dà ad intendere quanto la donna casta, & pudica deue sprezzare l
 
 [ЗАГОЛОВОК: PVERITIA.]
 [ИНИЦИАЛ: V]N puttino vestito di varij colori, à cauallo sopra vna canna .
-Pueritia, è la prima età dell'huomo,che comincia dal nascere,& dura fino al decimo anno, nella quale non potendo l'huomo essercitare la ragione per i suoi mezzi, per esser deboli i sensi in questa età, & questo si chiama principio .
+Pueritia, è la prima età dell'huomo,che comincia dal nascere,& dura sino al decimo anno, nella quale non potendo l'huomo essercitare la ragione per i suoi mezzi, per esser deboli i sensi in questa età, & questo si chiama principio .
 La varietà de colori conuiene alla pueritia, & anco la canna, perche questa, & quelli mostrano varietà, & leggierezza .
 [ЗАГОЛОВОК: PVNITIONE.]
 [ИНИЦИАЛ: D]ONNA risplendente, che stà sopra vna rota in piedi,con vn Timone à canto, nella mano destra tenendo vn braccio da misurare , & nella sinistra vn freno .
@@ -10760,7 +10761,7 @@ La vera quiete, è impossibile, come habbiamo detto, poterla ritrouar compita in
 mente, si domanda volgarmente Quiete, & è solo vn lasciar altrui per attendere à sè stesso, & però è molto riprensibile nel consortio de gli huomini, & nel viuere politico, priuarsi di quella felicità, che viene dal giouamento,che sentono i Parenti , & gli Amici dall'opra d'vn Cittadino vtile alla sua Patria, se non si fà per cagione di Religione, la quale sola merita, che si lasci da banda ogn'altro interesse ; & però si dipinge detta figura in habito religioso, graue, & venerabile, non essendo ogni huomo atto à seguitar con lode tal sorte di vita, c'hà bisogno d'intero giuditio, & di salda intentione notata nell'aspetto del viso , & nella compositione del corpo , come racconta Aristotile nel lib. di Fison .
 Il vestimento nero , mostra la fermezza di pensieri, & la quiete della mente, non essendo atto questo colore à pigliar de gli altri, come si è detto altroue .
 Ancora dimostra, che l'huomo, che attende alla propria quiete,è oscuro appresso il Mondo, non rendendo famoso nel superar le difficoltà della vita con vtile del prossimo .
-Per la Cicogna s'impara, che in vecchiezza , principalmente , si deue procurare quella poca quiete,che si può trouare, quando stanchi , & fatij delle cose terrene, & caduche ; con più ardore,& maggior fede aspiriamo alle celesti, & perpetue .
+Per la Cicogna s'impara, che in vecchiezza , principalmente , si deue procurare quella poca quiete,che si può trouare, quando stanchi , & satij delle cose terrene, & caduche ; con più ardore,& maggior fede aspiriamo alle celesti, & perpetue .
 [ЗАГОЛОВОК: RABBIA.]
 Vedi à Furore .
 [ЗАГОЛОВОК: RAGIONE.]
@@ -10914,7 +10915,7 @@ Onde vedendo io tante rare qualità in questo nobilissimo animale, non poco piac
 
 [ЗАГОЛОВОК: Religione.]
 [ИНИЦИАЛ: M]Atrona, d'aspetto venerabile,vestita di panno lino bianco; terrà la destra mano aperta, & la sinistra sopra vn'altare, nel quale arderà vna fiamma di fuoco.
-Il fuoco sopra l'altare, è stato in vso di sacrificio presso à molte,& antichissime nationi fino alla venuta di Christo, il quale placò l'ira di Dio,nõ col sangue de Tori,ò de gl'Agnelli, mà con sè stesso, & con la sua propria carne, & col proprio sangue, il quale miracolosamente si cela per salute nostra sotto specie di Pane,& di Vino nel santissimo Sacramento dell'Eucharistia. Et si vede questa figura con la mano aperta, & con l'altare in vna Megaglia antica di Elio Antonino.
+Il fuoco sopra l'altare, è stato in vso di sacrificio presso à molte,& antichissime nationi sino alla venuta di Christo, il quale placò l'ira di Dio,nõ col sangue de Tori,ò de gl'Agnelli, mà con sè stesso, & con la sua propria carne, & col proprio sangue, il quale miracolosamente si cela per salute nostra sotto specie di Pane,& di Vino nel santissimo Sacramento dell'Eucharistia. Et si vede questa figura con la mano aperta, & con l'altare in vna Megaglia antica di Elio Antonino.
 Vestesi di panno di lino bianco,per mostrare la candidezza,che si ricerca in materia di religione,& però gl'Egittij nõ voleuano,che ne'loro Tempij si portassero panni di lana, anzi ancora i morti sepelliuano con panni di lino, mostrando cosi la religione,& purità di essi. Et Plutarco nel lib. d'Iside,& Osiride, dice,che à Dio non si conuiene cosa alcuna, che non sia pura, & candida, & perche il panno lino bianco si purga, & netta più de gl'altri, giudicorno gli Egittij, che fosse più conueneuole à Sacerdoti, & alle cose di Religione,che ciascun'altra sorte di panno,ò di drappo.
 [ЗАГОЛОВОК: Religione.]
 [ИНИЦИАЛ: D]Onna di maestà, & di grauità, vestita con manto ricco fatto à vso di Piuiale,hauerà velata la testa,sopra la quale lo Spirito santo risplenda con la luce de suoi raggi in forma di Colomba. Starà detta figura sopra vna pietra riquadrata, che dinota Christo Signor nostro, il quale è la vera pietra angulare,che disse il Profeta riprouata da gli Edificatori della vecchia Legge,& è per esser posta poi nel principal cantone della sua santa Chiesa ; non è alcuno , che possa porui altro fondamento , come disse S.Paolo .
@@ -11030,7 +11031,7 @@ I Prati si suol dire, che ridono quando verdeggiano, & i fiori quando si aprono 
 [ЗАГОЛОВОК: Riso.]
 [ИНИЦИАЛ: G]Iouanetto, vestito d'habito verde, dipinto di fiori con vn capelletto in testa pieno di varie penne, le quali significano leggierezza, & instabilità, onde suol nascere l'immoderato riso, secondo il detto del Sauio: *Risus abundat in ore stultorum .*
 [ЗАГОЛОВОК: Riso.]
-[ИНИЦИАЛ: V]V Giouane, allegro, & bello : terrà in vna mano vna Maschera con la faccia distorta, & brutta, perche il brutto, & l'indecente, è senza decoro , come disse Aristotile nella Poetica dà materia di riso, & vi farà vn motto . *Amara risu tempera* .
+[ИНИЦИАЛ: V]V Giouane, allegro, & bello : terrà in vna mano vna Maschera con la faccia distorta, & brutta, perche il brutto, & l'indecente, è senza decoro , come disse Aristotile nella Poetica dà materia di riso, & vi sarà vn motto . *Amara risu tempera* .
 [ВИНЬЕТКА: маскарон: маска с лицом между завитками]
 
 Колонтитул: DI CESARE RIPA. 437
@@ -11292,7 +11293,7 @@ Molto riso abonda nella bocca delli sciocchi .
 La girella, dimostra, che come i suoi pensieri, così l'opre sono di nissun[знак]
 valore, & si girano continuamente .
 [ЗАГОЛОВОК: SCOLTVRA.]
-[ИНИЦИАЛ: G]IOVANE bella, con l'acconciatura della testa semplice , & negligente, sopra la quale farà vn ramo di lauro verde, si farà vestita
+[ИНИЦИАЛ: G]IOVANE bella, con l'acconciatura della testa semplice , & negligente, sopra la quale sarà vn ramo di lauro verde, si farà vestita
 di drappo di vago colore,con la destra mano sopra al capo di vna statua[знак]
 di sasso,nell'altra tenghi varij istrométi necessarij per l'essercitio di quest'
 arte, co'piedi posati sopra vn ricco tapeto .
@@ -11309,7 +11310,7 @@ Il ramo del lauro ,che nella seuerità del verno conserua la verdezza[знак]
 
 nelle sue frondi,dimostra,che la scoltura nell'opere sue, si conserua bella ,
 & viua contro alla malignità del tempo .
-Il vestito di drappo di vago colore , farà conforme alla scoltura istessa ,
+Il vestito di drappo di vago colore , sarà conforme alla scoltura istessa ,
 la quale si esercita per diletto, & si mantiene per magnificenza .
 La mano ancora sopra alla statua , dimostra , che se bene la scoltura è
 principalmente oggetto dell'occhi, può esser medesimamente ancor del
@@ -11317,7 +11318,7 @@ tatto, perche la quantità soda circa la quale artificiosamente composta[зна�
 dalla natura si essercita quest'arte, può esser egualmente oggetto dell'occhio, & del tatto . Onde sappiamo,che Michel Angelo Buonaruota,lume
 & splendore di essa , essendogli in vecchiezza per lo continuo studio mancata quasi affatto la luce, soleua col tatto palpeggiando le statue , ò antiche, ò moderne che si fossero, dar giuditio, & del pezzo , & del valore .
 Il tapeto sotto i piedi,dimostra come si è detto, che dalla magnificenza
-vien sostenuta la scoltura, & che senza essa farebbe vile, ò forse nulla .
+vien sostenuta la scoltura, & che senza essa sarebbe vile, ò forse nulla .
 [ЗАГОЛОВОК: SCORNO.]
 [ИНИЦИАЛ: H]VOMO con vn Gufo in capo, & con la veste mal composta, & discinta[знак] .
 Lo scorno è vna subita offesa nell'honore, & si dipinge col Gufo, il quale è vccello di cattiuo augurio , secondo l'opinione sciocca de Gentili, &
@@ -11326,7 +11327,7 @@ notturno , perche fà impiegar gli animi facilmente à cattiui pensieri .
 [ИНИЦИАЛ: H]VOMO armato, & vestito di rosso, con alcune fiamme di fuoco ,
 starà con le braccia ignude , porterà ricoperte le gambe con due[знак]
 pelle di piedi di Leoni fatte à vso di calza, tenendo in capo vna testa d'Orso, dalla quale esca fiamma, & fumo .
-Il suo viso farà rosso,& sdegnoso, & in mano porterà alcune catene rotte in pezzi .
+Il suo viso sarà rosso,& sdegnoso, & in mano porterà alcune catene rotte in pezzi .
 Il vestimento rosso, & le fiamme, mostrano, che lo sdegno è vn viuace
 ribollimento del sangue .
 Le gembe, & le braccia , nel modo detto, danno indicio , che lo sdegno
@@ -11378,7 +11379,7 @@ Latini dimandato Lincio, per l'acutezza del suo vedere .
 del Toro , perche quando la Vacca appetisce il coito ( il che è solo
 per termine di tre hore) manda fuori grandissimi mugiti, nel qual tempo
 non soprauenendo il Toro ( il che rare volte auuiene ) non si suol piegare
-à tal atto fino all'altro tempo determinato ; però stà il Toro cótinuamente desto à questa voce,come racconta Oro Apolline , significando forse in
+à tal atto sino all'altro tempo determinato ; però stà il Toro cótinuamente desto à questa voce,come racconta Oro Apolline , significando forse in
 tal modo,che si deue ascoltare diligentemente quello in particolare più
 
 Колонтитул: DI CESARE RIPA. 447
@@ -11504,7 +11505,7 @@ Le legaccie di catene,& di ferri, sono indicio di ammissione di libertà , & d'v
 [ЗАГОЛОВОК: SETE DI GIVSTITIA.]
 Vedi la quarta Beatitudine .
 [ЗАГОЛОВОК: SFACCIATAGGINE.]
-[ИНИЦИАЛ: D]ONNA con occhi bene aperti , & fronte grande, & palpebre sanguinose, farà lasciuamente vestita, & alzandosi i panni con ambe le mani, scuopra le gambe, & le coscie ignude, appresso vi farà vna Scimia, che mostri le parti dishoneste .
+[ИНИЦИАЛ: D]ONNA con occhi bene aperti , & fronte grande, & palpebre sanguinose, sarà lasciuamente vestita, & alzandosi i panni con ambe le mani, scuopra le gambe, & le coscie ignude, appresso vi sarà vna Scimia, che mostri le parti dishoneste .
 La sfacciataggine, è vn'effetto vituperabile opposto alla vergogna,che per mala operatione apporta biasimo .
 Hà gli occhi con segni sopradetti, perche notano sfacciataggine, come dice Aristotile nel 6. cap. della Fisonómia .
 Et lasciuamente si veste, per lo desiderio d'impiegare l'opere sue in danno, & vituperio dell'honor proprio .
@@ -11534,7 +11535,7 @@ Et sicurtà si dice,quella fermezza,che sente l'huomo nello stato suo,come in og
 [ЗАГОЛОВОК: Sicurtà.]
 [ИНИЦИАЛ: N]Ella Medaglia d'Opilio Macrino si dipinge vna donna, la quale con la sinistra mano s'appoggia ad vna mazza, & con l'altra sopra d'vna colonna, con lettere, *Securitas temporum .*
 [ЗАГОЛОВОК: SILENTIO APPVLEIO.]
-[ИНИЦИАЛ: H]VOMO senza faccia, con vn capelletto in testa , ignudo, con vna pelle di Lupo à trauerso, & tutto il corpo suo farà pieno d'occhi, & d'orecchi.
+[ИНИЦИАЛ: H]VOMO senza faccia, con vn capelletto in testa , ignudo, con vna pelle di Lupo à trauerso, & tutto il corpo suo sarà pieno d'occhi, & d'orecchi.
 Questo huomo senza faccia, dimostra, che con tutto il viso si parla , prestamente con la lingua, tacitamente con gli occhi, con la fronte,& con le ciglia ; & però per dar ad intendere il silentio Appuleio formò questa imagine .
 Il capello sopra alla testa, significa la libertà , che l'huomo hà di parlare,& di tacere, ma sopra d'vna testa senza lingua dimostra esser meglio il tacere, che il parlare, quando non sia necessario, perche gli occhi, & gli orecchi per la veste, auertiscano, che molto si deue vedere , & vdire, ma parlar poco, come accenna la pelle del Lupo, perche il Lupo , se vede alcuno auanti,che sia veduto da lui, gli fà perdere subito la parola,in modo che con gran sforzo quello, che è veduto, à pena può mandar fuori vn debolisimo suono, & tacendo, à gran passi questo animale se ne fugge con la preda rapita . Però giudicorno gl'antichi, che si douesse adoprare per memoria del silentio .
 [ЗАГОЛОВОК: Silentio.]
@@ -11558,9 +11559,9 @@ Si fà giouane, perche ne i giouani principalmente il silentio è segno di modes
 *Et à quanti n'incontra di lontano ,*
 *Che non debba venir cenna con mano .*
 [ЗАГОЛОВОК: Silentio.]
-[ИНИЦИАЛ: H]VOMO vecchio, il quale si tenga vn dito alle labra della bocca & appresso vi farà vn'Oca con vn sasso in bocca .
+[ИНИЦИАЛ: H]VOMO vecchio, il quale si tenga vn dito alle labra della bocca & appresso vi sarà vn'Oca con vn sasso in bocca .
 Perche l'età senile persuade facilmente il silentio,come quella che confida più ne'meriti , nella fama acquistata, che nelle parole , si fà il silentio da alcuni di questa età .
-L'Oca,è molta dedita al continuo stridere,& cingottire con molta garrulità, & senza consonanza , ò armonia alcuna ; però tenendo il sasso in bocca, c'insegna, che non ci trouando noi atti à poter parlare in modo , che ne possiamo acquistare lode, dobbiamo tacere più tosto ; accioche se non si cresce, almeno non si sminuisca l'opinione del nostro sapere ; essendo che il silentio agguaglia più i più ignoranti, à più dotti, & però diceua vn sauio, che l'huomo s'assomigliaua alle pentole,le quali non si conoscano se siano sane, ò rotte, se non si fanno sonare . Et Socrate douendo dar giuditio di vno nouo Scolare della sua scola , disse di volerlo sentire, per poterlo vedere . Scriue Ammiano dell'Oche,che partendosi per lo troppo calore del Sole dall'Oriente, all'Occidente,& essendo loro necessità passare per lo monte Tauro, oue è gran abondanza d'Aquile , timide della forza loro,per non manifestarsi con lo strepito naturale della bocca, prendano con essa vn sasso,& lo sostentano fino che si esce fuori del pericolo .
+L'Oca,è molta dedita al continuo stridere,& cingottire con molta garrulità, & senza consonanza , ò armonia alcuna ; però tenendo il sasso in bocca, c'insegna, che non ci trouando noi atti à poter parlare in modo , che ne possiamo acquistare lode, dobbiamo tacere più tosto ; accioche se non si cresce, almeno non si sminuisca l'opinione del nostro sapere ; essendo che il silentio agguaglia più i più ignoranti, à più dotti, & però diceua vn sauio, che l'huomo s'assomigliaua alle pentole,le quali non si conoscano se siano sane, ò rotte, se non si fanno sonare . Et Socrate douendo dar giuditio di vno nouo Scolare della sua scola , disse di volerlo sentire, per poterlo vedere . Scriue Ammiano dell'Oche,che partendosi per lo troppo calore del Sole dall'Oriente, all'Occidente,& essendo loro necessità passare per lo monte Tauro, oue è gran abondanza d'Aquile , timide della forza loro,per non manifestarsi con lo strepito naturale della bocca, prendano con essa vn sasso,& lo sostentano sino che si esce fuori del pericolo .
 [ЗАГОЛОВОК: Silentio.]
 [ИНИЦИАЛ: F]Anciullo,come si è detto,col dito alla bocca, con l'ali alle spalle di color nero ; stà sedendo , & mostrando di non potersi reggere in piedi , per difetto della debolezza delle gambe;tiene in mano vn corno di diuitia
 
@@ -11580,7 +11581,7 @@ Vestesi di bianco, per essere questo colore semplicissimo, ouero senza compositi
 Et la colomba ancora si pone per esser da Christo Sig.Nostro data per inditio della vera,& lodeuole semplicità , con la quale si arriua cielo . Et per questo egli medesimo chiamaua i fanciulli, dicendo, *Sinite paruulos venire ad me .*
 Et in proposito di simplicità biasmeuole si dipinge il Fagiano , il quale crede non esser veduto da altri,quando esso hà nascosta la testa,& che non può vedere,come raccontano molti . Et Ouidio nel 6. delle Metam.
 [ЗАГОЛОВОК: SIMVLATIONE.]
-[ИНИЦИАЛ: D]ONNA con vna Maschera sopra al viso, in modo che mostri due faccie, farà vestita di cangiante, & nella destra mano terrà vna Pica.
+[ИНИЦИАЛ: D]ONNA con vna Maschera sopra al viso, in modo che mostri due faccie, sarà vestita di cangiante, & nella destra mano terrà vna Pica.
 Simulatione, è il nascondere con doppiezza di parole, & di cenni l'animo, & il core proprio ; però tiene la maschera sopra il volto , ricoprendo il vero per far vedere il falso . Il che si mostra ancora per lo color cangiante della veste .
 La Pica, significa simulatione, perche hà vna parte della penna bianca, & l'altra nera .
 [ЗАГОЛОВОК: SIGNORIA.]
@@ -11632,7 +11633,7 @@ Il color bianco del vestimento, significa l'intentione di colui,che habita nella
 Il Passaro , come dicemmo , è per sua natura vccello solitario, come dice il Salmo 91.
 *Factus sum sicut passer solitarius in tecto .*
 Gli si mette sotto il braccio destro il Lepre, percioche volendo gl'Egittij, come narra PierioValeriano nel lib.13. significare l'huomo solitario, si dipingeuono vn Lepore nel suo couile,atteso,che questo animale stà solo, & rare volte se ne trouono nel medesimo couile due , ò quando stanno vicino,stanno lontano l'vno dall'altro per spatio d'vna pezza di terra .
-Il libro, ci dimostra, che il fine dell'huomo solitario, deue essere lo studio di sapienza, & di dottrina , altrimente la solitudine è cosa degna d'infamia ; però disse Aristotile nel primo lib. della Politica , che l'huomo solitario ò è Angelo, ò bestia, per Angelo intendendo quel,che fatio delle cose mondane si riuolta alle contemplationi,& gode in sè stesso,ne gl'Angeli, ne gl'huomini, nelle piante, & in tutte le cose, rendendo le lodi,che deue al suo Creatore ; per bestia dall'altra banda, quel che viue in solitudine per poltroneria , perche la vita solitaria à chi non hà dottrina è piena d'infidie , e di paura , come disse Cicerone nel primo lib. de fini : & à chi non hà religione è biasmeuole, & vituperosa .
+Il libro, ci dimostra, che il fine dell'huomo solitario, deue essere lo studio di sapienza, & di dottrina , altrimente la solitudine è cosa degna d'infamia ; però disse Aristotile nel primo lib. della Politica , che l'huomo solitario ò è Angelo, ò bestia, per Angelo intendendo quel,che satio delle cose mondane si riuolta alle contemplationi,& gode in sè stesso,ne gl'Angeli, ne gl'huomini, nelle piante, & in tutte le cose, rendendo le lodi,che deue al suo Creatore ; per bestia dall'altra banda, quel che viue in solitudine per poltroneria , perche la vita solitaria à chi non hà dottrina è piena d'insidie , e di paura , come disse Cicerone nel primo lib. de fini : & à chi non hà religione è biasmeuole, & vituperosa .
 
 Колонтитул: 458 ICONOLOGIA / SOLITVDINE.
 Кустод: SOLLE-
@@ -11649,13 +11650,13 @@ Il vestimento rosso,& verde, significa la speranza insieme col desiderio
 Il stimolo significa il desiderio efficace di conseguire, ò di finire alcuna
 cosa ; però Teocrito vsaua spesso di nominare la sollecitudine, amorosa punta, ouero stimolo d'amore.
 Per la facella, ancora si dimostra il desiderio,& la sollecitudine intenta
-che ardendo nel cuore non lascia viuere in pace, fin che non si è venuto à
+che ardendo nel cuore non lascia viuere in pace, sin che non si è venuto à
 buon fine.
 Et la fiamma significa la sollecitudine, perche con caldezza,& prestezza fà l'opera sua, consumando quel che bisogna, per mantenere nell'esser
 suo il proprio splendore.
 [ЗАГОЛОВОК: SOLLECITVDINE.]
 [ИНИЦИАЛ: D]ONNA Giouane, con l'ale nelle spalle, & à piedi hauerà le braccia, & gambe ignude, & hauerà vna trauersina rossa con vn' arco
-teso nella sinistra mano, cauando con la destra vna faetta dalla faretra, &
+teso nella sinistra mano, cauando con la destra vna saetta dalla faretra, &
 à piedi vi sarà vn Gallo.
 L'ali alle spalle, & à piedi, mostrano velocità, & sollecitudine, & però
 si dice, alcun'hauere messe l'ali, quando è sollecito nelle sue attioni, così
@@ -11788,7 +11789,7 @@ tre parti negre per la notte , & la bianca per il giorno ; & per dare ad intende
 [ИНИЦИАЛ: H]VOMO corpolento, & graue, vestito di pelle di Tasso, stando sopra vn letto di papauero , & vna vita carica d'vua matura gli farà
 ombra, & hauerà vna grotta vicina, oue si veda vn zampollo d'acqua.
 [ЗАГОЛОВОК: Sonno.]
-[ИНИЦИАЛ: V]N Giouane con l'ali alle spalle, che con la destra mano tenghi vn Cornucopia, onde esca fumo, sarà languido,con due vesti,vna bianca di sopra,che cuopra fino alla cintura , & l'altra di sotto nera, & lunga ;
+[ИНИЦИАЛ: V]N Giouane con l'ali alle spalle, che con la destra mano tenghi vn Cornucopia, onde esca fumo, sarà languido,con due vesti,vna bianca di sopra,che cuopra sino alla cintura , & l'altra di sotto nera, & lunga ;
 nella sinistra mano terrà vna verga .
 Perche il sonno nell'oscurità della notte commodamente si fomenta; si
 dipinge con la veste nera, & con la bianca, perche l'vno, & l'altro tempo
@@ -11954,7 +11955,7 @@ Questa figura mostra,che la speranza è vn desiderio di cosa buona, con la cogni
 *Fin che la morte al tutto pon silentio .*
 [ЗАГОЛОВОК: SPERANZA. come dipinta da gli antichi.]
 [ИНИЦИАЛ: V]NA fanciulletta allegra, con vn vestito longo, & trasparente, & senza cingersi,tiene con dui dita della mano vn'herba di tre foglie, & con l'atra mano s'alza la veste , & par che camini in punta de-piedi .
-Fanciulla si rappresenta la speranza , percioche ella comincia come i fanciulli , perche si come di loro si tiene speranza , che faranno buoni, cosi quello che l'huomo spera non lo gode ancora perfettamente .
+Fanciulla si rappresenta la speranza , percioche ella comincia come i fanciulli , perche si come di loro si tiene speranza , che saranno buoni, cosi quello che l'huomo spera non lo gode ancora perfettamente .
 Si dimostra allegra , perche ogni seguace di quello che l'huomo spera , gli causa allegrezza .
 Il vestimento longo,e trasparente denota , che tutte le speranze sono longhe , & per esse si strauede il desiderio .
 Si dimostra esso vestimento senza cingersi , perche la speranza non piglia,ne stringe la verità, ma solamente prende quello,che gli vien portato dall'aria,& di quà , & di là .
@@ -11982,7 +11983,7 @@ Viene ancora assimigliata la speranza mondana alla nottola,la quale la più part
 Dipingesi con le mamelle ignude , perche volentieri ciascuno nodrisce col suo latte .
 La zucca la quale in pochissimo tempo assai cresce, & s'inalza, ma poi in vn subito casca in terra, & si secca , dimostra che questa speranza che è mal fondata , quanto più si vede in alto , tanto più stà in pericolo d'annichilarsi,& d'andare in fumo .
 [ЗАГОЛОВОК: STABILITA.]
-[ИНИЦИАЛ: D]ONNA vestita di nero con la man destra , & col dito indice alto , starà in piedi sopra vna base quadrata,& con la sinistra si appoggia ad vn'asta , la quale farà posata sopra vna statua di Saturno , che stia per terra .
+[ИНИЦИАЛ: D]ONNA vestita di nero con la man destra , & col dito indice alto , starà in piedi sopra vna base quadrata,& con la sinistra si appoggia ad vn'asta , la quale sarà posata sopra vna statua di Saturno , che stia per terra .
 Vestesi di nero,perche tal colore dimostra stabilità, conciosia cosa che ogn'altro fuor che questo colore può essere commutato , & conuertito in qualunque altro colore si voglia , ma questo in altro non può essere trasferito , dunque dimostra stabilità,& costanza .
 Lo stare in piedi sopra la base quadrata , ci mostra essere la stabilità costante,& salda apparenza delle cose, la quale primieramente noi esperimentiamo,& conosciamo ne'corpi materiali,dalla stabilità de' quali facciamo poi nascere l'analogia delle cose imateriale , & diciamo stabilità essere nell'intelletto,nell'operationi del discorso , & in Dio istesso, il quale disse di propria bocca ; *Ego Deus , & non mutor.*
 La mano destra,& il dito alto,si fà per simiglianza del gesto di coloro , che si mostrono di voler star fermi nel loro proponimento .
@@ -12176,7 +12177,7 @@ Hauerà in vna mano la Luna,perche ad essa stãno molto soggetti i pazzi, & sent
 [ЗАГОЛОВОК: STVDIO DELL'AGRICOLTVRA.]
 Vedi Agricoltura .
 [ЗАГОЛОВОК: STVDIO.]
-[ИНИЦИАЛ: V]N Giouane di volto pallido, vestito d'habito modesto, farà à sedere, con la sinistra mano terrà vn libro aperto, nel quale miri attentamente, con la destra vna penna da scriuere, & gli farà à canto vn lume acceso, & vn Gallo .
+[ИНИЦИАЛ: V]N Giouane di volto pallido, vestito d'habito modesto, sarà à sedere, con la sinistra mano terrà vn libro aperto, nel quale miri attentamente, con la destra vna penna da scriuere, & gli sarà à canto vn lume acceso, & vn Gallo .
 Giouane si dipinge, percioche il giouane è atto alle fatiche dello studio :
 Pallido , perche quelle sogliano estenuare , & impedire il corpo , come dimostra Giouenale satira v.
 *At te nocturnis viuat impallescere cartis .*
@@ -12257,13 +12258,13 @@ ueua, il seruitore per molti giorni fece stare detto animale solo con mezza misu
 Temperanza .
 [ИНИЦИАЛ: B]Ella giouane, vestita di tela d'argento, con Clamideta d'oro , sopra la testa per acconciatura portarà vna Testudine; nella destra mano vn freno d'argento, & nella sinistra vn'ouato oue sia dipinto vn paro di celte, con motto che dica *Virtutis instrumentum* .
 Temperanza .
-[ИНИЦИАЛ: D]Onna di bello aspetto, con capelli lunghi, & biondi, nella destra mano terrà vna tenaglia cō vn ferro infocato,& nella sinistra vn'vaso di acqua, nel quale tempera quel ferro ardente, & farà vestita di veluto rosso, con lacci d'oro .
+[ИНИЦИАЛ: D]Onna di bello aspetto, con capelli lunghi, & biondi, nella destra mano terrà vna tenaglia cō vn ferro infocato,& nella sinistra vn'vaso di acqua, nel quale tempera quel ferro ardente, & sarà vestita di veluto rosso, con lacci d'oro .
 [ЗАГОЛОВОК: TEMPESTA NINFA DELL'ARIA.]
 Vedi à Grandine .
 [ЗАГОЛОВОК: TEMPO.]
-[ИНИЦИАЛ: H]VOMO vecchio, vestito di cangiante color vario,& diuerso, farà detto vestimento riccamente à stelle, perche di tempo, in tempo esse sono dominatrice alle cose corrottibile,farà coronato di rose,di spighe, di frutti,& di tronchi secchi come Re,& signore dell'anno,& delle stagioni; starà sopra il circolo del Zodiaco, perche la sua virtù , è la sù nel Cielo altamente collocata, & misurando à noi moti del Sole , & de gli altri pianeti, ci distingue,& estingue i mesi , gl'anni, & l'età ; terrà vn specchio in mano, il quale ci fà conoscere,che del tempo solo il presente si vede , & hà l'essere, il quale per ancora è tanto breue,& incerto,che non auanza la falsa imagine dello specchio .
+[ИНИЦИАЛ: H]VOMO vecchio, vestito di cangiante color vario,& diuerso, sarà detto vestimento riccamente à stelle, perche di tempo, in tempo esse sono dominatrice alle cose corrottibile,sarà coronato di rose,di spighe, di frutti,& di tronchi secchi come Re,& signore dell'anno,& delle stagioni; starà sopra il circolo del Zodiaco, perche la sua virtù , è la sù nel Cielo altamente collocata, & misurando à noi moti del Sole , & de gli altri pianeti, ci distingue,& estingue i mesi , gl'anni, & l'età ; terrà vn specchio in mano, il quale ci fà conoscere,che del tempo solo il presente si vede , & hà l'essere, il quale per ancora è tanto breue,& incerto,che non auanza la falsa imagine dello specchio .
 A canto hauerà vn fanciullo magro,& macilente, da vna banda;& dall'altra, vn'altro bello, & grasso , ambidue con lo specchio , & sono il tempo passato, che si và consumando nelle memorie de gl'huomini , & il futuro , che accresce le speranze tuttauia .
-A' piedi farà vn libro grande,nel quale due altri fanciulli scriuano,tendendo l'vno significato per lo giorno, il Sole in testa , & l'altro per la notte, la Luna .
+A' piedi sarà vn libro grande,nel quale due altri fanciulli scriuano,tendendo l'vno significato per lo giorno, il Sole in testa , & l'altro per la notte, la Luna .
 Tempo .
 [ИНИЦИАЛ: V]Ecchio vestito di varij colori, nella destra mano terrà vn serpe riuolto in circolo, mostrerà di andare con la tardità,& lentezza,hauerà il capo coperto di vn velo di color verde,sopra alla chioma canuta,perche il freddo,& le neui significati nella canutezza sono cagione, che la terra si veste di herbe, & di fiori .
 
@@ -12721,7 +12722,7 @@ Si rappresenta con il Sole rosso in cima del capo, perche se il Sole quando tram
 
 Hauerà in capo vna ghirlanda con testa di varij fiori, così è dipinto da Philostrato nel primo libro dell'imagine, doue dice che quando viene que[?] vento, i Cigni cantano più suauemente del solito, & il Boccaccio nel [?]to libro della Geonologia delli Dei, dice che Zephiro è di complesio[?] fredda, & humida, nondimeno temperatamente, & che risolue i vermi, & produce l'herbe, & i fiori, & perciò gli si dipinge la ghirlanda in capo.
 
-Vien detto Zephiro da Zephs, che volgarmente suona vita, vien detto poi Fauonio, perche fauorisce tutte le piante, spira soauemente, & conpiaceuolezza da mezzo giorno, fino à notte, & dal principio di Primauera fino al fine dell'Estate.
+Vien detto Zephiro da Zephs, che volgarmente suona vita, vien detto poi Fauonio, perche fauorisce tutte le piante, spira soauemente, & conpiaceuolezza da mezzo giorno, sino à notte, & dal principio di Primauera sino al fine dell'Estate.
 
 [ЗАГОЛОВОК: BOREA, OVERO AQVILONE.]
 
@@ -12796,7 +12797,7 @@ Per quanto riferisce il Boccaccio nel lib. 4. della Geonologia delli Dei, dice, 
 
 [ЗАГОЛОВОК: AVRA.]
 [ИНИЦИАЛ: V]NA fanciulla con i capelli biondi, sparsi al vento, con bella acconciatura di varij fiori in capo .
-Il viso sarà alquanto grasso, cioè con le gote gonfie simile à quelle de i venti, ma che sieno tali,che non desdicano à gl'homeri, porterà l'ali, le quali faranno di più colori , ma per lo più del colore dell' aria , & spargerà con ambe le mani diuersi fiori .
+Il viso sarà alquanto grasso, cioè con le gote gonfie simile à quelle de i venti, ma che sieno tali,che non desdicano à gl'homeri, porterà l'ali, le quali saranno di più colori , ma per lo più del colore dell' aria , & spargerà con ambe le mani diuersi fiori .
 Aure sono tre, la prima è all'apparire del giorno, la seconda à mezzo giorno , & la terza verso la sera .
 Furno pinte dalli Poeti fanciulle, piaceuole , seminatrice de fiori con l'occasione de quei venticioli, che al tempo della primauera vanno dolcemente spargendo gl'odori de fiori, come dice il Petrarca in vna sestina doue dice.
 *Là ver l'aurora, che si dolce l'Aura*
@@ -13009,7 +13010,7 @@ Mostrano i detti versi,che col consiglio,& con la virtù, si supera la chimera, 
 [ГРАВЮРА: без подписи]
 Giouane,& bello si dipinge, percioche bellissima è veramente la virtù, & è proprio suo di attrahere à sè gl'animi,& all'vso suo conuincerli.
 [ЗАГОЛОВОК: VIRTV' INSVPERABILE.]
-[ИНИЦИАЛ: D]ONNA coperta di bella armatura,nella destra mano terrà l'hasta & nel braccio sinistro lo scudo , dentro al quale sarà depinto vn'Elcio; per cimiero, portarà vna pianta d'alloro minacciata,ma non percossa dal fulmine, con vn motto che dice : *Nec forte, nec fato* .
+[ИНИЦИАЛ: D]ONNA coperta di bella armatura,nella destra mano terrà l'hasta & nel braccio sinistro lo scudo , dentro al quale sarà depinto vn'Elcio; per cimiero, portarà vna pianta d'alloro minacciata,ma non percossa dal fulmine, con vn motto che dice : *Nec sorte, nec fato* .
 La virtù come guerriera, che di continuo col vitio suo inimico combatte, si dipinge armata, & col fulmine, il quale come racconta Plinio, non può con tutta la sua violenza offendere il lauro, come la virtù non può esser offesa da qualsiuoglia accidente disordinato.
 
 Колонтитул: DI CESARE RIPA. 509 / VIRTV'.
@@ -13026,7 +13027,7 @@ Gli si può dipingere à canto ancora vn'Istrice, il quale non fà altro prepara
 Il vestimento d'oro , significa il pregio della virtù,che adorna, & nobilita tutto l'huomo .
 Tiene l'hasta in mano,perche ella impugna , & abbatte continuamente il vitio , & lo perseguita .
 [ЗАГОЛОВОК: Virtù.]
-[ИНИЦИАЛ: G]Iouanetta alata, & modestamente vestita, farà coronata di lauro,& in mano terrà vn ramo di quercia , con vn motto nel lembo della veste , che dica .
+[ИНИЦИАЛ: G]Iouanetta alata, & modestamente vestita, sarà coronata di lauro,& in mano terrà vn ramo di quercia , con vn motto nel lembo della veste , che dica .
 [ЗАГОЛОВОК: MEDIO. TVTISSIMA.]
 Disse Siluio Italico nel 13. lib. della guerra Cartaginese , che la virtù istessa è conueniente mercede à se medesima , & si conformò con questo detto all'opinione de i Stoici , che diceuano fuor di lei non esser cosa alcuna , che la possa premiare à bastanza , & fù da gl'antichi dipinta così , perche , come la quercia resiste alli insulti delle tempeste immobile , così la virtù resta immobile , à tutte le oppositioni de contrarij auuenimenti .
 Per significato del lauro , ne seruirà quello che diremo nella seguente figura , che nell'vna , & nell'altra si rappresenta detta pianta .
@@ -13191,7 +13192,7 @@ Vittoria nella Medaglia di Domitiano .
 [ИНИЦИАЛ: V]NA donna alata , che tiene vn piede sopra vn'elmo, & scriue entro ad vno scudo appeso ad vn' arbore , & dall'altra parte dell'albore ornato d'vn trofeo , quiui vna donna sedente , che hà vna mano sotto le guancie, mesta in vista .
 Questa medaglia fù battuta in honore di Domitiano quando pigliò la Germania .
 [ЗАГОЛОВОК: VOLONTA'.]
-[ИНИЦИАЛ: V]NA grouane mal vestita di rosso , e giallo, hauerà l'ali alle spalle, & à piedi ; farà cieca, sporgendo ambedue le mani auanti vna più dell'altra in atto di volersi appigliare ad vna cosa .
+[ИНИЦИАЛ: V]NA grouane mal vestita di rosso , e giallo, hauerà l'ali alle spalle, & à piedi ; sarà cieca, sporgendo ambedue le mani auanti vna più dell'altra in atto di volersi appigliare ad vna cosa .
 La volontà scriuono alcuni, che sia come Regina,la quale sedendo nella più nobil parte dell'huomo , dispensi le leggi sue,secondo l'auuenimenti, ò fauoreuoli, ò contrarij , che ò riporti il senso, ò persuada la ragione : & quando, ò da questa, ò da quello vi è malamente informata, s'inganna nel commandare, & disturba la concordia dell'huomo interiore , la qual si può ancora forse dire ministra dell'intelletto , à cui volentieri si sommette per fuggire il sospetto di contumace, & di sentimenti , i quali và secondando, accioche non diano occasione di tumulto , & però fù dall'auttore di questa, come credo , depinta con vestito pouero, se bene Zenofonte, conforme all'altra opinione, la dipinse molto ricca, come diremo poi .
 Il color rosso, & giallo, cagionati presso el Sole per l'abbondanza della luce, potranno in questo luogo , secondo quella corrispondenza dimostrar la verità, che è chiarezza, lume, & splendore dell'intelletto .
 Si depinge con l'ali, perche si dimanda col nome di volontà ,& perche con vn perpetuo volo discorrendo inquieta se stessa per cercar la quiete , la qual non ritrouando, con volo ordinario vicino alla terra , ingagliardisce il suo moto in verso il cielo , & verso Iddio, & però ancora à piedi
@@ -13317,16 +13318,16 @@ Facciata 12. occhi.legge orecchi. 20.il capo.l.il petto. 23.circonscritti.l.circ
 43.il quale quãto più &c. mancano le seguenti parole, 43. e di stelle illustrato , & abbellito tanto più si dice &c.
 44 perche il biasmo nacque ci manca doppò, 44. da vn parto con la natura antichissima madre di tutte le cose,& dell'huomo in particolare.
 45.di.l.chi. 53.altri.l.alti. 55.perche.l.ma perche. 57.fascina.l.fascia. 57.dipinto Nettuno.l.è dipinto Nettuno.
-58. Le marine sono false,& amare ci mancano doppò queste parole, 58. & quelle de i laghi non sono amare.
+58. Le marine sono salse,& amare ci mancano doppò queste parole, 58. & quelle de i laghi non sono amare.
 59.ghirlanda d'hedera, manca doppò, 49. perilche l'edera è dedicata &c. 60. spenta.l.spinta.
 61.&in vn altro luogo ci manca 61. 3. elegiarum. 73.Comedin.l.Comedia. 74. ch'habbia sadisfare. l. ch babbia à sodisfare.
 81.tal maniera. l. in tal maniera. 94.armata.l.hornata. 94.veuto.l.vento 94.vn danno.l.vn penar.
 95.l'ordine. l.l'ordire. 95.cupro.l.crepero. 100.consigio.l.consiglio. 108.occopa.l.occupa.
-114.ierefoluto. l.irresoluto. 114 timore.l.timone. 118.quat.l.quattro. 126.inerme.l.inerne. 127. 187.l.sessantesimo.
+114.ieresoluto. l.irresoluto. 114 timore.l.timone. 118.quat.l.quattro. 126.inerme.l.inerne. 127. 187.l.sessantesimo.
 136.scriueremo.l.seruiremo. 142.no me.l.nome. 142.lai.l.ali. 144.seppulto.l.sepolto. 144.sciolta.l.scossa.
 144.e deya.l.e della 144.modi l.nodi. 144.nodi. l.modi. 146.cornacchia l.conocchia. 146.cornacchia.l.conocchia.
 148 trouandogli.l.toccandogli. 149.biando.l.biaco. 150.oon.l.con. 150 penna.l.penda. 150.canidissimo.l.candidissimo.
-150.Chriesa.l.Chiesa. 153.riaornata. l.ritornata. 154 federe. l.federa. 158.marrana. l.marina.
+150.Chriesa.l.Chiesa. 153.riaornata. l.ritornata. 154 sedere. l.sedera. 158.marrana. l.marina.
 160.di notare l.di scherzare. 166.torte in. l.torte &. 166 Eito.l.Egitto. 166.finosomia.l.fisonomia.
 166.nella destro.l.nella destra. 168.apparentenente. l.apparentemente. 168.homo.l.huomo. 168.si fà inanzi, và casso vna volta.
 169.inclinado.l.inclinando.
@@ -13375,7 +13376,7 @@ vertice Daphnes. 126.Plorabat.l.Ploraret. 126.incautem. l.incautam. 128.flendum.
 191.non æquat pondera, l. non æquat vis pondera. 192.lctere.l.latere. 192.illæ.l.illa. 192.fulceret. l.fulciret. 192.quæ. l.quod. 197.æqui.l.equi. 201.aut.l.vt.
 204.quenilos.l.querulos. 205.æquos.l.equos. 206.æqui l.equi. 206.nitida.l.nitido. 206.de uap.l.de rap. 206.æquo.l.equo. 206.præmit.l.premit. 206.equore.l.æquore.
 206.æquos.l.equos. 207.flagrantur.l.flagrantior. 207.vultusq; suo.l.vultusque suos. 207.violaque.l.violæque. 208.Phætonte.l. Phàetonte. 208.agmolis.l.agricolis.
-208.nubili.l.nubilo. 209.Phætontias. l.Phàetontias. 209. ore. l. rore. 209.equam.l.æquam. 210.exastus.l.exactus. 210. fænarum. l. fæuarum. 210. Cænatæq; l.Conatæq; 211.factum est.l.pactum est.
+208.nubili.l.nubilo. 209.Phætontias. l.Phàetontias. 209. ore. l. rore. 209.equam.l.æquam. 210.exastus.l.exactus. 210. sænarum. l. sæuarum. 210. Cænatæq; l.Conatæq; 211.factum est.l.pactum est.
 211.ac.l.at. 211.simplex dum.l.dum simplex. 211.flegethontide.l.Phlegethontide. 211.pertinentia. l.per inertia. 211.volucris. l.vulucris. 212.varia.l.vacca. 212.exiget.l.exigit.
 212.præbent.l.præbet. 213.solus. l.somnus. 213.nitiens.l.nitens. 213.repercussio.l.repercusso. 220.modica.l.modicæ. 233 nutri caues.l.nutri canes. 234.die.l.dic.
 244.visi.l.viri. 246.Oemotrij.l.Oenotrij. 248.lari.l.Lari. 248.Banchaia.l.Panchaia. 249.sampe.l.sæpe. 257.sectat.l.secat. 257.subari.l.subasi. 258.Italiæ medio.l.Italiæ in medio.
@@ -13386,7 +13387,7 @@ vertice Daphnes. 126.Plorabat.l.Ploraret. 126.incautem. l.incautam. 128.flendum.
 337.crunctæ.l.cruentæ. 347.cur liquidam.l.cui liquidam 347.Tragedia.l.Tragædia. 348. Quæ fructifera,quæ và in fine del verso,che stà auanti.
 349.requier.l.requies. 349.dicumq; l.diuumq; 355.extaurata.l.exsaturata. 362.Noxerat.l.Nox erat. 362.ferrite.l.fer rite. 389.me Tamæa.l.Metanæa. 429. Cur vestitu vilis ? opes.l.Cur vestes viles ? pompas.
 429.Cur nduum.l.Cur nudum. 430.præmitur. l.premitur. 436.presca.l.pressa. 466.reperit.l.repperit. 473.gauido.l.grauido. 473.renouatur.l.renquatur. 475.feruire.l.feruere.
-475.viuenta.l.iuuenta. 476. Socrate. l. foracte. 476.meum.l.merum. 476.nisi hoc sciat.l.nisi te scire hoc sciat alter. 486. iræ animi.l.ire animai. 486.vèreti.l.venti.
+475.viuenta.l.iuuenta. 476. Socrate. l. soracte. 476.meum.l.merum. 476.nisi hoc sciat.l.nisi te scire hoc sciat alter. 486. iræ animi.l.ire animai. 486.vèreti.l.venti.
 486.incuti.l.incutit. 491.effutrie. l.effutire. 491. Tragedia.l.Tragædia. 496.flamati.l.flammanti. 496.focta.l.fæta. 496.lucrantes.l.luctantes. 496.præmit.l.premit.
 496.vinculis.l.vinclis. 496.motis.l.montis. 496.æolus. l.Aeolus. 498.cupit.l.capit. 510.citrasq; l.citraq;.
 

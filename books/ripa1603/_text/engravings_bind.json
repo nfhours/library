@@ -203,7 +203,7 @@
    "conf": "однозначно",
    "method": "заголовок над гравюрой + описание фигуры",
    "text_ref": "r58:1",
-   "text": "GIouinetto vestito di varij colori in capo porterà vn cappelletto simile al vestimento, sopra il quale vi faranno penne diuerse, nella destra mano terrà vn mant",
+   "text": "GIouinetto vestito di varij colori in capo porterà vn cappelletto simile al vestimento, sopra il quale vi saranno penne diuerse, nella destra mano terrà vn mant",
    "candidates": [
     "r58:1"
    ]
@@ -450,7 +450,7 @@
    "conf": "однозначно",
    "method": "заголовок над гравюрой + описание фигуры",
    "text_ref": "r159:1",
-   "text": "HVOMO mezzo ignudo con le mani,& piedi incatenati,& circondato da vn serpente, che fieramente gli morda il lato manco, farà in vista molto malinconoso.",
+   "text": "HVOMO mezzo ignudo con le mani,& piedi incatenati,& circondato da vn serpente, che fieramente gli morda il lato manco, sarà in vista molto malinconoso.",
    "candidates": [
     "r159:1"
    ]
@@ -688,7 +688,7 @@
    "conf": "однозначно",
    "method": "надпись у гравюры + описание фигуры",
    "text_ref": "r245:3",
-   "text": "DOnna cõ due faccie,vna di giouane bella,l'altra di vecchia brutta,farà nuda fino alle mãmelle,farà vestita di giallolino fin'à meza gãba , haurà i piedi simili",
+   "text": "DOnna cõ due faccie,vna di giouane bella,l'altra di vecchia brutta,sarà nuda sino alle mãmelle,sarà vestita di giallolino sin'à meza gãba , haurà i piedi simili",
    "candidates": [
     "r245:3"
    ]
@@ -1483,7 +1483,7 @@
    "conf": "однозначно",
    "method": "колонтитул + описание фигуры",
    "text_ref": "r475:3",
-   "text": "DO N N A con la veste di color berettino , la quale farà tutta rotta, & squarciata,starà questa figura mesta, piangendo, con vn fascetto di spine in vna mano, e",
+   "text": "DO N N A con la veste di color berettino , la quale sarà tutta rotta, & squarciata,starà questa figura mesta, piangendo, con vn fascetto di spine in vna mano, e",
    "candidates": [
     "r475:3"
    ]
@@ -1561,7 +1561,7 @@
    "conf": "однозначно",
    "method": "заголовок над гравюрой + описание фигуры",
    "text_ref": "r494:1",
-   "text": "GIOVANE, di carnaggione bianca, di bello aspetto, con gl'occhi grassi, e con il naso aquilino, hauerà l'ali alle spalle, farà vestita di rosso, con vna fiamma i",
+   "text": "GIOVANE, di carnaggione bianca, di bello aspetto, con gl'occhi grassi, e con il naso aquilino, hauerà l'ali alle spalle, sarà vestita di rosso, con vna fiamma i",
    "candidates": [
     "r494:1"
    ]
@@ -1969,7 +1969,7 @@
    "conf": "однозначно",
    "method": "заголовок над гравюрой + описание фигуры",
    "text_ref": "r656:1",
-   "text": "VNA grouane mal vestita di rosso , e giallo, hauerà l'ali alle spalle, & à piedi ; farà cieca, sporgendo ambedue le mani auanti vna più dell'altra in atto di vo",
+   "text": "VNA grouane mal vestita di rosso , e giallo, hauerà l'ali alle spalle, & à piedi ; sarà cieca, sporgendo ambedue le mani auanti vna più dell'altra in atto di vo",
    "candidates": [
     "r656:1"
    ]
