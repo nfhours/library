@@ -30,8 +30,8 @@
 | b17 | r473–r510 | 38 | 49766 | готово | 110 (94/0/0; итальянский 16) | 7 правок по снимкам: опечатки печати размечены – r476 {motto\|moto}, r486 {perturbatioue\|perturbatione}, r495 {Oonna\|Onna}, r502 {Onnna\|Onna}; ошибки чтения – r493 lamenteuole, r497 dissero, r507 possedendole; errata к гравюре сняла помету в r484; r494 – опечатка в самой errata (astentatione) | library b6e4bb3c; ripa-1603 9d6e479 |
 | b18 | r511–r544 | 33 | 49025 | готово | 100 (89/0/1; итальянский 10) | 7 правок по снимкам: ошибки чтения – r511 biasmeuole, r515 «plebei;», r535 Patris (вместо [?]), r543 sonarlo; опечатки печати размечены – r519 {motto\|moto}, r528 {heuerà\|hauerà}, r544 {Percunt\|Pereunt} | library 78ef30d1; ripa-1603 a8d69d2 |
 | b19 | r545–r583 | 38 | 47725 | готово | 155 (125/1/1; итальянский 28) | 10 правок по снимкам и 42 «[знак]» (хвостатые концевые буквы, убраны): ошибки чтения – r547 «all'Altare ,», r551 la, r553 splendens, r557 meno, r563 «vedeuano .», r575 debolissimo, r582 solitaria; опечатки печати размечены – r547 {seconda\|secondo}, r549 {muttiale\|nuttiale}, r553 {Salone\|Solone} | library bcaf1caf; ripa-1603 e222627, 58bcca4 (back.json: строка errata) |
-| b20 | r584–r616 | 32 | 49639 | готово | 117 (88/4/1; итальянский 24) | 14 правок по снимкам: ошибки чтения – r586 sacci, r588 SOSPITIONE (заголовок), r592 ornamenti, r597 velato, r600 «ghirlande,», hauea, «di cangiante», r601 dateci, r607 propria, r609 ceste; опечатки печати размечены – r584 {mazo\|mano}, {effetro\|effetto}, r597 {figure figure\|figure}, r601 {Metamof.\|Metamorf.}; r399 «знак Рыб» | library: этот коммит; ripa-1603 0df8182 |
-| b21 | r617–r646 | 32 | 49120 | ожидает | | | |
+| b20 | r584–r616 | 32 | 49639 | готово | 117 (88/4/1; итальянский 24) | 14 правок по снимкам: ошибки чтения – r586 sacci, r588 SOSPITIONE (заголовок), r592 ornamenti, r597 velato, r600 «ghirlande,», hauea, «di cangiante», r601 dateci, r607 propria, r609 ceste; опечатки печати размечены – r584 {mazo\|mano}, {effetro\|effetto}, r597 {figure figure\|figure}, r601 {Metamof.\|Metamorf.}; r399 «знак Рыб» | library 720e9369; ripa-1603 0df8182 |
+| b21 | r617–r646 | 32 | 49120 | готово | 126 (93/1/0; итальянский 32) | 18 правок по снимкам: ошибки чтения – r621 заголовок TRADIMENTO, r630 vn, «coda» ([?]), maggiormente, «l'Alciato tira», proprijs, dolis, r634 questo, quarto, complessione, r635 prieghi, r638 «verità nō», Eschine, valse, tanta (по H), r646 stimorno; опечатки печати размечены – r645 {vrtù\|virtù}, r646 {grotiosa\|gratiosa} | library: этот коммит; ripa-1603 9788b01 (вместе с text_ru сквозной проверки 4) |
 | b22 | r647–r662 | 16 | 21238 | ожидает | | | |
 
 ## Сквозные проверки единообразия
@@ -52,7 +52,7 @@
 
 - build_ru --check до и после правок: 616 OK, 0 ошибок. Внесено 42 правки в 30 статьях: «рисуют/делают» → «изображают» (10), «Как изображено», «изображена так» вместо «видна выбитой» (r463 ×2), «одетая в столу» (r515), «навершие шлема» (r454, r462, r489, r531), «небесный цвет» (r528 ×2), «Молодая женщина» (r498), «Мужчина» (r462), «§Молчание по Апулею» (r575), запрещённые слова «суть», «являет», «заставлять», строчные «смерти/юности/зимы», местоимения о Боге с прописной (r466 ×2, r519, r595), пустые разделы в r526, r528; habito = «навык» (r227, r270, r553).
 - Решения основной сессии: habito – «навык» (вопрос 1, вариант а); местоимения о Боге и Христе – с прописной (вопрос 2); r601 «почти затмевает» – не трогать (вопрос 3). Примечания в GLOSSARY к habito, verga, torchio; строка в PROMPT_TRANSLATE («Частые ошибки»).
-- Коммиты: library – этот коммит (ru/, словарь, журнал); text_ru в entries.json ripa-1603 обновлён вместе с коммитом b21 (в рабочей копии уже были правки pages партии b21).
+- Коммиты: library 3fb65c94 (ru/, словарь, журнал); text_ru в entries.json ripa-1603 обновлён вместе с коммитом b21 (в рабочей копии уже были правки pages партии b21).
 
 ### Сквозная проверка 3 (после b15, все 450 переведённых статей; главное – r347–r447) — готово
 

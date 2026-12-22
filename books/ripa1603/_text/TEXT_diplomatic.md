@@ -12400,7 +12400,7 @@ E' vecchia d'aspetto, perche la toleranza nasce da maturità di consiglio, la qu
 Et il motto da ad intendere il fine della toleranza, che è di quiete,& di riposo, perche la speranza sola di bene apparente, fà tolerare , & sopportare volontieri tutti li fastidij .
 [ЗАГОЛОВОК: TORMENTO D'AMORE.]
 [ИНИЦИАЛ: H]VOMO, mesto, & maninconico, vestito di color bruno,& fosco, cinto di spine; nell'acconciatura del capo porterà vn cuore passato da vna frezza con due serpi, che lo circondano, mostrerà detta figura il petto aperto, & lacerato da vno Auoltore, stando in atto di mostrare con le mani, le sue passioni, & il suo tormento .
-[ЗАГОЛОВОК: TORMENTO.]
+[ЗАГОЛОВОК: TRADIMENTO.]
 [ИНИЦИАЛ: H]VOMO vestito di giallolino, con due teste, vna di vaga giouene, & l'altra di vecchio, orgoglioso; nella destra mano terrà vn vaso di fuoco,& nella sinistra vn'altro vaso d'acqua ; sporgendo il braccio inanzi.
 Il tradimento, è vn vitio dell'animo di coloro , che machinano male contr'alcuno, sotto pretesto di beneuolenza, & d'affettione, ò con fatti, ò con parole ; & però detta figura si veste di giallolino, che dimostra tradimento .
 Dipingesi con due teste, per la dimostratione di due passioni distinte , vna che inclina alla beneuolenza finta, l'altra alla maleuolenza vera,che tiene celata nel cuore per dimostrarla con l'occasione della ruina altrui .
@@ -12624,22 +12624,22 @@ mai occasione di vendicarsi. Onde il Pierio racconta, che vn giouane compagno di
 
 [ЗАГОЛОВОК: Vendetta.]
 
-[ИНИЦИАЛ: D]Onna armata, con vna fiamma di fuoco sopra all'elmo, hauerà mozza la sinistra mano, & tenendo gl'occhi fissi al tronco del braccio, dimostri con l'aspetto turbato, maninconia, & rabbia, dall'altra mano terrà il pugnale in atto di voler ferire, sarà vestita di rosso, & à canto hauerà [?] Coruo con vn Scorpione in bocca, il quale punga con la punta della coda[?] il Coruo nel collo.
+[ИНИЦИАЛ: D]Onna armata, con vna fiamma di fuoco sopra all'elmo, hauerà mozza la sinistra mano, & tenendo gl'occhi fissi al tronco del braccio, dimostri con l'aspetto turbato, maninconia, & rabbia, dall'altra mano terrà il pugnale in atto di voler ferire, sarà vestita di rosso, & à canto hauerà vn Coruo con vn Scorpione in bocca, il quale punga con la punta della coda il Coruo nel collo.
 
 L'armatura, dimostra il valore, & la fortezza del corpo esser necessaria alla vendetta de' danni riceuuti.
 
 Il fuoco è indicio del moto, & del feruore del sangue intorno al cuore, per ira, & per appetito di vendetta, à che corresponde l'aspetto turbato.
 
-Et guarda il tronco del braccio, perche non è cosa alcuna, che inanimi aggiormente alla vendetta, che la memoria fresca de' danni riceuuti.
+Et guarda il tronco del braccio, perche non è cosa alcuna, che inanimi maggiormente alla vendetta, che la memoria fresca de' danni riceuuti.
 
-Et però è dimostrata col Coruo punto dallo Scorpione, dal che l'Alciatira vn suo emblema, diendo.
+Et però è dimostrata col Coruo punto dallo Scorpione, dal che l'Alciato tira vn suo emblema, diendo.
 
 *Raptabat volucres captum pede Coruus in auras,*
 *Scorpion, audaci præmia parta gulæ.*
 *Ast ille infuso sensim per membra veneno,*
 *Raptorem in stygias compulit vltor aquas.*
 *O risu res digna; alys qui fata parabat,*
-*Jpse perit, propriis succubuitq; dolus.*
+*Jpse perit, proprijs succubuitq; dolis.*
 
 [ЗАГОЛОВОК: VENTI.]
 *Eolo Re de Venti.*
@@ -12722,7 +12722,7 @@ Si rappresenta con il Sole rosso in cima del capo, perche se il Sole quando tram
 
 [ИНИЦИАЛ: V]N Giouane di leggiadro aspetto, con l'ali, & con le gote gonfiate, come communemente si fingono i venti, tiene con bella gratia vn Cigno con l'ale aperte; & in atto di cantare.
 
-Hauerà in capo vna ghirlanda con testa di varij fiori, così è dipinto da Philostrato nel primo libro dell'imagine, doue dice che quando viene que[?] vento, i Cigni cantano più suauemente del solito, & il Boccaccio nel [?]to libro della Geonologia delli Dei, dice che Zephiro è di complesio[?] fredda, & humida, nondimeno temperatamente, & che risolue i vermi, & produce l'herbe, & i fiori, & perciò gli si dipinge la ghirlanda in capo.
+Hauerà in capo vna ghirlanda con testa di varij fiori, così è dipinto da Philostrato nel primo libro dell'imagine, doue dice che quando viene questo vento, i Cigni cantano più suauemente del solito, & il Boccaccio nel quarto libro della Geonologia delli Dei, dice che Zephiro è di complessione fredda, & humida, nondimeno temperatamente, & che risolue i vermi, & produce l'herbe, & i fiori, & perciò gli si dipinge la ghirlanda in capo.
 
 Vien detto Zephiro da Zephs, che volgarmente suona vita, vien detto poi Fauonio, perche fauorisce tutte le piante, spira soauemente, & conpiaceuolezza da mezzo giorno, sino à notte, & dal principio di Primauera sino al fine dell'Estate.
 
@@ -12733,7 +12733,7 @@ Vien detto Zephiro da Zephs, che volgarmente suona vita, vien detto poi Fauonio,
 *Deh perche l'arme mie poste hò in oblio*
 *E'l mio poter, che ogni potenza sforza,*
 *Perche vò vsar contra il costume mio*
-*Lusinghe, & priegbi in vece della forza.*
+*Lusinghe, & prieghi in vece della forza.*
 *Io son pur quel temuto in terra Dio,*
 *Che soglio al mondo far di giel la scorza;*
 *Che quando per lo ciel batto le piume*
@@ -12816,7 +12816,7 @@ Ignuda si rappresenta , per dinotare, che la simplicità gli è naturale ; onde 
 Tiene il sole,per significare, che la verità è amica della luce, anzi ella è luce chiarissima, che dimostra quel che è .
 Si può anco dire che riguarda il sole cioè Dio, senza la cui luce non è verità alcuna;anzi egli è l'istessa verità ; dicendo Christo N. S. Io sono Via , Verità, & Vita .
 Il libro aperto,accenna,che ne i libri si suona la verità delle cose,& per ciò è lo studio delle scienze .
-Il ramo della palma , ne può significare la sua forza , percioche si come è noto,che la palma nō cede al peso,cosi la veriràō cede alle cose cōtrarie,& ben che molti le impugnano, nondimeno si solleua,& cresce in alto.
+Il ramo della palma , ne può significare la sua forza , percioche si come è noto,che la palma nō cede al peso,cosi la verirà nō cede alle cose cōtrarie,& ben che molti le impugnano, nondimeno si solleua,& cresce in alto.
 
 Колонтитул: DI CESARE RIPA. 499
 Кустод: Oltre
@@ -12827,9 +12827,9 @@ Il ramo della palma , ne può significare la sua forza , percioche si come è no
 
 [ЗАГОЛОВОК: VERITA'.]
 [ГРАВЮРА: без подписи]
-Oltre ciò significa la fortezza,& la vittoria ; Et chine poi cōtra Timarco dice la verità hauer tanto forza , che supera tutti i pensieri humani .
+Oltre ciò significa la fortezza,& la vittoria ; Eschine poi cōtra Timarco dice la verità hauer tanta forza , che supera tutti i pensieri humani .
 Bacchilide chiama la verità onnipotente, sapienza nell'Esdra al 4.cap.
-Et la senteza di Zerobabel Giudeo dice la verità esser più forte d'ogni altra cosa , & che volse più di tutte l'altre presso al Rè Dario .
+Et la senteza di Zerobabel Giudeo dice la verità esser più forte d'ogni altra cosa , & che valse più di tutte l'altre presso al Rè Dario .
 Ma che dica io delle sentenze, puoi che li fatti de i nostri Christiani amplissimamente ciò hanno prouato , essendosi molte migliaia di persone d'ogni età,d'ogni sesso,& quasi d'ogni paese esposto al spargere il sangue , & la vita per mantenere la verità della fede Christiana; onde riputando glorioso trionfo de i crudelissimi tiranni d'infinite palme , & corone , hanno la verità Christiana adornata .
 
 Колонтитул: 500 ICONOLOGIA
@@ -13058,7 +13058,7 @@ L'ali dimostrano, che è proprio della virtù l'alzarsi à volo sopra il commune
 
 ## Скан 0533 · с. 512
 
-Il sole dimostra,che come dal cielo illumina esso la terra,così del cuore la virtù defende le sue potenze regolate à dar il moto, & il vigore à tutto il corpo nostro , che è mondo piccolo, come dissero i Greci, & poi per la virtù s'illumina,scalda,& auuigora in maniera, che buona parte de Filosofi antichi la stimornò bastante à supplire alle sodisfattioni , & à gusti, che nella vita humana possono desiderarsi , & perche Christo S. N. si dimanda nelle sacre lettere sole di giustitia, intendendo quella giustitia vniuersalissima, che abbraccia tutte le virtù, però si può dire , che chi porta esso nel cuore, hà il principal'ornamento della vera,& perfetta virtù .
+Il sole dimostra,che come dal cielo illumina esso la terra,così del cuore la virtù defende le sue potenze regolate à dar il moto, & il vigore à tutto il corpo nostro , che è mondo piccolo, come dissero i Greci, & poi per la virtù s'illumina,scalda,& auuigora in maniera, che buona parte de Filosofi antichi la stimorno bastante à supplire alle sodisfattioni , & à gusti, che nella vita humana possono desiderarsi , & perche Christo S. N. si dimanda nelle sacre lettere sole di giustitia, intendendo quella giustitia vniuersalissima, che abbraccia tutte le virtù, però si può dire , che chi porta esso nel cuore, hà il principal'ornamento della vera,& perfetta virtù .
 La ghirlanda dell'alloro, ne significa che si come il lauro è sempre verde, & non è mai tocco da fulmine, così la virtù mostra sempre vigore , & non è mai abbattuta da qualsiuoglia aduersario, come anco ne per incendio,ne per naufragio, si perde,ne per aduersa fortuna , ò sorte contraria .
 Le si dà l'asta per segno di maggioranza , la quale da gli antichi per quella era significata .
 Dimostra anco la forza,& la potestà,che hà sopra il vitio, il quale sempre dalla virtù è sottoposto , & vinto .
