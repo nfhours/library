@@ -8401,7 +8401,7 @@ La tazza piena di prugnoli , sparagi , e lupali , ci da segno quali siano i frut
 
 [ИНИЦИАЛ: G]IOVANE con vna ghirlanda di mortella in capo, vestito di color verde, haurà à gl'omeri l'ali, con la destra mano terrà il segno del Tauro,il quale sarà con bell'artifitio adorno di più sorti di viole,e di varij fiori,che in detto mese si trouano,& con la sinistra vna bella cistella piena di carcioffi,baccelli,mandole fresche,frutti che nel mese d'Aprile , cominciano à venire .
 
-Chiamasi questo mese Aprile secōdo Varrone,quasi Aperile,percioche in esso s'apre la terra,è spāde fuori le sue ricchezze,& per l'istessa ragione Greci chiamarono l'istesso mese [?], perche in quello ogni cosa fiorisce,ouero come dice Ouid.dalla chiarezza,e serenità del cielo, così dice
+Chiamasi questo mese Aprile secōdo Varrone,quasi Aperile,percioche in esso s'apre la terra,è spāde fuori le sue ricchezze,& per l'istessa ragione Greci chiamarono l'istesso mese ἀντεσηριῶνα, perche in quello ogni cosa fiorisce,ouero come dice Ouid.dalla chiarezza,e serenità del cielo, così dice
 *Aprilem memorant ab aperto tempore dictum .*
 
 La ghirlanda di mortella,che tiene in capo, significa che essendo questa pianta dedicata, secondo gl'Antichi à Venere, in questo mese si desta gagliardamente l'amore nelle piante, come negl'animali. Et il Petrarca nel Sonetto 42. così dice .
@@ -8668,7 +8668,7 @@ Questa figura mostra non pur l'asprezza de l'inuerno , ma il freddo de l'istessa
 *Condotto l'hanno star vicin al fuoco.*
 [ЗАГОЛОВОК: MESE IN GENERALE.]
 [ИНИЦИАЛ: G]IOVANE vestito di bianco, con due cornetti bianchi, volti verso la terra , & terrà la mano sopra vn vitello d'vn corno solo, & sarà coronato di palma.
-E il mese da Orfeo domandato Vitello di vn corno , solo , perche in questo modo si hà la definitione del Mese , il quale non è altro , che il corso, che fa la Luna per li dodici Segni del Zodiaco , nel quale viaggio, pare à gli occhi nostri che parte del tempo cresca , & parte scemi-
+E il mese da Orfeo domandato Vitello di vn corno , solo , perche in questo modo si hà la definitione del Mese , il quale non è altro , che il corso, che fa la Luna per li dodici Segni del Zodiaco , nel quale viaggio, pare à gli occhi nostri che parte del tempo cresca , & parte scemi .
 
 Колонтитул: 326 ICONOLOGIA
 Кустод: Lo sce-
@@ -8743,7 +8743,7 @@ miserie nostre, & Dante nel lib.3.del Purgatorio sopra di ciò così dice:
 Horribil furon li peccati miei
 Ma la bontà infinita hà sì gran braccie
 Che prende ciò che si riuolge à lei.
-Gli si dipinge à canto l'vcello pola, percioche appresso gl'Egittij significaua misericordia, come si può vedere in Oro Apolline.
+Gli si dipinge à canto l'vcello pola, perciòche appresso gl'Egittij significaua misericordia, come si può vedere in Oro Apolline.
 [ЗАГОЛОВОК: MONDO.]
 Come dipinto dal Boccaccio nel primo libro della Geneologia delli Dei, con le quattro sue Parti.
 [ИНИЦИАЛ: P]ER, il Mondo dipinse il Boccaccio nel luogo citato, & ne i commenti Ieroglifici di Pierio Valeriano Pan con faccia caprina, di colore rosso infocato, con le corna nella fronte, che guardano in Cielo, la barba lunga, & pendente verso il petto, & ha in luocho di veste vna pelle di pantera, che li cinge il petto, & le spalle tiene con l'vna delle mani vna bacchetta, la cima della quale è riuolta in guisa di pastorale, & con l'altra la fistola istromento di sette canne, dal mezo in giù è in forma di capra peloso, & ispido.
@@ -8820,7 +8820,7 @@ quale per gratia del Signor Iddio hoggi è peruenuta fin al nouo mondo.
 Il cauallo,le più sorti d'armi, la ciuetta sopra il libro, & li diuersi strumenti musicali,dimostrano che è stata sempre superiore à l'altre parti del mondo,ne l'armi, ne le lettere, & in tutte l'arti liberali.
 Le squadre, pennelli, & i scarpelli, significano hauer hauti, & hauere huomini illustri, & d'ingegno prestantissimi, sì de Greci, Latini, & altri eccellentissimi nella pittura, scoltura, & architettura.
 [ЗАГОЛОВОК: ASIA.]
-[ИНИЦИАЛ: D]ONNA coronata di vna bellissima ghirlanda di vaghi fiori, & di diuersi frutti contesta, sarà vestita di habito ricchissimo, tutto ricamato d'oro, di perle, & altre gioie [?]; di stima nella mano destra hauerà ramuscelli con foglie, & frutti di cassia, di pepe, & di garofani,le cui forme si potranno vedere nel Matthiolo, nella sinistra terrà vn bellissimo, & artificioso incensiero dal qual si veggia esalare assai fumo.
+[ИНИЦИАЛ: D]ONNA coronata di vna bellissima ghirlanda di vaghi fiori, & di diuersi frutti contesta, sarà vestita di habito ricchissimo, tutto ricamato d'oro, di perle, & altre gioie di stima; nella mano destra hauerà ramuscelli con foglie, & frutti di cassia, di pepe, & di garofani,le cui forme si potranno vedere nel Matthiolo, nella sinistra terrà vn bellissimo, & artificioso incensiero dal qual si veggia esalare assai fumo.
 Appresso la detta donna vi starà vn camelo à giacere su le ginocchia, ò in altro modo come meglio parerà all'accorto, & discreto pittore.
 L'Asia è la metà del Mondo quanto à l'estensione del paese ch'ella comprende: ma quanto à la diuisione della Cosmografia è solo la terza parte di esso Mondo.
 E detta Asia da Asia Ninfa figlia di Thetis, & de l'Oceano; la qual vogliono che tenesse l'Imperio sì de l'Asia maggiore,come de la minore.
@@ -8845,7 +8845,7 @@ Il Camelo è animal molto proprio de l'Asia, & di essi si seruono più che di og
 
 [ГРАВЮРА: без подписи]
 [ЗАГОЛОВОК: AFRICA.]
-[ИНИЦИАЛ: V]NA donna mora, quasi nuda, hauerà li capelli crespi, & sparsi,tenendo in capo come per cimiero vna testa di elefante, al collo vn filo di coralli, & di essi à l'orecchie due pendenti, con la destra mano tenga vn scorpione, & con la sinistra vn cornucopia pien di spighe di grano; da vn lato appresso di lei vi sarà vn ferocissimo leone, & da l'altro vi faranno alcune vipere, & serpenti venenosi.
+[ИНИЦИАЛ: V]NA donna mora, quasi nuda, hauerà li capelli crespi, & sparsi,tenendo in capo come per cimiero vna testa di elefante, al collo vn filo di coralli, & di essi à l'orecchie due pendenti, con la destra mano tenga vn scorpione, & con la sinistra vn cornucopia pien di spighe di grano; da vn lato appresso di lei vi sarà vn ferocissimo leone, & da l'altro vi saranno alcune vipere, & serpenti venenosi.
 Africa vna delle quattro parti del Mondo è detta Africa, quasi aprica, cioè vaga del Sole, perche è priua del freddo, ouero è detta da Afro vno de discendenti d'Abraham, come dice Giosefo.
 Si rappresenta mora, essendo l'Africa sottoposta al mezo dì, & parte
 

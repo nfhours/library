@@ -266,6 +266,7 @@
 | 0334 | 313 | raragione | ragione | прочее |
 | 0334 | 313 | Eleoga | Ecloga | перестановка/замена букв |
 | 0336 | 315 | dipingeuano | dipingeremo | перестановка/замена букв |
+| 0337 | 316 | ἀντεσηριῶνα | ἀνθεστηριῶνα | пропущена буква |
 | 0337 | 316 | reconciglia | riconsiglia | перестановка/замена букв |
 | 0338 | 317 | la Rip | la Rep | перепутанная буква |
 | 0339 | 318 | di fiero | alato di fiero | прочее |
@@ -276,12 +277,14 @@
 | 0341 | 320 | poi | che | перестановка/замена букв |
 | 0342 | 321 | qual siano | quali siano | пропущена буква |
 | 0342 | 321 | hauese | hauesse | пропущена буква |
+| 0343 | 322 | mostrate | mostrare | перепутанная буква |
 | 0345 | 324 | l'inueruo | l'inuerno | перепутанная буква |
 | 0345 | 324 | formata | formato | перепутанная буква |
 | 0346 | 325 | conuienti | conuenienti | прочее |
 | 0348 | 327 | Eustatio | Eustachio | пропущена буква |
 | 0348 | 327 | Eustatio | Eustachio | пропущена буква |
 | 0349 | 328 | diasono | diafano | перестановка/замена букв |
+| 0353 | 332 | saranco | saranno | перепутанная буква |
 | 0358 | 337 | crunctæ | cruentæ | перестановка/замена букв |
 | 0363 | 342 | Ariosto | L'Ariosto | прочее |
 | 0367 | 346 | così l'opere | così per l'opere | прочее |
