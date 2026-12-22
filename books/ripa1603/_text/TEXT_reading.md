@@ -7305,7 +7305,7 @@ co da Martiale nel terzo libro che iui lo compose.
 ## Скан 0293 · с. 272
 
 *Gallia, Romanæ nomine dicta togæ.*
-Et più à basso dice specificamente che era nel foro Cornelio, cioè Inola.
+Et più à basso dice specificamente che era nel foro Cornelio, cioè Imola.
 *Romam vade liber: si veneris vnde, requiret:*
 *Aemilia, dices, de regione via.*
 *Si quibus in Terris, qua simus in Vrbe, rogabit:*
@@ -7313,7 +7313,7 @@ Et più à basso dice specificamente che era nel foro Cornelio, cioè Inola.
 Fù detta Gallia essendoui i Galli Senoni, & parimente i Boij passati
 nell'Italia, & quiui hauendone scacciati i Toscani ( come habbiamo det-
 to ) & abitandoui cominciorno à poco, à poco pigliare i ciuili costumi de
-Romani non solamente del modo di viuere, ma altieri del conuersare, &
+Romani non solamente del modo di viuere, ma altresi del conuersare, &
 vestire, percioche vedendo quelli esser togati, anch'eglino pigliorno le
 toghe, che erano vestimenti de Romani.
 Vltimamente fù ( come narra il Biondo ) chiamata Romagna da Car-
@@ -7608,7 +7608,7 @@ Il colore azurro del vestimento, denota l'intimo Golfo dell'Adriatico
 mare che la bagna, & che da' i medesimi Signori è dominato.
 La sopraueste ò manto d'oro ricamato di spighe, & fregiato di verdegianti, & fruttifere viti dimostra che del grano, & del vino che essa produce ci sono accumulate gran ricchezze.
 Siede sopra il dorso dell'alato leone per alludere all'insegna della Republica di Venegia.
-Il tener la destra mano appoggiata alla quercia dalla quale penda il rostro di naue, ouer di galera, dimostrà che questa Prouincia e forte, & potentissima in Italia, & per terra, & per mare mantiene in se quella grandezza, che da tutti li Prencipi de Christiani vien molto stimata, & insieme temuta, & rispettata per il dominio che ella hà di questa Prouincia percioche nell'armate di mare, con le quali essa hà ottenuto vittorie segnalatissime in ogni tempo per il numero grande de nauilij, & galere che può fare: & se hà sempre seruito di questa Prouincia così d'huomini di battaglia per armarle, traendone sempre di essa quanti gli sono stati à bastanza per ogni grand'armata; come anco per ogni sorte di materia necessaria per il fabricare, & armeggiare i legni, essendo in essa Prouincia molti boschi d'arbori à cotal fabrica bene appropriati, & specialmente nel Treuisano, doue si vede à gran commodo della Republica il celebre, & famoso bosco dalla natura prodotto ne' colli del Montello tutto di altissime, grosse, & dure querce lungo dieci miglia, & sei largo, da Treuigi lontano dieci miglia, & dalle lagune di Vinegia venti, si come nel Bellunese altri boschi di altissimi abeti, larici, & faggi per fabricare antenne, arbori, & remi; & nel Veronese, Vicentino, & nel Padouano grandissima copia de' canapi per fare le vele, le gomone, & ogni altro necessario armigio.
+Il tener la destra mano appoggiata alla quercia dalla quale penda il rostro di naue, ouer di galera, dimostra che questa Prouincia e forte, & potentissima in Italia, & per terra, & per mare mantiene in se quella grandezza, che da tutti li Prencipi de Christiani vien molto stimata, & insieme temuta, & rispettata per il dominio che ella hà di questa Prouincia percioche nell'armate di mare, con le quali essa hà ottenuto vittorie segnalatissime in ogni tempo per il numero grande de nauilij, & galere che può fare: & se hà sempre seruito di questa Prouincia così d'huomini di battaglia per armarle, traendone sempre di essa quanti gli sono stati à bastanza per ogni grand'armata; come anco per ogni sorte di materia necessaria per il fabricare, & armeggiare i legni, essendo in essa Prouincia molti boschi d'arbori à cotal fabrica bene appropriati, & specialmente nel Treuisano, doue si vede à gran commodo della Republica il celebre, & famoso bosco dalla natura prodotto ne' colli del Montello tutto di altissime, grosse, & dure querce lungo dieci miglia, & sei largo, da Treuigi lontano dieci miglia, & dalle lagune di Vinegia venti, si come nel Bellunese altri boschi di altissimi abeti, larici, & faggi per fabricare antenne, arbori, & remi; & nel Veronese, Vicentino, & nel Padouano grandissima copia de' canapi per fare le vele, le gomone, & ogni altro necessario armigio.
 Oltre che in questa istessa regione ne i monti di sopra, che sono nel Veronese, nel Trentino, & nel Bellunese se ne caua il ferro in tanta quantità quanto può bastare per rendere perfetta tutta la fabrica dello armamento marinareccio, il quale nell'Arsenale di Vinegia con grandissima copia di eccelentissimi Maestri del continuo si tratta.
 Il libro, che tiene con la sinistra mano, significa, non solo gli huomini celebri nelle lettere: ma ancora il nobilissimo studio di Padoua, fecondissimo Seminario di ogni virtù, che quiui fiorisce, dal quale sono in ogni tempo riusciti sapientissimi Theologi, Philosophi, Medici, Iurisconsulti, Oratori, & infiniti professori delle Arti Liberali, che hanno apportato sempre splendore non pure alla Prouincia, ma à tutta l'Italia insieme.
 Il ramo dell'oliuo che tiene insieme con il libro, significa la pace, che gli conserua il suo Principe, & Signore.
@@ -7641,7 +7641,7 @@ Le quali possegono giurisdittioni separate con nobilissimi priuilegij, & di Impe
 *Qualis Berecynthia mater*
 *Inuehitur curru Phrygias turrita per Vrbes.*
 Il che tanto più conuiensi, perche così si viene leggiadramente ad esprimere anco la Città d'Vdine, c'hora è la Metropoli, & capo del Friuli, contenendo in mezo di se vn erto colle, & sopra d'esso vn grande, & molto riguardeuole castello, onde si scuopre tutto il paese per sino alla marina.
-Il braccio armato con la lancia, e priuilegi, dimostrano che le sopradette giurisdittioni son in obligo à tempi di guerra di contribuire alcuni canalli con huomini armati per seruigio del Principe, che perciò han priuilegij, come han hauto anticamête (come s'è detto) da Imperatori, & altri.
+Il braccio armato con la lancia, e priuilegi, dimostrano che le sopradette giurisdittioni son in obligo à tempi di guerra di contribuire alcuni caualli con huomini armati per seruigio del Principe, che perciò han priuilegij, come han hauto anticamête (come s'è detto) da Imperatori, & altri.
 Sta appoggiata à la verdeggiante, e feconda vite, perche la qualità de i
 
 Колонтитул: DI CESARE RIPA. 281
@@ -7689,7 +7689,7 @@ La ghirlanda di vite dimostra che questa Isola produce delicati vini, i quali in
 Si dipinge, che sia armata, & che con la destra mano tenga vna corsesca per esser dette armi molto vsate dalli Corsi, li quali sono stimati buoni, & valorosi soldati.
 Gli si dipinge à canto il cane nella forma, che dicemmo, percioche dell'Italia, quiui sono li maggiori, & più feroci contra gl'animali, li quali ne vanno in molti luoghi stimati assai per la bontà, & ferocità, e bellezza loro.
 [ЗАГОЛОВОК: SARDEGNA.]
-[ИНИЦИАЛ: D]ONNA di corpo robusto, & di color gialliccio sopra d'vn sasso in forma della pianta d'vn piede humano circondato dall'acqua. Hauerà in capo vna ghirlanda d'oliuo. Sarà vestita di color verde. Hauerà à canto vn'animale chiamato musalo, il quale come dice Frà Leandro Alberti nella descrittione, che fà di quest'Isola hà la pelle, & i piedi come cerui, & le corna simili à quelle del montone, mà riuolte à dietro circonflesse, e di grandezza d'vn mediocre ceruo, terrà con la destra mano vn mazzo di spighe di grano, & con la sinistra, dell'herba chiamata dal Mattiolo, Sardonia ò Ranuncolo, che è simile all'Appio saluatico. Plinio nel 3. lib. cap. 7. dimostra con l'auttorità di Timeo, fusse chiamata la Sardegna Sandalioton dalla figura, & somiglianza che tiene della scarpa, la quale da' Greci è detta Sandialonen, & da Marsilio Iehnusa, per esser ella fatta à simiglianza del vestigio del piede humano, che per tal dimostratione dipinghiamo la sudetta imagine sopra il sasso, nella forma del piede, che dicemmo, & per denotare, che questo luogo sia Isola la circondamo con l'acqua come hauemo dimostrato di sopra.
+[ИНИЦИАЛ: D]ONNA di corpo robusto, & di color gialliccio sopra d'vn sasso in forma della pianta d'vn piede humano circondato dall'acqua. Hauerà in capo vna ghirlanda d'oliuo. Sarà vestita di color verde. Hauerà à canto vn'animale chiamato mufalo, il quale come dice Frà Leandro Alberti nella descrittione, che fà di quest'Isola hà la pelle, & i piedi come cerui, & le corna simili à quelle del montone, mà riuolte à dietro circonflesse, e di grandezza d'vn mediocre ceruo, terrà con la destra mano vn mazzo di spighe di grano, & con la sinistra, dell'herba chiamata dal Mattiolo, Sardonia ò Ranuncolo, che è simile all'Appio saluatico. Plinio nel 3. lib. cap. 7. dimostra con l'auttorità di Timeo, fusse chiamata la Sardegna Sandalioton dalla figura, & somiglianza che tiene della scarpa, la quale da' Greci è detta Sandialonen, & da Marsilio Iehnusa, per esser ella fatta à simiglianza del vestigio del piede humano, che per tal dimostratione dipinghiamo la sudetta imagine sopra il sasso, nella forma del piede, che dicemmo, & per denotare, che questo luogo sia Isola la circondamo con l'acqua come hauemo dimostrato di sopra.
 
 Колонтитул: ICONOLOGIA 284
 Кустод: Dicesi
@@ -7719,7 +7719,7 @@ Gli si mette à canto il sopradetto animale, perche ( come racconta il sopradett
 [ИНИЦИАЛ: V]NA bellissima donna vestita d'habito sontuoso, & ricco, che sieda sopra d'vn luoco in forma triangolare, circondato dall'acqua, hauerà adornato il capo di vna bellissima acconciatura di varie, & ricche gemme, terrà con la destra mano vn caduceo, con la sinistra vn mazzo di varij fiori, & frà essi vi saranno mescolati alcuni papaueri.
 Gli siano à canto due gran fasci di grano, & vno della mirabil canna Emdosia hoggi detta canna mele, di cui si fà il zuccaro, & da vn lato vi sia il monte etna dal quale esca fumo, & fiamme di fuoco.
 La Sicilia (come scriue Strabone nel libro sesto) fù chiamata Trinacria, & il medesimo afferma Trogo da i trè promontorij, che mirano à tre parti del mondo, che sono il Peloro, il Pachino, & Lilibeo. Onde sopra di ciò Ouidio nel 13. lib. delle sue Metamorphosi così dice.
-*Sicaniam tribus hac excurrit in æquora linguis,*
+*Sicaniam tribus hæc excurrit in æquora linguis,*
 *Equibus imbriferos versa est Pachynos ad austros*
 *Mollibus expositum Zephyris Lilybæon ad arctos*
 *Aequoris expertes, spectat Boreamq. Pelorus*
@@ -7884,7 +7884,7 @@ Gli si da il cappello come dicemmo, perciòche quando voleuano i Romani dare lib
 
 [ГРАВЮРА: без подписи]
 creduta protettrice di quelli ch'acquistauano la libertà, & la dimãdauano Feronia però si dipinge ragioneuolmente con il cappello.
-Il gatto ama molto la Libertà, & perciò gl'antichi Alani, i Borgognoni, & i Sueri, secondo che scriue Metodico lo portauono nelle loro insegne dimostrando, che come detto animale non può comportare di essere riserrato nell'altrui forza, così loro erano impatientissimi di seruitù.
+Il gatto ama molto la Libertà, & perciò gl'antichi Alani, i Borgognoni, & i Sueui, secondo che scriue Metodico lo portauono nelle loro insegne dimostrando, che come detto animale non può comportare di essere riserrato nell'altrui forza, così loro erano impatientissimi di seruitù.
 *Libertà.*
 [ИНИЦИАЛ: D]Onna che nella sinistra mano tiene vna mazza, come quella d'Hercole, & nella destra mano tiene vn cappello con lettere.
 LIBERTAS AVGVSTI ex S. C.
