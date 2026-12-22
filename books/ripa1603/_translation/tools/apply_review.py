@@ -33,6 +33,30 @@ def parse_review(path):
         elif ln.strip() and not ln.startswith("|"):
             cur["intro"].append(ln.strip())
     return arts
+def renumber(text):
+    """Пометы [?N] по порядку появления в тексте; строки снятых помет убираются из «Сомнительных мест»."""
+    head, sep, rest = text.partition("\n## Сомнительные места")
+    if not sep: return text
+    doubt, sep2, tail = rest.partition("\n## Новые термины")
+    order = []
+    for n in re.findall(r"\[\?(\d+)\]", head):
+        if n not in order: order.append(n)
+    mp = {o: str(i + 1) for i, o in enumerate(order)}
+    head = re.sub(r"\[\?(\d+)\]", lambda m: "[?" + mp[m[1]] + "]", head)
+    items, cur = {}, None
+    for ln in doubt.split("\n"):
+        m = re.match(r"^- \[\?(\d+)\]", ln)
+        if m: cur = m[1]; items[cur] = [ln]; continue
+        if cur and ln.strip(): items[cur].append(ln)
+    lines = []
+    for o in order:
+        if o in items:
+            it = items[o]; it[0] = re.sub(r"^- \[\?\d+\]", "- [?" + mp[o] + "]", it[0]); lines += it
+        else:
+            lines.append("- [?" + mp[o] + "] НЕТ ПОЯСНЕНИЯ")
+    body = "\n".join(lines) if lines else "- нет"
+    return head + "\n## Сомнительные места\n\n" + body + "\n" + sep2 + tail
+
 def main():
     bdir = os.path.abspath(sys.argv[1]); dry = "--dry" in sys.argv
     batch = os.path.basename(bdir)
@@ -95,7 +119,9 @@ def main():
                     extras.append(f"| {m[1]} | {m[2]} | {m[3]} | НЕ ВНЕСЕНО (найдено {text.count(o_)} раз) |"); stat["НЕ ВНЕСЕНО"] += 1
         if not dry:
             for f, text in texts.values():
-                open(f, "w", encoding="utf-8").write(text)
+                t2 = renumber(text)
+                if "НЕТ ПОЯСНЕНИЯ" in t2: print("помета без пояснения:", f)
+                open(f, "w", encoding="utf-8").write(t2)
     if extras:
         out_lines += ["## Правки при внесении", "", "| статья | было | стало | почему |", "|---|---|---|---|"] + extras + [""]
     itf = os.path.join(bdir, "italian.md")

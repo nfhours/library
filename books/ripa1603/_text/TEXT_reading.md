@@ -1596,7 +1596,7 @@ Quæ simplex olim tibi sederit,at simul assis
 Miscueris elixa simul conchylia turdis :
 Dulcia se in bilẽ vertet stomachoq.tumultũ
 Lenta feret pituita,vides,vt pallidus omnis
-Cæna dejurgat dubia ? quin corpus onustum
+Cæna desurgat dubia ? quin corpus onustum
 Hesternis vitijs animũ quoq.prægrauat vna
 Atq. affigit humo diuinæ particulam auræ
 Alter vbi dicto citius curata sopori
@@ -1729,8 +1729,8 @@ Però à noi Christiani non è lecito credere alle vanità de gl'auguri.
 [ЗАГОЛОВОК: Augurio cattiuo.]
 *Secondo la medesima opinione.*
 [ИНИЦИАЛ: H]Vomo vecchio , vestito del color,che hanno le foglie, quando l'albero da segno di seccarsi,in mano terrà vna mustela,& per l'aria dalla sinistra banda vi sarà vna cornacchia.
-Il color del vestito dimostra, che il cattiuo augurio si stima, che venga per la vicinanza di qualche mal soprastãte, come le foglie de l'alberi, che perdon'il colore,quando il troco perde le virtù; della mustela disse l'Alc.
-Quicquid agis mustela tibi si occurrat,omitte; Signa malę hęc sortus bestiæ praua gerunt.
+Il color del vestito dimostra, che il cattiuo augurio si stima, che venga per la vicinanza di qualche mal soprastãte, come le foglie de l'alberi, che perdon'il colore,quando il trõco perde le virtù; della mustela disse l'Alc.
+Quicquid agis mustela tibi si occurrat,omitte: Signa malę hęc sortis bestiæ praua gerunt.
 
 Колонтитул: DI CESARE RIPA. 33
 Кустод: Il me-
@@ -1751,7 +1751,7 @@ L'vcello, che vola per aria di notte, come gl'auguri, & l'offitio dell'augurato 
 [ИНИЦИАЛ: V]NA fanciulla alata di color incarnato con vn manto giallo in dosso, hauerà in mano vna lucerna fatta all'anticha accesa,starà a sedere sopra il Pegaso cauallo alato, perche da Homero in più luoghi ella è chiamata κροκόπεπλος, che vuol dire velata di giallo,si come nota Eustachio Commentatore d'Homero nel 2.lib.dell'odissea,& Virgilio ne i suoi Epigrammi dice :
 *Aurora Oceanum croceo velamine fulgens liquit.*
 Et Ouidio nel 3. lib. de arte amandi nota il colore incarnato,dicendo.
-*Nec cephalus rosea præda pudenda Deæ .*
+*Nec cephalus roseæ præda pudenda Deæ .*
 Et il medesimo Eustachio nel luogo sopradetto dice, che ella va in sul cauallo Pegaseo, per la velocità, & perche l'aurora è molto amica de i poeti, & desta gli spiriti à capricci ingegnosi, & piaceuoli .
 [ЗАГОЛОВОК: Aurora.]
 [ИНИЦИАЛ: G]Iouinetta, alata , per la velocità del suo moto, che tosto sparisce , di color incarnato con manto giallo , nel braccio sinistro vn cestello pieno de varij fiori, & nella stessa mano tiene vna facella accesa, & con la destra sparge fiori .
@@ -1787,7 +1787,7 @@ Lo scettro nella sinistra mostra l'auttorità, e potestà temporale; come per se
 [ЗАГОЛОВОК: PRIMA BEATITVDINE.]
 E la Pouertà di Spirito.
 *Beati pauperes spiritu*, San Matteo al 5.
-[ИНИЦИАЛ: S]I farà vna fanciulla d'habito corto, stracciato con la faccia alquanto curua, & che riguarda il Cielo con questo motto: *Regnum [?] venale*; parole di S. Agostino.
+[ИНИЦИАЛ: S]I farà vna fanciulla d'habito corto, stracciato con la faccia alquanto curua, & che riguarda il Cielo con questo motto: *Regnum Cælorum paupertate venale*; parole di S. Agostino.
 Si fa fanciulla, come di sesso più dedito alla religione, & più alieno dall'alterezza dell'animo, che non è quello de gl'huomini, & anco più inclinato a dar fede alla dottrina della virtù insegnataci da N. S. & poco creduta da quelli, che fidandosi nella sapienza mondana, non vogliano ammettere per virtù quelle, che non deriuano in qualche modo, almeno dalle quattro morali (intese, & conosciute ancora da'Filosofi) è proprietà feminile piegarsi ancora alle cose, che vengono dette da ,
 
 Колонтитул: 36 ICONOLOGIA
@@ -1819,8 +1819,8 @@ Et il motto dichiara, che il premio di questa virtù sarà d'hereditare la terra
 [ЗАГОЛОВОК: BEATITVDINE TERZA.]
 E il Pianto.
 *Beati qui lugent, quoniam ipsi consolabuntur.* Importa piangere i peccati proprij, & quelli del prossimo, con le nostre, & loro miserie.
-[ИНИЦИАЛ: F]Anciulla inginocchioni, con le mani giunte, & che largamente pianga, il motto dice così: *Præsens loquutus, lætitiam generat sempiternam*, & è tolto da S. Agostino.
-Il pianto, come qui si piglia, è il dispiacere, che per carità si può pigliar da ciascuno si delle sue, come dell'altrui colpe, & danni ancora. Et essendo lo stato d'vna fanciulla, quasi il meno colpeuole, che possa essere, non è dubbio, che facilmente conosciuta per segno di quelche sarebbe necessario a dire a chi con parole, volesse esprimere il concetto di questa Beatitudine, nella quale co'l motto si manifesta, che il premio di questa sorte di pianto, sarà vna perpetua allegrezza dell'altra vita.
+[ИНИЦИАЛ: F]Anciulla inginocchioni, con le mani giunte, & che largamente pianga, il motto dice così: *Præsens luctus. lætitiam generat sempiternam*, & è tolto da S. Agostino.
+Il pianto, come qui si piglia, è il dispiacere, che per carità si può pigliar da ciascuno si delle sue, come dell'altrui colpe, & danni ancora. Et essendo lo stato d'vna fanciulla, quasi il meno colpeuole, che possa essere, non è dubbio, che facilmente sarà conosciuta per segno di quelche sarebbe necessario a dire a chi con parole, volesse esprimere il concetto di questa Beatitudine, nella quale co'l motto si manifesta, che il premio di questa sorte di pianto, sarà vna perpetua allegrezza dell'altra vita.
 Lo stare inginocchione, & con le mani giunte, mostra, che questo pianto, & questo dolore vuol essere mosso da cagione pia, & religiosa, acciòche si possa dire atto di vera virtù, non come il pianto di Democrito, il quale nacque dall'ambitione, & dal desiderio di parer il più sapiente, & il più meriteuole di tutti gl'altri.
 [ЗАГОЛОВОК: QVARTA BEATITVDINE]
 E la fame, & la fete della Giustitia.
@@ -1933,8 +1933,8 @@ Et Ouidio de arte amandi.
 *Et riget, amissa, spina, relicta Rosa.*
 [ЗАГОЛОВОК: BENIGNITA.]
 [ИНИЦИАЛ: D]ONNA vestita d'azurro stellato d'oro con ambedue le mani si prema le mammelle, dalle quali n'esca copia di latte, che diuersi animali lo beono, alla sinistra banda vi sarà vn'altare col fuoco acceso.
-La Benignità non è molto differente dall'affabilità, clemenza, & humanità, & principalmente si esercita verso li sudditi, & è compassione hauuta con ragione, interpretando la legge senza rigore, & è quasi quella che i Greci dimandano, [?], cioè piaceuole interpretatione della legge.
-Si veste d'azurro stellato a similitudine del Cielo, il quale quanto più si di[?]er benigno verso di noi, così benigno si dice anco l'huomo, che [?] volto cortesemente fa gratie altrui senza interesse, ò reconoscimento mondano, & che esseguisce pietosa giustitia.
+La Benignità non è molto differente dall'affabilità, clemenza, & humanità, & principalmente si esercita verso li sudditi, & è compassione hauuta con ragione, interpretando la legge senza rigore, & è quasi quella che i Greci dimandano, ἐπιείκεια, cioè piaceuole interpretatione della legge.
+Si veste d'azurro stellato a similitudine del Cielo, il quale quanto più si dice esser benigno verso di noi, così benigno si dice anco l'huomo, che con sereno volto cortesemente fa gratie altrui senza interesse, ò reconoscimento mondano, & che esseguisce pietosa giustitia.
 Preme dalle mammelle il latte, del quale beuono molti animali, perche è effetto di benignità, & di charità insieme spargere amoreuolmente quello che s'hà dalla natura, alludendosi al detto di San Paolo, che congiuntamente dice: *Charitas benigna est.* Si mostra però ancora quest'atto che esercitandosi la benignità verso i sudditi, come si è detto, ella deue essere anteposta al rigore della giustitia, secondo Papiniano Iure Consulto, essendo la benignità compagna d'essa giustitia, come ben dice Cicerone de finibus, che però da tutte due deue esser lodata, & abbracciata, affermando Plut..... vtil. cap. 26. in che: *Qui non laudat benignitatem, is profecto cor habet adamantinum, aut ferro exeussum.*
 L'altare co'l fuoco, dinota, che la benignità si deue vsare ò per cagione di religione, la quale principalmente s'esercita con li sacrificij, ò almeno non senza essa, talmente che venga in pericolo d'essere ritardata,
 
@@ -1992,7 +1992,7 @@ La veste di cangiante dipinta di varie sorti di mascare, & di lingue dimostra l'
 Il fascetto della paglia accesa altro non significa, se non che si come il detto fuoco presto s'appiccia, & presto s'ammorza, così la bugia presto nasce, & presto muore.
 L'esser zoppa da notitia di quel che si dice triuialmente, che la bugia ha le gambe corte.
 [ЗАГОЛОВОК: BVIO.]
-[ИНИЦИАЛ: G]IOVANETTO moro, vestito d'azzurro stellato d'oro, & sopra [?]apo hauerà vn Gufo, nella destra mano vn velo nero, & con- la sinistra [?]rà vno scudo di color d'oro, in mezo del quale vi sia depinta vna targ[?]n motto che dice, AVDENDI.
+[ИНИЦИАЛ: G]IOVANETTO moro, vestito d'azurro stellato d'oro, & sopra il capo hauerà vn Gufo, nella destra mano vn velo nero, & con la sinistra terrà vno scudo di color d'oro, in mezo del quale vi sia depinta vna targa con motto che dice. AVDENDI.
 
 Колонтитул: 46 ICONOLOGIA
 Кустод: CA-
@@ -2055,7 +2055,7 @@ E la Vergine figlia di Latona.
 
 [ЗАГОЛОВОК: CAPRICCIO.]
 [ГРАВЮРА: без подписи]
-Si potrà anco vestire con la veste bianca, rossa, & fosca dalla cinta in su, & il restante del vestimento sarà negro, mostrando, che la Luna non ha lume da se, ma da altri lo riceue, & è d'auuertire, che per bellezza di questa figura sieno essi colori posti con gratia, i quali mostrano, che la Luna, spesso si muta di colore, & da essa molti indouinano le mutationi [?]. Onde Apuleo racconta, che la rossezza nella Luna significa venti, il color fosco pioggia, & il lucido, e chiaro aere sereno, & Plinio nel lib.18.cap.31.dice il medesimo.
+Si potrà anco vestire con la veste bianca, rossa, & fosca dalla cinta in su, & il restante del vestimento sarà negro, mostrando, che la Luna non ha lume da se, ma da altri lo riceue, & è d'auuertire, che per bellezza di questa figura sieno essi colori posti con gratia, i quali mostrano, che la Luna, spesso si muta di colore, & da essa molti indouinano le mutationi de tempi. Onde Apuleo racconta, che la rossezza nella Luna significa venti, il color fosco pioggia, & il lucido, e chiaro aere sereno, & Plinio nel lib.18.cap.31.dice il medesimo.
 Fu da gl'antichi depinta, che portassi a gl'homeri vna faretra, piena di strali, & con la destra mano vna facella accesa, & con la sinistra vn arco.
 
 Колонтитул: DI CESARE RIPA. 49
