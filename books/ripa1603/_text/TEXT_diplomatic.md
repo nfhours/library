@@ -7943,7 +7943,7 @@ Il Libero Arbitrio, secondo San Thomasso, è libera potestà attribuita alla nat
 ## Скан 0317 · с. 296
 
 [ГРАВЮРА: LIBERO ARBITRIO.]
-huomini molto perflessi, & varij, e diuersi trà di loro circa l'elettione de modi, e vie d'arriuare à quella meta.
+huomini molto perslecti, & varij, e diuersi trà di loro circa l'elettione de modi, e vie d'arriuare à quella meta.
 Si dipinge giouane richiedendosi al libero arbitrio l'vso della discretione, la quale tosto che è venuta nell'huomo, fà ch'egli si disponga à conseguire il suo fine con i mezi li quali si conuengono allo stato, & alla conditione sua.
 L'habito Regio, lo scettro, & la corona sono per significare la sua potestà di voler assolutamente quello che più assolutamente gli piace.
 Li diuersi colori nell'habito sono per dimostrare l'indeterminatione sua potendo come s'è detto per diuersi mezi operare.
@@ -8092,7 +8092,7 @@ Il sasso medesimamente oue si posa,dimostra che il malenconico , e duro,e steril
 [ЗАГОЛОВОК: MALEVOLENZA.]
 [ИНИЦИАЛ: V]E C C H I A con occhi concaui,brutta,scapigliata,e magra,con vn mazzo d'ortiche in mano,& vn basilisco appresso.
 Questa è della medesima natura dell'affettione, dalla quale nasce che e l'odio:ma per esser meno principale, & molto ristretta , è dipinta in questo luogo donna vecchia, perche l' età senile la partorisce , essendo che li giouani nuoui al mondo, stimano parimente nuoue tutte le cose, & però le amano : ma i vecchi come stanchi di veder gran copia di cose, hanno à noia facilmente il tutto.
-E scapigliata per dimostrare, che li malenoli non allettono gli animi à beneuolenza,anzi si fanno abhorrire come peste, che infetti le dolci conuersationi, il che dichiara il basilisco, che solo con lo sguardo gl'huomini auelena. La magrezza è effetto del continuo ramarico del bene conosciuto in persona del prossimo.
+E scapigliata per dimostrare, che li maleuoli non allettono gli animi à beneuolenza,anzi si fanno abhorrire come peste, che infetti le dolci conuersationi, il che dichiara il basilisco, che solo con lo sguardo gl'huomini auelena. La magrezza è effetto del continuo ramarico del bene conosciuto in persona del prossimo.
 L'ortiche come à questa figura,così anco conuengono à la maledicenza
 
 Колонтитул: DI CESARE RIPA. 303
