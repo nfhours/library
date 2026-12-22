@@ -9568,7 +9568,7 @@ Il giogo col motto SVAVE , è per dimostrare la facilità dell'obedienza quando 
 [ГРАВЮРА: без подписи]
 [ЗАГОЛОВОК: Obedienza.]
 [ИНИЦИАЛ: D]Onna vestita di bianco,che caminando miri vers'il cielo,nel qual sarà vn ragio di splendore,& porterà detta donna vna croce in spalla.
-Quì si nota che l'obedienza deu'esser monda d'interessi, che la macchia no piena di speranze de'premij immortali,che l'assicurino la via,& patiente à pesi de le leggi difficili al senso che la nobilitano.
+Quì si nota che l'obedienza deu'esser monda d'interessi, che la macchiano piena di speranze de'premij immortali,che l'assicurino la via,& patiente à pesi de le leggi difficili al senso che la nobilitano.
 Il primo si nota nel vestito bianco,l'altro nel guardar lo splendor del Cielo & il terzo ne la croce che tiene in spalla .
 [ЗАГОЛОВОК: Obedienza verso Dio.]
 [ИНИЦИАЛ: D]Onna vestita d'habito lungo, & honesto, stia con molta attentione à guardar vn sacrificio che arda sopra vn'altare,& con vna mano tinta de la vittima si tocchi l'estrema parte de l'orecchio dritto .
@@ -9608,7 +9608,7 @@ Tiene il rasoio in mano perche deue essere subito à troncare ogni sorte d'imped
 *Fortunare solet , trado ego : cum volui :*
 *Crine tegis faciem ? cognosci nolo , sed heustu ,*
 *Occipiti caluo es ? ne tenear fugiens .*
-*Quæ tibi iuncta comes ? dicat tibi , dic rogo quæsit*
+*Quæ tibi iuncta comes ? dicat tibi , dic rogo quæsis*
 *Sum Dea , cui nomen nec Cicero ipse dedit .*
 *Sum Dea , quæ facti , non factique exigo pœnas ;*
 *Nempe vt pœniteat , sic Metanæa vocor .*
@@ -9656,7 +9656,7 @@ Lo specchio doue si vedono l'imagini che nõ son reali ci può eser similitudine
 
 [ГРАВЮРА: без подписи]
 sitione naturale nascere molte idee di cose che non si vedono: ma si possono porre in opera mediante l'arte operatrice di cose sensibili per mezo di istromenti materiali.
-Oltre di questo innanzi che l'opera si possa ridurre à compimento , bisogna sapere le qualità elquisitamente,che à ciò far sono necessarie,il che si nota col compasso , & con lo squadro , che aguagliano le forze con la spesa,l'opra con l'intentione, & la cosa imaginata con la reale,senza questi si cominciano l'opere : ma non si riducono à fine lodeuole , & sono poi cagione,che molti ridono del poco giuditio di chi le cominciò, secondo il detto del Saluator nostro ne l'Euangelio.
+Oltre di questo innanzi che l'opera si possa ridurre à compimento , bisogna sapere le qualità esquisitamente,che à ciò far sono necessarie,il che si nota col compasso , & con lo squadro , che aguagliano le forze con la spesa,l'opra con l'intentione, & la cosa imaginata con la reale,senza questi si cominciano l'opere : ma non si riducono à fine lodeuole , & sono poi cagione,che molti ridono del poco giuditio di chi le cominciò, secondo il detto del Saluator nostro ne l'Euangelio.
 
 Колонтитул: 368 ICONOLOGIA / OPERATIONE MANIFESTA
 Кустод: OPI-
@@ -9868,11 +9868,11 @@ Tiene la verga , perche Homero nel lib.x. dell'Odyss. finge che la detta donna h
 
 ## Скан 0400 · с. 379
 
-[?][?] con la verga, li trasformasse in fiere .
+il capo con la verga, li trasformasse in fiere .
 La tazza, è per dinotare quei sughi d'herbe,& beuande, coi quali si dice che faceua vscire gli huomini fuori di sè, rendendoli à guisa di sassi, & bruti animali ; sopra di ciò ne raggiona Ouidio xiiij. lib. Metamorf. con questi versi .
 *Nec mora, misceri tosti iubet ordea grani ,*
-*Mellaq; vimq; meri, cum lacte coagu'a presso ,*
-*Quiq; sub hac lateant furtim dulce [?] succos*
+*Mellaq; vimq; meri, cum lacte coagula presso ,*
+*Quiq; sub hac lateant furtim dulcedine succos*
 *Adijcit ; accipimus sacra data pocula dextra .*
 Et Virgilio nel 7.
 *Hinc exaudiri gemitus, iraq; Leonum*
@@ -9895,7 +9895,7 @@ Il giogo , è significatiuo della patienza, la quale come si è detto, si esserc
 
 ## Скан 0401 · с. 380
 
-suo giogo era soaue per il premio , che s'aspetta doppo [?] l'osseruanza de suoi santi còmmandamenti ; che sono vn giogo , alquale volontieri sottomette il collo ogni Christiano che habbia zelo dell'honor di Dio .
+suo giogo era soaue per il premio , che s'aspetta doppo l'osseruanza de suoi santi còmmandamenti ; che sono vn giogo , alquale volontieri sottomette il collo ogni Christiano che habbia zelo dell'honor di Dio .
 [ЗАГОЛОВОК: Patienza.]
 [ИНИЦИАЛ: D]Onna con vn torchio acceso in vna mano, con la quale versi la cera liquefatta sopra l'altro braccio ignudo, & à piedi per terra vi saranno alcune lumache, le quali si pongono per la patienza, per secondar i tempi,& starsi molti giorni rinchiuse nelle loro cocciole finche viene il tempo à proposito di vscir fuora .
 [ЗАГОЛОВОК: Patienza.]
@@ -9927,14 +9927,14 @@ La pazzia si fà conuenientemente nel modo sopradetto ; perche non è altro l'es
 
 ## Скан 0403 · с. 382
 
-uio con pochi; perche misurandosi la nostra sauiezza d[?] alla nostra cognitione,& conoscendosi più ordinariamente in molti, che in pochi , par che quelli, non questi, si debbano seguitare: perciò che il più de gli huomini misurando la bontà dell'attioni altrui con le sue,approuarà quei costumi, che à suoi si assomigliano; onde è necessario per acquistare questo buon concetto, all'opinione d'altri nelle sue attioni, accostarsi. Quindi è , che nelli honori vno si stima felice ; perche dal maggior numero de gli huomini questi sono stimati gran parte della felicità,nella pouertà si giudica ciascuno meschino,perche da molti tale si vede reputato; Et di questa pazzia & di questa sauiezza,si parla sempre da gl'huomini, non bastando l'ali del nostro sapere,à conoscere quella,che è netta di questi accidenti,& di queste intentioni . Onde reputandosi sauiezza nella Città ad vn'huomo di età matura,trattare de reggimenti della famiglia,& della Republica; Pazzia si dirà ragioneuolmente alienarsi da queste attioni,per essercitare giochi puerili,& di nessun momento ; mà in quanto alla commune opinione de gli huomini, ci dobbiamo guardare di non lasciarci ingannare dalle false opinioni del volgo contrarie alla vera virtù , quantunque il volgo sia in grandissimo numero,che infinita è la turba delli sciocchi .
+uio con pochi; perche misurandosi la nostra sauiezza dalla nostra cognitione,& conoscendosi più ordinariamente in molti, che in pochi , par che quelli, non questi, si debbano seguitare: perciò che il più de gli huomini misurando la bontà dell'attioni altrui con le sue,approuarà quei costumi, che à suoi si assomigliano; onde è necessario per acquistare questo buon concetto, all'opinione d'altri nelle sue attioni, accostarsi. Quindi è , che nelli honori vno si stima felice ; perche dal maggior numero de gli huomini questi sono stimati gran parte della felicità,nella pouertà si giudica ciascuno meschino,perche da molti tale si vede reputato; Et di questa pazzia & di questa sauiezza,si parla sempre da gl'huomini, non bastando l'ali del nostro sapere,à conoscere quella,che è netta di questi accidenti,& di queste intentioni . Onde reputandosi sauiezza nella Città ad vn'huomo di età matura,trattare de reggimenti della famiglia,& della Republica; Pazzia si dirà ragioneuolmente alienarsi da queste attioni,per essercitare giochi puerili,& di nessun momento ; mà in quanto alla commune opinione de gli huomini, ci dobbiamo guardare di non lasciarci ingannare dalle false opinioni del volgo contrarie alla vera virtù , quantunque il volgo sia in grandissimo numero,che infinita è la turba delli sciocchi .
 Il riso è facilmente indicio di pazzia , secondo il detto di Salomone ; però si vede che gli huomini reputati sauij , poco ridono, & Christo N. S. che fù la vera sauiezza,& sapienza,non si legge,che ridesse giamai .
 [ЗАГОЛОВОК: PAZZIA.]
 Come rappresentata nell' Incoronat. del Petrarcha .
 [ИНИЦИАЛ: V]NA giouane scapigliata , & scalza con vna pelle d'Orso ad armacollo,il vestimento di color cangiante, nella destra mano teneua vna candela accesa, hauendo vicino il Sole .
 Pazzia,è nome generale d'ogni alteratione , che cade nella mente dell'huomo , ò per malenconia, ò per iracondia , ò per dolore, ò per timore,ò che viene d'imperfettione naturale .
 Giouane, scapigliata , & scalza si dipinge ; percioche il pazzo non stima se medesimo,ne altri,& è lontano d'ogni politica conuersatione , per non conoscere il bene di quella,& non per fine di contemplatione,ò dispregio del Mondo per amor di Dio ; & ciò dico per rispetto di quelli,c'hauendo già domati gli affetti loro p la cōuersatione,si ritirano à vita solitaria.
-Il color cangiāte del vestimēto,denota instabil[?]tà,che regna nella pazzia.
+Il color cangiāte del vestimēto,denota instabilità,che regna nella pazzia.
 La pelle dell'Orso, significa che i pazzi per il più si reggono dall'ira ; percioche si veggono quasi continuamente far diuerse strauagantie .
 Tiene con la sinistra mano vna candela accesa vicino il Sole ; perche è segno veramente di pazzia presumere di vedere più per forza d'vn picciolo lumicino,che per mezzo della gran virtù del Sole, che sì mirabilmente risplende .
 [ЗАГОЛОВОК: PAVRA.]
@@ -9999,7 +9999,7 @@ Si fà di età virile , percioche in questo stato l'huomo è fatto capace di
 ragione,& opera secondo l'vtile, & honore .
 L'habito semplice,& senza artificio,denota che la parsimonia è lontana da ogni spesa vana,& superflua; onde sopra di ciò S.Ambrosio ad Vercellen. cosi dice: *Nihil tam necessarium,quam cognoscere quod sit necessarium .*
 Il compasso,significa l'ordine,& misura in tutte le cose; percioche si come il compasso non esce punto dalla sua circonferenza,cosi la parsimonia non eccede il modo dell'honesto,& del ragioneuole .
-La borsa co'l motto *in melius seruat,* dimostra che è maggior industria,& honore il conseruare quello che si hà, che acquistare quello che manca , come dimostra Claudiano lib.2. Intilicon .
+La borsa co'l motto *in melius seruat,* dimostra che è maggior industria,& honore il conseruare quello che si hà, che acquistare quello che manca , come dimostra Claudiano lib.2. In Stilicon. .
 *Plus est seruasse repertum ,*
 *Quam quæsisse decus .*
 Et Ouidio lib.2. de Arte amandi .
