@@ -311,14 +311,18 @@
 | 0410 | 389 | me Tamæa | Metanæa | лишняя буква |
 | 0410 | 389 | rerrà | terrà | перепутанная буква |
 | 0411 | 390 | nono | nouo | перепутанная буква |
+| 0411 | 390 | motto | moto | лишняя буква |
+| 0417 | 396 | perturbatioue | perturbatione | перепутанная буква |
 | 0418 | 397 | sfaza | sferza | пропущена буква |
 | 0421 | 400 | s'espone | s'espose | перепутанная буква |
 | 0421 | 400 | funo | freno | пропущена буква |
 | 0423 | 402 | ostinatione | astentatione | пропущена буква |
 | 0423 | 402 | dette | detto | перепутанная буква |
+| 0424 | 403 | Oonna | Onna | лишняя буква |
 | 0424 | 403 | pidi | piedi | пропущена буква |
 | 0425 | 404 | l'ssuomo | l'huomo | лишняя буква |
 | 0427 | 406 | azznro | azzurro | пропущена буква |
+| 0430 | 409 | Onnna | Onna | лишняя буква |
 | 0430 | 409 | ardore | ardere | перепутанная буква |
 | 0440 | 419 | facciate | facciata | перепутанная буква |
 | 0441 | 420 | Penclope | Penelope | перепутанная буква |

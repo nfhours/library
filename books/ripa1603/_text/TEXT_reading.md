@@ -10086,7 +10086,7 @@ Il vestimento di cangiante,significa,che i pensieri sono diuersi,& da vn' hora a
 *A ciascun passo nasce vn pensier nouo ,*
 Alato si finge dal medesimo nel Sonetto 83. dicendo.
 *Volo con l'ali de pensieri al Cielo.*
-Però Dante nel nono dell'Inferno,dice che il pensiero, è vn velocissimo motto della mente,il quale vola subito doue lo volge l'intentione,& è capace di tutte l'imagini passate, presenti, e future.
+Però Dante nel nono dell'Inferno,dice che il pensiero, è vn velocissimo moto della mente,il quale vola subito doue lo volge l'intentione,& è capace di tutte l'imagini passate, presenti, e future.
 I capelli riuolti in sù, e la sinistra mano alla guancia,sono segni dell'eleuatione della mente, nata per la quiete del corpo.
 Il viluppo di filo intricato, è simile al pensiero,il quale quanto più s'aggira,tanto più moltiplica, & si fà maggiore, & alle volte s'intriga di modo, che fà perdere la speranza di strigarsi, e cresce per nuocer' à sè stesso con le proprie forze ; & è vero, che alle volte il pensiero dà risolutione a' negotij, & troua strada da suilupparsi de fastidij ; il che ancora dimostra il filo, il quale fù guida à Theseo,& è guida ancora à tutti gl'huomini prudenti per vscire da laberinti, che porta seco la vita nostra mortale, & per mostrare la nobiltà del pensiero, vi si dipinge l'Aquila, vccello nobile, & di gran volo.
 
@@ -10191,7 +10191,7 @@ L'Edera abbarbicateli adosso, si fà per dimostrare, che l'opinioni de gli ostin
 [ГРАВЮРА: без подписи]
 [ЗАГОЛОВОК: PERTVRBATIONE.]
 [ИНИЦИАЛ: D]ONNA vestita di varij colori,con vn Mantice in mano.
-La perturbatioue nella vita dell'huomo , nasce dal disordine delle prime qualità nell'anima,nasce dal disordine delle opinioni de Magistrati,e de Popoli ; talche col disordine si cagiona , e si conosce il confuso ordine delle perturbationi, non essendo altro il disordine , che disunione , & inequalità . Dunque la perturbatione nasce dall'inequalità ; il che si mostra col Mantice,che col vento souerchio desta la calidità del fuoco,e maggiormente l'accende,& oue non sono mottiui contrarij non può esser perturbatione ; però la mescolanza de colori mostra confusione delle passioni.
+La perturbatione nella vita dell'huomo , nasce dal disordine delle prime qualità nell'anima,nasce dal disordine delle opinioni de Magistrati,e de Popoli ; talche col disordine si cagiona , e si conosce il confuso ordine delle perturbationi, non essendo altro il disordine , che disunione , & inequalità . Dunque la perturbatione nasce dall'inequalità ; il che si mostra col Mantice,che col vento souerchio desta la calidità del fuoco,e maggiormente l'accende,& oue non sono mottiui contrarij non può esser perturbatione ; però la mescolanza de colori mostra confusione delle passioni.
 
 Колонтитул: 396 ICONOLOGIA / PERTINACIA.
 Кустод: PE-
@@ -10281,7 +10281,7 @@ Vedi alla terza Beatitudine.
 
 Il vestimento nero,fù sempre inditio di mestitia,e pianto; i capelli sparsi, e suelti, & medesimamente la ghirlanda dell'apio,significa pianto,perche da gl'Antichi s'adopraua per far il letto a'Morti.
 Il ramo della faua, si pone per seguitar l'opinioni de gl'Antichi Latini, che volsero,che questa fosse pianta di lutto,e di mestitia, dicendo, che ne' fiori vi è scritto la parola di pianto;& però Varrone prohibì il mangiar le faue a'Sacerdoti , & mi piace à questo proposito raccontare la pazzia di Pittagora, il quale essendo assalito da nemici, & potendosi commodamente saluare in vn campo di faue quiui vicino, volse più tosto lasciarsi ammazzare , dicendo non voler disturbar l'anime de morti, le quali pensaua scioccamente stare à riposarsi tra quei fiori .
-La Rondine,si pone per lo pianto, essendo il suo canto molto lamentenole;onde i Poeti la fingono Progne,che pianga l'ingiuria fattali daTereo suo marito, come diffusamente raccontano molti Scrittori.
+La Rondine,si pone per lo pianto, essendo il suo canto molto lamenteuole;onde i Poeti la fingono Progne,che pianga l'ingiuria fattali daTereo suo marito, come diffusamente raccontano molti Scrittori.
 [ЗАГОЛОВОК: PIETA'.]
 [ГРАВЮРА: без подписи]
 
@@ -10333,7 +10333,7 @@ Cicerone dice nel lib. della natura delli Dei, che l'esser pio,non è altro, che
 Dall'altro la pigritia in terra siede,
 Che non può andar , e mal si regge in piede .
 [ЗАГОЛОВОК: Pigritia.]
-[ИНИЦИАЛ: D]Oonna scapigliata, terrà il capo chino, sarà vestita d'habito vile , e rotto, sederà, tenendo ambi le mani in seno coperte , & i piedi vn sopra l'altro, & à canto le starà vn'Asino à giacere, ouero vna Tartaruga.
+[ИНИЦИАЛ: D]Onna scapigliata, terrà il capo chino, sarà vestita d'habito vile , e rotto, sederà, tenendo ambi le mani in seno coperte , & i piedi vn sopra l'altro, & à canto le starà vn'Asino à giacere, ouero vna Tartaruga.
 Essendo la denominatione di pigro epiteto dell'Inuerno , ragioneuolmente si fà questa figura della pigritia sua collaterale figlia , percioche come il calor nelli corpi humani è cagione del moto, e delle preste attioni,cosi all'incontro il freddo fà immobilità , stupidezza, tardità , e somiglianti effetti .
 Stà la detta figura col capo chino,e siede, tenendo le mani,& i piedi nella guisa,che s'è detto ; perche gl'Egittij, come riferisce Pierio Valeriano nel lib.xxxv. delli suoi Hieroglifici, in questa forma rappresentorno , volendo significar,che l'huomo pigro è come immobile, e priuo d'ogni sorte di buona operatione.
 Il capo scapigliato, la veste vile, e rotta , denotano l'infelice conditio-
@@ -10394,7 +10394,7 @@ Si dipinge giouane, & bella, perche ogni huomo,ancorche rozzo,è allettato dalla
 ## Скан 0428 · с. 407
 
 Si corona di lauro , il quale stà sempre verde, & non teme forza di fulmine celeste,perche la Poesia fà gl'huomini immortali, & gli assicura da colpi del tempo, il quale suol tutte le cose ridurre all'obliuione.
-La veste con le stelle, significa la diuinità,per conformità di quello,che differo i Poeti hauer origine dal cielo.
+La veste con le stelle, significa la diuinità,per conformità di quello,che dissero i Poeti hauer origine dal cielo.
 Le mammelle piene di latte, mostrano la fecondità de concetti, & dell'inuentioni,che sono l'anima della Poesia.
 E pensosa,& infiammata nell'aspetto, perche il Poeta hà sempre l'anima piena di velocissimi motti somiglianti al furore.
 I tre fanciulli, sono le tre maniere principali di poetare , cioè Pastorale, Lirico, & Heroico ; le quale dipendono più dall'habilità naturale, che dall'arte ; dicendosi per commune opinione, che gli Poeti nascono, & gli Oratori si fanno.
@@ -10452,7 +10452,7 @@ La pallidezza, si pone, perche doue è pouertà, è carestia delle cose da viuer
 Si fà furiosa, ouero in atteggiamento di pazzia, perche tutte le parole, & attioni d'vn pouero, sono riputate pazzia, ne più si dà fede à lui, che ad vno insensato.
 Il color nero, perche è nuntio di morte, & di cose spiaceuoli, ci dà ad intendere, che la pouertà, è cosa fastidiosa, difficile, luttuosa, & miserabile.
 [ЗАГОЛОВОК: POVERTA' DEL DONI.]
-[ИНИЦИАЛ: D]Onnna distesa sopra rami d'Alberi secchi, con alcuni pochi stracci d'intorno.
+[ИНИЦИАЛ: D]Onna distesa sopra rami d'Alberi secchi, con alcuni pochi stracci d'intorno.
 Li rami secchi, mostrano l'essere d'vno, che viue al mondo in pouertà, che non è stimato buono, non potendo far frutto da sè medesimo, se non per ardere, cioè per adoprarsi in tutti i bisogni à capriccio dell' industria altrui. Però à tutti i pericoli della Republica, à tutti i trauagli del Regno, à tutti gli aggrauij della Città, subito si sottopongono i poueri, con grandissimi pericoli della vita, & però Virgilio disse nel pri. della Georgica. *Duris vrgens in rebus egestas.*
 [ЗАГОЛОВОК: POVERTA']
 *In vno c'habbia bello ingegno.*
@@ -10488,7 +10488,7 @@ Il viso riuolto al cielo, denota il riguardo, che si hà nel perdonare à Dio no
 Perche la politica aggiusta in modo gli stati della Republica, che l'vno per l'altro si solleua, & si sostenta sopra la terra, con quella felicità della quale è capace fra q̃ste miserie l'infirmità, & debole natura nostra.
 [ЗАГОЛОВОК: PREGHIERE.]
 [ИНИЦИАЛ: D]VE Vecchie grinze, meste, zoppe, guercie, maninconiche, & vestite di torchino, così le dipinge Homero; & zoppe si dipingono forse, perche quando si vuol pregare, si piegano le ginocchia, ouero perche con animo dubbioso si và a pregare, non hauendo certezza alcuna d'ottenere quello che si prega.
-Hanno poi la faccia mesta, perche le preghiere, sono effetti, che notano indigenza, & mancamento di cose, che non si hanno, ò timore di non perderle, possèdendole volontieri; & l'indigenza se bene è cagione di perfettione nelle Città, come dice Aristotile nel quinto libro dell'Etica; è nondimeno indicio di mancanza, & genera mestitia, & macilenza ne gli huomini particolari, come il medesimo dice nel primo della Fisica, & per tal cagione, macilenta, & mesta si deue fare la presente figura.
+Hanno poi la faccia mesta, perche le preghiere, sono effetti, che notano indigenza, & mancamento di cose, che non si hanno, ò timore di non perderle, possedendole volontieri; & l'indigenza se bene è cagione di perfettione nelle Città, come dice Aristotile nel quinto libro dell'Etica; è nondimeno indicio di mancanza, & genera mestitia, & macilenza ne gli huomini particolari, come il medesimo dice nel primo della Fisica, & per tal cagione, macilenta, & mesta si deue fare la presente figura.
 Sarà ancora guercia, per notare con la diuersità dello sguardo di due occhi, la diuersità dell'intendere di due intelletti, per essere ordinariamente di contraria opinione, quello che prega altrui da quello che è pregato.
 Il vestimento del color torchino, dimostra le preghiere, douer essere del color del Cielo, cioè non mascherate, & allisciate, non con finte ragioni abbellite, ma pure, chiare, & reali; accioche si possa ottenere quanto l'huomo vuole, & desidera.
 [ЗАГОЛОВОК: PREGHIERA A DIO.]

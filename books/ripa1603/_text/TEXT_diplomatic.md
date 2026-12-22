@@ -10281,7 +10281,7 @@ Vedi alla terza Beatitudine.
 
 Il vestimento nero,fù sempre inditio di mestitia,e pianto; i capelli sparsi, e suelti, & medesimamente la ghirlanda dell'apio,significa pianto,perche da gl'Antichi s'adopraua per far il letto a'Morti.
 Il ramo della faua, si pone per seguitar l'opinioni de gl'Antichi Latini, che volsero,che questa fosse pianta di lutto,e di mestitia, dicendo, che ne' fiori vi è scritto la parola di pianto;& però Varrone prohibì il mangiar le faue a'Sacerdoti , & mi piace à questo proposito raccontare la pazzia di Pittagora, il quale essendo assalito da nemici, & potendosi commodamente saluare in vn campo di faue quiui vicino, volse più tosto lasciarsi ammazzare , dicendo non voler disturbar l'anime de morti, le quali pensaua scioccamente stare à riposarsi tra quei fiori .
-La Rondine,si pone per lo pianto, essendo il suo canto molto lamentenole;onde i Poeti la fingono Progne,che pianga l'ingiuria fattali daTereo suo marito, come diffusamente raccontano molti Scrittori.
+La Rondine,si pone per lo pianto, essendo il suo canto molto lamenteuole;onde i Poeti la fingono Progne,che pianga l'ingiuria fattali daTereo suo marito, come diffusamente raccontano molti Scrittori.
 [ЗАГОЛОВОК: PIETA'.]
 [ГРАВЮРА: без подписи]
 
@@ -10394,7 +10394,7 @@ Si dipinge giouane, & bella, perche ogni huomo,ancorche rozzo,è allettato dalla
 ## Скан 0428 · с. 407
 
 Si corona di lauro , il quale stà sempre verde, & non teme forza di fulmine celeste,perche la Poesia fà gl'huomini immortali, & gli assicura da colpi del tempo, il quale suol tutte le cose ridurre all'obliuione.
-La veste con le stelle, significa la diuinità,per conformità di quello,che differo i Poeti hauer origine dal cielo.
+La veste con le stelle, significa la diuinità,per conformità di quello,che dissero i Poeti hauer origine dal cielo.
 Le mammelle piene di latte, mostrano la fecondità de concetti, & dell'inuentioni,che sono l'anima della Poesia.
 E pensosa,& infiammata nell'aspetto, perche il Poeta hà sempre l'anima piena di velocissimi motti somiglianti al furore.
 I tre fanciulli, sono le tre maniere principali di poetare , cioè Pastorale, Lirico, & Heroico ; le quale dipendono più dall'habilità naturale, che dall'arte ; dicendosi per commune opinione, che gli Poeti nascono, & gli Oratori si fanno.
@@ -10488,7 +10488,7 @@ Il viso riuolto al cielo, denota il riguardo, che si hà nel perdonare à Dio no
 Perche la politica aggiusta in modo gli stati della Republica, che l'vno per l'altro si solleua, & si sostenta sopra la terra, con quella felicità della quale è capace fra q̃ste miserie l'infirmità, & debole natura nostra.
 [ЗАГОЛОВОК: PREGHIERE.]
 [ИНИЦИАЛ: D]VE Vecchie grinze, meste, zoppe, guercie, maninconiche, & vestite di torchino, così le dipinge Homero; & zoppe si dipingono forse, perche quando si vuol pregare, si piegano le ginocchia, ouero perche con animo dubbioso si và a pregare, non hauendo certezza alcuna d'ottenere quello che si prega.
-Hanno poi la faccia mesta, perche le preghiere, sono effetti, che notano indigenza, & mancamento di cose, che non si hanno, ò timore di non perderle, possèdendole volontieri; & l'indigenza se bene è cagione di perfettione nelle Città, come dice Aristotile nel quinto libro dell'Etica; è nondimeno indicio di mancanza, & genera mestitia, & macilenza ne gli huomini particolari, come il medesimo dice nel primo della Fisica, & per tal cagione, macilenta, & mesta si deue fare la presente figura.
+Hanno poi la faccia mesta, perche le preghiere, sono effetti, che notano indigenza, & mancamento di cose, che non si hanno, ò timore di non perderle, possedendole volontieri; & l'indigenza se bene è cagione di perfettione nelle Città, come dice Aristotile nel quinto libro dell'Etica; è nondimeno indicio di mancanza, & genera mestitia, & macilenza ne gli huomini particolari, come il medesimo dice nel primo della Fisica, & per tal cagione, macilenta, & mesta si deue fare la presente figura.
 Sarà ancora guercia, per notare con la diuersità dello sguardo di due occhi, la diuersità dell'intendere di due intelletti, per essere ordinariamente di contraria opinione, quello che prega altrui da quello che è pregato.
 Il vestimento del color torchino, dimostra le preghiere, douer essere del color del Cielo, cioè non mascherate, & allisciate, non con finte ragioni abbellite, ma pure, chiare, & reali; accioche si possa ottenere quanto l'huomo vuole, & desidera.
 [ЗАГОЛОВОК: PREGHIERA A DIO.]
