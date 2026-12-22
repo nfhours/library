@@ -213,6 +213,7 @@
 | 0271 | 250 | Beuzo | Beroso | пропущена буква |
 | 0271 | 250 | Genona | Genoua | перепутанная буква |
 | 0278 | 257 | Franceco | Francesco | пропущена буква |
+| 0278 | 257 | descriue ue | descriue | прочее |
 | 0278 | 257 | sectat | secat | лишняя буква |
 | 0278 | 257 | subari | subasi | перепутанная буква |
 | 0278 | 257 | Imperaratrici | Imperatrici | прочее |
@@ -234,7 +235,6 @@
 | 0281 | 260 | dal suo | del suo | перепутанная буква |
 | 0281 | 260 | Ciclo | Cielo | перепутанная буква |
 | 0281 | 260 | Saturniam | Saturnum | лишняя буква |
-| 0281 | 260 | torus | totus | перепутанная буква |
 | 0281 | 260 | in pratio | in pretio | перепутанная буква |
 | 0282 | 261 | fà | fu | перепутанная буква |
 | 0284 | 263 | monti | monte | перепутанная буква |

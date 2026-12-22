@@ -6696,7 +6696,7 @@ Et per non esser io tedioso sopra i nomi che habbia hauto questa nobilissima par
 ## Скан 0268 · с. 247
 
 [ГРАВЮРА: без подписи]
-& all'altre cose che sono nell'imagine sopradetta . Dico dunque che [?][?]si dipinge per la dignità,& grande eccellenza delle cose, le quali in essa per adietro continouamente ritrouate si sono,& alli tempi nostri ancora si trouano , onde il Petrarca ritornando di Francia , & auuicinatosi à l'Italia,& vedendo quella con grandissima allegrezza disse :
+& all'altre cose che sono nell'imagine sopradetta . Dico dunque che bella si dipinge per la dignità,& grande eccellenza delle cose, le quali in essa per adietro continouamente ritrouate si sono,& alli tempi nostri ancora si trouano , onde il Petrarca ritornando di Francia , & auuicinatosi à l'Italia,& vedendo quella con grandissima allegrezza disse :
 Salue cara Deo tellus sanctissima,salue
 Tellus tuta bonis,tellus metuenda superbis
 Tellus nobilibus multum generosior oris .
@@ -6809,7 +6809,7 @@ Molto più si potrebbe dire, che per non essere troppo prolisso tralascio, essen
 
 ## Скан 0274 · с. 253
 
-Molti nomi hà hauto questa Prouincia, vno de'quali fù Tirrenia, come narra Beroso Caldeo nel lib.1.dell'antichità, & Trogo nel 2. dicendo esser stato nominato così questo paese da Tirreno figliolo di Atio, il quale per quanto narra Strabone lib.5.dice, che dell'Idia mandò quiui habitatori, percioche Atio vno discendente di Hercole, & di Omfale essendo dalla fame, & carestia sforzato mandar fuori parte del suo Popolo, tratte le sorti, & dando à Tirreno la maggior parte delle genti il mandò fuori, ond'egli venuto in questo paese lo chiamò Tirrenia. Fù poi da'Romani, secondo Dionisio Alicarnasseo, chiamata Etruria dall'intelligenza, & esperientia del ministrare il culto diuino nel quale vinceuano tutte l'altre nationi; onde questi popoli erano per ciò in tanta stima appresso li Romani, che ( come dice Dionisio insieme con Liuio ) mandauano i loro figliuoli in questa Prouincia ad imparare non solo lettere: ma anco li costumi, & la Religione. Al fine pigliò il nome di Tuscia, ò di Toscana, ( secondo Festo Pompeo ) da Tosco lor primo Rè, figliuolo d'Hercole, & d'Arassa, che venne quiui dalle parti del Tanai, e fù creato Cosito dalli Gianigeni, & poi Rè [?] fù poscia confirmato questo nome per l'eccellenza del modo di sacrificare che vsauano questi popoli, come habbiamo detto, & di ciò fa mentione Plinio nel lib.3.cap.5.
+Molti nomi hà hauto questa Prouincia, vno de'quali fù Tirrenia, come narra Beroso Caldeo nel lib.1.dell'antichità, & Trogo nel 2. dicendo esser stato nominato così questo paese da Tirreno figliolo di Atio, il quale per quanto narra Strabone lib.5.dice, che dell'Idia mandò quiui habitatori, percioche Atio vno discendente di Hercole, & di Omfale essendo dalla fame, & carestia sforzato mandar fuori parte del suo Popolo, tratte le sorti, & dando à Tirreno la maggior parte delle genti il mandò fuori, ond'egli venuto in questo paese lo chiamò Tirrenia. Fù poi da'Romani, secondo Dionisio Alicarnasseo, chiamata Etruria dall'intelligenza, & esperientia del ministrare il culto diuino nel quale vinceuano tutte l'altre nationi; onde questi popoli erano per ciò in tanta stima appresso li Romani, che ( come dice Dionisio insieme con Liuio ) mandauano i loro figliuoli in questa Prouincia ad imparare non solo lettere: ma anco li costumi, & la Religione. Al fine pigliò il nome di Tuscia, ò di Toscana, ( secondo Festo Pompeo ) da Tosco lor primo Rè, figliuolo d'Hercole, & d'Arassa, che venne quiui dalle parti del Tanai, e fù creato Cosito dalli Gianigeni, & poi Rè, fù poscia confirmato questo nome per l'eccellenza del modo di sacrificare che vsauano questi popoli, come habbiamo detto, & di ciò fa mentione Plinio nel lib.3.cap.5.
 Bella si dipinge, percioche questa nobilissima Prouincia, gioia d'Italia; è lucidissima, e vaghissima per hauer quella tutte le doti di natura, & arte; che si può desiderare, come di Cielo benignissimo, di salubrità d'aere, fertilità di terre per esser abondante di Mari, Porti, Fiumi, Fonti, Giardini, ben piena di Città celebri, & grandi; & di sontuosissimi edificij, così publici, come priuati, e di innumerabili ricchezze; & per esser feconda di pellegrini ingegni in ogni arte, in ogni studio, e scienza, così di guerra, come di pace famosi.
 L'habito, & corona del Gran Ducato, è per denotare questa celebre Prouincia con quella prerogatiua, che più l'adorna hauendo la Serenissima Casa de'Medici non meno con opere gloriose, che con famosi titoli, & insieme oltre modo illustrata la Toscana, percioche à chi non sono noti li nomi, & attioni egregie, & heroiche de i Lorenzi, de i Cosmi, e de loro dignissimi Successori, per lo valore, e grandezza de'quali le più illustri, e Regali case del mondo hanno voluto hauer con essi consanguinità, & affinità.
 Il giglio rosso se gli fà tenere in mano per meglio denotare questa Prouincia, con l'insegna della più principal Città, che è Metropoli, e gouernatrice quasi di tutta la Toscana.
@@ -6868,12 +6868,12 @@ Si rappresenta in mezo à le radici di più monti per due ragioni, l'vna è per 
 
 ## Скан 0278 · с. 257
 
-ti, percioche l'Vmbria si chiama l'vmbelico d'Italia, come dicono M.Varrone, Plinio, & altri. Ilche anco chiaro dimostra Franceco Mauro da Spello nel primo libro della sua opera intitolata Francisciados, que descriue ue la vita del Serafico S.Francesco mentre dice.
+ti, percioche l'Vmbria si chiama l'vmbelico d'Italia, come dicono M.Varrone, Plinio, & altri. Ilche anco chiaro dimostra Franceco Mauro da Spello nel primo libro della sua opera intitolata Francisciados, oue descriue ue la vita del Serafico S.Francesco mentre dice.
 Nonne idem Italiæ monstrabas sæpius oram
 In medio glebæ lætam vbere Tybris amœno
 Amne sectat qua pingue solum, lenisque subari
 Qua latera excelsi leuo ferit ardua cornu ?
-Hinc Erebi excidio regnus narrare solebas
+Hinc Erebi excidio regnis narrare solebas
 Venturum Heroem.
 Sostiene con la destra mano vn tempio risplendente, percioche nell'Vmbria son due gran capi di Religioni delle maggiori che sian al mondo, vno del quale fu il gran Padre S.Benedetto da Norcia, sotto il quale militano 30.altre Religioni, & son stati di quest'ordine monastico da 60.Papi, molti Imperatori d'Oriente, & d'Occidente, Rè, Duchi, Principi, Conti; Imperaratrici, Reine, Duchesse, & altre donne, per nobiltà, dottrina, e santa vita illustri. L'altro capo è il Serafico padre S.Francesco d'Assisi fondatore della Religion de'Frati minori, cioè de i Capuccini, de l'Osseruanti, de i Conuentuali, del terz'ordine de'Riformati, de'Cordigeri, e molt'altri, che viuono, & viueranno sotto regola, e protettione di S.Francesco, i quali il Sig.Dio, per i meriti di questo gran Santo à sua imitatione fà sempre nouamente sorgere per tutta la Christianità conforme all'oratione, che di lui canta la S.Chiesa dicendo: *Deus qui Ecclesiam tuam Beati Francisci meritis fœtu nouæ prolis amplificas, &c.* Lascio da parte S.Chiara capo d'infinite Vergini, che nelli claustri seruono all'altissimo Dio; & molti altri Santi, & Sante de'quali n'è pieno ilCatalogo, & che anticamente l'Vmbria sia stata piena di Religione, lo accennò Propertio nel lib.4.
 Vmbria te notis, antiqua penatibus edit.
@@ -6900,7 +6900,7 @@ Inuisum numen terras cœlumq; leuabat.
 Non senza ragione se li conuiene il cornucopia, perche, come di Strabone nel 7. lib. della sua Geografia *Vniuersa regio fertilissima est*, della quale anco Propertio nell'Epigramma ad Tullum de Patria sua dice.
 Proxima supposito contingens Vmbria campo
 Me genuit terris fertilis vberibus
-Et è di maniera fertile questa Prouincia, che vi sono alcuni luoghi, come quelli campi chiamati Rosea, Re[?]na, che da Cesare Vopisco, & da M. Varrone sono chiamati il grasso d'Italia.
+Et è di maniera fertile questa Prouincia, che vi sono alcuni luoghi, come quelli campi chiamati Rosea, Reatina, che da Cesare Vopisco, & da M. Varrone sono chiamati il grasso d'Italia.
 Il medesimo conferma anco il Botero, & gli altri scrittori si antichi, come moderni, & perche Stefano de Vrbino dice, che nell'Vmbria gli animali due volte l'anno partoriscono, & ben spesso gemelli, come anco le donne, & gli arbori duplicatamente producono, & fiori, & frutti, come si vede anco ne i tempi nostri. Però mi pare che li conuenga che il cornocopia sia sostenuto da i Gemini, & che di lei meritamente si possa dire quel verso di Vergilio dell'Italia.
 Bis grauidæ pecudes, bis pomis vtilis arbos.
 Si pone vltimamente il Toro bianco à lato di detta figura; perche in questa prouincia nascono bellissimi tori, & per lo più grandi, & bianchi, i quali appresso de Romani erano in gran stima, percioche di quelli si seruiuano i trionfanti nelli trionfi, & sacrifitij lauandoli prima nell'acqua del fiume Clitunno. Onde Vergilio nella seconda Georgica dice.
@@ -6931,7 +6931,7 @@ Silio Italico nel lib. 6. de bel. pun. disse.
 *Colles vmbros atq; arua petebat*
 *Annibal excelso summum qua vertice montis*
 *Deuexum lateri pedet Iuder, atq; vbi latis*
-*[?] in campis nebulas exalat inertes,*
+*Porrecta in campis nebulas exalat inertes,*
 *Et sedet ingentem pascens Meccania Taurum Dona Ioui.*
 [ЗАГОЛОВОК: LATIO.]
 [ГРАВЮРА: без подписи]
@@ -6979,7 +6979,7 @@ Per la donna sedente sopra della grotta si dimostra Roma, la quale essendo posta
 *Feci, Saturni sors ego prima fui.*
 *A patre dicta meo quondam Saturnia Roma est*
 *Hæc illi à cælo proxima terra fuit.*
-*Si torus in pratio est, [?] Matrona Tonantis*
+*Si torus in pratio est, dicor Matrona Tonantis*
 *Iunctaque Tarpeio sunt mea Templa Ioui.*
 
 Колонтитул: ICONOLOGIA 260
@@ -7199,7 +7199,7 @@ del Principe di Bisignano, & altri.
 Sta anche bene il cauallo à questa Prouincia, perciòche essendo animale di sua natura generoso, & seruendo al fatto della guerra, si attri-
 buisce a'Sanniti huomini bellicosi, che (come appresso si dirà) stettero à
 fronte più volte con l'esercito de'Romani.
-L'asta che tien con la destra mano è per significato del lor proprio nome, significando (come dice Festo) la voce Greca [?] asta.
+L'asta che tien con la destra mano è per significato del lor proprio nome, significando (come dice Festo) la voce Greca σαυνία asta.
 Oltre di ciò l' asta gli si conuiene in segno della virtù, & del grande
 valore. Perciòche i Sanniti cominciando à fare conto della virtù, & frà
 di loro delle persone virtuose, in tutti gli atti ciuili, come di pace, così
@@ -7232,20 +7232,20 @@ Si li mette per cimiero il pico arme di questa regione, essendo che il pico
 ## Скан 0291 · с. 270
 
 vcello di Marte fusse guida, & andassi auanti le legioni de'Sabini, e quel-
-le nella Marca conducesse ad[?]essere[?]colonia di quella Prouincia, & per
+le nella Marca conducesse ad essere colonia di quella Prouincia, & per
 questo fù detto à tempo de'Romani la Marca, *Ager Picenus,* come assai
 ben descriue in vn breue elogio il Signor Isidoro Ruberti nella bellissima,
 & marauigliosa Galleria di Palazzo nel Vaticano fatta far da Papa Gre-
 gorio XIII. di felicissima memoria, nella qual fù di molto aiuto al Re-
 uerendissimo Padre Ignatio Danti Perugino, & Vescouo d'Alatri, che
 n'hebbe suprema cura da sua Beatitudine, & l'elogio fù questo
-*Ager Picenus, ager dictus est propter fertilitatem, Picenus d Pico Martis aue vt Stra-
-bonis placet, nam annona, & militibus [?] quibus sæpè Romam, cæterasque Italiæ
+*Ager Picenus, ager dictus est propter fertilitatem, Picenus à Pico Martis aue vt Stra-
+bonis placet, nam annona, & militibus abundat quibus sæpè Romam, cæterasque Italiæ
 Europæque partes iunit.* Et certamente gli huomini di questa Prouincia, non
 solo hanno souuenuto continuamente di grano Roma, & l'altre Prouin-
 cie: ma ancora hanno dato aiuto di fortissimi soldati, & insieme segni di
 notabil fedeltà, ne i maggior bisogni loro, & della Christianità, contro
-Turchi, & contro Eretici, & à tempo de' Romani antichi specialmente
+Turchi, & contro Eretici ; & à tempo de' Romani antichi specialmente
 fecero, quando congiurando contro di essi gran parte delle Colonie d'I-
 talia gli mossero guerra solo li Marchegiani, de'quali i Fermani restorno
 in fede, & combatterrono in lor seruigio; onde questa Prouincia, & que-
@@ -7257,7 +7257,7 @@ stima, e bontà, & di essi ne vanno per tutta l'Italia, & ritornando al valore, 
 fedeltà di questi soldati, si dimostra da Velleio Paterculo quando dice,
 che Pompeo armò per la Republica numero grandissimo di gente: ma che
 *In Cohorte Picena plurimum confidebat.*
-A tempi più moderni quando Papa Clemente vIII. si trouaua assediato
+A tempi più moderni quando Papa Clemente vII. si trouaua assediato
 in Castello S.Angelo da i Spagnoli, & da i Tedeschi, i Marchegiani qua-
 si popularmente s'inuiorono alla volta di Roma, de i quali spingendosi
 auanti il Conte Nicolò Mauritio da Tolentino con alquanti canalli, e con
