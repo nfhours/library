@@ -1,0 +1,38 @@
+# library
+
+## Метки отката
+
+### backup-before-ripa1603-2026-12-22
+
+Состояние `main` обоих репозиториев перед выкладкой Рипы 1603 (этап 2, шаг 6). Метки есть локально и в `origin`.
+
+- `nfhours/library`: метка `backup-before-ripa1603-2026-12-22` = `26490837` (v279; тот же коммит, что `backup-before-seo-2026-12-13`).
+- `nfhours/ripa-1603`: метка `backup-before-ripa1603-2026-12-22` = `337456d4` (данные без полей сайта и без `text_ru`).
+
+Откат делается новым коммитом, история не переписывается. Перед откатом проверить `git status`: в рабочей копии не должно быть нужных незакоммиченных правок.
+
+```sh
+# библиотека (в клоне nfhours/library на ветке main)
+git fetch origin --tags
+git diff --stat backup-before-ripa1603-2026-12-22 HEAD        # что изменится
+
+# вариант 1: весь репозиторий к метке (файлы, добавленные позже, тоже удаляются)
+git restore --source=backup-before-ripa1603-2026-12-22 --staged --worktree -- .
+git commit -m "Откат библиотеки к backup-before-ripa1603-2026-12-22"
+git push origin main
+
+# вариант 2: только общий код сайта (Рипа 1603 снова показывается старым кодом, данные книги остаются)
+git checkout backup-before-ripa1603-2026-12-22 -- app.js app.css index.html
+git commit -m "Откат кода сайта к backup-before-ripa1603-2026-12-22"
+git push origin main
+
+# данные Рипы 1603 (в клоне nfhours/ripa-1603 на ветке main)
+git fetch origin --tags
+git restore --source=backup-before-ripa1603-2026-12-22 --staged --worktree -- .
+git commit -m "Откат данных к backup-before-ripa1603-2026-12-22"
+git push origin main
+```
+
+Принудительный сброс `main` (`git reset --hard` + `git push --force`) без прямой просьбы владельца не делать.
+
+После пуша GitHub Pages обновляется за 1–2 минуты. Проверка библиотеки: `curl -s https://library.94hours.com/index.html | grep -o 'app.js?v=[0-9]*'` (в метке `v=279`). Проверка данных: `curl -s https://nfhours.github.io/ripa-1603/entries.json | grep -c text_ru` (в метке `0`).
