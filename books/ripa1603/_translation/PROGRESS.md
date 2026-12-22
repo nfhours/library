@@ -18,8 +18,8 @@
 | b05 | r139–r170 | 32 | 46748 | готово | 124 (105/1/0; итальянский 18) | 8 (r139 «?», r140 cupidine ceci и tibi … Verè, r147 labijs, deprauarier с разбиением стиха, sēper, r164 concordes; r170 {dell egioie|delle gioie}); остальное — так напечатано. Попутно в pages исправлены места b06 (0148, 0154, 0172) | library b37ebaaf; ripa-1603 70c559b |
 | b06 | r171–r202 | 29 | 47748 | готово | 111 (93/0/1; итальянский 17) | 13: ошибки чтения 8 (r171 perciòche, r176 sorte и alli 23., r185 e la luna, r192 palla à vento, gonfiato., si comprende, r200 cap.10.) + по errata книги 5 в r192 ({deya|della}, {sciolta|scossa}, {seppulto|sepolto}, {modi|nodi}, {nodi|modi}) | library 17fe0fe9; ripa-1603 4718dcc |
 | b07 | r203–r246 | 40 | 44335 | готово | 102 (73/1/1; итальянский 27) | 8 (r203 cõ … spada, r212 frà, r213 le corna, r217 perit, r218 foglie, r232 tẽga, r240 vti, r246 deue); 12 мест из errata книги — перевод по исправлению, разметка {…|…} в сквозной проверке | library 26e3d428; ripa-1603 173603d |
-| b08 | r247–r287 | 40 | 43404 | готово | 78 (65/0/0; итальянский 13) | 4 места: r254 ranto (ложная разметка {ranto|tanto} шага 1 снята), r274 Phariæ/Pharijs/Phariam, geres, {Quæ|Quod} по errata; исходники обновлены после сквозной проверки 1 (r248, r261, r274) | library: этот коммит; ripa-1603 53b41c1 |
-| b09 | r288–r305 | 18 | 49941 | ожидает | | | |
+| b08 | r247–r287 | 40 | 43404 | готово | 78 (65/0/0; итальянский 13) | 4 места: r254 ranto (ложная разметка {ranto|tanto} шага 1 снята), r274 Phariæ/Pharijs/Phariam, geres, {Quæ|Quod} по errata; исходники обновлены после сквозной проверки 1 (r248, r261, r274) | library e6ce2c17; ripa-1603 53b41c1 |
+| b09 | r288–r305 | 18 | 49941 | готово | 102 (84/0/0; итальянский 18) | 7: r296 heret, r297 греческий стих по печати, строка Сенеки дочитана, saranno, Pros. + {de vap.|de rap.} по errata, r298 canis & variæ, Solu[?]r[?]t | library: этот коммит; ripa-1603 717309a |
 | b10 | r306–r346 | 40 | 49169 | ожидает | | | |
 | b11 | r347–r356 | 10 | 48182 | ожидает | | | |
 | b12 | r357–r373 | 17 | 48967 | ожидает | | | |

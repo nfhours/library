@@ -5535,7 +5535,7 @@ Si fà giouane,& bello,perche per se stesso,senza ragioni,ò sologismi,alletta c
 L'hasta,& il Cornucopia, & la Corona d'Alloro significano le trè cagioni principali,onde gl'huomini sogliono essere honorati, cioè, la scienza , la ricchezza,& l'armi , & l'alloro significa la scienza, perche come questo albero hà le foglie perpetuamente verdi,ma amare al gusto,così la scienza,se bene fà immortale la fama di chi la possiede , nondimeno non si acquista senza molta fatica,& sudore. Però disse Esiodo , che le Muse gli haueuano donato vno scettro di lauro,essendo egli in bassa fortuna,per mezo delle molte fatiche ariuato alla scienza delle cose, & alla immortalità del suo nome .
 
 [ЗАГОЛОВОК: Honore.]
-[ИНИЦИАЛ: H]Vomo d'aspetto venerãdo,& coronato di palma,con vn collar d'oro al collo,& manigli medesimamẽte d'oro alle braccia, nella man destra terrà vn'asta, & nella sinistra vno scudo , nel quale siano dipinti due Tempij co'l motto : *Hic terminus hæret,* alludendo à tempij di Marcello detti da noi poco inanzi .
+[ИНИЦИАЛ: H]Vomo d'aspetto venerãdo,& coronato di palma,con vn collar d'oro al collo,& manigli medesimamẽte d'oro alle braccia, nella man destra terrà vn'asta, & nella sinistra vno scudo , nel quale siano dipinti due Tempij co'l motto : *Hic terminus heret,* alludendo à tempij di Marcello detti da noi poco inanzi .
 Si corona di Palma, perche quest'Albero , come scriue Aulo Gellio nel 3. lib. delle Notti Attiche è segno di Vittoria, perche , se si pone sopra il suo legno qualche peso ancor che graue, non solo non cede,ne si piega,ma s'inalza,& essendo l'Honore, figliuolo della Vittoria ,come scriue il Boccaccio nel 3.della Geonologia de Dei,conuien che sia ornato dell'insegne della Madre .
 
 Колонтитул: 202 ICONOLOGIA
@@ -5577,7 +5577,7 @@ Et il Boccaccio nel libro quarto, della Geonologia delli Dei , dice che l'hore s
 
 detto il tempo,percioche per lo camino del Sole con certo spatio di tempo vengono à formarsi , & successiuamente l'vna dopo l'altra, fanno che la notte passa , & il giorno giunge , nel quale il Sole entra dalla successione di esse , essendogli dall'hore del giorno aperte le porte del Cielo , cioè il nascimento della luce del quale offitio dell'hore fà mentione Homero , & dice che sono soprastanti alle porte del Cielo , & che ne hanno cura con questi versi .
 αὐτόμαται δὲ πύλαι μύκον οὐρανοῦ ἃς ἔχον ὧραι
-τῆς ἐπιτέτραπτο μέγας οὐρανὸς ὕλη μπόλος [?]
+τῆς ἐπιτέτραπτυ μέγας οὐρανὸς οὖλυ μπόςε.
 *Spōte fores patuerūt cœli quas seruabant horæ* *Quibus cura est magnū cœlū,et Olympus.*
 Il qual luoco Homero imitando Ouidio dice che l'hore hanno cura delle porte del Cielo insieme con Giano .
 *Præsideo foribus⁹ cœli cum mitibus horis.*
@@ -5587,7 +5587,7 @@ Volendo noi dunque dar principio à questa pittura, faremo che la prima hora sia
 Sarà vestita d'habito succinto , & di color incarnato con l'ali à gli homeri , stando però in atto gratioso , e bello di volare.
 Terrà con la destra mano ( ouero doue parerà all'accorto pittore , che sia il suo luoco proprio ) il segno del Sole [знак] dritto , & eminente : ma che sia grande , & visibile , & con la sinistra vn bel mazzo di fiori , rossi , & gialli in stato di cominciarsi ad aprire .
 Si dipinge giouane , bella , ridente , & con fiori nella guisa che dicemmo , percioche allo spuntar de'chiari , & risplendenti raggi del Sole , la natura tutta si rallegra , & gioisce , ridono i prati s'aprono i fiori, & i vaghi augelli sopra i verdeggianti rami, con il soauissimo canto fanno festa, e tutti gl'altri animali mostrano piacere , & allegrezza , il che benissimo descriue Seneca nel primo choro , in Hercole furente con questi versi :
-*Iam [?] equis*
+*Iam cæruleis euectus equis*
 *Titan , summum prospicit oetan,*
 *Iam Cadmæis inclyta baccis*
 *Asperſa die , dumeta rubent*
@@ -5652,7 +5652,7 @@ Et se bene in ogni giorno della settimana ciaschedun'hora hà particolar segno d
 
 è misura del tempo, e questo basterà , per dichiaratione de i segni, si per questa prima hora che habbiamo descritta , come anco per il restante.
 [ЗАГОЛОВОК: HORA SECONDA.]
-[ИНИЦИАЛ: F]ANCIVLLA ancor'ella con l'ale aperte in atto di volare, hauerà i capelli di forma,e colore come la prima : ma quelli dauanti non faranno tanto biondi , l'habito sarà succinto,di color d'oro, ma circondato d'alcuni piccioli nuuoletti , & nebbia, essendo che in quest'hora il Sole,tira à se i vapori della terra,più,ò meno,secondo l'humidità del tempo passato,& à quest'hora volse alludere Lucano nel 5.della guerra di Farsaglia.
+[ИНИЦИАЛ: F]ANCIVLLA ancor'ella con l'ale aperte in atto di volare, hauerà i capelli di forma,e colore come la prima : ma quelli dauanti non saranno tanto biondi , l'habito sarà succinto,di color d'oro, ma circondato d'alcuni piccioli nuuoletti , & nebbia, essendo che in quest'hora il Sole,tira à se i vapori della terra,più,ò meno,secondo l'humidità del tempo passato,& à quest'hora volse alludere Lucano nel 5.della guerra di Farsaglia.
 *Sed nocte fugata læsum nube diem iubar extulit .*
 Et Sil.Ital.lib.5.
 *Donec flammiferum tollētes æquore currum*
@@ -5660,7 +5660,7 @@ Et Sil.Ital.lib.5.
 *Diluerat nebulas Titan sensimque fluebat*
 *Caligo in terras nitido resoluta sereno*
 *Mollis erat tellus rorata mane pruina.*
-Claud.2.de vap.Prof.
+Claud.2.de rap.Pros.
 *Nondū pura dies tremulis vibratur in vndis*
 *Ardor,& errantes ludunt per cærula flāmæ*
 *Dum matutinis præsudat solibus aer*
@@ -5823,7 +5823,7 @@ Lege tamen certa, si nullos contigit illic
 Ore cibos; nam sic parcarum fœdere pactum est
 Dixerat, at Cereri certum est educere natam.
 Non ita fata sinunt quoniam ieiunia Virgo,
-Solu[?][?][?]t, & cultis dum simplex errat in hortis
+Solu[?]r[?]t, & cultis dum simplex errat in hortis
 Puniceum curua decerpserat arbore pomum
 Sumptaque Pallenti septem de cortice grana
 Presserat ore suo, solusque ex omnibus illud
@@ -5883,7 +5883,7 @@ Sil.Ital.lib.8. Tacito nox atra sopore
 Cuncta per & terras, & lati stagna profundi condiderat.
 Ouid.5.fast.
 Nox vbi iam media est somnusque silentia præbet.
-Et cantu, & varia conticuistis aues.
+Et canis, & variæ conticuistis aues.
 Stat.1.Theb.
 
 Колонтитул: ICONOLOGIA 212
