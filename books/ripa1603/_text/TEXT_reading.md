@@ -3246,7 +3246,7 @@ Il porco da molti scrittori è posto per la crapula, percioche ad altro nõ atte
 [ИНИЦИАЛ: D]ONNA di color rosso nel viso, e nel vestimẽto, di spauentosa guardatura, in cima del capo habbia vn rosignuolo, e con ambi le mani affoghi vn fanciullo nelle fasce: perche grandiss.effetto di crudeltà è l'occidere, chi non nuoce altrui: ma è innocente in ogni minima sorte di delitto. però si dice, che la crudeltà è insatiabil'appetito di male nel punir l'innocenti, rapir'i beni d'altri, offendere, e nõ difendere i buoni, e la giustitia.
 Il vestimento rosso dimostra, che i suoi pensieri sono tutti sanguigni.
 Per lo rosignuolo si viene accennando la fauola di Progne, e di Filomena, vero indicio di crudeltà, onde disse l'Alciato:
-Ecquid Colchi pudet, vel te Progne improba[?]mortē
+Ecquid Colchi pudet, vel te Progne improba?mortē
 Cū volueris proprię prolis amore subit
 [ЗАГОЛОВОК: Crudeltà.]
 [ИНИЦИАЛ: D]Onna ridente vestita di ferruggine, con vn grosso diamante in mezo al petto, che stia ridendo in piedi, cõ le mani appoggiate a i fianchi, e miri vn'incẽdio di case, & occision di fanciulli riuolti nel proprio sãgue.
@@ -3255,8 +3255,8 @@ L'incendio, e l'occisione rimirante col viso allegro, sono i maggior segni di cr
 [ЗАГОЛОВОК: CVPIDITA.]
 [ИНИЦИАЛ: D]ONNA ignuda, c'habbia bendati gl'occhi con l'ali alle spalle.
 La cupidità è vn'appetito fuor della debita misura, ch'insegna la ragione, però gl'occhi bendati sono segno, che non si serue del lume dello intelletto. Lucretio lib. 4. de natura rerum.
-Nam faciunt homines plerumque [?] ne ce[?],
-Et tribuūt ea quæ non sunt tib[?] commoda erè
+Nam faciunt homines plerumque cupidine ceci,
+Et tribuūt ea quæ non sunt tibi commoda Verè
 L'ali mostrano velocità, con le quali essa segue, ciò che sotto spetie di buono, & di piaceuole le si rappresenta.
 Si fa ignuda, perche con grandissima facilità scuopre l'esser suo.
 [ЗАГОЛОВОК: CVRIOSITA.]
@@ -3337,12 +3337,13 @@ La fiamma ci dimostra il desiderio essere vn fuoco del cuore, & della mente, che
 [ИНИЦИАЛ: D]ONNA a sedere con bocca alquanto aperta mostrando la lingua doppia simile a quella del serpe, terrà in capo vn panno nero, tirandolo in fuori parte d'esso, con la sinistra mano in modo, che faccia ombra al viso, & il restante del vestimento sarà di colore della rugine, rotto in più luoghi, hauerà sotto a i piedi vna tromba, & con la destra mano vn pugnale nudo in atto d'offendere.
 Detrattione secondo S. Tomasso 2. 2. quest. 73. art. 4 altro non è, che occulta maledicenza contro la fama, & reputatione altrui.
 A sedere si dipinge, percioche l'otio è potentissima causa della mormoratione, & si suol dire, che chi ben siede, mal pensa.
-La bocca aperta, & la lingua serpentina ne dimostra la prontezza del detratore in dir male di ciascuno, alludendo al detto del Profeta nel salmo 139. che dice: *Acuerunt linguam, sicut serpentes, venenum aspidum sub [?] [?] eorum.*
+La bocca aperta, & la lingua serpentina ne dimostra la prontezza del detratore in dir male di ciascuno, alludendo al detto del Profeta nel salmo 139. che dice: *Acuerunt linguam, sicut serpentes, venenum aspidum sub labijs eorum.*
 L'atto del panno nero sopra il capo, che fa l'ombra alla faccia, significa le proprietà del mormoratore, che è dir male occultamente, & essendo l'effetto d'esso d'offuscare, opprimere, & occultare la riputatione altrui, ò co'l dire, ò co'l tacere, però si dipinge, che calpestri vna tromba, che significa la buona fama d'altrui, & però ben disse Terentio ne. Phormione.
 Nihil est Antipho.
-Quin male narrando possit à p[?]uarier Tu id, quod boni est, excerpis, dicis, quod mali est.
+Quin male narrando possit deprauarier
+Tu id, quod boni est, excerpis, dicis, quod mali est.
 
-Il vestimento rotto, & del colore della ruggine mostra, che la mormoratione regna in huomini bassi, vili, & pusillanimi, & come la ruggine rode il ferro, & altri metalli; così la detrattione consuma la buona estimatione altrui. Plauto in capt. assomigliando i detrattori a i sorci, i quali cercono sempre di rodere l'altrui cibo, così disse: *Quasi mures seper edimus alienū cibū, Vbi res prolatæ sunt, quum rus homines eunt Simul prolatæ res sunt nostris dentibus.*
+Il vestimento rotto, & del colore della ruggine mostra, che la mormoratione regna in huomini bassi, vili, & pusillanimi, & come la ruggine rode il ferro, & altri metalli; così la detrattione consuma la buona estimatione altrui. Plauto in capt. assomigliando i detrattori a i sorci, i quali cercono sempre di rodere l'altrui cibo, così disse: *Quasi mures sēper edimus alienū cibū, Vbi res prolatæ sunt, quum rus homines eunt Simul prolatæ res sunt nostris dentibus.*
 Il tenere il pugnale nudo, con la destra mano in atto d'offendere significa che il detrattore è humicidiale, percioche per quanto è in lui, spoglia l'anima di quella virtù, della quale ella viue, onde il Profeta nel Salmo 56. sopra di ciò così disse.
 Filij hominum dentes eorum arma, & sagittæ, lingua eorum gladius acutus.
 [ЗАГОЛОВОК: DIVOTIONE.]
@@ -3574,7 +3575,7 @@ Illa domus fælix, certis quã frenat habenis
 Prodiga non eris mater,& ipsa vigil
 Quæ caueat nati scopulis ne forte iuuentus
 Allidat sæuis,nec superetur aquis,
-Vt bene concordet,cuncti sua iussa capessant
+Vt bene concordes,cuncti sua iussa capessant
 Vnaque sit varia gente coacta domus
 Si caput auellas migrauit corpore vita,
 Sic sine matre proba quanta ruina domus
@@ -3695,7 +3696,7 @@ Vulcano, & la Dea Vesta furono da gli antichi creduti Dei del fuoco , & da i sap
 [ЗАГОЛОВОК: Terra.]
 [ИНИЦИАЛ: L]A Terra è vn'elemento il più infimo, il più graue , & minimo di tutti, situato in mezo del mondo tra l'vno , e l'altro Polo , per natura graue, & immobile sostenuta dalla propria grauezza, restringendosi verso il centro , quale sta in mezo d'essa , perche tutte le cose graui vanno al centro,& perciò essendo graue,hauendo il centro in se,sta per se stessa intorno al suo centro .
 Hauendosi à far figura , che ne rappresenti la terra , sarà impossibile darli tutte le sue qualità,perche sono infinite,se ne piglierà dunque delle più proprie,& più à proposito nostro con farla
-Donna d'età matura , non molto grande , con vna veste berrettina del color della terra,nella quale vi saranno alcuni rospi,& sopra la detta veste hauerà vn manto verde con diuerse herbette, fiori, & spighe di grano, & vue bianche,e negre,con vna mano terrà vn fanciullo che zinna,& con l'altra abbracciato vn'huomo morto,dall'altra zinna ne scatorirà vn fonte,quale anderà sotto li piedi,nel quale vi saranno diuersi serpenti, sopra la testa terrà vna Città, hauerà al collo dell'oro, & dell egioie alle mani , & a i piedi ancora .
+Donna d'età matura , non molto grande , con vna veste berrettina del color della terra,nella quale vi saranno alcuni rospi,& sopra la detta veste hauerà vn manto verde con diuerse herbette, fiori, & spighe di grano, & vue bianche,e negre,con vna mano terrà vn fanciullo che zinna,& con l'altra abbracciato vn'huomo morto,dall'altra zinna ne scatorirà vn fonte,quale anderà sotto li piedi,nel quale vi saranno diuersi serpenti, sopra la testa terrà vna Città, hauerà al collo dell'oro, & delle gioie alle mani , & a i piedi ancora .
 Si farà donna attempata,per esser come madre di tutta la generatione, d'età matura, per esser creata dal principio del mondo,e da durare sin' al fine,non molto grande,per esser il minimo tra l'altri elemēti,la veste berrettina significa l'istessa terra,có i rospi sopra,perche il rospo viue di terra
 
 Колонтитул: 124 ICONOLOGIA
@@ -3765,7 +3766,7 @@ spronar l'animo al moto delle passioni,o per raffrenarlo,sono necessarij i varij
 La veste di porpora con la corona d'oro in capo, dà chiaro segno,come ella risplende nelle menti di chi l'ascolta, & tiene il dominio degl' animi humani,essendo,che,come dice Platone in Pol. *Oratoria dignitas cum regia dignitate coniuncta est, dum quod iustum est, persuadet, & cum illa Respublicas gubernat.*
 [ЗАГОЛОВОК: Eloquenza.]
 [ИНИЦИАЛ: D]Onna vestita di rosso,con ghirlanda in capo d'herba chiamata iride, nella mano destra tiene vn folgore,& nella sinistra vn libro aperto.
-La ghirlanda della sopradetta herba,significa come narra il Pierio Valeriano nel lib.187.de i suoi Ieroglifici,eloquenza,percioche Homero volendo dimostrare, che gl'ambasciatori Troiani fossero eloquentissimi,disse, che hauessero mangiato l'iride,i fiori della quale , si come sono di varij colori,così l'oratione deue essere vestita,& di più concetti ornata,& iride viene anco detto da gl'antichi l'arco celeste , il quale dicesi essere Dea de l'eloquenza, per essere messaggiera,& ambasciatrice di Giunone .
+La ghirlanda della sopradetta herba,significa come narra il Pierio Valeriano nel lib.187.de i suoi Ieroglifici,eloquenza,perciòche Homero volendo dimostrare, che gl'ambasciatori Troiani fossero eloquentissimi,disse, che hauessero mangiato l'iride,i fiori della quale , si come sono di varij colori,così l'oratione deue essere vestita,& di più concetti ornata,& iride viene anco detto da gl'antichi l'arco celeste , il quale dicesi essere Dea de l'eloquenza, per essere messaggiera,& ambasciatrice di Giunone .
 Per lo libro si mostra , che cosa sia eloquenza , che è l'effetto di molte parole acconcie insieme con arte, & è in gran parte scritta,perche si conserui à posteri , & per lo fulmine si mostra , come narra Pierio Valeriano nel lib. 43. che non con minore forza l'eloquenza d'vn huomo facondo,& sapiente, batte à terra la pertinacia fabricata , & fondata dall'ignoranza nelle menti de gli stolidi prosuntuosi, che il fulmine percuote , & abbatte le torri,che s'inalzano sopra gl'alti edifitij .
 [ЗАГОЛОВОК: Eloquenza.]
 [ИНИЦИАЛ: D]Onna vestita di rosso, nella man destra tiene vn libro, con la sinistra mano alzata , & con l'indice, che è il secondo dito dell'istessa mano steso,& presso à suoi piedi vi sarà vn libro,& sopra esso vn'orologio da poluere,vi sarà ancora vna gabbia aperta con vn papagallo sopra .
@@ -3870,7 +3871,7 @@ Per hauer noi detto,che cosa sia Equinotio,& dichiarato il color del vestimento,
 
 ## Скан 0154 · с. 133
 
-che in essa significa il medesimo di quella di sopra ; solo dirò quello , che significa l'essere di età virile, dico dunque, che con essa si dimostra la perfettione di questo tempo , percioche in esso molti dicono , che il nostro Signore creasse il mondo, à noi basta sapere, che nel mese di Settembre alli 13. fa l'Equinotio , & ne porta l'Autunno con la maturità , e perfettione de i frutti,che per tal significato si mostra,che con la sinistra mano ne tenghi di più forte .
+che in essa significa il medesimo di quella di sopra ; solo dirò quello , che significa l'essere di età virile, dico dunque, che con essa si dimostra la perfettione di questo tempo , percioche in esso molti dicono , che il nostro Signore creasse il mondo, à noi basta sapere, che nel mese di Settembre alli 23. fa l'Equinotio , & ne porta l'Autunno con la maturità , e perfettione de i frutti,che per tal significato si mostra,che con la sinistra mano ne tenghi di più sorte .
 La libra, ouero bilancia è vno de i dodici segni del Zodiaco , nel quale entra il Sole il mese di Settembre, & fassi in questo tempo l'Equinotio , cioè s'vguaglia il giorno con la notte, dimostrandosi con li due globi,metà bianchi per il giorno, & metà negri per la notte , volti per vn contrario all'altro vgualmente pendenti per l'vgualità dell'vso del giorno con la notte .
 [ЗАГОЛОВОК: ERRORE.]
 [ИНИЦИАЛ: H]VOMO quasi in habito di viandante, c'habbia bendati gl'occhi, & vada con vn bastone tentone,in atto di cercare il viaggio,per andare assicurandosi, & questo va quasi sempre con l'ignoranza.
@@ -4328,7 +4329,7 @@ La Fede come vna delle virtù Teologiche tiene in capo l'elmo , per dimostrare ,
 
 [ГРАВЮРА: без подписи]
 Il libro con le tauole di Moise, sono il testamento nuouo , & vecchio insieme , come principal somma di ciò , che si deue credere , che sono li commandamenti di Christo S.N. insieme con quelli della vecchia legge, per conformità del detto suo , che dice: Non sono venuto à destruggere la legge ma adempirla .
-Il cuore in mano con la candela accesa mostra l'illuminatione della mente nata per la Fede , che discaccia le tenebre dell'infedeltà , & dell'ignoranza , dicendo S.Agostino sopra S.Giouanni al capitolo nono : *Cecitas est infidelitas , & illuminatio fides*, però per antica ceremonia nel sacrificio della Messa , & in altri atti Ecclesiastici, si vede l'vso de'lumi , & delle torcie accese, del che diffusamente tratta Stefano Durante, de ritib. Eccl.lib.1.cap.[?].[?]
+Il cuore in mano con la candela accesa mostra l'illuminatione della mente nata per la Fede , che discaccia le tenebre dell'infedeltà , & dell'ignoranza , dicendo S.Agostino sopra S.Giouanni al capitolo nono : *Cecitas est infidelitas , & illuminatio fides*, però per antica ceremonia nel sacrificio della Messa , & in altri atti Ecclesiastici, si vede l'vso de'lumi , & delle torcie accese, del che diffusamente tratta Stefano Durante, de ritib. Eccl.lib.1.cap.10.
 
 Колонтитул: DI CESARE RIPA. FEDE CATTOLICA. 151
 Кустод: FEDE
