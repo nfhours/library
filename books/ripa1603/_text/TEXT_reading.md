@@ -2621,7 +2621,7 @@ La scimia che li porge la cestella, mostra la sozza imitatione per mezo la quale
 Le saette nella destra significano gl'acuti detti, & l'aspre maledicenze, con le quali licentiosamente feriua, & occideua la fama,& riputatione de particolari huomini; onde Horatio nella Poetica parlando della spetie di poesia viene à dire della Comedia vecchia in tal modo.
 *Successit vetus his comædia,non sine multa*
 *Laude,sed in vitium libertas excidit,& vim.*
-*Dignam lege Regi,lex est accepta,chorusq;;*
+*Dignam lege Regi,lex est accepta,chorusq;*
 *Turpiter obticuit sublato iure nocendi.*
 Et il detto Horatio ancora nel lib. 1. de'sermoni, nella Satira quarta così parlò delli Scrittori della Comedia vecchia.
 *Eupolis, atque Cratinius, Aristophanesque Poetæ*
@@ -2854,7 +2854,7 @@ Et l'Anguillara nella traduttione.
 Come depinta nel Palazzo di N.S.à monte cauallo.
 [ИНИЦИАЛ: D]ONNA con due chiaui nella destra mano, & tien con la sinistra vna piramide, nella quale è scritto : *Super hanc petram.*
 [ЗАГОЛОВОК: COSCIENZA.]
-[ИНИЦИАЛ: D]ONNA con vn cuore in mano dinanzi a l' occhi con questo scritto in lettera d'oro: [?], cioè la propria coscienza, stando in piedi in mezo vn prato di fiori, & vn campo di spine.
+[ИНИЦИАЛ: D]ONNA con vn cuore in mano dinanzi a l' occhi con questo scritto in lettera d'oro: οἰ κεῖα [?], cioè la propria coscienza, stando in piedi in mezo vn prato di fiori, & vn campo di spine.
 La coscienza è la cognitione , che ha ciascuno dell'opere, & de'pensieri nascosti, & celati a gl'altri huomini.
 Però si dipinge in atto di riguardare il proprio cuore,nel quale ciascuno tiene occultate le sue secretezze , le quali solo a lui medesimo sono a viua forza palesi.
 Sta con piedi ignudi nel luogo sopradetto,per dimostrare la buona, e cattiua via , per le quali ciascuno caminando, ò con le virtù, ò co'vitij, è atto a sentire l'aspre punture del peccato , come il suaue odore della virtù .
@@ -2946,7 +2946,7 @@ Et però porterà in spalla vn fascio d'instromenti artifitiali, secondo il capr
 [ИНИЦИАЛ: G]Iouanetto di bello aspetto, con faccia ridente, con la ueste dipinta di fiori, in capo terrà vna ghirlanda di mirto, & di fiori insieme intessuti, nella sinistra mano vn vaso pieno di rose, con vn cuore, che si veda tra esse. Stia con l'altra mano in atto di leuarsi i fiori di capo,per fiorirne il detto cuore, essendo proprietà de gl'amanti cercar sempre di far partecipe altrui della propria allegrezza.
 [ЗАГОЛОВОК: Contento.]
 [ИНИЦИАЛ: V]N giouane pomposamente vestito, con spada a lato, haurà gioie, & penne per ornamento della testa, & nella destra mano vno specchio, & con la sinistra un bacile d'argento,appoggiato alla coscia, il quale sarà pieno di monete, & gioie.
-Il contento,dal quale pende quel pocò di felicità, che si gode in questa vita, nasce principalmene dalla cognitione del bene posseduto, perche,chi non conosce il proprio bene ( ancorche sia grandissimo ) non ne può sentire contento, & così restano li suoi meriti fraudati dentro di se stesso .
+Il contento,dal quale pende quel poco di felicità, che si gode in questa vita, nasce principalmene dalla cognitione del bene posseduto, perche,chi non conosce il proprio bene ( ancorche sia grandissimo ) non ne può sentire contento, & così restano li suoi meriti fraudati dentro di se stesso .
 Però si dipinge l'imagine del contento , che guarda se medesima nello specchio,& così si contempla, & si gode ricca, bella, e pomposa di corpo,
 
 Колонтитул: DI CESARE RIPA. 87
@@ -2984,7 +2984,7 @@ Doglia felice,auuenturosa,e rara,
 Che non opprimi il cuor:ma l'alzi al volo
 Nel tuo dolce languire io mi consolo
 Che ben sei tu d'ogni gioir più cara.
-Sebri aspra altrui,pur meco è tuo soggiorno
+Sẽbri aspra altrui,pur meco è tuo soggiorno
 Suaue,e per te fuor d'abisso oscuro
 Erto camin poggiando al Ciel ritorno.
 Così doppò calle spinoso,e duro
@@ -3124,7 +3124,7 @@ Tien poi nell'altra man l'ham'indorato ,
 Con esca pretiosa cruda , e cotta ,
 Che per lo più diuenta pan muffato.
 Ne lasciarò di scriuere il Sonetto del Sig. Marc'Antonio Cataldi , il quale dice a quest'istesso proposito .
-Vn vario stato . vna volubil sorte ,
+Vn vario stato , vna volubil sorte ,
 Vn guadagno dubbioso , vn danno aperto ,
 Vn sperar non sicuro , vn danno certo ,
 Vn con la vita amministrar la morte .
@@ -3137,7 +3137,7 @@ Vn con la vita amministrar la morte .
 ## Скан 0120 · с. 95
 
 Vna prigion di sensi, vn laccio forte,
-Vn vender libertade, d prezzo incerto,
+Vn vender libertade , à prezzo incerto,
 Vn'aspettar mercè contraria al merto,
 E questo, che il vil volgo appella Corte.
 Quiui han gl'adulatori albergo fido
