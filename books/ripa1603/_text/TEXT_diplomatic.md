@@ -10534,7 +10534,7 @@ Il Compasso, mostra, che per preuedere le cose, si deuono misurare le qualità, 
 ## Скан 0435 · с. 414
 
 [ИНИЦИАЛ: D]ONNA con occhi velati, di faccia ridente, tiene con ambi le mani vn Cornucopia, co'l quale sparge oro, & altre cose di grā prezzo.
-Prodighi sono quelli, che donano, & spendono senza guida della ragione le facoltà, & i danari; però hà bendato gl'occhi questa figura, dispensando i beni senza giuditio à chi nō li merita, & lasciando di donare à più degni. Et è brasimeuole non si saper temperare in dar la propria robba, & le proprie ricchezze, che possono esser finestra, & istromento di viuer bene, & beatamente.
+Prodighi sono quelli, che donano, & spendono senza guida della ragione le facoltà, & i danari; però hà bendato gl'occhi questa figura, dispensando i beni senza giuditio à chi nō li merita, & lasciando di donare à più degni. Et è biasmeuole non si saper temperare in dar la propria robba, & le proprie ricchezze, che possono esser finestra, & istromento di viuer bene, & beatamente.
 *Prodigalità.*
 [ИНИЦИАЛ: D]Onna lasciua, vestita riccamente, con bella acconciatura di testa piena di gioie, co'crini molli, come la descriue Dante, portando à canto due gran borse di danari, de quali gitti via gran parte; Si vedano ancora due Arpie, che le rubbino i danari nascostamente, per mostrare, che quelli che stanno presso all'huomo prodigo, mentre egli si occupa in gettar via le proprie facultà, gli mostrano buona cera, & gli fanno riuerenza; il che nota la faccia feminile dell'Arpia; ma nell' intentione lo sprezzano, come huomo, che auuilisce sè stesso, assomigliando la loro intentione al resto del corpo di questo mostro, che è brutto, & puzzolente.
 [ЗАГОЛОВОК: PROMISSIONE.]
@@ -10573,7 +10573,7 @@ Il Timone, ci mostra ancora nel Mare adoprarsi prouidenza in molte occasioni, pe
 [ИНИЦИАЛ: E]T nella Medaglia di Tito, si vede vna Donna con vn timone, & con vn globo, come in vna di Floriano col globo, & con vn'hasta.
 *Prouidenza.*
 [ИНИЦИАЛ: V]NA Donna, che alza ambe le braccia verso il cielo, & si riuolge quasi con le mani giunte verso vna stella, con lettere, *Prouidentia Deorum;* la quale è di Elio Pertinace, come racconta l'Erizzo.
-Fra gl'huomini plebei, la prouidenza, perche immediatamête da Dio, il quale è datore di tutti i beni, & conoscitore di tutte le cose, secondo il detto dell'Apostolo, *Omnis sufficientia nostra ex Deo est;* & non ci prouedendo esso delle cose necessarie, poco, ò nulla vale la prouidenza nostra, che è come la volontà de teneri fanciullini trasportata dal desiderio di caminare, che presto cade; se la forza della nutrice non le sostenta.
+Fra gl'huomini plebei; la prouidenza, perche immediatamête da Dio, il quale è datore di tutti i beni, & conoscitore di tutte le cose, secondo il detto dell'Apostolo, *Omnis sufficientia nostra ex Deo est;* & non ci prouedendo esso delle cose necessarie, poco, ò nulla vale la prouidenza nostra, che è come la volontà de teneri fanciullini trasportata dal desiderio di caminare, che presto cade; se la forza della nutrice non le sostenta.
 *Prouidenza.*
 [ИНИЦИАЛ: S]I vede nella Medaglia di Balbino, vna Donna, che con la sinistra ma-
 
@@ -10867,7 +10867,7 @@ Si dipinge giouane,& che porghi la coppa d'oro nella guisa che dicemmo,percioche
 [ЗАГОЛОВОК: RELIGIONE VERA CHRISTIANA.]
 [ИНИЦИАЛ: D]ONNA di bello aspetto, circondata intorno intorno di splendenti raggi, hauerà il petto bianco, & scoperto,& alle spalle l'ali, sarà vestita con vna veste stracciata,e vile, gli starà vna Croce à lato, terrà nella man dritta alzata verso il cielo vn Libro aperto in modo, che paia vi si specchi, nel quale sia scritto, *Diliges Dominum Deum tuum ex toto corde tuo, & ex tota anima tua, & ex omnibus viribus tuis. Hoc est primum, & maximum mandatum, secundum autem simile huic. Diliges proximum sicut te ipsum. In his duobus mandatis tota lex pendet, & Prophetæ*. Starà appoggiata con la man sinistra in modo, che paia si riposi sopra la banda dritta del tronco trauerso della croce, & dalla banda sinistra di detto tronco, penderà vn freno, & calcarà con li piedi vna morte in terra quiui prostrata, in modo, che sia la Caluaria di essa al piede della Croce. Alla significatione di detta figura, perche tanto bene, & cosi facilmente è stata stesa,& dichiarata da vn bell'ingegno nell'epigramma sequente, non occorre, che vi aggionga altra espositione
 Quænam tam lacero vestita incedis amictu ?
-Religio summi vera [?] soboles.
+Religio summi vera Patris soboles.
 Cur vestitu vilis ? opes contemno caducas
 Quis liber hic ? Patris lex veneranda mei.
 Cur nduum pectus ? decet hoc candoris amicum .
@@ -10971,7 +10971,7 @@ La corona in mano, lo Scettro, & il vaso à piedi, mostrano , che la prima, & pr
 Si deue dipingere quest'huomo rigido, & spauenteuole, essendo il rigore sempre dispiaceuole , & solito ad indur timore ne gli animi de sudditi . Onde la verga di ferro si pone per l'asprezza del castigo,ò di fatti, ò di parole . Perciò S.Paolo minacciando à Colossensi,dimandò se voleuano,che egli andassi à loro con la piaceuolezza, ò pure con la verga di ferro .
 Dipingesi appresso lo Struzzo,per dimostrare,che il Rigore, è ministro della Giustitia punitiua,& che supera per sè stesso qualsiuoglia contrasto.
 [ЗАГОЛОВОК: RIPRENSIONE.]
-[ИНИЦИАЛ: D]ONNA horrida, & armata con corazza , elmo, & spada à canto, nella man destra tiene vn vaso di fuoco, & nella sinistra vn corno,in atto di sonario .
+[ИНИЦИАЛ: D]ONNA horrida, & armata con corazza , elmo, & spada à canto, nella man destra tiene vn vaso di fuoco, & nella sinistra vn corno,in atto di sonarlo .
 La Riprensione, è vn rimprouerare altrui i difetti,à fine che se ne astenga, & però si dipinge horrida , & armata , per generarsi dalla riprensione il timore, & si come l'huomo s'arma di spada, & altri arnesi per ferire il corpo, cosi la riprensione di parole ferisce l'animo .
 Tiene il fuoco in mano, per accender nell'huomo colpeuole, il rossore della vergogna .
 Il corno , è per segno del dispiaceuol suono, generato dalle voci di riprensione .

@@ -327,11 +327,14 @@
 | 0440 | 419 | facciate | facciata | перепутанная буква |
 | 0441 | 420 | Penclope | Penelope | перепутанная буква |
 | 0441 | 420 | il quale al collo | il quale hauerà al collo | прочее |
+| 0441 | 420 | motto | moto | лишняя буква |
+| 0447 | 426 | heuerà | hauerà | перепутанная буква |
 | 0450 | 429 | Nipio | Nibio | перепутанная буква |
 | 0450 | 429 | Cur vestitu vilis ? opes | Cur vestes viles ? pompas | пропущена буква |
 | 0450 | 429 | Cur nduum | Cur nudum | перестановка букв |
 | 0451 | 430 | præmitur | premitur | перепутанная буква |
 | 0456 | 435 | d'habiio | d'habito | перепутанная буква |
+| 0457 | 436 | Percunt | Pereunt | перепутанная буква |
 | 0457 | 436 | presca | pressa | перепутанная буква |
 | 0457 | 436 | ordinarioni | ordinationi | перепутанная буква |
 | 0476 | 455 | cielo | al cielo | прочее |

@@ -10534,7 +10534,7 @@ Il Compasso, mostra, che per preuedere le cose, si deuono misurare le qualità, 
 ## Скан 0435 · с. 414
 
 [ИНИЦИАЛ: D]ONNA con occhi velati, di faccia ridente, tiene con ambi le mani vn Cornucopia, co'l quale sparge oro, & altre cose di grā prezzo.
-Prodighi sono quelli, che donano, & spendono senza guida della ragione le facoltà, & i danari; però hà bendato gl'occhi questa figura, dispensando i beni senza giuditio à chi nō li merita, & lasciando di donare à più degni. Et è brasimeuole non si saper temperare in dar la propria robba, & le proprie ricchezze, che possono esser finestra, & istromento di viuer bene, & beatamente.
+Prodighi sono quelli, che donano, & spendono senza guida della ragione le facoltà, & i danari; però hà bendato gl'occhi questa figura, dispensando i beni senza giuditio à chi nō li merita, & lasciando di donare à più degni. Et è biasmeuole non si saper temperare in dar la propria robba, & le proprie ricchezze, che possono esser finestra, & istromento di viuer bene, & beatamente.
 *Prodigalità.*
 [ИНИЦИАЛ: D]Onna lasciua, vestita riccamente, con bella acconciatura di testa piena di gioie, co'crini molli, come la descriue Dante, portando à canto due gran borse di danari, de quali gitti via gran parte; Si vedano ancora due Arpie, che le rubbino i danari nascostamente, per mostrare, che quelli che stanno presso all'huomo prodigo, mentre egli si occupa in gettar via le proprie facultà, gli mostrano buona cera, & gli fanno riuerenza; il che nota la faccia feminile dell'Arpia; ma nell' intentione lo sprezzano, come huomo, che auuilisce sè stesso, assomigliando la loro intentione al resto del corpo di questo mostro, che è brutto, & puzzolente.
 [ЗАГОЛОВОК: PROMISSIONE.]
@@ -10573,7 +10573,7 @@ Il Timone, ci mostra ancora nel Mare adoprarsi prouidenza in molte occasioni, pe
 [ИНИЦИАЛ: E]T nella Medaglia di Tito, si vede vna Donna con vn timone, & con vn globo, come in vna di Floriano col globo, & con vn'hasta.
 *Prouidenza.*
 [ИНИЦИАЛ: V]NA Donna, che alza ambe le braccia verso il cielo, & si riuolge quasi con le mani giunte verso vna stella, con lettere, *Prouidentia Deorum;* la quale è di Elio Pertinace, come racconta l'Erizzo.
-Fra gl'huomini plebei, la prouidenza, perche immediatamête da Dio, il quale è datore di tutti i beni, & conoscitore di tutte le cose, secondo il detto dell'Apostolo, *Omnis sufficientia nostra ex Deo est;* & non ci prouedendo esso delle cose necessarie, poco, ò nulla vale la prouidenza nostra, che è come la volontà de teneri fanciullini trasportata dal desiderio di caminare, che presto cade; se la forza della nutrice non le sostenta.
+Fra gl'huomini plebei; la prouidenza, perche immediatamête da Dio, il quale è datore di tutti i beni, & conoscitore di tutte le cose, secondo il detto dell'Apostolo, *Omnis sufficientia nostra ex Deo est;* & non ci prouedendo esso delle cose necessarie, poco, ò nulla vale la prouidenza nostra, che è come la volontà de teneri fanciullini trasportata dal desiderio di caminare, che presto cade; se la forza della nutrice non le sostenta.
 *Prouidenza.*
 [ИНИЦИАЛ: S]I vede nella Medaglia di Balbino, vna Donna, che con la sinistra ma-
 
@@ -10686,7 +10686,7 @@ Era la loro vittoriosa Insegna
 In campo verde vn candido Armellino .
 Et la veste verde significherà, che la pudicitia hà per fine la speranza delle cose promessole in premio da Christo N.Sig.
 [ЗАГОЛОВОК: Pudicitia.]
-[ИНИЦИАЛ: D]Onna con vn velo trasparente, che le cuopra la faccia, con habito lungo, & graue ; con la sinistra tiene vn lembo del manto, & con la destra stà in atto di pigliare vna Tortorella,che mostri con picciol motto volare verso lei ; sotto al destro piede tiene vna Testudine, per denotare , che le donne pudiche, & caste deuono stare quanto più possono nelle lor case, & andar rare volte ne'luoghi publici,& frequentati .
+[ИНИЦИАЛ: D]Onna con vn velo trasparente, che le cuopra la faccia, con habito lungo, & graue ; con la sinistra tiene vn lembo del manto, & con la destra stà in atto di pigliare vna Tortorella,che mostri con picciol moto volare verso lei ; sotto al destro piede tiene vna Testudine, per denotare , che le donne pudiche, & caste deuono stare quanto più possono nelle lor case, & andar rare volte ne'luoghi publici,& frequentati .
 La Tortora hauendo persa la sua compagna,secondo che scriuono,tutto il tempo che le resta viue castissima; & però si pone per segno di pudicitia .
 Per lo velo si dà ad intendere quanto la donna casta, & pudica deue sprezzare l'abbellimento della sua persona .
 
@@ -10799,7 +10799,7 @@ La spada, è il rigore,che bisogna adoprare alla ragione , per mantener netto il
 Il freno in bocca del Leone , ci nota il senso soggiogato, & sottomesso ad essa, il quale per sè stesso, è ferocissimo, & indomito .
 Le note de Aritmetica sono poste, perche con queste si fanno le ragioni in detta arte, che prouano le cose reali, come con la ragione, che stà nell'anima, si proua, & si conosce tutto quello, che appartiene al ben nostro .
 [ЗАГОЛОВОК: Ragione.]
-[ИНИЦИАЛ: V]Na Giouane, vestita del color celeste, con clamidetta d'oro, nella destra mano tiene vn'hasta,abbracciando vn'alloro con la sinistra ; dal quale penda vno Scudo con la testa di Medusa depinta nel mezzo d'esso ; heuerà l'elmo in capo con vna fiamma per cimiero .
+[ИНИЦИАЛ: V]Na Giouane, vestita del color celeste, con clamidetta d'oro, nella destra mano tiene vn'hasta,abbracciando vn'alloro con la sinistra ; dal quale penda vno Scudo con la testa di Medusa depinta nel mezzo d'esso ; hauerà l'elmo in capo con vna fiamma per cimiero .
 Già si è detta la ragione del vestimento, & della Clamide dell'oro nelle figure di sopra ; Et perche l'hasta significa l'imperio, ci dà ad intendere la ragione esser la Regina, che commanda in tutto il regno della compostura dell'huomo .
 L'Arbore dell'alloro con la testa di Medusa pendere, da esso, dimostra la vittoria , che hà la ragione de gli inimici contrarij alla virtù, quale gli rende stupidi,come la testa di Medusa,che faceua restare mèdesimamente stupidi quelli,che la guardauano, & leggiamo che Domitiano Imperatore la portaua sempre scolpita nell'armature , & nel sigillo, à fine di mostrarsi vittorioso .
 L'Elmo, nota la fortezza,& la sapienza della ragione, essendo egli quella prudenza nell'anima intellettuale,che discorre i fini delle cose,& quelli che giudica buoni,segue, & fugge i contrarij .
@@ -10867,7 +10867,7 @@ Si dipinge giouane,& che porghi la coppa d'oro nella guisa che dicemmo,percioche
 [ЗАГОЛОВОК: RELIGIONE VERA CHRISTIANA.]
 [ИНИЦИАЛ: D]ONNA di bello aspetto, circondata intorno intorno di splendenti raggi, hauerà il petto bianco, & scoperto,& alle spalle l'ali, sarà vestita con vna veste stracciata,e vile, gli starà vna Croce à lato, terrà nella man dritta alzata verso il cielo vn Libro aperto in modo, che paia vi si specchi, nel quale sia scritto, *Diliges Dominum Deum tuum ex toto corde tuo, & ex tota anima tua, & ex omnibus viribus tuis. Hoc est primum, & maximum mandatum, secundum autem simile huic. Diliges proximum sicut te ipsum. In his duobus mandatis tota lex pendet, & Prophetæ*. Starà appoggiata con la man sinistra in modo, che paia si riposi sopra la banda dritta del tronco trauerso della croce, & dalla banda sinistra di detto tronco, penderà vn freno, & calcarà con li piedi vna morte in terra quiui prostrata, in modo, che sia la Caluaria di essa al piede della Croce. Alla significatione di detta figura, perche tanto bene, & cosi facilmente è stata stesa,& dichiarata da vn bell'ingegno nell'epigramma sequente, non occorre, che vi aggionga altra espositione
 Quænam tam lacero vestita incedis amictu ?
-Religio summi vera [?] soboles.
+Religio summi vera Patris soboles.
 Cur vestes viles ? pompas contemno caducas
 Quis liber hic ? Patris lex veneranda mei.
 Cur nudum pectus ? decet hoc candoris amicum .
@@ -10971,7 +10971,7 @@ La corona in mano, lo Scettro, & il vaso à piedi, mostrano , che la prima, & pr
 Si deue dipingere quest'huomo rigido, & spauenteuole, essendo il rigore sempre dispiaceuole , & solito ad indur timore ne gli animi de sudditi . Onde la verga di ferro si pone per l'asprezza del castigo,ò di fatti, ò di parole . Perciò S.Paolo minacciando à Colossensi,dimandò se voleuano,che egli andassi à loro con la piaceuolezza, ò pure con la verga di ferro .
 Dipingesi appresso lo Struzzo,per dimostrare,che il Rigore, è ministro della Giustitia punitiua,& che supera per sè stesso qualsiuoglia contrasto.
 [ЗАГОЛОВОК: RIPRENSIONE.]
-[ИНИЦИАЛ: D]ONNA horrida, & armata con corazza , elmo, & spada à canto, nella man destra tiene vn vaso di fuoco, & nella sinistra vn corno,in atto di sonario .
+[ИНИЦИАЛ: D]ONNA horrida, & armata con corazza , elmo, & spada à canto, nella man destra tiene vn vaso di fuoco, & nella sinistra vn corno,in atto di sonarlo .
 La Riprensione, è vn rimprouerare altrui i difetti,à fine che se ne astenga, & però si dipinge horrida , & armata , per generarsi dalla riprensione il timore, & si come l'huomo s'arma di spada, & altri arnesi per ferire il corpo, cosi la riprensione di parole ferisce l'animo .
 Tiene il fuoco in mano, per accender nell'huomo colpeuole, il rossore della vergogna .
 Il corno , è per segno del dispiaceuol suono, generato dalle voci di riprensione .
@@ -11001,7 +11001,7 @@ Si veste d'habito semplice,& corto, perche gli habiti riccamenti guar,
 niti, non solo sono nota di superfluità, ma ancora alle volte di licentiosi costumi, & ciò causano la morbidezza, & gli agi di tali habiti nelle persone, che quelli vsano soprabondantemente .
 Il roncietto ancora, è chiara significatione di riforma, percioche si come gl'albori, i rami de quali superfluamente cresciuti sono, con esso si riformano , tagliando via quello che soprabonda, & che toglie all'albero il vigore . Cosi la riforma leua via gl'abusi di quegl'huomini in quelle cose le quali licentiosamente si sono lasciati trascorrere più oltre di quello che comportano le leggi . Il simile ancora si può dire delle forbice, che tagliano le superfluità, come è manifesto à tutti .
 Il libro dinota le leggi,& constitutioni,secondo le quali si deue viuere , & riformare i trasgressori, che se bene quanto à essi le leggi sono perdute, che non le osseruano, anzi fanno il contrario , non però quelle periscono per caso alcuno, come bene dimostrano quelle parole di Lucano nel lib.3. *de bello ciuili*, che dicono .
-Percunt discrimine nullo
+Pereunt discrimine nullo
 Ammissæ leges .
 Et cosi per esso libro si riducono all'vso antico le leggi tralasciate, tanto ne'costumi, come ne gli habiti, & di nuouo si riforma ne gl'huomini la virtù dell'osseruanza, & lo stato di buon reggimento .
 [ЗАГОЛОВОК: EPIGRAMMA.]

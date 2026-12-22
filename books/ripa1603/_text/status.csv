@@ -448,7 +448,7 @@ scan,label,printed_number,state,unclear,engravings,note,method,discrepancies,err
 0447,426,426,done,0,3,,triple,7,1,4,0,0,3,0,0,3,,,
 0448,427,427,done,0,1,,triple,1,1,1,1,0,0,0,0,0,,,
 0449,428,428,done,0,2,,triple,6,1,2,0,3,1,0,0,1,,,
-0450,429,429,done,1,4,,triple,8,3,2,0,0,2,0,0,2,,,
+0450,429,429,done,0,4,,triple,8,3,2,0,0,2,0,0,2,,,
 0451,430,,done,0,2,,triple,3,1,0,0,2,0,0,0,0,,,
 0452,431,431,done,0,0,,triple,8,5,5,0,0,6,0,0,6,,,
 0453,432,,done,0,3,,triple,7,5,3,0,0,4,0,0,4,,,
