@@ -4,6 +4,7 @@
 и поля для сайта.
 
   python3 tools/build_ripa1603.py          — гравюры (img/, thumb/, engravings.json)
+  python3 tools/build_ripa1603.py only 0306_1 0185_1 …  — пересобрать только эти гравюры (остальные файлы не переписываются)
   python3 tools/build_ripa1603.py site     — поля для сайта в entries.json и book.json (см. site() ниже);
                                              запускать после конвейера _text и build_ru.py (поля зависят от text_ru)
 
@@ -35,7 +36,6 @@ TONE_EXC = {
     # проступает текст с оборота — порог выше
     **{n: dict(floor=.50) for n in ("0034_1", "0199_1", "0242_1", "0256_1", "0288_1")},
     **{n: dict(floor=.55) for n in ("0036_1", "0178_1", "0290_1", "0292_1", "0312_1", "0412_1")},
-    "0306_1": dict(floor=.72, pct=92),           # оборот почти так же тёмен, как штрих: полностью порогом не убирается
 }
 
 
@@ -57,7 +57,8 @@ def make_display_ripa1603(bgr, floor=.40, gamma=.85, pct=97, feather=.008):
     return o
 
 
-def main():
+def main(only=None):
+    """only — имена гравюр (<скан>_<k>): пересобрать только их; список engravings.json обновляется целиком."""
     crops = json.load(open(CROPS))
     pm = {r["scan"]: r for r in json.load(open(OUT + "pagemap.json"))}
     ent = json.load(open(OUT + "entries.json"))["items"]
@@ -66,26 +67,30 @@ def main():
         if e.get("page"): by_page.setdefault(str(e["page"]), []).append(e["id"])
     for d in ("img", "thumb"): os.makedirs(OUT + d, exist_ok=True)
     keep, eng = set(), []
-    for key in sorted(crops):
+    scan_of = lambda key: int(re.search(r"(\d{4})[_.]", key).group(1))
+    for key in sorted(crops, key=lambda key: (scan_of(key), key)):   # порядок книги, откуда бы ни был кадр (IA/… или H/…)
         rec = crops[key]
         if rec.get("noPlate") or not rec.get("boxes"): continue
-        scan = int(re.search(r"(\d{4})[_.]", key).group(1))
-        im = Image.open(PH + key).convert("RGB"); W, H = im.size
+        scan = scan_of(key)
+        names = ["%04d_%d" % (scan, k) for k in range(1, len(rec["boxes"]) + 1)]
+        im = Image.open(PH + key).convert("RGB") if only is None or set(names) & set(only) else None
+        if im: W, H = im.size
         for k, b in enumerate(rec["boxes"], 1):
+            name = names[k - 1]; keep.add(name)
+            pr = (pm.get(scan) or {}).get("printed")
+            rec_eng = {"file": name, "scan": scan, "k": k, "printed": pr, "label": b.get("label"), "articles_on_page": by_page.get(str(pr), [])}
+            if only is not None and name not in only:
+                eng.append(dict(rec_eng, size=list(Image.open(OUT + "img/%s.webp" % name).size))); continue
             x0, y0 = round(b["x"] / 100 * W), round(b["y"] / 100 * H)
             x1, y1 = round((b["x"] + b["w"]) / 100 * W), round((b["y"] + b["h"]) / 100 * H)
             c = im.crop((max(0, x0), max(0, y0), min(W, x1), min(H, y1)))
             c.thumbnail((1600, 1600), Image.LANCZOS)
-            name = "%04d_%d" % (scan, k)
             c.save(OUT + "img/%s.webp" % name, quality=80, method=6)
             bgra = make_display_ripa1603(cv2.cvtColor(np.asarray(c), cv2.COLOR_RGB2BGR), **TONE_EXC.get(name, {}))
             d = Image.fromarray(cv2.cvtColor(bgra, cv2.COLOR_BGRA2RGBA))
             d.save(OUT + "img/%s_display.webp" % name, quality=90, alpha_quality=100, method=4)   # как _display Картари и Рипы 1677: 90, альфа без потерь (method=6 — в 75 раз дольше ради 4% размера)
             t = d.copy(); t.thumbnail((240, 360), Image.LANCZOS); t.save(OUT + "thumb/%s_t.webp" % name, quality=55, method=6)
-            keep.add(name)
-            pr = (pm.get(scan) or {}).get("printed")
-            eng.append({"file": name, "scan": scan, "k": k, "printed": pr, "label": b.get("label"),
-                        "articles_on_page": by_page.get(str(pr), []), "size": list(c.size)})
+            eng.append(dict(rec_eng, size=list(c.size)))
     for d, suf in (("img", ""), ("thumb", "_t")):
         for f in os.listdir(OUT + d):
             if not f.endswith(".webp"): continue
@@ -243,4 +248,4 @@ def site():
 
 
 if __name__ == "__main__":
-    site() if sys.argv[1:2] == ["site"] else main()
+    site() if sys.argv[1:2] == ["site"] else main(sys.argv[2:] if sys.argv[1:2] == ["only"] else None)

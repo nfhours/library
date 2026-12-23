@@ -2,6 +2,23 @@
 
 ## Метки отката
 
+### backup-before-ripa1603-crops4
+
+Состояние `main` обоих репозиториев перед заменой четырёх гравюр Рипы 1603 (r362, r227, r350, r592: рамки, для r362 — кадр Heidelberg). Метки есть локально и в `origin`.
+
+- `nfhours/library`: метка `backup-before-ripa1603-crops4` = `55a8c8a2` (код сайта не менялся: app.js v283).
+- `nfhours/ripa-1603`: метка `backup-before-ripa1603-crops4` = `cab402e`.
+
+```sh
+# данные (в клоне nfhours/ripa-1603 на ветке main) — этого достаточно
+git fetch origin --tags
+git restore --source=backup-before-ripa1603-crops4 --staged --worktree -- img thumb engravings.json
+git commit -m "Откат гравюр к backup-before-ripa1603-crops4"
+git push origin main
+# рамки и сборщик (в клоне nfhours/library на ветке main), если нужно
+git restore --source=backup-before-ripa1603-crops4 --staged --worktree -- books/ripa1603/_crops tools/build_ripa1603.py
+```
+
 ### backup-before-ripa1603-tone-2026-12-23
 
 Состояние `main` обоих репозиториев перед выкладкой гравюр Рипы 1603 в тоне библиотеки (`_display`, прозрачные миниатюры). Метки есть локально и в `origin`.
