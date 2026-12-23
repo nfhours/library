@@ -1,0 +1,30 @@
+{
+ "id": "r291",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "Женщина, такая, какой описана Добродетель, со щитом на руке, на котором вырезаны два храма М. Марцелла, Чести и Добродетели, сидящая под дубом, с поднятой вверх правой рукой, показывающая воинские венцы, скипетры, императорские знаки, шляпы, митры и другие украшения достоинства на ветвях дерева, где свиток с девизом «Hinc omnia»; над её головой другой девиз «Me Duce»",
+   "meaning": "Всё это показывает, что от Юпитера, подателя милостей, которому посвящено дерево, или, лучше сказать, от самого Бога можно получить все мирские почести и достоинства под охраной и руководством добродетелей; этому учат два храма М. Марцелла: храм Чести имел вход только через храм Добродетели",
+   "what_en": "A woman such as Virtue is described, with a shield on her arm, on which are carved the two Temples of M. Marcellus, of Honour and of Virtue, sitting under an oak, with her right hand raised on high, showing military crowns, sceptres, imperial ensigns, hats, mitres and other ornaments of dignity on the branches of the tree, where there is a scroll with the motto “Hinc omnia”; above her head another motto “Me Duce”",
+   "meaning_en": "The whole shows that from Jupiter, the giver of graces, to whom the tree is dedicated, or, to put it better, from God Himself, all worldly honours and dignities can be had, under the escort and guidance of the virtues; this is what the two Temples of M. Marcellus teach: the one dedicated to Honour had no entrance except through that of Virtue",
+   "what_frtrans": "Une femme telle que la Vertu est décrite, avec un bouclier au bras, sur lequel sont sculptés les deux temples de M. Marcellus, de l'Honneur et de la Vertu, assise sous un chêne, la main droite levée en haut, montrant des couronnes militaires, des sceptres, des enseignes impériales, des chapeaux, des mitres et d'autres ornements de dignité sur les branches de l'arbre, où se trouve un cartouche avec la devise « Hinc omnia » ; au-dessus de sa tête une autre devise « Me Duce »",
+   "meaning_frtrans": "Le tout montre que de Jupiter, dispensateur des grâces, auquel l'arbre est consacré, ou, pour mieux dire, de Dieu Lui-même, on peut recevoir tous les honneurs et toutes les dignités du monde, sous l'escorte et la conduite des vertus ; c'est ce qu'enseignent les deux temples de M. Marcellus : celui qui était dédié à l'Honneur n'avait d'entrée que par celui de la Vertu"
+  }
+ ],
+ "motifs": [
+  "shield",
+  "temple",
+  "oak",
+  "raised-hand",
+  "crown",
+  "sceptre",
+  "hat",
+  "mitre",
+  "scroll"
+ ],
+ "proposals": [],
+ "notes": "«insegne Imperiali» -> banner сомнительно (знамя?); crown — воинские венцы. Фраза «одета как Добродетель» сохранена как в переводе (одежда не расписана)."
+}

@@ -6920,6 +6920,109 @@
      "боб"
     ]
    }
+  },
+  {
+   "id": "plutus",
+   "ru": "Плутос",
+   "en": "Plutus",
+   "fr": "Ploutos",
+   "category": "персонаж",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "Плутос, бог богатств"
+    ]
+   }
+  },
+  {
+   "id": "planet-sign",
+   "ru": "знак планеты",
+   "en": "planetary sign",
+   "fr": "signe planétaire",
+   "category": "небесное",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "знак Солнца",
+     "знак Луны",
+     "знак Венеры",
+     "знак Меркурия",
+     "знак Марса",
+     "знак Юпитера",
+     "знак Сатурна"
+    ]
+   }
+  },
+  {
+   "id": "chicory",
+   "ru": "цикорий",
+   "en": "chicory",
+   "fr": "chicorée",
+   "category": "растение",
+   "parent": "flower",
+   "children": []
+  },
+  {
+   "id": "hyacinth",
+   "ru": "гиацинт",
+   "en": "hyacinth",
+   "fr": "jacinthe",
+   "category": "растение",
+   "parent": "flower",
+   "children": [],
+   "syn": {
+    "ru": [
+     "цветок гиацинт"
+    ]
+   }
+  },
+  {
+   "id": "poplar-branch",
+   "ru": "ветвь тополя",
+   "en": "poplar branch",
+   "fr": "rameau de peuplier",
+   "category": "растение",
+   "parent": "branch",
+   "children": [],
+   "syn": {
+    "ru": [
+     "тополь"
+    ]
+   }
+  },
+  {
+   "id": "clepsydra",
+   "ru": "клепсидра",
+   "en": "clepsydra",
+   "fr": "clepsydre",
+   "category": "предмет",
+   "parent": "clock",
+   "children": [],
+   "syn": {
+    "ru": [
+     "водяные часы"
+    ]
+   }
+  },
+  {
+   "id": "badger",
+   "ru": "барсук",
+   "en": "badger",
+   "fr": "blaireau",
+   "category": "животное",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "dormouse",
+   "ru": "соня",
+   "en": "dormouse",
+   "fr": "loir",
+   "category": "животное",
+   "parent": null,
+   "children": []
   }
  ]
 }

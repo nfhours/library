@@ -1,0 +1,63 @@
+{
+ "id": "r289",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "what": "Женщина, вооружённая панцирем, шлемом и мечом, с распущенными окровавленными волосами и окровавленными руками, с красным передником под доспехами, на вооружённом коне, с копьём в правой руке, которое она собирается метнуть, и с зажжённым факелом в левой, рядом с колонной",
+   "meaning": "Красный передник означает гнев и неистовство; вооружённый конь — по древнеегипетскому обычаю и по свидетельству Вергилия: кони вооружаются для войны и грозят войной; копьё в правой руке в позе броска у колонны — перед храмом Беллоны стояла военная колонна, и консул, открыв храм Януса, бросал от неё копьё в сторону вражеского народа, чем объявлялась война; зажжённый факел в левой руке — по слову Силия Италика (древние до изобретения труб посылали перед битвой вперёд войск людей с зажжёнными факелами)",
+   "what_en": "A woman armed with a cuirass, helmet and sword, with loose bloodied hair and bloodied hands, with a red apron under the armour, on an armoured horse, with a spear in her right hand, in the act of hurling it, and a lit torch in her left, beside a column",
+   "meaning_en": "The red apron represents anger and fury; the armoured horse, according to the ancient Egyptian custom and the authority of Virgil: horses are armed for war and threaten war; the spear in her right hand, in the act of hurling it, by the column: in front of the temple of Bellona stood a war column, and a consul, after opening the temple of Janus, hurled a spear from it towards the enemy people, whereby war was proclaimed; the lit torch in her left hand, according to Silius Italicus (before trumpets were invented, the ancients sent men with lit torches ahead of the armies before battle)",
+   "what_frtrans": "Une femme armée d'une cuirasse, d'un heaume et d'une épée, les cheveux épars et ensanglantés et les mains ensanglantées, avec un tablier rouge sous l'armure, sur un cheval armé, une lance dans la main droite, dans l'attitude de la lancer, et un flambeau allumé dans la gauche, près d'une colonne",
+   "meaning_frtrans": "Le tablier rouge représente la colère et la fureur ; le cheval armé, selon l'ancienne coutume égyptienne et l'autorité de Virgile : les chevaux s'arment pour la guerre et menacent de guerre ; la lance dans la main droite, dans l'attitude de la lancer, près de la colonne : devant le temple de Bellone se trouvait une colonne guerrière, et un consul, après avoir ouvert le temple de Janus, lançait de là une lance vers le peuple ennemi, ce par quoi la guerre était proclamée ; le flambeau allumé dans la main gauche, selon Silius Italicus (avant l'invention des trompettes, les anciens envoyaient devant les armées, avant la bataille, des hommes avec des flambeaux allumés)"
+  },
+  {
+   "src_par": [
+    8
+   ],
+   "what": "Женщина вооружённая, с дятлом в качестве навершия, с обнажённым мечом в правой руке и щитом в левой, на середине которого нарисована волчья голова",
+   "meaning": "В тексте не толкуется",
+   "what_en": "A woman in armour, with a woodpecker as her crest, with a bare sword in her right hand and a shield in her left, with a wolf's head painted in the middle of it",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Une femme armée, avec un pic pour cimier, une épée nue dans la main droite et un bouclier dans la gauche, avec une tête de loup peinte au milieu de celui-ci",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    10
+   ],
+   "what": "Женщина, устрашающая видом, вооружённая, с зажжённым факелом в руке, идущая; рядом с ней множество золотых и серебряных сосудов и самоцветов, беспорядочно брошенных на землю, среди них совершенно разбитое изображение Плутоса, бога богатств",
+   "meaning": "Брошенные сосуды, самоцветы и разбитое изображение Плутоса, бога богатств, показывают, что война расточает, разрушает и истребляет все богатства не только там, где останавливается, но и там, где идёт и проходит",
+   "what_en": "A woman terrifying to look at, and armed, with a lit torch in her hand, walking; beside her many vessels of gold and silver, and gems thrown in confusion on the ground, among them an image of Plutus, god of riches, all broken",
+   "meaning_en": "The vessels, gems and the broken image of Plutus, god of riches, show that war scatters, ruins and consumes all riches, not only where it halts, but where it walks and passes through",
+   "what_frtrans": "Une femme effrayante à voir, armée, avec un flambeau allumé à la main, en marche ; près d'elle beaucoup de vases d'or et d'argent et de gemmes jetés pêle-mêle à terre, parmi lesquels une image de Ploutos, dieu des richesses, toute brisée",
+   "meaning_frtrans": "Les vases, les gemmes et l'image brisée de Ploutos, dieu des richesses, montrent que la guerre dissipe, ruine et consume toutes les richesses, non seulement là où elle s'arrête, mais là où elle marche et court"
+  }
+ ],
+ "motifs": [
+  "cuirass",
+  "helmet",
+  "sword",
+  "loose-hair",
+  "horse",
+  "spear",
+  "torch",
+  "column",
+  "woodpecker",
+  "shield",
+  "wolf",
+  "vessel",
+  "jewel",
+  "statue",
+  "plutus"
+ ],
+ "proposals": [
+  "plutus"
+ ],
+ "notes": "statue – «изображение» (imagine) Плутоса, материал не назван; plutus – не то же, что pluto: у Рипы прямо «Dio delle ricchezze»"
+}

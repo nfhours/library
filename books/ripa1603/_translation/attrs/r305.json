@@ -1,0 +1,54 @@
+{
+ "id": "r305",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "На медалях Антонина Пия: сидящая женщина с жезлом в левой руке, который она держит немного поодаль от себя, и с патерой, или патеной, в правой руке, протянутой, чтобы подать ею что-нибудь",
+   "meaning": "Жезл она держит поодаль, потому что снисходительность отдаляет строгость Справедливости; патену протягивает вперёд из-за щедрости, проявляемой с почти божественной мощью",
+   "what_en": "On the medals of Antoninus Pius: a seated woman with a staff in her left hand, which she holds a little away from herself, and in her right hand a patera, or patena, extended to offer something with it",
+   "meaning_en": "She holds the staff away, because indulgence keeps away the rigour of Justice; she holds out the patena for the liberality which she shows with almost divine power",
+   "what_frtrans": "Sur les médailles d'Antonin le Pieux : une femme assise, avec un bâton dans la main gauche, qu'elle tient un peu éloigné d'elle, et dans la main droite une patère, ou patène, tendue pour offrir avec elle quelque chose",
+   "meaning_frtrans": "Elle tient le bâton éloigné, parce que l'indulgence éloigne la rigueur de la Justice ; elle tend en avant la patène, par la libéralité qu'elle exerce avec une puissance presque divine"
+  },
+  {
+   "src_par": [
+    6,
+    7
+   ],
+   "what": "На медали Севера: Кибела в башенном венце, стоящая на льве, с копьём в левой руке и молнией в правой, которую она как бы не бросает, а отшвыривает, с надписью «Indulgentia Augustorum»",
+   "meaning": "В тексте не толкуется",
+   "what_en": "On the medal of Severus: Cybele turreted, standing upon a lion, with a spear in her left hand and a lightning bolt in her right, which she appears not to hurl but to cast away, with the inscription “Indulgentia Augustorum”",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Sur la médaille de Sévère : Cybèle couronnée de tours, se tenant sur un lion, avec une lance dans la main gauche et un foudre dans la droite, qu'elle fait mine de ne pas lancer mais de jeter au loin, avec l'inscription « Indulgentia Augustorum »",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    9,
+    10
+   ],
+   "what": "На медали Гордиана: женщина между львом и быком",
+   "meaning": "Снисходительность приручает животных и свирепые души, или смягчает строгость",
+   "what_en": "On the medal of Gordian: a woman between a lion and a bull",
+   "meaning_en": "Indulgence tames animals and fierce spirits, or softens rigour",
+   "what_frtrans": "Sur la médaille de Gordien : une femme au milieu d'un lion et d'un taureau",
+   "meaning_frtrans": "L'indulgence apprivoise les animaux et les âmes féroces, ou adoucit la rigueur"
+  }
+ ],
+ "motifs": [
+  "staff",
+  "patera",
+  "cybele",
+  "mural-crown",
+  "lion",
+  "spear",
+  "lightning",
+  "bull"
+ ],
+ "proposals": [],
+ "notes": ""
+}

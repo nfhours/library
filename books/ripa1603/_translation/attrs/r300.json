@@ -1,0 +1,40 @@
+{
+ "id": "r300",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Красивая женщина с разными цветами на груди и золотой цепью в левой руке",
+   "meaning": "Человечность, которую обычно называют учтивостью, — расположение души, проявляющееся в желании угодить другим; цветы всегда приятны на вид; золотой цепью она благородно связывает души людей, ощущающих на себе чужую дружелюбную учтивость",
+   "what_en": "A beautiful woman with various flowers in her bosom and a golden chain in her left hand",
+   "meaning_en": "Humanity, which we commonly call courtesy, is a certain inclination of the soul that shows itself in order to please others; the flowers are always pleasant to the sight; with the golden chain she nobly binds the souls of persons who feel in themselves the friendly courtesy of others",
+   "what_frtrans": "Une belle femme avec diverses fleurs dans son sein et une chaîne d'or dans la main gauche",
+   "meaning_frtrans": "L'humanité, que nous appelons communément courtoisie, est une certaine inclination de l'âme, qui se montre pour complaire à autrui ; les fleurs sont toujours d'aspect agréable ; avec la chaîne d'or elle lie noblement les âmes des personnes qui sentent en elles-mêmes l'amicale courtoisie d'autrui"
+  },
+  {
+   "src_par": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "what": "Женщина в одежде нимфы, со смеющимся лицом, с собачкой на руках, которая с множеством ласк лижет ей лицо языком, а рядом с ней слон",
+   "meaning": "Человечность состоит в том, чтобы скрывать своё величие и высокое положение ради угождения и удовлетворения людей низшего круга; одежда нимфы — ради смеющейся приятности и ради одобрения благородства; собачка, которую она ласкает, — чтобы одобрить дела соответственно желанию их творца; слон забывает о своём величии, чтобы услужить человеку, от которого желает, чтобы его принимали в расчёт, потому древние показали его как знак человечности",
+   "what_en": "A woman in the dress of a nymph, with a laughing face, with a little dog in her arms which with many caresses goes licking her face with its tongue, and beside her the elephant",
+   "meaning_en": "Humanity consists in dissembling one's greatness and rank, out of complaisance towards, and to satisfy, persons of lower station; the dress of a nymph, for the laughing pleasantness, for the applause of gentleness; the little dog, to which she gives caresses, in order to welcome the works in conformity with the wishes of their authors; the elephant forgets its greatness to serve man, by whom it wishes to be held in regard, and so by the ancients it was shown as a sign of humanity",
+   "what_frtrans": "Une femme en habit de nymphe, au visage riant, avec un petit chien dans les bras qui avec force caresses lui lèche le visage de la langue, et près d'elle l'éléphant",
+   "meaning_frtrans": "L'humanité consiste à dissimuler les grandeurs et les rangs par complaisance et pour la satisfaction des personnes plus basses ; l'habit de nymphe, pour l'agrément riant, pour l'applaudissement de la gentillesse ; le petit chien, auquel elle fait des caresses, pour agréer les œuvres conformément au désir de leur auteur ; l'éléphant oublie sa grandeur pour rendre service à l'homme, par lequel il désire être tenu en compte, et c'est pourquoi il a été montré par les anciens comme indice d'humanité"
+  }
+ ],
+ "motifs": [
+  "flower",
+  "chain",
+  "dog",
+  "elephant"
+ ],
+ "proposals": [],
+ "notes": "Habit de nymphe — одежда, мотив nymphs не ставил."
+}

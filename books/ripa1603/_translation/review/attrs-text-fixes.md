@@ -46,3 +46,10 @@
 | b08 | r274 | fr [5] | et lis les actes, quels qu'ils soient, du père Salviati | et choisis n'importe lesquels des actes du père Salviati | лат. lege здесь «выбирай» (сложи пирамиду и возьми деяния Сальвиати), как в RU и EN | внесено |
 | b08 | r286 | ru [3] | как качество царское и благороднейшее | как для качеств царских и благороднейших | [3] «come à qualità Regali, & nobilissime» — множественное: о Степенности и Чести, не о пурпуре (FR верно) | внесено |
 | b08 | r286 | en [3] | as being a regal and most noble quality | as to regal and most noble qualities | [3] «come à qualità Regali, & nobilissime» — множественное: о Степенности и Чести, не о пурпуре (FR верно) | внесено |
+| скан 0238 | r301 | it [10] | più nocie, | più nociue, | опечатка расшифровки, по скану 0238 | внесено |
+| b09 | r291 | en [2] | A woman dressed as we have described Virtue in its place | A woman such as we have described Virtue in its place | DONNA nel modo, che la virtù… habbiamo descritta: «одета» в итальянском нет (RU и FR верны) | внесено |
+| b09 | r293 | fr [4] | les hypocrites ne se soucient pas d'amaigrir leur corps | les hypocrites ne craignent pas d'amaigrir leur corps | non si curano di estenuare il corpo: им не жаль истощать тело; французская фраза читается как «не заботятся о том, чтобы худеть» (RU и EN верны) | внесено |
+| b09 | r297 | en [5] | whom the great heaven and Olympus are charged to care for | who have charge of the great heaven and Olympus | Quibus cura est magnum caelum et Olympus: Оры заботятся о небе и Олимпе, а не наоборот (RU и FR верны) | внесено |
+| b09 | r298 | en [40] | with the sphere showing the tenth hour | with the hand showing the tenth hour | sfera у часов — стрелка (так и в RU), а не сфера | внесено |
+| b09 | r298 | fr [40] | avec la sphère qui montre la dixième heure | avec l'aiguille qui montre la dixième heure | sfera у часов — стрелка (так и в RU), а не сфера | внесено |
+| b09 | r301 | ru [5] | ясного света Веры | яснейшего света Веры | luce chiarissima; EN и FR верны | внесено |

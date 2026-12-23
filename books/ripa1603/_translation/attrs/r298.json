@@ -1,0 +1,167 @@
+{
+ "id": "r298",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    5
+   ],
+   "what": "Первый час: крылатая девочка с волосами, спереди чёрными, в подобранной одежде разных цветов, со знаком Юпитера в правой руке и нетопырем (vespertilio) в левой",
+   "meaning": "Одежда разных цветов — потому что, когда Солнце зашло на Западе, оно кажется таким из-за отражения своих лучей во многих цветах; нетопырь назван так от вечернего времени (vespertino tempore): это вечер, когда эти животные начинают появляться",
+   "what_en": "The First Hour: a winged girl with hair, black at the front, in a tucked-up dress of various colours, with the sign of Jupiter in her right hand and a bat (vespertilio) in her left",
+   "meaning_en": "Dress of various colours, because when the Sun has set in the West it appears so, through the reflection of its rays in many colours; the bat is so called from the evening time (vespertino tempore): that is, the evening, when these animals begin to appear",
+   "what_frtrans": "Première heure : une fillette ailée avec des cheveux, noirs sur le devant, dans un vêtement retroussé de diverses couleurs, avec le signe de Jupiter dans la main droite et une chauve-souris (vespertilio) dans la gauche",
+   "meaning_frtrans": "Vêtement de diverses couleurs, parce que le Soleil étant couché à l'Occident, il apparaît ainsi, par la réverbération de ses rayons, en maintes couleurs ; la chauve-souris est ainsi nommée d'après le temps du soir (vespertino tempore) : c'est le soir, quand ces animaux commencent à paraître"
+  },
+  {
+   "src_par": [
+    7,
+    10
+   ],
+   "what": "Второй час: крылатая девочка в сером, со знаком Марса в правой руке и совой в левой",
+   "meaning": "Серый цвет — потому что чем дальше Солнце уходит от нашего полушария и проходит по Западу, тем больше по смене часов темнеет воздух (этого, по Рипе, достаточно и для цветов одежды следующих часов); сова — образ ночи, и получает от неё имя (noctua, от ночи)",
+   "what_en": "The Second Hour: a winged girl dressed in grey, with the sign of Mars in her right hand and an owl in her left",
+   "meaning_en": "Grey, because the further the Sun moves away from our hemisphere and passes through the West, the more, as the hours succeed one another, the air grows dark (this, Ripa says, will suffice also for the colours of the garments of the hours that follow); the owl is a figure of night, and takes its name from night (noctua, from night)",
+   "what_frtrans": "Deuxième heure : une fillette ailée vêtue de gris, avec le signe de Mars dans la main droite et une chouette dans la gauche",
+   "meaning_frtrans": "Gris, parce que plus le Soleil s'éloigne de notre hémisphère et passe par l'Occident, plus l'air s'obscurcit par la succession des heures (cela, dit Ripa, suffira aussi pour les couleurs des vêtements des heures qui suivent) ; la chouette est une figure de la nuit, et elle en prend le nom (noctua, d'après la nuit)"
+  },
+  {
+   "src_par": [
+    12,
+    14
+   ],
+   "what": "Третий час: крылатая девочка в сером, более тёмном, чем у предыдущей, со знаком Солнца в правой руке, опущенной как можно ниже, и с филином, или сипухой, ночной птицей, в левой",
+   "meaning": "Рука со знаком Солнца опущена как можно ниже, чтобы показать, что Солнце зашло; филин — животное, которое всегда приносит дурные вести; по Плинию, филин — погребальная птица, чудовище ночи",
+   "what_en": "The Third Hour: a winged girl dressed in grey, darker than the preceding one, with the sign of the Sun in her right hand, held as low as possible, and an eagle owl, or barn owl, a nocturnal bird, in her left",
+   "meaning_en": "The hand with the sign of the Sun is held as low as possible, to show that the Sun has set; the eagle owl is an animal which always tends to bring bad news; according to Pliny, it is a funereal bird, a monster of the night",
+   "what_frtrans": "Troisième heure : une fillette ailée vêtue de gris plus foncé que la précédente, avec le signe du Soleil dans la main droite, tenue aussi basse que possible, et un grand-duc, ou effraie, oiseau nocturne, dans la gauche",
+   "meaning_frtrans": "La main avec le signe du Soleil est tenue aussi basse que possible, pour montrer que le Soleil est couché ; le grand-duc est un animal qui a coutume d'apporter toujours de mauvaises nouvelles ; selon Pline, c'est un oiseau funeste, monstre de la nuit"
+  },
+  {
+   "src_par": [
+    16,
+    17
+   ],
+   "what": "Четвёртый час: крылатая девочка в рыжей одежде, в позе летящей, со знаком Венеры в правой руке и песочными часами в левой",
+   "meaning": "В тексте не толкуется",
+   "what_en": "The Fourth Hour: a winged girl in a tawny dress, in the act of flying, with the sign of Venus in her right hand and an hourglass in her left",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Quatrième heure : une fillette ailée dans un vêtement fauve, dans l'attitude de voler, avec le signe de Vénus dans la main droite et un sablier dans la gauche",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    19,
+    20,
+    21
+   ],
+   "what": "Пятый час: крылатая девочка в одежде рыжего цвета, переходящего в чёрный, со знаком Меркурия в одной руке и пучком мака в другой",
+   "meaning": "Мак — потому что этим растением увенчивается ночь; он обладает свойством усыплять, как ночное действие",
+   "what_en": "The Fifth Hour: a winged girl in a dress of tawny colour verging on black, with the sign of Mercury in one hand and a bunch of poppy in the other",
+   "meaning_en": "Poppy, since with this plant the night is crowned; it has the property of causing sleep, as a nocturnal action",
+   "what_frtrans": "Cinquième heure : une fillette ailée dans un vêtement d'un fauve tirant sur le noir, avec le signe de Mercure dans l'une des mains et une botte de pavot dans l'autre",
+   "meaning_frtrans": "Pavot, parce que de cette plante la nuit se couronne ; il a la propriété de faire dormir, comme opération nocturne"
+  },
+  {
+   "src_par": [
+    25,
+    26,
+    27
+   ],
+   "what": "Шестой час: крылатая девочка в чёрной одежде, со знаком Луны в правой руке и кошкой на левой руке",
+   "meaning": "Чёрный цвет — теперь во всём один цвет, и всё скрыто тьмой; кошка означает Луну (боги, спасаясь от гнева Тифона, приняли в Египте облик животных, и Луна превратилась в кошку); кошка очень изменчива, видит ночью, и свет её глаз растёт или убывает по мере того, как убывает или растёт свет Луны",
+   "what_en": "The Sixth Hour: a winged girl dressed in black, with the sign of the Moon in her right hand and a cat on her left arm",
+   "meaning_en": "Black, because now one colour is on things and all is covered by darkness; the cat signifies the Moon (the gods, fleeing the wrath of Typhon, took animal forms in Egypt, and the Moon changed into a cat); the cat is very changeable, sees by night, and the light of its eyes grows or diminishes according as the light of the Moon wanes or waxes",
+   "what_frtrans": "Sixième heure : une fillette ailée vêtue de noir, avec le signe de la Lune dans la main droite et une chatte sur le bras gauche",
+   "meaning_frtrans": "Noir, parce que déjà une seule couleur est dans les choses et que tout est couvert de ténèbres ; la chatte signifie la Lune (les dieux, fuyant la colère de Typhon, prirent en Égypte la forme d'animaux, et la Lune se changea en chatte) ; la chatte est très changeante, voit la nuit, et la lumière de ses yeux croît ou diminue selon que la lumière de la Lune décroît ou croît"
+  },
+  {
+   "src_par": [
+    30
+   ],
+   "what": "Седьмой час: крылатая девочка в переливчатой одежде, лазурной и чёрной, со знаком Сатурна в правой руке и барсуком на левой руке",
+   "meaning": "Барсук — чтобы показать, что, поскольку этот час приходится на глубину ночи, ни о чём другом не заботятся, кроме сна, как делает это животное",
+   "what_en": "The Seventh Hour: a winged girl in a dress of shot colour, cerulean and black, with the sign of Saturn in her right hand and a badger on her left arm",
+   "meaning_en": "The badger, to show that, this hour being in the depth of the night, one attends to nothing else but sleeping, as this animal does",
+   "what_frtrans": "Septième heure : une fillette ailée dans un vêtement de couleur changeante, céruléen et noir, avec le signe de Saturne dans la main droite et un blaireau sur le bras gauche",
+   "meaning_frtrans": "Le blaireau, pour montrer que, cette heure étant au plus profond de la nuit, on ne s'occupe de rien d'autre que de dormir, comme le fait cet animal"
+  },
+  {
+   "src_par": [
+    34
+   ],
+   "what": "Восьмой час: крылатая девочка в позе летящей, в тёмно-лазурной одежде, со знаком Юпитера в одной руке и соней в другой",
+   "meaning": "Соня — потому что этот час приходится на самый глубокий сон, а соня — сонливое животное",
+   "what_en": "The Eighth Hour: a winged girl in the act of flying, in a dark cerulean dress, with the sign of Jupiter in one hand and a dormouse in the other",
+   "meaning_en": "The dormouse, since this is among the hours of deepest sleep, and the dormouse is a sleepy animal",
+   "what_frtrans": "Huitième heure : une fillette ailée dans l'attitude de voler, dans un vêtement céruléen sombre, avec le signe de Jupiter dans l'une des mains et un loir dans l'autre",
+   "meaning_frtrans": "Le loir, comme cette heure est parmi celles du plus profond sommeil, et que le loir est un animal somnolent"
+  },
+  {
+   "src_par": [
+    37
+   ],
+   "what": "Девятый час: девочка в фиолетовой одежде, крылатая, в позе летящей, со знаком Марса и филином в одной руке",
+   "meaning": "Филин — птица, свойственная ночи",
+   "what_en": "The Ninth Hour: a girl dressed in violet, winged, in the act of flying, with the sign of Mars and an owl in one hand",
+   "meaning_en": "The owl, as a bird proper to the night",
+   "what_frtrans": "Neuvième heure : une fillette vêtue de violet, ailée, dans l'attitude de voler, avec le signe de Mars et un hibou dans une main",
+   "meaning_frtrans": "Le hibou, comme oiseau propre à la nuit"
+  },
+  {
+   "src_par": [
+    39,
+    40
+   ],
+   "what": "Десятый час: крылатая девочка в одежде несколько светлее, чем у предыдущего часа, со знаком Солнца, как у первого часа ночи, и с часами в виде красивого храмика в другой руке, со стрелкой, показывающей десятый час, и колоколом сверху, в который бьют часы",
+   "meaning": "Знак Солнца держится так же и по той же причине, что в первом часе ночи; колокол — потому что звук располагает каждого к своему занятию и зовёт к нему, и особенно в десятый час, когда время сна уже прошло",
+   "what_en": "The Tenth Hour: a winged girl in a dress somewhat lighter than that of the preceding hour, with the sign of the Sun, as for the first hour of the night, and in the other hand a clock in the form of a fine little temple, with the hand showing the tenth hour, and on top the bell for sounding the hours",
+   "meaning_en": "The sign of the Sun is held in the same manner and for the same reason as for the first hour of the night; the bell, since the sound disposes and calls everyone to his occupation, and especially at the tenth hour, the time for sleeping being already past",
+   "what_frtrans": "Dixième heure : une fillette ailée dans un vêtement un peu plus clair que celui de l'heure précédente, avec le signe du Soleil, comme pour la première heure de la nuit, et de l'autre main une horloge en forme de joli petit temple, avec l'aiguille qui montre la dixième heure, et au-dessus la cloche pour sonner les heures",
+   "meaning_frtrans": "Le signe du Soleil est tenu de la même manière et pour la même raison que pour la première heure de la nuit ; la cloche, parce que le son dispose chacun à son occupation et l'y appelle, et surtout à la dixième heure, le temps de dormir étant déjà passé"
+  },
+  {
+   "src_par": [
+    42
+   ],
+   "what": "Одиннадцатый час: крылатая девочка в синей одежде, со знаком Венеры в правой руке и песочными часами в другой, в которых видно деление часа со знаком и то, что песок дошёл до одиннадцатого часа",
+   "meaning": "В тексте не толкуется",
+   "what_en": "The Eleventh Hour: a winged girl dressed in blue, with the sign of Venus in her right hand and in the other hand an hourglass, in which the division of the hour is seen, with the sign, and which shows that the sand has reached the eleventh hour",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Onzième heure : une fillette ailée vêtue de bleu, avec le signe de Vénus dans la main droite et dans l'autre main un sablier, où l'on voit la division de l'heure, avec le signe, et qui montre que le sable est parvenu à la onzième heure",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    44,
+    47
+   ],
+   "what": "Двенадцатый час: крылатая девочка в позе летящей, в лазурной и белой одежде, со знаком Меркурия в правой руке и лебедем под левой рукой",
+   "meaning": "Лазурный и белый цвет — потому что с приближением дня темнота ночи идёт на убыль; лебедь — чтобы показать первые светлые проблески утра перед приходом Солнца, которое, приходя к нам, делает день подобным белизне лебедя, а уходя, так же делает ночь чёрной",
+   "what_en": "The Twelfth Hour: a winged girl in the act of flying, in a dress of cerulean and white, with the sign of Mercury in her right hand and a swan under her left arm",
+   "meaning_en": "Cerulean and white, because as day approaches the darkness of night is in decline; the swan, to show the first glimmers of morning before the Sun arrives, which makes the day like the whiteness of the swan when it comes to us, and on departing likewise makes the night black",
+   "what_frtrans": "Douzième heure : une fillette ailée, dans l'attitude de voler, dans un vêtement céruléen et blanc, avec le signe de Mercure dans la main droite et un cygne sous le bras gauche",
+   "meaning_frtrans": "Céruléen et blanc, parce que, le jour approchant, l'obscurité de la nuit est en déclin ; le cygne, pour montrer les premières blancheurs du matin, avant que le Soleil arrive, lequel fait le jour semblable à la blancheur du cygne quand il vient à nous, et, en partant, fait pareillement la nuit noire"
+  }
+ ],
+ "motifs": [
+  "wing",
+  "bat",
+  "owl",
+  "hourglass",
+  "poppy",
+  "cat",
+  "badger",
+  "dormouse",
+  "bell",
+  "swan",
+  "planet-sign"
+ ],
+ "proposals": [
+  "badger",
+  "dormouse",
+  "planet-sign"
+ ],
+ "notes": "12 вариантов — по часам. Знаки планет и Солнца — не мотивы. Часы-храмик (час 10): temple не ставил (предмет — часы). Ворон (час 12) — только сравнение."
+}
