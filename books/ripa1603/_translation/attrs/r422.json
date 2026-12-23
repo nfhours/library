@@ -1,0 +1,49 @@
+{
+ "id": "r422",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    5
+   ],
+   "what": "У Сенеки: страшный пёс, стоящий на страже погибельного царства, с тремя пастями, с головой и шеей, обвитыми змеями, и хвостом — свирепым драконом, который шипит, извивается и весь бьётся",
+   "meaning": "Некоторые говорят, что под Цербером понимается земля, которая пожирает мёртвые тела",
+   "what_en": "In Seneca: a terrible dog that stands guard over the lost kingdom, with three mouths, with his head and neck girt with serpents, and his tail a fierce dragon, which hisses, coils and thrashes all over",
+   "meaning_en": "Some say that Cerberus is to be understood as the earth, which devours dead bodies",
+   "what_frtrans": "Chez Sénèque : un terrible chien qui se tient à la garde du royaume perdu, avec trois gueules, avec la tête et le cou ceints de serpents, et la queue un fier dragon qui siffle, se tord et tout se débat",
+   "meaning_frtrans": "Certains disent que par Cerbère on entend la terre, qui dévore les corps morts"
+  },
+  {
+   "src_par": [
+    3
+   ],
+   "what": "У Аполлодора: так же, как у Сенеки, но с волосами на спине, которые все — змейки",
+   "meaning": "В тексте не толкуется",
+   "what_en": "In Apollodorus: likewise as in Seneca, but with the hairs of his back all little serpents",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Chez Apollodore : de même que chez Sénèque, mais avec les poils du dos qui sont tous de petits serpents",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    4
+   ],
+   "what": "У Данте: зверь жестокий и необычайный, лающий по-собачьи тремя глотками, с багровыми глазами, сальной и чёрной бородой, широким чревом и когтистыми руками, терзающий, глотающий и разрывающий духов",
+   "meaning": "В тексте не толкуется",
+   "what_en": "In Dante: a cruel and strange beast, barking doglike with three throats, with vermilion eyes, a greasy and black beard, a wide belly and clawed hands, scratching, swallowing and quartering the spirits",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Chez Dante : une bête cruelle et étrange, aboyant à la façon des chiens avec trois gorges, avec les yeux vermeils, la barbe onctueuse et noire, le ventre large et les mains griffues, égratignant, engloutissant et écartelant les esprits",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "cerberus",
+  "snake",
+  "dragon",
+  "beard",
+  "talon",
+  "big-belly"
+ ],
+ "proposals": [],
+ "notes": "talon — когтистые руки у Данте"
+}

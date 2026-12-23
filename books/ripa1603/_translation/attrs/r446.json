@@ -1,0 +1,36 @@
+{
+ "id": "r446",
+ "attrs": [
+  {
+   "src_par": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "what": "Женщина, одетая в серый цвет, с несколькими звёздами над головой и с летящим по воздуху нетопырём, с кремнём в левой руке, на котором лежит кусок трута, и с огнивом в правой, которым она показывает, что ударила по этому кремню, так что в воздухе видны многие искры и зажжённый трут; рядом с ней подсвечник со свечой, чтобы её зажечь",
+   "meaning": "Серый цвет одежды показывает склонение света к тьме ночи; звёзды означают первую часть ночи, так как в это время звёзды начинают появляться; летящий нетопырь тоже обозначает это время, потому что это животное, враг света, как только воздух начинает темнеть, выходит из своего убежища и летает вокруг; удар огнивом по кремню — знак того, что она хочет зажечь стоящую рядом свечу, потому что, когда кончается дневной свет, начинают зажигать огни, чтобы ими побеждать тьму ночи и иметь возможность заниматься теми делами, которые в это время подобают",
+   "what_en": "A woman dressed in grey, with some stars above her head and a bat flying in the air, with a flint in her left hand, on which there is a piece of tinder, and with a fire steel in the right, with which she shows that she has struck the said flint, so that many sparks are seen in the air and the tinder is lit; beside her a candlestick with a candle, to be lit",
+   "meaning_en": "The grey colour of the dress shows the decline of the light into the darkness of the night; the stars signify the first part of the night, since at this time the stars begin to appear; the flying bat likewise denotes this time, because this animal, an enemy of the light, as soon as the air begins to grow dark, comes out of its dwelling and goes flying about; the striking of the flint with the fire steel is a sign that she wants to light the candle at her side, because, when the light of the day ceases, lamps begin to be lit, to conquer with them the darkness of the night, so as to be able to attend to the works that suit this time",
+   "what_frtrans": "Une femme vêtue de couleur grise, avec quelques étoiles au-dessus de sa tête et une chauve-souris qui vole dans l'air, avec une pierre à feu dans la main gauche, sur laquelle est un morceau d'amadou, et un briquet dans la droite, avec lequel elle montre avoir frappé cette pierre, de sorte que l'on voit dans l'air beaucoup d'étincelles et l'amadou allumé ; près d'elle un chandelier avec une chandelle, pour l'allumer",
+   "meaning_frtrans": "La couleur grise du vêtement montre le déclin de la lumière vers les ténèbres de la nuit ; les étoiles signifient la première partie de la nuit, du fait qu'en ce temps les étoiles commencent à apparaître ; la chauve-souris qui vole dénote semblablement ce temps, parce que cet animal ennemi de la lumière, dès que l'air commence à s'assombrir, sort de son gîte et va volant alentour ; le coup de briquet sur la pierre est le signe de vouloir allumer la chandelle qui est à côté d'elle, parce que, la lumière du jour cessant, on commence à allumer les lumières, pour vaincre par elles les ténèbres de la nuit, afin de pouvoir s'adonner aux travaux qui conviennent en ce temps"
+  }
+ ],
+ "motifs": [
+  "star",
+  "bat",
+  "flint",
+  "fire-steel",
+  "tinder",
+  "candlestick",
+  "candle"
+ ],
+ "proposals": [
+  "tinder",
+  "candlestick"
+ ],
+ "notes": "В [4] «con la sinistra» дважды в IT; attrs по переводу: огниво в правой."
+}

@@ -1,0 +1,24 @@
+{
+ "id": "r416",
+ "attrs": [
+  {
+   "src_par": [
+    3
+   ],
+   "what": "Фигура отвратительнейшего вида, с руками и ногами хищной птицы и с открытой пастью",
+   "meaning": "Харибда — скала, где вода, крутясь вокруг, много раз поглощает корабли и порой вздымается над горами так, что внушает мореплавателям величайший ужас",
+   "what_en": "A figure of most hideous aspect, with the hands and feet of a bird of prey and with an open mouth",
+   "meaning_en": "Charybdis is a rock where the water, twisting round about, many times swallows ships and sometimes rises above the mountains in such a way that it causes seafarers very great terror",
+   "what_frtrans": "Une figure d'un aspect très laid, avec les mains et les pieds d'un oiseau rapace et la bouche ouverte",
+   "meaning_frtrans": "Charybde est un écueil où l'eau, tourbillonnant alentour, engloutit souvent les navires et parfois s'élève au-dessus des monts de telle sorte qu'elle donne aux navigateurs une très grande épouvante"
+  }
+ ],
+ "motifs": [
+  "monster",
+  "charybdis"
+ ],
+ "proposals": [
+  "charybdis"
+ ],
+ "notes": "monster: в самой статье слово «чудовище» не стоит, оно в r415 [6]; talon не привязан: руки и ноги хищной птицы, когти не названы"
+}

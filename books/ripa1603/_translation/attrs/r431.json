@@ -1,0 +1,30 @@
+{
+ "id": "r431",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    5,
+    6,
+    7
+   ],
+   "what": "Изящные девицы с обнажёнными руками, ногами и ступнями, со светлыми блестящими волосами, словно из серебра и хрусталя, рассыпанными по плечам; у каждой на голове венок из листьев тростника, а под левой рукой урна, из которой выходит вода",
+   "meaning": "Обнажённые руки, ноги и ступни означают простоту вод, так как это стихия без смешения; светлые, блестящие и рассыпанные волосы — текущие воды; сосуд и венок из тростника — знак их власти над водами, по той же причине, по какой рекам дают урны и венки",
+   "what_en": "Graceful maidens with arms, legs and feet bare, with hair shining and clear as if of silver and crystal, scattered over their shoulders; each has on her head a wreath of reed leaves, and under her left arm an urn from which water pours",
+   "meaning_en": "The bare arms, legs and feet signify the simplicity of waters, being an element without mixture; the clear, shining and scattered hair signifies running waters; the vessel and the wreath of reeds are a sign of their power over waters, for the same reason for which urns and wreaths are given to rivers",
+   "what_frtrans": "Des demoiselles élégantes aux bras, aux jambes et aux pieds nus, aux cheveux brillants et clairs comme d'argent et de cristal, répandus sur les épaules ; chacune a sur la tête une guirlande de feuilles de roseau et, sous le bras gauche, une urne d'où sort de l'eau",
+   "meaning_frtrans": "Les bras, les jambes et les pieds nus signifient la simplicité des eaux, étant un élément sans mélange ; les cheveux clairs, brillants et répandus signifient les eaux courantes ; le vase et la guirlande de roseaux sont en signe de leur pouvoir sur les eaux, pour la raison pour laquelle on donne les urnes et les guirlandes aux fleuves"
+  }
+ ],
+ "motifs": [
+  "barefoot",
+  "reed-wreath",
+  "urn",
+  "water",
+  "loose-hair",
+  "nymphs"
+ ],
+ "proposals": [],
+ "notes": "сомнительно: loose-hair (волосы рассыпаны по плечам)."
+}

@@ -1,0 +1,38 @@
+{
+ "id": "r420",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Грязные и зловонные птицы",
+   "meaning": "Посланы в мир в наказание Финею, царю Аркадии, ослепившему двух своих сыновей; их называли псами Юпитера, потому что это те же, что Фурии, изображаемые в аду с собачьим лицом; говорят, что эти птицы терпят вечный голод, подобно скупцам",
+   "what_en": "Filthy and stinking birds",
+   "meaning_en": "Sent into the world as a punishment for Phineus, king of Arcadia, who had blinded two of his sons; they were called hounds of Jupiter, because they are the same as the Furies depicted in hell with a dog's face; it is said that these birds have perpetual hunger, in the likeness of the avaricious",
+   "what_frtrans": "Des oiseaux sales et fétides",
+   "meaning_frtrans": "Envoyées au monde pour châtier Phinée, roi d'Arcadie, qui avait aveuglé deux de ses fils ; elles furent appelées chiens de Jupiter, parce qu'elles sont les mêmes que les Furies représentées dans l'enfer avec un visage de chien ; on dit que ces oiseaux ont une faim perpétuelle, à la ressemblance des avares"
+  },
+  {
+   "src_par": [
+    2
+   ],
+   "what": "У Ариосто: семь в одном строю, у всех женские лица, бледные и увядшие, исхудавшие и иссохшие от долгого голода; с большими, уродливыми и гадкими крыльями, хищными руками, загнутыми и скрюченными когтями, огромным зловонным чревом и длинным хвостом, как у змеи, что извивается и развивает кольца",
+   "meaning": "В тексте не толкуется",
+   "what_en": "In Ariosto: seven in one band, all with a woman's face, pale and deathly, thin and dried up from long hunger; with great, misshapen and ugly wings, rapacious hands, curved and twisted nails, a big and foul belly, and a long tail like a serpent's that coils and uncoils",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Chez l'Arioste : sept en une troupe, toutes avec un visage de femme, pâles et blêmes, amaigries et desséchées par une longue faim ; avec de grandes ailes difformes et laides, des mains rapaces, des ongles recourbés et tordus, un ventre grand et fétide, et une longue queue comme celle d'un serpent qui s'enroule et se dénoue",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "bird",
+  "wing",
+  "talon",
+  "harpy",
+  "big-belly"
+ ],
+ "proposals": [],
+ "notes": "talon — «l'vgne incurue, e torte» у Ариосто: ногти или когти"
+}

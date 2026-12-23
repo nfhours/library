@@ -1,0 +1,54 @@
+{
+ "id": "r444",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Женщина, богато одетая в тогу, со звездой на голове и со скипетром в руке",
+   "meaning": "Длинную одежду у римлян не дозволялось носить неблагородным; звезда означает блеск души, скипетр — удобства тела: поступок благородной души — сначала склоняться к блеску души, потом к удобствам тела; знатность рождается от добродетели ясной и сияющей души и легко сохраняется посредством мирских богатств",
+   "what_en": "A woman richly dressed in a toga, with a star on her head and a sceptre in her hand",
+   "meaning_en": "Among the Romans the long robe was not permitted to be worn by those who were not noble; the star signifies the splendours of the spirit, the sceptre the comforts of the body: it is the action of a noble spirit to incline first to the splendours of the spirit, then to the comforts of the body; nobility is born of the virtue of a bright and shining spirit, and is easily preserved by means of worldly riches",
+   "what_frtrans": "Une femme richement vêtue de la toge, avec une étoile sur la tête et un sceptre à la main",
+   "meaning_frtrans": "Chez les Romains, il n'était pas permis aux non-nobles de porter la robe longue ; l'étoile signifie les splendeurs de l'âme, le sceptre les commodités du corps : c'est l'action d'une âme noble de s'incliner d'abord vers les splendeurs de l'âme, puis vers les commodités du corps ; la noblesse naît de la vertu d'une âme illustre et resplendissante et se conserve facilement au moyen des richesses mondaines"
+  },
+  {
+   "src_par": [
+    6,
+    7,
+    8
+   ],
+   "what": "На медали Геты: женщина в строгом одеянии, с копьём в правой руке, а в левой с изваянием Минервы",
+   "meaning": "Строгость одеяния означает строгие манеры и нравы, которые требуются в благородном человеке; копьё и изваяние Минервы показывают, что благодаря славе либо наук, либо оружия знатность приобретается: Минерва, по мнению поэтов, покровительница тех и других равно, так как она родилась из головы Юпитера, а голова — это рассуждение и разум, посредством которых они обретают доблесть и славу",
+   "what_en": "On a medal of Geta: a woman in a dignified dress, with a spear in her right hand and in her left the statue of Minerva",
+   "meaning_en": "The dignity of the dress signifies the grave manners and customs that are required in the noble person; the spear and the statue of Minerva show that nobility is acquired through the fame either of the sciences or of arms: Minerva is protectress of both alike, according to the belief of the poets, because she was born from the head of Jupiter, which is the discourse and the intellect, by means of which these men have valour and fame",
+   "what_frtrans": "Sur une médaille de Geta : une femme en vêtement grave, avec une lance dans la main droite et, dans la gauche, le simulacre de Minerve",
+   "meaning_frtrans": "La gravité du vêtement signifie les manières et les mœurs graves que l'on recherche chez la personne noble ; la lance et le simulacre de Minerve montrent que c'est par la renommée, soit des sciences, soit des armes, que la noblesse s'acquiert : Minerve est, selon la croyance des poètes, la protectrice des uns comme des autres, pour être née de la tête de Jupiter, qui est le raisonnement et l'entendement, par le moyen desquels ceux-ci ont la valeur et la renommée"
+  },
+  {
+   "src_par": [
+    10,
+    11,
+    12
+   ],
+   "what": "Женщина зрелых лет, по лицу довольно крепкая и хорошо сложённая, скромно одетая в чёрное, с двумя венцами в руке: один золотой, другой серебряный",
+   "meaning": "Зрелый возраст — чтобы показать, что ни начала знатности, ни конец, который был бы отмечен старческим возрастом, то есть древность родов, не сохраняющая ничего, кроме имени, нельзя назвать истинной знатностью, как отмечает Арниджо; чёрное платье подобает благородному, чтобы показать, что и без блеска одежд он ясен и славен сам по себе; два венца обозначают блага души и блага тела, которые вместе составляют знатность",
+   "what_en": "A woman of mature age, showing in her face a certain robustness, and well disposed in body, modestly dressed in black, with two crowns in her hand, one of gold, the other of silver",
+   "meaning_en": "The mature age, to show that neither the beginnings of nobility, nor the end, which would be marked by old age, that is the antiquity of houses, which retains nothing but the name, can be called true nobility, as Arnigio notes; the black dress is fitting for the noble person to show that, without the splendour of garments, he is distinguished and illustrious in himself; the two crowns note the goods of the soul and those of the body, which together make nobility",
+   "what_frtrans": "Une femme d'âge mûr, montrant au visage un air assez robuste et le corps bien disposé, vêtue de noir avec décence, avec deux couronnes à la main, l'une d'or, l'autre d'argent",
+   "meaning_frtrans": "L'âge mûr, pour montrer que ni les commencements de la noblesse, ni même la fin, qui se noterait avec l'âge sénile, c'est-à-dire l'ancienneté des maisons qui ne retient rien d'autre que le nom, ne peuvent être dits vraie noblesse, comme le note Arnigio ; le vêtement noir convient au noble pour montrer que, sans éclat de vêtements, il est illustre et célèbre par lui-même ; les deux couronnes notent les biens de l'âme et ceux du corps, qui ensemble font la noblesse"
+  }
+ ],
+ "motifs": [
+  "star",
+  "sceptre",
+  "spear",
+  "statue",
+  "minerva",
+  "crown"
+ ],
+ "proposals": [],
+ "notes": ""
+}

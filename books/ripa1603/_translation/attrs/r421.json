@@ -1,0 +1,33 @@
+{
+ "id": "r421",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Страшная змея с несколькими головами",
+   "meaning": "В тексте не толкуется",
+   "what_en": "A frightful serpent with several heads",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Un serpent épouvantable avec plusieurs têtes",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    3
+   ],
+   "what": "Гидра с семью головами",
+   "meaning": "Семь голов представляют семь смертных грехов",
+   "what_en": "The hydra with seven heads",
+   "meaning_en": "The seven heads represent the seven mortal sins",
+   "what_frtrans": "L'hydre avec sept têtes",
+   "meaning_frtrans": "Les sept têtes figurent les sept péchés mortels"
+  }
+ ],
+ "motifs": [
+  "hydra",
+  "snake"
+ ],
+ "proposals": [],
+ "notes": "Вариант 2 начинается без подлежащего, как в тексте («её с семью головами»)."
+}

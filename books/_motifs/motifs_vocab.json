@@ -7452,6 +7452,172 @@
      "ветка душицы"
     ]
    }
+  },
+  {
+   "id": "charybdis",
+   "ru": "Харибда",
+   "en": "Charybdis",
+   "fr": "Charybde",
+   "category": "персонаж",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "guidonian-hand",
+   "ru": "гвидонова рука",
+   "en": "Guidonian hand",
+   "fr": "main guidonienne",
+   "category": "предмет",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "музыкальная рука"
+    ]
+   }
+  },
+  {
+   "id": "zephyrus",
+   "ru": "Зефир",
+   "en": "Zephyrus",
+   "fr": "Zéphyr",
+   "category": "персонаж",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "buskin",
+   "ru": "котурн",
+   "en": "buskin",
+   "fr": "cothurne",
+   "category": "предмет",
+   "parent": "boots",
+   "children": [],
+   "syn": {
+    "ru": [
+     "котурны"
+    ]
+   }
+  },
+  {
+   "id": "plectrum",
+   "ru": "плектр",
+   "en": "plectrum",
+   "fr": "plectre",
+   "category": "предмет",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "barbiton",
+   "ru": "барбитон",
+   "en": "barbiton",
+   "fr": "barbiton",
+   "category": "предмет",
+   "parent": "musical-instrument",
+   "children": []
+  },
+  {
+   "id": "fife",
+   "ru": "дудка",
+   "en": "fife",
+   "fr": "fifre",
+   "category": "предмет",
+   "parent": "musical-instrument",
+   "children": [],
+   "syn": {
+    "ru": [
+     "пифаро"
+    ]
+   }
+  },
+  {
+   "id": "juniper-branch",
+   "ru": "ветвь можжевельника",
+   "en": "juniper branch",
+   "fr": "branche de genévrier",
+   "category": "растение",
+   "parent": "branch",
+   "children": [],
+   "syn": {
+    "ru": [
+     "ветка можжевельника"
+    ]
+   }
+  },
+  {
+   "id": "sponge",
+   "ru": "губка",
+   "en": "sponge",
+   "fr": "éponge",
+   "category": "предмет",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "spider",
+   "ru": "паук",
+   "en": "spider",
+   "fr": "araignée",
+   "category": "животное",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "bush",
+   "ru": "куст",
+   "en": "bush",
+   "fr": "buisson",
+   "category": "растение",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "кусты"
+    ]
+   }
+  },
+  {
+   "id": "vervain-branch",
+   "ru": "ветвь вербены",
+   "en": "vervain branch",
+   "fr": "rameau de verveine",
+   "category": "растение",
+   "parent": "branch",
+   "children": [],
+   "syn": {
+    "ru": [
+     "ветка вербены",
+     "вербена"
+    ]
+   }
+  },
+  {
+   "id": "sulphur",
+   "ru": "сера",
+   "en": "sulphur",
+   "fr": "soufre",
+   "category": "предмет",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "tinder",
+   "ru": "трут",
+   "en": "tinder",
+   "fr": "amadou",
+   "category": "предмет",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "candlestick",
+   "ru": "подсвечник",
+   "en": "candlestick",
+   "fr": "chandelier",
+   "category": "предмет",
+   "parent": null,
+   "children": []
   }
  ]
 }

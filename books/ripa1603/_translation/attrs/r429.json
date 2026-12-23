@@ -1,0 +1,29 @@
+{
+ "id": "r429",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    5
+   ],
+   "what": "Грубые женщины без какого-либо убора на голове, с шевелюрой из древесного мха или пуха, какой видно свисающим вокруг ветвей деревьев, вместо волос, в тёмно-зелёной одежде, в сапожках из древесной коры, с ветвью лесного дерева с её плодом в каждой руке: у одной — можжевельника, у другой — дуба, у третьей — цера, и других подобных",
+   "meaning": "Дриады и гамадриады — нимфы лесов и дубов: дриады названы так, потому что проводят жизнь в дубах, гамадриады — потому что рождаются вместе с дубами или погибают вместе с ними; философская тайна этих вымыслов объяснена выше, где говорилось о нимфах вообще",
+   "what_en": "Rough women without any ornament on the head, with a mane of tree moss or down, such as is seen hanging around the branches of trees, instead of hair, in a dark green dress, with buskins of tree bark, with a branch of a wild tree with its fruit in each hand: one of juniper, another of oak, another of Turkey oak, and other similar ones",
+   "meaning_en": "The dryads and hamadryads are nymphs of the woods and of the oaks: the dryads are so named because they spend their life in the oaks, the hamadryads because they are produced together with the oaks or perish with them; the philosophical mystery of these fictions has been explained above, when the nymphs in general were discussed",
+   "what_frtrans": "Des femmes rustiques sans aucun ornement de tête, avec une chevelure de mousse d'arbre ou de duvet, tel qu'on le voit pendre autour des branches des arbres, au lieu de cheveux, dans un vêtement vert sombre, avec des brodequins d'écorce d'arbres, avec une branche d'arbre sauvage avec son fruit dans chaque main : l'une de genévrier, l'autre de chêne, l'autre de chêne chevelu, et d'autres semblables",
+   "meaning_frtrans": "Les dryades et hamadryades sont des nymphes des forêts et des chênes : les dryades sont ainsi nommées parce qu'elles passent leur vie dans les chênes, les hamadryades parce qu'elles sont produites avec les chênes ou périssent avec eux ; le mystère philosophique de ces fictions a été exposé plus haut, quand on a parlé des nymphes en général"
+  }
+ ],
+ "motifs": [
+  "boots",
+  "fruit",
+  "oak-branch",
+  "juniper-branch",
+  "nymphs"
+ ],
+ "proposals": [
+  "juniper-branch"
+ ],
+ "notes": "ветвь цера отдельно не отмечена (branch)"
+}

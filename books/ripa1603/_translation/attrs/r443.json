@@ -1,0 +1,37 @@
+{
+ "id": "r443",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "what": "Женщина, одетая в изодранное и разорванное платье, с растрёпанными волосами, лежащая, с песочными часами, положенными поперёк, в руке или на земле",
+   "meaning": "Растрёпанность и плохая одежда — знак того, что беспечный человек не тщателен в своих делах и вообще всем неприятен; лежание означает желание покоя, от которого происходит этот порок; часы, положенные так, что песок не бежит, обозначают потерянное время",
+   "what_en": "A woman dressed in a garment all torn and ripped, dishevelled, lying down, with an hourglass held askew in her hand or on the ground",
+   "meaning_en": "The dishevelment and the bad dress are a sign that the negligent person is not accomplished in his actions and displeases everyone in general; lying down signifies the desire for rest, from which this vice is caused; the hourglass placed in such a way that the sand does not run denotes lost time",
+   "what_frtrans": "Une femme vêtue d'un habit tout déchiré et rompu, échevelée, couchée, avec un sablier de travers à la main ou à terre",
+   "meaning_frtrans": "Les cheveux en désordre et le mauvais vêtement sont le signe que le négligent n'est pas accompli dans ses actions et déplaît généralement à tous ; le fait d'être couchée signifie le désir de repos, d'où ce vice est causé ; le sablier, posé de manière que le sable ne coule pas, dénote le temps perdu"
+  },
+  {
+   "src_par": [
+    5
+   ],
+   "what": "Она же с черепахой, которая ползёт у неё по одежде",
+   "meaning": "Черепаха — потому что она медлительна и беспечна в своих делах из-за тяжести низости души, которая не даёт ей выйти из её природного убожества",
+   "what_en": "The same, with a tortoise walking up over her dress",
+   "meaning_en": "The tortoise, because she is slow and negligent in her actions, through the weight of baseness of spirit, which does not let her leave her natural sordidness",
+   "what_frtrans": "La même, avec une tortue qui lui marche sur le vêtement",
+   "meaning_frtrans": "La tortue, parce qu'elle est lente et négligente dans ses opérations, à cause du poids de la bassesse de l'âme, qui ne la laisse pas sortir de sa sordidité naturelle"
+  }
+ ],
+ "motifs": [
+  "hourglass",
+  "tortoise",
+  "loose-hair"
+ ],
+ "proposals": [],
+ "notes": "Варианты: черепаха — «si potrà dipingere»; растрёпанность (scapigliata) отмечена как loose-hair — сомнительно."
+}

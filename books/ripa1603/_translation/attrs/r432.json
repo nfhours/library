@@ -1,0 +1,29 @@
+{
+ "id": "r432",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "what": "Старик с длинными космами, густой беспорядочной бородой, нагой и страшный, но вокруг него видна развевающаяся завеса, прикрывающая ему переднюю часть; под одной ногой дельфин, под другой морская раковина, а в руке руль корабля или других судов для плавания по морю",
+   "meaning": "Старик — потому что море древнейшее и ровесник нашей матери-земли; страшный и пугающий — из-за его волнений; полотнище вокруг него служит ему парусом, а руль, который он держит рукой, — орудие, означающее действия мореплавания; они поясняют свойство самого моря; дельфин и раковина производят то же действие, поскольку это животные, которые рождаются и живут в этом широком поле",
+   "what_en": "An old man with long hair and a thick, unkempt beard, naked and dreadful, but around him is seen a fluttering hanging that covers the front parts for him; under one foot a dolphin, under the other a sea shell, and in his hand a rudder of a ship or of other vessels for ploughing the sea",
+   "meaning_en": "The old man — because the sea is most ancient and coeval with our mother earth; dreadful and terrifying — because of its commotions; the sheet around him serves as a sail, and the rudder that he holds in his hand, being instruments signifying the operations of navigating, declare the condition of the sea itself; the dolphin and the shell have the same effect, being animals that are generated and live in this wide field",
+   "what_frtrans": "Un vieillard aux longs crins, à la barbe épaisse, en désordre, nu et horrible, mais autour de lui on voit un rideau flottant qui lui couvre les parties de devant ; sous un pied un dauphin, sous l'autre un coquillage marin, et à la main un gouvernail de navire ou d'autres vaisseaux propres à sillonner la mer",
+   "meaning_frtrans": "Le vieillard — parce que la Mer est très ancienne et contemporaine de notre mère la terre ; horrible et épouvantable — à cause de ses agitations ; le drap autour de lui lui fait voile, et le gouvernail qu'il tient à la main, étant des instruments qui signifient les opérations de la navigation, déclarent la condition de cette mer ; le dauphin et le coquillage font le même effet, étant des animaux qui s'engendrent et vivent dans ce vaste champ"
+  }
+ ],
+ "motifs": [
+  "beard",
+  "nudity",
+  "dolphin",
+  "shell",
+  "rudder"
+ ],
+ "proposals": [],
+ "notes": "сомнительно: sail (полотнище, служащее парусом)."
+}

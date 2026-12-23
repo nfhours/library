@@ -1,0 +1,37 @@
+{
+ "id": "r442",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "Женщина с молотком в правой руке и со связкой гвоздей в левой",
+   "meaning": "Необходимость — бытие вещи таким образом, что она не может быть иначе, и она налагает повсюду, где находится, нерасторжимые узы; потому её уподобляют тому, кто несёт молоток в одной руке, а в другой гвозди: в народе, когда уже не время решать дело советом, говорят, что гвоздь вбит, разумея необходимость действий",
+   "what_en": "A woman with a hammer in her right hand and a bunch of nails in her left",
+   "meaning_en": "Necessity is a being of a thing such that it cannot be otherwise, and wherever it is found it places an indissoluble bond; for this reason she is likened to one who carries the hammer in one hand and the nails in the other, since it is commonly said, when it is no longer time to determine a thing by deliberation, that the nail is driven, meaning the necessity of operations",
+   "what_frtrans": "Une femme avec un marteau dans la main droite et un paquet de clous dans la gauche",
+   "meaning_frtrans": "La nécessité est un être de la chose tel qu'elle ne puisse être autrement, et partout où elle se trouve elle pose un lien indissoluble ; c'est pourquoi on la compare à quelqu'un qui porte le marteau d'une main et les clous de l'autre, puisque l'on dit communément, quand il n'est plus temps de décider une chose par délibération, que le clou est planté, entendant par là la nécessité des opérations"
+  },
+  {
+   "src_par": [
+    5
+   ],
+   "what": "В сочинениях Платона: женщина на высоком пьедестале, с большим веретеном из алмаза",
+   "meaning": "В тексте не толкуется",
+   "what_en": "In the writings of Plato: a woman on a high pedestal, with a great spindle of diamond",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Dans les écrits de Platon : une femme sur un haut piédestal, avec un grand fuseau de diamant",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "hammer",
+  "nail",
+  "pedestal",
+  "spindle",
+  "diamond"
+ ],
+ "proposals": [],
+ "notes": ""
+}

@@ -1,0 +1,24 @@
+{
+ "id": "r418",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "Животное с головой, крыльями и когтями, подобными орлиным, и с остальным телом, задними ногами и хвостом, подобными львиным",
+   "meaning": "Грифон — эмблема Перуджи, родины автора, данная ей некогда армянами; многие говорят, что эти животные водятся в горах Армении",
+   "what_en": "An animal with the head, wings and claws resembling an eagle's, and with the rest of the body, the hind feet and the tail those of a lion",
+   "meaning_en": "The griffin is the device of Perugia, the author's homeland, given to it long ago by the Armenians; many say that these animals are found in the mountains of Armenia",
+   "what_frtrans": "Un animal avec la tête, les ailes et les serres semblables à celles de l'aigle, et avec le reste du corps, les pieds postérieurs et la queue semblables à ceux du lion",
+   "meaning_frtrans": "Le griffon est l'emblème de Pérouse, patrie de l'auteur, qui lui fut donné jadis par les Arméniens ; beaucoup disent que ces animaux se trouvent dans les montagnes de l'Arménie"
+  }
+ ],
+ "motifs": [
+  "griffin",
+  "wing",
+  "talon"
+ ],
+ "proposals": [],
+ "notes": "Орёл и лев как сравнения не привязаны."
+}

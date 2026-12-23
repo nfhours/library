@@ -1,0 +1,485 @@
+{
+ "id": "r424",
+ "attrs": [
+  {
+   "src_par": [
+    5,
+    7,
+    9
+   ],
+   "what": "Клио, девица с лавровым венком, с трубой в правой руке и с книгой в левой, на которой снаружи написано «TVCIDIDES»",
+   "meaning": "Книга «Tucidides» — потому что этой Музе приписывается история, и её следует показать трудами знаменитого историка; лавровый венец показывает, что подобно тому как лавр всегда зелён и сохраняется очень долгое время, так благодаря трудам истории вечно живут дела прошедшие, а равно и нынешние",
+   "what_en": "Clio, a maiden with a laurel wreath, with a trumpet in her right hand and in her left a book, on the outside of which is written “TVCIDIDES”",
+   "meaning_en": "The book “Tucidides” — because history is attributed to this Muse, and it is fitting that this be shown by means of the works of a famous historian; the laurel crown shows that, just as the laurel is always green and lasts a very long time, so through the works of history things past live for ever, as do those of the present",
+   "what_frtrans": "Clio, demoiselle avec une guirlande de laurier, qui tient de la main droite une trompette et de la gauche un livre sur lequel est écrit à l'extérieur « TVCIDIDES »",
+   "meaning_frtrans": "Le livre « Tucidides » — parce que l'histoire est attribuée à cette Muse, et il convient de le montrer par les œuvres d'un historien célèbre ; la couronne de laurier montre que, de même que le laurier est toujours vert et se conserve très longtemps, de même, grâce aux œuvres de l'histoire, les choses passées vivent à jamais, comme aussi les présentes"
+  },
+  {
+   "src_par": [
+    11,
+    13,
+    15
+   ],
+   "what": "Эвтерпа, красивая девушка с головой, обвитой венком из разных цветов, с различными духовыми инструментами в обеих руках",
+   "meaning": "Венок из цветов — потому что древние давали Музам венки из цветов, чтобы выразить радостность значения её имени и действия звука, которым она занимается; духовые инструменты — потому что, по словам большинства, она услаждается тибиями и другими духовыми инструментами",
+   "what_en": "Euterpe, a beautiful young girl with her head girded with a wreath of various flowers, with various wind instruments in both hands",
+   "meaning_en": "The wreath of flowers — because the ancients gave the Muses wreaths of flowers, to express the joyfulness of the meaning proper to her name and the effect of the sound with which she deals; the wind instruments — because most say that she delights in the tibiae and other wind instruments",
+   "what_frtrans": "Euterpe, belle jeune fille à la tête ceinte d'une guirlande de fleurs variées, avec divers instruments à vent dans les deux mains",
+   "meaning_frtrans": "La guirlande de fleurs — parce que les anciens donnaient aux Muses des guirlandes de fleurs, pour exprimer la gaieté propre à la signification de son nom et à l'effet du son dont elle traite ; les instruments à vent — parce que la plupart disent qu'elle se plaît aux tibias et aux autres instruments à vent"
+  },
+  {
+   "src_par": [
+    17,
+    19,
+    20,
+    21
+   ],
+   "what": "Талия, девушка с игривым и весёлым лицом, с венком из плюща на голове, со смешной маской в левой руке и с сокками на ногах",
+   "meaning": "Весёлое, игривое лицо и венок из плюща — в знак её особой власти над комической поэзией; смешная маска означает представление смешного предмета, что свойственно комедии; сокки — обувь, которую в древности носили исполнители комедии",
+   "what_en": "Thalia, a girl with a wanton and cheerful face, with a wreath of ivy on her head, a ridiculous mask in her left hand and the socks on her feet",
+   "meaning_en": "The cheerful and wanton face and the wreath of ivy — as a sign of her pre-eminence over comic poetry; the ridiculous mask signifies the representation of a laughable subject, which is proper to comedy; the socks — footwear that the performers of comedy used to wear in antiquity",
+   "what_frtrans": "Thalie, jeune fille au visage enjoué et gai, avec une guirlande de lierre sur la tête, un masque comique dans la main gauche et les socques aux pieds",
+   "meaning_frtrans": "Le visage gai et enjoué et la guirlande de lierre — en signe de sa prérogative sur la poésie comique ; le masque comique signifie la représentation du sujet plaisant, propre à la comédie ; les socques — chaussures que les acteurs de comédie portaient anciennement"
+  },
+  {
+   "src_par": [
+    23,
+    25,
+    26,
+    27
+   ],
+   "what": "Мельпомена, девица строгого вида и в строгой одежде, с богатым и красивым головным убором, со скипетрами и венцами, поднятыми вверх, в левой руке и с другими скипетрами и венцами, брошенными на землю перед ней, с обнажённым кинжалом в правой руке и с котурнами на ногах",
+   "meaning": "Строгий вид и одежда — потому что таков предмет трагедии, действие, известное по молве или по историям; венцы и скипетры, частью в руке, частью на земле, и обнажённый кинжал означают спад мирского счастья и несчастья людей, потому что трагедия содержит переход от счастья к бедствиям или, наоборот, от бедствий к счастью; котурны — орудия самой трагедии",
+   "what_en": "Melpomene, a maiden of grave aspect and dress, with a rich and lovely headdress, with sceptres and crowns raised on high in her left hand and other sceptres and crowns thrown on the ground before her, with a drawn dagger in her right hand and buskins on her feet",
+   "meaning_en": "The grave aspect and dress — because the subject of tragedy is of such a kind, being an action known by report or by histories; the crowns and sceptres, partly in her hand and partly on the ground, and the drawn dagger signify the decline of the worldly happiness and unhappiness of men, because tragedy contains the passage from happiness to miseries, or the opposite, from miseries to happiness; the buskins — instruments of tragedy itself",
+   "what_frtrans": "Melpomène, demoiselle d'aspect et de vêtement graves, avec une coiffure riche et belle, avec des sceptres et des couronnes levés en l'air dans la main gauche et d'autres sceptres et couronnes jetés à terre devant elle, avec un poignard nu dans la main droite et les cothurnes aux pieds",
+   "meaning_frtrans": "L'aspect et le vêtement graves — parce que le sujet de la tragédie est tel, étant une action connue par la renommée ou par les histoires ; les couronnes et les sceptres, en partie dans la main et en partie à terre, et le poignard nu signifient la chute de la félicité et de l'infélicité mondaines des hommes, parce que la tragédie contient le passage de la félicité aux misères, ou au contraire des misères à la félicité ; les cothurnes — instruments de cette tragédie"
+  },
+  {
+   "src_par": [
+    30,
+    31,
+    32,
+    34,
+    35,
+    36
+   ],
+   "what": "Полигимния, стоящая в позе ораторствующей, с поднятым указательным пальцем правой руки, с головным убором из жемчуга и драгоценных камней разных и красивых цветов, в совершенно белой одежде, с томом в левой руке, на котором написано «SVADERE»",
+   "meaning": "Поза ораторствующей и поднятый указательный палец правой руки показывают, что эта Муза (по мнению некоторых) покровительствует риторам; жемчуг и драгоценные камни вокруг волос означают её дарования и достоинства; белая одежда — чистоту и искренность, которые больше всего другого дают оратору верное доверие к его словам; том с надписью «SVADERE» служит для полного разъяснения сути риторики, так как её последняя цель — убеждать",
+   "what_en": "Polyhymnia, standing in the attitude of an orator, with the index finger of her right hand held up, with a headdress adorned with pearls and jewels of various and lovely colours, in a dress that is all white, with a volume in her left hand on which is written “SVADERE”",
+   "meaning_en": "Standing in the attitude of an orator and holding up the index finger of her right hand shows that this Muse presides (in the opinion of some) over rhetoricians; the pearls and jewels around her hair denote her gifts and virtues; the white dress denotes purity and sincerity, things that give the orator sure credit concerning what he says more than any other thing; the volume with the motto “suadere” serves to declare fully the sum of rhetoric, its final aim being to persuade",
+   "what_frtrans": "Polymnie, se tenant dans l'attitude de discourir, l'index de la main droite levé, avec une coiffure ornée de perles et de joyaux de couleurs variées et belles, dans un vêtement tout blanc, avec un volume dans la main gauche sur lequel est écrit « SVADERE »",
+   "meaning_frtrans": "Se tenir dans l'attitude de discourir et tenir en haut l'index de la main droite montre que cette Muse préside (selon l'opinion de certains) aux rhéteurs ; les perles et les joyaux autour des cheveux désignent ses dons et ses vertus ; le vêtement blanc désigne la pureté et la sincérité, choses qui, plus que toute autre, donnent à l'orateur une confiance sûre dans ce qu'il dit ; le volume portant le mot « suadere » sert à indiquer pleinement la somme de la rhétorique, qui a pour fin dernière de persuader"
+  },
+  {
+   "src_par": [
+    38,
+    40,
+    42
+   ],
+   "what": "Эрато, изящная и весёлая девица с висками, обвитыми венцом из мирта и роз, с лирой в левой руке и плектром в другой; рядом с ней крылатый амурчик с факелом в руке, с луком и колчаном",
+   "meaning": "Венец из мирта и роз — потому что эта Муза занимается любовными вещами, и ей подобают рядом Купидон, мирт и роза, находящиеся под охраной Венеры, матери амуров; лира и плектр даются ей по свидетельству поэта",
+   "what_en": "Erato, a graceful and festive maiden with her temples girded with a crown of myrtle and roses, with a lyre in her left hand and the plectrum in the other; beside her a winged little cupid with a torch in his hand, with a bow and a quiver",
+   "meaning_en": "The crown of myrtle and roses — because this Muse deals with amorous things, and Cupid, the myrtle and the rose are fitting beside her, being under the protection of Venus, mother of the loves; the lyre and the plectrum are given to her on the authority of the poet",
+   "what_frtrans": "Érato, demoiselle gracieuse et enjouée, avec les tempes ceintes d'une couronne de myrte et de roses, avec une lyre dans la main gauche et le plectre dans l'autre ; près d'elle un petit amour ailé avec un flambeau à la main, l'arc et le carquois",
+   "meaning_frtrans": "La couronne de myrte et de roses — parce que cette Muse traite de choses amoureuses, et que Cupidon, le myrte et la rose lui conviennent à ses côtés, étant sous la tutelle de Vénus, mère des amours ; la lyre et le plectre lui sont donnés sur l'autorité du poète"
+  },
+  {
+   "src_par": [
+    44,
+    45,
+    46,
+    47
+   ],
+   "what": "Терпсихора, девица изящного и привлекательного вида, с кифарой, показывая, что играет на ней, в изящной позе танца; на голове венок из перьев разных цветов, среди которых перья сороки",
+   "meaning": "Кифара дана ей по свидетельству поэта; венок из перьев — потому что древние иногда увенчивали Муз перьями разных цветов, показывая ими трофей победы, которую Музы одержали, победив Сирен в пении, а также девять дочерей Пиера и Эврипы, превратив их в сорок; эти перья означают также проворство и движение Музы, так как Терпсихора ведает танцами",
+   "what_en": "Terpsichore, a maiden of graceful and lovely aspect, with a cithara, showing that she is playing it, in a graceful attitude of dancing; on her head a wreath of feathers of various colours, among which are those of magpies",
+   "meaning_en": "The cithara is given to her on the authority of the poet; the wreath of feathers — because the ancients sometimes used to crown the Muses with feathers of various colours, showing by them the trophy of the victory that the Muses had for having defeated the Sirens at singing, and also the nine daughters of Pierus and Euripe, whom they changed into magpies; these feathers also signify the agility and motion of the Muse, Terpsichore presiding over dances",
+   "what_frtrans": "Terpsichore, demoiselle d'aspect gracieux et beau, avec une cithare, comme si elle en jouait, dans l'attitude de danser avec grâce ; sur la tête une guirlande de plumes de couleurs variées, parmi lesquelles se trouvent celles des pies",
+   "meaning_frtrans": "La cithare lui est donnée sur l'autorité du poète ; la guirlande de plumes — parce que les anciens avaient coutume de couronner parfois les Muses de plumes de diverses couleurs, montrant par elles le trophée de la victoire que les Muses eurent pour avoir vaincu les Sirènes au chant, ainsi que les neuf filles de Piéros et d'Euripe, qu'elles changèrent en pies ; ces plumes signifient aussi l'agilité et le mouvement de cette Muse, Terpsichore présidant aux danses"
+  },
+  {
+   "src_par": [
+    49,
+    50,
+    51
+   ],
+   "what": "Урания, с венком из сияющих звёзд, одетая в лазурное, с шаром в руке, изображающим небесные сферы",
+   "meaning": "Венец из звёзд, лазурная одежда и сферический шар даны ей в соответствии с её значением: её называют небесной, так как οὐρανός означает небо",
+   "what_en": "Urania, with a wreath of shining stars, dressed in azure, with a globe in her hand representing the celestial spheres",
+   "meaning_en": "The crown of stars, the azure dress and the spherical globe are given to her in conformity with her meaning: she is called celestial, since οὐρανός means heaven",
+   "what_frtrans": "Uranie, avec une guirlande d'étoiles brillantes, vêtue d'azur, avec un globe à la main représentant les sphères célestes",
+   "meaning_frtrans": "La couronne d'étoiles, le vêtement azur et le globe sphérique lui sont donnés en conformité avec sa signification : elle est appelée céleste, car οὐρανός signifie le ciel"
+  },
+  {
+   "src_par": [
+    53,
+    55,
+    57,
+    58
+   ],
+   "what": "Каллиопа, тоже девушка, с лбом, охваченным золотым кругом, с многими лавровыми венками на левой руке и с тремя книгами в правой руке, на каждой из которых видно своё название: «Odissea», «Ilias», «Eneide»",
+   "meaning": "Золотой круг на лбу — потому что по Гесиоду она самая достойная и первая среди подруг; лавровые венцы показывают, что она создаёт поэтов, так как венцы — их награда и символ поэзии; книги — сочинения самых прославленных поэтов героическим стихом, который приписывается этой Музе",
+   "what_en": "Calliope, a girl too, with her brow girded with a circlet of gold, with many laurel wreaths on her left arm and three books in her right hand, on each of which its own title appears: “Odissea”, “Ilias”, “Eneide”",
+   "meaning_en": "The circlet of gold on her brow — because, according to Hesiod, she is the most worthy and the first among her companions; the laurel wreaths show that she makes poets, these wreaths being their reward and the symbol of poetry; the books are the works of the most illustrious poets in heroic verse, which verse is attributed to this Muse",
+   "what_frtrans": "Calliope, jeune fille elle aussi, avec le front ceint d'un cercle d'or, avec de nombreuses guirlandes de laurier sur le bras gauche et trois livres dans la main droite, sur chacun desquels apparaît son propre titre : « Odissea », « Ilias », « Eneide »",
+   "meaning_frtrans": "Le cercle d'or au front — parce que, selon Hésiode, elle est la plus digne et la première parmi ses compagnes ; les couronnes de laurier montrent qu'elle fait les poètes, celles-ci étant leur récompense et le symbole de la poésie ; les livres sont les œuvres des plus illustres poètes en vers héroïque, vers qui est attribué à cette Muse"
+  },
+  {
+   "src_par": [
+    63
+   ],
+   "what": "На древней медали: Клио с трубой",
+   "meaning": "Труба — чтобы показать хвалы, которые она возглашает за деяния знаменитых людей",
+   "what_en": "On an ancient medal: Clio with a trumpet",
+   "meaning_en": "The trumpet — to show the praises that she makes resound for the deeds of illustrious men",
+   "what_frtrans": "Sur une médaille antique : Clio avec une trompette",
+   "meaning_frtrans": "La trompette — pour montrer les louanges qu'elle fait résonner pour les actions des hommes illustres"
+  },
+  {
+   "src_par": [
+    65
+   ],
+   "what": "На древней медали: Эвтерпа с двумя тибиями",
+   "meaning": "В тексте не толкуется",
+   "what_en": "On an ancient medal: Euterpe with two tibiae",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Sur une médaille antique : Euterpe avec deux tibias",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    67
+   ],
+   "what": "На древней медали: Талия с маской, с сокками на ногах",
+   "meaning": "Маска — потому что, как полагают, этой Музе посвящена комедия",
+   "what_en": "On an ancient medal: Thalia with a mask, with the socks on her feet",
+   "meaning_en": "The mask — because they hold that comedy was dedicated to this Muse",
+   "what_frtrans": "Sur une médaille antique : Thalie avec un masque, les socques aux pieds",
+   "meaning_frtrans": "Le masque — parce qu'on soutient que la comédie a été dédiée à cette Muse"
+  },
+  {
+   "src_par": [
+    69
+   ],
+   "what": "На древней медали: Мельпомена с большой маской, с котурнами на ногах",
+   "meaning": "Большая маска — в знак трагедии",
+   "what_en": "On an ancient medal: Melpomene with a large mask, with buskins on her feet",
+   "meaning_en": "The large mask — as a sign of tragedy",
+   "what_frtrans": "Sur une médaille antique : Melpomène avec un grand masque, les cothurnes aux pieds",
+   "meaning_frtrans": "Le grand masque — en signe de la tragédie"
+  },
+  {
+   "src_par": [
+    71
+   ],
+   "what": "На древней медали: Терпсихора с кифарой",
+   "meaning": "В тексте не толкуется",
+   "what_en": "On an ancient medal: Terpsichore with a cithara",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Sur une médaille antique : Terpsichore avec une cithare",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    73
+   ],
+   "what": "На древней медали: Эрато с лирой и длинными волосами",
+   "meaning": "Лира и длинные волосы — потому что она подательница элегии",
+   "what_en": "On an ancient medal: Erato with the lyre and long hair",
+   "meaning_en": "The lyre and long hair — because she is the giver of elegy",
+   "what_frtrans": "Sur une médaille antique : Érato avec la lyre et de longs cheveux",
+   "meaning_frtrans": "La lyre et les longs cheveux — parce qu'elle est la dispensatrice de l'élégie"
+  },
+  {
+   "src_par": [
+    75
+   ],
+   "what": "На древней медали: Полигимния с барбитоном в одной руке и пером в другой",
+   "meaning": "В тексте не толкуется",
+   "what_en": "On an ancient medal: Polyhymnia with a barbiton in one hand and a pen in the other",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Sur une médaille antique : Polymnie avec le barbiton dans une main et la plume dans l'autre",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    77
+   ],
+   "what": "На древней медали: Урания с циркулем, чертящим круг; или, что гораздо лучше, со сферой",
+   "meaning": "Сфера — поскольку ей приписывается астрология",
+   "what_en": "On an ancient medal: Urania with compasses, drawing a circle; or, much better, holding a sphere",
+   "meaning_en": "The sphere — since astrology is attributed to her",
+   "what_frtrans": "Sur une médaille antique : Uranie avec un compas traçant un cercle ; ou, bien mieux, tenant une sphère",
+   "meaning_frtrans": "La sphère — puisqu'on lui attribue l'astrologie"
+  },
+  {
+   "src_par": [
+    79
+   ],
+   "what": "На древней медали: Каллиопа с томом",
+   "meaning": "Том — чтобы записывать деяния знаменитых людей",
+   "what_en": "On an ancient medal: Calliope with a volume",
+   "meaning_en": "The volume — to write the deeds of illustrious men",
+   "what_frtrans": "Sur une médaille antique : Calliope avec un volume",
+   "meaning_frtrans": "Le volume — pour écrire les actions des hommes illustres"
+  },
+  {
+   "src_par": [
+    83
+   ],
+   "what": "В картинах синьора Франческо Бонавентуры: Клио с трубой в руке",
+   "meaning": "В тексте не толкуется",
+   "what_en": "In the paintings of Signor Francesco Bonaventura: Clio with a trumpet in her hand",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Dans les peintures du seigneur Francesco Bonaventura : Clio avec une trompette à la main",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    85
+   ],
+   "what": "В картинах синьора Франческо Бонавентуры: Эвтерпа с флейтой в руке и со многими другими духовыми инструментами у ног",
+   "meaning": "В тексте не толкуется",
+   "what_en": "In the paintings of Signor Francesco Bonaventura: Euterpe with a flute in her hand and many other wind instruments at her feet",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Dans les peintures du seigneur Francesco Bonaventura : Euterpe avec une flûte à la main et beaucoup d'autres instruments à vent aux pieds",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    87
+   ],
+   "what": "В картинах синьора Франческо Бонавентуры: Талия с томом",
+   "meaning": "В тексте не толкуется",
+   "what_en": "In the paintings of Signor Francesco Bonaventura: Thalia with a volume",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Dans les peintures du seigneur Francesco Bonaventura : Thalie avec un volume",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    89
+   ],
+   "what": "В картинах синьора Франческо Бонавентуры: Мельпомена с маской",
+   "meaning": "В тексте не толкуется",
+   "what_en": "In the paintings of Signor Francesco Bonaventura: Melpomene with a mask",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Dans les peintures du seigneur Francesco Bonaventura : Melpomène avec un masque",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    91
+   ],
+   "what": "В картинах синьора Франческо Бонавентуры: Терпсихора с арфой",
+   "meaning": "В тексте не толкуется",
+   "what_en": "In the paintings of Signor Francesco Bonaventura: Terpsichore with a harp",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Dans les peintures du seigneur Francesco Bonaventura : Terpsichore avec une harpe",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    93
+   ],
+   "what": "В картинах синьора Франческо Бонавентуры: Эрато с угольником",
+   "meaning": "В тексте не толкуется",
+   "what_en": "In the paintings of Signor Francesco Bonaventura: Erato with a set square",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Dans les peintures du seigneur Francesco Bonaventura : Érato avec une équerre",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    95
+   ],
+   "what": "В картинах синьора Франческо Бонавентуры: Полигимния с воздухом у рта и с поднятой рукой",
+   "meaning": "Воздух у рта — в знак голоса; поднятая рука — для жестов, которыми пользуется оратор",
+   "what_en": "In the paintings of Signor Francesco Bonaventura: Polyhymnia with an air near her mouth and one hand raised",
+   "meaning_en": "The air near the mouth — as a sign of the voice; the raised hand — for the gestures that the orator uses",
+   "what_frtrans": "Dans les peintures du seigneur Francesco Bonaventura : Polymnie avec un air près de la bouche et une main levée",
+   "meaning_frtrans": "L'air près de la bouche — en signe de la voix ; la main levée — pour les gestes dont se sert l'orateur"
+  },
+  {
+   "src_par": [
+    97
+   ],
+   "what": "В картинах синьора Франческо Бонавентуры: Урания с небесным глобусом",
+   "meaning": "В тексте не толкуется",
+   "what_en": "In the paintings of Signor Francesco Bonaventura: Urania with a celestial globe",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Dans les peintures du seigneur Francesco Bonaventura : Uranie avec un globe céleste",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    99
+   ],
+   "what": "В картинах синьора Франческо Бонавентуры: Каллиопа с книгой",
+   "meaning": "В тексте не толкуется",
+   "what_en": "In the paintings of Signor Francesco Bonaventura: Calliope with a book",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Dans les peintures du seigneur Francesco Bonaventura : Calliope avec un livre",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    103
+   ],
+   "what": "В саду кардинала Феррарского на Монте-Кавалло: Клио с трубой в правой руке и томом в левой; с той же стороны младенец с зажжённым факелом в каждой руке и с венком на голове",
+   "meaning": "В тексте не толкуется",
+   "what_en": "In the garden of the cardinal of Ferrara at Monte Cavallo: Clio with a trumpet in her right hand and a volume in her left; on the same side a little child with a lit torch in each hand and a wreath on his head",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Dans le jardin du cardinal de Ferrare à Monte Cavallo : Clio avec une trompette dans la main droite et un volume dans la gauche ; du même côté un petit enfant avec un flambeau allumé dans chaque main et une guirlande sur la tête",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    105
+   ],
+   "what": "В саду кардинала Феррарского на Монте-Кавалло: Эвтерпа с маской в обеих руках",
+   "meaning": "В тексте не толкуется",
+   "what_en": "In the garden of the cardinal of Ferrara at Monte Cavallo: Euterpe with a mask in both hands",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Dans le jardin du cardinal de Ferrare à Monte Cavallo : Euterpe avec un masque dans les deux mains",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    107
+   ],
+   "what": "В саду кардинала Феррарского на Монте-Кавалло: Талия с маской с рогами в правой руке и с рогом изобилия в левой, полным листьев и колосьев пшеницы, но зелёных; на земле плуг",
+   "meaning": "В тексте не толкуется",
+   "what_en": "In the garden of the cardinal of Ferrara at Monte Cavallo: Thalia with a horned mask in her right hand and a cornucopia in her left, full of leaves and ears of wheat, but green; on the ground a plough",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Dans le jardin du cardinal de Ferrare à Monte Cavallo : Thalie avec un masque à cornes dans la main droite et une corne d'abondance dans la gauche, pleine de feuilles et d'épis de blé, mais verts ; à terre une charrue",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    109
+   ],
+   "what": "В саду кардинала Феррарского на Монте-Кавалло: Мельпомена с маской в правой руке и с трубой в левой; на земле лежит раскрытая нотная книга",
+   "meaning": "В тексте не толкуется",
+   "what_en": "In the garden of the cardinal of Ferrara at Monte Cavallo: Melpomene with a mask in her right hand and a trumpet in her left; on the ground lies an open book of music",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Dans le jardin du cardinal de Ferrare à Monte Cavallo : Melpomène avec un masque dans la main droite et une trompette dans la gauche ; à terre se trouve un livre de musique ouvert",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    111
+   ],
+   "what": "В саду кардинала Феррарского на Монте-Кавалло: Терпсихора с лирой в левой руке и плектром в правой",
+   "meaning": "В тексте не толкуется",
+   "what_en": "In the garden of the cardinal of Ferrara at Monte Cavallo: Terpsichore with a lyre in her left hand and the plectrum in her right",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Dans le jardin du cardinal de Ferrare à Monte Cavallo : Terpsichore avec une lyre dans la main gauche et le plectre dans la droite",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    113
+   ],
+   "what": "В саду кардинала Феррарского на Монте-Кавалло: Эрато с рогом изобилия в правой руке, полным ветвей, цветов и разных плодов, и с флейтой в левой; с той же стороны Купидон с маской в левой руке и с луком с распущенной тетивой в правой",
+   "meaning": "В тексте не толкуется",
+   "what_en": "In the garden of the cardinal of Ferrara at Monte Cavallo: Erato with a cornucopia in her right hand, full of fronds, flowers and various fruits, and a flute in her left; on the same side a Cupid with a mask in his left hand and a bow with the string slackened in his right",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Dans le jardin du cardinal de Ferrare à Monte Cavallo : Érato avec une corne d'abondance dans la main droite, pleine de feuillages, de fleurs et de fruits divers, et une flûte dans la gauche ; du même côté un Cupidon avec un masque dans la main gauche et un arc à la corde détendue dans la droite",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    115
+   ],
+   "what": "В саду кардинала Феррарского на Монте-Кавалло: Полигимния с куском дерева, похожим на мерку, в правой руке и с маской в левой; на земле плуг",
+   "meaning": "В тексте не толкуется",
+   "what_en": "In the garden of the cardinal of Ferrara at Monte Cavallo: Polyhymnia with a piece of wood like a measure in her right hand and a mask in her left; on the ground a plough",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Dans le jardin du cardinal de Ferrare à Monte Cavallo : Polymnie avec un bois semblable à une mesure dans la main droite et un masque dans la gauche ; à terre une charrue",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    117
+   ],
+   "what": "В саду кардинала Феррарского на Монте-Кавалло: Каллиопа с книгой в правой руке и с дудкой в левой; на земле маска",
+   "meaning": "В тексте не толкуется",
+   "what_en": "In the garden of the cardinal of Ferrara at Monte Cavallo: Calliope with a book in her right hand and a fife in her left; on the ground a mask",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Dans le jardin du cardinal de Ferrare à Monte Cavallo : Calliope avec un livre dans la main droite et un fifre dans la gauche ; à terre un masque",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    119
+   ],
+   "what": "В саду кардинала Феррарского на Монте-Кавалло: Урания с белой табличкой, опирающейся на бедро, в правой руке и с зеркалом в левой",
+   "meaning": "В тексте не толкуется",
+   "what_en": "In the garden of the cardinal of Ferrara at Monte Cavallo: Urania with a white tablet resting against her thigh in her right hand and a mirror in her left",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Dans le jardin du cardinal de Ferrare à Monte Cavallo : Uranie avec une tablette blanche appuyée sur la cuisse dans la main droite et un miroir dans la gauche",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "laurel-crown",
+  "trumpet",
+  "book",
+  "flower-wreath",
+  "ivy-garland",
+  "mask",
+  "sock",
+  "sceptre",
+  "dagger",
+  "buskin",
+  "pointing-hand",
+  "pearl",
+  "jewel",
+  "myrtle-wreath",
+  "rose-wreath",
+  "lyre",
+  "plectrum",
+  "cupid",
+  "wing",
+  "torch",
+  "bow",
+  "quiver",
+  "cithara",
+  "feather-garland",
+  "star-crown",
+  "celestial-sphere",
+  "diadem",
+  "tibia",
+  "barbiton",
+  "pen",
+  "compass",
+  "harp",
+  "square",
+  "raised-hand",
+  "flute",
+  "cornucopia",
+  "leaf",
+  "ears-of-grain",
+  "plough",
+  "child",
+  "fife",
+  "tablet",
+  "mirror",
+  "flower",
+  "fruit",
+  "ruler",
+  "muses",
+  "branch",
+  "circle",
+  "sphere"
+ ],
+ "proposals": [
+  "buskin",
+  "plectrum",
+  "barbiton",
+  "fife"
+ ],
+ "notes": "diadem (золотой круг Каллиопы, как в r274); ruler (дерево, похожее на мерку); circle (чертимый циркулем круг)"
+}

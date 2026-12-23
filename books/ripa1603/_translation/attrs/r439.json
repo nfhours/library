@@ -1,0 +1,30 @@
+{
+ "id": "r439",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    6,
+    7
+   ],
+   "what": "Девочка, одетая в серое, с венком из семи звёзд на голове, из которых одна тёмная, и с ещё 17 звёздами на груди, из которых семь тёмных и десять светлых, с пауком в руке, который плетёт паутину",
+   "meaning": "Семь звёзд на голове — Плеяды, которые нередко приносят дождь; семнадцать звёзд на груди — Орион, созвездие, которое, появляясь, приносит много дождей и бурь; паук — потому что, когда время идёт к дождю, он плетёт свою паутину с большей поспешностью и усердием, чем в ясную погоду; серый цвет одежды — собственный цвет и знак неба, расположенного к дождю",
+   "what_en": "A girl dressed in grey, with a wreath of seven stars on her head, one of which is dark, and another 17 on her breast, of which seven are dark and ten bright, with a spider in her hand that is making its web",
+   "meaning_en": "The seven stars on her head are the Pleiades, which often bring rain; the seventeen stars of the breast are Orion, a figure that, when it appears, brings much rain and storm; the spider, because when it is time for rain it makes its web with more haste and assiduity than when the weather is fair; the grey colour of the dress is the proper colour, and the sign, of a sky disposed to rain",
+   "what_frtrans": "Une fillette vêtue de gris, avec sur la tête une guirlande de sept étoiles, dont une est sombre, et sur la poitrine 17 autres, dont sept sont obscures et dix claires, avec à la main une araignée qui fait sa toile",
+   "meaning_frtrans": "Les sept étoiles de la tête sont les Pléiades, qui amènent souvent la pluie ; les dix-sept étoiles de la poitrine sont Orion, qui est une figure qui, en apparaissant, fait beaucoup de pluies et de tempêtes ; l'araignée, parce que, quand vient le temps de pleuvoir, elle fait sa toile avec plus de hâte et d'assiduité que par temps serein ; la couleur grise du vêtement est la couleur propre et le signe du ciel disposé à pleuvoir"
+  }
+ ],
+ "motifs": [
+  "star",
+  "star-crown",
+  "spider",
+  "nymphs"
+ ],
+ "proposals": [
+  "spider"
+ ],
+ "notes": ""
+}

@@ -1,0 +1,28 @@
+{
+ "id": "r433",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    5,
+    6
+   ],
+   "what": "Женщина тёмного цвета кожи, с волосами, рассыпанными вокруг головы, с венком из двустворчатых ракушек и морских улиток, в покрывале синего цвета вместо одежды, с красивым ветвистым растением из кораллов в руке",
+   "meaning": "Цвет кожи и покрывала показывает цвет морских вод; двустворчатые ракушки, улитки и растение из кораллов — вещи моря, способные сделать фигуру яснее",
+   "what_en": "A woman of dark complexion, with her hair scattered about her head, with a wreath of clams and sea snails, with a veil of blue colour for dress, with a fine branching plant of corals in her hand",
+   "meaning_en": "The colour of the flesh and of the veil shows that of sea waters; the clams, the snails and the plant of corals are things of the sea, apt to make the figure more manifest",
+   "what_frtrans": "Une femme de carnation sombre, aux cheveux répandus autour de la tête, avec une guirlande de palourdes et d'escargots de mer, avec pour vêtement un voile de couleur bleue, avec une belle plante rameuse de coraux à la main",
+   "meaning_frtrans": "La couleur des chairs et du voile montre celle des eaux marines ; les palourdes, les escargots de mer et la plante de coraux sont des choses de mer propres à rendre la figure plus manifeste"
+  }
+ ],
+ "motifs": [
+  "loose-hair",
+  "shell",
+  "snail",
+  "veil",
+  "coral",
+  "nymphs"
+ ],
+ "proposals": [],
+ "notes": "сомнительно: венок из ракушек отдельным мотивом не отмечен (shell)."
+}

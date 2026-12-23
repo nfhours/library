@@ -1,0 +1,35 @@
+{
+ "id": "r430",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "Нимфы Дианы в подобранной одежде белого цвета, с почти обнажёнными руками и плечами, с луком в руке и колчаном у бока",
+   "meaning": "Белый цвет одежды — в знак их девственности",
+   "what_en": "Nymphs of Diana in a girt-up dress of white colour, with their arms and shoulders almost bare, with a bow in the hand and a quiver at the side",
+   "meaning_en": "The white colour of the dress — as a sign of their virginity",
+   "what_frtrans": "Des nymphes de Diane dans un habit retroussé de couleur blanche, avec les bras et les épaules presque nus, avec l'arc à la main et le carquois au flanc",
+   "meaning_frtrans": "La couleur blanche du vêtement — en signe de leur virginité"
+  },
+  {
+   "src_par": [
+    6
+   ],
+   "what": "Можно изобразить и так: нимфы Дианы, украшенные сверх подобранной одежды шкурами разных животных",
+   "meaning": "Шкуры — в знак того, что они охотницы",
+   "what_en": "Another way: nymphs of Diana adorned, besides the girt-up dress, with the skins of various animals",
+   "meaning_en": "The skins — as a sign that they are huntresses",
+   "what_frtrans": "On peut aussi les représenter ainsi : des nymphes de Diane ornées, outre le vêtement retroussé, de peaux de divers animaux",
+   "meaning_frtrans": "Les peaux — en signe qu'elles sont chasseresses"
+  }
+ ],
+ "motifs": [
+  "bow",
+  "quiver",
+  "nymphs"
+ ],
+ "proposals": [],
+ "notes": "сомнительно: fur для «шкур разных животных»; Диана в what не названа как фигура (нимфы) — diana не привязана."
+}

@@ -1,0 +1,63 @@
+{
+ "id": "r412",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    4
+   ],
+   "what": "Женщина бледная, с закрытыми глазами, одетая в чёрное",
+   "meaning": "По речи поэтов, которые под лишением света понимают умирание; или потому, что, как сон — краткая смерть, так смерть — долгий сон",
+   "what_en": "A pale woman, with closed eyes, dressed in black",
+   "meaning_en": "According to the way the poets speak, who by the deprivation of light understand dying; or because, as sleep is a brief death, so death is a long sleep",
+   "what_frtrans": "Une femme pâle, aux yeux fermés, vêtue de noir",
+   "meaning_frtrans": "Selon le langage des poètes, qui, par la privation de la lumière, entendent le mourir ; ou bien parce que, comme le sommeil est une brève mort, ainsi la mort est un long sommeil"
+  },
+  {
+   "src_par": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "what": "Как её изобразил Камилло из Феррары: Смерть со скелетом, мышцами и жилами, все они чётко проработаны, в мантии из золотой ворсистой парчи, с нежной маской прекраснейшего облика и цвета на голове; кость головы увенчана венком из зелёного лавра; в левой руке нож, обвитый оливковой ветвью; на плече паломнический посох, увешанный венцами, митрами, шляпами, книгами, музыкальными инструментами, рыцарскими цепями, обручальными кольцами и драгоценными камнями",
+   "meaning": "Мантия из золота — потому что она лишает богатств могущественных и прочих, как несчастных и бедных — лишений и скорби; это может также намекать на то, что прекрасная смерть делает честь всей жизни; маска — потому что она не всем показывается одинаковой, а, непрестанно меняясь тысячью лиц, одним неприятна, другим дорога; она — конец тёмной тюрьмы для благородных душ, для прочих же — докука, и мнения людей — это маски Смерти; венок из лавра — её власть над всеми смертными и вечный закон; нож с оливковой ветвью — мир и мирское благополучие не могут приблизиться без того, чтобы не приблизилась и смерть, смерть сама по себе приносит мир и покой, и её рана — рана мира, а не войны; посох с предметами — орудия мирских радостей, которые создают Природа и искусство, а она, соперничая с обоими, странствует, чтобы красть и возвращать всё, что они даровали трудолюбию и человеческому знанию",
+   "what_en": "As painted by Camillo of Ferrara: Death with the skeleton, muscles and sinews all sculpted, in a mantle of gold made of raised brocade, with a delicate mask of most beautiful physiognomy and colour on her head; the bone of her head crowned with a wreath of green laurel; in her left hand a knife wrapped about with an olive branch; on her shoulder a pilgrim's staff laden with crowns, mitres, hats, books, musical instruments, knights' collars, wedding rings and jewels",
+   "meaning_en": "The mantle of gold, because she strips the powerful and others of their riches, as she strips the wretched and the poor of their hardship and pain, and it may also allude to the fact that a beautiful death honours a whole life; the mask, because she does not show herself the same to everyone, but, continually changing with a thousand faces, is displeasing to some and dear to others; she is the end of a dark prison to gentle souls, but to the rest a nuisance, and the opinions of men are the masks of Death; the wreath of laurel, her empire over all mortals and her perpetual law; the knife with the olive branch, because worldly peace and comfort cannot draw near without death drawing near too, death by herself brings peace and quiet, and her wound is one of peace and not of war; the staff with its objects, instruments of worldly joys which Nature and art create, and she, rivalling both, goes wandering to steal and take back everything that they gave to human industry and knowledge",
+   "what_frtrans": "Telle que l'a peinte Camillo de Ferrare : la Mort avec l'ossature, les muscles et les nerfs tous sculptés, dans un manteau d'or en brocart bouclé, avec sur la tête un délicat masque d'une très belle physionomie et d'une très belle couleur ; l'os de la tête couronné d'une guirlande de laurier vert ; dans la main gauche un couteau entouré d'un rameau d'olivier ; sur l'épaule un bourdon de pèlerin chargé de couronnes, de mitres, de chapeaux, de livres, d'instruments de musique, de colliers de chevaliers, d'anneaux de mariage et de pierreries",
+   "meaning_frtrans": "Le manteau d'or, parce qu'elle dépouille de leurs richesses les puissants et les autres, comme elle dépouille les misérables et les pauvres de leur peine et de leur douleur, et cela peut aussi faire allusion au fait qu'une belle mort honore toute la vie ; le masque, parce qu'elle ne se montre pas à tous la même, mais, se transformant continuellement en mille visages, déplaît aux uns et est chère aux autres ; elle est la fin d'une prison obscure pour les âmes nobles, et pour les autres un ennui, et les opinions des hommes sont les masques de la Mort ; la guirlande de laurier, son empire sur tous les mortels et la loi perpétuelle ; le couteau avec le rameau d'olivier, parce que la paix et le confort mondain ne peuvent approcher sans que la mort aussi approche, la mort par elle-même apporte paix et repos, et sa blessure est une blessure de paix, et non de guerre ; le bourdon avec ses objets, instruments des joies mondaines que fabriquent la Nature et l'art, et elle, qui rivalise avec les deux, va en pérégrinant pour dérober et reprendre tout ce dont ils firent don à l'industrie et au savoir humain"
+  },
+  {
+   "src_par": [
+    11
+   ],
+   "what": "Смерть с мечом в руке, в грозной позе, и с пламенем огня в другой руке",
+   "meaning": "Смерть рассекает и отделяет смертное от бессмертного; пламенем она сжигает все чувствующие способности, отнимая у чувств силу, и вместе с телом обращает их в пепел и дым",
+   "what_en": "Death with a sword in her hand in a threatening attitude, and in the other hand a flame of fire",
+   "meaning_en": "Death cuts and divides the mortal from the immortal; with the flame she burns all the sensitive faculties, taking the vigour from the senses and reducing them, together with the body, to ashes and smoke",
+   "what_frtrans": "La Mort avec une épée à la main, dans une attitude menaçante, et dans l'autre main une flamme de feu",
+   "meaning_frtrans": "La Mort tranche et sépare le mortel de l'immortel ; par la flamme elle brûle toutes les puissances sensitives, ôtant aux sens leur vigueur, et les réduit avec le corps en cendre et en fumée"
+  }
+ ],
+ "motifs": [
+  "skeleton",
+  "mask",
+  "mantle",
+  "laurel-crown",
+  "knife",
+  "olive-branch",
+  "staff",
+  "crown",
+  "mitre",
+  "hat",
+  "book",
+  "musical-instrument",
+  "chain",
+  "ring",
+  "jewel",
+  "sword",
+  "flame"
+ ],
+ "proposals": [],
+ "notes": "Варианты 1 — закрытые глаза мотивом не отмечены (нет в словаре). Скелет и «кость головы» — skeleton (череп отдельно не ставлю). Плащ-мантия — mantle."
+}

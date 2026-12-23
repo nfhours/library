@@ -1,0 +1,28 @@
+{
+ "id": "r440",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "Женщина, одетая в зелёное, с головным убором из кустов и стволов деревьев, сплошь покрытых росой, как и вся остальная её фигура, с полной луной над всеми кустами",
+   "meaning": "Зелёная одежда означает травянистые луга и зеленеющие поля, где роса отдыхает и сохраняется долгое время; полная луна обозначает время, благоприятное для её рождения: по Аристотелю, чем больше свет и тепло Луны, тем больше у неё силы поднимать большее количество паров и держать их взвешенными в третьей области воздуха, откуда они, не притянутые достаточной силой выше, падают вниз и дают много росы",
+   "what_en": "A woman dressed in green, with a headdress of bushes and tree trunks all full of dew, as is also all the rest of her figure, with a full moon above all the bushes",
+   "meaning_en": "The green dress signifies the grassy meadows and green countryside where the dew rests and remains for a long time; the full moon denotes the time suited to its generation: according to Aristotle, the greater the light and heat of the Moon, the more strength it has to raise a greater quantity of vapours and to keep them suspended in the third region of the air, whence, not being drawn higher up by a sufficient force, they fall back down and make much dew",
+   "what_frtrans": "Une femme vêtue de vert, avec sur la tête une coiffure de buissons et de troncs d'arbres tout couverts de rosée, comme aussi tout le reste de sa figure, avec une lune pleine au-dessus de tous les buissons",
+   "meaning_frtrans": "Le vêtement vert signifie les prés herbeux et les campagnes verdoyantes où la rosée se repose et se maintient longtemps ; la lune pleine dénote le temps opportun à sa génération : selon Aristote, plus la lumière et la chaleur de la Lune sont grandes, plus elle a de force pour élever une plus grande quantité de vapeurs et pour les tenir suspendues dans la troisième région de l'air, d'où, n'étant plus tirées plus haut par une force suffisante, elles retombent vers le bas et font beaucoup de rosée"
+  }
+ ],
+ "motifs": [
+  "dew",
+  "bush",
+  "tree",
+  "moon",
+  "nymphs"
+ ],
+ "proposals": [
+  "bush"
+ ],
+ "notes": "tree: названы стволы деревьев в головном уборе, не дерево целиком"
+}

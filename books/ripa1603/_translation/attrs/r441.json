@@ -1,0 +1,32 @@
+{
+ "id": "r441",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "what": "Девушка свирепого вида, красная цветом кожи и одеждой, с распущенными и тоже огненными волосами, со звездой на лбу, с ветвью лавра и ветвью вербены в одной руке и куском серы в другой",
+   "meaning": "Страшный вид, пламенеющие волосы, красная одежда и звезда на лбу — потому что комета сама по себе устрашает, всегда грозя миру каким-нибудь дурным и тяжёлым событием; кусок серы — потому что комета, по Аристотелю, по природе серная, и древние почитали её чудесным знамением; ветви лавра и вербены — потому что ими древние совершали очищения от дурных знамений, которые им являлись",
+   "what_en": "A young girl of fierce aspect, red in complexion and dress, with loose hair that is likewise ablaze, with a star on her forehead, with a branch of laurel and one of vervain in one hand and a piece of sulphur in the other",
+   "meaning_en": "The terrible aspect, the flaming hair, the red dress and the star on her forehead, because the comet is in itself frightening, always threatening some ill-omened and grave event in the world; the piece of sulphur, because the comet, according to Aristotle, is of a sulphurous nature, and was held by the ancients to be a portentous thing; the branches of laurel and of vervain, because with them the ancients performed the purifications of the evil portents that appeared to them",
+   "what_frtrans": "Une jeune fille d'aspect farouche, rouge de carnation et de vêtement, aux cheveux épars et pareillement enflammés, avec une étoile sur le front, avec un rameau de laurier et un de verveine dans une main et un morceau de soufre dans l'autre",
+   "meaning_frtrans": "L'aspect terrible, les cheveux flamboyants, le vêtement rouge et l'étoile au front, parce que la comète est effrayante par elle-même, menaçant toujours quelque accident funeste et grave dans le monde ; le morceau de soufre, parce que la comète, selon Aristote, est de nature sulfureuse, et a été tenue par les anciens pour une chose prodigieuse ; les rameaux de laurier et de verveine, parce que les anciens faisaient avec eux les purifications des mauvais prodiges qui leur apparaissaient"
+  }
+ ],
+ "motifs": [
+  "star",
+  "loose-hair",
+  "laurel-branch",
+  "vervain-branch",
+  "sulphur",
+  "nymphs"
+ ],
+ "proposals": [
+  "vervain-branch",
+  "sulphur"
+ ],
+ "notes": ""
+}

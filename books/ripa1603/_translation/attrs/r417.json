@@ -1,0 +1,26 @@
+{
+ "id": "r417",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "Химера с головой льва, брюхом козы и хвостом дракона, изрыгающая пламя изо рта; у Вергилия — у самого входа в ад вместе с другими чудовищами",
+   "meaning": "Басни поэтов о Химере основаны на истории горы в Ликии: с её вершины непрерывно выходит пламя, вокруг неё множество львов, а ниже, ближе к середине высоты, много деревьев и пастбищ",
+   "what_en": "The Chimera with the head of a lion, the belly of a goat and the tail of a dragon, throwing flames from her mouth; in Virgil, at the first entrance of hell together with other monsters",
+   "meaning_en": "What the poets said in their fables about the Chimera was founded on the story of a mountain of Lycia, from whose summit flames issue continually, with a great quantity of lions around it, and farther down, towards the middle of its height, great abundance of trees and pastures",
+   "what_frtrans": "La Chimère avec la tête d'un lion, le ventre d'une chèvre et la queue d'un dragon, jetant des flammes par la bouche ; chez Virgile, à la première entrée de l'enfer avec d'autres monstres",
+   "meaning_frtrans": "Ce que les poètes ont dit en fabulant de la Chimère se fonde sur l'histoire d'une montagne de Lycie, du sommet de laquelle sortent continuellement des flammes, avec tout autour une grande quantité de lions, et plus bas, vers le milieu de sa hauteur, en abondance des arbres et des pâturages"
+  }
+ ],
+ "motifs": [
+  "chimera",
+  "lion",
+  "goat",
+  "dragon",
+  "flame"
+ ],
+ "proposals": [],
+ "notes": ""
+}
