@@ -1,0 +1,26 @@
+{
+ "id": "r3",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Мужчина, одетый в цвет листьев дерева, когда они вот-вот опадут, идущий, с краем одежды, зацепившимся за терновник, отчего в ней образуется большой разрыв, обернувшийся к нему с выражением огорчения, с коршуном, который изрыгает, в правой руке",
+   "meaning": "Цвет листьев — как легко опадают листья дерева, так опадает и идёт прахом то, что приобретено нехорошо; терновник — когда человек меньше всего думает о неправедных приобретениях, тогда получает от них ущерб и стыд; коршун в правой руке — по Альциато: прожорливый коршун, изрыгая похищенную чрезмерную пищу, жалуется матери, а она отвечает, что он теряет не своё, а чужое",
+   "what_en": "A man dressed in the colour of the leaves of a tree when they are about to fall, walking, with a hem of his garment caught on a thorn, which pulls a great tear in it, turning round to show displeasure, with a kite that is vomiting in his right hand",
+   "meaning_en": "The colour of the leaves, because just as the leaves of a tree fall easily, so things not well acquired also fall and go to ruin; the thorn, because when a man thinks least about ill-gotten things, then he receives harm and shame from them; the kite in his right hand, according to Alciato: the greedy kite, vomiting the excessive food it snatched, complains to its mother, who answers that it loses not what is its own, but what belongs to another",
+   "what_frtrans": "Un homme vêtu de la couleur des feuilles de l'arbre quand elles sont sur le point de tomber, marchant, avec un pan du vêtement accroché à une épine, qui y fait une grande déchirure, se retournant vers elle en montrant le déplaisir, avec un milan qui vomit dans la main droite",
+   "meaning_frtrans": "La couleur des feuilles, car de même que les feuilles de l'arbre tombent facilement, de même tombent et se perdent les choses mal acquises ; l'épine, car quand l'homme pense le moins aux choses de mauvais gain, c'est alors qu'il en reçoit dommage et honte ; le milan dans la main droite, d'après Alciat : le milan vorace, vomissant la nourriture excessive qu'il a ravie, se plaint à sa mère, qui répond qu'il ne perd pas ce qui est à lui, mais ce qui est à autrui"
+  }
+ ],
+ "motifs": [
+  "thorns",
+  "kite"
+ ],
+ "proposals": [
+  "kite"
+ ],
+ "notes": ""
+}

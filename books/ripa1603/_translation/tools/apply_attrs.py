@@ -16,6 +16,8 @@ if os.path.exists(af):
         if ln.strip() and not ln.startswith("#"): a, b = ln.split("#")[0].split("|")[:2]; ALIAS[a.strip()] = b.strip()
 b, dry = sys.argv[1], "--dry" in sys.argv
 D = os.path.join(W, b); bad = 0; J = [f"# Партия {b}: проверка attrs и мотивов (Opus)", ""]; fixes = []; pend = {}; n = dict(ст=0, вар=0, прав=0, none=0, чистых=0)
+plain = lambda s: s.replace("\u00a0", " ").replace("\u202f", " ")
+nbsp = lambda s: re.sub(r" ([;:!?»])", "\u00a0\\1", plain(s)).replace("« ", "«\u00a0")   # французские неразрывные пробелы, как в переводе
 cell = lambda s: str(s).replace("|", "\\|").replace("\n", " ")
 for df in sorted(glob.glob(D + "/p*_draft.json")):
     p = os.path.basename(df)[:2]; ids = re.findall(r"^===== (r\S+)", open(f"{D}/{p}.md", encoding="utf-8").read(), re.M)
@@ -25,9 +27,12 @@ for df in sorted(glob.glob(D + "/p*_draft.json")):
         a, r = dr[i], rv[i]; n["ст"] += 1; rows = []
         if "none" in r: a = {"id": i, "none": r["none"]} if r["none"] else {k: v for k, v in a.items() if k != "none"}; rows.append(f"| — | none | | {cell(r['none'])} | решение проверки |")
         A = a.get("attrs") or []
+        for v in A:
+            for k in KEYS: v[k] = plain(v[k]).strip()
         for e in r.get("edits") or []:
             try:
                 x = A[e["v"] - 1]; k = e["k"]; assert k in KEYS
+                e["old"], e["new"] = plain(e["old"]), plain(e["new"])
                 if e["old"] == "*": x[k] = e["new"]
                 else:
                     c = x[k].count(e["old"])
@@ -47,14 +52,14 @@ for df in sorted(glob.glob(D + "/p*_draft.json")):
             t = ALIAS.get(q["id"], q["id"])
             if t == "-": continue
             if t in VOC: mo.append(t)
-            else: pend.setdefault(t, [q, []])[1].append(i)
+            else: pend.setdefault(t, [q, []])[1].append(i); mo.append(t)
         mo = list(dict.fromkeys(ALIAS.get(m, m) for m in mo)); par = {VOC[m]["parent"] for m in mo if m in VOC}
         for m in mo:
-            if m not in VOC: print("НЕТ МОТИВА", i, m); bad += 1
-        mo = [m for m in mo if m not in par]   # родителя сайт досчитывает сам
+            if m not in VOC and m not in pend: print("НЕТ МОТИВА", i, m); bad += 1
+        mo = [m for m in mo if m not in par and m not in pend]   # родителя сайт досчитывает сам
         if a.get("none"): out = {"id": i, "none": a["none"]}; n["none"] += 1
         else:
-            out = {"id": i, "attrs": [{k: v[k] for k in ["src_par"] + KEYS} for v in A], "motifs": mo, "proposals": [q["id"] for q in pr], "notes": r.get("doubtful") or a.get("notes") or ""}
+            out = {"id": i, "attrs": [{k: nbsp(v[k]) if k.endswith("frtrans") else v[k] for k in ["src_par"] + KEYS} for v in A], "motifs": mo, "proposals": [q["id"] for q in pr], "notes": r.get("doubtful") or a.get("notes") or ""}
             n["вар"] += len(A)
         n["прав"] += len(rows); n["чистых"] += not rows
         if not dry: open(f"{T}/attrs/{i}.json", "w", encoding="utf-8").write(json.dumps(out, ensure_ascii=False, indent=1) + "\n")
@@ -72,5 +77,7 @@ if not dry:
     open(f"{T}/review/attrs-{b}.md", "w", encoding="utf-8").write("\n".join(J)); json.dump(fixes, open(D + "/textfix.json", "w"), ensure_ascii=False, indent=1)
 print(b, n, "| ошибок", bad, "| textfix", len(fixes))
 for t, (q, ar) in pend.items(): print("НОВЫЙ?", "|".join([t, q.get("ru", ""), q.get("en", ""), q.get("fr", ""), q.get("category", ""), q.get("parent") or "", ";".join((q.get("syn") or {}).get("ru") or [])]), ar)
+json.dump({t: dict(q, id=t, art=ar[0]) for t, (q, ar) in pend.items()}, open(D + "/pend.json", "w"), ensure_ascii=False, indent=1)
+if pend and not dry: print("есть непринятые предложения: add_motifs.py --accept", b); bad += 1
 for f in fixes: print("ТЕКСТ", json.dumps(f, ensure_ascii=False))
 sys.exit(1 if bad else 0)

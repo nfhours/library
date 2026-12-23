@@ -1,0 +1,22 @@
+{
+ "id": "r22",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Мужчина, стоящий в благоговении, с лицом, обращённым к небу, на которое он указывает левой рукой, а правой показывающий раскрытую грудь",
+   "meaning": "В тексте не толкуется",
+   "what_en": "A man standing reverently, with his face turned towards heaven, which he points to with his left hand, and with his right showing his open breast",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Un homme se tenant respectueux, le visage tourné vers le ciel, qu'il désigne de la main gauche, et de la droite montrant la poitrine ouverte",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "raised-eyes",
+  "pointing-hand"
+ ],
+ "proposals": [],
+ "notes": "raised-eyes — к небу обращено лицо, взор отдельно не назван; раскрытая грудь (petto aperto) мотивом не отмечена"
+}

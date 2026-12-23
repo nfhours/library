@@ -1,0 +1,25 @@
+{
+ "id": "r33",
+ "attrs": [
+  {
+   "src_par": [
+    3,
+    4
+   ],
+   "what": "Вооружённый мужчина грозного вида со шлемом на голове, с обломком копья, упёртым в бедро, в правой руке и со щитом в левой, посреди которого нарисована волчья голова",
+   "meaning": "Фигура подобна Марсу, поэтому под ней можно понимать оружие, как бога оружия",
+   "what_en": "An armed man of fearsome aspect, with a helmet on his head, the stump of a lance resting against his thigh in his right hand and a shield in his left, in the middle of which a wolf's head is painted",
+   "meaning_en": "The figure resembles Mars, so it can be taken to represent arms, as the god of them",
+   "what_frtrans": "Un homme armé d'aspect redoutable, avec le heaume sur la tête, un tronçon de lance posé contre la cuisse dans la main droite et un bouclier dans la gauche, au milieu duquel est peinte une tête de loup",
+   "meaning_frtrans": "La figure est semblable à Mars, de sorte qu'on pourra comprendre par elle les armes, comme dieu des armes"
+  }
+ ],
+ "motifs": [
+  "helmet",
+  "spear",
+  "shield",
+  "wolf"
+ ],
+ "proposals": [],
+ "notes": "Марс упомянут только как сходство фигуры — мотив mars не ставился."
+}

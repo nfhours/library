@@ -1,0 +1,60 @@
+{
+ "id": "r2",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "what": "Старуха, безобразная, дурно одетая, сидящая, со щекой, опирающейся на левую руку, от которой свисает свиток с девизом «TORPET INERS», с локтем этой руки на колене, с опущенной головой, повязанной куском ткани чёрного цвета, и с рыбой, называемой электрическим скатом, в правой руке",
+   "meaning": "Лень, по святому Иоанну Дамаскину, — печаль, которая отягощает ум и не позволяет совершать доброе дело; старуха — в преклонные годы силы иссякают и недостаёт способности действовать; дурная одежда — Лень, не делая ничего, приводит к нищете и бедствию; сидение означает, что Лень делает человека праздным и вялым, как показывает девиз; голова, повязанная чёрной тканью, — ум ленивого, занятый оцепенением, которое делает человека тупым и бесчувственным; рыба — как она делает оцепеневшим того, кто коснётся её, так и лень захватывает, одолевает и побеждает тех, кто предаётся этому пороку, делая их неспособными, бесчувственными и далёкими от дела похвального и добродетельного",
+   "what_en": "An old woman, ugly and badly dressed, sitting, with her cheek resting on her left hand, from which hangs a scroll with the motto “TORPET INERS”, with the elbow of that hand on her knee, with her head bowed and wrapped in a black cloth, and with a fish called the electric ray in her right hand",
+   "meaning_en": "Sloth, according to Saint John Damascene, is a sadness that weighs down the mind and does not allow any good work to be done; the old woman, because in old age the strength fails and the power to act is lacking; the bad clothing, because Sloth, doing nothing at all, brings poverty and misery; her sitting signifies that Sloth makes a man idle and lazy, as the motto shows; the head wrapped in the black cloth shows the mind of the slothful man possessed by torpor, which makes a man stupid and insensible; the fish, because as it renders whoever touches it stupefied, so sloth seizes, overcomes and conquers those who give themselves to this vice, making them unfit, insensible and far from any praiseworthy and virtuous work",
+   "what_frtrans": "Une vieille femme, laide, mal vêtue, assise, la joue appuyée sur la main gauche, de laquelle pend un cartouche avec la devise « TORPET INERS », le coude de cette main posé sur le genou, la tête penchée et ceinte d'un drap de couleur noire, et avec un poisson appelé torpille dans la main droite",
+   "meaning_frtrans": "La paresse, selon saint Jean Damascène, est une tristesse qui accable l'esprit et ne permet pas qu'on fasse une bonne œuvre ; la vieille, parce que dans les années de la vieillesse les forces cessent et la capacité d'agir fait défaut ; le mauvais vêtement, parce que la Paresse, n'accomplissant rien, entraîne pauvreté et misère ; être assise signifie que la Paresse rend l'homme oisif et lent, comme le montre la devise ; la tête entourée du drap noir montre l'esprit du paresseux occupé par la torpeur, qui rend l'homme stupide et insensé ; le poisson, car de même qu'il rend engourdi celui qui le touche, de même la paresse saisit, domine et vainc ceux qui s'adonnent à ce vice, les rendant incapables, insensibles et éloignés de toute œuvre louable et vertueuse"
+  },
+  {
+   "src_par": [
+    10,
+    11,
+    12
+   ],
+   "what": "Старуха, безобразная, сидящая, с верёвкой в правой руке и с улиткой или черепахой в левой",
+   "meaning": "Верёвка означает, что лень связывает и побеждает людей и делает их неспособными действовать; улитка или черепаха показывают свойство ленивых, которые праздны и вялы",
+   "what_en": "An old woman, ugly, sitting, with a cord in her right hand and a snail or a tortoise in her left",
+   "meaning_en": "The cord denotes that sloth binds and conquers men and makes them unfit to act; the snail or tortoise shows the property of the slothful, who are idle and lazy",
+   "what_frtrans": "Une vieille femme, laide, assise, avec une corde dans la main droite et un escargot, ou bien une tortue, dans la gauche",
+   "meaning_frtrans": "La corde indique que la paresse lie et vainc les hommes et les rend incapables d'agir ; l'escargot, ou la tortue, montrent la propriété des paresseux, qui sont oisifs et lents"
+  },
+  {
+   "src_par": [
+    14
+   ],
+   "what": "Женщина, лежащая на земле, и рядом с ней так же лежащий осёл",
+   "meaning": "Осёл — животное, которое египтяне обычно использовали, чтобы показать удалённость мысли от вещей священных и религиозных при непрерывной занятости низкими вещами и мыслями, достойными порицания, по Пьерио Валериано",
+   "what_en": "A woman lying on the ground, and beside her a donkey likewise lying down",
+   "meaning_en": "The donkey is the animal the Egyptians used to show the remoteness of thought from sacred and religious things, together with continual occupation in base things and blameworthy thoughts, according to Pierio Valeriano",
+   "what_frtrans": "Une femme couchée par terre, et à côté d'elle un âne, couché de même",
+   "meaning_frtrans": "L'âne est l'animal dont les Égyptiens se servaient pour montrer l'éloignement de la pensée des choses sacrées et religieuses, avec une occupation continuelle aux choses viles et des pensées blâmables, selon Pierio Valeriano"
+  }
+ ],
+ "motifs": [
+  "hand-on-cheek",
+  "scroll",
+  "bowed-head",
+  "electric-ray",
+  "rope",
+  "snail",
+  "tortoise",
+  "donkey"
+ ],
+ "proposals": [
+  "snail"
+ ],
+ "notes": "чёрная ткань, которой повязана голова (panno), — не привязана: ни veil, ни headband точно не подходят"
+}

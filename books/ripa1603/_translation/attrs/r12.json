@@ -1,0 +1,54 @@
+{
+ "id": "r12",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "what": "Девушка с мясистым, гладким и большим лбом, одетая в белое, одежда расписана зелёной листвой и красными и жёлтыми цветами; с венком из разных цветов на голове, с хрустальным сосудом, полным красного вина, в правой руке и с большой золотой чашей в левой; видом приятная и красивая, бойко показывающая, что танцует на лугу, полном цветов",
+   "meaning": "Лоб мясистый, большой и гладкий — по слову Аристотеля в шестой главе «Физиогномики»; цветы сами по себе означают веселье; хрустальный сосуд, полный алого вина, с золотой чашей показывает, что веселье по большей части не скрывается и охотно делится собой; вино веселит сердце человека, и золото имеет свойство бодрить дух, а это подкрепление — причина веселья; поза тела и вид пляски — явный признак веселья",
+   "what_en": "A young girl with a fleshy, smooth and large forehead, dressed in white, the garment painted with green leaves and red and yellow flowers; with a wreath of various flowers on her head, a crystal vase full of ruddy wine in her right hand and a large golden cup in her left; of graceful and beautiful aspect, readily appearing to dance in a meadow full of flowers",
+   "meaning_en": "The forehead fleshy, large and smooth, according to the saying of Aristotle in the Physiognomy, chapter 6; flowers signify cheerfulness in themselves; the crystal vase full of vermilion wine, with the golden cup, shows that cheerfulness for the most part is not hidden and is gladly shared; wine gladdens the heart of man, and gold likewise has the power to comfort the spirits, and this comfort is the cause of cheerfulness; the disposition of the body and the display of dancing are a manifest sign of cheerfulness",
+   "what_frtrans": "Une jeune fille au front charnu, lisse et grand, vêtue de blanc, le vêtement peint de feuillages verts et de fleurs rouges et jaunes ; avec une guirlande de fleurs variées sur la tête, un vase de cristal plein de vin d'un rouge vif dans la main droite et une grande coupe d'or dans la gauche ; d'aspect gracieux et beau, montrant sans hésiter qu'elle danse dans un pré plein de fleurs",
+   "meaning_frtrans": "Le front charnu, grand et lisse, d'après ce que dit Aristote dans la Physiognomonie, au chapitre 6 ; les fleurs signifient par elles-mêmes l'allégresse ; le vase de cristal plein de vin vermeil, avec la coupe d'or, montre que l'allégresse, le plus souvent, ne se cache pas et se communique volontiers ; le vin réjouit le cœur de l'homme, l'or a de même la vertu de réconforter les esprits, et ce réconfort est cause de l'allégresse ; la disposition du corps et la démonstration de la danse sont un indice manifeste de l'allégresse"
+  },
+  {
+   "src_par": [
+    7
+   ],
+   "what": "Девушка с венком из цветов на голове, с тирсом в правой руке, целиком увенчанным многими витками листвы и венками из разных цветов, и с рогом изобилия в левой; её можно одеть в зелёное",
+   "meaning": "В тексте не толкуется",
+   "what_en": "A young girl with a wreath of flowers on her head, a thyrsus crowned all over with many coils of leaves and wreaths of various flowers in her right hand and the cornucopia in her left; she may be dressed in green",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Une jeune fille, avec une guirlande de fleurs sur la tête, un thyrse tout couronné de nombreux tours de feuillages et de guirlandes de fleurs variées dans la main droite et la corne d'abondance dans la gauche ; elle peut être vêtue de vert",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    9
+   ],
+   "what": "Девушка с венком из цветов на голове, с ветвью пальмы и оливы в правой руке",
+   "meaning": "Венок из цветов — потому что дети всегда веселы и потому что на древних общественных празднествах все украшали себя венками, и двери своих домов, и храмы, и животных, как упоминает Тертуллиан в книге «О венке воина»; ветвь пальмы и оливы — в память о Пальмовом воскресенье и о веселье, с каким был встречен Христос, Господь наш, со многими ветвями пальм и олив",
+   "what_en": "A young girl with a wreath of flowers on her head, with a branch of palm and of olive in her right hand",
+   "meaning_en": "The wreath of flowers, because children are always cheerful and because at the public festivals of antiquity all people put wreaths on themselves, on the doors of their houses, on the temples and on the animals, as Tertullian mentions in his book De corona militis; the branch of palm and of olive, in memory of Palm Sunday and of the joy with which Christ our Lord was received with many branches of palm and olive",
+   "what_frtrans": "Une jeune fille avec une guirlande de fleurs sur la tête, avec un rameau de palmier et d'olivier dans la main droite",
+   "meaning_frtrans": "La guirlande de fleurs, parce que les enfants sont toujours joyeux et parce que dans les fêtes publiques antiques tous se couronnaient, eux, les portes de leurs maisons, les temples et les animaux, comme le mentionne Tertullien au livre De la couronne du soldat ; le rameau de palmier et d'olivier, en mémoire du dimanche des Rameaux et de l'allégresse avec laquelle le Christ Notre-Seigneur fut reçu, avec de nombreux rameaux de palmiers et d'oliviers"
+  }
+ ],
+ "motifs": [
+  "flower-wreath",
+  "vessel",
+  "cup",
+  "meadow",
+  "flower",
+  "thyrsus",
+  "cornucopia",
+  "palm-branch",
+  "olive-branch"
+ ],
+ "proposals": [],
+ "notes": "Вариант 3: связь «дети веселы» — объяснение венка, ребёнок при фигуре не назван, мотив child не ставлю."
+}

@@ -1,0 +1,27 @@
+{
+ "id": "r26",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "Нагой мальчик, увенчанный лавром с ветвями и ягодами, с гражданским венцом из дуба в правой руке, словно протягивая его, и с осадным венцом из пырея в левой; на постаменте возле фигуры, каждый отдельно, золотые венцы, которыми римляне отмечали доблесть: стенной с зубцами в подобие стен, лагерный, сделанный сверху наподобие бастиона, и корабельный со знаками носовых таранов кораблей",
+   "meaning": "Венцы — знак доблести; гражданский венец из дуба давали тому, кто на войне защитил от смерти римского гражданина, как знак жизни тому, кто был для другого причиной жизни; осадный из пырея — тому, кто в крайней опасности спас всё войско или отогнал от войска обступившего врага; стенной — тому, кто первым поднялся на стены врага; лагерный — тому, кто раньше всех вошёл внутрь укреплений и стоянок врагов; корабельный — тому, кто первым поднялся на вражеский флот",
+   "what_en": "A naked boy crowned with laurel with its branches and berries, with the civic crown of oak in his right hand, in the act of offering it, and the siege crown of couch grass in his left; on a pedestal near the figure, each distinct, the crowns of gold which the Romans used as a sign of valour: the mural with battlements in the likeness of walls, the camp made at its top in the manner of a bastion, and the naval with the figures of the beaks of ships",
+   "meaning_en": "The crowns are a sign of valour; the civic crown of oak was given to anyone who in war had saved a Roman citizen from death, as the emblem of life to one who was the cause of another's living; the siege crown of couch grass, to those who in extreme danger had saved the whole army or had lifted the siege from around it; the mural crown, to whoever was first to climb onto the enemy's walls; the camp crown, to whoever was first of all to climb inside the enemy's bastions and encampments; the naval crown, to the first to board the enemy fleet",
+   "what_frtrans": "Un jeune garçon nu, couronné de laurier avec ses rameaux et ses baies, avec la couronne civique de chêne dans la main droite, comme pour la présenter, et la couronne obsidionale de chiendent dans la main gauche ; sur un piédestal près de la figure, distinctement, les couronnes d'or que les Romains employaient en signe de valeur : la murale avec des créneaux à la ressemblance des murs, la castrense faite au sommet en manière de bastion et la navale avec les marques des rostres des navires",
+   "meaning_frtrans": "Les couronnes sont un signe de valeur ; la couronne civique de chêne se donnait à celui qui, à la guerre, avait défendu de la mort un citoyen romain, comme emblème de la vie à celui qui était pour autrui cause de vivre ; l'obsidionale de chiendent, à ceux qui, dans un péril extrême, avaient sauvé toute l'armée ou avaient écarté l'armée de leurs alentours ; la murale, à celui qui était le premier à monter sur les murs de l'ennemi ; la castrense, à celui qui était monté le premier de tous à l'intérieur des bastions et des cantonnements des ennemis ; la navale, à celui qui était le premier à monter sur la flotte ennemie"
+  }
+ ],
+ "motifs": [
+  "nudity",
+  "laurel-crown",
+  "crown",
+  "oak-crown",
+  "grass-crown",
+  "pedestal"
+ ],
+ "proposals": [],
+ "notes": "crown — для стенного, лагерного и корабельного венцов"
+}

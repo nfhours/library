@@ -1,0 +1,23 @@
+{
+ "id": "r7",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "Мужчина печальный, меланхоличный и весь растрёпанный, в сером платье, близком к чёрному и разорванном, обеими руками раскрывающий себе грудь и смотрящий на своё сердце, обвитое разными змеями",
+   "meaning": "Разорванное платье — презрение к самому себе и то, что человек в душевных муках не может заботиться о теле; чёрный цвет — последняя гибель и мрак смерти, к которой ведут сетования и горести; раскрытая грудь и сердце, обвитое змеями, — мирские досады и муки, которые, постоянно кусая сердце, вливают в нас яд ярости и злобы",
+   "what_en": "A sorrowful, melancholy man, quite dishevelled, in a garment of grey close to black and torn, opening his chest with both hands and gazing at his heart, which is surrounded by various serpents",
+   "meaning_en": "The torn garment shows contempt for himself and the fact that a man in torments of the mind cannot attend to the care of the body; the colour black, the final ruin and the darkness of death, to which regrets and griefs lead; the open chest and the heart surrounded by serpents, the worries and worldly torments that, always biting the heart, pour into us the venom of rage and rancour",
+   "what_frtrans": "Un homme triste, mélancolique et tout ébouriffé, dans un vêtement gris proche du noir et déchiré, s'ouvrant la poitrine des deux mains et regardant son cœur entouré de divers serpents",
+   "meaning_frtrans": "Le vêtement déchiré montre le mépris de soi-même et le fait que, dans les tourments de l'âme, on ne peut s'occuper du soin du corps ; la couleur noire, la ruine dernière et les ténèbres de la mort, à laquelle conduisent les regrets et les afflictions ; la poitrine ouverte et le cœur entouré de serpents, les soucis et les tourments du monde, qui, mordant sans cesse le cœur, versent en nous un venin de rage et de rancœur"
+  }
+ ],
+ "motifs": [
+  "heart",
+  "snake"
+ ],
+ "proposals": [],
+ "notes": "раскрытая руками грудь (petto aperto) — breast не привязан: показано сердце, оно привязано"
+}

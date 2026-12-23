@@ -1,0 +1,66 @@
+{
+ "id": "r11",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "what": "Женщина, одетая в зелёное, с венком из колосьев пшеницы на голове, с кругом двенадцати небесных знаков в левой руке, правой обнимающая цветущее деревце и пристально смотрящая на него, с плугом у ног",
+   "meaning": "Зелёная одежда означает надежду, без которой никто не предался бы труду возделывания земли; венец из колосьев — главная цель этого искусства, множить хлеба, необходимые для поддержания жизни человека; объятие цветущего деревца и пристальный взгляд — любовь земледельца к растениям, которые для него как бы дочери, в ожидании желанного плода, обещанного в цвету; двенадцать знаков — разные времена года и сезоны, которые земледелие принимает во внимание; плуг — важнейшее орудие этого искусства",
+   "what_en": "A woman dressed in green, with a wreath of ears of wheat on her head, holding in her left hand the circle of the twelve celestial signs, embracing with her right a little tree in flower and gazing fixedly at it, with a plough at her feet",
+   "meaning_en": "The green garment signifies hope, without which no one would give himself to the toil of cultivating the earth; the crown of ears, the principal end of this art, which is to multiply the grain necessary to sustain the life of man; the embracing of the flowering little tree and the fixed gazing, the love of the farmer for the plants, which are as it were his daughters, awaiting the desired fruit that in flowering they promise him; the twelve signs, the various times of the year and the seasons that are observed in agriculture; the plough, the most important instrument of this art",
+   "what_frtrans": "Une femme vêtue de vert, avec une guirlande d'épis de blé sur la tête, tenant dans la main gauche le cercle des douze signes célestes, embrassant de la droite un arbrisseau qui fleurit et le regardant fixement, avec une charrue à ses pieds",
+   "meaning_frtrans": "Le vêtement vert signifie l'espérance, sans laquelle nul ne s'adonnerait à la fatigue de cultiver la terre ; la couronne d'épis, la fin principale de cet art, qui est de faire multiplier les blés nécessaires à maintenir la vie de l'homme ; embrasser l'arbrisseau fleuri et le regarder fixement, l'amour du cultivateur pour les plantes, qui sont comme ses filles, en attendant le fruit désiré qu'elles lui promettent en fleurissant ; les douze signes, les divers temps de l'année et les saisons que l'agriculture considère ; la charrue, l'instrument le plus important de cet art"
+  },
+  {
+   "src_par": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "what": "Женщина с одеянием, сплетённым из разных растений, с красивым венком из колосьев пшеницы и других хлебов и из виноградных листьев с гроздьями, несущая на плече с большим изяществом мотыгу, с садовым ножом в другой руке и с плугом на земле",
+   "meaning": "Одежда из разных растений и венец из колосьев пшеницы и других хлебов — потому что всё это богатства земледелия, по Проперцию; мотыга на плече, садовый нож в другой руке и плуг сбоку — потому что эти орудия необходимы земледелию",
+   "what_en": "A woman with a garment woven of various plants, with a beautiful wreath of ears of wheat and other grain, and of vine leaves with grapes, carrying a hoe on her shoulder with beautiful grace, with a pruning hook in her other hand and a plough on the ground",
+   "meaning_en": "The garment of various plants and the crown of ears of wheat and other grain, because all these things are the riches of agriculture, according to Propertius; the hoe on her shoulder, the pruning hook in her other hand and the plough at her side, because these tools are necessary to agriculture",
+   "what_frtrans": "Une femme avec un vêtement tissé de diverses plantes, avec une belle guirlande d'épis de blé et d'autres céréales, et de pampres avec des raisins, portant sur l'épaule, avec belle grâce, une houe, avec une serpe dans l'autre main et une charrue à terre",
+   "meaning_frtrans": "Le vêtement de diverses plantes et la couronne d'épis de blé et d'autres céréales, parce que toutes ces choses sont les richesses de l'agriculture, selon Properce ; la houe sur l'épaule, la serpe dans l'autre main et la charrue à côté, ces instruments étant nécessaires à l'agriculture"
+  },
+  {
+   "src_par": [
+    14,
+    15
+   ],
+   "what": "Женщина, одетая в жёлтое, с венком из колосьев пшеницы на голове, с серпом в правой руке и с рогом изобилия, полным разных плодов, цветов и листвы, в другой",
+   "meaning": "Жёлтый цвет одежды — по сходству с цветом хлебов, когда им нужно, чтобы земледелец собрал их в награду за труды; потому древние поэты называют Цереру жёлтой",
+   "what_en": "A woman dressed in yellow, with a wreath of ears of wheat on her head, with a sickle in her right hand and a cornucopia full of various fruits, flowers and leafy boughs in the other",
+   "meaning_en": "The yellow colour of the garment, in likeness to the colour of the grain when it needs the farmer to gather it as the reward of his labours; for this reason Ceres is called yellow by the ancient poets",
+   "what_frtrans": "Une femme vêtue de jaune, avec une guirlande d'épis de blé sur la tête, avec une faucille dans la main droite et une corne d'abondance pleine de divers fruits, fleurs et feuillages dans l'autre",
+   "meaning_frtrans": "La couleur jaune du vêtement, par similitude avec la couleur des blés quand ils ont besoin que le cultivateur les récolte en récompense de ses fatigues ; c'est pourquoi les anciens poètes appellent Cérès jaune"
+  }
+ ],
+ "motifs": [
+  "wheat-wreath",
+  "zodiac",
+  "sapling",
+  "plough",
+  "vine-wreath",
+  "grapes",
+  "hoe",
+  "pruning-hook",
+  "sickle",
+  "cornucopia",
+  "flower",
+  "leaf",
+  "plant"
+ ],
+ "proposals": [
+  "plough"
+ ],
+ "notes": "Венок 2-го варианта — колосья и виноградные листья: wheat-wreath и vine-wreath. Одежда из растений — не мотив."
+}

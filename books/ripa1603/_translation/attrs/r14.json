@@ -1,0 +1,27 @@
+{
+ "id": "r14",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Девушка, опирающаяся на вяз, густо оплетённый лозами, слегка наступающая на плотный кочан капусты, с разведёнными руками, словно хочет раздать дары, с раскрытой нотной книгой на груди",
+   "meaning": "Вяз, оплетённый лозами, означает веселье сердца, вызванное в большой мере вином, как сказал Давид, и единство самого себя, своих собственных форм и страстей, на что указывает капуста, и созвучие вещей, приятных слуху, как музыка, которая есть причина радости; радость уделяет часть своего достояния тому, кто в ней нуждается, чтобы достичь более совершенной степени удовлетворения",
+   "what_en": "A girl leaning on an elm well furnished with vines, lightly treading on a firm cabbage, with her hands spread wide as if she wished to give presents, with an open book of music on her breast",
+   "meaning_en": "The elm surrounded by vines signifies the cheerfulness of the heart, caused in great part by wine, as David said, and the union of oneself and of one's own forms and passions, indicated by the cabbage, and the melody of things pleasing to the ears, such as music, which is the cause of gladness; gladness shares part of its means with whoever is in need, in order to arrive at a more perfect degree of contentment",
+   "what_frtrans": "Une jeune fille s'appuyant à un orme bien garni de vignes, foulant légèrement un chou ferme, les mains écartées comme si elle voulait offrir des présents, avec un livre de musique ouvert sur la poitrine",
+   "meaning_frtrans": "L'orme entouré de vignes signifie l'allégresse du cœur, causée en grande partie par le vin, comme l'a dit David, et l'union de soi-même et de ses propres formes et passions, indiquée par le chou, et la mélodie des choses agréables aux oreilles, comme la musique, qui est cause de la liesse ; la liesse fait part de ses biens à qui en a besoin, pour parvenir à un degré plus parfait de contentement"
+  }
+ ],
+ "motifs": [
+  "elm",
+  "vine",
+  "cabbage",
+  "book",
+  "open-arms"
+ ],
+ "proposals": [
+  "cabbage"
+ ],
+ "notes": "open-arms: руки разведены, словно для раздачи даров (allarghi le mani)"
+}

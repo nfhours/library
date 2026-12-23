@@ -1,0 +1,27 @@
+{
+ "id": "r32",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "what": "Мужчина, вооружённый всеми доспехами, верхом или пеший, с мечом в правой руке и девизом вокруг: PER TELA PER HOSTES; со щитом в левой руке, на котором вырезан или нарисован всадник, мчащийся во весь опор навстречу брошенному врагами оружию, и с надписью по краю щита: Vna salus victis, nullam sperare salutem",
+   "meaning": "Эта отвага — по Аристотелю, неподлинный вид мужества: её приводят в действие ради чести, из страха грядущего зла, по гневу или надежде либо от недостаточного осознания близкой опасности, а не из любви к истинному и прекрасному; доспехи и меч с девизом показывают, что большое сопротивление крайне необходимо во всякой опасности; щит со всадником, мчащимся на врагов, — отчаяние бывает часто причиной спасения, но не подлинным и совершенным мужеством",
+   "what_en": "A man fully armed, whether on horseback or on foot, with a sword in his right hand and a motto around him: PER TELA PER HOSTES; with a shield in his left hand on which is carved or painted a knight riding at full speed against the weapons hurled by the enemy, and with the verse written around the rim of the shield: Vna salus victis, nullam sperare salutem",
+   "meaning_en": "This boldness is, according to Aristotle, an improper kind of fortitude, because it is put to work to gain honour, from fear of some evil to come, through anger or hope, or through little consideration of the imminent danger, and not for the love of that which is true and beautiful; the armour and the sword with the motto show that great resistance is most necessary in every danger; the shield with the knight who rushes against the enemy, that despair is many times a cause of safety, but not true and perfect fortitude",
+   "what_frtrans": "Un homme armé de toutes les armes, à cheval ou à pied, avec l'épée dans la main droite et une devise autour de lui : PER TELA PER HOSTES ; avec dans la main gauche un bouclier où est sculpté ou peint un chevalier qui court à bride abattue contre les armes lancées par les ennemis, et avec le vers écrit autour du bord du bouclier : Vna salus victis, nullam sperare salutem",
+   "meaning_frtrans": "Cette hardiesse est, selon Aristote, une espèce de force impropre, parce qu'elle est mise en œuvre pour acquérir l'honneur, par crainte d'un mal à venir, par l'effet de la colère ou de l'espérance, ou par le peu de considération du danger imminent, et non par amour de ce qui est vrai et beau ; l'armure et l'épée avec la devise montrent qu'une grande résistance est très nécessaire en tout danger ; le bouclier avec le chevalier qui court contre les ennemis montre que le désespoir est bien des fois cause de salut, mais non vraie et parfaite force"
+  }
+ ],
+ "motifs": [
+  "armor",
+  "sword",
+  "shield",
+  "horse"
+ ],
+ "proposals": [],
+ "notes": "weapon — брошенное врагами оружие, изображено на щите"
+}

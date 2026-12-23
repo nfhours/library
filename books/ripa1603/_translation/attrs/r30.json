@@ -1,0 +1,27 @@
+{
+ "id": "r30",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Женщина зрелого возраста с обнажёнными руками, в одежде переливчатого цвета, с отвесом-уровнем и циркулем с угольником в одной руке и с листом, на котором нарисован план дворца с несколькими числами вокруг, в другой",
+   "meaning": "Угольник и циркуль — орудия геометрии, числа, относящиеся к арифметике, проставлены вокруг плана, потому что архитектура одна причастна наставлениям арифметики и геометрии; отвес-уровень, или отвес, указывает, что хороший архитектор всегда должен иметь перед глазами рассмотрение центра, которым определяется прочное положение всех вещей, имеющих тяжесть; зрелый возраст — опыт зрелости вместе со способностью к трудным произведениям; одежда переливчатого цвета — согласное разнообразие вещей, которое радует глаз в этом искусстве; обнажённые руки — действие, благодаря которому архитектура сохраняет название искусства или ремесла",
+   "what_en": "A woman of mature age with bare arms and a dress of shot colour; in one hand the plumb level and the compasses with a square, and in the other a sheet on which the plan of a palace is drawn, with some numbers around it",
+   "meaning_en": "The square and the compasses are instruments of geometry, and the numbers are placed around the plan, because architecture alone shares in the teachings of arithmetic and geometry; the plumb level, or plumb line, declares that the good architect must always keep his eye on the consideration of the centre, by which the lasting position of all things that have weight is governed; mature age, the experience of manhood together with aptness for difficult works; the dress of shot colour, the harmonious variety of things that delights the eye in this art; the bare arms, the activity that makes architecture retain the name of art or craft",
+   "what_frtrans": "Une femme d'âge mûr, aux bras nus et au vêtement de couleur changeante, avec dans une main le niveau à plomb et le compas avec une équerre, et dans l'autre une feuille où est dessiné le plan d'un palais, avec quelques nombres tout autour",
+   "meaning_frtrans": "L'équerre et le compas sont des instruments de la géométrie, et les nombres sont tracés autour du plan, parce que l'architecture est seule à participer aux préceptes de l'arithmétique et de la géométrie ; le niveau à plomb, ou fil à plomb, indique que le bon architecte doit toujours avoir l'œil à la considération du centre, par lequel se règle la position durable de toutes les choses qui ont de la pesanteur ; l'âge mûr, l'expérience de l'âge viril avec l'aptitude aux œuvres difficiles ; le vêtement changeant, la variété concordante des choses qui plaît à l'œil dans cet art ; les bras nus, l'action qui fait que l'architecture garde le nom d'art ou de métier"
+  }
+ ],
+ "motifs": [
+  "plumb-line",
+  "compass",
+  "square",
+  "plan",
+  "numbers"
+ ],
+ "proposals": [],
+ "notes": "plumb-line для archipendolo (отвес-уровень): Рипа сам приравнивает его к отвесу (perpendicolo) [3]; возможен и level"
+}

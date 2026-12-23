@@ -1,0 +1,35 @@
+{
+ "id": "r9",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "По Иньяцио Данти: женщина, летящая с распростёртыми руками, словно плывущая по воздуху",
+   "meaning": "В тексте не толкуется",
+   "what_en": "By Ignazio Danti: a woman flying with her arms outstretched, as if swimming through the air",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "D'Ignazio Danti : une femme qui vole les bras étendus, comme pour nager dans l'air",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    5
+   ],
+   "what": "Девушка нагая и стройная, с двумя не очень большими крыльями на плечах, так что видно, что они скорее помогают ловкости, чем полёту, стоящая на вершине скалы, едва опираясь кончиком левой ноги, с поднятой правой ногой, в позе того, кто хочет изящно прыгнуть с неё на другую скалу, с расправленными крыльями",
+   "meaning": "Нагая — чтобы не иметь ничего, что ей мешает; стоящая — чтобы показать готовность к движению; в месте трудном и опасном — потому что там ловкость проявляется больше; ногой едва касается земли, поддерживаемая крыльями, потому что человеческая ловкость поднимается силой духов, обозначенных крыльями, и в значительной части облегчает в нас тяжесть земного груза",
+   "what_en": "A girl, naked and slender, with two wings on her shoulders, not very large, so that they appear rather to aid agility than flight, standing on the top of a crag, supporting herself barely with the tip of her left foot, with her right foot raised in the act of wishing to leap gracefully from it to another crag, with the wings spread",
+   "meaning_en": "Naked, so as to have nothing that hinders her; standing, to show readiness for movement; in a difficult and dangerous place, because there agility shows itself the more; she barely touches the ground with her foot, aided by the wings, because human agility rises with the vigour of the spirits signified by the wings and largely lightens in us the weight of the earthly burden",
+   "what_frtrans": "Une jeune fille nue et svelte, avec deux ailes sur les épaules, pas très grandes, de sorte qu'elles semblent plutôt aider l'agilité que le vol, debout au sommet d'un rocher, se soutenant à peine sur la pointe du pied gauche, le pied droit levé, dans l'attitude de qui veut sauter avec grâce de ce rocher sur un autre, les ailes tendues",
+   "meaning_frtrans": "Nue, pour n'avoir rien qui l'empêche ; debout, pour montrer sa disposition au mouvement ; en un lieu difficile et dangereux, parce que l'agilité s'y manifeste davantage ; elle touche à peine la terre de son pied, aidée par les ailes, parce que l'agilité humaine s'élève par la vigueur des esprits signifiés par les ailes et allège en grande partie en nous le poids de la charge terrestre"
+  }
+ ],
+ "motifs": [
+  "nudity",
+  "wing",
+  "rock"
+ ],
+ "proposals": [],
+ "notes": "вариант 1: распростёртые в полёте руки (braccia stese) — open-arms не привязан, руки не раскрыты, а вытянуты, как у плывущего"
+}

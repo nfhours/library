@@ -1,0 +1,50 @@
+{
+ "id": "r27",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "what": "Мужчина средних лет с крыльями на плечах; голова, шея, борода и волосы покрыты снегом и льдом, грудь и бока красные и украшены разными колосьями пшеницы, руки зелёные и полны цветов многих видов, бёдра и голени изящно покрыты гроздьями и листьями винограда; в одной руке змея, свёрнутая кольцом и держащая во рту свой хвост, в другой — гвоздь",
+   "meaning": "Крылья — по авторитету Петрарки: летят часы, дни, годы и месяцы; снег на голове — год начинается в январе, когда лёд и снега особенно велики; цветы и травы на руках — весна, когда всё начинает пробуждаться и все живее занимаются своими делами; красные грудь и бока и колосья — лето, из-за сильной жары и потому что все хлеба созрели; виноград на голенях — осень, последняя часть года; змея, свёрнутая в круг и кусающая свой хвост, — древнейшая фигура года, потому что год обращается сам в себя и начало одного года поглощает конец другого; гвозди — знак года: древние римляне каждый год вбивали по гвоздю в стены храмов и по числу гвоздей считали годы",
+   "what_en": "A middle-aged man with wings on his shoulders, his head, neck, beard and hair full of snow and ice, his chest and flanks red and adorned with various ears of wheat, his arms green and full of many kinds of flowers, his thighs and legs gracefully covered with bunches of grapes and vine leaves; in one hand a serpent coiled in a circle, holding its tail in its mouth, and in the other a nail",
+   "meaning_en": "The wings, on the authority of Petrarch: the hours, the days, the years and the months fly; the snow on the head, because the year begins in January, when the ice and snows are at their greatest; the flowers and herbs on the arms, spring, when things begin in a certain way to awaken and everyone carries out their activities more vigorously; the red chest and flanks and the ears of wheat, summer, because of its very great heat and because all the crops are ripe; the grapes on the legs, autumn, the last part of the year; the serpent placed in a circle, biting its tail, a most ancient figure of the year, because the year turns back upon itself and the beginning of one year consumes the end of the other; the nails are a sign of the year: the ancient Romans drove a nail every year into the walls of the temples and from the number of those nails counted the years",
+   "what_frtrans": "Un homme d'âge moyen, avec des ailes aux épaules, la tête, le cou, la barbe et les cheveux couverts de neige et de glace, la poitrine et les flancs rouges et ornés de divers épis de blé, les bras verts et couverts de plusieurs sortes de fleurs, les cuisses et les jambes gracieusement couvertes de grappes et de feuillages de vigne ; dans une main un serpent enroulé en cercle, qui se tient la queue dans la bouche, et dans l'autre un clou",
+   "meaning_frtrans": "Les ailes, d'après l'autorité de Pétrarque : volent les heures, les jours, les années et les mois ; la neige sur la tête, parce que l'année commence en janvier, quand la glace et les neiges sont très grandes ; les fleurs et les herbes aux bras, le printemps, où les choses commencent en quelque manière à s'éveiller et où tous accomplissent leurs travaux plus vivement ; la poitrine et les flancs rouges et les épis, l'été, à cause des très grandes chaleurs et parce que les blés sont tous mûrs ; les raisins aux jambes, l'automne, qui est la dernière partie de l'année ; le serpent placé en cercle, qui mord sa queue, très ancienne figure de l'année, parce que l'année se retourne sur elle-même et que le commencement d'une année consume la fin de l'autre ; les clous sont le signe de l'année : les anciens Romains enfonçaient chaque année un clou dans les murs des temples et d'après le nombre de ces clous comptaient les années"
+  },
+  {
+   "src_par": [
+    9
+   ],
+   "what": "Зрелый мужчина, крылатый, на колеснице, запряжённой четырьмя белыми конями, которой правят четыре времени года, изображённые нагруженными плодами",
+   "meaning": "Крылатый по той же причине, что названа выше; четыре времени года — части года, их изображают нагруженными плодами в соответствии с различием времён",
+   "what_en": "A mature man, winged, on a chariot with four white horses, guided by the four seasons, depicted laden with fruits",
+   "meaning_en": "Winged for the reason given above; the four seasons are parts of the year, and they are depicted laden with fruits according to the diversity of the times",
+   "what_frtrans": "Un homme mûr, ailé, sur un char à quatre chevaux blancs, conduit par les quatre saisons, représentées chargées de fruits",
+   "meaning_frtrans": "Ailé pour la raison dite plus haut ; les quatre saisons sont des parties de l'année et on les représente chargées de fruits, selon la diversité des temps"
+  }
+ ],
+ "motifs": [
+  "wing",
+  "beard",
+  "ears-of-grain",
+  "flower",
+  "grapes",
+  "leaf",
+  "ouroboros",
+  "nail",
+  "chariot",
+  "horse",
+  "snow"
+ ],
+ "proposals": [
+  "snow",
+  "four-seasons"
+ ],
+ "notes": "leaf — листья винограда (отдельного мотива нет)"
+}

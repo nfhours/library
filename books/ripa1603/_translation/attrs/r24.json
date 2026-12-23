@@ -1,0 +1,24 @@
+{
+ "id": "r24",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Нарцисс, смотрящийся в источник",
+   "meaning": "Любить себя — не что иное, как целиком любоваться собой в собственных делах с удовлетворением и с одобрением; это дело несчастное и достойное смеха, так же как несчастна и смехотворна басня о Нарциссе, выдуманная древними поэтами",
+   "what_en": "Narcissus gazing at himself in a spring",
+   "meaning_en": "To love oneself is nothing other than to admire oneself entirely in one's own works with satisfaction and applause; this is an unhappy thing and worthy of laughter, as unhappy and ridiculous as the fable of Narcissus was feigned by the ancient poets",
+   "what_frtrans": "Narcisse se mirant dans une fontaine",
+   "meaning_frtrans": "S'aimer soi-même n'est rien d'autre que se contempler tout entier dans ses propres œuvres avec satisfaction et avec applaudissement ; cela est chose malheureuse et digne de rire, aussi malheureuse et ridicule que fut feinte par les poètes antiques la fable de Narcisse"
+  }
+ ],
+ "motifs": [
+  "fountain",
+  "narcissus-youth"
+ ],
+ "proposals": [
+  "narcissus-youth"
+ ],
+ "notes": "В словаре id narcissus занят цветком, поэтому для персонажа предложен narcissus-youth; если владелец решит иначе — переименовать. Стихи Альциато в meaning не включены."
+}

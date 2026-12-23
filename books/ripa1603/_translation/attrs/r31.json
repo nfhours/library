@@ -1,0 +1,36 @@
+{
+ "id": "r31",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Юноша крепкого сложения, с грозным лицом, с вооружённой правой рукой, которой с силой, мощным движением вырывает язык у большого льва, находящегося у него под коленями; остальное тело не вооружено и во многих местах обнажено",
+   "meaning": "Вооружённая правая рука намекает на благородную отвагу Лисимаха: брошенный на растерзание льву, он положился на свою силу, засунул в пасть льву правую руку, которую тайно вооружил, и вырвал силой у него из горла язык, отчего зверь тотчас умер",
+   "what_en": "A young man of robust build and fierce face, his right arm armoured, with which he forcibly tears out, with a vigorous movement, the tongue of a great lion that lies beneath his knees; the rest of his body unarmed and in many parts naked",
+   "meaning_en": "The armoured right arm alludes to the generous boldness of Lysimachus: given to a lion to be devoured, he trusted in his strength, thrust into the lion's mouth the right arm which he had secretly armoured, and by force pulled the tongue out from its throat, so that the beast died at once",
+   "what_frtrans": "Un jeune homme de stature robuste et au visage farouche, le bras droit armé, avec lequel il arrache de force, d'un geste vigoureux, la langue à un grand lion qui se tient sous ses genoux ; le reste du corps désarmé et, en beaucoup d'endroits, nu",
+   "meaning_frtrans": "Le bras droit armé fait allusion à la généreuse hardiesse de Lysimaque : donné à dévorer à un lion, il se fia à sa force, enfonça dans la gueule du lion le bras droit qu'il s'était secrètement armé et en tira de force la langue du fond de la gorge, si bien que la bête mourut aussitôt"
+  },
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Он же верхом, в маскараде или в другом случае: с языком в руке и мёртвым львом на навершии шлема",
+   "meaning": "В тексте не толкуется",
+   "what_en": "The same on horseback, in a masquerade or otherwise: the tongue in his hand and the dead lion on his crest",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Le même à cheval, dans une mascarade ou une autre occasion : la langue à la main et le lion mort sur le cimier",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "lion",
+  "tongue",
+  "nudity",
+  "horse",
+  "helmet"
+ ],
+ "proposals": [],
+ "notes": "helmet: назван только cimiero (навершие шлема)"
+}

@@ -5592,6 +5592,223 @@
    "category": "предмет",
    "parent": null,
    "children": []
+  },
+  {
+   "id": "olive",
+   "ru": "оливки",
+   "en": "olives",
+   "fr": "olives",
+   "category": "растение",
+   "parent": "fruit",
+   "children": [],
+   "syn": {
+    "ru": [
+     "олива"
+    ],
+    "en": [
+     "olive"
+    ],
+    "fr": [
+     "olive"
+    ]
+   }
+  },
+  {
+   "id": "hemp",
+   "ru": "конопля",
+   "en": "hemp",
+   "fr": "chanvre",
+   "category": "растение",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "пучок конопли"
+    ],
+    "en": [
+     "bunch of hemp"
+    ],
+    "fr": [
+     "bouquet de chanvre"
+    ]
+   }
+  },
+  {
+   "id": "broom-branch",
+   "ru": "ветка дрока",
+   "en": "branch of broom",
+   "fr": "rameau de genêt",
+   "category": "растение",
+   "parent": "branch",
+   "children": [],
+   "syn": {
+    "ru": [
+     "дрок"
+    ],
+    "en": [
+     "broom"
+    ],
+    "fr": [
+     "genêt"
+    ]
+   }
+  },
+  {
+   "id": "cocoon",
+   "ru": "шёлковые коконы",
+   "en": "silk cocoons",
+   "fr": "cocons de soie",
+   "category": "предмет",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "кокон"
+    ],
+    "en": [
+     "cocoon"
+    ],
+    "fr": [
+     "cocon"
+    ]
+   }
+  },
+  {
+   "id": "snail",
+   "ru": "улитка",
+   "en": "snail",
+   "fr": "escargot",
+   "category": "животное",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "kite",
+   "ru": "коршун",
+   "en": "kite",
+   "fr": "milan",
+   "category": "животное",
+   "parent": "bird",
+   "children": []
+  },
+  {
+   "id": "wormwood",
+   "ru": "полынь",
+   "en": "wormwood",
+   "fr": "absinthe",
+   "category": "растение",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "en": [
+     "absinthe"
+    ]
+   }
+  },
+  {
+   "id": "plough",
+   "ru": "плуг",
+   "en": "plough",
+   "fr": "charrue",
+   "category": "предмет",
+   "parent": "farming-tool",
+   "children": [],
+   "syn": {
+    "ru": [
+     "соха"
+    ],
+    "en": [
+     "plow"
+    ],
+    "fr": [
+     "araire"
+    ]
+   }
+  },
+  {
+   "id": "borage",
+   "ru": "огуречник",
+   "en": "borage",
+   "fr": "bourrache",
+   "category": "растение",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "бурачник"
+    ]
+   }
+  },
+  {
+   "id": "cabbage",
+   "ru": "капуста",
+   "en": "cabbage",
+   "fr": "chou",
+   "category": "растение",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "кочан капусты"
+    ]
+   }
+  },
+  {
+   "id": "honeycomb",
+   "ru": "медовый сот",
+   "en": "honeycomb",
+   "fr": "rayon de miel",
+   "category": "предмет",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "сот"
+    ]
+   }
+  },
+  {
+   "id": "alexander-the-great",
+   "ru": "Александр Великий",
+   "en": "Alexander the Great",
+   "fr": "Alexandre le Grand",
+   "category": "персонаж",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "Александр Македонский"
+    ]
+   }
+  },
+  {
+   "id": "narcissus-youth",
+   "ru": "Нарцисс (юноша)",
+   "en": "Narcissus (the youth)",
+   "fr": "Narcisse (le jeune homme)",
+   "category": "персонаж",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "snow",
+   "ru": "снег",
+   "en": "snow",
+   "fr": "neige",
+   "category": "небесное",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "снег и лёд"
+    ],
+    "en": [
+     "snow and ice"
+    ],
+    "fr": [
+     "neige et glace"
+    ]
+   }
   }
  ]
 }

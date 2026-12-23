@@ -1,0 +1,25 @@
+{
+ "id": "r13",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Девушка, одетая в разнообразные приятные цвета, с растением огуречника в цвету на волосах, с золотыми и свинцовыми стрелами в руке или играющая на арфе",
+   "meaning": "В тексте не толкуется",
+   "what_en": "A girl dressed in a variety of pleasing colours, with a plant of borage flowers on her hair, with arrows of gold and of lead in her hand, or else playing the harp",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Une jeune fille vêtue de couleurs agréables et variées, avec une plante de fleurs de bourrache sur les cheveux, avec des flèches d'or et de plomb en main, ou bien jouant de la harpe",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "borage",
+  "arrow",
+  "harp"
+ ],
+ "proposals": [
+  "borage"
+ ],
+ "notes": "Огуречник на волосах — мотив borage (предложен); «или играет на арфе» — альтернатива внутри одной фигуры, не отдельный вариант."
+}

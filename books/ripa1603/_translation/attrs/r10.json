@@ -1,0 +1,26 @@
+{
+ "id": "r10",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "what": "На медали Гордиана: женщина, стоящая с раскинутыми руками и показывающая двух животных у своих ног — быка с одной стороны, а с другой льва",
+   "meaning": "Лев означает землю, потому что древние выдумали, будто колесница богини Кибелы запряжена двумя львами, и под ними разумели земледелие; бык показывает занятие вспашкой земли и выгоды хлебов, собранных с прилежанием",
+   "what_en": "On the medal of Gordian: a woman standing, with her arms open, showing two animals at her feet, a bull on one side and a lion on the other",
+   "meaning_en": "The lion signifies the earth, because the ancients imagined that the chariot of the goddess Cybele was drawn by two lions, and by them they understood agriculture; the bull shows the labour of ploughing the earth and the benefits of the grain gathered with labour",
+   "what_frtrans": "Sur la médaille de Gordien : une femme debout, les bras ouverts, montrant deux animaux à ses pieds, un taureau d'un côté et de l'autre un lion",
+   "meaning_frtrans": "Le lion signifie la terre, parce que les anciens imaginèrent que le char de la déesse Cybèle était tiré par deux lions, et par eux ils entendaient l'agriculture ; le taureau montre l'application à labourer la terre et les avantages des blés récoltés avec application"
+  }
+ ],
+ "motifs": [
+  "open-arms",
+  "bull",
+  "lion"
+ ],
+ "proposals": [],
+ "notes": "Кибела названа лишь в объяснении льва, не изображена."
+}

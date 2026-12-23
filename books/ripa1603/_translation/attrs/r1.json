@@ -1,0 +1,89 @@
+{
+ "id": "r1",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "what": "Привлекательная женщина с венком из прелестных цветов на лбу, в зелёном платье, расшитом золотом, с рогом изобилия, полным многих разных плодов — винограда, олив и прочих, в правой руке и со снопом колосьев пшеницы, проса, чумизы, бобовых и тому подобного, из которого колосья выпадают и рассыпаются по земле, прижатым левой рукой",
+   "meaning": "Красота и привлекательность — потому что Изобилие есть вещь добрая и желанная для каждого, тогда как скудость, ей противоположная, безобразна; венок из цветов — потому что цветы суть вестники и творцы плодов, которые создают изобилие, они могут означать также радость и наслаждения; зелёный цвет и золотые узоры одежды — потому что зелень полей показывает плодородие, а желтение — созревание хлебов и плодов; рог изобилия — явный знак изобилия, по басне о козе Амальтее; левая рука несёт ношу, как и правая, и даже с избытком, так как часть колосьев рассыпается по земле, — потому что Изобилие называется Обилием (Copia)",
+   "what_en": "A graceful woman with a wreath of lovely flowers encircling her forehead, in a dress of green colour embroidered with gold, with the cornucopia full of many different fruits, grapes, olives and others in her right hand, and with a sheaf of ears of wheat, millet, foxtail millet, pulses and the like, from which the ears fall out and lie scattered on the ground, clasped with her left arm",
+   "meaning_en": "Beauty and gracefulness, because Abundance is something good and desired by everyone, whereas famine, her opposite, is ugly and detestable; the wreath of flowers, because flowers are the heralds and authors of the fruits that make abundance, and they may also signify joy and delights; the green colour and the gold trimmings of the dress, because the greening of the countryside shows fertile production and its turning yellow shows the ripening of the grain and fruits; the cornucopia is a manifest sign of abundance, from the fable of the goat Amalthea; the left arm carries a load just as the right does, and more besides, since part of the ears are scattered on the ground, because Abundance is called Copia",
+   "what_frtrans": "Une femme gracieuse avec une belle guirlande de fleurs charmantes ceignant le front, dans un vêtement de couleur verte, brodé d'or, avec la corne d'abondance pleine de nombreux fruits divers, raisins, olives et autres dans la main droite, et avec une gerbe d'épis de blé, de millet, de panic, de légumineuses et d'autres semblables, d'où les épis sortent, tombent et sont éparpillés à terre, serrée du bras gauche",
+   "meaning_frtrans": "La beauté et la grâce, parce que l'Abondance est une chose bonne et désirée de chacun, tandis que la disette, qui lui est contraire, est laide et abominable ; la guirlande de fleurs, parce que les fleurs sont les messagères et les auteurs des fruits qui font l'abondance, et qu'elles peuvent aussi signifier la joie et les délices ; la couleur verte et les ornements d'or du vêtement, parce que le verdoiement de la campagne montre une production fertile et le jaunissement, la maturation des blés et des fruits ; la corne d'abondance est un signe manifeste de l'abondance, d'après la fable de la chèvre Amalthée ; le bras gauche a sa charge comme le droit, et même davantage, puisqu'une partie des épis se répand à terre, parce que l'Abondance s'appelle Copia"
+  },
+  {
+   "src_par": [
+    9
+   ],
+   "what": "На медали Антонина Пия: стоящая женщина, одетая в золото, с раскинутыми руками, обеими руками касающаяся нескольких больших корзин с колосьями пшеницы, которые стоят по сторонам фигуры, с надписью «ANNONA AVG. COS. IIII.» и «S. C.»",
+   "meaning": "В тексте не толкуется",
+   "what_en": "On the medal of Antoninus Pius: a woman standing, dressed in gold, with her arms open, resting each hand on some large baskets of ears of wheat that stand at the sides of the figure, with the inscription “ANNONA AVG. COS. IIII.” and “S. C.”",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Sur la médaille d'Antonin le Pieux : une femme debout, vêtue d'or, les bras ouverts, posant l'une et l'autre main sur quelques grandes corbeilles d'épis de blé, qui se trouvent de chaque côté de la figure, avec l'inscription « ANNONA AVG. COS. IIII. » et « S. C. »",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    11
+   ],
+   "what": "Церера с колосьями в правой руке, простёртой над носом корабля, и с мерой зерна с колосьями внутри у ног",
+   "meaning": "В тексте не толкуется",
+   "what_en": "Ceres with ears of grain in her right hand, stretched out over the prow of a ship, and with a measure of grain with ears of grain in it at her feet",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Cérès avec des épis dans la main droite étendue au-dessus de la proue d'un navire, et avec une mesure de blé avec des épis dedans à ses pieds",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    13
+   ],
+   "what": "Женщина с рулём в правой руке и колосьями в левой",
+   "meaning": "В тексте не толкуется",
+   "what_en": "A woman with a rudder in her right hand and ears of grain in her left",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Une femme avec un gouvernail dans la main droite et des épis dans la gauche",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    15
+   ],
+   "what": "Женщина с венком из колосьев пшеницы, с пучком конопли с листьями в правой руке и с рогом изобилия и веткой дрока, на которой много шёлковых коконов, в левой",
+   "meaning": "В тексте не толкуется",
+   "what_en": "A woman with a wreath of ears of wheat, with a bunch of hemp with its leaves in her right hand, and with the cornucopia and a branch of broom, on which there are many silk cocoons, in her left",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Une femme avec une guirlande d'épis de blé, avec un bouquet de chanvre avec ses feuilles dans la main droite, et avec la corne d'abondance et un rameau de genêt, sur lequel il y a de nombreux petits cocons de soie, dans la gauche",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "cornucopia",
+  "flower-wreath",
+  "grapes",
+  "olive",
+  "sheaf",
+  "ears-of-grain",
+  "basket",
+  "open-arms",
+  "ceres",
+  "ship",
+  "rudder",
+  "wheat-wreath",
+  "hemp",
+  "broom-branch",
+  "cocoon"
+ ],
+ "proposals": [
+  "olive",
+  "hemp",
+  "broom-branch",
+  "cocoon"
+ ],
+ "notes": "r1: 5 вариантов. Рог изобилия и сноп, плоды названы мимоходом (виноград, оливы) — привязаны grapes/olive. Мера зерна и корзины: basket только для корзин."
+}

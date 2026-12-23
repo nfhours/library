@@ -1,0 +1,25 @@
+{
+ "id": "r25",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "По Сенеке: бог с крыльями на плечах, на вид весьма приятный, с руками, вооружёнными луком и стрелами, с пламенем, сжатым в небольшом факеле",
+   "meaning": "Заблуждение смертных выдумывает, будто любовь — бог, чтобы прикрыть своё глупое и тщетное желание; он злой настолько, что радуется лишь чужим бедам; пламя факела он рассеивает по вселенной так, что от его жара воспламеняется всякое сердце; любовь — порок безумного ума",
+   "what_en": "In Seneca: a god with wings on his shoulders, in appearance very pleasing, his hands armed with bow and arrows, with flames held in a short torch",
+   "meaning_en": "The error of mortals pretends that love is a god, to cover its foolish and vain desire; he is so wicked that he rejoices only in the woes of others; the flames of the torch he scatters through the universe, so that by his ardour every heart is set alight; love is a vice of the insane mind",
+   "what_frtrans": "Chez Sénèque : un dieu avec des ailes aux épaules, d'aspect fort agréable, les mains armées d'arc et de flèches, avec des flammes serrées dans une brève torche",
+   "meaning_frtrans": "L'erreur des mortels feint que l'amour est un dieu, pour couvrir son désir fou et vain ; il est si mauvais qu'il ne jouit que des maux d'autrui ; les flammes de la torche, il les répand par l'univers de telle sorte que de son ardeur tout cœur reste embrasé ; l'amour est un vice de l'esprit insensé"
+  }
+ ],
+ "motifs": [
+  "cupid",
+  "wing",
+  "bow",
+  "arrow",
+  "torch"
+ ],
+ "proposals": [],
+ "notes": "cupid — в стихах он назван Любовью (Amore), богом, сыном Вулкана и Венеры, имени Купидон нет"
+}

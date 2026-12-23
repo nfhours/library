@@ -1,0 +1,26 @@
+{
+ "id": "r17",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "Александр Великий с молнией в руке и с венцом на голове",
+   "meaning": "Молния — древние египтяне понимали под ней величие славы и молву, распространённую по всему миру, так как ничто другое не производит большего звука, чем громы воздуха, из которых выходит молния; Апеллес вложил её в руку Александра, чтобы обозначить блеск его имени, разнесённого делами, совершёнными им в далёких краях, и знаменитого в вечной памяти; Олимпиаде, матери Александра, явилась во сне молния, которая давала ей знак о величии и будущей славе сына",
+   "what_en": "Alexander the Great with a thunderbolt in his hand and a crown on his head",
+   "meaning_en": "The thunderbolt: the ancient Egyptians understood by it the amplitude of glory and the fame spread throughout the whole world, since nothing else makes a greater sound than the thunders of the air, from which the thunderbolt comes forth; Apelles put it in the hand of Alexander so that by it he might signify the brightness of his name, carried to distant lands by the things he had done and celebrated in eternal memory; to Olympias, the mother of Alexander, a thunderbolt appeared in a dream, which gave her a sign of the future amplitude and fame of her son",
+   "what_frtrans": "Alexandre le Grand avec un foudre à la main et la couronne sur la tête",
+   "meaning_frtrans": "Le foudre : les anciens Égyptiens entendaient par là la grandeur de la gloire et la renommée étendue par tout le monde, puisque rien d'autre ne rend un plus grand son que les tonnerres de l'air, dont sort le foudre ; Apelle le mit en main à Alexandre afin de signifier par là l'éclat de son nom, porté dans des pays lointains par les choses qu'il avait faites, et célèbre dans une mémoire éternelle ; à Olympias, mère d'Alexandre, un foudre apparut en songe, qui lui donnait l'indice de la grandeur et de la renommée futures de son fils"
+  }
+ ],
+ "motifs": [
+  "lightning",
+  "crown",
+  "alexander-the-great"
+ ],
+ "proposals": [
+  "alexander-the-great"
+ ],
+ "notes": "Венец на голове Рипа не толкует."
+}
