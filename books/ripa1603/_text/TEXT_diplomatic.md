@@ -5580,7 +5580,7 @@ detto il tempo,percioche per lo camino del Sole con certo spatio di tempo vengon
 τῆς ἐπιτέτραπτυ μέγας οὐρανὸς οὖλυ μπόςε.
 *Spōte fores patuerūt cœli quas seruabant horæ* *Quibus cura est magnū cœlū,et Olympus.*
 Il qual luoco Homero imitando Ouidio dice che l'hore hanno cura delle porte del Cielo insieme con Giano .
-*Præsideo foribus⁹ cœli cum mitibus horis.*
+*Præsideo foribus cœli cum mitibus horis.*
 Volendo noi dunque dar principio à questa pittura, faremo che la prima hora sia nell'apparir del Sole .
 [ЗАГОЛОВОК: HORA PRIMA.]
 [ИНИЦИАЛ: F]ANCIVLLA bella , ridente , con ciuffo di capegli biondi com'oro sparsi al vento dalla parte d'auanti , & quelli di dietro siano stesi , & canuti .
@@ -5639,7 +5639,7 @@ L'habito succinto , & l'ali à gl'homeri in atto di volare , significano la velo
 *Iungere æquos Titan velocibus imperat horis Iussa Deæ celeres peragunt.*
 Gli si da il segno del Sole , perche soleuano gl'antichi dare al giorno dodici hore , & dodici alla notte le quali si dicono planetali , & si chiamano così , perche ciascuna di esse vien signoreggiata da vno de'segni de'Pianeti, come si vede in Gregorio Giraldo tom.2.lib.de annis, & mensibus, con queste parole : *Præterea quoniam singuli Planetæ , singulis horis dominari , & præesse ab Astrologis dicuntur , & mortalib⁹, vt aiunt, disponere ; ideò planetarum, hoc est errantium stellarum horæ , quæ ab eis planetariæ vocantur , constitutæ sunt .* Oltre questo chi volesse maggiore esplicatione legga Tolomeo , & Zeone , & da certi versi d'Ouidio si raccoglie il medesimo .
 *Non Venus affulsit , non illa Iuppiter hora Lunaque &c.*
-Giouanni del Sacrobosco intorno à questo così dice nel computo Ecclesiastico : *Notandum etiam quod dies septimanæ , secundum diuersos , diuersas habeat appellationes ; Philosophi enim gentiles quemlibet diem septimanæ , ab illo planeta qui dominatur in prima hora illius dici denominant , dicunt enim planetas successiue dominari per horas diei .*
+Giouanni del Sacrobosco intorno à questo così dice nel computo Ecclesiastico : *Notandum etiam quod dies septimanæ , secundum diuersos , diuersas habeat appellationes ; Philosophi enim gentiles quemlibet diem septimanæ , ab illo planeta qui dominatur in prima hora illius diei denominant , dicunt enim planetas successiue dominari per horas diei .*
 Et se bene in ogni giorno della settimana ciaschedun'hora hà particolar segno differente da quelli de gli altri giorni , tuttauia noi intendiamo assolutamente rappresentare dodici hore del giorno , & altrettante della notte senza hauer riguardo a'particolari giorni , & à loro successione,nel circolo della settimana , si che per dimostratione , si darà principio alla prima hora del giorno con il Sole , come quello , che distrugge l'hore , &
 
 Колонтитул: DI CESARE RIPA. 204
@@ -5695,7 +5695,7 @@ Porgerà con la sinistra mano,in atto gratioso,& bello, vn Giacinto fiore quale 
 Ilche dimostra,che la virtù del Sole, la mattina, và purgando ne i semplici la souerchia humidità della notte; Onde per essersi con quest'hora risoluta,è proprio suo cogliere i semplici,essendo,che non sono troppo morbidi,per la souerchia humidità, ne troppo asciutti per lo souerchio ardore de' raggi del Sole .
 [ЗАГОЛОВОК: HORA QVINTA.]
 [ИНИЦИАЛ: F]ANCIVLLA alata in atto di volare, con i capelli nella guisa dell'altre,& con habito succinto di color cangiante,in bianco, & ranciato,essendo che il Sole , quanto più s'auuicina al mezo giorno più risplende . Terrà con vna delle mani il segno di Saturno ♄ & con l'altra l'Elitropio del quale Plinio nel lib. 2. cap. 41. così dice .
-*Miretur hoc qui non obseruet quotidiano experimento , herbam vnam quæ vocatur Eliotropium abeuntē solem intueri semper ommnibus horis cum ea verti vel nubilo obumbrante; Et Varrone . Nec minus admirandum quod fit in floribus quos vocant Eliotropia, ab eo quod solis ortum mane spectant , & eius iter ita sequuntur ad occasum , vt ad eum semper spectent.* Et Ouidio nel quarto delle sue Metham.dice di quest'herba , che fù vna Ninfa chiamata Clitia amata dal Sole, la quale per vn ingiuria riceuuta da quello si ramaricò, talmente , che si voltò in quest'herba , le parole del Poeta son queste .
+*Miretur hoc qui non obseruet quotidiano experimento , herbam vnam quæ vocatur Eliotropium abeuntē solem intueri semper omnibus horis cum ea verti vel nubilo obumbrante; Et Varrone . Nec minus admirandum quod fit in floribus quos vocant Eliotropia, ab eo quod solis ortum mane spectant , & eius iter ita sequuntur ad occasum , vt ad eum semper spectent.* Et Ouidio nel quarto delle sue Metham.dice di quest'herba , che fù vna Ninfa chiamata Clitia amata dal Sole, la quale per vn ingiuria riceuuta da quello si ramaricò, talmente , che si voltò in quest'herba , le parole del Poeta son queste .
 *At Clytien quamuis amor excusare dolorē,*
 *Indiciumq;dolor poterat,nō amplius auctor*
 *Lucis adit,Venerisq; modū sibi fecit in illa*
@@ -5777,7 +5777,7 @@ Terrà con la destra mano il segno di Saturno [знак], & con l'altra vn ramo 
 [ЗАГОЛОВОК: HORE DELLA NOTTE.]
 [ЗАГОЛОВОК: HORA PRIMA.]
 [ИНИЦИАЛ: F]ANCIVLLA alata, & parimente con capelli, come le altre hore del giorno, ma il colore di quelli dalla parte d'auanti sarà negro. L'habito sarà succinto, & di varij colori, percioche essendo il Sole tramontato nell'Occidente tale si dimostra, per la ripercussione de i soi raggi molti colori, come dice Statio 2.Achille.
-Frangebat radios humili iampronus olympo.
+Frangebat radios humili iam pronus olympo.
 Phæbus,et Oceani penetrabile litus anhelis
 Promittebat equis.
 Del vario colore fa testimonianza Seneca in Agamenone così dicendo:
@@ -5829,7 +5829,7 @@ Sumptaque Pallenti septem de cortice grana
 Presserat ore suo, solusque ex omnibus illud
 Ascalaphus vidit quem quondam dicitur Orphne
 Inter Auernales haud ignotissima Nymphas
-Ex. Acheronte sue furuis peperisse sub antris.
+Ex Acheronte sue furuis peperisse sub antris.
 Vidit, & indicio reditum crudelis ademit.
 Ingemuit Regina Erebi, testemque profanum
 Fecit auem, sparsumque caput Flegethontide lympha
