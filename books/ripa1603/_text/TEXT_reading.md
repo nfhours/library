@@ -10989,7 +10989,7 @@ Il corno , è per segno del dispiaceuol suono, generato dalle voci di riprension
 Pereunt discrimine nullo .
 Ammissæ leges .
 Vecchia si dipinge, percioche à questa età più conuiene, & è più atta à riformare, & reggere altrui,secondo Platone nel v. della Rep. onde per la riforma intendiamo i buoni vsi conformi alle leggi,i quali siano tralasciati per licentioso abuso de gli huomini, che poi si riducano alla lor forma, & consiste principalmente la riforma esteriore, & interiore .
-Si veste d'habito semplice,& corto, perche gli habiti riccamenti guar,
+Si veste d'habito semplice,& corto, perche gli habiti riccamenti guar-
 
 Колонтитул: DI CESARE RIPA. 435
 Кустод: niti,

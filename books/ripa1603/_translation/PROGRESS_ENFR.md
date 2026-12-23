@@ -22,12 +22,13 @@
 | b14 | r399–r411 | 13 | 47508 | готово | готово | 79 / 92 (все приняты; итальянский 3) | 4 (r399 помета partes; r400 помета «скирда» ×2; r410 «навершие») | 0 (Maioris, partes, suernarmenti, metà, tuttto, liguro — так напечатано) | library b3c7eac0; ripa-1603 1a9a385 |
 | b15 | r412–r447 | 36 | 49658 | готово | готово | 141 / 79 (EN 1 отклонено — r423 Apolline → Apollo; итальянский 16) | 3 (r423 ×2 грамматика; r445 пояснение пометы) | 0 (opinioae, Congiunge, oppressosi, FineoRè, Iunio, Aedem, sinistra ×2 и др. — так напечатано) | library ee056ed8; ripa-1603 a776496 |
 | b16 | r448–r472 | 25 | 48122 | готово | готово | 63 / 71 (все приняты; итальянский 11) | 1 (r462 «навершием» без шлема) | 0 (OBLICO, Mercurius qua, heustu, Sicutincensum, sensibile, infestolito, della Claua, si scuopre, sopire — так напечатано, по снимкам) | library 1f53790d; ripa-1603 2fa208a |
-| b17 | r473–r510 | 38 | 49766 | готово | готово | 38 / 81 (все приняты; итальянский 7) | 1 (r489 «навершием» без шлема) | 2 по снимкам: r488 «altró» → «altro», r496 «cósa» → «cosa» (ошибки транскрипции); ipsi, tratta, Giouane, gambi, allo ro — так напечатано | library см. git log; ripa-1603 см. git log |
-| b18 | r511–r544 | 33 | 49025 | — | — | | | | |
+| b17 | r473–r510 | 38 | 49766 | готово | готово | 38 / 81 (все приняты; итальянский 7) | 1 (r489 «навершием» без шлема) | 2 по снимкам: r488 «altró» → «altro», r496 «cósa» → «cosa» (ошибки транскрипции); ipsi, tratta, Giouane, gambi, allo ro — так напечатано | library 755475b8; ripa-1603 8966703 |
+| b18 | r511–r544 | 33 | 49025 | готово | готово | 46 / 69 (FR 1 отклонено — r540 «persuasiq ;» NBSP по build_tr; итальянский 6) | 2 (r528 абз. 9; r536 «писателями Закона») | 1 по снимку: r544 «guar,|niti» → перенос «guar-|niti» (0456/0457); l'impara, Speccio, destra ×2, notte, Megaglia — так напечатано | library см. git log; ripa-1603 см. git log |
 | b19 | r545–r583 | 38 | 47725 | — | — | | | | |
 | b20 | r584–r616 | 32 | 49639 | — | — | | | | |
 | b21 | r617–r646 | 32 | 49120 | — | — | | | | |
 | b22 | r647–r662 | 16 | 21238 | — | — | | | | |
+| b23 | пилотные: r49, r58, r136, r184, r188, r191, r204, r209, r210, r242, r249, r345, r527, r546, r589 | 15 | 22151 | — | — | | | | |
 
 Сквозная проверка 1 (после b05; журнал review/sweep-enfr-1.md): 65 правок (EN 39, FR 26) + 56 FR «on la peint» → «on la représente»; внесены через extra_<lang>.txt партий b01–b06; ripa-1603 04011b5, library cc9a6c3a.
 
