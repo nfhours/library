@@ -1,7 +1,7 @@
 #!/bin/zsh
 # Этап 4б: завершение партии. tools/finish_attrs.sh bNN "<отклонённые мотивы: -id -id>" "<отклонённые textfix: -N -N>"
 # Мотивы -> словарь, attrs + журнал, исправления текста, entries.json, поля сайта, проверки, PROGRESS_ATTRS.md, коммит и push обоих репозиториев.
-set -e
+set -e -o pipefail
 T=${0:A:h:h}; L=$T/../../..; R=~/Projects/ripa-1603; b=$1
 cd $T
 python3 tools/apply_attrs.py $b --dry > /dev/null

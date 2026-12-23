@@ -40,6 +40,8 @@ for df in sorted(glob.glob(D + "/p*_draft.json")):
                     x[k] = x[k].replace(e["old"], e["new"])
             except (IndexError, KeyError, AssertionError) as ex: print("ОШИБКА", p, i, e, ex); bad += 1; continue
             rows.append(f"| {e['v']} | {k} | {cell(e['old'])} | {cell(e['new'])} | {cell(e.get('why', ''))} |")
+        for v in A:
+            for k in KEYS: v[k] = re.sub(r"(?<=[^\W\d_]{3})\.$", "", v[k].strip())   # точка в конце не ставится (кроме сокращений)
         for v in sorted((x["v"] for x in r.get("del") or []), reverse=True): del A[v - 1]
         for x in r.get("del") or []: rows.append(f"| {x['v']} | вариант снят | | | {cell(x.get('why', ''))} |")
         nd = len(r.get("del") or [])

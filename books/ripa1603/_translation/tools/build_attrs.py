@@ -27,7 +27,7 @@ def check(src, vocab):
         for key in KEYS:
             v = (a.get(key) or "").strip()
             if not v: err.append(f"[{k}] пусто {key}"); continue
-            if key.startswith("what") and v.endswith("."): err.append(f"[{k}] точка в конце {key}")
+            if key.startswith("what") and re.search(r"[^\W\d_]{3}\.$", v): err.append(f"[{k}] точка в конце {key}")
             if key != "what" and key != "meaning" and CYR.search(v): err.append(f"[{k}] кириллица в {key}")
             if re.search(r"\[\?\d+\]|°", v): err.append(f"[{k}] помета в {key}")
     for m in src.get("motifs") or []:
