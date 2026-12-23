@@ -1,0 +1,25 @@
+{
+ "id": "r312",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Женщина с пучком кистей в правой руке, с маской в левой и с обезьяной у ног",
+   "meaning": "Пучок кистей — орудия искусства, подражающего цветам и фигурам, созданным природой или самим искусством; маска и обезьяна показывают подражание человеческим действиям: обезьяна — потому что способна подражать человеку в жестах, маска — чтобы подражать в комедиях и вне их виду и повадке разных лиц",
+   "what_en": "A woman with a bunch of brushes in her right hand, a mask in her left, and an ape at her feet",
+   "meaning_en": "The bunch of brushes are the instruments of the art that imitates the colours and the figures produced by nature or by art itself; the mask and the ape show the imitation of human actions: the ape because it is fit to imitate man with its gestures, the mask to imitate in comedies, and outside them, the appearance and bearing of various characters",
+   "what_frtrans": "Une femme avec un faisceau de pinceaux dans la main droite, un masque dans la gauche et un singe à ses pieds",
+   "meaning_frtrans": "Le faisceau de pinceaux : instruments de l'art, imitateur des couleurs et des figures produites par la nature ou par l'art lui-même ; le masque et le singe montrent l'imitation des actions humaines : le singe, parce qu'il est apte à imiter l'homme par ses gestes, le masque, pour imiter dans les comédies et au-dehors l'apparence et le comportement de divers personnages"
+  }
+ ],
+ "motifs": [
+  "brush",
+  "mask",
+  "monkey"
+ ],
+ "proposals": [],
+ "notes": ""
+}

@@ -1,0 +1,41 @@
+{
+ "id": "r346",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "what": "Старик, одетый в чёрное, с удилищем с рыболовным крючком в одной руке и граблями в другой; с одной стороны от него петух, с другой волк",
+   "meaning": "Старик, потому что этот возраст от природы сильно склонен к скупости, главному виду своекорыстия; удилище с крючком показывает, что своекорыстие часто принуждает делать другим благодеяние, но с намерением собственной пользы, а не ради одной добродетели; грабли — служат лишь для того, чтобы тянуть к тому, кто ими орудует; чёрное — как этот цвет нельзя превратить в другие цвета, так своекорыстный человек всегда твёрдо стоит на своих выгодах, и своекорыстие — пятно, затемняющее белизну добродетели; петух — постоянная бдительность как духа, так и чувств; волк — потому что Своекорыстие имеет ту же природу и свойство, что и это животное: оно беспрерывно алчно и ненасытно",
+   "what_en": "An old man, dressed in black, with a rod with a fishing hook in one hand and a rake in the other; on one side a cock, on the other a wolf",
+   "meaning_en": "Old, since that age is naturally very inclined to avarice, the particular head of interest; the rod with the hook shows that interest often compels a man to do another a kindness, but with the intention of his own benefit and not for virtue alone; the rake serves for nothing else than to draw towards the one who handles it; black, because just as this colour cannot be changed into other colours, so the self-interested man always stands firm in his profits, and self-interest is a stain that darkens the white of virtue; the cock, continual vigilance of mind as of the senses; the wolf, because Interest has the same nature and property as this animal: it is continually greedy and ravenous",
+   "what_frtrans": "Un vieillard vêtu de noir, avec une canne portant un hameçon de pêche dans une main et un râteau dans l'autre ; d'un côté un coq, de l'autre un loup",
+   "meaning_frtrans": "Vieux, cet âge étant naturellement très enclin à l'avarice, chef particulier de l'intérêt ; la canne avec l'hameçon montre que l'intérêt force souvent à faire du bien à autrui, mais avec l'intention de se rendre service et non pour la seule vertu ; le râteau ne sert à rien d'autre qu'à tirer vers celui qui le manie ; le noir, car de même que cette couleur ne peut se changer en d'autres couleurs, de même l'homme intéressé reste toujours ferme dans ses profits, et l'intérêt propre est une tache qui obscurcit le blanc de la vertu ; le coq, la vigilance continuelle d'esprit comme de sens ; le loup, parce que l'Intérêt a la même nature et la même propriété que cet animal : il est continuellement avide et glouton"
+  },
+  {
+   "src_par": [
+    8
+   ],
+   "what": "По Джироламо Маффеи из Лукки: мужчина безобразный, худой, нагой, с волчьей шкурой наискось через тело, с ушами того же животного, жадно обнимающий и сжимающий обеими руками шар",
+   "meaning": "Шар представляет мир",
+   "what_en": "After Girolamo Maffei of Lucca: an ugly, lean, naked man, with a wolf's skin across him and the ears of the same animal, eagerly embracing and clasping with both hands a globe",
+   "meaning_en": "The globe represents the world",
+   "what_frtrans": "D'après Girolamo Maffei de Lucques : un homme laid, maigre, nu, avec une peau de loup en travers du corps et les oreilles du même animal, embrassant et serrant avidement des deux mains un globe",
+   "meaning_frtrans": "Le globe représente le monde"
+  }
+ ],
+ "motifs": [
+  "hook",
+  "rake",
+  "rooster",
+  "wolf",
+  "globe",
+  "nudity"
+ ],
+ "proposals": [],
+ "notes": "fur — волчья шкура (сомнительно, возможно мотив wolf достаточен). Канна с крючком: hook; удочки в словаре нет."
+}

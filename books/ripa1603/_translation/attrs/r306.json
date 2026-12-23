@@ -1,0 +1,57 @@
+{
+ "id": "r306",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "Женщина безобразная и дурно одетая, с руками одна против другой, с вытянутым средним пальцем обеих рук и сжатыми и собранными остальными",
+   "meaning": "Безобразной и дурно одетой её изображают потому, что бесчестие поистине безобразнее всего и, приближаясь к бедности, делает её безобразной и нищенской",
+   "what_en": "An ugly and badly dressed woman, with her hands against each other, the middle finger of both hands extended and all the others closed tight and gathered",
+   "meaning_en": "She is depicted ugly and badly dressed because infamy is truly the ugliest of things, and when it draws near to poverty it makes poverty ugly and beggarly",
+   "what_frtrans": "Une femme laide et mal vêtue, les mains l'une contre l'autre, le doigt du milieu des deux mains tendu et tous les autres serrés et rassemblés",
+   "meaning_frtrans": "On la représente laide et mal vêtue parce que l'infamie est vraiment très laide et que, s'approchant de la pauvreté, elle la rend laide et mendiante"
+  },
+  {
+   "src_par": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "what": "Женщина безобразная, с чёрными крыльями за плечами, до пояса покрытая перьями птицы цапли, от пояса вниз одетая в передник жёлтого цвета, украшенный каймой цвета медянки, но разорванный, с птицей ибисом на руках",
+   "meaning": "Чёрные крылья отмечают, что её полёт — это полёт молвы, но несчастный и дурной; перья птицы — что бесчестие рождается в большой мере от непостоянства; жёлтый цвет и медянка употребляются для обмана и вообще для бесчестия, так же как и ибис, весьма нечистоплотная птица; разорванная одежда позорит людей в глазах толпы",
+   "what_en": "An ugly woman with black wings on her shoulders, covered with the feathers of the heron up to the waist, and from the waist downwards dressed in an apron of yellow trimmed with the colour of verdigris, but torn, with the ibis bird in her arms",
+   "meaning_en": "The black wings note that her flight is the flight of fame, but an unhappy and wicked one; the feathers of the bird, that infamy is born in great part from inconstancy; the yellow colour and the verdigris are used for deceit and for infamy in general, and so too is the ibis, a most filthy bird; the torn garment brings men into disrepute among the common people",
+   "what_frtrans": "Une femme laide, avec des ailes noires aux épaules, couverte de plumes d'oiseau héron jusqu'à la ceinture, et de la ceinture vers le bas vêtue d'un tablier de jaune bordé de la couleur du vert-de-gris, mais déchiré, avec l'oiseau ibis dans les bras",
+   "meaning_frtrans": "Les ailes noires notent que son vol est un vol de renommée, mais malheureux et mauvais ; les plumes de l'oiseau, que l'infamie naît en grande partie de l'inconstance ; la couleur jaune et le vert-de-gris s'emploient universellement pour la tromperie et pour l'infamie, de même que l'ibis, oiseau très sordide ; le vêtement déchiré diffame les hommes auprès du vulgaire"
+  },
+  {
+   "src_par": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "what": "Женщина нагая и прокажённая по всему телу, с чёрными крыльями, с растрёпанными волосами, в позе трубящей в рог, со словом «TVRPE» на лбу, обнажающая рукой бок",
+   "meaning": "Проказа — образ греха, который порождает главным образом бесчестие; трубящий рог показывает, что её известность у людей несчастна, как этот звук груб и неблагороден; девиз на лбу — что бесчестие всеми видно лучше, чем теми, кто носит его на себе; бок она обнажает по своей воле, давая волю порокам",
+   "what_en": "A naked woman, leprous over her whole body, with black wings and loose hair, in the act of blowing a horn, with the word “TVRPE” written on her forehead, uncovering one side with one hand",
+   "meaning_en": "Leprosy is a figure of sin, which above all engenders infamy; the horn that sounds shows that her renown among men is unhappy, as this sound is coarse and ignoble; the motto on the forehead, that infamy is better seen by everyone than by those who carry it; she uncovers her side of her own will, giving free rein to the vices",
+   "what_frtrans": "Une femme nue et lépreuse sur tout le corps, avec des ailes noires, les cheveux épars, en train de sonner d'un cor, le mot « TVRPE » écrit sur le front, se découvrant un flanc d'une main",
+   "meaning_frtrans": "La lèpre est figure du péché, qui engendre principalement l'infamie ; le cor qui sonne montre que sa notoriété est malheureuse auprès des hommes, comme ce son est rude et ignoble ; la devise sur le front, que l'infamie est mieux vue de tous que de ceux qui la portent ; elle se découvre le flanc volontairement, lâchant la bride aux vices"
+  }
+ ],
+ "motifs": [
+  "wing",
+  "feathered-body",
+  "nudity",
+  "loose-hair",
+  "horn",
+  "ibis"
+ ],
+ "proposals": [
+  "ibis"
+ ],
+ "notes": "перья цапли — отмечены только как feathered-body"
+}

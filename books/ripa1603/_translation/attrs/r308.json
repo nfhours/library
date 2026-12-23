@@ -1,0 +1,45 @@
+{
+ "id": "r308",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "what": "Юноша свирепого и дерзкого вида, нагой, в шлеме на голове, с орлом в качестве навершия, с крыльями разных цветов на плечах, с луком в левой руке и стрелой в правой, стоящий внимательно в позе стреляющего",
+   "meaning": "Юношей его изображают, чтобы показать, что мыслительная сила никогда не стареет; вооружённая голова и свирепый, дерзкий вид — бодрость и сила; орёл в качестве навершия означает его благородство и возвышенность; нагим и с крыльями разных цветов — чтобы обозначить его быстроту, проворство в рассуждении и разнообразие замыслов; лук и стрела в позе стреляющего показывают исследование и остроту",
+   "what_en": "A young man of fierce and bold aspect, naked, with a helmet on his head and an eagle for a crest, with wings of various colours at his shoulders, holding a bow in his left hand and an arrow in his right, standing attentively in the act of shooting",
+   "meaning_en": "He is depicted young, to show that the intellectual power never grows old; the head armed and the fierce and bold look show vigour and strength; the eagle as a crest denotes his nobility and loftiness; naked and with wings of various colours, to signify his speed, his readiness in reasoning and the variety of inventions; the bow and the arrow in the act of shooting show investigation and acuteness",
+   "what_frtrans": "Un jeune homme d'aspect farouche et hardi, nu, avec un heaume sur la tête et un aigle pour cimier, avec aux épaules des ailes de diverses couleurs, tenant de la main gauche un arc et de la droite une flèche, debout, attentif, dans l'attitude de tirer",
+   "meaning_frtrans": "On le représente jeune pour montrer que la puissance intellective ne vieillit jamais ; la tête armée et l'aspect fier et hardi montrent la vigueur et la force ; l'aigle pour cimier désigne sa générosité et sa sublimité ; nu et avec des ailes de diverses couleurs, pour signifier sa vitesse, la promptitude de son raisonnement et la variété des inventions ; l'arc et la flèche dans l'attitude de tirer montrent la recherche et l'acuité"
+  },
+  {
+   "src_par": [
+    10
+   ],
+   "what": "У египтян и греков, как иероглиф Дарования: Геркулес с луком в одной руке, а в другой со стрелой о трёх остриях",
+   "meaning": "Человек силой и остротой дарования исследует вещи небесные, земные и подземные, или природные, божественные и математические",
+   "what_en": "Among the Egyptians and Greeks, as a hieroglyph of Wit: Hercules with a bow in one hand and in the other an arrow with three points",
+   "meaning_en": "Man, by the strength and acuteness of wit, goes investigating things heavenly, earthly and infernal, or else natural, divine and mathematical",
+   "what_frtrans": "Chez les Égyptiens et les Grecs, comme hiéroglyphe de l'Esprit : Hercule avec l'arc dans une main et, dans l'autre, une flèche à trois pointes",
+   "meaning_frtrans": "L'homme, par la force et l'acuité de l'esprit, va recherchant les choses célestes, terrestres et infernales, ou bien naturelles, divines et mathématiques"
+  }
+ ],
+ "motifs": [
+  "nudity",
+  "helmet",
+  "eagle",
+  "wing",
+  "bow",
+  "arrow",
+  "hercules"
+ ],
+ "proposals": [],
+ "notes": ""
+}

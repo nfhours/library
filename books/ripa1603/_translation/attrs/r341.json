@@ -1,0 +1,23 @@
+{
+ "id": "r341",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "Женщина с литуусом в правой руке и с исписанной дощечкой в левой",
+   "meaning": "Показывает, что разумение рождается большей частью или из опыта, или из изучения книг",
+   "what_en": "A woman with a lituus in her right hand and a written tablet in her left",
+   "meaning_en": "It shows that intelligence arises for the most part either from experience or from the study of books",
+   "what_frtrans": "Une femme avec un lituus dans la main droite et une tablette écrite dans la gauche",
+   "meaning_frtrans": "Elle montre que l'intelligence naît le plus souvent soit de l'expérience, soit de l'étude des livres"
+  }
+ ],
+ "motifs": [
+  "lituus",
+  "tablet"
+ ],
+ "proposals": [],
+ "notes": "Рипа не толкует предметы по отдельности; meaning — его общее объяснение."
+}

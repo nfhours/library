@@ -1,0 +1,23 @@
+{
+ "id": "r340",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Крепкий юноша, одетый в белое и красное, с обнажёнными руками, в позе того, кто ждёт и выдерживает натиск быка",
+   "meaning": "Руки обнажены, чтобы показать уверенность в собственной доблести; он сражается с быком, который, если его раздразнить, становится свирепейшим, и чтобы устоять перед ним, нужны лишь испытания отчаянного мужества",
+   "what_en": "A vigorous young man, dressed in white and red, with bare arms, in the act of awaiting and withstanding the charge of a bull",
+   "meaning_en": "The arms are bare to show confidence in his own valour; he fights the bull, which, when molested, becomes most ferocious, and to resist it he needs only the trials of a desperate fortitude",
+   "what_frtrans": "Un jeune homme vigoureux, vêtu de blanc et de rouge, aux bras nus, dans l'attitude d'attendre et de soutenir l'élan d'un taureau",
+   "meaning_frtrans": "Les bras sont nus pour montrer la confiance en sa propre valeur ; il combat contre le taureau, qui, lorsqu'on le harcèle, devient très féroce, et, pour lui résister, il ne faut que les preuves d'une force désespérée"
+  }
+ ],
+ "motifs": [
+  "bull"
+ ],
+ "proposals": [],
+ "notes": "Обнажённые руки — не nudity (только руки)."
+}

@@ -1,0 +1,26 @@
+{
+ "id": "r331",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "Женщина печальная, стоящая, с сердцем в правой руке, над которым балансир часов, и с флюгером из тех, что показывают ветры, в левой",
+   "meaning": "Часы над сердцем и флюгер — чтобы показать: как часы и флюгер непрерывно в движении, так тот, кто беспокоен душой, никогда не знает покоя, и ему приходится подвергаться всем неприятностям, которые его тревожат",
+   "what_en": "A sorrowful woman, standing, with a heart in her right hand, above which is a clock balance, and in her left a weathervane of the kind that shows the winds",
+   "meaning_en": "The clock above the heart and the weathervane, to show that just as the clock and the weathervane are continually in motion, so one who is restless in soul never has rest and must expose himself to all the adversities that trouble him",
+   "what_frtrans": "Une femme affligée et debout, avec un cœur dans la main droite, au-dessus duquel il y a un balancier d'horloge, et une girouette, de celles qui montrent les vents, dans la gauche",
+   "meaning_frtrans": "L'horloge sur le cœur et la girouette, pour montrer que, de même que l'horloge et la girouette sont continuellement en mouvement, ainsi celui qui est inquiet d'âme n'a jamais de repos, et il lui faut s'exposer à toutes les contrariétés qui le tourmentent"
+  }
+ ],
+ "motifs": [
+  "heart",
+  "clock",
+  "weathervane"
+ ],
+ "proposals": [
+  "weathervane"
+ ],
+ "notes": ""
+}

@@ -1,0 +1,41 @@
+{
+ "id": "r336",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Женщина вооружённая, с лисой в навершии шлема, окутанная густым туманом, с обнажённым кинжалом в правой руке и тремя дротиками в левой, со змеёй на земле среди зелёной травы, немного высовывающей голову",
+   "meaning": "Засада — скрытое действие, совершаемое, чтобы нанести вред ближнему, потому она вооружена, показывая душу, готовую вредить кинжалом и дротиками, то есть издали и вблизи; навершием у неё лиса, потому что хитрости — её главные мысли; туман — это тайна и скрытые ходы, которые обеспечивают Засаде путь; змея подобна коварному человеку по общеизвестному изречению: «Змея таится в траве»",
+   "what_en": "A woman in armour, with a fox as a crest, surrounded by thick mist, with a bare dagger in her right hand and three darts in her left, with a serpent on the ground among the green grass, stretching its head out a little",
+   "meaning_en": "Ambush is a hidden action done to harm one's neighbour, and so she is armed, showing a mind ready to do harm with the dagger and with the darts, that is, from far and near; she has a fox as a crest, because cunning is her chief thought; the mist is secrecy and the hidden movements that make the way safe for Ambush; the serpent resembles the treacherous man, according to the common saying, “A snake lies hidden in the grass”",
+   "what_frtrans": "Une femme armée, avec un renard pour cimier, enveloppée d'un épais brouillard, avec un poignard nu dans la main droite et trois dards dans la gauche, avec un serpent à terre parmi les herbes vertes, avançant un peu la tête",
+   "meaning_frtrans": "L'embûche est une action cachée faite pour offenser le prochain, et c'est pourquoi elle est armée, montrant un esprit prêt à nuire par le poignard et par les dards, c'est-à-dire de loin et de près ; elle a pour cimier un renard, parce que les ruses sont ses pensées principales ; le brouillard est le secret et les démarches cachées qui assurent le pas à l'Embûche ; le serpent ressemble à l'homme insidieux, selon ce dicton commun : « Le serpent se cache dans l'herbe »"
+  },
+  {
+   "src_par": [
+    6
+   ],
+   "what": "Женщина вооружённая, со щитом на левой руке и с сетью в правой",
+   "meaning": "Древние считали сеть знаком засады: Питтак, один из семи мудрецов Греции, готовясь вступить в бой с Фриноном, нёс под щитом сеть, набросил её на Фринона и победил его",
+   "what_en": "A woman in armour, with a shield on her left arm and a net in her right hand",
+   "meaning_en": "The ancients took the net as the signification of ambush: Pittacus, one of the seven sages of Greece, when he had to come to battle with Phrynon, carried a net under a shield, threw it over Phrynon and defeated him",
+   "what_frtrans": "Une femme armée, avec un bouclier sur le bras gauche et un filet dans la main droite",
+   "meaning_frtrans": "Les anciens tinrent le filet pour signifier l'embûche : Pittacos, l'un des sept sages de la Grèce, devant en venir au combat avec Phrynon, porta un filet sous un bouclier, le jeta sur Phrynon et le vainquit"
+  }
+ ],
+ "motifs": [
+  "fox",
+  "dagger",
+  "javelin",
+  "snake",
+  "fog",
+  "shield",
+  "net",
+  "helmet"
+ ],
+ "proposals": [],
+ "notes": "Лиса — на шлеме (cimiero), мотив fox; щит и сеть во втором варианте."
+}

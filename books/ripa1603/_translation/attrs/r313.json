@@ -1,0 +1,39 @@
+{
+ "id": "r313",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Женщина с крыльями за плечами и золотым кругом в правой руке",
+   "meaning": "Крылья означают подъём над землёй, которая держит на себе только смертное; золотой круг представляет бессмертие, потому что золото наименее тленно среди металлов и потому что у круга форма, у которой нет предела, где она бы кончалась",
+   "what_en": "A woman with wings on her shoulders and a circle of gold in her right hand",
+   "meaning_en": "The wings signify being raised from the earth, which supports only mortal things; the circle of gold represents immortality, because gold is the least corruptible of all metals, and because of its circular form, which has no end where it finishes",
+   "what_frtrans": "Une femme avec des ailes aux épaules et un cercle d'or dans la main droite",
+   "meaning_frtrans": "Les ailes signifient l'élévation au-dessus de la terre, qui ne soutient que des choses mortelles ; le cercle d'or représente l'immortalité, parce que parmi tous les métaux c'est le moins corruptible, et parce qu'il a la forme circulaire, qui n'a pas de terme où elle finisse"
+  },
+  {
+   "src_par": [
+    6,
+    7,
+    8
+   ],
+   "what": "Женщина, одетая в золото, с правой рукой у бока и с фениксом в левой",
+   "meaning": "Объяснение золота уже дано: оно наименее тленно среди всех металлов; рука у бока означает устойчивость и твёрдость; феникс, обновляясь из собственного пепла, непрестанно сжигаемого, как гласит общее мнение, есть знак самого бессмертия, которое есть вечность лишь по отношению ко времени грядущему",
+   "what_en": "A woman dressed in gold, with her right hand on her hip and a phoenix in her left",
+   "meaning_en": "The reason for the gold has already been given: it is the least corruptible of all metals; the hand on the hip denotes stability and firmness; the phoenix, because it renews itself from its own ashes, perpetually burnt, as is the common opinion, is a sign of immortality itself, which is an eternity with respect only to the time to come",
+   "what_frtrans": "Une femme vêtue d'or, la main droite sur la hanche et un phénix dans la gauche",
+   "meaning_frtrans": "La raison de l'or a déjà été donnée : c'est le moins corruptible de tous les métaux ; la main sur la hanche note la stabilité et la fermeté ; le phénix, parce qu'il se renouvelle de ses propres cendres, brûlées perpétuellement, comme c'est l'opinion commune, est l'indice de l'immortalité elle-même, qui est une éternité au regard du seul temps à venir"
+  }
+ ],
+ "motifs": [
+  "wing",
+  "circle",
+  "hand-on-hip",
+  "phoenix"
+ ],
+ "proposals": [],
+ "notes": "Золото одежды во втором варианте - gold уже отмечен в первом (круг)."
+}

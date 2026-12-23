@@ -1,0 +1,25 @@
+{
+ "id": "r321",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Женщина бледная и худая, с веткой анемона в руке и с венком из той же травы",
+   "meaning": "Гораполлон пишет, что древние этой травой обозначали болезнь; это трава, в которую, как выдумывают поэты, превратился Адонис, убитый кабаном; цветок пурпурный и красивый, но недолго живут цветок и трава, и, быть может, поэтому она означает болезнь",
+   "what_en": "A woman, pale and thin, with a branch of anemone in her hand and a wreath of the same herb",
+   "meaning_en": "Horapollo writes that the ancients signified sickness by this herb; it is the one into which the poets pretend that Adonis was changed when he was killed by the boar; it makes a purple and beautiful flower, but the flower and the herb last only a short time, and perhaps for this reason it signifies sickness",
+   "what_frtrans": "Une femme pâle et maigre, avec un rameau d'anémone à la main et une guirlande de la même herbe",
+   "meaning_frtrans": "Horapollon écrit que les anciens signifiaient la maladie par cette herbe ; c'est celle en laquelle les poètes feignent qu'Adonis fut transformé, après avoir été tué par le sanglier ; elle fait la fleur pourpre et belle, mais la fleur dure peu, ainsi que l'herbe, et peut-être est-ce pour cela qu'elle signifie la maladie"
+  }
+ ],
+ "motifs": [
+  "anemone",
+  "anemone-wreath"
+ ],
+ "proposals": [
+  "anemone",
+  "anemone-wreath"
+ ],
+ "notes": "Адонис, кабан - из мифа, не изображены."
+}

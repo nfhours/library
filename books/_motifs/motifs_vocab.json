@@ -7286,6 +7286,143 @@
      "венец из руколы"
     ]
    }
+  },
+  {
+   "id": "ibis",
+   "ru": "ибис",
+   "en": "ibis",
+   "fr": "ibis",
+   "category": "животное",
+   "parent": "bird",
+   "children": []
+  },
+  {
+   "id": "linen-cloth",
+   "ru": "льняное полотно",
+   "en": "linen cloth",
+   "fr": "drap de lin",
+   "category": "предмет",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "hippopotamus",
+   "ru": "гиппопотам",
+   "en": "hippopotamus",
+   "fr": "hippopotame",
+   "category": "животное",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "windlass",
+   "ru": "ворот",
+   "en": "windlass",
+   "fr": "treuil",
+   "category": "предмет",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "anemone",
+   "ru": "анемон",
+   "en": "anemone",
+   "fr": "anémone",
+   "category": "растение",
+   "parent": "flower",
+   "children": []
+  },
+  {
+   "id": "anemone-wreath",
+   "ru": "венок из анемона",
+   "en": "anemone wreath",
+   "fr": "couronne d'anémone",
+   "category": "предмет",
+   "parent": "wreath",
+   "children": []
+  },
+  {
+   "id": "turban",
+   "ru": "тюрбан",
+   "en": "turban",
+   "fr": "turban",
+   "category": "предмет",
+   "parent": "hat",
+   "children": [],
+   "syn": {
+    "ru": [
+     "чалма"
+    ]
+   }
+  },
+  {
+   "id": "octopus",
+   "ru": "осьминог",
+   "en": "octopus",
+   "fr": "poulpe",
+   "category": "животное",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "спрут"
+    ]
+   }
+  },
+  {
+   "id": "lamprey",
+   "ru": "минога",
+   "en": "lamprey",
+   "fr": "lamproie",
+   "category": "животное",
+   "parent": "fish",
+   "children": []
+  },
+  {
+   "id": "leech",
+   "ru": "пиявка",
+   "en": "leech",
+   "fr": "sangsue",
+   "category": "животное",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "кровопийца"
+    ]
+   }
+  },
+  {
+   "id": "eel",
+   "ru": "угорь",
+   "en": "eel",
+   "fr": "anguille",
+   "category": "животное",
+   "parent": "fish",
+   "children": []
+  },
+  {
+   "id": "pinwheel",
+   "ru": "бумажная вертушка",
+   "en": "pinwheel",
+   "fr": "moulinet",
+   "category": "предмет",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "вертушка"
+    ]
+   }
+  },
+  {
+   "id": "weathervane",
+   "ru": "флюгер",
+   "en": "weathervane",
+   "fr": "girouette",
+   "category": "предмет",
+   "parent": null,
+   "children": []
   }
  ]
 }

@@ -59,3 +59,6 @@
 | b11 | r350 | fr [2] | elle soutient un temple hors de l'ombre, que regardent quelques rayons ; | elle soutient un temple hors de l'ombre, avec quelques rayons, en le regardant ; | [2] riguardando относится к фигуре: она смотрит на храм; лучи — у храма (ср. [10] «tempio risplendente») | внесено |
 | b12 | r362 | ru [2] | Иехнуса | Ихнуса | напечатано Iehnusa — опечатка вместо Ichnusa (Плиний III, 7); EN и FR дают Ichnusa, в RU осталась форма с опечаткой | внесено |
 | b12 | r363 | en [4] | Lilybaeum, exposed to the soft Zephyrs, to the Bears, / untouched by the sea, and Pelorus looks to Boreas | Lilybaeum is exposed to the soft Zephyrs, and to the Bears, / untouched by the sea, and to Boreas looks Pelorus | ad arctos… spectat Boreamque Pelorus: к Медведицам и Борею обращён Пелор, а не Лилибей; RU и FR верны | внесено |
+| b10 | r310 | ru [12] | лишено разума и непослушно | лишено разума и неспособно к учению | indocile — не поддающееся учению (EN unteachable); «непослушно» меняет смысл | внесено |
+| b10 | r320 | en [8] | with a quilted and richly embroidered dress | in a dress quilted and embroidered with much skill | ricamato con molto artifitio — с большим искусством, не «богато» | внесено |
+| b10 | r322 | ru [4] | Обращённый рог изобилия | Перевёрнутый рог изобилия | riuolto — перевёрнутый; без «к земле» слово «обращённый» непонятно | внесено |

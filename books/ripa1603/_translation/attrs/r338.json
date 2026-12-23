@@ -1,0 +1,48 @@
+{
+ "id": "r338",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Мужчина, вооружённый панцирем, одетый в золото, с позолоченным шлемом на голове и с копьём в правой руке",
+   "meaning": "Вооружённый мужчина показывает совершенство разума, который, вооружённый мудрыми советами, легко защищается от всего, что может причинить ему вред, или что и на войне, и в мире он крайне необходим; позолоченный шлем — что разум делает человека твёрдым и мудрым, достойным похвалы и приятным другим, ценным, как золото, и прочным, как сталь; копьё — что из разума рождается вся добродетель, которая может прийти на защиту человека",
+   "what_en": "A man armed with a cuirass, dressed in gold, with a gilded helmet on his head and a spear in his right hand",
+   "meaning_en": "The armed man shows the perfection of the intellect, which, armed with wise counsel, easily defends itself against whatever may do it harm, or else that it is most necessary in war as in peace; the gilded helmet, that the intellect makes a man steady and wise, praiseworthy and pleasing to others, of value as gold is of value and firm as steel is firm; the spear, that from the intellect arises all the power that can come to a man's defence",
+   "what_frtrans": "Un homme armé d'une cuirasse, vêtu d'or, avec un heaume doré sur la tête et une lance dans la main droite",
+   "meaning_frtrans": "L'homme armé montre la perfection de l'intellect, qui, armé de sages conseils, se défend aisément de tout ce qui pourrait lui nuire, ou bien qu'il est très nécessaire à la guerre comme à la paix ; le heaume doré, que l'intellect rend l'homme solide et sage, digne de louange et agréable aux autres, précieux comme l'or est précieux et ferme comme l'acier est ferme ; la lance, que de l'intellect naît toute la vertu qui peut venir en défense de l'homme"
+  },
+  {
+   "src_par": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "what": "Отрок, одетый в золото, с золотым венцом на голове или с венком из горчицы, со светлыми волосами, убранными красивыми завитками, с языком пламени, выходящим с макушки, со скипетром в правой руке; левой он указывает на орла, который находится возле него",
+   "meaning": "Юн, потому что разум по природе нетленен и никогда не стареет; золотая одежда означает чистоту и простоту его существа; волосы — красоту его действий; венец и скипетр — власть над всеми страстями нашей души и над самой волей; пламя — природное желание знать, рождённое способностью разумной добродетели; указывание на орла — акт понимания, потому что разуму свойственно обращать свою деятельность на самого себя, превосходя орла в полёте; горчица — великое действие разума, очищенного в то время, когда его не затмевают туманы страстей или мрак невежества",
+   "what_en": "A youth dressed in gold, with a crown, likewise of gold, or a wreath of mustard on his head, with fair hair dressed in fine curls, with a flame of fire issuing from the top of his head, with a sceptre in his right hand; with the left he points to an eagle that is near him",
+   "meaning_en": "Young, because the intellect is by nature incorruptible and never grows old; the dress of gold signifies the purity and simplicity of its being; the hair, the beauty of its operations; the crown and the sceptre, the dominion over all the passions of our soul and over the will itself; the flame, the natural desire to know, born of the capacity of the intellective power; pointing to the eagle, the act of understanding, it being proper to the intellect to fold its operation back upon itself, surpassing the eagle in flight; the mustard, the great operation of an intellect purified, at the time when the mists of the passions or the darkness of ignorance do not cloud it",
+   "what_frtrans": "Un adolescent vêtu d'or, avec sur la tête une couronne, également d'or, ou une guirlande de moutarde, aux cheveux blonds arrangés en belles boucles, avec une flamme de feu qui sort du sommet de la tête, avec un sceptre dans la main droite ; de la gauche il montre un aigle qui se trouve près de lui",
+   "meaning_frtrans": "Jeune, parce que l'intellect est par nature incorruptible et ne vieillit jamais ; le vêtement d'or signifie la pureté et la simplicité de son être ; les cheveux, la grâce de ses opérations ; la couronne et le sceptre, la domination sur toutes les passions de notre âme et sur la volonté elle-même ; la flamme, le désir naturel de savoir, né de la capacité de la faculté intellective ; le fait de montrer l'aigle, l'acte de comprendre, car il est propre à l'intellect de replier son opération sur lui-même, surpassant l'aigle dans son vol ; la moutarde, la grande opération d'un intellect purifié, au temps où les brouillards des passions ou les ténèbres de l'ignorance ne l'obscurcissent pas"
+  }
+ ],
+ "motifs": [
+  "cuirass",
+  "helmet",
+  "spear",
+  "crown",
+  "mustard-wreath",
+  "flame",
+  "sceptre",
+  "eagle",
+  "pointing-hand"
+ ],
+ "proposals": [],
+ "notes": "Стихов и цитат нет. Золотая одежда — не мотив."
+}

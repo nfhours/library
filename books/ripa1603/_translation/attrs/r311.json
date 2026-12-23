@@ -1,0 +1,23 @@
+{
+ "id": "r311",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "У Альциато: Сфинкс с лицом женщины, с членами, одетыми оперением птицы, и со львиными ногами",
+   "meaning": "Означает невежество, которое происходит от трёх причин: от легковесного разума, от влечения к мирским удовольствиям, от гордыни, которая искажает добродетель",
+   "what_en": "In Alciato: a Sphinx with the face of a woman, with limbs clothed in the plumage of a bird, and with the feet of a lion",
+   "meaning_en": "It denotes ignorance, which proceeds from three causes: a light intellect, fondness for worldly pleasures, and pride, which corrupts virtue",
+   "what_frtrans": "Chez Alciat : un Sphinx au visage de femme, aux membres revêtus d'un plumage d'oiseau, avec des pieds de lion",
+   "meaning_frtrans": "Il signifie l'ignorance, qui procède de trois causes : un entendement léger, le goût des plaisirs mondains et l'orgueil, qui corrompt la vertu"
+  }
+ ],
+ "motifs": [
+  "sphinx",
+  "feathered-body",
+  "lion"
+ ],
+ "proposals": [],
+ "notes": "lion — только львиные ноги Сфинкса"
+}

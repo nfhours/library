@@ -1,0 +1,56 @@
+{
+ "id": "r326",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Женщина, одетая в цвет ржавчины, с осьминогом в левой руке и страусом рядом",
+   "meaning": "Одета в цвет ржавчины, потому что ржавчина пожирает железо без пользы для себя, как ненасытный глотает всё без вкуса; к этому относится и страус, который пожирает и переваривает железо; осьминог у Гораполлона означает то же самое, потому что, когда ему не хватает пищи, он питается собственной плотью",
+   "what_en": "A woman dressed in the colour of rust, with an octopus in her left hand and an ostrich beside her",
+   "meaning_en": "She is dressed in the colour of rust because rust devours iron without any profit to itself, as the greedy man gulps down everything without taste; to this belongs also the ostrich, which devours and digests iron; the octopus, in Horapollo, signifies the same, because when it lacks food it feeds on its own flesh",
+   "what_frtrans": "Une femme vêtue de la couleur de la rouille, avec un poulpe dans la main gauche et une autruche à côté d'elle",
+   "meaning_frtrans": "Elle est vêtue de la couleur de la rouille parce que la rouille dévore le fer sans profit pour elle, comme le goinfre avale tout sans goût ; à cela appartient aussi l'autruche, qui dévore et digère le fer ; le poulpe, chez Horapollon, signifie la même chose, parce que, lorsque la nourriture lui manque, il se nourrit de sa propre chair"
+  },
+  {
+   "src_par": [
+    6,
+    7,
+    8
+   ],
+   "what": "Женщина безобразного вида, одетая в цвет ржавчины, изрыгающая пищу изо рта, с рыбой, называемой скар, в правой руке и с миногой, которую римляне называют морской лаской или Hebrias, в левой",
+   "meaning": "Рыба скар считается ненасытнейшей, потому что одна среди рыб ходит, как четвероногие животные, и питается травами, а ещё потому, что из ненасытности с большой жадностью пожирает всех мелких рыб, которые попадаются ей навстречу, а потом изрыгает их от пресыщения; минога, как говорит Гораполлон, рождает детёнышей через рот и, едва родив, пожирает этих же своих детёнышей, если они не успевают быстро убежать",
+   "what_en": "A woman of ugly aspect, dressed in the colour of rust, vomiting her meal through her mouth, with the fish called the parrotfish in her right hand and a lamprey, called by the Latins sea weasel or Hebrias, in her left",
+   "meaning_en": "The parrotfish is held to be a most greedy fish, because it alone among fish keeps the habit of walking like four-footed animals and feeds on grasses, and also because it devours with great avidity all the small fish that come to meet it out of greediness, and then vomits them from satiety; the lamprey, as Horapollo says, gives birth through the mouth and, as soon as they are born, devours those same young of its own, if they are not quick to flee",
+   "what_frtrans": "Une femme d'aspect laid, vêtue de la couleur de la rouille, vomissant son repas par la bouche, avec le poisson appelé scare dans la main droite et une lamproie, appelée par les Latins belette de mer ou Hebrias, dans la gauche",
+   "meaning_frtrans": "Le poisson scare est tenu pour très goinfre, parce que seul parmi les poissons il garde l'usage de marcher comme les animaux quadrupèdes et se nourrit d'herbes, et aussi parce qu'il dévore avec beaucoup d'avidité tous les petits poissons qui viennent à sa rencontre par goinfrerie, puis les vomit par satiété ; la lamproie, comme le dit Horapollon, met bas par la bouche et, aussitôt qu'elle a mis bas, dévore ces mêmes petits qu'elle a engendrés, s'ils ne sont pas prompts à fuir"
+  },
+  {
+   "src_par": [
+    10
+   ],
+   "what": "Женщина с большим животом, с сосудом из прозрачного стекла в руке, внутри которого много пиявок, или кровопийц",
+   "meaning": "Большой живот означает ненасытность прихлебателей; пиявки — потому что, как пиявка, посаженная сосать чужую кровь, по своей природе никогда не отрывается, пока не лопнет, так и ненасытные никогда не успокаиваются, пока сама ненасытность не задушит их",
+   "what_en": "A woman with a swollen belly, with a vessel of transparent glass in her hand, inside which are many leeches, or bloodsuckers",
+   "meaning_en": "The swollen belly signifies parasitic greed; the leeches, because just as the leech, once set to suck another's blood, by its nature never lets go until it bursts, so the greedy never cease until greediness itself chokes them",
+   "what_frtrans": "Une femme au gros ventre, avec un vase de verre transparent à la main, dans lequel il y a beaucoup de sangsues, ou suceuses de sang",
+   "meaning_frtrans": "Le gros ventre signifie la goinfrerie parasitique ; les sangsues, parce que, comme la sangsue, mise à sucer le sang d'autrui, ne s'en détache jamais de par sa nature jusqu'à ce qu'elle éclate, ainsi les goinfres ne cessent jamais jusqu'à ce que la goinfrerie elle-même les étouffe"
+  }
+ ],
+ "motifs": [
+  "ostrich",
+  "octopus",
+  "lamprey",
+  "big-belly",
+  "vessel",
+  "leech"
+ ],
+ "proposals": [
+  "octopus",
+  "lamprey",
+  "leech"
+ ],
+ "notes": "Изрыгание пищи — действие, не мотив; fish для скара (рыба скар)."
+}

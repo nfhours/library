@@ -1,0 +1,25 @@
+{
+ "id": "r322",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Мужчина в одежде тёмного рыжевато-коричневого цвета, расписанной развалинами домов, доходящей до колена, с обнажёнными руками, ногами и ступнями, с непокрытой головой, с пустым рогом изобилия, обращённым к земле, в правой руке и с вороном в левой",
+   "meaning": "Злополучие — событие, противное благу, которого человек добивался; потому одежда усыпана развалинами, а руки голые; перевёрнутый рог изобилия и босые ноги показывают лишение блага и всякого довольства; ворон, не потому что он птица дурного предзнаменования, а потому что таким его прославили поэты, служит знаком злополучия: так же как печальное событие часто есть предвестие большего нависшего зла",
+   "what_en": "A man in a robe of dark tawny, painted with the ruins of houses, reaching to his knee, with his arms, legs and feet bare, nothing on his head, with an empty cornucopia turned towards the ground in his right hand and a raven in his left",
+   "meaning_en": "Misfortune is an event contrary to the good which a man was striving to attain; for this reason the robe is strewn with ruins, and the arms bare; the cornucopia turned over and the bare feet show the privation of good and of all contentment; the raven, not because it is a bird of ill omen but because it is celebrated as such by the poets, serves as a sign of misfortune, just as a sad event is often the presage of some greater evil hanging over us",
+   "what_frtrans": "Un homme avec une robe de tanné sombre, peinte de ruines de maisons, qui lui descend jusqu'au genou, les bras, les jambes et les pieds nus, sans rien sur la tête, avec une corne d'abondance vide tournée vers la terre dans la main droite et un corbeau dans la gauche",
+   "meaning_frtrans": "L'infortune est un événement contraire au bien que l'homme s'efforçait d'obtenir ; c'est pourquoi la robe est semée de ruines, avec les bras nus ; la corne d'abondance renversée et les pieds nus montrent la privation du bien et de tout contentement ; le corbeau, non pour être un oiseau de mauvais augure, mais pour être célébré comme tel par les poètes, sert de signe de l'infortune, comme souvent un triste événement est présage de quelque plus grand mal qui menace"
+  }
+ ],
+ "motifs": [
+  "cornucopia",
+  "raven",
+  "barefoot"
+ ],
+ "proposals": [],
+ "notes": "развалины домов на одежде (building) не привязаны: написаны на ткани и не целые здания"
+}

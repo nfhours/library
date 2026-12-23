@@ -1,0 +1,26 @@
+{
+ "id": "r339",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "what": "Женщина, одетая в золото, со сферой в правой руке и змеёй в левой, с венком из цветов на голове",
+   "meaning": "Одета в золото, потому что хочет быть светлой, ясной и сияющей, не заурядной, а благородной и далёкой от знания толпы и простонародья; со сферой и змеёй показывает, что для постижения высоких и возвышенных вещей нужно сначала ползти по земле, как змея, и в нашем понимании начинать с начал вещей земных, которые менее совершенны, чем небесные, потому змея в левой руке, а сфера в правой, которая благороднее; венок из цветов на голове показывает, в какой части тела помещается способность, которой мы постигаем; цветы — что постижение по природе есть совершенство души и даёт благоухание, порождая добрую славу и доброе мнение о нём самом в уме других",
+   "what_en": "A woman dressed in gold, with a sphere in her right hand and a serpent in her left, with a wreath of flowers on her head",
+   "meaning_en": "She is dressed in gold because she wants to be bright, clear and resplendent, not common but noble, and far from the knowledge of the crowd and of plebeian people; with the sphere and the serpent she shows that, in order to understand high and sublime things, one must first go along the ground as the serpent does, and in our understanding begin with the principles of earthly things, which are less perfect than the celestial, so the serpent is in the left hand and the sphere in the right, which is the nobler; the wreath of flowers on the head shows in what part of the body the faculty is placed with which we understand; the flowers, that understanding is by its nature a perfection of the soul and gives a good fragrance, to engender good fame and a good opinion of oneself in the minds of others",
+   "what_frtrans": "Une femme vêtue d'or, avec une sphère dans la main droite et un serpent dans la gauche, avec une guirlande de fleurs sur la tête",
+   "meaning_frtrans": "Elle se vêt d'or parce qu'elle veut être lumineuse, claire et resplendissante, non triviale mais noble, et éloignée du savoir du vulgaire et des gens du peuple ; avec la sphère et le serpent, elle montre que, pour comprendre les choses hautes et sublimes, il faut d'abord aller par terre comme fait le serpent, et, dans notre façon de comprendre, partir des principes des choses terrestres, qui sont moins parfaites que les célestes, c'est pourquoi le serpent est dans la main gauche et la sphère dans la droite, qui est plus noble ; la guirlande de fleurs sur la tête montre dans quelle partie du corps est située la puissance par laquelle nous comprenons ; les fleurs, que comprendre est de sa nature une perfection de l'âme et donne une bonne odeur, pour engendrer bonne renommée et bonne opinion de soi-même dans l'esprit des autres"
+  }
+ ],
+ "motifs": [
+  "sphere",
+  "snake",
+  "flower-wreath"
+ ],
+ "proposals": [],
+ "notes": "Интеллигенция, движущая небесные сферы (par. 4), — только упоминание, не вариант. sphere, не celestial-sphere (в тексте просто «сфера»)."
+}

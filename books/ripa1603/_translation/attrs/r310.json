@@ -1,0 +1,67 @@
+{
+ "id": "r310",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Мужчина верхом на золотом баране посреди вод",
+   "meaning": "Фрикс показывает человека, который по невежеству своему даёт себя нести (стихи Альциато)",
+   "what_en": "A man on horseback on a golden ram, in the midst of the waters",
+   "meaning_en": "Phrixus shows a man who has himself carried along by his ignorance (verses of Alciato)",
+   "what_frtrans": "Un homme à cheval sur un bélier de couleur d'or, au milieu des eaux",
+   "meaning_frtrans": "Phrixos montre un homme qui, par son ignorance, se fait porter (vers d'Alciat)"
+  },
+  {
+   "src_par": [
+    4,
+    5
+   ],
+   "what": "Женщина, как сказано выше, с одеждой, сплетённой из рыбьей чешуи",
+   "meaning": "Рыбья чешуя — истинный символ невежества: рыба по природе глупа и далека от всякой способности, кроме дельфина и некоторых других; и как чешуя легко снимается с тела рыб, так занятиями словесностью можно снять с человека покров невежества",
+   "what_en": "A woman, as has been said above, with a dress woven of fish scales",
+   "meaning_en": "Fish scales are the true symbol of ignorance: the fish is by its nature stupid and far from all capacity, except the dolphin and a few others; and as scales are easily removed from the body of fishes, so by the study of letters the veil of ignorance can be removed from a man",
+   "what_frtrans": "Une femme, comme il a été dit plus haut, avec un vêtement tissé d'écailles de poisson",
+   "meaning_frtrans": "Les écailles de poisson sont le vrai symbole de l'ignorance : le poisson est par nature stupide et éloigné de toute capacité, excepté le dauphin et quelques autres ; et comme les écailles s'ôtent facilement du corps des poissons, ainsi, par les études des lettres, on peut ôter à l'homme le voile de l'ignorance"
+  },
+  {
+   "src_par": [
+    7
+   ],
+   "what": "У древних египтян, для невежды во всём: изображение с ослиной головой, смотрящей в землю",
+   "meaning": "Взор невежд никогда не поднимается к солнцу добродетели; в любви к себе и к своему собственному они гораздо более своевольны, чем остальные, подобно тому как это животное нежнее других любит своих детёнышей",
+   "what_en": "Among the ancient Egyptians, for a man ignorant of all things: an image with the head of an ass looking at the ground",
+   "meaning_en": "The eye of the ignorant never rises to the sun of virtue; in the love of themselves and of their own things they are much more licentious than others, just as this animal loves its offspring more tenderly than the others",
+   "what_frtrans": "Chez les anciens Égyptiens, pour un ignorant de toutes choses : une image à tête d'âne qui regarde la terre",
+   "meaning_frtrans": "L'œil des ignorants ne se lève jamais vers le soleil de la vertu ; dans l'amour d'eux-mêmes et de leurs propres affaires, ils sont beaucoup plus licencieux que les autres, comme cet animal aime plus tendrement que les autres ses petits"
+  },
+  {
+   "src_par": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "what": "У греков, по Томазо Гарцони: нагой мальчик верхом на осле, с завязанными глазами, с тростником в одной руке",
+   "meaning": "Мальчиком и нагим его изображают, чтобы показать, что невежда прост, детского ума и лишён всякого блага; на осле — потому что это животное лишено разума и неспособно к учению и очень похоже на него; повязка на глазах означает, что он совершенно слеп разумом и не знает, что делать; тростник — вещь хрупкая и пустая и весьма достойная его",
+   "what_en": "Among the Greeks, as Tomaso Garzoni says: a naked boy on horseback on an ass, with his eyes bandaged, with a reed in one hand",
+   "meaning_en": "He is depicted as a boy and naked, to show that the ignorant man is simple, of childish wit and naked of every good; on the ass because this animal is without reason and unteachable, and very like him; the bandage over his eyes denotes that he is wholly blind in intellect and does not know what to do; the reed is a fragile and vain thing and very worthy of him",
+   "what_frtrans": "Chez les Grecs, comme le dit Tomaso Garzoni : un jeune garçon nu, à cheval sur un âne, les yeux bandés, avec un roseau dans une main",
+   "meaning_frtrans": "On le représente jeune garçon et nu pour montrer que l'ignorant est simple, d'esprit puéril, et nu de tout bien ; sur l'âne parce que cet animal est privé de raison et indocile, et très semblable à lui ; le bandeau sur les yeux signifie qu'il est tout à fait aveugle d'entendement et ne sait que faire ; le roseau est chose fragile et vaine, et très digne de lui"
+  }
+ ],
+ "motifs": [
+  "ram",
+  "water",
+  "fish",
+  "donkey",
+  "nudity",
+  "child",
+  "blindfold",
+  "reed"
+ ],
+ "proposals": [],
+ "notes": "fish — только рыбья чешуя на одежде; donkey в третьем варианте — ослиная голова"
+}

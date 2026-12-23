@@ -1,0 +1,45 @@
+{
+ "id": "r325",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "what": "Женщина, одетая в белое платье, всё в пятнах, с мечом в правой руке и жабой в левой, с таблицами закона, разбитыми на куски, на земле, слепая на правый глаз, с весами под ногами",
+   "meaning": "Белое платье в пятнах показывает, что несправедливость есть не что иное, как порча и пятно на душе из-за несоблюдения закона, который презирают и разбивают злодеи; потому её изображают с таблицей закона и с весами; видит она только левым глазом, потому что основывается лишь на выгодах тела, оставляя в стороне те, что относятся к благам души, а душа — поистине правый глаз и лучший свет всего человека; жаба, знак скупости, учит, что несправедливость берёт начало в корысти и в желании земных удобств, и потому это не один частный порок, а злоба, в которой содержатся все злодеяния и собраны все пороки",
+   "what_en": "A woman dressed in white, all stained, with a sword in her right hand and a toad in her left, with the tablets of the law broken in pieces on the ground, blind in the right eye, with the scales under her feet",
+   "meaning_en": "The stained white garment shows that injustice is nothing other than the corruption and stain of the soul, through disregard of the law, which is despised and broken by wrongdoers; for this reason she is depicted with the tablet of the law and with the scales; she sees only with the left eye, because she is founded only on the interests of the body, leaving aside those that extend to the goods of the soul, which is truly the right eye and the better light of the whole man; the toad, a sign of avarice, teaches that injustice has its origin in self-interest and in the desire for earthly comforts, and so it is not a single, particular vice but a wickedness in which all crimes are contained and all vices gathered",
+   "what_frtrans": "Une femme vêtue de blanc, toute tachée, avec une épée dans la main droite et un crapaud dans la gauche, avec les tables de la loi brisées en morceaux à terre, aveugle de l'œil droit, avec une balance sous les pieds",
+   "meaning_frtrans": "Le vêtement blanc taché montre que l'injustice n'est rien d'autre que corruption et souillure de l'âme, par l'inobservance de la loi, que les malfaiteurs méprisent et brisent ; c'est pourquoi on la représente avec la table de la loi et avec la balance ; elle ne voit que de l'œil gauche, parce qu'elle ne se fonde que sur les avantages du corps, laissant de côté ceux qui s'étendent aux biens de l'âme, laquelle est véritablement l'œil droit et la meilleure lumière de tout l'homme ; le crapaud, signe d'avarice, enseigne que l'injustice a son origine dans les intérêts et dans le désir des commodités terrestres, et qu'elle n'est donc pas un vice unique et particulier, mais une méchanceté dans laquelle toutes les scélératesses sont contenues et tous les vices rassemblés"
+  },
+  {
+   "src_par": [
+    7,
+    8,
+    9
+   ],
+   "what": "Безобразная женщина, одетая в белое, забрызганная кровью, с тюрбаном на голове на манер варваров, с большой золотой чашей в левой руке, на которую обращены её глаза, с кривой саблей в правой и с разбитыми весами на земле",
+   "meaning": "Безобразной её изображают, потому что несправедливость, от которой часто происходят всеобщее зло народов и гражданские войны, должна считаться безобразнейшей; кривая сабля означает неправый суд; варварская одежда — жестокость; белое платье, забрызганное кровью, — осквернённую чистоту справедливости; к этой порче относится и золотая чаша: неправедный судья из-за скупости обращает глаза, то есть волю и мысль, только на прелесть золота; весы, которые не удержать вместе с разумом, падают, и их топчут, словно вещь меньшей цены",
+   "what_en": "A deformed woman, dressed in white, sprinkled with blood, with a turban on her head in the manner of the barbarians, with a large cup of gold in her left hand, to which she keeps her eyes turned, with a scimitar in her right and the broken scales on the ground",
+   "meaning_en": "She is depicted deformed because injustice, from which the universal evil of peoples and civil wars often derive, must be judged most ugly; the scimitar signifies crooked judgement, and the barbarian garment cruelty; the white dress stained with blood, the corrupted purity of justice, to which corruption the gold cup also belongs, since the unjust judge, through avarice, has his eyes, that is, his will and thought, turned only to the lure of gold; the scales, which cannot be sustained together with reason, fall, and are trampled underfoot as if they were things of lesser price",
+   "what_frtrans": "Une femme difforme, vêtue de blanc, éclaboussée de sang, avec un turban sur la tête à la manière des barbares, avec une grande coupe d'or dans la main gauche, vers laquelle elle tient les yeux tournés, avec un cimeterre dans la droite et une balance brisée à terre",
+   "meaning_frtrans": "On la représente difforme, parce que l'injustice, d'où dérivent souvent le mal universel des peuples et les guerres civiles, doit être jugée très laide ; le cimeterre signifie le jugement tordu, et le vêtement barbare la cruauté ; le vêtement blanc taché de sang, la pureté corrompue de la justice, à laquelle corruption appartient aussi la coupe d'or, car le juge injuste, par avarice, a les yeux, c'est-à-dire la volonté et la pensée, tournés vers le seul attrait de l'or ; la balance, qu'il ne peut soutenir avec la raison, tombe, et on la foule aux pieds comme si c'était une chose de moindre prix"
+  }
+ ],
+ "motifs": [
+  "toad",
+  "tablet",
+  "scales",
+  "blind",
+  "turban",
+  "cup",
+  "scimitar"
+ ],
+ "proposals": [
+  "turban"
+ ],
+ "notes": "blind: слепа только на правый глаз"
+}

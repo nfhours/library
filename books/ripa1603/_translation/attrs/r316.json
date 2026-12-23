@@ -1,0 +1,24 @@
+{
+ "id": "r316",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Женщина, одетая в жёлтый цвет, с лягушками в обеих руках и с медведицей рядом, которая языком придаёт совершенство своему детёнышу",
+   "meaning": "Жёлтый цвет обнаруживается во многих несовершенных вещах, когда они начинают портиться; лягушки, как животные, рождающиеся из гнили, отнесены Гораполлоном к несовершенству; детёныш медведицы несовершенен, будучи лишь куском мяса без облика животного, но языком благодаря постоянному усердию он затем получает свой облик, как и всякое наше действие, вначале несовершенное, силой доброго начала завершается, если не недостаёт усердия",
+   "what_en": "A woman dressed in yellow, with frogs in both hands and a she-bear beside her, which with her tongue gives perfection to her young",
+   "meaning_en": "The colour yellow is found in many imperfect things when they begin to decay; the frogs, as animals generated from putrefaction, are assigned by Horapollo to imperfection; the young of the she-bear is imperfect, being only a piece of flesh without the form of an animal, but with her tongue, by continual diligence, it then takes its shape, as every action of ours, imperfect at the beginning, is completed, if diligence does not fail, by virtue of the good beginning",
+   "what_frtrans": "Une femme vêtue de jaune, avec des grenouilles dans les deux mains et une ourse à côté d'elle, qui avec la langue donne la perfection à son petit",
+   "meaning_frtrans": "La couleur jaune se découvre en beaucoup de choses imparfaites au moment où elles commencent à se corrompre ; les grenouilles, comme animaux qui s'engendrent de la putréfaction, sont assignées par Horapollon à l'imperfection ; le petit de l'ourse est imparfait, n'étant qu'un morceau de chair sans forme d'animal, mais avec la langue, par une diligence continuelle, il prend ensuite sa forme, comme chacune de nos actions, imparfaite au commencement, s'accomplit, si la diligence ne manque pas, en vertu du bon commencement"
+  }
+ ],
+ "motifs": [
+  "frog",
+  "bear"
+ ],
+ "proposals": [],
+ "notes": "tongue (язык медведицы) - сомнительно, возможно убрать."
+}

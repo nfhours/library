@@ -1,0 +1,37 @@
+{
+ "id": "r318",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "what": "Женщина, ступающая ногами по большому раку, сделанному как тот, что изображают в Зодиаке, одетая в синее, с луной в руке",
+   "meaning": "Рак ходит вперёд и назад с одинаковой готовностью, как поступают нерешительные, которые то хвалят одно, то другое, чтобы не осталось ничего, не тронутого хулой и непостоянством; синяя одежда — по сходству с морскими волнами, весьма непостоянными; Луна весьма изменчива: потому говорят, что глупец меняется, как Луна, которая ни часа не остаётся в одном и том же виде",
+   "what_en": "A woman treading with her feet upon a large crab, made like the one that is depicted in the Zodiac, dressed in blue, with the moon in her hand",
+   "meaning_en": "The crab walks forwards and backwards with equal disposition, as do those who, being irresolute, now praise one thing, now another, so that nothing is left untried for blame and inconstancy; the blue garment, for the likeness of the waves of the sea, which are most inconstant; the Moon is most changeable: the fool is said to change like the Moon, which never stays for an hour in the same state",
+   "what_frtrans": "Une femme qui marche, les pieds sur un grand crabe, fait comme celui que l'on représente dans le Zodiaque, vêtue de bleu, avec la lune à la main",
+   "meaning_frtrans": "Le crabe marche en avant et en arrière avec une égale disposition, comme ceux qui, irrésolus, louent tantôt une chose, tantôt une autre, afin qu'il ne reste rien d'inessayé pour le blâme et l'inconstance ; le vêtement bleu, par ressemblance avec les ondes marines, très inconstantes ; la Lune est très changeante : on dit que le sot change comme la Lune, qui ne reste jamais une heure de la même manière"
+  },
+  {
+   "src_par": [
+    5
+   ],
+   "what": "Можно добавить: рядом с ней нетопырь",
+   "meaning": "Нетопырь летает в крайней нерешительности, то в одну сторону, то в другую, как говорит Василий",
+   "what_en": "One may also add: a bat beside her",
+   "meaning_en": "The bat flies most irresolutely, now to one side, now to the other, as Basil says",
+   "what_frtrans": "On peut ajouter : une chauve-souris près d'elle",
+   "meaning_frtrans": "La chauve-souris vole très irrésolument, tantôt d'un côté, tantôt de l'autre, comme le dit Basile"
+  }
+ ],
+ "motifs": [
+  "moon",
+  "bat",
+  "crayfish"
+ ],
+ "proposals": [],
+ "notes": "знак Рака (cancer): рак сделан «как в Зодиаке»"
+}

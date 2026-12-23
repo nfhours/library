@@ -1,0 +1,37 @@
+{
+ "id": "r337",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Женщина, одетая во многие цвета, опирающаяся правой рукой на тростник с листьями, с шаром под ногами",
+   "meaning": "Одевают в разные цвета из-за частой перемены мыслей неустойчивого человека; она опирается на хрупкий тростник, стоя на шаре, потому что нет такого положения, где изменчивый ум, остановившись, успокоился бы, и где он не хватался бы за вещи самые подвижные и наименее надёжные",
+   "what_en": "A woman dressed in many colours, leaning with her right hand on a reed with its leaves, with a ball under her feet",
+   "meaning_en": "She is dressed in various colours because of the frequent change of thoughts in the unstable man; she leans on a fragile reed, standing on the ball, because there is no condition in which the changeable mind, settling, can feel secure, and in which it does not cling to the things that are most mobile and least certain",
+   "what_frtrans": "Une femme vêtue de nombreuses couleurs, s'appuyant de la main droite sur un roseau avec ses feuilles, avec une boule sous les pieds",
+   "meaning_frtrans": "On la vêt de couleurs variées à cause du changement fréquent des pensées de l'homme instable ; elle s'appuie sur un roseau fragile, sur la boule, parce qu'il n'est aucun état ni aucune condition où l'esprit volubile, en s'y arrêtant, trouve de la sûreté, et où il ne s'attache, conformément à sa nature, aux choses les plus mobiles et les moins certaines"
+  },
+  {
+   "src_par": [
+    6,
+    7
+   ],
+   "what": "Женщина, одетая в разные цвета, сидящая верхом на гиене-змее или держащая это животное",
+   "meaning": "Разные цвета — по уже сказанной причине, из-за частой перемены мыслей; неустойчивыми называют тех, кто в короткое время меняет мнение без причины и без основания, и потому её изображают с гиеной: это животное, которое никогда не остаётся неподвижным и устойчивым в одном состоянии: то сильно, то слабо, то смело, то робко, много раз оказывается самцом, а порой самкой, так что в нём находится истинная неустойчивость, как говорит Гораполлон",
+   "what_en": "A woman dressed in various colours, sitting on horseback upon the hyena-serpent, or holding the said animal",
+   "meaning_en": "The various colours are for the reason already given, the frequent change of thoughts; those are called unstable who in a short time change their opinion, without cause and without foundation, and so she is depicted with the hyena, an animal that never stays still and stable in the same state: now it is strong, now weak, now bold and now timid, and many times it shows itself male and sometimes female, so that true instability is found in it, as Horapollo says",
+   "what_frtrans": "Une femme vêtue de couleurs variées, à cheval sur l'hyène serpent, ou tenant cet animal",
+   "meaning_frtrans": "Les couleurs variées sont pour la raison déjà dite, le changement fréquent des pensées ; on appelle instables ceux qui en peu de temps changent d'opinion, sans cause et sans fondement, et c'est pourquoi on la représente avec l'hyène, un animal qui n'est jamais fixe ni stable dans le même état : tantôt il est fort, tantôt faible, tantôt audacieux, tantôt timide ; bien des fois il se montre mâle, et parfois femelle, si bien qu'en lui se trouve la vraie instabilité, comme le dit Horapollon"
+  }
+ ],
+ "motifs": [
+  "reed",
+  "ball",
+  "hyena"
+ ],
+ "proposals": [],
+ "notes": "«hiena serpente»: snake не привязан, чтение спорное"
+}
