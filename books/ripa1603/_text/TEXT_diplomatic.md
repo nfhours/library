@@ -4349,7 +4349,7 @@ Racconta di più Acrone, che sacrificando alla Fede il Sacerdote, si copriua non
 [ИНИЦИАЛ: D]ONNA vestita di bianco, come la Fede, con due dita della destra mano,tenga vn'anello,ouer sigillo,& à canto vi sia vn cane bianco.
 Si fa il sigillo in mano,per segno di Fedeltà,perche con esso si serrano,e nascondano li secreti.
 Il cane perche è fidelissimo hauerà luogo appresso questa imagine per l'autorità di Plinio nel lib.8.dell'historia naturale,doue racconta in particolare del cane di Tito Labieno veduto in Roma nel consolato d'Appio Iunio,& Publio Silio,il quale,essendo il sopradetto Tito in prigione non si partì mai da giacere per quanto poteua vicino à lui , & essendo egli finalmente come reo gettato dalle scale gemonie supplicio che si vsaua inRoma à quelli,che erano condannati dalla giustitia, staua il cane intorno al corpo del già morto padrone , mostrando moltissimi effetti di dolore , & portando tutto il cibo,che gli si daua,alla bocca d'esso, essendo alla fine il cadauero gettato nel Teuere , il cane ancora di propria voglia vi si gettò reggendo sopra l'ácque per buono spatio quel corpo con infinita merauiglia de'riguardanti.
-Si legge anco in Erasto d'vn Cauallier Romano,che haueua vn figliuolo vnico nelle fasce , appresso al quale di continuo staua vn cane domestic o di casa , & auenne , che facendosi vn giorno nella Città alcuni giochi militari , oue il Caualliere doueua interuenire , voile la curiosa
+Si legge anco in Erasto d'vn Cauallier Romano,che haueua vn figliuolo vnico nelle fasce , appresso al quale di continuo staua vn cane domestic o di casa , & auenne , che facendosi vn giorno nella Città alcuni giochi militari , oue il Caualliere doueua interuenire , volle la curiosa
 
 Колонтитул: 152 ICONOLOGIA
 Кустод: sua mo-
@@ -4765,7 +4765,7 @@ Per significare questo medesimo,l'istesso auttore descriue Amore in vn carro tir
 ## Скан 0193 · с. 172
 
 [ГРАВЮРА: FORZA D' AMORE SI NELL' ACQVA come in Terra.]
-quali auuicinate alle penne de gl'altri vcelli,fanno che si tarmano,& vanno in pezzi . Il tutto racconta diffusamente Pierio Valeriano . Però volendosi rappresentare vna forza dall'altra superata, si potrà fare , conporre dinanzi à gl'occhi la memoria di questi effetti, in quel miglior modo,che al pittore parerà , che possa dilettare , e star bene.
+quali auuicinate alle penne de gl'altri vcelli,fanno che si tarmano,& vanno in pezzi . Il tutto racconta diffusamente Pierio Valeriano . Però volendosi rappresentare vna forza dall'altra superata, si potrà fare , con porre dinanzi à gl'occhi la memoria di questi effetti, in quel miglior modo,che al pittore parerà , che possa dilettare , e star bene.
 [ЗАГОЛОВОК: Forza.]
 [ИНИЦИАЛ: D]Onna armata di corazza, & elmo in capo , con la destra mano tenghi vna spada ignuda, & con la sinistra vna facella accesa,& à canto vi sia vn leone che stia in atto fiero,& che vccida vn'agnello.
 
