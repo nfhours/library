@@ -307,9 +307,32 @@
 
 | статья | было | стало | почему |
 |---|---|---|---|
+| r70 | [5] On le peint laid parce qu' | [5] On le représente laid parce qu' | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r70 |  la mer Égée ; c'est pourquoi on peint à côté de lui  |  la mer Égée ; c'est pourquoi on représente à côté de lui  | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r70 | [9] On le peint nu et avec le  | [9] On le représente nu et avec le  | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r65 | [2] On peint Jupiter joyeux | [2] On représente Jupiter joyeux | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r65 | [4] On le peint nu parce que,  | [4] On le représente nu parce que,  | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r68 | [3] On le peint nu pour montre | [3] On le représente nu pour montre | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r68 | [5] On le peint effrayant parc | [5] On le représente effrayant parc | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r66 | [5] On le peint triste, d'aprè | [5] On le représente triste, d'aprè | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r66 | [7] On le peint sale parce qu' | [7] On le représente sale parce qu' | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r62 | [2] On peint Vénus jeune, n | [2] On représente Vénus jeune, n | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r63 | [7] On le peint avec le serpen | [7] On le représente avec le serpen | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r63 | r Pyroïs, qui est le premier, se peint rouge, parce q | r Pyroïs, qui est le premier, se représente rouge, parce q | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r67 | [4] On la peint armée parce qu | [4] On la représente armée parce qu | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
 | r89 | Isidro Ruberti | Isidoro Ruberti | тот же Isidoro, что ниже в абзаце; как в RU (решение b03 №17) |
 | r77 | Du très révérend Danti | Du révérendissime Danti | словарь: Reuerendissimo = Révérendissime (как r9) |
 | r77 | - Reuerendissimo = très révérend = titre de l'évêque Danti\n |  | термин уже в словаре |
+| r89 | disciples du Christ Notre Seigneur disaient | disciples du Christ Notre-Seigneur disaient | Notre-Seigneur через дефис |
+| r89 | et Christ Notre Seigneur voulut | et le Christ Notre-Seigneur voulut | дефис + артикль «le Christ», как во всех прочих местах |
+| r75 | [4] On le peint joyeux, parce  | [4] On le représente joyeux, parce  | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r75 | [5] On le peint nu, parce que  | [5] On le représente nu, parce que  | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r89 | [4] Et on la peint avec le cœur a | [4] Et on la représente avec le cœur a | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r89 | [5] On peint le jeune garço | [5] On représente le jeune garço | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r88 | [3] On peint la Disette mai | [3] On représente la Disette mai | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r88 | [5] On peint en outre la va | [5] On représente en outre la va | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r81 | [3] On le peint vieux et d'asp | [3] On le représente vieux et d'asp | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r99 | difficiles, et c'est pourquoi on la peint en habit de bo | difficiles, et c'est pourquoi on la représente en habit de bo | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
 
 ## Итальянский текст
 

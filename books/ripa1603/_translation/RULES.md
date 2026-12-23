@@ -142,6 +142,8 @@
     - *destra/dritta* — right / droite; *sinistra/manca* — left / gauche. Каждую руку проверять отдельно.
 11. **Изображение:**
     - *si dipinge / si fa / si rappresenta* — «is depicted / is represented» / « on la (le) représente », « est représentée ».
+      Во FR формульное «on la peint», «on peint X», «se peint» не употреблять (сквозная проверка 1 свела 56 мест к «représente»); *peindre* — только о буквальной живописи (щит, фреска, «comme elle est peinte à Florence», стихи).
+      В EN-пометах итальянские слова в “ ”, во FR — в « » (с NBSP).
     - *Dipingerassi dunque* — «she should therefore be depicted» / « on la représentera donc ».
     - Описание фигуры — в настоящем времени: «holds in her right hand» / « tient dans la main droite ». Без *will hold / tiendra* и без «let her».
 12. **Термины** (дополняют словарь):

@@ -242,7 +242,19 @@
 
 | статья | было | стало | почему |
 |---|---|---|---|
+| r39 | - [?1] «tempo d'horologio»: on | - [?1] « tempo d'horologio » : on | NBSP внутри « » и перед : |
+| r39 | traduit « balancier d'horloge », selon | traduit « balancier d'horloge », selon | NBSP внутри « » (здесь обычные пробелы) |
+| r42 | aux Éphésiens chap. 5 et aux Colossiens chap. 3 | aux Éphésiens, chapitre 5, et aux Colossiens, chapitre 3 | chapitre полностью (20 мест), chap. только в 4 статьях |
+| r35 | les Anciens représentaient aussi | les anciens représentaient aussi | «les anciens» строчными (31 место; EN тоже ancients); прописная только в названии r111 |
+| r42 | Les Anciens représentent Tantale | Les anciens représentent Tantale | anciens строчными (единообразие) |
+| r42 | au second livre de Stilicon, dit | au second livre de l'Éloge de Stilicon, dit | название сочинения по словарю (Éloge de Stilicon), как в r16 |
 | r48 | luctus. lætitiam | luctus, lætitiam | печать: запятая (скан 0063) |
+| r60 | Les Anciens la peignaient portant | Les anciens la peignaient portant | anciens строчными |
+| r60 | Les Anciens la peignaient, comme | Les anciens la peignaient, comme | anciens строчными |
+| r56 | [10] On la peint triste, parce  | [10] On la représente triste, parce  | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r57 | [3] On la peint avec un visage | [3] On la représente avec un visage | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r53 | [4] On la peint belle, parce q | [4] On la représente belle, parce q | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r53 | lonté de Dieu, c'est pourquoi on la peint de cette maniè | lonté de Dieu, c'est pourquoi on la représente de cette maniè | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
 
 ## Итальянский текст
 

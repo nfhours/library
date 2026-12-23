@@ -262,6 +262,25 @@
 | 23 | Сомнительные места | помета | onde à te intorno siede . | – | - [?2] « onde à te intorno siede » : onde peut signifier « d'où » ou « ondes » ; le sujet de siede semble être les vers suivants (le peuple des troupeaux, la colère des bêtes sauvages, le repos des oiseaux, comme chez Stace) ; le point après siede est superflu ; traduit selon cette lecture. | Пояснение к перенесённой пометке (как RU и EN [?2]). | принято (пояснение пометы) |
 | 24 | Сомнительные места | помета | con vn Castello in capo, & con vna torre nelle mani | – | - [?3] « con vn Castello in capo, & con vna torre nelle mani » : on ne sait pas si elle tient la tour dans les mains avec les plantes, ou si la tour se rapporte au château sur la tête ; traduit comme une tour dans les mains. | Пояснение к перенесённой пометке (как RU и EN [?3]). | принято (пояснение пометы) |
 
+## Правки при внесении
+
+| статья | было | стало | почему |
+|---|---|---|---|
+| r145 | que le Christ Notre Seigneur est venu | que le Christ Notre-Seigneur est venu | Notre-Seigneur через дефис (10 мест) — единообразие |
+| r152 | Elle tient de la main droite un briquet | Elle tient dans la main droite un briquet | nella destra mano → dans la main droite (RULES И3.10); «de la» — для con la destra |
+| r152 | et de la gauche une liasse | et dans la gauche une liasse | nella sinistra → dans la gauche |
+| r153 | qui tient de la main gauche un rameau | qui tient dans la main gauche un rameau | nella sinistra mano → dans la main gauche |
+| r157 | le Christ Notre Seigneur, se transfigurant | le Christ Notre-Seigneur, se transfigurant | Notre-Seigneur через дефис |
+| r165 | saint Matthieu, chap. 6 | saint Matthieu, chapitre 6 | chapitre полностью |
+| r167 | jardin du monde, chap. 51) | jardin du monde, chapitre 51) | chapitre полностью |
+| r167 | livre 10, chap. 67, | livre 10, chapitre 67, | chapitre полностью |
+| r168 | livre 8, chap. 33. | livre 8, chapitre 33. | chapitre полностью |
+| r164 | la mesure. C'est pour cela qu'on la peint matrone, comme | la mesure. C'est pour cela qu'on la représente matrone, comme | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r163 | [4] On le peint jeune, parce q | [4] On le représente jeune, parce q | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r163 |  nouvelles, et c'est pourquoi on le peint avec le pied g |  nouvelles, et c'est pourquoi on le représente avec le pied g | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r169 | Les Anciens faisaient de Neptune | Les anciens faisaient de Neptune | anciens строчными |
+| r170 | [5] On la peint avec le globe, | [5] On la représente avec le globe, | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+
 ## Итальянский текст
 
 Сверено по снимку H (сканы 0124, 0125, 0126, 0131, 0133, 0143, 0144, 0145, 0146). Правок итальянского нет.

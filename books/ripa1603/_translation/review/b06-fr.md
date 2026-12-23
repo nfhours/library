@@ -270,6 +270,7 @@
 | статья | было | стало | почему |
 |---|---|---|---|
 | r175 | en septembre, le 13, | en septembre, le 23, | итальянский исправлен по скану 0151: «alli 23.» |
+| r199 | nt de l'autel, c'est pourquoi on la peint avec la croix  | nt de l'autel, c'est pourquoi on la représente avec la croix  | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
 
 ## Итальянский текст
 

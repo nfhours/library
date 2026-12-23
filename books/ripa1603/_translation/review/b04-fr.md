@@ -342,6 +342,23 @@
 | 3 | 9 | смысл | con diuerse viuande | avec diverses viandes, avec une devise | avec divers mets, avec une devise | viuande – кушанья; viandes в современном французском – «мясо». | принято |
 | 4 | 9 | типографика | che dica: Vera felicitas | “Vera felicitas” (“Le vrai bonheur”) | « Vera felicitas » (« Le vrai bonheur ») | Надпись на фигуре – во французских кавычках « » (И4 17, пример « LONGE, ET PROPE »). | принято |
 
+## Правки при внесении
+
+| статья | было | стало | почему |
+|---|---|---|---|
+| r109 | « par décret du Sénat ») Voir Sebastiano | « par décret du Sénat »). Voir Sebastiano | пропущена точка перед «Voir» (в EN: “). See”) |
+| r105 | [3] On le peint gras parce que | [3] On le représente gras parce que | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r104 | [3] On peint le sanguin jeu | [3] On représente le sanguin jeu | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r104 | [5] On le peint d'un rouge vif | [5] On le représente d'un rouge vif | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r103 | [4] On le peint maigre parce q | [4] On le représente maigre parce q | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r103 | [6] On le peint au regard fier | [6] On le représente au regard fier | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r103 | [9] On le peint jeune, presque | [9] On le représente jeune, presque | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r113 | rait son être. C'est pourquoi on la peint avec le navire | rait son être. C'est pourquoi on la représente avec le navire | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r116 | [?]) ; l'auteur | [?]) ; l'auteur | NBSP перед ; |
+| r116 | « propre ») ; le second | « propre ») ; le second | NBSP перед ; |
+| r114 |  de représenter la confusion, on y peint le Chaos, de l |  de représenter la confusion, on y représente le Chaos, de l | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r134 | que les Anciens ont posée | que les anciens ont posée | anciens строчными |
+
 ## Итальянский текст
 
 Сверено по снимку H (скан 0119). Правок итальянского нет.

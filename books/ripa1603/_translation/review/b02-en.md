@@ -224,6 +224,15 @@
 
 | статья | было | стало | почему |
 |---|---|---|---|
+| r35 | important undertakings. St Thomas says | important undertakings. Saint Thomas says | Saint вместо St: в корпусе Saint 33 : St 10; словарь S. Tomasso = Saint Thomas |
+| r41 | As St Thomas says | As Saint Thomas says | Saint вместо St (единообразие, словарь) |
+| r42 | as St Augustine says | as Saint Augustine says | Saint вместо St (словарь S. Agostino = Saint Augustine) |
+| r42 | And St Gregory in the Morals, book 14 | And Saint Gregory in the Moralia, book 14 | Saint вместо St; Morali св. Григория = Moralia (решение основной сессии, как в r12, r90) |
+| r42 | as St Paul testifies | as Saint Paul testifies | Saint вместо St (словарь S. Paolo = Saint Paul) |
+| r39 | «tempo d'horologio»: it is unclear | “tempo d'horologio”: it is unclear | EN-кавычки “ ” вместо « » в пометах (28 помет EN уже с “ ”) |
+| r45 | [?1] «l'Alc.»: | [?1] “l'Alc.”: | EN-кавычки “ ” в помете |
+| r45 | [?2] «religiones direxit»: | [?2] “religiones direxit”: | EN-кавычки “ ” в помете |
+| r42 | in the second book of Stilicho says | in the second book of In Praise of Stilicho says | название сочинения по словарю (Stilicon. laudem = In Praise of Stilicho), как в r16 |
 | r48 | luctus. lætitiam | luctus, lætitiam | печать: запятая (скан 0063) |
 
 ## Итальянский текст

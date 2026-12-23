@@ -287,6 +287,20 @@
 Проверено: все 3 абзацев. Перевод полный; лира о 15 струнах, венец с семью одинаковыми камнями, одежда семи цветов – верно.
 Замечаний нет.
 
+## Правки при внесении
+
+| статья | было | стало | почему |
+|---|---|---|---|
+| r18 | every stain toward the friend | every stain towards the friend | towards (34) вместо toward (4 в тексте; toward остаётся только в названиях r22, r145 из titles) |
+| r18 | in book 3 of Letters from Pontus | in book 3 of the Letters from Pontus | как в r96 (“the Letters from Pontus”) |
+| r18 | The three Graces, nude; | The three Graces, naked; | ignudo = naked (45 мест), nude только здесь |
+| r18 | Graces are represented nude, | Graces are represented naked, | ignudo = naked (единообразие) |
+| r28 | reports in Book 44 of his | reports in book 44 of his | book со строчной, как в остальных 60 случаях |
+| r29 | Virgil in Book 6, where | Virgil in book 6, where | book со строчной (единообразие) |
+| r29 | and Dante in Canto 3 of the Inferno: ¶ | and Dante in canto 3 of the Inferno: ¶ | canto со строчной, как book/chapter |
+| r29 | Hence Dante in Canto 3 of the Inferno says | Hence Dante in canto 3 of the Inferno says | canto со строчной |
+| r29 | Hence Dante in Canto 3, speaking | Hence Dante in canto 3, speaking | canto со строчной |
+
 ## Итальянский текст
 
 Сверено по снимку H (скан 0045 и ранее разобранные места). Правок итальянского нет.

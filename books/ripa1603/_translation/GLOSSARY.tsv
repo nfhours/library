@@ -106,7 +106,7 @@ Salamone, Salomone	Соломон	Solomon	Salomon		авторы	ripa1603
 Mosè, Moise	Моисей	Moses	Moïse		авторы	ripa1603
 Iob	Иов	Job	Job		авторы	ripa1603
 Ezechiele, Ezechielle	Иезекииль	Ezekiel	Ézéchiel		авторы	ripa1603
-Christo Signor Nostro, Christo N.S.	Христос, Господь наш	Christ our Lord	Christ Notre Seigneur		авторы	ripa1603
+Christo Signor Nostro, Christo N.S.	Христос, Господь наш	Christ our Lord	Christ Notre-Seigneur		авторы	ripa1603
 Eneide	«Энеида»	Aeneid	Énéide	Вергилий	сочинения	ripa1603
 Georgica, Georg.	«Георгики»	Georgics	Géorgiques	Вергилий	сочинения	ripa1603
 Buccolica, Egloga	«Буколики», эклога	Bucolics, eclogue	Bucoliques, églogue	Вергилий	сочинения	ripa1603
@@ -1433,7 +1433,7 @@ gaza	сорока	magpie	pie	птица; не Феодор Газа (r54)	жив
 ligustro	бирючина	privet	troène	(r50)	животные и растения	ripa1603
 Cardinal d'Augusta	кардинал Аугсбургский	Cardinal of Augsburg	cardinal d'Augsbourg	(r53)	герой	ripa1603
 Trifone Grammatico	Трифон, греческий грамматик	Tryphon the grammarian	Tryphon le grammairien	(r54)	автор	ripa1603
-S. Giouan Chrisostomo	святой Иоанн Златоуст	St John Chrysostom	saint Jean Chrysostome	(r54)	автор	ripa1603
+S. Giouan Chrisostomo	святой Иоанн Златоуст	Saint John Chrysostom	saint Jean Chrysostome	(r54)	автор	ripa1603
 Historie de gl'animali	«История животных»	History of Animals	Histoire des animaux	Аристотель (r41)	сочинения	ripa1603
 Boccolica	«Буколики»	Eclogues	Bucoliques	Вергилий (r45)	сочинения	ripa1603
 Epistole (Horatio)	«Послания»	Epistles	Épîtres	Гораций (r42)	сочинения	ripa1603
@@ -1502,7 +1502,7 @@ calandra	каландра	calandra lark	calandre	птица, вид жаворо
 camaleonte	хамелеон	chameleon	caméléon		животные	ripa1603
 lationi celesti	небесные движения	celestial motions	mouvements célestes	от лат. latio	термины	ripa1603
 castello (in capo)	крепость	castle	château	на голове фигуры	предметы	ripa1603
-S. Cipriano	святой Киприан	St Cyprian	saint Cyprien	церковный писатель	святые	ripa1603
+S. Cipriano	святой Киприан	Saint Cyprian	saint Cyprien	церковный писатель	святые	ripa1603
 Pater noster	«Отче наш»	Lord's Prayer	Notre Père	молитва	сочинения	ripa1603
 salamandra	саламандра	salamander	salamandre	живёт в огне	животные	ripa1603
 Anfione	Амфион	Amphion	Amphion	мифический музыкант	мифология	ripa1603
@@ -1772,7 +1772,7 @@ eruca	рукола	rocket	roquette	(r373)	растения	ripa1603
 falcone pelegrino	сокол-сапсан	peregrine falcon	faucon pèlerin	(r377)	животные	ripa1603
 sillogismo	силлогизм	syllogism	syllogisme	(r377)	понятия	ripa1603
 canape	пенька	hemp	chanvre	(r377)	предметы	ripa1603
-S. Anselmo	святой Ансельм	St Anselm	saint Anselme	(r378)	авторы	ripa1603
+S. Anselmo	святой Ансельм	Saint Anselm	saint Anselme	(r378)	авторы	ripa1603
 Apostolo	Апостол	the Apostle	l'Apôtre	Павел; имя не добавлять (r48, r154, r181, r378)	авторы	ripa1603
 stiualetti	сапожки	buskins	brodequins	(r380, r381)	одежда и цвета	ripa1603
 coturnice	куропатка	rock partridge	bartavelle	каменная куропатка; в тексте – «куропатка» (r382)	животные	ripa1603
@@ -2089,7 +2089,6 @@ Berecynthia mater		the Berecynthian mother		en: Cybele, as in Virgil	терми�
 libro delle cose marauigliose	книга о чудесных вещах		livre des choses merveilleuses	fr: ouvrage de Solin (sans majuscules dans le texte)	термин	ripa1603-enfr
 gufi			hiboux	fr: oiseaux nocturnes	термин	ripa1603-enfr
 ad armacollo		slung from the shoulder	en bandoulière	en: literal “bandolier-wise”	термин	ripa1603-enfr
-Alba, Vermiglia, Rancia	Белая, Алая, Оранжевая	White (Alba), Vermilion (Vermiglia), Orange (Rancia)	Blanche, Vermeille, Orangée	en: three names of Dawn; Italian words kept in brackets; fr: les trois noms de l'Aurore	термин	ripa1603-enfr
 vecchio marino	морской старец	old man of the sea	vieillard marin	en: rendered literally; in the Italian of the time it could also mean a seal (like bue marino); fr: traduit littéralement (voir [?1])	термин	ripa1603-enfr
 boui marini	морские быки	sea oxen	bœufs marins	en: literal; fr: traduit littéralement	термин	ripa1603-enfr
 alega, chiocciolette		seaweed, little snails	petits escargots		термин	ripa1603-enfr
@@ -2119,30 +2118,16 @@ bastone	жезл		bâton	fr: attribut	термин	ripa1603-enfr
 spetie intelligibili			espèces intelligibles	fr: terme scolastique	термин	ripa1603-enfr
 cornetto da sonar di musica	музыкальный рожок	cornett for playing music	cornet (instrument de musique)	en: музыкальный рожок; fr: cornet pour jouer de la musique	термин	ripa1603-enfr
 Gioseffo (patriarca)	Иосиф	Joseph	Joseph	библейский Иосиф (сон фараона, r88); не Иосиф Флавий	имя	ripa1603-enfr
-Alba, Vermiglia, Rancia	Белая, Алая, Оранжевая	White (Alba), Vermilion (Vermiglia), Orange (Rancia)	Blanche, Vermeille, Orangée	en: three names of Dawn; Italian words kept in brackets; fr: les trois noms de l'Aurore	термин	ripa1603-enfr
-alega, chiocciolette		seaweed, little snails			термин	ripa1603-enfr
-salce, salice	ива		saule		термин	ripa1603-enfr
-Isidro / Isidoro Ruberti, Ludouico, Marc'Antonio, Gio. Matteo, Francesco		Isidro / Isidoro Ruberti, Ludovico, Marc’Antonio, Gio. Matteo, Francesco		en: names kept as printed	термин	ripa1603-enfr
-Paolo IV, Pio V, Sisto V	Павел IV, Пий V, Сикст V	Paul IV, Pius V, Sixtus V	Paul IV, Pie V, Sixte V	en: popes	термин	ripa1603-enfr
-Isidro/Isidoro Ruberti, Ludouico, Marc'Antonio, Gio. Matteo, Francesco Ruberti			Isidro/Isidoro, Ludovico, Marc'Antonio, Gio. Matteo, Francesco Ruberti	fr: noms conservés sous leur forme italienne	термин	ripa1603-enfr
-Clemenza (Seneca, de Clemenza)		On Clemency	la Clémence	en: сочинение Сенеки; fr: traité de Sénèque	термин	ripa1603-enfr
-Alba, Vermiglia, Rancia	Белая, Алая, Оранжевая	White (Alba), Vermilion (Vermiglia), Orange (Rancia)	Blanche, Vermeille, Orangée	en: three names of Dawn; Italian words kept in brackets; fr: les trois noms de l'Aurore	термин	ripa1603-enfr
-alega, chiocciolette		seaweed, little snails			термин	ripa1603-enfr
-salce, salice	ива		saule		термин	ripa1603-enfr
-Isidro / Isidoro Ruberti, Ludouico, Marc'Antonio, Gio. Matteo, Francesco		Isidro / Isidoro Ruberti, Ludovico, Marc’Antonio, Gio. Matteo, Francesco		en: names kept as printed	термин	ripa1603-enfr
-Paolo IV, Pio V, Sisto V	Павел IV, Пий V, Сикст V	Paul IV, Pius V, Sixtus V	Paul IV, Pie V, Sixte V	en: popes	термин	ripa1603-enfr
-Isidro/Isidoro Ruberti, Ludouico, Marc'Antonio, Gio. Matteo, Francesco Ruberti			Isidro/Isidoro, Ludovico, Marc'Antonio, Gio. Matteo, Francesco Ruberti	fr: noms conservés sous leur forme italienne	термин	ripa1603-enfr
-Clemenza (Seneca, de Clemenza)		On Clemency	la Clémence	en: сочинение Сенеки; fr: traité de Sénèque	термин	ripa1603-enfr
 Poetica (Horatio)		Art of Poetry	Poétique	en: Horace's Ars poetica; Ripa prints "Poetica"; fr: œuvre d'Horace, même mot que pour Scaliger	термин	ripa1603-enfr
 comedia togata, pretestata	комедия тогатная, претекстатная	togata or praetexta comedy	comédie togata, prétexte	en: Roman comedies of citizens' life; fr: comédies romaines de la vie des citoyens	термин	ripa1603-enfr
-S. Gio: Grisostomo	святой Иоанн Златоуст	St John Chrysostom	saint Jean Chrysostome	en: author of the book on compunction; fr: auteur du livre sur la componction du cœur	термин	ripa1603-enfr
+S. Gio: Grisostomo	святой Иоанн Златоуст	Saint John Chrysostom	saint Jean Chrysostome	en: author of the book on compunction; fr: auteur du livre sur la componction du cœur	термин	ripa1603-enfr
 de compunct. cord.		On Compunction of the Heart		en: title given in full; the abbreviation is plain	термин	ripa1603-enfr
 Del temperamento (Galeno)		On Temperament		en: Galen's treatise (cited in r104, r105)	термин	ripa1603-enfr
 Del temperamento	«О темпераменте»		Du tempérament	fr: œuvre de Galien	термин	ripa1603-enfr
 insegna militare		military standard		en: standard borne on a pole; the glossary entry “device” does not fit here	термин	ripa1603-enfr
 asta (di insegna)		pole		en: the pole of the standard, not a spear	термин	ripa1603-enfr
 asta (à propos d'insegna)			hampe	fr: ici la hampe de l'enseigne, et non la lance	термин	ripa1603-enfr
-pomo granato, mela granata		pomegranate		en: fruit	термин	ripa1603-enfr
+pomo granato, mela granata		pomegranate	grenade	en: fruit	термин	ripa1603-enfr
 pomo granato	гранат		grenade	fr: fruit, pomme grenade	термин	ripa1603-enfr
 tricorpore		three-bodied		en: epithet of Geryon	термин	ripa1603-enfr
 torre di Babel	Вавилонская башня		tour de Babel	fr: Babel	термин	ripa1603-enfr
@@ -2172,10 +2157,9 @@ Captiui (« capt. »)			les Captifs	fr: comédie de Plaute ; l'original abrè
 mormoratione			murmure	fr: médisance sourde, grief murmuré ; mormoratore = médisant	термин	ripa1603-enfr
 fucile		steel (for striking fire)	briquet	en: fire-striker used with the flint (pietra focaia); fr: instrument d'acier pour faire du feu avec la pierre à feu	термин	ripa1603-enfr
 Petronio Arbitio			Pétrone Arbiter	fr: Pétrone, auteur du Satiricon	термин	ripa1603-enfr
-Girolamo		St Jerome		en: Church writer	термин	ripa1603-enfr
+Girolamo		Saint Jerome		en: Church writer	термин	ripa1603-enfr
 Tobia	Товит	Tobit	Tobit	en: the blind father of Tobias; fr: vieillard aveugle de l'Ancien Testament (glossaire : Tobit)	термин	ripa1603-enfr
 Philomela		Philomela		en: the nightingale (mythological name)	термин	ripa1603-enfr
-Seluaggio, Academico occulto	Сельваджо, член Академии Сокровенных		Selvaggio, académicien des Occulti	fr: traducteur des vers d'Empédocle ; Accademia degli Occulti	термин	ripa1603-enfr
 hieroglifico	иероглиф		hiéroglyphe	fr: image conventionnelle	термин	ripa1603-enfr
 Idea del Giardino del mondo	«Идея сада мира»		Idée du jardin du monde	fr: ouvrage de Tommaso Tomai	термин	ripa1603-enfr
 Giardino del Mondo	«Сад мира»	Idea of the Garden of the World		en: Tomai's work, full title Idea del giardino del mondo (1582)	термин	ripa1603-enfr
@@ -2185,7 +2169,7 @@ zinna	грудь	breast		en: same as mammella	термин	ripa1603-enfr
 scatorire			jaillir	fr: jaillir	термин	ripa1603-enfr
 Ignatio			Ignace	fr: Ignace de Pérouse, évêque d'Alatri	термин	ripa1603-enfr
 equinottiale		equinoctial		en: circle of the celestial equator	термин	ripa1603-enfr
-vomero, rostro, bidente	лемех, сошник, мотыга	ploughshare, coulter, mattock		en: parts of the plough and tool named in the verse	термин	ripa1603-enfr
+vomero, rostro, bidente	лемех, сошник, мотыга	ploughshare, coulter, mattock	hoyau	en: parts of the plough and tool named in the verse	термин	ripa1603-enfr
 rostro			hoyau	fr: outil agricole nommé dans les vers d'Anguillara	термин	ripa1603-enfr
 insegne		ensigns		en: военные знаки при оружии, барабанах и трубах	термин	ripa1603-enfr
 conocchia		distaff		en: прялка (в тексте с веретеном)	термин	ripa1603-enfr

@@ -258,6 +258,31 @@
 Проверено: все 3 абзацев. Перевод полный; фигура верна.
 Замечаний нет.
 
+## Правки при внесении
+
+| статья | было | стало | почему |
+|---|---|---|---|
+| r6 | vêtu de gris cendré, proche du noir | vêtu de gris, proche du noir | berrettino = gris (RULES И3); «cendré» лишнее, в r130, r143, r153 просто gris |
+| r7 | vêtu de gris cendré proche du noir | vêtu de gris proche du noir | berrettino = gris |
+| r8 | [3] On la peint jeune parce qu | [3] On la représente jeune parce qu | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r11 | [4] On peint la couronne d' | [4] On représente la couronne d' | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r11 | [7] On peint la charrue com | [7] On représente la charrue com | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r11 | [11] On la peint avec un vêteme | [11] On la représente avec un vêteme | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r9 | r un autre, et c'est pourquoi on peint les ailes tend | r un autre, et c'est pourquoi on représente les ailes tend | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r2 | [4] On la peint vieille parce  | [4] On la représente vieille parce  | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r6 |  plus intense que les autres, on y peint l'absinthe, en |  plus intense que les autres, on y représente l'absinthe, en | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r21 | le que toute autre chose ; et on le peint avec la guirla | le que toute autre chose ; et on le représente avec la guirla | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r18 | [6] On la peint de même pieds  | [6] On la représente de même pieds  | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r18 | es hommes. Sous le pied droit on peint la tête de mor | es hommes. Sous le pied droit on représente la tête de mor | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r16 |  d'honneur, et c'est pourquoi on la peint gravissant la  |  d'honneur, et c'est pourquoi on la représente gravissant la  | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r16 | [9] On la peint jeune, vêtue d | [9] On la représente jeune, vêtue d | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r16 | [12] On la peint les yeux bandé | [12] On la représente les yeux bandé | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r30 | plus grande que la mienne. Et on la peint d'âge mûr pour | plus grande que la mienne. Et on la représente d'âge mûr pour | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r29 | [5] On la peint nue parce qu'e | [5] On la représente nue parce qu'e | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r28 | [4] On la peint demoiselle trè | [4] On la représente demoiselle trè | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r27 | [3] On le peint ailé en s'appu | [3] On le représente ailé en s'appu | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r27 |  des parties de l'année et qu'on peint chargées de fr |  des parties de l'année et qu'on représente chargées de fr | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+
 ## Итальянский текст
 
 Сверено по снимку H (скан 0045 и ранее разобранные места). Правок итальянского нет.

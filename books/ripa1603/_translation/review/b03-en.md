@@ -320,6 +320,11 @@
 | статья | было | стало | почему |
 |---|---|---|---|
 | r89 | Isidro Ruberti | Isidoro Ruberti | тот же Isidoro, что ниже в абзаце; как в RU (решение b03 №17) |
+| r71 | Juno’s bird | Juno's bird | прямой апостроф, как в остальном EN-корпусе (58 : 4) |
+| r75 | men’s brains | men's brains | прямой апостроф (единообразие) |
+| r89 | Isidoro Ruberti’s, a charity | Isidoro Ruberti's, a charity | прямой апостроф (единообразие) |
+| r89 | Ludovico and Marc’Antonio Ruberti | Ludovico and Marc'Antonio Ruberti | прямой апостроф (единообразие) |
+| r76 | [?1] «trinci»: | [?1] “trinci”: | EN-кавычки “ ” в помете |
 
 ## Итальянский текст
 

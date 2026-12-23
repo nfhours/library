@@ -273,6 +273,7 @@
 
 | статья | было | стало | почему |
 |---|---|---|---|
+| r159 | of St Jerome and St Cyprian | of Saint Jerome and Saint Cyprian | Saint вместо St (словарь S. Girolamo = Saint Jerome) |
 | r170 | and guide the sea, whence around you sit [?2] | and guide the sea, where around you sit [?2] | RULES И: без архаизмов (whence) |
 
 ## Итальянский текст

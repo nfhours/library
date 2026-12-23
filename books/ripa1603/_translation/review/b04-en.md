@@ -274,6 +274,26 @@
 |---|---|---|---|---|---|---|---|
 | 1 | 5 | имя/термин | ha bisogno di buona complessione | requires a good constitution in order | requires a good temperament in order | Словарь: complessione – temperament (FR complexion, RU темперамент). | принято |
 
+## Правки при внесении
+
+| статья | было | стало | почему |
+|---|---|---|---|
+| r101 | because St John Chrysostom says | because Saint John Chrysostom says | Saint вместо St (единообразие) |
+| r103 | [?1] «essendo suo proprio di risoluere»: | [?1] “essendo suo proprio di risoluere”: | EN-кавычки “ ” в помете |
+| r103 | [?2] «della dittione 3»: | [?2] “della dittione 3”: | EN-кавычки “ ” в помете |
+| r106 | [?1] «passero vcello solitario»: | [?1] “passero vcello solitario”: | EN-кавычки “ ” в помете |
+| r109 | [?1] «mulachia»: | [?1] “mulachia”: | EN-кавычки “ ” в помете |
+| r100 | Ripa prints "Poetica" | Ripa prints “Poetica” | прямые кавычки → “ ” |
+| r119 | as St Ambrose says | as Saint Ambrose says | Saint вместо St (словарь S. Ambrogio = Saint Ambrose) |
+| r126 | as St Thomas says | as Saint Thomas says | Saint вместо St (словарь) |
+| r116 | [?1] «οἰ κεῖα»: | [?1] “οἰ κεῖα”: | EN-кавычки “ ” в помете |
+| r130 | dressed in grey verging on black | dressed in grey close to black | «berrettino vicino al nero» = grey close to black, как в r6, r7 |
+| r134 | [?1] «macina da guato»: | [?1] “macina da guato”: | EN-кавычки “ ” в помете |
+| r133 | will toward judging unjustly | will towards judging unjustly | towards — единообразие |
+| r137 | flying downward toward the West | flying downward towards the West | towards — единообразие |
+| r137 | The downward flight toward the West | The downward flight towards the West | towards — единообразие |
+| r133 | pass sentence in judgment | pass sentence in judgement | judgement (5) вместо judgment (1) — единообразие |
+
 ## Итальянский текст
 
 Сверено по снимку H (скан 0119). Правок итальянского нет.

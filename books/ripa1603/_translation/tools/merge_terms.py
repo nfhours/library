@@ -31,6 +31,7 @@ def main():
     rows = [l.split("\t") for l in lines[1:]]
     index = {}
     for k, r in enumerate(rows):
+        index.setdefault(r[0].strip().lower(), k)
         for f in r[0].split(","):
             index.setdefault(f.strip().lower(), k)
     new, filled, diff = {}, 0, []
