@@ -1,0 +1,28 @@
+{
+ "id": "r385",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "what": "Старуха с впалыми глазами, безобразная, растрёпанная и худая, с пучком крапивы в руке и с василиском рядом",
+   "meaning": "Старуха, потому что недоброжелательство рождает старость: старики, словно устав видеть множество вещей, легко тяготятся всем; растрёпанность показывает, что недоброжелатели не привлекают души к благожелательности, а внушают отвращение, как чума, заражающая приятное общение, что поясняет василиск, который одним взглядом отравляет людей; худоба — следствие непрерывной досады на благо, замеченное у ближнего; крапива жалит, оставляя боль без раны, так и злоречивый вредит не жизни или имуществу, а чести",
+   "what_en": "An old woman with hollow eyes, ugly, dishevelled and thin, with a bunch of nettles in her hand and a basilisk beside her",
+   "meaning_en": "An old woman, because old age gives birth to malevolence: old people, as if weary of seeing a great abundance of things, easily find everything tedious; dishevelment shows that the malevolent do not entice minds to goodwill but make themselves abhorred like a plague that infects pleasant conversation, which the basilisk declares, since it poisons men with its glance alone; thinness is the effect of continual regret for the good recognised in the person of one's neighbour; the nettle stings, leaving pain without a wound, so the slanderer harms not life or property but honour",
+   "what_frtrans": "Une vieille femme aux yeux creux, laide, échevelée et maigre, avec un bouquet d'orties à la main et un basilic auprès d'elle",
+   "meaning_frtrans": "Une vieille femme, parce que l'âge de la vieillesse engendre la malveillance : les vieux, comme lassés de voir grande quantité de choses, prennent aisément tout en dégoût ; l'état échevelé montre que les malveillants n'attirent pas les âmes à la bienveillance mais se font abhorrer comme une peste qui infecte les douces conversations, ce que déclare le basilic, qui par le seul regard empoisonne les hommes ; la maigreur est l'effet du chagrin continuel pour le bien reconnu en la personne du prochain ; l'ortie pique en laissant une douleur sans blessure, de même le médisant ne porte préjudice ni à la vie ni aux biens, mais à l'honneur"
+  }
+ ],
+ "motifs": [
+  "basilisk",
+  "nettle",
+  "loose-hair"
+ ],
+ "proposals": [
+  "nettle"
+ ],
+ "notes": "loose-hair: «scapigliata» — растрёпанная, волосы отдельно не названы; оставлено, как в r152, r246, r343"
+}

@@ -1,0 +1,25 @@
+{
+ "id": "r389",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Девушка с несколько поднятой правой рукой, с открытой ладонью, и с левой рукой, вытянутой вниз, тоже с открытой ладонью, обращённой к земле, с одной ногой, отставленной назад дальше другой, с головой, слегка наклонённой к левому плечу, и с глазами, обращёнными вверх",
+   "meaning": "Удивление — некое изумление души, которое возникает, когда чувствам представляется новая вещь; чувства, замерев перед ней, делают человека восхищённым и ошеломлённым, и потому его изображают с таким положением головы и рук; девушкой — потому что удивляться свойственно молодым, у которых ещё нет опыта",
+   "what_en": "A girl with her right arm somewhat raised and the hand open, and the left stretched downward with the hand likewise open, the palm turned towards the ground, with one leg further back than the other, with her head somewhat bent towards the left shoulder and with her eyes turned upward",
+   "meaning_en": "Wonder is a certain stupor of the mind, which comes when something new is presented to the senses, which, held in suspense by it, make a man full of admiration and stupefied; for this reason it is depicted with such a gesture of the head and arms; as a young girl, because wondering is proper to the young, there being as yet no experience in them",
+   "what_frtrans": "Une jeune fille avec le bras droit quelque peu levé, la main ouverte, et le gauche étendu vers le bas, la main pareillement ouverte, la paume tournée vers la terre, avec une jambe plus en arrière que l'autre, la tête quelque peu inclinée vers l'épaule gauche et les yeux tournés vers le haut",
+   "meaning_frtrans": "L'étonnement est une certaine stupeur de l'âme, qui vient quand une chose nouvelle se présente aux sens, lesquels, suspendus en elle, rendent l'homme admiratif et stupéfait ; c'est pourquoi on le représente avec un tel geste de la tête et des bras ; jeune, parce que s'étonner est propre aux jeunes, l'expérience n'étant pas encore en eux"
+  }
+ ],
+ "motifs": [
+  "raised-eyes",
+  "raised-hand",
+  "bowed-head"
+ ],
+ "proposals": [],
+ "notes": "raised-hand: правая рука лишь «alquanto alto»"
+}

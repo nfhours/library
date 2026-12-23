@@ -1,0 +1,51 @@
+{
+ "id": "r395",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "what": "Женщина в летах, с лавровым венком на голове, с петухом в правой руке и с суковатой палкой, обвитой змеёй, в левой",
+   "meaning": "Женщина в летах, потому что древние считали постыдным для человека, прошедшего сорок лет, звать врача; старый врач искусством и опытом сохраняет нынешнее здоровье и возвращает потерянное; лавровый венок, потому что это дерево помогает при многих болезнях, а римляне дарили новым магистратам листья лавра в знак того, что им следует сохранять здоровье; змея и петух — животные чрезвычайно бдительные, и такими должны быть служащие медицине; змеи были у древних знаком здоровья: как змея, сбросив старую кожу, обновляется, так и люди, выздоравливая; палка вся в сучках означает трудность Медицины; змея была знаком Эскулапа, бога медицины, как ложно полагали язычники",
+   "what_en": "An elderly woman, with a wreath of laurel on her head, with a cock in her right hand and, in the left, a knotty staff with a serpent twined around it",
+   "meaning_en": "A woman of age, because the ancients held that it was a shame for a man who had passed forty years to call the physician; the old physician, with art and experience, preserves present health and recovers what has been lost; the laurel wreath, because this tree is good for many illnesses, and the Romans gave the new magistrates laurel leaves as a sign that they should keep themselves healthy; the serpent and the cock are most vigilant animals, and such must be those who administer medicine; serpents were among the ancients a sign of health: as the serpent, having laid aside its old skin, renews itself, so men are renewed when they are healed; the staff, all knotty, signifies the difficulty of Medicine; the serpent was the device of Aesculapius, god of medicine, as the pagans falsely believed",
+   "what_frtrans": "Une femme d'âge avancé, avec une guirlande de laurier sur la tête, avec un coq dans la main droite et, de la gauche, un bâton noueux autour duquel est enroulé un serpent",
+   "meaning_frtrans": "Une femme d'un certain âge, parce que les anciens tenaient que c'était une honte pour l'homme ayant passé quarante ans d'appeler le médecin ; le médecin âgé, par l'art et par l'expérience, conserve la santé présente et recouvre celle qui a été perdue ; la guirlande de laurier, parce que cet arbre est utile à beaucoup de maladies, et que les Romains donnaient aux nouveaux magistrats des feuilles de laurier en signe qu'ils devaient se conserver en bonne santé ; le serpent et le coq sont des animaux très vigilants, et tels il convient que soient ceux qui exercent la médecine ; les serpents furent chez les anciens signe de santé : de même que le serpent, ayant déposé sa vieille dépouille, se renouvelle, ainsi les hommes en guérissant ; le bâton tout noueux signifie la difficulté de la Médecine ; le serpent fut l'enseigne d'Esculape, dieu de la médecine, comme l'ont cru faussement les païens"
+  },
+  {
+   "src_par": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "what": "Женщина в позе человека, сходящего на одну ступеньку лестницы, одетая в зелёное на манер Сивиллы, с лекарственными травами в руках, с солнцем и аистом рядом, держащим во рту ветку душицы",
+   "meaning": "Она сходит со ступеньки, потому что от созерцания, вещи очень благородной и высокой, спускается к действию лечения посредством частных вещей; зелёное — из-за надежды, которую она приносит больным, и силы, которую возвращает угасавшей жизни; аист с душицей помогает слабости собственного желудка, и потому египтяне использовали его как иероглиф медицины; солнце показывает, что природная сила сердца поддерживается его теплом, которым сохраняется здоровье во всех членах тела, и что оно вливает в травы силы и свойства, посредством которых действует медицина",
+   "what_en": "A woman in the act of stepping down one step of a stair, dressed in green in the manner of a Sibyl, with some medicinal simples in her hands, with a sun and a stork beside her, which holds in its mouth a sprig of oregano",
+   "meaning_en": "She steps down the step because she descends from contemplation, a very noble and very high thing, to the action of cure by means of particular things; green, for the hope that she brings to the sick and for the vigour that she gives to a life that was failing; with oregano the stork aids the weakness of its own stomach, and so it was used by the Egyptians as a hieroglyph of medicine; the sun shows that the natural virtue of the heart is favoured by its heat, by which health is maintained in all the members of the body, and that it infuses into herbs many virtues and properties, by means of which medicine is practised",
+   "what_frtrans": "Une femme en train de descendre une marche d'escalier, vêtue de vert à la façon d'une Sibylle, avec quelques simples médicinaux dans les mains, avec un soleil et une cigogne près d'elle, laquelle tient dans le bec un rameau d'origan",
+   "meaning_frtrans": "Elle descend la marche parce que de la contemplation, chose très noble et très haute, elle descend à l'action de la cure au moyen de choses particulières ; le vert, pour l'espérance qu'elle apporte aux malades et pour la vigueur qu'elle rend à la vie qui allait défaillant ; avec l'origan la cigogne aide la faiblesse de son propre estomac, et c'est pourquoi elle fut employée par les Égyptiens comme hiéroglyphe de la médecine ; le soleil montre que la vertu naturelle du cœur est favorisée par sa chaleur, par laquelle se conserve la santé dans tous les membres du corps, et qu'il infuse aux herbes beaucoup de vertus et de propriétés, au moyen desquelles s'exerce la médecine"
+  }
+ ],
+ "motifs": [
+  "laurel-crown",
+  "rooster",
+  "staff",
+  "snake",
+  "steps",
+  "plant",
+  "sun",
+  "stork",
+  "oregano"
+ ],
+ "proposals": [
+  "oregano"
+ ],
+ "notes": "plant: «semplici medicinali» — лекарственные травы в руках"
+}

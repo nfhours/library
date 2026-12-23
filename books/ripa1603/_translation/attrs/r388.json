@@ -1,0 +1,25 @@
+{
+ "id": "r388",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "На медали Антонина Пия: женщина в венце, сидящая, с важностью в облике, со скипетром в правой руке и с орлом на коленях, с левой стороны",
+   "meaning": "Скипетр, венец и сидение означают царское величие; орёл — им египетские жрецы обозначали царскую власть, потому что Юпитер дал только ему царство с властью над всеми птицами, ведь он среди всех превосходнейший силой и мощью; природа наделила его царскими нравами, и во всём он подражает царскому величию",
+   "what_en": "On the medal of Antoninus Pius: a crowned woman, seated, with gravity in her aspect, with a sceptre in her right hand and an eagle on her lap, on the left side",
+   "meaning_en": "The sceptre, the crown and the sitting posture signify royal majesty; the eagle: by it the Egyptian priests denoted royal power, because Jupiter gave the kingdom to this bird alone, with lordship over all the birds, it being the most excellent of all in strength and vigour; nature endowed it with royal manners, and it imitates royal majesty in all things",
+   "what_frtrans": "Sur la médaille d'Antonin le Pieux : une femme couronnée et assise, avec de la gravité dans son aspect, avec le sceptre dans la main droite et un aigle sur les genoux, du côté gauche",
+   "meaning_frtrans": "Le sceptre, la couronne et le fait d'être assise signifient la majesté royale ; l'aigle : par lui les prêtres égyptiens dénotaient la puissance royale, parce que Jupiter donna à celui-ci seul le règne, avec la seigneurie sur tous les oiseaux, étant parmi tous le plus excellent par la force et la vigueur ; la nature l'a doté de mœurs royales, et il imite en toutes choses la majesté royale"
+  }
+ ],
+ "motifs": [
+  "crown",
+  "sceptre",
+  "eagle"
+ ],
+ "proposals": [],
+ "notes": "Орёл «dalla sinistra mano» — принято «с левой стороны» (как в переводе)."
+}

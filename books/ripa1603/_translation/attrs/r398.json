@@ -1,0 +1,46 @@
+{
+ "id": "r398",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "what": "Мужчина на крутом и каменистом месте, в пышной и богатой одежде, с головой, украшенной лавровым венком, со скипетром в правой руке, закованной в доспех, и с книгой в левой, обнажённой",
+   "meaning": "Заслуга, по святому Фоме, — добродетельное действие, за которое следует какое-нибудь ценное воздаяние; каменистое место — из-за трудности, через которую человек приходит к заслуге: Геркулес, оставив ровный и приятный путь удовольствий, выбрал трудный и горный путь добродетели и заслужил быть причисленным к достойнейшим героям; богатая одежда означает расположение и навык добродетели, благодаря которым человек совершает деяния, достойные чести и хвалы; венец и скипетр даются, чтобы сделать её как можно более видной, ведь это знаменитые награды за великую заслугу; рука в доспехе и рука с книгой показывают два рода гражданской заслуги, в деле войны и в трудах словесности; каждым можно стать достойным скипетра, означающего власть повелевать другим людям, и лаврового венца, означающего истинную честь и вечную славу",
+   "what_en": "A man upon a steep and rugged place, in sumptuous and rich dress, with his head adorned with a wreath of laurel, with a sceptre in his right hand and arm, which is armed, and a book in his bare left hand",
+   "meaning_en": "Merit, according to Saint Thomas, is a virtuous action to which something prized is due in recognition; the rugged place is for the difficulty through which a man comes to merit something: Hercules, leaving the plain and pleasant road of pleasures, chose the difficult and rough one of the mountain, that of virtue, and deserved to be numbered among the most worthy heroes; the rich dress signifies the disposition and the habit of virtue, thanks to which a man does actions worthy of honour and praise; the crown and the sceptre are given to make it as much as possible a sight to be admired, being distinguished rewards due to great merit; the armed arm and the arm with the book show two kinds of civil merit, in the action of wars and in the works of letters; by each of them a man can make himself deserving of the sceptre, signifying the power of commanding other men, and of the crown of laurel, which signifies true honour and perpetual glory",
+   "what_frtrans": "Un homme sur un lieu escarpé et âpre, le vêtement somptueux et riche, la tête ornée d'une guirlande de laurier, avec un sceptre dans la main droite, au bras armé, et un livre dans la main gauche, nue",
+   "meaning_frtrans": "Le mérite, selon saint Thomas, est une action vertueuse à laquelle est dû en reconnaissance quelque chose de prisé ; le lieu âpre, à cause de la difficulté par laquelle l'homme parvient à mériter quelque chose : Hercule, ayant laissé la voie plane et agréable des plaisirs, choisit la voie difficile et alpestre de la montagne, celle de la vertu, et mérita d'être compté parmi les plus dignes héros ; le riche vêtement signifie la disposition et l'habitus de la vertu, grâce auquel l'homme fait des actions dignes d'honneur et de louange ; la couronne et le sceptre sont donnés pour le rendre le plus remarquable possible, étant des récompenses insignes dues à un grand mérite ; le bras armé et la main avec le livre montrent deux genres de mérite civil, l'action de guerre et les œuvres des lettres ; par chacun d'eux l'homme peut se rendre digne du sceptre, signifiant la puissance de commander aux autres hommes, et de la couronne de laurier, qui signifie vrai honneur et gloire perpétuelle"
+  },
+  {
+   "src_par": [
+    9,
+    10,
+    11
+   ],
+   "what": "Как изображена в зале Канцелярии в Риме: обнажённый мужчина с царской мантией, с венцом на голове и со скипетром в правой руке",
+   "meaning": "Заслуга превосходит наши слова, и ей самой предоставлено, для большей действенности, говорить о себе",
+   "what_en": "As painted in the hall of the Cancelleria in Rome: a naked man, with a royal mantle, with a crown on his head and a sceptre in his right hand",
+   "meaning_en": "Merit surpasses our words, and is left to speak itself of itself, for greater effectiveness",
+   "what_frtrans": "Comme il est peint dans la salle de la Chancellerie de Rome : un homme nu, avec un manteau royal, avec une couronne sur la tête et un sceptre dans la main droite",
+   "meaning_frtrans": "Le mérite surpasse nos paroles, et on le laisse parler lui-même de lui-même, pour plus d'efficacité"
+  }
+ ],
+ "motifs": [
+  "sceptre",
+  "laurel-crown",
+  "book",
+  "armor",
+  "mountain",
+  "nudity",
+  "mantle",
+  "crown"
+ ],
+ "proposals": [],
+ "notes": "mountain: в [2] «luogo erto, & aspero», гора названа только в толковании"
+}

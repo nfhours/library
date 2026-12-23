@@ -1,0 +1,43 @@
+{
+ "id": "r390",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "what": "Юноша с первой бородкой, с кольцом, или золотым перстнем верности (fede), в левой руке, опирающийся правой на ярмо",
+   "meaning": "Брак — действие соединения мужчины и женщины в мужа и жену по закону, у христиан Таинство; золотой перстень верности показывает верность и чистоту души, которая должна быть между мужем и женой; кольцо носят как знак брака, в память о том, что обещанную однажды верность нужно соблюдать вечно; ярмо показывает, что Брак укрощает юные души и делает их полезными для себя и для других",
+   "what_en": "A young man with his first beard, with a ring, or a gold wedding band, in his left hand, leaning with his right on a yoke",
+   "meaning_en": "Marriage is the act of joining a man and a woman as husband and wife, lawfully, among Christians a sacrament; the gold band shows the fidelity and purity of mind that ought to exist between husband and wife; the ring is worn as a sign of marriage, in remembrance of keeping for ever the faith once promised; the yoke shows that Marriage tames youthful spirits and makes them useful to themselves and to others",
+   "what_frtrans": "Un jeune homme à la première barbe, avec un anneau, ou une foi d'or, dans la main gauche, s'appuyant de la droite sur un joug",
+   "meaning_frtrans": "Le mariage est l'acte d'unir l'homme et la femme comme mari et épouse, légitime, chez les chrétiens un sacrement ; la foi d'or montre la fidélité et la pureté de l'âme qui doit exister entre le mari et la femme ; on porte l'anneau en signe de mariage, en souvenir d'observer à perpétuité la foi promise une fois ; le joug montre que le Mariage dompte les âmes juvéniles et les rend profitables à elles-mêmes et aux autres"
+  },
+  {
+   "src_par": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "what": "Юноша, пышно одетый, с ярмом на шее и с колодками на ногах, с кольцом, или золотым перстнем верности, на пальце, с айвой в той же руке и с гадюкой под ногами",
+   "meaning": "Ярмо и колодки показывают, что Брак — тяжёлое бремя для сил человека и помеха ходьбе во многих делах свободы, ведь жениться — значит продать себя и обязаться вечным законом; тем не менее он дорог и желанен ради преемников, чести и доверия в городе и удовольствия от Венеры, которым при этом законно наслаждаются; кольцо — знак превосходства и почётного положения; айву по повелению Солона подносили женихам и невестам в Афинах как посвящённую Венере за плодовитость, она знак взаимной любви, или, скорее, потому что говорят «человек срывает плод», когда он приходит к цели, законно достигаемой посредством брака; гадюка под ногами показывает, что нужно попирать, как нечто низкое, всякую мысль во вред супружескому союзу, избегая обычая гадюки, которая из любовного наслаждения убивает мужа",
+   "what_en": "A young man sumptuously dressed, with a yoke on his neck and stocks on his feet, with a ring, or a gold wedding band, on his finger, holding a quince in the same hand, and with a viper under his feet",
+   "meaning_en": "The yoke and the stocks show that Marriage is a very heavy burden on a man's strength and an impediment to going about in many actions of liberty, since to marry is to sell oneself and bind oneself to a perpetual law; nevertheless it is dear and desirable for successors, for honour and credit in the city, and for the pleasure of Venus, which one lawfully enjoys from it; the ring is a sign of pre-eminence and of honoured rank; the quince, by the command of Solon, was presented to newly-weds in Athens as dedicated to Venus for fecundity, and is a sign of mutual love, or rather because it is said that man gathers the fruit when he comes to that end which is lawfully attained by means of marriage; the viper under the feet shows that every thought that would harm the companionship of one who is joined in marriage must be trampled as a vile thing, shunning the habit of the viper, which for amorous delight kills its husband",
+   "what_frtrans": "Un jeune homme pompeusement vêtu, avec un joug sur le cou et des ceps aux pieds, avec un anneau, ou une foi d'or, au doigt, tenant dans la même main un coing, et avec une vipère sous les pieds",
+   "meaning_frtrans": "Le joug et les ceps montrent que le Mariage est un fardeau très lourd pour les forces de l'homme et un empêchement à marcher dans bien des actions de liberté, se marier étant se vendre soi-même et s'obliger à une loi perpétuelle ; avec tout cela, il est cher et désirable pour les successeurs, pour l'honneur et le crédit dans la cité et pour le plaisir de Vénus dont on jouit licitement ; l'anneau est signe de prééminence et de rang honorable ; le coing, par ordre de Solon, était présenté aux époux à Athènes comme consacré à Vénus pour la fécondité, et il est signe d'amour réciproque, ou plutôt parce qu'on dit que l'homme cueille le fruit quand il arrive à cette fin qui s'obtient licitement par le mariage ; la vipère sous les pieds montre que doit être foulée aux pieds, comme chose vile, toute pensée qui soit au détriment de la compagnie, pour celui qui est uni en mariage, en fuyant la coutume de la vipère, qui par plaisir amoureux tue le mari"
+  }
+ ],
+ "motifs": [
+  "ring",
+  "yoke",
+  "fetters",
+  "quince",
+  "snake",
+  "beard"
+ ],
+ "proposals": [],
+ "notes": "Стихи/пример: «ceppi» = колодки (fetters, оковы словаря)."
+}

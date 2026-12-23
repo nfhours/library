@@ -1,0 +1,39 @@
+{
+ "id": "r391",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11,
+    12
+   ],
+   "what": "Женщина средних лет, одетая в белое и прозрачное покрывало, с крыльями на голове, с косами, распущенными по плечам, с циркулем в правой руке, будто измеряющая доску, отмеченную фигурами и числами, которую держит мальчик, поучаемый ею, с большим шаром, изображающим землю с рисунком часов и небесных кругов, в другой руке, с каймой из математических фигур на подоле одежды, с босыми ногами на подножии",
+   "meaning": "Прозрачная одежда показывает, что она состоит из открытых и ясных доказательств, в чём превосходит остальные науки; крылья на голове — умом она поднимается в полёт созерцания отвлечённых вещей; облик серьёзной женщины и благородной матроны, без многих морщин и без обилия блеска, подходит этой науке, любимой учёными людьми, которые не основываются на тщеславии слов; то же показывают косы, небрежно рассыпанные по плечам, которые сами себе служат украшением; циркуль — собственное орудие, показывает, что она во всех вещах даёт пропорцию, правило и меру; она в позе чертящей круг, потому что, хотя Математика — наука умозрительная, применение — тоже цель, если не науки, то по крайней мере того, кто ею обладает; циркуль и кайма из треугольников и других фигур показывают: как на подоле каймы дают украшение и прочность, так в математических доказательствах это начала и основания; шар с землёй и небесными поясами указывает, что их измерения не имели бы доказательств, кроме маловажных, если бы их не защищали математические доводы; мальчик с доской учит не откладывать познание этих начал на иной возраст, кроме детского; босые ноги, твёрдо стоящие на земле, — её очевидность и устойчивость",
+   "what_en": "A woman of middle age, dressed in a white and transparent veil, with wings on her head, with her tresses spread down over her shoulders, with compasses in her right hand, appearing to measure a tablet marked with figures and numbers and held up by a boy, whom she instructs, with a large ball shaped as the earth, with the design of the hours and the celestial circles, in the other hand, with a frieze woven with mathematical figures on the hem of her garment, with bare feet upon a base",
+   "meaning_en": "The transparent garment shows that she consists of open and clear demonstrations, in which she surpasses the other sciences; the wings on the head: with her wit she rises to the flight of the contemplation of abstract things; the aspect of a grave woman and a noble matron, with neither many wrinkles nor much splendour, suits this science, loved by learned men, who are not grounded in the vanity of words; the tresses scattered without art over the shoulders show the same thing, giving ornament to themselves by themselves alone; the compasses are her proper instrument and show that she gives of all things the proportion, the rule and the measure; she is in the act of drawing the circle, because, although Mathematics is a speculative science, use too is an end, if not of the science, at least of whoever possesses it; the compasses and the frieze of triangles and other figures show that as on the hem friezes give ornament and strength, so in mathematical proofs these are principles and foundations; the ball with the earth and the celestial zones indicates that their measurement would have only proofs of little weight if not defended by mathematical reasons; the boy with the tablet teaches that the knowledge of these principles must not be put off to any age other than boyhood; the bare feet, firm on the ground, show her evidence and stability",
+   "what_frtrans": "Une femme d'âge moyen, vêtue d'un voile blanc et transparent, avec des ailes à la tête, les tresses étendues sur les épaules, avec un compas dans la main droite, faisant mine de mesurer une table marquée de figures et de nombres, soutenue par un jeune garçon qu'elle instruit, avec une grande boule figurée pour la terre, avec le dessin des heures et des cercles célestes, dans l'autre main, avec une frise tissée de figures mathématiques sur le bord du vêtement, avec les pieds nus, sur une base",
+   "meaning_frtrans": "Le vêtement transparent montre qu'elle consiste en démonstrations ouvertes et claires, en quoi elle surpasse les autres sciences ; les ailes à la tête : par le talent elle s'élève au vol de la contemplation des choses abstraites ; l'aspect d'une femme grave et d'une matrone noble, sans beaucoup de rides ni beaucoup d'éclat, convient à cette science aimée des hommes doctes, qui ne se fondent pas sur la vanité des paroles ; les tresses répandues sans art sur les épaules montrent cela même, se donnant ornement d'elles-mêmes seules ; le compas est son instrument propre et montre qu'elle donne de toutes choses la proportion, la règle et la mesure ; elle est en train de tracer le cercle, parce que, bien que la Mathématique soit une science spéculative, l'usage aussi est une fin, sinon de la science, du moins de celui qui la possède ; le compas et la frise de triangles et d'autres figures montrent que, de même que sur le bord les frises donnent ornement et solidité, de même dans les preuves mathématiques ce sont principes et fondements ; la boule avec la terre et les zones célestes donne à entendre que leur mesure n'aurait de preuves, sinon de peu de poids, si elles n'étaient défendues par les raisons mathématiques ; le jeune garçon qui soutient la table enseigne qu'il ne faut pas différer la connaissance de ces principes à un autre âge que celui de l'enfance ; les pieds nus et stables sur la terre montrent son évidence et sa stabilité"
+  }
+ ],
+ "motifs": [
+  "veil",
+  "wing",
+  "loose-hair",
+  "compass",
+  "tablet",
+  "numbers",
+  "child",
+  "globe",
+  "barefoot",
+  "pedestal"
+ ],
+ "proposals": [],
+ "notes": "globe: шар изображает землю, но с часами и небесными кругами (возможна и celestial-sphere)"
+}

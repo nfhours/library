@@ -7423,6 +7423,35 @@
    "category": "предмет",
    "parent": null,
    "children": []
+  },
+  {
+   "id": "nettle",
+   "ru": "крапива",
+   "en": "nettle",
+   "fr": "ortie",
+   "category": "растение",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "крапивный пучок"
+    ]
+   }
+  },
+  {
+   "id": "oregano",
+   "ru": "душица",
+   "en": "oregano",
+   "fr": "origan",
+   "category": "растение",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "орегано",
+     "ветка душицы"
+    ]
+   }
   }
  ]
 }

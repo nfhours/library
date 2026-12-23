@@ -1,0 +1,45 @@
+{
+ "id": "r397",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    8
+   ],
+   "what": "Женщина средних лет, с ларцом для драгоценностей, или шкатулкой, полной разных самоцветов, в головном уборе, одетая в чёрное, тянущая себя двумя первыми пальцами правой руки за кончик правого уха, с чёрным псом в левой руке",
+   "meaning": "Средних лет, потому что, по Аристотелю, у людей больше памяти в зрелом возрасте, чем в старости из-за забывчивости или в детстве из-за того, что ещё не научились; убор на голове показывает, что память — вернейшая хранительница всех вещей, которые представляют ей чувства и воображение, и потому её называют ларцом наук и сокровищ души; чёрное означает твёрдость и устойчивость, ведь памяти свойственно твёрдо удерживать формы чувства; кончик уха — по Плинию, в нижней части уха место памяти; чёрный пёс — по той же причине, что цвет одежды, и потому что пёс — животное большой памяти: уведённый в далёкую страну, он сам находит дорогу назад, и пёс, оставленный Улиссом, узнал его через двадцать лет",
+   "what_en": "A woman of middle age, with a jewel-case, or a casket full of various gems, in her headdress, dressed in black, pulling the tip of her right ear with the first two fingers of her right hand, with a black dog in her left",
+   "meaning_en": "Of middle age, because Aristotle says that men have more memory in perfect age than in old age, because of forgetfulness, or in childhood, because of not having learned; the headdress shows that memory is a most faithful retainer and preserver of all the things presented to it by the senses and the fancy, and so it is called the ark of the sciences and of the treasures of the soul; black signifies firmness and stability, it being proper to memory to retain firmly the forms of sense; the tip of the ear: according to Pliny, there is in the lowest part of the ear a seat of memory; the black dog, for the same reason as the colour of the garment, and because the dog is an animal of great memory: led into a distant country, it finds the way back by itself, and the dog left by Ulysses recognised him after twenty years",
+   "what_frtrans": "Une femme d'âge moyen, avec un écrin à joyaux, ou un coffret plein de gemmes variées, dans la coiffure, vêtue de noir, tirant le bout de l'oreille droite avec les deux premiers doigts de la main droite, avec un chien noir dans la gauche",
+   "meaning_frtrans": "D'âge moyen, parce qu'Aristote dit que les hommes ont plus de mémoire à l'âge parfait que dans la vieillesse, à cause de l'oubli, ou dans l'enfance, pour n'avoir pas appris ; la coiffure montre que la mémoire est très fidèle gardienne et conservatrice de toutes les choses que lui représentent les sens et la fantaisie, et c'est pourquoi on l'appelle le coffre des sciences et des trésors de l'âme ; le noir signifie fermeté et stabilité, car il est propre à la mémoire de retenir fermement les formes du sens ; le bout de l'oreille : selon Pline, il y a au bas de l'oreille un lieu de la mémoire ; le chien noir, pour la même raison que la couleur du vêtement, et parce que le chien est un animal de grande mémoire : conduit dans un pays lointain, il retrouve de lui-même le chemin du retour, et le chien laissé par Ulysse le reconnut après vingt ans"
+  },
+  {
+   "src_par": [
+    10,
+    11,
+    12
+   ],
+   "what": "Женщина с двумя лицами, одетая в чёрное, с пером в правой руке и с книгой в левой",
+   "meaning": "Память — особый дар природы, охватывающий все вещи прошедшие как правило благоразумия для тех, что должны произойти в будущем, и потому её изображают с двумя лицами; книга и перо показывают, что память совершенствуется упражнением, которое состоит главным образом в чтении или в писании",
+   "what_en": "A woman with two faces, dressed in black, with a pen in her right hand and a book in her left",
+   "meaning_en": "Memory is a particular gift of nature, embracing all past things as a rule of prudence for those that must happen in the future, and so she is depicted with two faces; the book and the pen show that memory is perfected by use, which consists chiefly in reading or in writing",
+   "what_frtrans": "Une femme à deux visages, vêtue de noir, avec une plume dans la main droite et un livre dans la gauche",
+   "meaning_frtrans": "La mémoire est un don particulier de la nature, qui embrasse toutes les choses passées comme règle de prudence pour celles qui doivent advenir à l'avenir, et c'est pourquoi on la représente avec deux visages ; le livre et la plume montrent que la mémoire se perfectionne par l'usage, lequel consiste principalement à lire ou à écrire"
+  }
+ ],
+ "motifs": [
+  "casket",
+  "jewel",
+  "dog",
+  "two-faces",
+  "pen",
+  "book",
+  "hand-at-ear"
+ ],
+ "proposals": [],
+ "notes": "Эклога Вергилия (дёрнул за ухо) и Сократ клянётся псом — не включено в meaning."
+}

@@ -1,0 +1,24 @@
+{
+ "id": "r394",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Женщина с растрёпанными волосами, в траурной одежде, опирающаяся рукой на надгробие, с обоими глазами, устремлёнными на череп на этом надгробии, и с овечкой у ног, с поднятой головой, держащей во рту траву в знак того, что жуёт жвачку",
+   "meaning": "В тексте не толкуется",
+   "what_en": "A dishevelled woman, in mourning garments, leaning with her arm on a tomb, with both eyes fixed on a skull upon the said tomb, and with a little sheep at her feet, with its head raised, holding grass in its mouth as a sign of ruminating",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Une femme échevelée, en vêtements lugubres, appuyée du bras à une sépulture, avec les deux yeux fixés sur une tête de mort qui est sur cette sépulture, et avec une petite brebis à ses pieds, la tête levée, qui tient de l'herbe dans la bouche en signe de ruminer",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "loose-hair",
+  "tomb",
+  "skull",
+  "sheep"
+ ],
+ "proposals": [],
+ "notes": "loose-hair: «scapigliata»"
+}

@@ -1,0 +1,25 @@
+{
+ "id": "r384",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "what": "Старуха, печальная и скорбная, одетая в безобразную одежду без всякого украшения, сидящая на камне, с локтями на коленях и обеими руками под подбородком; рядом с ней дерево без листвы, среди камней",
+   "meaning": "Старуха — потому что обычно юные веселы, а старые меланхоличны; плохая одежда без украшения — по сходству с деревьями без листьев и плодов, так как меланхолик не поднимает дух настолько, чтобы думать об удобствах; камень показывает, что меланхолик твёрд и скуден словами и делами, как камень, который не производит травы; дерево без листвы — меланхолия производит в человеке те же действия, что сила зимы в деревьях, которые выглядят сухими, бесплодными, нагими; признаки печали и скорби показывают, что мысль меланхоликов всегда занята трудными вещами",
+   "what_en": "An old woman, sad and sorrowful, dressed in wretched clothes without any ornament, seated on a stone, with her elbows resting on her knees and both hands under her chin; beside her a tree without leaves, among rocks",
+   "meaning_en": "Old, because it is usual for the young to be merry and the old to be melancholic; the bad clothes without ornament, in conformity with trees without leaves and fruit, since the melancholic never raises his spirit so far as to think of procuring comforts; the stone shows that the melancholic is hard and barren in words and works, like the stone, which produces no grass; the tree without leaves, because melancholy produces in a man the same effects that the force of winter produces in trees, which appear dry, barren and bare; the signs of sadness and grief show that the thought of melancholic men goes always to difficult things",
+   "what_frtrans": "Une vieille femme, triste et dolente, vêtue de vilains vêtements sans aucun ornement, assise sur une pierre, les coudes posés sur les genoux et les deux mains sous le menton ; à côté d'elle un arbre sans feuillage, parmi les pierres",
+   "meaning_frtrans": "Vieille, parce qu'il est ordinaire que les jeunes soient gais et les vieux mélancoliques ; les vilains vêtements sans ornement, par conformité avec les arbres sans feuilles et sans fruits, car le mélancolique n'élève jamais assez son esprit pour penser à se procurer les commodités ; la pierre montre que le mélancolique est dur et stérile en paroles et en œuvres, comme la pierre qui ne produit pas d'herbe ; l'arbre sans feuillage, parce que la mélancolie fait dans l'homme les mêmes effets que la force de l'hiver sur les arbres, qui apparaissent secs, stériles et nus ; les signes de la tristesse et de la douleur montrent que les mélancoliques vont toujours en pensée vers des choses difficiles"
+  }
+ ],
+ "motifs": [
+  "stone",
+  "tree"
+ ],
+ "proposals": [],
+ "notes": "Дерево без листвы: в [2] сравнение с зимой, но не толкование самого дерева прямо — сомнительно; «sassi» — камни"
+}

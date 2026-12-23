@@ -1,0 +1,41 @@
+{
+ "id": "r381",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Женщина, одетая в золото и увенчанная золотым венцом, с физиономией, сходной с физиономией Великодушия, держащая левую руку на овале, посреди которого нарисован план пышного здания",
+   "meaning": "Золото — потому что Великолепие состоит в совершении великих и важных дел; овал, на котором лежит левая рука, даёт понять, что действие Великолепия — строить храмы, дворцы и другие дивные сооружения для общественной пользы или чести государства, державы и тем более Религии",
+   "what_en": "A woman dressed and crowned in gold, with a physiognomy similar to that of Magnanimity, resting her left hand on an oval, in the middle of which is painted the plan of a sumptuous building",
+   "meaning_en": "Gold, because Magnificence consists in doing great and important things; the oval, on which she rests her left hand, gives us to understand that the effect of Magnificence is to build temples, palaces and other marvellous things, which concern either the public good or the honour of the state, of the empire and still more of Religion",
+   "what_frtrans": "Une femme vêtue et couronnée d'or, avec une physionomie semblable à la Magnanimité, tenant la main gauche sur un ovale, au milieu duquel est peint un plan d'édifice somptueux",
+   "meaning_frtrans": "L'or, parce que la Magnificence consiste à opérer des choses grandes et d'importance ; l'ovale sur lequel repose la main gauche donne à entendre que l'effet de la Magnificence est d'édifier des temples, des palais et d'autres choses de merveille, qui regardent ou l'utilité publique, ou l'honneur de l'État, de l'empire et bien plus de la Religion"
+  },
+  {
+   "src_par": [
+    6,
+    7,
+    8
+   ],
+   "what": "Женщина, одетая в телесно-розовое, с золотыми сапожками, с изображением Паллады в правой руке, сидящая на богатейшем кресле; если её изображают верхом на коне, то это кресло рядом с ней",
+   "meaning": "Сапожки носили древние цари, и они знак того, каким людям свойственно Великолепие, которому нужны силы великого богатства; изображение Паллады — знак того, что великие дела должны нести с собой любовь к добродетельному действию и соответствие приличию, иначе они были бы делами тщеславия и безумия; кресло рядом — потому что государи делают всё лишь знаками, повелевая без большого труда, а оно некогда было иероглифом державы",
+   "what_en": "A woman dressed in flesh-pink, with gold buskins, with an image of Pallas in her right hand, seated on a very rich seat; if she is represented on horseback, she has the said seat beside her",
+   "meaning_en": "The buskins were used by the ancient kings, and they are a sign of what sort of men Magnificence is proper to, since it needs the resources of great wealth; the image of Pallas is a sign that great works must bring with them the love of acting virtuously and according to what is fitting, otherwise they would be works of vanity and sheer folly; the seat beside her, because princes do all these things only with nods, commanding without much effort, and it was once the hieroglyph of empire",
+   "what_frtrans": "Une femme vêtue d'incarnat, avec des brodequins d'or, avec une image de Pallas dans la main droite, assise sur un très riche siège ; si on la représente à cheval, elle a ce siège à côté d'elle",
+   "meaning_frtrans": "Les brodequins étaient utilisés par les anciens rois, et ils sont signe du genre d'hommes auxquels la Magnificence est propre, elle qui a besoin des forces d'une grande richesse ; l'image de Pallas est signe que les grandes œuvres doivent porter avec elles l'amour d'agir vertueusement et selon la bienséance, sinon ce seraient des œuvres de vanité et de pure folie ; le siège à côté d'elle, parce que les princes font toutes ces choses seulement par signes, en commandant sans beaucoup de fatigue, et qu'il fut jadis l'hiéroglyphe de l'empire"
+  }
+ ],
+ "motifs": [
+  "crown",
+  "plan",
+  "boots",
+  "minerva",
+  "chair",
+  "horse"
+ ],
+ "proposals": [],
+ "notes": "minerva — изображение Паллады в руке; horse — только в оговорке «если её изображают верхом»"
+}

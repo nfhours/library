@@ -62,3 +62,11 @@
 | b10 | r310 | ru [12] | лишено разума и непослушно | лишено разума и неспособно к учению | indocile — не поддающееся учению (EN unteachable); «непослушно» меняет смысл | внесено |
 | b10 | r320 | en [8] | with a quilted and richly embroidered dress | in a dress quilted and embroidered with much skill | ricamato con molto artifitio — с большим искусством, не «богато» | внесено |
 | b10 | r322 | ru [4] | Обращённый рог изобилия | Перевёрнутый рог изобилия | riuolto — перевёрнутый; без «к земле» слово «обращённый» непонятно | внесено |
+| b13 | r377 | ru [7] | на довольно толстой | на очень толстой | [7] assai ben grossa — «весьма толстая», а не «довольно» | внесено |
+| b13 | r377 | en [7] | quite thick | very thick | [7] assai ben grossa — «весьма толстая», а не «довольно» | внесено |
+| b13 | r377 | fr [7] | assez grosse | fort grosse | [7] assai ben grossa — «весьма толстая», а не «довольно» | внесено |
+| b13 | r378 | ru [5] | делает короткой пору ожидания в этом мире | заставляет ожидание в этом мире казаться коротким | [5] fa parer breue — «заставляет казаться коротким», а не «делает коротким»; EN и FR верны | внесено |
+| b13 | r378 | en [3] | quite far away | very far away | assai ben discosta — «весьма отдалённого», как в RU | внесено |
+| b13 | r378 | fr [3] | d'assez éloigné | de fort éloigné | assai ben discosta — «весьма отдалённого», как в RU | внесено |
+| b13 | r390 | en [10] | every thought that would harm the companion to whom one is joined in marriage must be trampled as a vile thing | every thought that would harm the companionship of one who is joined in marriage must be trampled as a vile thing | [10] con danno della compagnia, à chi è congiunto in matrimonio — вред супружескому союзу, а не «спутнику»; RU и FR верны | внесено |
+| b13 | r396 | fr [2] | extrêmes de fierté | extrêmes de férocité | [2] fierezza (льва) — свирепость, а не гордость; RU и EN верны | внесено |

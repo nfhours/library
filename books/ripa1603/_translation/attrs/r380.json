@@ -1,0 +1,61 @@
+{
+ "id": "r380",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "what": "Красивая женщина с квадратным лбом и круглым носом, одетая в золото, с императорским венцом на голове, сидящая на льве; в правой руке держит скипетр, а в левой рог изобилия, из которого сыплет золотые монеты",
+   "meaning": "Квадратный лоб и круглый нос — по сходству со львом; золото — материал, пригодный для осуществления многих благородных замыслов души щедрой и великодушной; венец показывает благородство мыслей, скипетр — власть их осуществлять; лев — с ним поэты сравнивают великодушных, потому что он не боится сил больших животных, не удостаивает малых и щедро воздаёт за благодеяния; монеты сыплются без взгляда на них, потому что при даянии другим не следует думать ни о каком вознаграждении",
+   "what_en": "A beautiful woman with a square forehead and a round nose, dressed in gold, with an imperial crown on her head, seated on a lion; in her right hand she holds a sceptre and in her left a cornucopia, from which she pours gold coins",
+   "meaning_en": "The square forehead and round nose, in likeness to the lion; gold, the material fit for bringing to effect many noble thoughts of a liberal and magnanimous spirit; the crown shows nobility of thoughts, the sceptre power to carry them out; the lion, to which the poets liken magnanimous men, because it does not fear the strength of the great animals, does not deign to notice the small ones and is a generous rewarder of benefits; she pours out the coins without looking at them, because in giving to others one must not think of any sort of recompense",
+   "what_frtrans": "Une belle femme, au front carré et au nez rond, vêtue d'or, avec la couronne impériale sur la tête, assise sur un lion ; dans la main droite elle tient un sceptre et dans la gauche une corne d'abondance, de laquelle elle verse des pièces d'or",
+   "meaning_frtrans": "Le front carré et le nez rond, à la ressemblance du lion ; l'or, matière propre à mettre à exécution beaucoup de nobles pensées d'une âme libérale et magnanime ; la couronne montre la noblesse des pensées, le sceptre la puissance de les exécuter ; le lion, auquel les poètes comparent les magnanimes, parce qu'il ne craint pas les forces des grands animaux, ne daigne pas les petits et est large rémunérateur des bienfaits ; elle verse les pièces sans les regarder, parce que, dans le fait de donner à autrui, on ne doit penser à aucune sorte de rémunération"
+  },
+  {
+   "src_par": [
+    5,
+    7
+   ],
+   "what": "По Дони: красивая женщина, коронованная по-императорски, богато одетая, со скипетром в руке, вокруг неё благородные дворцы и лоджии с красивой перспективой; она сидит на льве, а у ног её двое обнявшихся мальчиков: один рассыпает много золотых и серебряных медалей, другой держит в руке верные весы и прямой меч справедливости",
+   "meaning": "Двое мальчиков показывают, что с должной мерой следует принимать на себя все трудности ради честного, ради отечества, ради чести, ради родных и ради друзей, великодушно тратя деньги на всякие почётные предприятия; лоджии и здания больших расходов, по мнению Рипы, более подобают великолепию",
+   "what_en": "According to Doni: a beautiful woman, crowned in the imperial manner, richly dressed, with a sceptre in her hand, surrounded by noble palaces and loggias of fine perspective; she is seated on a lion, with two boys embracing each other at her feet: one of them scatters many medals of gold and silver, the other holds in his hand the just scales and the straight sword of justice",
+   "meaning_en": "The two boys show that with just measure all difficulties must be embraced for the love of what is honourable, for one's country, for honour, for kinsfolk and for friends, magnanimously spending money on all honourable undertakings; the loggias and buildings of great expense, in Ripa's opinion, suit magnificence more",
+   "what_frtrans": "Selon Doni : une belle femme, couronnée à l'impériale, richement vêtue, le sceptre en main, entourée de nobles palais et de loges de belle perspective ; elle est assise sur un lion, avec deux jeunes garçons à ses pieds, embrassés l'un à l'autre : l'un d'eux répand beaucoup de médailles d'or et d'argent, l'autre tient en main les justes balances et l'épée droite de la justice",
+   "meaning_frtrans": "Les deux jeunes garçons montrent qu'avec une juste mesure on doit embrasser toutes les difficultés par amour de l'honnête, pour la patrie, pour l'honneur, pour les parents et pour les amis, en dépensant magnanimement l'argent dans toutes les entreprises honorables ; les loges et les édifices de grande dépense conviennent, selon Ripa, davantage à la magnificence"
+  },
+  {
+   "src_par": [
+    8,
+    9
+   ],
+   "what": "Женщина, которая вместо шлема носит голову льва, над которой два небольших рога изобилия с покрывалами и золотыми украшениями; она одета в одежду воительницы, платье у неё синего цвета, а на ногах золотые сапожки",
+   "meaning": "В тексте не толкуется",
+   "what_en": "A woman who wears a lion's head for a helmet, above which are two small cornucopias, with veils and ornaments of gold; she is dressed in a warrior's dress, and the dress is blue, and on her feet she has gold buskins",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Une femme qui porte pour heaume une tête de lion, au-dessus de laquelle il y a deux petites cornes d'abondance, avec des voiles et des ornements d'or ; elle est vêtue en habit de guerrière, la robe est de couleur bleue, et aux pieds elle a des brodequins d'or",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "crown",
+  "lion",
+  "sceptre",
+  "cornucopia",
+  "coin",
+  "building",
+  "child",
+  "medallion",
+  "scales",
+  "sword",
+  "helmet",
+  "veil",
+  "boots"
+ ],
+ "proposals": [],
+ "notes": "veil — покрывала на львиной голове-шлеме (вариант 3), не на голове фигуры; medallion — рассыпаемые медали"
+}
