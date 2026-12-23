@@ -90,11 +90,11 @@
     30
    ],
    "what": "На медали Адриана: женщина, поддерживающая две увенчанные головы, по одной в каждой руке, с надписью «AETERNITAS AVGVSTI» и «S.C.»",
-   "meaning": "Рипа этот образ не толкует",
+   "meaning": "В тексте не толкуется",
    "what_en": "On the medal of Hadrian: a woman holding up two crowned heads, one in each hand, with the inscription “AETERNITAS AVGVSTI” and “S.C.”",
-   "meaning_en": "Ripa does not explain this image",
+   "meaning_en": "Not explained in the text",
    "what_frtrans": "Sur la médaille d'Hadrien : une femme soutenant deux têtes couronnées, une dans chaque main, avec l'inscription « AETERNITAS AVGVSTI » et « S.C. »",
-   "meaning_frtrans": "Ripa n'explique pas cette image"
+   "meaning_frtrans": "Non expliqué dans le texte"
   }
  ],
  "motifs": [
@@ -108,89 +108,16 @@
   "ouroboros",
   "basilisk",
   "genius",
-  "crown"
+  "crown",
+  "three-heads",
+  "head-in-hand",
+  "chair"
  ],
  "proposals": [
-  {
-   "id": "three-heads",
-   "ru": "три головы",
-   "en": "three heads",
-   "fr": "trois têtes",
-   "category": "черта фигуры",
-   "parent": null,
-   "syn": {
-    "ru": [
-     "трёхглавая"
-    ],
-    "en": [
-     "three-headed"
-    ],
-    "fr": [
-     "à trois têtes"
-    ]
-   },
-   "what_text": "r184 [2],[4]"
-  },
-  {
-   "id": "raised-index-finger",
-   "ru": "поднятый указательный палец",
-   "en": "raised index finger",
-   "fr": "index levé",
-   "category": "поза и жест",
-   "parent": "raised-hand",
-   "syn": {
-    "ru": [
-     "указательный палец вверх"
-    ],
-    "en": [
-     "index finger raised"
-    ],
-    "fr": [
-     "doigt index levé"
-    ]
-   },
-   "what_text": "r184 [2],[5]"
-  },
-  {
-   "id": "half-circles-for-thighs",
-   "ru": "два полукруга вместо бёдер",
-   "en": "two half-circles in place of thighs",
-   "fr": "deux demi-cercles à la place des cuisses",
-   "category": "черта фигуры",
-   "parent": null,
-   "syn": {
-    "ru": [
-     "полукруги"
-    ],
-    "en": [
-     "semicircles"
-    ],
-    "fr": [
-     "demi-cercles"
-    ]
-   },
-   "what_text": "r184 [20]"
-  },
-  {
-   "id": "head-in-hand",
-   "ru": "голова в руке",
-   "en": "head held in the hand",
-   "fr": "tête tenue à la main",
-   "category": "предмет",
-   "parent": null,
-   "syn": {
-    "ru": [
-     "увенчанные головы в руках"
-    ],
-    "en": [
-     "crowned heads held"
-    ],
-    "fr": [
-     "têtes couronnées tenues"
-    ]
-   },
-   "what_text": "r184 [30]: две увенчанные головы, по одной в каждой руке (не severed-head: не отрубленные, а портретные головы на медали)"
-  }
+  "three-heads",
+  "raised-index-finger",
+  "half-circles-for-thighs",
+  "head-in-hand"
  ],
  "notes": "Сомнительно: raised-hand для поднятого указательного пальца (точнее предложен новый мотив); globe — для «il mondo» в руке [9] и «globo» под ногами [16]; ball — два золотых шара [20]; crown — «увенчанные головы» [30] (сомнительно). Проверка: сняты three-faces (словарь различает лики и головы: two-faces/two-heads; предложен three-heads) и two-heads (это черта фигуры, а здесь головы в руках; предложен head-in-hand). Не включены: цвета и ткань (зелёное, лазурь со звёздами), золото как материал, стул (sedia; в словаре только «кресло»), гравюра. В [16] Рипа оговаривает, что вечность Тита — «гражданская длительность»; толкование дано в этом смысле. Вариант Адриана [29-30] Рипа не толкует. Пометы [?N] переводов в attrs не перенесены. Проверка 2: what переписаны без сказуемых (ATTRS_RULES 4.1); снят raised-hand (поднят палец, а не рука; есть предложение raised-index-finger)."
 }

@@ -25,26 +25,7 @@
   "throne"
  ],
  "proposals": [
-  {
-   "id": "seated",
-   "ru": "сидение",
-   "en": "seated",
-   "fr": "assis",
-   "category": "поза и жест",
-   "parent": null,
-   "syn": {
-    "ru": [
-     "сидящая фигура"
-    ],
-    "en": [
-     "seated figure"
-    ],
-    "fr": [
-     "figure assise"
-    ]
-   },
-   "what_text": "r204: siede in vn bel seggio; r249 вар.2"
-  }
+  "seated"
  ],
  "notes": "Сидение — в proposals r249 («seated»), общее с r204. chair — сомнительно: «seggio regale», в словаре chair = кресло/armchair; если владелец захочет, можно заменить на throne (в тексте трона нет). Концовка par. 6 о счастливых людях — мораль, в meaning не включена."
 }

@@ -39,92 +39,17 @@
   "smoke",
   "sword",
   "torch",
-  "blind"
+  "blind",
+  "bear-crest",
+  "rhinoceros-head",
+  "cynocephalus",
+  "armor"
  ],
  "proposals": [
-  {
-   "id": "bear-crest",
-   "ru": "медвежий нашлемник",
-   "en": "bear crest",
-   "fr": "cimier en tête d'ours",
-   "category": "предмет",
-   "parent": null,
-   "syn": {
-    "ru": [
-     "медвежья голова на шлеме",
-     "медвежья голова"
-    ],
-    "en": [
-     "bear's head crest",
-     "bear's head"
-    ],
-    "fr": [
-     "tête d'ours"
-    ]
-   },
-   "what_text": "r345 [2],[4]: навершие шлема — медвежья голова (по образцу cat-crest «кошачий нашлемник»)"
-  },
-  {
-   "id": "rhinoceros-head",
-   "ru": "голова носорога",
-   "en": "rhinoceros head",
-   "fr": "tête de rhinocéros",
-   "category": "предмет",
-   "parent": null,
-   "syn": {
-    "ru": [
-     "носорог"
-    ],
-    "en": [
-     "rhinoceros"
-    ],
-    "fr": [
-     "rhinocéros"
-    ]
-   },
-   "what_text": "r345 [9],[11]: головной убор — голова носорога"
-  },
-  {
-   "id": "cynocephalus",
-   "ru": "кинокефал",
-   "en": "cynocephalus",
-   "fr": "cynocéphale",
-   "category": "животное",
-   "parent": "monkey",
-   "syn": {
-    "ru": [
-     "псоглавец",
-     "псоглавая обезьяна"
-    ],
-    "en": [
-     "dog-headed baboon"
-    ],
-    "fr": [
-     "singe cynocéphale"
-    ]
-   },
-   "what_text": "r345 [9],[12]: рядом с ней кинокефал; если не утвердят — привязать к monkey"
-  },
-  {
-   "id": "foam-at-mouth",
-   "ru": "пена у рта",
-   "en": "foam at the mouth",
-   "fr": "écume à la bouche",
-   "category": "черта фигуры",
-   "parent": null,
-   "syn": {
-    "ru": [
-     "пена"
-    ],
-    "en": [
-     "foam"
-    ],
-    "fr": [
-     "écume"
-    ]
-   },
-   "what_text": "[9],[13]"
-  }
+  "bear-crest",
+  "rhinoceros-head",
+  "cynocephalus",
+  "foam-at-mouth"
  ],
  "notes": "Шлем: назван «cimiero» (навершие), сам шлем не назван — id helmet не ставил (сомнительно); «armata» не мотив. Красный/чёрный — цвет, не мотивы. rhinoceros-head и bear-head можно заменить на rhinoceros/bear, если владелец решит, что голова не отдельный мотив. «Цвет кожи красный, тёмный» перевод даёт так; в [3] «юным» совпадает с [2]. Физиогномические черты включены в what и meaning как «можно соблюсти и это» (по Аристотелю). Стихи и пословица в what не включены. Проверка: helmet добавлен — в переводах «навершие шлема / crest / cimier», cimiero есть нашлемник (как helmet у 1677 p2-213); armor по «armata» не ставлю (сомнительно, как у r546 и 1677 p1-146). Физиогномические черты в what перенесены на их место в тексте и помечены как необязательные («si potrà osservare ancora questo»)."
 }

@@ -35,11 +35,11 @@
     13
    ],
    "what": "Мужчина ужасного вида, со всклокоченными волосами, с большим зажжённым факелом в правой руке и головой Медузы в левой",
-   "meaning": "Рипа этот образ не толкует",
+   "meaning": "В тексте не толкуется",
    "what_en": "A horrible man with dishevelled hair, with a great lighted torch in his right hand and the head of Medusa in his left",
-   "meaning_en": "Ripa does not explain this image",
+   "meaning_en": "Not explained in the text",
    "what_frtrans": "Un homme horrible, aux cheveux hérissés, avec une grande torche allumée dans la main droite et la tête de Méduse dans la gauche",
-   "meaning_frtrans": "Ripa n'explique pas cette image"
+   "meaning_frtrans": "Non expliqué dans le texte"
   }
  ],
  "motifs": [
@@ -50,67 +50,9 @@
   "medusa-head"
  ],
  "proposals": [
-  {
-   "id": "seated",
-   "ru": "сидение",
-   "en": "seated",
-   "fr": "assis",
-   "category": "поза и жест",
-   "parent": null,
-   "syn": {
-    "ru": [
-     "сидящая фигура"
-    ],
-    "en": [
-     "seated figure"
-    ],
-    "fr": [
-     "figure assise"
-    ]
-   },
-   "what_text": "r249 вар.2: «сидя … на снаряжении»; r204: «siede in vn bel seggio»"
-  },
-  {
-   "id": "bound-hands",
-   "ru": "связанные руки",
-   "en": "bound hands",
-   "fr": "mains liées",
-   "category": "поза и жест",
-   "parent": null,
-   "syn": {
-    "ru": [
-     "руки связаны",
-     "скованные руки"
-    ],
-    "en": [
-     "hands tied"
-    ],
-    "fr": [
-     "mains attachées"
-    ]
-   },
-   "what_text": "r249 вар.2: руки за спиной связаны цепями"
-  },
-  {
-   "id": "tousled-hair",
-   "ru": "всклокоченные волосы",
-   "en": "dishevelled hair",
-   "fr": "cheveux hérissés",
-   "category": "черта фигуры",
-   "parent": "loose-hair",
-   "syn": {
-    "ru": [
-     "растрёпанные волосы"
-    ],
-    "en": [
-     "tousled hair"
-    ],
-    "fr": [
-     "cheveux ébouriffés"
-    ]
-   },
-   "what_text": "r249 вар.3: capelli rabuffati"
-  }
+  "seated",
+  "bound-hands",
+  "tousled-hair"
  ],
  "notes": "Вар.3 без толкования у Рипы. «Гора оружия» (par. 9) — другое изображение того же поэта, в what не включено. Привязка weapon: «armi in hasta» (древковое) и «arnesi di guerra»; более точного id нет (pike — только пика). Сидение и связанные руки — в proposals. Привязка chain — вар.2."
 }

@@ -34,29 +34,11 @@
   "caduceus",
   "wing",
   "pegasus",
-  "bridle"
+  "bridle",
+  "talaria"
  ],
  "proposals": [
-  {
-   "id": "talaria",
-   "ru": "талары",
-   "en": "talaria",
-   "fr": "talonnières",
-   "category": "предмет",
-   "parent": null,
-   "syn": {
-    "ru": [
-     "крылатые сандалии"
-    ],
-    "en": [
-     "winged sandals"
-    ],
-    "fr": [
-     "sandales ailées"
-    ]
-   },
-   "what_text": "r191: i talari à' piedi, & al capo; слово есть в GLOSSARY.tsv"
-  }
+  "talaria"
  ],
  "notes": "Вар.2 (par. 7) — краткая медаль Домициана с одним конём; включён как вариант, так как есть изображение и толкование; при желании можно убрать. Рука с кадуцеем в тексте не названа — «в руке», как в переводе ([?1] не ставится). Ткань на руке и вздыбленный конь — мотивов в словаре нет (не предлагаю). Конь = pegasus, без horse. Талары на голове и «крылья» — wing привязан по «ale in capo»."
 }

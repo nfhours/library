@@ -1,0 +1,10 @@
+# Новые мотивы из Рипы 1603 для общего словаря books/_motifs/motifs_vocab.json (этап 4б). Пишет tools/add_motifs.py: только добавляет в конец.
+# id|ru|en|fr|категория|родитель|синонимы ru (;)|синонимы en|синонимы fr|статья, по которой заведён
+three-heads|три головы|three heads|trois têtes|черта фигуры||трёхглавая|three-headed|à trois têtes|r184
+head-in-hand|голова в руке|head held in the hand|tête tenue à la main|предмет|||||r184
+bear-crest|медвежий нашлемник|bear crest|cimier en tête d'ours|предмет||медвежья голова на шлеме|bear's head on a helmet|tête d'ours sur un casque|r345
+rhinoceros-head|голова носорога|rhinoceros head|tête de rhinocéros|предмет||носорог|rhinoceros|rhinocéros|r345
+cynocephalus|кинокефал|cynocephalus|cynocéphale|животное|monkey|псоглавец|dog-headed baboon|babouin|r345
+feathered-body|тело в перьях|feathered body|corps couvert de plumes|черта фигуры||покрыта перьями|covered with feathers|couverte de plumes|r188
+talaria|талары|talaria|talonnières|предмет||крылатые сандалии|winged sandals|sandales ailées|r191
+milk|молоко|milk|lait|предмет|||||r589

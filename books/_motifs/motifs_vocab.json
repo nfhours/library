@@ -5454,6 +5454,144 @@
      "Triton"
     ]
    }
+  },
+  {
+   "id": "three-heads",
+   "ru": "три головы",
+   "en": "three heads",
+   "fr": "trois têtes",
+   "category": "черта фигуры",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "трёхглавая"
+    ],
+    "en": [
+     "three-headed"
+    ],
+    "fr": [
+     "à trois têtes"
+    ]
+   }
+  },
+  {
+   "id": "head-in-hand",
+   "ru": "голова в руке",
+   "en": "head held in the hand",
+   "fr": "tête tenue à la main",
+   "category": "предмет",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "bear-crest",
+   "ru": "медвежий нашлемник",
+   "en": "bear crest",
+   "fr": "cimier en tête d'ours",
+   "category": "предмет",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "медвежья голова на шлеме"
+    ],
+    "en": [
+     "bear's head on a helmet"
+    ],
+    "fr": [
+     "tête d'ours sur un casque"
+    ]
+   }
+  },
+  {
+   "id": "rhinoceros-head",
+   "ru": "голова носорога",
+   "en": "rhinoceros head",
+   "fr": "tête de rhinocéros",
+   "category": "предмет",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "носорог"
+    ],
+    "en": [
+     "rhinoceros"
+    ],
+    "fr": [
+     "rhinocéros"
+    ]
+   }
+  },
+  {
+   "id": "cynocephalus",
+   "ru": "кинокефал",
+   "en": "cynocephalus",
+   "fr": "cynocéphale",
+   "category": "животное",
+   "parent": "monkey",
+   "children": [],
+   "syn": {
+    "ru": [
+     "псоглавец"
+    ],
+    "en": [
+     "dog-headed baboon"
+    ],
+    "fr": [
+     "babouin"
+    ]
+   }
+  },
+  {
+   "id": "feathered-body",
+   "ru": "тело в перьях",
+   "en": "feathered body",
+   "fr": "corps couvert de plumes",
+   "category": "черта фигуры",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "покрыта перьями"
+    ],
+    "en": [
+     "covered with feathers"
+    ],
+    "fr": [
+     "couverte de plumes"
+    ]
+   }
+  },
+  {
+   "id": "talaria",
+   "ru": "талары",
+   "en": "talaria",
+   "fr": "talonnières",
+   "category": "предмет",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "крылатые сандалии"
+    ],
+    "en": [
+     "winged sandals"
+    ],
+    "fr": [
+     "sandales ailées"
+    ]
+   }
+  },
+  {
+   "id": "milk",
+   "ru": "молоко",
+   "en": "milk",
+   "fr": "lait",
+   "category": "предмет",
+   "parent": null,
+   "children": []
   }
  ]
 }
