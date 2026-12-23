@@ -2232,7 +2232,7 @@ Starà quest' imagine sopra di vn'isola, a'piè della quale vi sia vna gran fiam
 Il Boccaccio nel libro della Geneologia de gli Dei, dice, che il fuoco è di due sorti, il primo è l'elemento del fuoco, che non vedemo, & questo molte volte i Poeti chiamano Gioue, & l'altro è il fuoco elementato, del quale noi ci seruiamo in terra, & per questo s' intende la figura di Vulcano. Il primo s'accende nell'aere, per il velocissimo circolar moto delle nubi & genera tuoni: per il secondo è il fuoco, che noi accendiamo di legne, & altre cose che si abbrusciano.
 Brutto si dipinge, percioche così nacque, & dal padre, il quale dicesi essere Gioue, & la madre Giunone, fu da loro precipitato dal Cielo, sì che andò a cadere nell' Isola di Lenno nel mare Egeo, che però si dipinge a canto la sopradetta Isola, dalla qual cascata restò zoppo, & sciancato. Ond'egli viene beffeggiato da gli Dei, nel Conuiuio, che finge Homero nel fine della prima Iliade, oue dice in suo idioma.
 Immensus autē ortus est risus beatis Dijs, Vt viderunt Volcanū per domū ministrantē.
-Non per altro, se non perche zoppicaua, imperfettione ridicolosa in vna persona, quando si muoue, e fa qualche attione di essercitio, con-tutto ciò, da questa istessa imperfettione, prese vaga materia di lode, Giouan Zarattino Castellini, mio amico, veramente gentil huomo d'ingegno, & di belle lettere, in questo suo epigramma.
+Non per altro, se non perche zoppicaua, imperfettione ridicolosa in vna persona, quando si muoue, e fa qualche attione di essercitio, con tutto ciò, da questa istessa imperfettione, prese vaga materia di lode, Giouan Zarattino Castellini, mio amico, veramente gentil huomo d'ingegno, & di belle lettere, in questo suo epigramma.
 
 Колонтитул: 56 ICONOLOGIA
 Кустод: Ad
@@ -5124,7 +5124,7 @@ Per dichiaratione dell'iride , diremo , che ciascuno che sale à gradi de l'atti
 
 [ЗАГОЛОВОК: Giuditio , ouero Inditio d'Amore .]
 
-[ИНИЦИАЛ: H]VOMO nobilmente vestito , con il capo pieno di papaueri , che significano indicio d'Amore presso à quelli antichi , i quali con il gettar delle sorti prediceuano le cose da venire , perche volendo far'esperienza , se l'amante fosse riamato pigliauano le foglie del papauero fiorito;& se le poneuano su'l pugno , poi con la palma della destra mano per-cotendo cõ ogni forza le dette foglie, dallo strepito che esse faceuano sot-to la percossa giudicauano l'amore da essi desiderato .
+[ИНИЦИАЛ: H]VOMO nobilmente vestito , con il capo pieno di papaueri , che significano indicio d'Amore presso à quelli antichi , i quali con il gettar delle sorti prediceuano le cose da venire , perche volendo far'esperienza , se l'amante fosse riamato pigliauano le foglie del papauero fiorito;& se le poneuano su'l pugno , poi con la palma della destra mano percotendo cõ ogni forza le dette foglie, dallo strepito che esse faceuano sotto la percossa giudicauano l'amore da essi desiderato .
 
 Questo racconta il Pierio Valeriano col testimonio di Taurisio nel libro 5 8.de suoi Ieroglifici se bene è cosa superstitiosa , & ridicola.
 
@@ -5165,7 +5165,7 @@ Si fa alato perche il giuoco consiste nella velocità del moto cõ scherzo.
 
 [ЗАГОЛОВОК: GIVRISDITTIONE.]
 
-[ИНИЦИАЛ: H]VOMO vestito di porpora , nella destra mano tenga vno scettro , qual'è vero inditio di natural giurisdittione , & nell'altra i fasci cõ-solari , che si portauano per segno di questo medesimo.
+[ИНИЦИАЛ: H]VOMO vestito di porpora , nella destra mano tenga vno scettro , qual'è vero inditio di natural giurisdittione , & nell'altra i fasci cõsolari , che si portauano per segno di questo medesimo.
 
 [ЗАГОЛОВОК: GIVSTITIA.]
 
@@ -5382,7 +5382,7 @@ Grammatica è prima tra le sette arti liberali,& chiamasi regola, & ragione del 
 La raspa dimostra,che la grammatica desta, & assottiglia gl'intelletti .
 Et il vaso dell'acqua è inditio ,che con essa si fanno crescere le piante ancor tenerelle de gl'ingegni nuoui al Mondo , perche diano a' suoi tempi frutti di dottrina, & di sapere come l'acqua fà crescere le piante stesse .
 [ЗАГОЛОВОК: GVARDIA.]
-[ИНИЦИАЛ: D]ONNA armata,con vna grue per cimiero, nella mano destra con la spada , & nella sinistra con vna facella accesa, & con vn paparo. ouero ocha , che le stia appresso .
+[ИНИЦИАЛ: D]ONNA armata,con vna grue per cimiero, nella mano destra con la spada , & nella sinistra con vna facella accesa, & con vn paparo ouero ocha , che le stia appresso .
 Lafacella con la grue, significa vigilanza , per le raggioni, che si sono dette altroue in simil proposito l'istesso significa l'ocha,la quale dodici volte si sueglia in tutta la notte dalche credono alcuni,che si prendesse la misura dell'hore,con le quali misuriamo il tempo, nello suegliarsi questo animale fà molto strepito con la voce,& tale,che narra Tito Liuio , che i soldati Romani , dormendo nella guardia del Campidoglio furno suegliati per benefitio solo d'vn papero , & così prohibirno à Francesi l'entrata : Questi due animali adunque dinotano,che la vigilanza , & la fedeltà sono necessarijssime alla guardia , accompagnate , con la forza da resistere ; il che si mostra nell'armatura , & nella spada .
 
 Колонтитул: 194 ICONOLOGIA
@@ -11956,7 +11956,7 @@ Questa figura mostra,che la speranza è vn desiderio di cosa buona, con la cogni
 *In cui nostro disio s'abbassa , & sorge ,*
 *Fin che la morte al tutto pon silentio .*
 [ЗАГОЛОВОК: SPERANZA. come dipinta da gli antichi.]
-[ИНИЦИАЛ: V]NA fanciulletta allegra, con vn vestito longo, & trasparente, & senza cingersi,tiene con dui dita della mano vn'herba di tre foglie, & con l'atra mano s'alza la veste , & par che camini in punta de-piedi .
+[ИНИЦИАЛ: V]NA fanciulletta allegra, con vn vestito longo, & trasparente, & senza cingersi,tiene con dui dita della mano vn'herba di tre foglie, & con l'atra mano s'alza la veste , & par che camini in punta de piedi .
 Fanciulla si rappresenta la speranza , percioche ella comincia come i fanciulli , perche si come di loro si tiene speranza , che saranno buoni, cosi quello che l'huomo spera non lo gode ancora perfettamente .
 Si dimostra allegra , perche ogni seguace di quello che l'huomo spera , gli causa allegrezza .
 Il vestimento longo,e trasparente denota , che tutte le speranze sono longhe , & per esse si strauede il desiderio .
