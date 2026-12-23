@@ -1,0 +1,46 @@
+fr r638 [14] §Vérité => [14] §Verité || повторный § = название статьи по таблице («Verité», как [1]; решение проходов 3–4 для r370, r494)
+fr r638 [18] §Vérité => [18] §Verité || повторный § = название статьи по таблице («Verité», как [1]; решение проходов 3–4 для r370, r494)
+fr r638 [20] §Vérité => [20] §Verité || повторный § = название статьи по таблице («Verité», как [1]; решение проходов 3–4 для r370, r494)
+fr r638 [23] §Vérité => [23] §Verité || повторный § = название статьи по таблице («Verité», как [1]; решение проходов 3–4 для r370, r494)
+fr r654 §Victoire de la médaille de Titus => §Victoire sur la médaille de Titus || формула медали «sur la médaille de», как [35] той же статьи, r184 [15] [29] и весь корпус; EN «on the medal of Titus»
+fr r654 [24] telle que la représentaient les anciens. => [24] Telle que la représentaient les anciens. || подзаголовок к § — с прописной, как EN «As depicted by the ancients.» и r645 [2] «Telle qu'elle…»; абзацы со строчной в корпусе — только продолжения фраз
+fr r655 [5] telle que la représentaient les Romains. => [5] Telle que la représentaient les Romains. || то же, что r654 [24]; EN «As depicted by the Romans.»
+fr r646 tient de la main droite une lance et de la gauche une couronne => tient dans la main droite une lance et de la gauche une couronne || *nella destra mano tenghi* — «dans la» (И3.10; проходы 1–4); «de la gauche» = *con la sinistra*, верно
+fr r654 et de la gauche une palme => et dans la gauche une palme || *nella sinistra vna palma* — «dans la» (И3.10; проходы 1–4); «de la main droite» = *con la destra mano*, верно
+en r646 Christ Our Lord is called => Christ our Lord is called || «Christ our Lord» — норма корпуса (проходы 3–4: r349, r568); в r622, r638 той же партии — our
+en r624 call the light of St. Elmo, from which => call the light of Saint Elmo, from which || EN — «Saint X» (проходы 1–4); с точкой «St.» — к тому же американская форма; FR «saint Elme»
+en r624 S. Ermo = St. Elmo = => S. Ermo = Saint Elmo = || то же в «Новых терминах»
+en r624 “the light of St. Elmo” (fire => “the light of Saint Elmo” (fire || то же в «Новых терминах»
+en r632 the poets call him King of the Winds, => the poets call him king of the winds, || в тексте — строчные, как [8] той же статьи «he was king of the winds» и FR «roi des vents» в обоих местах; прописные только в названии
+en r646 in book 13 of the Punica that => in book 13 of the Punic War that || сочинение Силия Италика — «the Punic War», как r350 ×3 и FR «la Guerre punique» везде; строка словаря «Guerra Cartaginese = Punica» ссылается на r350, где Punic War (см. вопрос 3)
+fr r645 du signe du lion. => du signe du Lion. || знак зодиака — с прописной: EN той же фразы «the sign of the Lion», FR r399 «le signe du Lion», и все знаки во FR корпуса (Bélier, Verseau, Capricorne…)
+fr r655 (« Par décret du Sénat ») => (« par décret du Sénat ») || перевод «S. C.» — со строчной, как r109, r184, r463, r515 и EN (решение прохода 4)
+fr r136 / (L'Arioste) => / (l'Arioste) || строка автора — «(l'Arioste)» со строчной (решения проходов 3–4)
+en r49 which our Lord brings forth by loving. (Dante) => which our Lord brings forth by loving. / (Dante) || строка автора после стихов — «/ (Автор)» (И4.16; так во всём корпусе и во FR этого абзаца); в пилотных статьях пропущен « / »
+en r136 before the Sun. (Petrarch) => before the Sun. / (Petrarch) || строка автора после стихов — «/ (Автор)» (И4.16; так во всём корпусе и во FR этого абзаца); в пилотных статьях пропущен « / »
+en r136 from her golden wheels. (Ariosto) => from her golden wheels. / (Ariosto) || строка автора после стихов — «/ (Автор)» (И4.16; так во всём корпусе и во FR этого абзаца); в пилотных статьях пропущен « / »
+en r136 of night and day, etc. (Giulio Camillo) => of night and day, etc. / (Giulio Camillo) || строка автора после стихов — «/ (Автор)» (И4.16; так во всём корпусе и во FR этого абзаца); в пилотных статьях пропущен « / »
+en r136 in memory of her sad woes. (Dante) => in memory of her sad woes. / (Dante) || строка автора после стихов — «/ (Автор)» (И4.16; так во всём корпусе и во FR этого абзаца); в пилотных статьях пропущен « / »
+en r136 from blessed dreams (Anacreon) => from blessed dreams / (Anacreon) || строка автора после стихов — «/ (Автор)» (И4.16; так во всём корпусе и во FR этого абзаца); в пилотных статьях пропущен « / »
+en r136 call me back to weeping. (Filippo Alberti) => call me back to weeping. / (Filippo Alberti) || строка автора после стихов — «/ (Автор)» (И4.16; так во всём корпусе и во FR этого абзаца); в пилотных статьях пропущен « / »
+en r184 gathered and true. (Petrarch) => gathered and true. / (Petrarch) || строка автора после стихов — «/ (Автор)» (И4.16; так во всём корпусе и во FR этого абзаца); в пилотных статьях пропущен « / »
+en r184 usually changes everything. (Petrarch) => usually changes everything. / (Petrarch) || строка автора после стихов — «/ (Автор)» (И4.16; так во всём корпусе и во FR этого абзаца); в пилотных статьях пропущен « / »
+en r188 as of the true she is a tenacious messenger. => as of the true she is a tenacious messenger. / (Virgil) || нет строки автора в [3], а во FR есть «/ (Virgile)»; автор назван в [2] («Virgil described her»), как r180 [7], r181 [4] (решение прохода 2)
+en r619 in her right hand a drawn sword, => in her right hand a bare sword, || *spada ignuda* — «bare sword» (22 места; решение прохода 2 для r231, r239); FR «épée nue»
+en r619 she holds a drawn sword, like one => she holds a bare sword, like one || то же, [7]
+en r623 a drawn dagger stained with blood => a bare dagger stained with blood || *pugnale ignudo* — «bare dagger», как r125, r147, r336 и «bare sword» (проход 2); FR «poignard nu»
+en r630 holds a drawn dagger in her right hand => holds a bare dagger in her right hand || то же, *pugnale ignudo*
+en r345 See Pierio, Book 11. => See Pierio, book 11. || «book N» строчными (проходы 1, 4; 60+ мест корпуса); FR «livre»
+en r345 Statius, in Book 7 of => Statius, in book 7 of || «book N» строчными (проходы 1, 4; 60+ мест корпуса); FR «livre»
+en r345 Martial in Book 1 of => Martial in book 1 of || «book N» строчными (проходы 1, 4; 60+ мест корпуса); FR «livre»
+en r345 See Pierio Valeriano, Book 6. => See Pierio Valeriano, book 6. || «book N» строчными (проходы 1, 4; 60+ мест корпуса); FR «livre»
+en r654 for the benefit of the Fatherland. => for the benefit of the fatherland. || нарицательное — строчными (И2.8; «the fatherland» 6 мест корпуса; FR «patrie»), как Princes, Houses, World в проходах 3–4
+en r634 Boccaccio’s work; printed => Boccaccio's work; printed || апостроф — прямой ' (И2; проходы 1–4)
+en r636 Boccaccio’s work, as in => Boccaccio's work, as in || апостроф — прямой ' (И2; проходы 1–4)
+en r635 like serpents’ tails => like serpents' tails || апостроф — прямой ' (И2; проходы 1–4)
+en r645 with a lion’s skin wrapped around his arm => with a lion's skin wrapped around his arm || апостроф — прямой ' (И2; проходы 1–4)
+en r645 He is given the lion’s skin => He is given the lion's skin || апостроф — прямой ' (И2; проходы 1–4)
+en r645 has the lion’s skin wrapped around his left arm => has the lion's skin wrapped around his left arm || апостроф — прямой ' (И2; проходы 1–4)
+en r645 dressed in the lion’s spoil => dressed in the lion's spoil || апостроф — прямой ' (И2; проходы 1–4)
+en r645 with the lion’s skin we must => with the lion's skin we must || апостроф — прямой ' (И2; проходы 1–4)
+en r646 borne on Pegasus’s wings => borne on Pegasus's wings || апостроф — прямой ' (И2; проходы 1–4)

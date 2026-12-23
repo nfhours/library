@@ -109,6 +109,16 @@
 Проверено: все 4 абзаца. Фигура верна (плеть в правой, светильник в левой); перевод полный.
 Замечаний нет.
 
+## Правки при внесении
+
+| статья | было | стало | почему |
+|---|---|---|---|
+| r654 | §Victoire de la médaille de Titus | §Victoire sur la médaille de Titus | формула медали «sur la médaille de», как [35] той же статьи, r184 [15] [29] и весь корпус; EN «on the medal of Titus» |
+| r654 | [24] telle que la représentaient les anciens. | [24] Telle que la représentaient les anciens. | подзаголовок к § — с прописной, как EN «As depicted by the ancients.» и r645 [2] «Telle qu'elle…»; абзацы со строчной в корпусе — только продолжения фраз |
+| r655 | [5] telle que la représentaient les Romains. | [5] Telle que la représentaient les Romains. | то же, что r654 [24]; EN «As depicted by the Romans.» |
+| r654 | et de la gauche une palme | et dans la gauche une palme | *nella sinistra vna palma* — «dans la» (И3.10; проходы 1–4); «de la main droite» = *con la destra mano*, верно |
+| r655 | (« Par décret du Sénat ») | (« par décret du Sénat ») | перевод «S. C.» — со строчной, как r109, r184, r463, r515 и EN (решение прохода 4) |
+
 ## Итальянский текст
 
 Сверено по снимку H на RU-этапе (review/b22.md «Итальянский текст»).

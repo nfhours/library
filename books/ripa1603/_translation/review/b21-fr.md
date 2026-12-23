@@ -308,6 +308,12 @@
 | r638 | [1] §Vérité | [1] §Verité | [1] § по таблице названий (Verité без акцента — вопрос владельцу) |
 | r634 | au livre premier des Tableaux, | au livre premier des Images, | словарь: Imagine (Filostrato) = Images |
 | r634 | Imagine (Filostrato) = Tableaux = | Imagine (Filostrato) = Images = | словарь |
+| r638 | [14] §Vérité | [14] §Verité | повторный § = название статьи по таблице («Verité», как [1]; решение проходов 3–4 для r370, r494) |
+| r638 | [18] §Vérité | [18] §Verité | повторный § = название статьи по таблице («Verité», как [1]; решение проходов 3–4 для r370, r494) |
+| r638 | [20] §Vérité | [20] §Verité | повторный § = название статьи по таблице («Verité», как [1]; решение проходов 3–4 для r370, r494) |
+| r638 | [23] §Vérité | [23] §Verité | повторный § = название статьи по таблице («Verité», как [1]; решение проходов 3–4 для r370, r494) |
+| r646 | tient de la main droite une lance et de la gauche une couronne | tient dans la main droite une lance et de la gauche une couronne | *nella destra mano tenghi* — «dans la» (И3.10; проходы 1–4); «de la gauche» = *con la sinistra*, верно |
+| r645 | du signe du lion. | du signe du Lion. | знак зодиака — с прописной: EN той же фразы «the sign of the Lion», FR r399 «le signe du Lion», и все знаки во FR корпуса (Bélier, Verseau, Capricorne…) |
 
 ## Итальянский текст
 

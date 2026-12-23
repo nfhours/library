@@ -307,6 +307,30 @@
 | 14 | 26 | фигура | con la sinistra vna corona di lauro | in her left a wreath of laurel | in her left a crown of laurel | Corona – crown (И3.12); ghirlanda в [31] – wreath. Художнику важно различие. | принято |
 | 15 | 30 | итальянский | così del cuore la virtù defende | – | – | Напечатано «defende»; по смыслу (сердце даёт движение всему телу), возможно, «diffonde». Перевод с пометой [?4]. Сверить по снимку. | итальянский: см. раздел «Итальянский текст» |
 
+## Правки при внесении
+
+| статья | было | стало | почему |
+|---|---|---|---|
+| r624 | call the light of St. Elmo, from which | call the light of Saint Elmo, from which | EN — «Saint X» (проходы 1–4); с точкой «St.» — к тому же американская форма; FR «saint Elme» |
+| r624 | S. Ermo = St. Elmo = | S. Ermo = Saint Elmo = | то же в «Новых терминах» |
+| r624 | “the light of St. Elmo” (fire | “the light of Saint Elmo” (fire | то же в «Новых терминах» |
+| r619 | in her right hand a drawn sword, | in her right hand a bare sword, | *spada ignuda* — «bare sword» (22 места; решение прохода 2 для r231, r239); FR «épée nue» |
+| r619 | she holds a drawn sword, like one | she holds a bare sword, like one | то же, [7] |
+| r623 | a drawn dagger stained with blood | a bare dagger stained with blood | *pugnale ignudo* — «bare dagger», как r125, r147, r336 и «bare sword» (проход 2); FR «poignard nu» |
+| r630 | holds a drawn dagger in her right hand | holds a bare dagger in her right hand | то же, *pugnale ignudo* |
+| r632 | the poets call him King of the Winds, | the poets call him king of the winds, | в тексте — строчные, как [8] той же статьи «he was king of the winds» и FR «roi des vents» в обоих местах; прописные только в названии |
+| r634 | Boccaccio’s work; printed | Boccaccio's work; printed | апостроф — прямой ' (И2; проходы 1–4) |
+| r636 | Boccaccio’s work, as in | Boccaccio's work, as in | апостроф — прямой ' (И2; проходы 1–4) |
+| r635 | like serpents’ tails | like serpents' tails | апостроф — прямой ' (И2; проходы 1–4) |
+| r646 | Christ Our Lord is called | Christ our Lord is called | «Christ our Lord» — норма корпуса (проходы 3–4: r349, r568); в r622, r638 той же партии — our |
+| r646 | in book 13 of the Punica that | in book 13 of the Punic War that | сочинение Силия Италика — «the Punic War», как r350 ×3 и FR «la Guerre punique» везде; строка словаря «Guerra Cartaginese = Punica» ссылается на r350, где Punic War (см. вопрос 3) |
+| r645 | with a lion’s skin wrapped around his arm | with a lion's skin wrapped around his arm | апостроф — прямой ' (И2; проходы 1–4) |
+| r645 | He is given the lion’s skin | He is given the lion's skin | апостроф — прямой ' (И2; проходы 1–4) |
+| r645 | has the lion’s skin wrapped around his left arm | has the lion's skin wrapped around his left arm | апостроф — прямой ' (И2; проходы 1–4) |
+| r645 | dressed in the lion’s spoil | dressed in the lion's spoil | апостроф — прямой ' (И2; проходы 1–4) |
+| r645 | with the lion’s skin we must | with the lion's skin we must | апостроф — прямой ' (И2; проходы 1–4) |
+| r646 | borne on Pegasus’s wings | borne on Pegasus's wings | апостроф — прямой ' (И2; проходы 1–4) |
+
 ## Итальянский текст
 
 Сверено по снимку H (сканы 0518, 0529; остальное — сверка RU-этапа, review/b21.md «Итальянский текст»).

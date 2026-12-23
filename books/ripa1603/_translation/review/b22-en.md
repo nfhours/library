@@ -138,6 +138,12 @@
 |---|---|---|---|---|---|---|---|
 | 1 | 2 | типографика | in habito di Sacerdote | in the dress of a Priest | in the dress of a priest | Прописная печати случайна. | принято |
 
+## Правки при внесении
+
+| статья | было | стало | почему |
+|---|---|---|---|
+| r654 | for the benefit of the Fatherland. | for the benefit of the fatherland. | нарицательное — строчными (И2.8; «the fatherland» 6 мест корпуса; FR «patrie»), как Princes, Houses, World в проходах 3–4 |
+
 ## Итальянский текст
 
 Сверено по снимку H на RU-этапе (review/b22.md «Итальянский текст»).

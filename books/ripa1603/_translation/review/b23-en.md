@@ -119,6 +119,25 @@
 |---|---|---|---|---|---|---|---|
 | 1 | 2 | стиль | DONNA vestita d'oro, nella destra mano tiene | A woman dressed in gold, holds | A woman dressed in gold holds | Запятая между подлежащим и сказуемым. | принято |
 
+## Правки при внесении
+
+| статья | было | стало | почему |
+|---|---|---|---|
+| r49 | which our Lord brings forth by loving. (Dante) | which our Lord brings forth by loving. / (Dante) | строка автора после стихов — «/ (Автор)» (И4.16; так во всём корпусе и во FR этого абзаца); в пилотных статьях пропущен « / » |
+| r136 | before the Sun. (Petrarch) | before the Sun. / (Petrarch) | строка автора после стихов — «/ (Автор)» (И4.16; так во всём корпусе и во FR этого абзаца); в пилотных статьях пропущен « / » |
+| r136 | from her golden wheels. (Ariosto) | from her golden wheels. / (Ariosto) | строка автора после стихов — «/ (Автор)» (И4.16; так во всём корпусе и во FR этого абзаца); в пилотных статьях пропущен « / » |
+| r136 | of night and day, etc. (Giulio Camillo) | of night and day, etc. / (Giulio Camillo) | строка автора после стихов — «/ (Автор)» (И4.16; так во всём корпусе и во FR этого абзаца); в пилотных статьях пропущен « / » |
+| r136 | in memory of her sad woes. (Dante) | in memory of her sad woes. / (Dante) | строка автора после стихов — «/ (Автор)» (И4.16; так во всём корпусе и во FR этого абзаца); в пилотных статьях пропущен « / » |
+| r136 | from blessed dreams (Anacreon) | from blessed dreams / (Anacreon) | строка автора после стихов — «/ (Автор)» (И4.16; так во всём корпусе и во FR этого абзаца); в пилотных статьях пропущен « / » |
+| r136 | call me back to weeping. (Filippo Alberti) | call me back to weeping. / (Filippo Alberti) | строка автора после стихов — «/ (Автор)» (И4.16; так во всём корпусе и во FR этого абзаца); в пилотных статьях пропущен « / » |
+| r184 | gathered and true. (Petrarch) | gathered and true. / (Petrarch) | строка автора после стихов — «/ (Автор)» (И4.16; так во всём корпусе и во FR этого абзаца); в пилотных статьях пропущен « / » |
+| r184 | usually changes everything. (Petrarch) | usually changes everything. / (Petrarch) | строка автора после стихов — «/ (Автор)» (И4.16; так во всём корпусе и во FR этого абзаца); в пилотных статьях пропущен « / » |
+| r188 | as of the true she is a tenacious messenger. | as of the true she is a tenacious messenger. / (Virgil) | нет строки автора в [3], а во FR есть «/ (Virgile)»; автор назван в [2] («Virgil described her»), как r180 [7], r181 [4] (решение прохода 2) |
+| r345 | See Pierio, Book 11. | See Pierio, book 11. | «book N» строчными (проходы 1, 4; 60+ мест корпуса); FR «livre» |
+| r345 | Statius, in Book 7 of | Statius, in book 7 of | «book N» строчными (проходы 1, 4; 60+ мест корпуса); FR «livre» |
+| r345 | Martial in Book 1 of | Martial in book 1 of | «book N» строчными (проходы 1, 4; 60+ мест корпуса); FR «livre» |
+| r345 | See Pierio Valeriano, Book 6. | See Pierio Valeriano, book 6. | «book N» строчными (проходы 1, 4; 60+ мест корпуса); FR «livre» |
+
 ## Итальянский текст
 
 Сверено по снимку H (сканы 0067, 0265, 0266).
