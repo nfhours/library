@@ -381,6 +381,21 @@
 | 1 | 2 | фигура | stando in atto di contemplare quella | standing in the act of contemplating it | in the act of contemplating it | stando in atto – «будучи в позе», а не «стоя»; поза от себя (RU «в позе созерцающей», FR «dans l'attitude»). | принято |
 | 2 | 5 | имя/термин | si chiama Concubia | is called Concubia | is called concubia | Словарь: Concubia = concubia (EN). | принято |
 
+## Правки при внесении
+
+| статья | было | стало | почему |
+|---|---|---|---|
+| r417 | farther down, toward the middle | farther down, towards the middle | towards |
+| r423 | a light wind toward the said swans | a light wind towards the said swans | towards |
+| r430 | book 3 of the Praises of Stilicho | book 3 of In Praise of Stilicho | Клавдиан = In Praise of Stilicho (словарь, r16, r42; решение прохода 1) |
+| r430 | Laudi di Stilicone = Praises of Stilicho | Laudi di Stilicone = In Praise of Stilicho | то же в «Новых терминах» |
+| r444 | antiquity of Houses, | antiquity of houses, | строчная (FR «maisons») |
+| r442 | [4] §Necessity. | [4] §Necessity | § без точки в конце |
+| r444 | [5] §Nobility. | [5] §Nobility | § без точки в конце |
+| r444 | [9] §Nobility. | [9] §Nobility | § без точки в конце |
+| r444 | [13] §Nobility. | [13] §Nobility | § без точки в конце |
+| r445 | §The Four Parts of the Night. | §The Four Parts of the Night | § без точки в конце |
+
 ## Итальянский текст
 
 Сверено по снимку H (сканы 0360, 0362, 0363, 0365, 0366, 0376, 0378, 0382; часть — по OCR снимка H).

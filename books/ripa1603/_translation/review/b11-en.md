@@ -152,6 +152,15 @@
 
 | статья | было | стало | почему |
 |---|---|---|---|
+| r349 | worship of Christ Our Lord | worship of Christ our Lord | Christ our Lord — 19 мест корпуса, Our — 1 |
+| r347 | у Рипы «Timeo» | у Рипы “Timeo” | в en/ нет « » (как проход 2) |
+| r352 | translated “there ... are found” | translated “there … are found” | многоточие одним знаком …, как в корпусе (12 мест) |
+| r351 | Saturn’s hav | Saturn's hav | апостроф ' (проход 3) |
+| r351 | Saturn’s fir | Saturn's fir | апостроф ' (проход 3) |
+| r351 | Caesar’s vil | Caesar's vil | апостроф ' (проход 3) |
+| r352 | acchus’s sid | acchus's sid | апостроф ' (проход 3) |
+| r352 |  Ceres’s, ar |  Ceres's, ar | апостроф ' (проход 3) |
+| r352 | e city’s gen | e city's gen | апостроф ' (проход 3) |
 | r355 | «come ella à tutto il paese» | “come ella à tutto il paese” | пометы EN: итальянские слова в “ ” (RULES, сквозная проверка 2) |
 | r356 | «aut vt Straboni placet» | “aut vt Straboni placet” | пометы EN: итальянские слова в “ ” (RULES, сквозная проверка 2) |
 

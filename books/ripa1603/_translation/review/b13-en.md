@@ -188,6 +188,36 @@
 | 1 | 6 | стихи | S.Paolo della corona così dice : ¶Non coronabitur nisi qui legitime certauerit. | unless he has competed lawfully. | unless he has competed lawfully. / (St Paul) | Автор назван – последней строкой в скобках (И4.16), как в FR и RU. | принято |
 | 2 | 6 | итальянский | se gli è dato lo corona | – | – | Напечатано «lo corona»; ожидается «la corona». На перевод не влияет. Сверить по снимку. | итальянский: см. раздел «Итальянский текст» |
 
+## Правки при внесении
+
+| статья | было | стало | почему |
+|---|---|---|---|
+| r377 | nother’s rea | nother's rea | апостроф ' (проход 3) |
+| r377 | gician’s int | gician's int | апостроф ' (проход 3) |
+| r380 | of one’s mea | of one's mea | апостроф ' (проход 3) |
+| r380 | nother’s wit | nother's wit | апостроф ' (проход 3) |
+| r380 | or one’s cou | or one's cou | апостроф ' (проход 3) |
+| r380 | a lion’s hea | a lion's hea | апостроф ' (проход 3) |
+| r380 | arrior’s dre | arrior's dre | апостроф ' (проход 3) |
+| r383 | nother’s glo | nother's glo | апостроф ' (проход 3) |
+| r383 | to one’s own | to one's own | апостроф ' (проход 3) |
+| r380 | tient of others’ benefits | tient of others' benefits | апостроф ' (проход 3) |
+| r390 | See St Matthew, 19. | See Saint Matthew, 19. | EN Saint, не St |
+| r398 | according to St Thomas | according to Saint Thomas | EN Saint, не St |
+| r398 | And so St Paul says | And so Saint Paul says | EN Saint, не St |
+| r398 | / (St Paul) | / (Saint Paul) | EN Saint, не St; FR «(saint Paul)» |
+| r397 | так напечатано «Federo» | так напечатано “Federo” | в en/ нет « » |
+| r385 | of one’s nei | of one's nei | апостроф ' (проход 3) |
+| r385 | he e l’odio” | he e l'odio” | апостроф ' (проход 3) |
+| r388 | ano vn’aquil | ano vn'aquil | апостроф ' (проход 3) |
+| r390 |  a man’s str |  a man's str | апостроф ' (проход 3) |
+| r390 | to one’s est | to one's est | апостроф ' (проход 3) |
+| r391 |  che l’ingeg |  che l'ingeg | апостроф ' (проход 3) |
+| r391 | ,e men’atti  | ,e men'atti  | апостроф ' (проход 3) |
+| r391 | esta s’apre  | esta s'apre  | апостроф ' (проход 3) |
+| r397 | figure’s gar | figure's gar | апостроф ' (проход 3) |
+| r397 |  Plato’s Pha |  Plato's Pha | апостроф ' (проход 3) |
+
 ## Итальянский текст
 
 Сверено по снимку H (сканы 0317, 0318, 0321, 0322, 0324, 0325, 0330, 0334, 0336; часть — по OCR снимка H).

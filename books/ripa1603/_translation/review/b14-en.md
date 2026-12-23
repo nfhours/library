@@ -168,6 +168,17 @@
 | 2 | 4 | фигура | per terra da vna parte sarà vna lucertola | on the ground on one side there will be a lizard | on the ground on one side there is a lizard | То же. | принято |
 | 3 | 5 | пропуск | che d'Historia, & di Cosmografia nuouamente hà mandato in luce le Tauole | who has recently published the Tables of all four parts | who has recently published, in History and Cosmography, the Tables of all four parts | Пропущено «d'Historia, & di Cosmografia» (в FR и RU есть). | принято |
 
+## Правки при внесении
+
+| статья | было | стало | почему |
+|---|---|---|---|
+| r399 | into Hours, Days, Months and Years, we | into hours, days, months and years, we | строчные: в той же фразе «the hours … the day»; FR строчные |
+| r400 | as is seen in all the sacred writings | as is seen throughout Holy Scripture | scritture sacre = Holy Scripture (решение прохода 2, r251); FR «toute l'Écriture sainte» |
+| r407 | of the Hieroglyphica of Pierio Valeriano.\n | of the Hieroglyphica of Pierio Valeriano\n | §-заголовок без точки в конце (правило 8; FR без точки) |
+| r411 | the Ancient Writers cannot | the ancient writers cannot | строчные: ancients, writers (FR «les anciens écrivains») |
+| r411 | best modern Historians have | best modern historians have | строчные (FR «historiens modernes») |
+| r408 | powerful Princes of the World, | powerful princes of the world, | строчные (FR «princes») |
+
 ## Итальянский текст
 
 Сверено по снимку H (сканы 0338, 0340, 0344, 0345, 0355, 0358–0360; часть — по OCR снимка H).

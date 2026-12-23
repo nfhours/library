@@ -169,8 +169,21 @@
 
 | статья | было | стало | почему |
 |---|---|---|---|
+| r358 | church of St Peter in Rome | church of Saint Peter in Rome | EN Saint, не St (решение прохода 1, словарь) |
+| r357 | chapter 2 of On Agriculture | chapter 2 of On Rural Affairs | de re rustica = On Rural Affairs (словарь; r400 ×5) |
+| r359 | the inhabitants’ delightf | the inhabitants' delightf | апостроф ' (проход 3) |
+| r360 | with which this Province is inhabited | with which this province is inhabited | province строчная (79 мест корпуса; FR «cette province» 5/5 в r360) |
+| r360 | because in this Province there are | because in this province there are | то же |
+| r360 | almost the whole Province. | almost the whole province. | то же |
+| r360 | to liken this Province to Rome | to liken this province to Rome | то же |
+| r360 | enclosed in that City, | enclosed in that city, | то же (city) |
+| r360 | abundant in this Province that | abundant in this province that | то же |
+| r360 | shows that this Province is fertile | shows that this province is fertile | то же |
 | r372 | by similarity to the goat, an animal | by similarity to the he-goat, an animal | becco — he-goat единообразно с [10] (решение основной сессии) |
 | r372 | The goat is likewise understood | The he-goat is likewise understood | becco — he-goat единообразно с [10] (решение основной сессии) |
+| r370 | person toward whom | person towards whom | towards (проходы 1–2: toward 0) |
+| r371 | «Metodico»: | “Metodico”: | EN-пометы: итальянские слова в “ ” |
+| r372 | «questo hà più bianco»: | “questo hà più bianco”: | EN-пометы: “ ” |
 
 ## Итальянский текст
 

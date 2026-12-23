@@ -197,6 +197,22 @@
 Проверено: все 5 абзацев. Фавн, венец из руколы, гроздь, Венера на баране – верно.
 Замечаний нет.
 
+## Правки при внесении
+
+| статья | было | стало | почему |
+|---|---|---|---|
+| r357 | parce que les Anciens avaient | parce que les anciens avaient | «anciens» строчными (проходы 1–2) |
+| r357 | mais les Anciens les ont | mais les anciens les ont | то же |
+| r359 | telle que les Anciens la figuraient | telle que les anciens la figuraient | то же |
+| r357 | livre 1, chap. 2, | livre 1, chapitre 2, | chapitre, не chap. (проходы 1–2) |
+| r357 | livre 3, chap. 6, | livre 3, chapitre 6, | то же |
+| r358 | livre 3, chap. 16) | livre 3, chapitre 16) | то же |
+| r365 | §Lassitude ou langueur estivale | §Lassitude, ou langueur estivale | «ò» в заголовке через запятую, как r352, r373 и EN |
+| r360 | Virgile « mère Bérécynthienne » | Virgile « mère Bérécynthienne » | NBSP внутри « » |
+| r361 | des « tempes » des monts | des « tempes » des monts | NBSP внутри « » |
+| r370 | [8] §Libéralité | [8] §Liberalité | повторный § = название статьи по таблице (188 из 188 в корпусе), как [1] |
+| r370 | [11] §Libéralité | [11] §Liberalité | то же |
+
 ## Итальянский текст
 
 Сверено по снимку H (сканы 0299, 0302, 0303, 0305, 0307, 0312, 0313; часть — по OCR снимка H).

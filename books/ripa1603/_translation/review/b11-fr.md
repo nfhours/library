@@ -128,6 +128,15 @@
 | 10 | 5 | стихи | ¶In Cohorte Picena plurimum confidebat. | ¶Il avait la plus grande confiance dans la cohorte picénienne | ¶il avait la plus grande confiance dans la cohorte picénienne / (Velléius Paterculus) | Строка внутри фразы — со строчной; автор назван — последней строкой в скобках (И4.16). | принято |
 | 11 | 6 | имя/термин | i Marchegiani quasi popularmente | les gens de la Marche se mirent en route | les Marchésans se mirent en route | Словарь: Marchegiani — Marchésans. | принято |
 
+## Правки при внесении
+
+| статья | было | стало | почему |
+|---|---|---|---|
+| r352 | [6] §Campanie heureuse, ou Terre de Labour. | [6] §Campanie heureuse, ou Terre de Labour | § без точки в конце |
+| r351 | livre des Argonautes. | livre des Argonautiques. | сочинение Аполлония — Argonautiques (EN Argonautica; помета r420) |
+| r351 | auteur des Argonautes | auteur des Argonautiques | то же в «Новых терминах» |
+| r350 | / (Francesco Mauro de Spello) | / (Francesco Mauro) | строка автора — как в [19] той же статьи и в EN |
+
 ## Итальянский текст
 
 Сверено по снимку H (сканы 0270–0272, 0274–0279, 0281, 0283, 0284, 0286, 0291).

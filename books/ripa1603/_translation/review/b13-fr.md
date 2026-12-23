@@ -208,6 +208,17 @@
 | 6 | 7 | стиль | per ciascuno de' quali l'huomo si può far meriteuole | et des œuvres des lettres, par chacun desquels l'homme | et des œuvres des lettres. Par chacun d'eux, l'homme | Фраза около 75 слов (И2.7); так разбиты EN и RU. | принято |
 | 7 | 11 | стиль | lassaremo che egli medesimo | nous laisserons qu'il parle lui-même de lui | nous le laisserons parler lui-même de lui-même | «laisser que» + subj. неграмматично. | принято |
 
+## Правки при внесении
+
+| статья | было | стало | почему |
+|---|---|---|---|
+| r378 | 2.2.q.136, art. 5 | 2.2, question 136, article 5 | как EN r378 и большинство мест корпуса |
+| r378 | sur ce même chap. 5 | sur ce même chapitre 5 | то же |
+| r378 | sur le même chap. 5 | sur le même chapitre 5 | то же |
+| r380 | Physiognomonie, chap. 9. | Physiognomonie, chapitre 9. | то же |
+| r382 | au chap. 34, | au chapitre 34, | то же |
+| r398 | Comme peint dans la salle | Comme il est peint dans la salle | формула «Come dipinto in…» = «Comme elle (il) est peinte (peint)», как r33, r34, r39, r174 (проход 2) |
+
 ## Итальянский текст
 
 Сверено по снимку H (сканы 0317, 0318, 0321, 0322, 0324, 0325, 0330, 0334, 0336; часть — по OCR снимка H).

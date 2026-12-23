@@ -181,6 +181,14 @@
 | 3 | 5 | имя/термин | la viua voce del Signor Fausto Rughese | du Seigneur Fausto Rughese de Montepulciano | du signor Fausto Rughese de Montepulciano | «Seigneur» с прописной читается как «Господь»; Signor – учтивый титул (EN оставляет Signor). | принято |
 | 4 | 5 | стиль | come Gentil' huomo peritissimo | sur ce pays, en gentilhomme très expert, qui a fait paraître | sur ce pays. C'est un gentilhomme très expert, qui a fait paraître | Фраза около 65 слов (И7); разбивка как в EN и RU. | принято |
 
+## Правки при внесении
+
+| статья | было | стало | почему |
+|---|---|---|---|
+| r400 | il y aura une vache qui paît | il y a une vache qui paît | описание фигуры — настоящее время (RULES И3.11); EN «there is» |
+| r400 | dans toutes les Écritures saintes | dans toute l'Écriture sainte | Écriture sainte в единственном числе (11 мест корпуса; r406, r412) |
+| r408 | puissants princes du Monde, | puissants princes du monde, | строчная (вне статьи «Monde») |
+
 ## Итальянский текст
 
 Сверено по снимку H (сканы 0338, 0340, 0344, 0345, 0355, 0358–0360; часть — по OCR снимка H).

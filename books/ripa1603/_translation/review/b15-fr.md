@@ -309,6 +309,34 @@
 |---|---|---|---|---|---|---|---|
 | 1 | 5 | имя/термин | si chiama Concubia | s'appelle Concubia | s'appelle concubia | Словарь: Concubia = concubia (FR). | принято |
 
+## Правки при внесении
+
+| статья | было | стало | почему |
+|---|---|---|---|
+| r423 | un certain Eunome. | un certain Eunomos. | Eunomio = Eunomos (словарь) |
+| r423 | cet Eunome une | cet Eunomos une | то же |
+| r423 | Eunomio = Eunome = | Eunomio = Eunomos = | то же в «Новых терминах» |
+| r420 | / (L'Arioste) | / (l'Arioste) | строка автора: «(l'Arioste)» — 6 мест корпуса |
+| r433 | Une femme au teint brun a | Une femme de carnation sombre a | carnagione fosca = carnation sombre (r353, r411, r438) |
+| r424 | avec une torche à la main | avec un flambeau à la main | facella = flambeau (словарь; 18+2 места корпуса) |
+| r424 | une torche allumée et porte | un flambeau allumé et porte | то же |
+| r424 | dans l'Art poétique, dit | dans la Poétique, dit | Poetica (Horatio) = Poétique (словарь; r100, r261) |
+| r424 | filles de Piérus et | filles de Piéros et | Pierio (padre delle Pieridi) = Piéros (словарь) |
+| r424 | = Piérus = père | = Piéros = père | то же в «Новых терминах» |
+| r424 | «orneta»: | « orneta » : | NBSP внутри « » и перед : в помете |
+| r424 | «πολλυ & μ»: | « πολλυ & μ » : | NBSP внутри « » и перед : в помете |
+| r424 | «quando … fauore»: | « quando … fauore » : | NBSP внутри « » и перед : в помете |
+| r424 | «Leuiter mea tempora mirto / Pontano beauit Veneris sapora mirtus»: | « Leuiter mea tempora mirto / Pontano beauit Veneris sapora mirtus » : | NBSP внутри « » и перед : в помете |
+| r424 | «Anacheonte»: | « Anacheonte » : | NBSP внутри « » и перед : в помете |
+| r424 | «Pletira»: | « Pletira » : | NBSP внутри « » и перед : в помете |
+| r424 | «Euripe»: | « Euripe » : | NBSP внутри « » и перед : в помете |
+| r424 | «ἀπὸ τ' δαλῆς ὄπος»: | « ἀπὸ τ' δαλῆς ὄπος » : | NBSP внутри « » и перед : в помете |
+| r424 | «Atichità»: | « Atichità » : | NBSP внутри « » и перед : в помете |
+| r424 | «vn aria»: | « vn aria » : | NBSP внутри « » и перед : в помете |
+| r427 | «latæ»: | « latæ » : | NBSP внутри « » и перед : в помете |
+| r430 | «pharetra tarum»: | « pharetra tarum » : | NBSP внутри « » и перед : в помете |
+| r433 | «consparente»: | « consparente » : | NBSP внутри « » и перед : в помете |
+
 ## Итальянский текст
 
 Сверено по снимку H (сканы 0360, 0362, 0363, 0365, 0366, 0376, 0378, 0382; часть — по OCR снимка H).

@@ -325,6 +325,7 @@
 | r89 | Isidoro Ruberti’s, a charity | Isidoro Ruberti's, a charity | прямой апостроф (единообразие) |
 | r89 | Ludovico and Marc’Antonio Ruberti | Ludovico and Marc'Antonio Ruberti | прямой апостроф (единообразие) |
 | r76 | [?1] «trinci»: | [?1] “trinci”: | EN-кавычки “ ” в помете |
+| r89 | , Marc’Anton | , Marc'Anton | апостроф ' (проход 3) |
 
 ## Итальянский текст
 
