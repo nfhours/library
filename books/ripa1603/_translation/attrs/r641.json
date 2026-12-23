@@ -1,0 +1,32 @@
+{
+ "id": "r641",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "what": "Женщина, плохо одетая, в разорванной одежде, лежащая на земле в грязном и мерзком месте, с птицей удодом в руке, с глазами, которые она не смеет поднять от земли, а рядом с ней кролик",
+   "meaning": "Лежание на земле и плохая одежда — малодушный ценит себя ниже того, чего стоит, и не смеет того, чего мог бы достичь, а женщины обычно легче мужчин падают духом в важных делах; разорванная одежда — у малодушного нет заботы наряжать своё тело, из опасения не выдержать важность и обычаи, которых требует платье, или по изречению «Смелым судьба помогает, а робких отталкивает»; грязное место — не смея предлагать себя для великих дел, человек остаётся в грязи низкой жизни, не выходя на свет; удод — презреннейшая птица, питающаяся навозом и прочей грязью, оттого что не смеет добывать пищу с трудом; опущенные глаза — малая смелость; кролик — по природе малодушнейший",
+   "what_en": "A poorly dressed woman, in a torn garment, lying on the ground in a muddy and foul place, with a hoopoe in her hand, with eyes she has no daring to raise from the ground, and with a rabbit close beside her",
+   "meaning_en": "Lying on the ground and the poor dress — the coward esteems himself less than he is worth and does not dare what he could achieve, and women are ordinarily more liable than men to lose heart in actions of importance; the torn garment — in a coward there is no thought of adorning his body, for fear of not being able to sustain the gravity and the manners that clothes require, or because of the common saying “Fortune favours the bold and repels the timid”; the muddy place — since through cowardice a man does not dare to offer himself for great enterprises, he stays in the mud of a sordid life, never coming into the light; the hoopoe — a most lowly bird, feeding on dung and other filth, because it has no daring to set about procuring food with difficulty; the lowered eyes — little daring; the rabbit — by nature most cowardly",
+   "what_frtrans": "Une femme mal vêtue, au vêtement déchiré, couchée à terre en un lieu fangeux et sale, avec une huppe à la main, n'ayant pas l'audace de lever les yeux de terre, avec un lapin près d'elle",
+   "meaning_frtrans": "Être couchée à terre et mal vêtue — le lâche s'estime moins qu'il ne vaut et n'ose pas ce qu'il pourrait obtenir, et les femmes sont ordinairement plus faciles que les hommes à manquer de courage dans les actions d'importance ; le vêtement déchiré — chez un lâche, il n'y a pas de souci de parer son corps, par crainte de ne pouvoir soutenir la gravité et les manières que requièrent les habits, ou à cause du dicton trivial « La fortune aide les audacieux et repousse les timides » ; le lieu fangeux — n'ayant pas par lâcheté l'audace de s'offrir aux grandes entreprises, l'homme reste dans la fange d'une vie sordide, sans jamais venir à la lumière ; la huppe — un oiseau très vil, se nourrissant d'excréments et d'autres saletés, pour n'avoir pas l'audace de chercher sa nourriture avec difficulté ; les yeux baissés — le peu d'audace ; le lapin — de sa nature très lâche"
+  }
+ ],
+ "motifs": [
+  "hoopoe",
+  "rabbit",
+  "lowered-eyes"
+ ],
+ "proposals": [
+  "hoopoe",
+  "rabbit"
+ ],
+ "notes": ""
+}

@@ -1,0 +1,41 @@
+{
+ "id": "r622",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "what": "Вооружённый мужчина, безобразного вида, в позе человека, целующего другого мужчину, красивого и безоружного, с правой рукой на кинжале за боком",
+   "meaning": "Неприятный вид — потому что этот порок есть чудовищное пятно и позорное уродство жизни человека; поцелуй — признак дружбы и доброжелательства, а рука на кинжале, чтобы убить, — следствие ненависти, злобы и предательства; безоружный человек показывает невинность, которая делает пятно предательства заметнее; предатели трусливы в ратном деле и не заботятся о потере чести, лишь бы быть в безопасности от риска для жизни",
+   "what_en": "An armed man of ugly aspect, in the act of kissing another man, handsome and without arms, with his right hand on a dagger behind his hip",
+   "meaning_en": "Unpleasant aspect, because this vice is an enormous stain and an infamous deformity in a man's life; the kiss is a sign of friendship and goodwill, while putting the hand to the dagger in order to kill is an effect of hatred, rancour and treason; the unarmed man shows innocence, which makes the stain of treason appear greater; traitors are cowards in the exercise of arms, not caring to lose their honour provided they are safe from risk to their lives",
+   "what_frtrans": "Un homme armé, d'aspect laid, en train d'embrasser un autre homme, beau et sans armes, avec la main droite sur le poignard, derrière la hanche",
+   "meaning_frtrans": "Aspect déplaisant, parce que ce vice est une tache énorme et une difformité infâme de la vie de l'homme ; le baiser est signe d'amitié et de bienveillance, tandis que mettre la main au poignard pour tuer est l'effet de la haine, de la rancœur et de la trahison ; l'homme désarmé montre l'innocence, qui fait paraître plus grande la tache de la trahison ; les traîtres sont lâches dans l'exercice des armes, ne se souciant pas de perdre l'honneur pour être en sûreté dans le péril de la vie"
+  },
+  {
+   "src_par": [
+    7,
+    8
+   ],
+   "what": "Адская Фурия, нарядно одетая, с маской на лице, слегка приподнятой одной рукой и открывающей отчасти исхудалое и безобразное лицо; у маски светлые и кудрявые волосы; на голове у Фурии тончайшее покрывало, сквозь которое видны змеиные волосы",
+   "meaning": "Фурии — женщины ада, назначенные мучить других, служительницы величайшего зла; прикрытые маской, они обозначают предательство — вредное и горестное деяние, прикрытое видимостью добра; светлые и кудрявые волосы маски — притворные мысли, чтобы прикрыть собственное злодейство и сохранить скрытой беду, которую готовят другим; змеи — сплошь яд и отрава; змеиные волосы, которые видны под небом, показывают, что всякое предательство в конце концов раскрывается и всякая злая мысль становится известной (по слову Христа)",
+   "what_en": "An infernal Fury, becomingly dressed, with a mask over her face, raised somewhat with one hand and revealing in part her gaunt and ugly face; the mask has blond, curly hair; on her head she wears a very fine veil through which her serpentine hair shows",
+   "meaning_en": "The Furies are women in hell, appointed to torment others, ministers of the greatest evil; covered with the mask, they denote treason, a harmful and mournful effect covered with an appearance of good; the blond, curly hair of the mask stands for feigned thoughts, to cover one's own wickedness and keep hidden the calamity they prepare for others; the serpents are all venom and poison; the serpentine hair that appears under the sky shows that every treason is discovered in the end and every evil thought is known (according to the saying of Christ)",
+   "what_frtrans": "Une Furie infernale, vêtue avec soin, avec un masque sur le visage, soulevé un peu d'une main et laissant découvrir en partie le visage décharné et laid ; le masque a les cheveux blonds et bouclés ; sur la tête elle porte un voile très fin à travers lequel transparaissent les cheveux de serpents",
+   "meaning_frtrans": "Les Furies sont des femmes des enfers, destinées aux tourments d'autrui, ministres d'un très grand mal ; couvertes du masque, elles désignent la trahison, effet nuisible et funeste recouvert d'une apparence de bien ; les cheveux blonds et bouclés du masque sont les pensées feintes pour couvrir sa propre scélératesse et tenir cachée la calamité qu'ils préparent à autrui ; les serpents ne sont que venin et poison ; les cheveux de serpents qui apparaissent sous le ciel montrent que toute trahison se découvre à la fin et que toute mauvaise pensée se sait (selon la parole du Christ)"
+  }
+ ],
+ "motifs": [
+  "armor",
+  "dagger",
+  "furies",
+  "mask",
+  "veil",
+  "snake-hair"
+ ],
+ "proposals": [],
+ "notes": "«под небом» в абз. 8 — как в переводе (возможная ошибка it. cielo вместо velo, уже помечена)"
+}

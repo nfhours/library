@@ -95,3 +95,6 @@
 | b22 | r654 | fr [34] | placé près d'une palme | placé près d'un palmier | appresso ad vna palma: щит стоит у дерева; palme — ветвь | внесено |
 | b22 | r656 | en [6] | if she is weak and ignoble, or behind reason, if she is strong and of worth | if it is weak and ignoble, or behind reason, if it is strong and of worth | принятое чтение (RU, FR, помета): слабо чувство, силён разум, а не воля | внесено |
 | b22 | r660 | ru [2] | выплаченным за малую цену | оплаченным малой ценой | pagati con poco prezzo: серебро куплено дёшево, а не выплачено | внесено |
+| b21 | r634 | en [2] | that is to say. | as we may wish to call him. | «che dir vogliamo» — «как нам угодно его называть» (RU и FR верны); «that is to say» — другой смысл | внесено |
+| b21 | r645 | en [25] | bodily virtue. Because of its robust strength, it is written that Admetus | bodily virtue, because of its robust strength. It is written that Admetus | «per la robusta fortezza d'esso» объясняет, почему кабан — добродетель тела, а не почему пишут об Адмете (RU верен) | внесено |
+| b21 | r645 | fr [25] | la vertu corporelle. À cause de la robuste force de celui-ci, on écrit qu'Admète | la vertu corporelle, à cause de la robuste force de celui-ci. On écrit qu'Admète | то же: причина относится к кабану | внесено |

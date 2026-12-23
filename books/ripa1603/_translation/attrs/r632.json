@@ -1,0 +1,44 @@
+{
+ "id": "r632",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "Мужчина с крыльями и всклокоченными волосами, охваченными венцом, с надутыми щеками, с уздой в обеих руках, в свирепой позе",
+   "meaning": "Венец и узда — потому что поэты называют его царём ветров",
+   "what_en": "A man with wings and tousled hair, bound with a crown, with puffed-out cheeks, with a bridle in both hands, in a fierce attitude",
+   "meaning_en": "The crown and the bridle — because the poets call him king of the winds",
+   "what_frtrans": "Un homme avec des ailes et des cheveux ébouriffés, ceints d'une couronne, les joues gonflées, avec un frein dans les deux mains, d'un air farouche",
+   "meaning_frtrans": "La couronne et le frein — parce que les poètes l'appellent roi des vents"
+  },
+  {
+   "src_par": [
+    6,
+    7,
+    8
+   ],
+   "what": "Можно изобразить и так: мужчина в одежде царя, с языком огня на голове, с парусом корабля в одной руке и скипетром в другой",
+   "meaning": "Одежда царя — по Диодору Сицилийскому, он царствовал на островах, которые древние по его имени назвали Эолийскими, и был царём справедливейшим, человечным и благочестивым; парус — он научил мореходов пользоваться парусами; пламя — тщательным наблюдением за языками огня он узнавал, какие ветры должны подуть, и предсказывал их; отсюда басня, что он царь ветров",
+   "what_en": "Another way: a man in the dress of a king, with a flame of fire on his head, with a ship's sail in one hand and a sceptre in the other",
+   "meaning_en": "The dress of a king — according to Diodorus Siculus, he reigned in the islands called by the ancients, after his name, the Aeolian Islands, and was a most just king, humane and pious; the sail — he taught sailors the use of sails; the flame — by diligent observation of the flames of fire he knew which winds were to blow, and he foretold them; hence arose the fable that he was king of the winds",
+   "what_frtrans": "Autre manière : un homme en habit de roi, avec une flamme de feu sur la tête, avec une voile de navire dans une main et un sceptre dans l'autre",
+   "meaning_frtrans": "L'habit de roi — selon Diodore de Sicile, il régna sur les îles que les anciens appelèrent Éoliennes d'après son nom, et fut un roi très juste, humain et pieux ; la voile — il enseigna aux marins l'usage des voiles ; la flamme — par l'observation attentive des flammes du feu, il connaissait les vents qui devaient souffler et les prédisait ; d'où est venue la fable qu'il était roi des vents"
+  }
+ ],
+ "motifs": [
+  "aeolus",
+  "wing",
+  "crown",
+  "puffed-cheeks",
+  "bridle",
+  "flame",
+  "sail",
+  "sceptre"
+ ],
+ "proposals": [
+  "aeolus"
+ ],
+ "notes": ""
+}

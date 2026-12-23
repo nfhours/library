@@ -1,0 +1,58 @@
+{
+ "id": "r624",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "Женщина с весёлым лицом, с алкионой в обеих руках — птицей, сидящей в своём гнезде; другая алкиона летает вокруг её головы",
+   "meaning": "Алкиона вьёт гнездо на берегу моря из косточек и игл мелких рыб, такое прочное, что безопасно даже от ударов меча; у древних египтян она была признаком спокойствия, потому что по природному чутью знает времена и принимается за гнездо, когда видит, что много дней будут стоять тихие и спокойные; отсюда римляне называли «алкионовыми днями» немногие дни, когда не дозволялось идти в суд",
+   "what_en": "A woman with a cheerful face, with a halcyon in both hands, a bird that is inside its nest; another halcyon flies around her head",
+   "meaning_en": "The halcyon makes its nest on the seashore from small bones and spines of very small fish, so strong that it is safe even from sword blows; among the ancient Egyptians it was a sign of tranquillity, because by natural instinct it knows the seasons and sets about making its nest when it sees that many tranquil and quiet days are to continue; hence the Romans called “halcyon days” those few days on which it was not lawful to go to court",
+   "what_frtrans": "Une femme au visage joyeux, avec un alcyon dans les deux mains, oiseau qui est dans son nid ; un autre alcyon vole autour de sa tête",
+   "meaning_frtrans": "L'alcyon fait son nid au bord de la mer d'arêtes et d'épines de très petits poissons, si solide qu'il est à l'abri même des coups d'épée ; chez les anciens Égyptiens il fut signe de tranquillité, parce que, par instinct naturel, il connaît les temps et se met à faire son nid quand il voit que beaucoup de jours tranquilles et paisibles doivent se suivre ; de là les Romains appelaient jours alcyoniens ces quelques jours où il n'était pas permis d'aller en justice"
+  },
+  {
+   "src_par": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "what": "Женщина красивого вида, опирающаяся на корабль, с рогом изобилия в правой руке и складками одежд в левой; на земле ржавый якорь, а на вершине мачты корабля пламя огня",
+   "meaning": "Опирается на корабль — чтобы показать твёрдость и спокойствие, которое состоит в тишине волн; рог изобилия показывает, что спокойствие неба и моря производит изобилие: моря — искусством торговли, неба — природой влияний; якорь, удерживающий корабль в бурях, служит знаком спокойствия, когда его видят применённым к иному употреблению, чем морское; пламя над кораблём — свет святого Эльма, по которому мореплаватели узнают о близком спокойствии",
+   "what_en": "A woman beautiful in aspect, leaning on a ship, with a cornucopia in her right hand and the folds of her garments in her left; on the ground a rusty anchor, and on top of the ship's mast a flame of fire",
+   "meaning_en": "She leans on the ship to show the steadiness and tranquillity that consist in the calm of the waves; the cornucopia shows that the tranquillity of the sky and of the sea produces abundance, the one by the art of trade, the other by the nature of its influences; the anchor, which keeps the ship steady in storms, is a sign of tranquillity when it is seen put to another use than that of the sea; the flame above the ship is the light of Saint Elmo, from which sailors take a sure presage of approaching tranquillity",
+   "what_frtrans": "Une femme belle d'aspect, appuyée contre un navire, avec une corne d'abondance dans la main droite et les plis de ses vêtements dans la gauche ; à terre une ancre rouillée, et en haut du mât du navire une flamme de feu",
+   "meaning_frtrans": "Elle s'appuie contre le navire pour montrer la fermeté et la tranquillité, qui consistent dans le calme des ondes ; la corne d'abondance montre que la tranquillité du ciel et de la mer produit l'abondance, l'une par l'art du commerce, l'autre par la nature des influences ; l'ancre, qui maintient le navire ferme dans les tempêtes, est un signe de tranquillité quand on la voit employée à un autre usage qu'à celui de la mer ; la flamme au-dessus du navire est la lumière de saint Elme, dont les navigants tirent un présage certain de tranquillité prochaine"
+  },
+  {
+   "src_par": [
+    12,
+    13,
+    14
+   ],
+   "what": "На медали Антонина Пия: женщина с рулём в правой руке и двумя колосьями пшеницы в левой",
+   "meaning": "Колосья показывают изобилие зерна, которое можно получить морем в тихое и спокойное время",
+   "what_en": "On the medal of Antoninus Pius: a woman with a rudder in her right hand and two ears of wheat in her left",
+   "meaning_en": "The ears show the abundance of grain that can be had by sea in tranquil and quiet weather",
+   "what_frtrans": "Sur la médaille d'Antonin le Pieux : une femme avec un gouvernail dans la main droite et deux épis de blé dans la gauche",
+   "meaning_frtrans": "Les épis montrent l'abondance de blé que l'on peut avoir par mer en temps tranquille et paisible"
+  }
+ ],
+ "motifs": [
+  "nest",
+  "ship",
+  "cornucopia",
+  "anchor",
+  "mast",
+  "flame",
+  "rudder",
+  "ears-of-grain",
+  "kingfisher"
+ ],
+ "proposals": [],
+ "notes": "абз. 10-11 (Vedi à Sicurezza) — отсылка внутри статьи, не вариант; halcyon возможно свести к kingfisher (зимородок), решает проверка; 'bird' в motifs не нужен если halcyon < bird"
+}

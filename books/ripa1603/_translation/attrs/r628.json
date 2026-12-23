@@ -1,0 +1,56 @@
+{
+ "id": "r628",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Женщина морщинистая и седая, одетая просто в чёрное, с веткой крестовника в руке",
+   "meaning": "Ветка крестовника — потому что цветы этой травы бледного цвета и в самой верхней своей части становятся как бы седыми и опадают",
+   "what_en": "A wrinkled, white-haired woman, dressed simply in black, with a branch of groundsel in her hand",
+   "meaning_en": "The branch of groundsel, because the flowers of this plant are of a pale colour and, in their highest part, become as if hoary and fall",
+   "what_frtrans": "Une femme ridée et chenue, vêtue de noir simplement, avec un rameau de séneçon en main",
+   "meaning_frtrans": "Le rameau de séneçon, parce que les fleurs de cette herbe sont de couleur pâle et que, dans leur partie la plus haute, elles deviennent comme chenues et tombent"
+  },
+  {
+   "src_par": [
+    4,
+    5,
+    6
+   ],
+   "what": "Женщина с седой головой, исхудалая, со множеством морщин на лице, одетая в цвет листьев, когда они потеряли силу, без украшений; с песочными часами, в которых час на исходе, и парой очков в левой руке, другой рукой опирающаяся на посох, указывающая пальцем на эти часы, с одной ногой, поднятой и повисшей над ямой",
+   "meaning": "Старость — возраст человека от пятидесяти до семидесяти лет, весь — упадок; то, что старость уменьшает зрение, силы, честолюбие, красоту и надежды, показывается очками, посохом, одеждой, лицом и часами, которые на исходе, или цветом одежды, схожим с цветом листвы деревьев осенью, или ямой, в которую она вот-вот упадёт; нога над ямой показывает близкую опасность",
+   "what_en": "A woman with a white head, gaunt, with many wrinkles on her face, dressed in the colour of leaves when they have lost their vigour, without ornament; in her left hand an hourglass that is at the end of the hour, and a pair of spectacles; leaning with the other hand on a staff, pointing with her finger at the hourglass, one foot raised and suspended over a grave",
+   "meaning_en": "Old age is the age of man from fifty to seventy years, entirely decline; that old age diminishes sight, strength, ambition, beauty and hopes is shown by the spectacles, the staff, the garment, the face and the hourglass that is at its end, or by the colour of the dress, resembling that of the leaves of trees in autumn, or by the grave into which she is about to fall; the foot over the grave shows the nearby danger",
+   "what_frtrans": "Une femme à la tête chenue, décharnée, avec beaucoup de rides sur le visage, vêtue de la couleur des feuilles quand elles ont perdu leur vigueur, sans ornement ; dans la main gauche un sablier qui est à la fin de l'heure, et une paire de lunettes ; s'appuyant de l'autre main sur un bâton, montrant du doigt ce sablier, un pied levé et suspendu au-dessus d'une fosse",
+   "meaning_frtrans": "La vieillesse est l'âge de l'homme qui va de cinquante à soixante-dix ans, tout entier déclin ; que la vieillesse diminue la vue, les forces, l'ambition, les beautés et les espérances, c'est ce que montrent les lunettes, le bâton, le vêtement, le visage et le sablier qui est à sa fin, ou bien la couleur de la robe semblable à celle des feuillages des arbres en automne, ou bien la fosse dans laquelle elle est sur le point de tomber ; le pied au-dessus de la fosse montre le danger proche"
+  },
+  {
+   "src_par": [
+    7
+   ],
+   "what": "Можно изобразить и так: с колючками в руке или с растением некоторых роз, в большой мере лишённых листьев и поникших",
+   "meaning": "В тексте не толкуется",
+   "what_en": "She can also be depicted thus: with thorns in her hand, or the plant of certain roses that are largely stripped of leaves and languishing",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "On pourra aussi la représenter ainsi : avec des épines en main, ou bien le plant de quelques roses effeuillées en grande partie et languissantes",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "groundsel",
+  "hourglass",
+  "spectacles",
+  "staff",
+  "pointing-hand",
+  "grave-pit",
+  "thorns",
+  "rose"
+ ],
+ "proposals": [
+  "groundsel",
+  "spectacles",
+  "grave-pit"
+ ],
+ "notes": "rose: «растение некоторых роз», почти без листьев (вариант на выбор с колючками)"
+}

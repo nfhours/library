@@ -1,0 +1,24 @@
+{
+ "id": "r618",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Старик, бледный, одетый в оленью шкуру так, что голова оленя служит ему головным убором, а в глазах оленя много перьев красного цвета",
+   "meaning": "Бледный — потому что боязнь делает бледными тех, кто ей подвержен; оленья шкура — потому что олень крайне боязлив: убегая от беды, он, найдя на бегу красные перья, останавливает бег и вертится так, что нередко остаётся пойман (Вергилий)",
+   "what_en": "An old man, pale, dressed in a stag's skin, so that the stag's head forms the headdress, and in the stag's eyes there are many red feathers",
+   "meaning_en": "Pale, because dread makes pale those who have it; the stag's skin, because the stag is a most timid animal: when fleeing from some harm, if in its running it comes upon red feathers, it stops its course and turns about, so that it is often caught (Virgil)",
+   "what_frtrans": "Un vieillard, pâle, vêtu d'une peau de cerf, de sorte que la tête du cerf lui sert de coiffure, et dans les yeux du cerf il y a beaucoup de plumes de couleur rouge",
+   "meaning_frtrans": "Pâle, parce que la crainte rend pâles ceux qui l'éprouvent ; la peau de cerf, parce que le cerf est un animal très craintif : fuyant quelque danger, s'il trouve en courant des plumes rouges, il arrête sa course et tourne sur lui-même de telle façon que souvent il reste pris (Virgile)"
+  }
+ ],
+ "motifs": [
+  "stag-head",
+  "feather"
+ ],
+ "proposals": [],
+ "notes": ""
+}

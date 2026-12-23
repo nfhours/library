@@ -8196,6 +8196,145 @@
      "пальмовое дерево"
     ]
    }
+  },
+  {
+   "id": "groundsel",
+   "ru": "крестовник",
+   "en": "groundsel",
+   "fr": "séneçon",
+   "category": "растение",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "ветка крестовника"
+    ]
+   }
+  },
+  {
+   "id": "spectacles",
+   "ru": "очки",
+   "en": "spectacles",
+   "fr": "lunettes",
+   "category": "предмет",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "пара очков"
+    ]
+   }
+  },
+  {
+   "id": "grave-pit",
+   "ru": "яма",
+   "en": "grave pit",
+   "fr": "fosse",
+   "category": "место и постройка",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "могильная яма"
+    ],
+    "en": [
+     "grave",
+     "pit"
+    ]
+   }
+  },
+  {
+   "id": "severed-hand",
+   "ru": "отсечённая рука",
+   "en": "severed hand",
+   "fr": "main coupée",
+   "category": "черта фигуры",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "отсечена левая рука",
+     "обрубок руки"
+    ]
+   }
+  },
+  {
+   "id": "eurus",
+   "ru": "Эвр",
+   "en": "Eurus",
+   "fr": "Eurus",
+   "category": "персонаж",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "boreas",
+   "ru": "Борей",
+   "en": "Boreas",
+   "fr": "Borée",
+   "category": "персонаж",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "Аквилон"
+    ]
+   }
+  },
+  {
+   "id": "auster",
+   "ru": "Австр",
+   "en": "Auster",
+   "fr": "Auster",
+   "category": "персонаж",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "Нот"
+    ]
+   }
+  },
+  {
+   "id": "hoopoe",
+   "ru": "удод",
+   "en": "hoopoe",
+   "fr": "huppe",
+   "category": "животное",
+   "parent": "bird",
+   "children": []
+  },
+  {
+   "id": "rabbit",
+   "ru": "кролик",
+   "en": "rabbit",
+   "fr": "lapin",
+   "category": "животное",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "emerald",
+   "ru": "изумруд",
+   "en": "emerald",
+   "fr": "émeraude",
+   "category": "предмет",
+   "parent": "jewel",
+   "children": [],
+   "syn": {
+    "ru": [
+     "изумруды"
+    ]
+   }
+  },
+  {
+   "id": "bellerophon",
+   "ru": "Беллерофонт",
+   "en": "Bellerophon",
+   "fr": "Bellérophon",
+   "category": "персонаж",
+   "parent": null,
+   "children": []
   }
  ]
 }

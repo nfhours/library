@@ -1,0 +1,37 @@
+{
+ "id": "r624a",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Женщина, одетая в чёрное, растрёпанная, с тремя молотами в правой руке и сердцем в левой",
+   "meaning": "Чёрная одежда — потому что она носит чёрные и тёмные мысли, которые непрестанно изводят душу и сердце, как молоты беспрерывными ударами; рассыпанные волосы означают мысли, которые рассеиваются и запутываются при умножении горестей и тревог",
+   "what_en": "A woman dressed in black, dishevelled, with three hammers in her right hand and a heart in her left",
+   "meaning_en": "The black dress, because she bears black and gloomy thoughts, which continually wear down the soul and the heart, as hammers would with continual blows; the loose hair signifies the thoughts that scatter and become entangled together in the multiplying of tribulations and troubles",
+   "what_frtrans": "Une femme vêtue de noir, les cheveux dénoués, avec trois marteaux dans la main droite et un cœur dans la gauche",
+   "meaning_frtrans": "L'habit noir, parce qu'elle porte des pensées noires et obscures, qui macèrent continuellement l'âme et le cœur, comme des marteaux par des coups continuels ; les cheveux épars signifient les pensées qui se dissipent et s'enchevêtrent dans la multiplication des tribulations et des peines"
+  },
+  {
+   "src_par": [
+    6
+   ],
+   "what": "Женщина, печальная и удручённая, со связанными руками и ногами; рядом с ней голодный волк в позе, будто хочет её растерзать",
+   "meaning": "В тексте не толкуется",
+   "what_en": "A woman, sad and afflicted, with her hands and feet bound, and beside her a ravenous wolf, in the act of wanting to devour her",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Une femme triste et affligée, les mains et les pieds liés, et à côté d'elle un loup affamé, dans l'attitude de vouloir la dévorer",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "hammer",
+  "heart",
+  "loose-hair",
+  "wolf"
+ ],
+ "proposals": [],
+ "notes": "связанные руки и ноги мотивом не отмечены (нет подходящего: верёвка не названа)"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "r633",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    4,
+    5,
+    6
+   ],
+   "what": "Мужчина с надутыми щеками, с крыльями у плеч, мавританского цвета кожи, с красным солнцем на макушке",
+   "meaning": "Чёрный цвет — по сходству с эфиопами, которые находятся на востоке, откуда он приходит, так его изображали и древние; крылья — знак быстроты ветров; красное солнце на макушке — если Солнце, когда заходит, красное и раскалённое, это показывает, что этот ветер должен задуть в день, который наступает следом",
+   "what_en": "A man with swollen cheeks, with wings at the shoulders, of Moorish complexion, with a red sun on the top of his head",
+   "meaning_en": "Black colour — by similarity to the Ethiopians, who are in the east, from where he comes, and so he was depicted by the ancients; the wings — a sign of the speed of the winds; the red sun on the top of his head — if the Sun, when it sets, is red and fiery, it shows that this wind is to blow on the day that follows",
+   "what_frtrans": "Un homme aux joues gonflées, avec des ailes aux épaules, de carnation mauresque, avec un soleil rouge au sommet de la tête",
+   "meaning_frtrans": "La couleur noire — par ressemblance avec les Éthiopiens, qui sont au levant, d'où il vient, et c'est ainsi que les anciens l'ont représenté ; les ailes — l'indice de la vitesse des vents ; le soleil rouge au sommet de la tête — si le Soleil, quand il se couche, est rouge et enflammé, cela montre que ce vent doit souffler le jour qui vient ensuite"
+  }
+ ],
+ "motifs": [
+  "eurus",
+  "puffed-cheeks",
+  "wing",
+  "sun"
+ ],
+ "proposals": [
+  "eurus"
+ ],
+ "notes": ""
+}

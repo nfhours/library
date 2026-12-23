@@ -1,0 +1,58 @@
+{
+ "id": "r643",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "what": "Девушка, бледная и несколько худая, прекрасного и приятного вида, с венком из цветов на голове, одетая в белое, играющая на кифаре и показывающая, что полна радости, следующая за агнцем посреди луга",
+   "meaning": "Юность — по юности измеряется её торжество и цена, из-за противоположной склонности этого возраста; бледность и радость — признаки поста и покаяния, два особых стража девства; цветы на голове — девство есть не что иное, как цветок, который, едва он сорван, теряет всю прелесть и красоту; агнец — девство достойно хвалы, насколько идёт по стопам Христа, истинного образца девства и истинного Агнца, берущего на Себя грехи мира; зелёный луг — утехи распутной жизни, которая начинается и кончается травой, не имея плода истинного удовлетворения, а лишь видимость, которая засыхает и исчезает; девство попирает эту жизнь с великодушным и радостным духом, и потому она играет на кифаре",
+   "what_en": "A girl, pale and somewhat thin, of fair and graceful appearance, with a wreath of flowers on her head, dressed in white, playing a cithara and appearing full of joy, following a lamb in the middle of a meadow",
+   "meaning_en": "Youth — her triumph and her worth are measured by her youth, owing to the contrary inclination of that age; paleness and joy — signs of fasting and penitence, two particular guardians of virginity; the flowers on her head — virginity is nothing other than a flower, which, as soon as it is picked, loses all its grace and beauty; the lamb — virginity is praiseworthy in so far as it follows in the footsteps of Christ, the true example of virginity and the true Lamb who takes away the sins of the world; the green meadow — the delights of the lascivious life, which begins and ends in grass, having in itself no fruit of true contentment, but only a simple appearance, which then dries up and vanishes; virginity treads this underfoot with a generous and joyful spirit, and for this reason she plays the cithara",
+   "what_frtrans": "Une jeune fille, pâle et un peu maigre, d'aspect beau et gracieux, avec une guirlande de fleurs sur la tête, vêtue de blanc, jouant de la cithare et se montrant pleine d'allégresse, suivant un agneau au milieu d'un pré",
+   "meaning_frtrans": "La jeunesse — c'est par sa jeunesse que se mesurent son triomphe et son prix, à cause de l'inclination contraire de cet âge ; la pâleur et l'allégresse — des indices de jeûne et de pénitence, deux gardiennes particulières de la virginité ; les fleurs sur la tête — la virginité n'est autre chose qu'une fleur, qui, dès qu'elle est cueillie, perd toute sa grâce et sa beauté ; l'agneau — la virginité est digne de louange dans la mesure où elle va suivant les traces du Christ, vrai exemple de la virginité et vrai Agneau qui ôte les péchés du monde ; le pré vert — les délices de la vie lascive, qui commence et finit en herbe, sans aucun fruit de vrai contentement, mais seulement une simple apparence, qui ensuite se dessèche et disparaît ; la virginité la foule aux pieds d'une âme généreuse et joyeuse, et c'est pourquoi elle joue de la cithare"
+  },
+  {
+   "src_par": [
+    8
+   ],
+   "what": "Девушка, ласкающая руками единорога",
+   "meaning": "Это животное, как пишут некоторые, не даёт взять себя иначе как рукой девы",
+   "what_en": "A young girl who strokes a unicorn with her hands",
+   "meaning_en": "This animal, as some write, lets itself be caught only by the hand of a virgin",
+   "what_frtrans": "Une jeune fille qui caresse des mains une licorne",
+   "meaning_frtrans": "Cet animal, comme certains l'écrivent, ne se laisse prendre que par la main d'une vierge"
+  },
+  {
+   "src_par": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "what": "Прекраснейшая девушка, одетая в белую льняную ткань, с венком из изумрудов, венчающим ей голову, обеими руками красиво опоясывающаяся поясом из белой шерсти",
+   "meaning": "Изумруд — знак девства, посвящённый Небесной Венере, которую считали богиней чистой любви; пояс из шерсти — древний обычай: девы опоясывались поясом в знак девства, и женихи развязывали его в первый вечер; белая одежда — чистота, основанная на добрых девических помыслах и на святых делах тела, которые делают душу чистой и прекрасной",
+   "what_en": "A very beautiful young girl, dressed in white linen cloth, with a wreath of emeralds crowning her head, with both hands gracefully girding herself with a girdle of white wool",
+   "meaning_en": "The emerald — a sign of virginity, consecrated to Heavenly Venus, who was believed to be the goddess of pure love; the girdle of wool — an ancient custom: virgins girded themselves with a belt as a sign of virginity, and the bridegrooms used to undo it on the first evening; the white dress — purity, founded on good virginal thoughts and on holy actions of the body, which make the soul spotless and beautiful",
+   "what_frtrans": "Une très belle jeune fille, vêtue de toile de lin blanche, avec une guirlande d'émeraudes qui lui couronne la tête, se ceignant des deux mains, avec une belle grâce, d'une ceinture de laine blanche",
+   "meaning_frtrans": "L'émeraude — un signe de virginité, consacrée à Vénus Céleste, crue déesse de l'amour pur ; la ceinture de laine — une coutume antique : les vierges se ceignaient d'une ceinture en signe de virginité, que les époux avaient coutume de dénouer le premier soir ; le vêtement blanc — la pureté, fondée sur les bonnes pensées virginales et sur les saintes actions du corps, qui rendent l'âme candide et belle"
+  }
+ ],
+ "motifs": [
+  "flower-wreath",
+  "cithara",
+  "lamb",
+  "meadow",
+  "unicorn",
+  "emerald",
+  "belt"
+ ],
+ "proposals": [
+  "emerald"
+ ],
+ "notes": ""
+}

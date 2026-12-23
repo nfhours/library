@@ -1,0 +1,40 @@
+{
+ "id": "r629",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Женщина с крыльями за плечами, в позе бегущей, с ястребом на голове с раскрытыми крыльями",
+   "meaning": "Ястреб с раскрытыми крыльями согласуется со словом Гомера, где великая скорость выражена полётом ястреба",
+   "what_en": "A woman with wings on her shoulders, in the act of running, with a sparrowhawk on her head with its wings open",
+   "meaning_en": "The sparrowhawk with open wings accords with a saying of Homer, where great speed is expressed by the flight of the sparrowhawk",
+   "what_frtrans": "Une femme avec des ailes aux épaules, en train de courir, avec un épervier sur la tête, les ailes ouvertes",
+   "meaning_frtrans": "L'épervier aux ailes ouvertes est conforme à un mot d'Homère, où l'on exprime une grande vélocité par le vol de l'épervier"
+  },
+  {
+   "src_par": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "what": "Женщина в одежде, с крыльями за плечами, с таларами, или сапожками, подобными сапожкам Меркурия, на ногах и со стрелой в правой руке; рядом с ней дельфин и парус",
+   "meaning": "Талары — признак скорости (Вергилий о Меркурии); стрела тоже в своём быстрейшем движении заслуживает упоминания; парус — потому что быстро гонит корабль, дельфин — потому что быстро движет сам себя",
+   "what_en": "A woman in a dress, with wings on her shoulders, wearing talaria, or buskins like those of Mercury, and with an arrow in her right hand; beside her a dolphin and a sail",
+   "meaning_en": "The talaria are a sign of speed (Virgil of Mercury); the arrow too, in its most swift motion, deserves to be remembered; the sail, because it makes the ship go fast, the dolphin, because it moves itself swiftly",
+   "what_frtrans": "Une femme vêtue d'un habit, avec des ailes aux épaules, portant les talonnières, ou brodequins semblables à ceux de Mercure, et une flèche dans la main droite ; près d'elle un dauphin et une voile",
+   "meaning_frtrans": "Les talonnières sont signe de vélocité (Virgile à propos de Mercure) ; la flèche aussi, dans son mouvement très rapide, mérite qu'on en fasse mémoire ; la voile, parce qu'elle fait aller vite le navire, le dauphin, parce qu'il se meut lui-même vivement"
+  }
+ ],
+ "motifs": [
+  "wing",
+  "talaria",
+  "arrow",
+  "dolphin",
+  "sail",
+  "falcon"
+ ],
+ "proposals": [],
+ "notes": "RU «талары, или сапожки» — по переводу; в EN/FR what слово talaria/talonnières"
+}

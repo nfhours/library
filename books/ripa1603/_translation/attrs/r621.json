@@ -1,0 +1,43 @@
+{
+ "id": "r621",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Мужчина, печальный и меланхоличный, одетый в тёмный и мрачный цвет, опоясанный терниями, с головным убором, в котором сердце, пронзённое стрелой, с двумя змеями, которые его обвивают, с грудью открытой и растерзанной грифом, в позе человека, показывающего руками свои страсти и свою муку",
+   "meaning": "В тексте не толкуется",
+   "what_en": "A man, sad and melancholy, dressed in a dark, gloomy colour, girded with thorns, wearing in the headdress a heart pierced by an arrow, with two serpents encircling it, his breast open and torn by a vulture, in the act of showing with his hands his passions and his torment",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Un homme, triste et mélancolique, vêtu d'une couleur sombre et obscure, ceint d'épines, avec, dans la coiffure de la tête, un cœur transpercé d'une flèche, entouré de deux serpents, la poitrine ouverte et déchirée par un vautour, dans l'attitude de montrer de ses mains ses passions et son tourment",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "what": "Мужчина, одетый в жёлтое, с двумя головами: одна — красивой девушки, другая — старика, гордого; с сосудом с огнём в правой руке и другим сосудом с водой в левой, с рукой, выдвинутой вперёд",
+   "meaning": "Жёлтая одежда означает предательство; две головы — две различные страсти: одна склоняется к притворной доброжелательности, другая — к истинной недоброжелательности, которую он таит в сердце, чтобы показать её при случае чужой гибели; два сосуда, с огнём и с водой, учат, что предательство пользуется противоположностями: чем больше предательство, тем большую привязанность и доброжелательность оно показывает; вода и огонь понимаются как благо и зло (Апокалипсис)",
+   "what_en": "A man dressed in yellow, with two heads, one of a pretty young woman and the other of an old man, proud, with a vessel of fire in his right hand and another vessel of water in his left, with his arm stretched forward",
+   "meaning_en": "The yellow garment denotes treason; the two heads show two distinct passions, one inclining to feigned goodwill, the other to true ill will, which he keeps hidden in his heart in order to reveal it on the occasion of another's ruin; the two vessels, one of fire and the other of water, teach that treason makes use of opposites: the greater the treason is to be, the greater the affection and goodwill it shows; water and fire are taken for good and evil (Apocalypse)",
+   "what_frtrans": "Un homme vêtu de jaune, avec deux têtes, l'une d'une belle jeune personne et l'autre d'un vieillard orgueilleux, avec un vase de feu dans la main droite et un autre vase d'eau dans la gauche, le bras tendu en avant",
+   "meaning_frtrans": "Le vêtement jaune désigne la trahison ; les deux têtes montrent deux passions distinctes, l'une qui incline à une bienveillance feinte, l'autre à une malveillance véritable, qu'il tient cachée dans le cœur pour la montrer à l'occasion de la ruine d'autrui ; les deux vases, l'un de feu et l'autre d'eau, enseignent que la trahison se sert de contraires : plus la trahison doit être grande, plus elle montre grande l'affection et la bienveillance ; l'eau et le feu se prennent pour le bien et pour le mal (Apocalypse)"
+  }
+ ],
+ "motifs": [
+  "thorns",
+  "heart",
+  "arrow",
+  "snake",
+  "vulture",
+  "two-heads",
+  "fire-vessel",
+  "water"
+ ],
+ "proposals": [],
+ "notes": "сомнительно: breast (грудь открыта и растерзана грифом, сердца в груди нет); статья содержит второй заголовок «Tradimento» (абз. 3), он учтён вторым вариантом"
+}

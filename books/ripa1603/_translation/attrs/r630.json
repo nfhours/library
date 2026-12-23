@@ -1,0 +1,50 @@
+{
+ "id": "r630",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "what": "Женщина, вооружённая и одетая в красное, с обнажённым кинжалом в правой руке, кусающая палец левой; рядом с ней лев, раненый дротиком, который виден в ране, лев в устрашающей позе",
+   "meaning": "Кинжал показывает тот самопроизвольный порыв воли, который спешит отомстить за обиды пролитием крови, и потому же её одевают в красное; вооружённая — потому что собственными силами человек легко мстит за обиды; палец она кусает, потому что склонный мстить ради более прочной памяти пользуется самопроизвольным злом, которое причиняет сам себе, в память о насильственном зле от других; лев, будучи ранен, удивительно запоминает ударившего и не упускает случая отомстить (рассказ Пьерио; так египтяне изображали льва для обозначения мести)",
+   "what_en": "A woman, armed and dressed in red, with a bare dagger in her right hand, biting a finger of her left; beside her a lion wounded with a dart, which is seen in the wound, the lion in a frightening posture",
+   "meaning_en": "The dagger shows that spontaneous act of the will which runs to avenge injuries by the shedding of blood, and for this reason she is also dressed in red; armed, because by means of one's own strength a man can easily avenge offences; she bites her finger because one who is inclined to take vengeance, in order to have a more lasting memory, makes use of the spontaneous harm that one does to oneself, in memory of the violent harm suffered from others; the lion, when wounded, marvellously notes the one who struck it and never lets slip an occasion to take vengeance (Pierio's story; the Egyptians depicted the lion in this manner for vengeance)",
+   "what_frtrans": "Une femme armée et vêtue de rouge, avec un poignard nu dans la main droite, se mordant un doigt de la gauche ; à côté d'elle un lion blessé d'un dard, que l'on voit dans la blessure, le lion dans une attitude effrayante",
+   "meaning_frtrans": "Le poignard montre cet acte spontané de la volonté qui court venger les injures par l'effusion du sang, et c'est pourquoi elle se vêt aussi de rouge ; armée, parce que c'est par ses propres forces que l'homme peut facilement venger les offenses ; elle se mord le doigt parce que celui qui est enclin à se venger, pour avoir une mémoire plus stable, se sert du mal spontané qu'il se fait à lui-même, en mémoire du mal violent éprouvé par la force des autres ; le lion, étant blessé, observe admirablement celui qui l'a frappé et ne laisse jamais passer l'occasion de se venger (récit de Pierio ; les Égyptiens représentaient le lion de cette façon pour la vengeance)"
+  },
+  {
+   "src_par": [
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "what": "Женщина, вооружённая, с пламенем огня над шлемом, с отсечённой левой рукой; с глазами, устремлёнными на обрубок руки, со смятенным видом, показывающим печаль и ярость, с кинжалом в другой руке, словно собирающаяся ударить, одетая в красное; рядом с ней ворон со скорпионом во рту, который жалит ворона в шею кончиком хвоста",
+   "meaning": "Доспехи показывают, что доблесть и крепость тела необходимы для мести за полученный вред; огонь — признак движения и кипения крови вокруг сердца от гнева и желания мести, чему соответствует смятенный вид; она смотрит на обрубок руки, потому что ничто так не побуждает к мести, как свежая память о полученном вреде; ворон, ужаленный скорпионом, — образ мести, из которого Альциато сделал свою эмблему",
+   "what_en": "A woman, armed, with a flame of fire above her helmet, her left hand cut off; her eyes fixed on the stump of the arm, showing with her troubled aspect melancholy and rage; in her other hand a dagger, in the act of wanting to strike; dressed in red; beside her a raven with a scorpion in its mouth, which stings the raven in the neck with the point of its tail",
+   "meaning_en": "The armour shows that valour and strength of body are necessary for the vengeance of injuries received; the fire is a sign of the motion and boiling of the blood around the heart, from anger and from appetite for vengeance, to which the troubled aspect corresponds; she looks at the stump of the arm because nothing encourages more to vengeance than the fresh memory of injuries received; the raven stung by the scorpion is the image of vengeance from which Alciato drew an emblem",
+   "what_frtrans": "Une femme armée, avec une flamme de feu au-dessus du heaume, la main gauche coupée ; les yeux fixés sur le tronçon du bras, montrant par son aspect troublé mélancolie et rage ; dans l'autre main un poignard, dans l'attitude de vouloir frapper ; vêtue de rouge ; à côté d'elle un corbeau avec un scorpion dans le bec, qui pique le corbeau au cou de la pointe de sa queue",
+   "meaning_frtrans": "L'armure montre que la valeur et la force du corps sont nécessaires à la vengeance des dommages reçus ; le feu est signe du mouvement et de la ferveur du sang autour du cœur, par colère et par désir de vengeance, à quoi correspond l'aspect troublé ; elle regarde le tronçon du bras parce qu'il n'est rien qui encourage davantage à la vengeance que le souvenir frais des dommages reçus ; le corbeau piqué par le scorpion est l'image de la vengeance dont Alciat a tiré un emblème"
+  }
+ ],
+ "motifs": [
+  "dagger",
+  "lion",
+  "javelin",
+  "hand-to-mouth",
+  "helmet",
+  "flame",
+  "severed-hand",
+  "raven",
+  "scorpion"
+ ],
+ "proposals": [
+  "severed-hand"
+ ],
+ "notes": "hand-to-mouth: кусает палец левой руки"
+}

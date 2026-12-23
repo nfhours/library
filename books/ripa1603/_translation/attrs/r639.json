@@ -1,0 +1,58 @@
+{
+ "id": "r639",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "what": "Женщина с книгой в правой руке, а в другой — с жезлом и зажжённым светильником; на земле журавль, держащий камень ногой",
+   "meaning": "Книга — бдительность души: усваивая науки, человек становится бдительным и пробуждённым ко всем случайностям судьбы; жезл будит заснувшее тело, как книга и размышление будят сонные души; журавли учат, что нужно быть бдительным, оберегая самого себя и собственную жизнь (один держит камень поджатой ногой, а остальные, пока камень не падает, уверены, что их охраняет бдительность товарищей); светильник показывает, что бдительность понимается собственно в то время, которое наиболее подходит для покоя и сна",
+   "what_en": "A woman with a book in her right hand and in the other a wand and a lit lamp; on the ground a crane holding a stone with its foot",
+   "meaning_en": "The book — the vigilance of the soul: by learning the sciences, a man becomes vigilant and awake to all the encounters of fortune; the wand wakes the sleeping body, as the book and contemplation wake drowsy spirits; the cranes teach that one must stay vigilant on guard of oneself and of one's own life (one of them holds a stone with its foot drawn up, and the others, as long as the stone does not fall, are safe, being guarded by the vigilance of their companions); the lamp shows that vigilance is properly understood in the time that is most suited to rest and sleep",
+   "what_frtrans": "Une femme avec un livre dans la main droite et, dans l'autre, une baguette et une lampe allumée ; à terre une grue qui soutient une pierre avec le pied",
+   "meaning_frtrans": "Le livre — la vigilance de l'âme : en apprenant les sciences, l'homme devient vigilant et éveillé à toutes les rencontres de la fortune ; la baguette éveille le corps assoupi, comme le livre et la contemplation éveillent les esprits somnolents ; les grues enseignent qu'il faut rester vigilant à la garde de soi-même et de sa propre vie (l'une d'elles tient une pierre avec le pied replié, et les autres, tant que la pierre ne tombe pas, sont sûres d'être gardées par la vigilance de leurs compagnes) ; la lampe montre que la vigilance s'entend proprement dans le temps qui convient le plus au repos et au sommeil"
+  },
+  {
+   "src_par": [
+    7,
+    8,
+    9
+   ],
+   "what": "Женщина, одетая в белое, с петухом и со светильником в руке",
+   "meaning": "Петух просыпается в ночные часы для своего пения и никогда не перестаёт повиноваться тайным наставлениям природы; так он учит людей бдительности; светильник показывает то же самое: мы пользуемся им, чтобы тьма не мешала похвальным делам",
+   "what_en": "A woman dressed in white, with a cock and with a lamp in her hand",
+   "meaning_en": "The cock wakes at the hours of the night for the exercise of his crowing, and never fails to obey the hidden teachings of nature; so he teaches men vigilance; the lamp shows this same thing, since we use it so that darkness may not be an obstacle to praiseworthy actions",
+   "what_frtrans": "Une femme vêtue de blanc, avec un coq et une lampe à la main",
+   "meaning_frtrans": "Le coq s'éveille aux heures de la nuit pour l'exercice de son chant et ne manque jamais d'obéir aux enseignements cachés de la nature ; ainsi il enseigne aux hommes la vigilance ; la lampe montre cela même, étant employée par nous afin que les ténèbres ne soient pas un obstacle aux actions louables"
+  },
+  {
+   "src_par": [
+    11,
+    12,
+    13
+   ],
+   "what": "Женщина, стоящая на ногах, с колокольчиком в руке, а рядом с ней лев в позе спящего с открытыми глазами",
+   "meaning": "Колокол — священное орудие, изобретённое, чтобы будить не только души от сна заблуждений покаянием, к которому он приглашает, призывая нас в храм, но и тела — с площадей и от удобств сна; лев — у египтян знак бдительности, потому что, как рассказывает Пьерио, он никогда не открывает глаза вполне, кроме как когда засыпает; его изображали у дверей храмов, показывая, что в церкви надо бодрствовать душой в молитвах, хотя тело, кажется, спит для дел мира",
+   "what_en": "A woman standing upright, with a little bell in her hand, and with a lion close by, in the act of sleeping with open eyes",
+   "meaning_en": "The bell — a sacred instrument, invented to wake the souls from the sleep of errors with penance, to which it invites us by calling us to the temple, no less than to wake the bodies from the squares and from the comforts of sleeping; the lion — a sign of vigilance among the Egyptians, because, as Pierio Valeriano relates, it never opens its eyes fully, except when it falls asleep; they represented it at the doors of temples, showing that in church one must stay awake in spirit in prayers, even if the body seems to sleep to the actions of the world",
+   "what_frtrans": "Une femme debout, avec une clochette à la main, et avec un lion près d'elle, en train de dormir les yeux ouverts",
+   "meaning_frtrans": "La cloche — un instrument sacré, inventé pour éveiller non moins les âmes du sommeil des erreurs par la pénitence à laquelle elle nous invite en nous appelant au temple, que les corps des places et des commodités du sommeil ; le lion — chez les Égyptiens l'indice de la vigilance, parce que, comme le raconte Pierio Valeriano, il n'ouvre jamais tout à fait bien les yeux, sauf quand il s'endort ; ils le figuraient aux portes des temples, montrant qu'à l'église il faut veiller de l'esprit dans les prières, bien que le corps semble dormir aux actions du monde"
+  }
+ ],
+ "motifs": [
+  "book",
+  "wand",
+  "lamp",
+  "crane",
+  "stone",
+  "rooster",
+  "bell",
+  "lion",
+  "open-eyes"
+ ],
+ "proposals": [],
+ "notes": ""
+}

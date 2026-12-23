@@ -1,0 +1,113 @@
+{
+ "id": "r646",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "what": "На медали Александра: женщина красивая, вооружённая, мужественного вида, с миром в одной руке и копьём в другой",
+   "meaning": "Мир и копьё — добродетель владычествует над всем миром; вооружённая — потому что она непрестанно сражается с пороком; мужественный вид — её имя происходит от «муж» (viro) или «силы» (viribus), и она показывает мужество, подобающее добродетельному",
+   "what_en": "On the medal of Alexander: a beautiful woman, armed, of manly aspect, with the world in one hand and a lance in the other",
+   "meaning_en": "The world and the lance — virtue rules the whole world; armed — because she continually fights against vice; the manly aspect — her name comes from man (viro) or from strength (viribus), and she shows the fortitude that befits the virtuous",
+   "what_frtrans": "Sur la médaille d'Alexandre : une belle femme, armée, d'aspect viril, avec le monde dans une main et une lance dans l'autre",
+   "meaning_frtrans": "Le monde et la lance — la vertu domine le monde entier ; armée — parce qu'elle combat continuellement le vice ; l'aspect viril — son nom vient de l'homme (viro) ou des forces (viribus), et elle montre la force qui convient au vertueux"
+  },
+  {
+   "src_par": [
+    7,
+    8
+   ],
+   "what": "На медали Домициана, Галлиена и на медали Гальбы: женщина наподобие амазонки, со шлемом, паразонием, то есть широким мечом без острия, и с копьём, ставящая ногу на шлем или на мир",
+   "meaning": "В тексте не толкуется",
+   "what_en": "On the medal of Domitian, Gallienus, and on that of Galba: a woman in the manner of an Amazon, with a helmet, a parazonium, which is a broad sword without a point, and a lance, resting her foot on a helmet or else on a globe",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Sur la médaille de Domitien, Gallien et sur celle de Galba : une femme à la manière d'une Amazone, avec le casque, le parazonium, qui est une épée large sans pointe, et avec la lance, posant le pied sur un casque, ou bien sur un monde",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "what": "На медали Луция Вера: Беллерофонт, прекраснейший юноша верхом на Пегасе, с дротиком в руке, убивающий Химеру",
+   "meaning": "Беллерофонт — добродетель; Химера — многообразное разнообразие пороков, которое он убивает, его имя по этимологии означает убийство пороков; стихи Альциато — что советом и добродетелью побеждается химера, то есть надменные чудовища пороков; юным и прекрасным его изображают потому, что добродетель поистине прекраснейшая и ей свойственно привлекать к себе души",
+   "what_en": "On the medal of Lucius Verus: Bellerophon, a most handsome youth on horseback on Pegasus, with a dart in his hand, killing the Chimera",
+   "meaning_en": "Bellerophon — virtue; the Chimera — a many-shaped variety of vices, which Bellerophon kills, his name, from its etymology, meaning the killing of vices; the verses of Alciato — that by counsel and by virtue the chimera is overcome, that is, the proud monsters of the vices; he is depicted young and beautiful because virtue is truly most beautiful, and it is her own property to draw spirits to herself",
+   "what_frtrans": "Sur la médaille de Lucius Verus : Bellérophon, très beau jeune homme à cheval sur Pégase, un dard à la main, tuant la Chimère",
+   "meaning_frtrans": "Bellérophon — la vertu ; la Chimère — une variété multiforme de vices, que Bellérophon tue, son nom, d'après son étymologie, voulant dire mise à mort des vices ; les vers d'Alciat — que par le conseil et par la vertu on surmonte la chimère, c'est-à-dire les monstres orgueilleux des vices ; on le représente jeune et beau, parce que la vertu est vraiment très belle, et qu'il lui est propre d'attirer à soi les âmes"
+  },
+  {
+   "src_par": [
+    16,
+    17,
+    18
+   ],
+   "what": "Женщина, одетая в золото, исполненная величия, с копьём в правой руке и с рогом изобилия, полным разных плодов, в левой, с черепахой под ногами",
+   "meaning": "Золотая одежда — достоинство добродетели, которая украшает и облагораживает всего человека; копьё — она непрестанно нападает на порок, повергает его и преследует",
+   "what_en": "A woman dressed in gold, full of majesty, with a spear in her right hand and in her left a cornucopia full of various fruits, with a tortoise under her feet",
+   "meaning_en": "The dress of gold — the worth of virtue, which adorns and ennobles the whole man; the spear — she continually assails and strikes down vice, and pursues it",
+   "what_frtrans": "Une femme vêtue d'or, pleine de majesté, avec une lance dans la main droite et dans la gauche une corne d'abondance pleine de fruits variés, avec une tortue sous les pieds",
+   "meaning_frtrans": "Le vêtement d'or — le prix de la vertu, qui orne et ennoblit l'homme tout entier ; la lance — elle attaque et abat continuellement le vice, et le poursuit"
+  },
+  {
+   "src_par": [
+    20,
+    21,
+    22,
+    23,
+    24
+   ],
+   "what": "Крылатая девушка, скромно одетая, увенчанная лавром, с ветвью дуба в руке, с девизом на подоле одежды «MEDIO. TVTISSIMA.»",
+   "meaning": "Дуб — как дуб неподвижно противостоит натиску бурь, так добродетель остаётся неподвижной перед всеми противодействиями враждебных событий; лавр — значение то же, что в следующей фигуре; девиз — от одной добродетели зависят лишь те действия, которые имеют свои крайности, словно рвы, куда человек падает, сходя со своего прямого пути",
+   "what_en": "A winged young girl, modestly dressed, crowned with laurel, with a branch of oak in her hand, with a motto on the hem of her dress: “MEDIO. TVTISSIMA.”",
+   "meaning_en": "The oak — as the oak resists the assaults of storms unmoved, so virtue remains unmoved against all the oppositions of adverse events; the laurel — its meaning is the same as in the following figure; the motto — those actions alone depend on virtue which have their extremity, which are like ditches where man falls and sinks, falling from his straight path",
+   "what_frtrans": "Une jeune fille ailée, modestement vêtue, couronnée de laurier, avec un rameau de chêne en main, avec une devise sur l'ourlet du vêtement : « MEDIO. TVTISSIMA. »",
+   "meaning_frtrans": "Le chêne — comme le chêne résiste immobile aux assauts des tempêtes, ainsi la vertu reste immobile devant toutes les oppositions des événements contraires ; le laurier — sa signification est la même que dans la figure suivante ; la devise — ces actions seules dépendent de la vertu qui ont leurs extrémités, lesquelles sont comme des fossés où l'homme tombe et s'enfonce en tombant de son droit chemin"
+  },
+  {
+   "src_par": [
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33
+   ],
+   "what": "Красивая и привлекательная девушка с крыльями за плечами, с копьём в правой руке и лавровым венцом в левой, с солнцем на груди",
+   "meaning": "Юность — она никогда не стареет, всегда становится сильнее и крепче, так как её поступки образуют навыки и длятся столько, сколько жизнь людей; красота — добродетель есть величайшее украшение души; крылья — добродетели свойственно подниматься в полёт над общим обычаем простых людей, и кто через добродетель становится славным, тот возносится к небу, потому что становится подобным Богу; солнце — как с неба оно освещает землю, так добродетель сердца защищает свои способности, дающие движение и силу всему телу, и освещает, согревает и укрепляет его; Христос назван солнцем справедливости, и кто носит Его в сердце, тот имеет главное украшение истинной добродетели; лавровый венок — как лавр всегда зелёный и никогда не поражается молнией, так добродетель всегда проявляет силу и не бывает побеждена никаким противником; копьё — знак превосходства, а также сила и власть над пороком",
+   "what_en": "A beautiful and graceful girl, with wings on her shoulders, with a spear in her right hand and a crown of laurel in her left, with a sun on her breast",
+   "meaning_en": "Youth — she never grows old, but becomes ever more vigorous and strong, since her acts constitute the habits, and these last as long as the lives of men; beauty — virtue is the greatest ornament of the spirit; the wings — it is proper to virtue to rise in flight above the common practice of vulgar men, and he who becomes illustrious through virtue rises to heaven, because he becomes like God; the sun — as the sun from heaven illuminates the earth, so virtue defends from the heart its regulated powers, which give motion and vigour to our whole body, and illuminates, warms and strengthens it; Christ is called in Holy Scripture the sun of justice, and whoever carries Him in the heart has the principal ornament of true virtue; the wreath of laurel — as the laurel is always green and is never struck by lightning, so virtue always shows vigour and is never beaten down by any adversary; the spear — a sign of superiority, and also the strength and the power she has over vice",
+   "what_frtrans": "Une jeune fille belle et gracieuse, avec des ailes aux épaules, avec une lance dans la main droite et une couronne de laurier dans la gauche, avec un soleil sur la poitrine",
+   "meaning_frtrans": "La jeunesse — elle ne vieillit jamais, mais devient toujours plus vigoureuse et forte, puisque ses actes constituent les habitus et durent autant que la vie des hommes ; la beauté — la vertu est le plus grand ornement de l'âme ; les ailes — il est propre à la vertu de s'élever en vol au-dessus de l'usage commun des hommes vulgaires, et s'élève au ciel celui qui par la vertu devient illustre, parce qu'il devient semblable à Dieu ; le soleil — comme du ciel il éclaire la terre, ainsi du cœur la vertu défend ses puissances réglées pour donner le mouvement et la vigueur à tout notre corps, et l'illumine, l'échauffe et le fortifie ; le Christ est appelé dans l'Écriture sainte soleil de justice, et celui qui Le porte dans le cœur a l'ornement principal de la vraie vertu ; la guirlande de laurier — comme le laurier est toujours vert et n'est jamais touché par la foudre, ainsi la vertu montre toujours de la vigueur et n'est jamais abattue par aucun adversaire ; la lance — un signe de supériorité, et aussi la force et la puissance qu'elle a sur le vice"
+  }
+ ],
+ "motifs": [
+  "globe",
+  "spear",
+  "helmet",
+  "sword",
+  "bellerophon",
+  "pegasus",
+  "chimera",
+  "javelin",
+  "cornucopia",
+  "fruit",
+  "tortoise",
+  "wing",
+  "laurel-crown",
+  "oak-branch",
+  "sun"
+ ],
+ "proposals": [
+  "bellerophon"
+ ],
+ "notes": ""
+}

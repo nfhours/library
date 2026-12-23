@@ -1,0 +1,25 @@
+{
+ "id": "r642",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "Женщина вооружённая, с кривой саблей на левом боку, с палкой в правой руке, левой держащая мальчика и бьющая его",
+   "meaning": "Насилие — сила, применяемая против менее могущественных, и потому её изображают вооружённой для нападения на слабого мальчика, лишённого помощи с какой-либо стороны",
+   "what_en": "An armed woman, with a scimitar at her left side, with a stick in her right hand, holding a boy with her left and striking him",
+   "meaning_en": "Violence is the force that is employed against the less powerful, and for this reason she is depicted armed for the assault upon a weak boy, without help from any side",
+   "what_frtrans": "Une femme armée, avec un cimeterre au flanc gauche, un bâton dans la main droite, tenant de la gauche un jeune garçon et le frappant",
+   "meaning_frtrans": "La violence est la force que l'on emploie contre les moins puissants, et c'est pourquoi on la représente armée pour attaquer un jeune garçon faible et sans aide d'aucune part"
+  }
+ ],
+ "motifs": [
+  "armor",
+  "scimitar",
+  "stick",
+  "child"
+ ],
+ "proposals": [],
+ "notes": ""
+}

@@ -1,0 +1,24 @@
+{
+ "id": "r627",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Старуха, красная и смеющаяся, одетая в цвет засохших роз, с сосудом для питья, полным вина, в руке; рядом с ней пантера",
+   "meaning": "Старая — потому что избыток вина делает так, что люди быстро стареют и слабеют; пантера показывает, что пьяницы неистовы, жестоких и свирепых нравов, как пантеры, которые, по Аристотелю, никогда не приручаются",
+   "what_en": "An old woman, red and laughing, dressed in the colour of dried roses, with a drinking vessel full of wine in her hand; beside her a panther",
+   "meaning_en": "Old, because too much wine makes men grow old quickly and become weak; the panther shows that drunkards are furious, of cruel and fierce habits, as panthers are, which, according to Aristotle, are never tamed",
+   "what_frtrans": "Une vieille femme, rouge et riante, vêtue de la couleur des roses sèches, avec un vase à boire plein de vin en main ; à côté d'elle une panthère",
+   "meaning_frtrans": "Vieille, parce que trop de vin fait que les hommes vieillissent vite et deviennent faibles ; la panthère montre que les ivrognes sont furieux, de mœurs cruelles et féroces, comme les panthères, qui, selon Aristote, ne s'apprivoisent jamais"
+  }
+ ],
+ "motifs": [
+  "cup",
+  "panther"
+ ],
+ "proposals": [],
+ "notes": "cup: в тексте «сосуд для питья»"
+}

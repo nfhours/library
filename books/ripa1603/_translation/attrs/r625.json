@@ -1,0 +1,43 @@
+{
+ "id": "r625",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "Нагой мужчина, со львиной шкурой вокруг тела, опоясанный большой змеёй, которой он руками сжимает горло и душит её; рядом с ним лиса, пойманная в сеть",
+   "meaning": "Доблесть — соединение добродетели тела и души; львиная шкура — потому что лев смел в нападении и могуч в доведении до конца трудных дел; змея, которую он убивает руками, показывает, что добродетель тела превозмогает чужую силу; добродетелью души он преграждает пути хитрости и с удивительным предвидением держит её так, что она не может никому вредить; древние изображали доблесть в образе Геркулеса и называли её именем добродетели",
+   "what_en": "A naked man, with a lion's skin about him, girded by a great serpent, whose throat he grips with his hands, choking it; beside him a fox caught in a net",
+   "meaning_en": "Valour is a union of the virtue of the body and of the spirit; the lion's skin, because the lion is bold in seizing and powerful in bringing to an end difficult enterprises; the serpent that he kills with his hands shows that the virtue of the body overcomes the strength of others; with the virtue of the spirit he blocks the paths of cunning and, with marvellous foresight, holds it in such a way that it cannot harm anyone; the ancients represented valour in the image of Hercules and called it by the name of virtue",
+   "what_frtrans": "Un homme nu, avec une peau de lion autour de lui, ceint d'un grand serpent dont il serre et étouffe la gorge de ses mains ; près de lui un renard pris au filet",
+   "meaning_frtrans": "La valeur est une conjonction de la vertu du corps et de celle de l'âme ; la peau de lion, parce que le lion est audacieux à saisir et puissant à mener à terme des entreprises difficiles ; le serpent qu'il tue de ses mains montre que la vertu du corps surmonte la force d'autrui ; par la vertu de l'âme il barre le passage à la ruse et, avec une admirable prévoyance, fait en sorte qu'elle ne puisse nuire à personne ; les anciens figurèrent la valeur dans l'image d'Hercule et l'appelaient du nom de vertu"
+  },
+  {
+   "src_par": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "what": "Мужчина зрелого возраста, одетый в золото, с лавровым венком и скипетром в правой руке; левой он ласкает льва, который прислоняется к его левому боку",
+   "meaning": "Зрелый возраст — потому что он сам собой несёт мужество души и крепость тела, и как золото очищается в огне, так совершенство человека приобретается в огне ненависти, питаемой завистью или судьбой; скипетр — потому что доблести по праву полагаются правления и владения; лавровый венец, который всегда сохраняет зелень, не бледнея, показывает долг доблестного человека (Гораций); лев, которого он ласкает, показывает, что дело истинной доблести — уметь покорять души свирепых и звероподобных людей, располагая их к доброжелательству и отучая от злых нравов и неприятных манер",
+   "what_en": "A man of mature age, dressed in gold, with a wreath of laurel and a sceptre in his right hand; with his left he caresses a lion, which leans against his left side",
+   "meaning_en": "Mature age, because it brings with it of itself fortitude of spirit and robustness of body, and as gold is refined in the flames, so the perfection of man is acquired in the flames of hatreds nourished by envy or by fortune; the sceptre, because governments and lordships are rightly due to valour; the crown of laurel, which always keeps its green without growing pale, shows the duty of the valorous man (Horace); the lion that he caresses shows that it is the work of true valour to know how to win the spirits of fierce and bestial men, provoking them to goodwill and stripping them of their wicked habits and unpleasant manners",
+   "what_frtrans": "Un homme d'âge viril, vêtu d'or, avec une guirlande de laurier et un sceptre dans la main droite ; de la gauche il caresse un lion qui s'appuie contre son flanc gauche",
+   "meaning_frtrans": "L'âge viril, parce qu'il apporte d'ordinaire de lui-même la force de l'âme et la robustesse du corps, et comme l'or s'affine dans les flammes, ainsi la perfection de l'homme s'acquiert dans les flammes des haines nourries par l'envie ou par la fortune ; le sceptre, parce que les gouvernements et les seigneuries sont dus de droit à la valeur ; la couronne de laurier, qui garde toujours sa verdeur sans pâlir, montre le devoir de l'homme valeureux (Horace) ; le lion qu'il caresse montre que c'est l'œuvre d'une vraie valeur de savoir gagner les esprits des hommes fiers et bestiaux, en les provoquant à la bienveillance et en les dépouillant de leurs mœurs malignes et de leurs manières déplaisantes"
+  }
+ ],
+ "motifs": [
+  "nudity",
+  "snake",
+  "fox",
+  "net",
+  "laurel-crown",
+  "sceptre",
+  "lion"
+ ],
+ "proposals": [],
+ "notes": "hercules: [3] «древние изображали доблесть в образе Геркулеса» — не привязан"
+}
