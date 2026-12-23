@@ -1,0 +1,38 @@
+{
+ "id": "r589",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Женщина, одетая в золото, с пучком колосьев пшеницы в правой руке и несколькими гроздьями винограда в левой; из её грудей брызжет молоко",
+   "meaning": "Рипа этот образ не толкует",
+   "what_en": "A woman dressed in gold, with a bunch of ears of wheat in her right hand and some bunches of grapes in her left; milk spurting from her breasts",
+   "meaning_en": "Ripa does not explain this image",
+   "what_frtrans": "Femme vêtue d'or, avec un bouquet d'épis de blé dans la main droite et quelques grappes de raisin dans la gauche ; du lait jaillissant de ses mamelles",
+   "meaning_frtrans": "Ripa n'explique pas cette image"
+  }
+ ],
+ "motifs": [
+  "ears-of-grain",
+  "grapes",
+  "breast"
+ ],
+ "proposals": [
+  {
+   "id": "milk",
+   "ru": "молоко",
+   "en": "milk",
+   "fr": "lait",
+   "category": "предмет",
+   "parent": null,
+   "syn": {
+    "ru": [],
+    "en": [],
+    "fr": []
+   },
+   "what_text": "[2]: gettando latte dalle mammelle"
+  }
+ ],
+ "notes": "Статья из одного абзаца, без толкования. Золото (одежда) — материал/цвет, id gold не ставил (сомнительно). Пшеница: в словаре только ears-of-grain (колосья), отдельного wheat нет. breast: грудь без «обнажённой» (текст не говорит)."
+}

@@ -89,12 +89,14 @@ const ok = (n, c, x) => { if (!c) bad++; console.log((c ? 'ok   ' : 'FAIL ') + n
     // карточка с гравюрой
     await open('#/ripa1603/r184');
     const c = await p.evaluate(() => ({ h1: (document.querySelector('.ic-head .ic-h-fr') || {}).textContent, ru: (document.querySelector('.ic-head .ic-h-ru') || {}).textContent,
-      img: (document.querySelector('.ic-figs img') || {}).naturalWidth || 0, sec: (document.querySelector('.ic-sec h3') || {}).textContent,
+      img: (document.querySelector('.ic-figs img') || {}).naturalWidth || 0, sec: (document.querySelector('.ic-sec:has(.ic-text) h3') || {}).textContent,   // раздел перевода (перед ним может стоять «Что изображено»)
+      what: [...document.querySelectorAll('.ic-sec:not(:has(.ic-text)) .ic-attrs > li > b')].map(x => x.textContent),
       first: (document.querySelector('.ic-sec .ic-text > *') || {}).tagName, subs: [...document.querySelectorAll('.ic-sec .ic-text h3.ic-subhead')].map(x => x.textContent),
       lit: /\[\?/.test((document.querySelector('.ic-sec .ic-text') || {}).textContent || ''), pg: (document.querySelector('.ic-rbar-pos-pg') || {}).textContent }));
     ok('card r184: Eternità / Вечность, p. 138', c.h1 === 'Eternità' && c.ru === 'Вечность' && /138/.test(c.pg), c);
     ok('card r184: engraving loads', c.img > 0);
     ok('card r184: «Перевод», no duplicate title subhead, § subheads as h3', c.sec === 'Перевод' && c.first === 'P' && c.subs.length >= 1 && c.subs.every(s => s === 'Вечность' || s.length > 0), c);
+    ok('card r184: «Что изображено» = attrs (этап 4а)', c.what.length === (byId.r184.attrs || []).length && c.what.every((w, k) => w === byId.r184.attrs[k].what), c.what.length);
     ok('card r184: [?N] rendered as °', !c.lit && (await p.evaluate(() => document.querySelectorAll('.ic-sec .ic-text .ic-qm').length)) === (byId.r184.text_ru.join(' ').match(/\[\?\d+\]/g) || []).length);
     // «Оригинал»: скан и текст
     await p.evaluate(() => document.querySelector('[data-rb="scan"]').click()); await W(1500);
@@ -160,11 +162,13 @@ const ok = (n, c, x) => { if (!c) bad++; console.log((c ? 'ok   ' : 'FAIL ') + n
     // EN / FR: итальянский оригинал с пояснением
     for (const [lang, head, title, start] of [['en', 'Translation', 'Eternity', /^A woman with three heads/], ['fr', 'Traduction', 'Éternité', /^Une femme à trois têtes/]]) {
       await open('#/ripa1603/r184', lang);
-      const e = await p.evaluate(() => ({ ru: (document.querySelector('.ic-head .ic-h-ru') || {}).textContent, h3: (document.querySelector('.ic-sec h3') || {}).textContent,
+      const e = await p.evaluate(() => ({ ru: (document.querySelector('.ic-head .ic-h-ru') || {}).textContent, h3: (document.querySelector('.ic-sec:has(.ic-text) h3') || {}).textContent,
+        what: (document.querySelector('.ic-attrs > li > b') || {}).textContent,
         note: (document.querySelector('.ic-tr-pending') || {}).textContent, lang: (document.querySelector('.ic-sec .ic-text') || {}).lang,
         t: ((document.querySelector('.ic-sec .ic-text') || {}).textContent || '').slice(0, 60), toggle: !!document.querySelector('.ic-orig-toggle'), cyr: /[а-яё]/i.test((document.querySelector('.ic-sec .ic-text') || {}).textContent || '') }));
       ok(lang + ': title ' + title + ', section «' + head + '», translated text, no pending note, no Cyrillic', e.ru === title && e.h3 === head && !e.note && e.lang !== 'it' && start.test(e.t) && !e.cyr, e);
       ok(lang + ': Original panel has the Italian text toggle', e.toggle);
+      ok(lang + ': «What is depicted» from attrs in ' + lang, e.what === (byId.r184.attrs || [{}])[0][lang === 'en' ? 'what_en' : 'what_frtrans'], e.what);
       // r406 на языке интерфейса: ° с пояснением из qm_<lang> и ссылка «See / Voir …» из links_<lang>
       await open('#/ripa1603/r406', lang);
       const qmL = byId.r406['qm_' + lang] || {}, lkL = (byId.r406['links_' + lang] || [])[0] || [];

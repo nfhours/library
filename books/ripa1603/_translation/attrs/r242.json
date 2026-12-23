@@ -1,0 +1,24 @@
+{
+ "id": "r242",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Нагой мальчик с крыльями на плечах, с рыбой в правой руке и с пучком цветов в левой",
+   "meaning": "Цветы и рыба — чтобы давать законы земле и морю (так Альциато перевёл с греческого)",
+   "what_en": "A naked boy, with wings on his shoulders, a fish in his right hand and a bunch of flowers in his left",
+   "meaning_en": "The flowers and the fish are there to give laws to the land and to the sea (so Alciato translated it from the Greek)",
+   "what_frtrans": "Un jeune garçon nu, avec des ailes aux épaules, un poisson dans la main droite et un bouquet de fleurs dans la gauche",
+   "meaning_frtrans": "Les fleurs et le poisson sont là pour donner des lois à la terre et à la mer (ainsi Alciat l'a traduit du grec)"
+  }
+ ],
+ "motifs": [
+  "wing",
+  "fish",
+  "bouquet",
+  "cupid"
+ ],
+ "proposals": [],
+ "notes": "Сомнительно: cupid — в тексте фигура названа только «мальчик», Амур назван в стихах Альциато; заголовок — «Сила любви». Проверка: из meaning убрано «нет ни факелов, ни лука» (это не толкование атрибута из what); cupid оставлен — Рипа говорит, что так «его» перевёл Альциато, а в стихах это «нагой Амур»."
+}

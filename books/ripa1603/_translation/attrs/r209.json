@@ -1,0 +1,22 @@
+{
+ "id": "r209",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Женщина, одетая в богато украшенное одеяние, с головным убором из двух якорей, которые посередине красивой перевязью удерживают человеческое сердце, а вокруг него девиз «Mens est firmissima»",
+   "meaning": "Рипа этот образ не толкует",
+   "what_en": "A woman dressed in a most ornate garment, with two anchors as a headdress, which in the middle, with a fine binding, hold a human heart, with a motto encircling it saying “Mens est firmissima”",
+   "meaning_en": "Ripa does not explain this image",
+   "what_frtrans": "Une femme vêtue d'un habit très orné, avec pour coiffure deux ancres qui, au milieu, maintiennent par un beau lien un cœur humain, avec une devise qui l'entoure et dit « Mens est firmissima »",
+   "meaning_frtrans": "Ripa n'explique pas cette image"
+  }
+ ],
+ "motifs": [
+  "anchor",
+  "heart"
+ ],
+ "proposals": [],
+ "notes": "Рипа в статье ничего не толкует; перевод девиза в attrs не вынесен."
+}

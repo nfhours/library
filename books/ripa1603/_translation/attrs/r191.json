@@ -1,0 +1,62 @@
+{
+ "id": "r191",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "what": "На медали Антиноя: прекраснейшая нагая фигура Меркурия, с таларами на ногах и на голове, с тканью, изящно перекинутой через левую руку, с кадуцеем в руке и с конём Пегасом, которого держит за узду в правой руке и который встаёт на дыбы, подняв ноги, чтобы взлететь",
+   "meaning": "Меркурий с таларами и кадуцеем — славная молва, потому что древние изображали его вестником Юпитера, и под ним понимается речь, то есть действенность голоса и крика, который повсюду распространяется; талары и крылья на голове — быстрые слова; конь Пегас — славная молва об Антиное, быстро несомая и рассеянная по вселенной; узда коня, ведомого Меркурием, — молва несётся словами и голосом, исходящим от доблестей славных деяний людей, и доходит до мира настолько, насколько её умножают и рассеивают языки и речь людей",
+   "what_en": "On the medal of Antinous: a most beautiful naked figure of Mercury, with the talaria on his feet and on his head, with a cloth held with fine grace over his left arm, with the caduceus in his hand, and with the horse Pegasus, which he holds by the bridle in his right hand and which rears up with its feet in the air in order to fly",
+   "meaning_en": "Mercury with the talaria and caduceus — glorious fame, because the ancients imagined him as the messenger of Jupiter, and by him is understood speech, that is, the efficacy of the voice and of the cry, which spreads everywhere; the talaria and the wings on his head — swift words; the horse Pegasus — the glorious fame of Antinous, swiftly carried and scattered throughout the universe; the bridle of the horse, guided by Mercury — fame is carried by words and by the voice that sounds from the virtues of the illustrious deeds of men, and reaches the world so much the more or the less as it is increased and spread by the tongues and the speech of men",
+   "what_frtrans": "Sur la médaille d'Antinoüs : une très belle figure nue de Mercure, avec des talonnières aux pieds et à la tête, avec une étoffe tenue avec grâce sur le bras gauche, avec le caducée dans la main, et avec le cheval Pégase, qu'il tient par la bride dans la main droite et qui se cabre, les pieds en l'air, pour s'envoler",
+   "meaning_frtrans": "Mercure avec les talonnières et le caducée — la glorieuse renommée, parce que les anciens l'ont imaginé messager de Jupiter, et par lui on entend la parole, c'est-à-dire l'efficacité de la voix et du cri, qui se répand partout ; les talonnières et les ailes à la tête — les paroles rapides ; le cheval Pégase — la glorieuse renommée d'Antinoüs, portée rapidement et répandue dans l'univers ; la bride du cheval, conduit par Mercure — la renommée est portée par les paroles et par la voix qui résonne des vertus des actions illustres des hommes, et parvient au monde d'autant plus ou d'autant moins qu'elle est accrue et répandue par les langues et par la parole des hommes"
+  },
+  {
+   "src_par": [
+    7
+   ],
+   "what": "На медали Домициана: конь Пегас",
+   "meaning": "Конь Пегас — молва о Домициане, которая распространилась по миру; римский народ велел выбить его на медали, чтобы почтить Домициана",
+   "what_en": "On the medal of Domitian: the horse Pegasus",
+   "meaning_en": "The horse Pegasus — the fame of Domitian that had spread through the world; the Roman people had it struck on a medal in order to honour Domitian",
+   "what_frtrans": "Sur la médaille de Domitien : le cheval Pégase",
+   "meaning_frtrans": "Le cheval Pégase — la renommée de Domitien qui s'était répandue par le monde ; le peuple romain le fit frapper sur une médaille pour honorer Domitien"
+  }
+ ],
+ "motifs": [
+  "mercury",
+  "nudity",
+  "caduceus",
+  "wing",
+  "pegasus",
+  "bridle"
+ ],
+ "proposals": [
+  {
+   "id": "talaria",
+   "ru": "талары",
+   "en": "talaria",
+   "fr": "talonnières",
+   "category": "предмет",
+   "parent": null,
+   "syn": {
+    "ru": [
+     "крылатые сандалии"
+    ],
+    "en": [
+     "winged sandals"
+    ],
+    "fr": [
+     "sandales ailées"
+    ]
+   },
+   "what_text": "r191: i talari à' piedi, & al capo; слово есть в GLOSSARY.tsv"
+  }
+ ],
+ "notes": "Вар.2 (par. 7) — краткая медаль Домициана с одним конём; включён как вариант, так как есть изображение и толкование; при желании можно убрать. Рука с кадуцеем в тексте не названа — «в руке», как в переводе ([?1] не ставится). Ткань на руке и вздыбленный конь — мотивов в словаре нет (не предлагаю). Конь = pegasus, без horse. Талары на голове и «крылья» — wing привязан по «ale in capo»."
+}

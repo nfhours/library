@@ -1,0 +1,130 @@
+{
+ "id": "r345",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "what": "Молодая женщина с кожей красного, тёмного цвета; можно придать ей и черты гневливых: большие плечи, одутловатое лицо, красные глаза, круглый лоб, острый нос и открытые ноздри; вооружённая, с медвежьей головой на навершии шлема, из которой выходят пламя и дым; в правой руке обнажённый меч, в левой зажжённый факел; одета в красное",
+   "meaning": "Молодость — юноши гневливы, скоры на гнев и большей частью побеждены им, потому что честолюбивы и не терпят презрения; большие плечи, одутловатое лицо, красные глаза, круглый лоб, острый нос и открытые ноздри — телесный склад гневливых, по Аристотелю; медвежья голова — медведь весьма склонен к гневу (пословица «Не трогай дымящийся нос медведя»), а дым и огонь означают Гнев и смятение души; обнажённый меч — Гнев тотчас протягивает руку к железу и прокладывает себе путь к мести; зажжённый факел — сердце разгневанного человека, которое непрерывно воспламеняется и сгорает; одутловатое лицо — гнев меняет тело от кипения крови, отчего и глаза воспалены",
+   "what_en": "A young woman of a red, dark complexion; she may also be given the features of the irascible: large shoulders, a swollen face, red eyes, a round forehead, a sharp nose and open nostrils; armed, with a bear's head for a crest, from which flame and smoke issue; a bare sword in her right hand, a lighted torch in her left; dressed in red",
+   "meaning_en": "Youth — young men are irascible, quick to anger and for the most part overcome by it, because they are ambitious and cannot bear to be despised; large shoulders, a swollen face, red eyes, a round forehead, a sharp nose and open nostrils — the bodily constitution of the irascible, according to Aristotle; the bear's head — the bear is most inclined to wrath (the proverb “Do not touch the smoking nose of a bear”), and the smoke and fire signify Wrath and disturbance of the spirit; the bare sword — Wrath at once stretches out its hand to the iron and makes its way to vengeance; the lighted torch — the heart of the angry man, which continually kindles and consumes itself; the swollen face — wrath alters the body through the boiling of the blood, which also makes the eyes inflamed",
+   "what_frtrans": "Une jeune femme, de carnation rouge, sombre ; on peut lui donner aussi les traits des irascibles : les épaules larges, le visage gonflé, les yeux rouges, le front rond, le nez aigu et les narines ouvertes ; armée, avec pour cimier une tête d'ours, de laquelle sortent flamme et fumée ; une épée nue dans la main droite, un flambeau allumé dans la gauche ; vêtue de rouge",
+   "meaning_frtrans": "Jeunesse — les jeunes gens sont irascibles, prompts à s'irriter et la plupart du temps vaincus par la colère, parce qu'ils sont ambitieux et ne peuvent souffrir d'être méprisés ; épaules larges, visage gonflé, yeux rouges, front rond, nez aigu et narines ouvertes — constitution du corps des irascibles, selon Aristote ; la tête d'ours — l'ours est très enclin à l'ire (proverbe « Ne touche pas le museau fumant de l'ours »), et la fumée et le feu signifient l'Ire et le trouble de l'âme ; l'épée nue — l'Ire tend aussitôt la main au fer et se fraie la voie vers la vengeance ; le flambeau allumé — le cœur de l'homme irrité, qui continuellement s'enflamme et se consume ; le visage gonflé — l'ire transforme le corps par le bouillonnement du sang, qui rend aussi les yeux enflammés"
+  },
+  {
+   "src_par": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "what": "Женщина, одетая в красное, расшитое чёрным, слепая, с пеной у рта; на голове в качестве головного убора голова носорога, а рядом с ней кинокефал",
+   "meaning": "Красное — Стаций называет Гнев красным; чёрное шитьё — Гнев рождается от движения крови и всегда добивается мести вредом и смертью другого; носорог — животное, которое гневается медленно, но разгневанное становится весьма свирепым; кинокефал — его рисовали египтяне, когда хотели изобразить гнев, как самое гневливое из всех животных; слепая, с пеной у рта — человек, побеждённый гневом, теряет свет разума и стремится делами и словами причинить зло другому",
+   "what_en": "A woman dressed in red embroidered with black, blind, with foam at her mouth; on her head, as a headdress, the head of a rhinoceros, and beside her a cynocephalus",
+   "meaning_en": "Red — Statius calls Wrath red; the black embroidery — Wrath arises from the motion of the blood and always pursues vengeance through harm and the death of others; the rhinoceros — an animal slow to anger, but most ferocious when angered; the cynocephalus — the Egyptians depicted it when they wished to represent anger, as being more irascible than any other animal; blind, with foam at her mouth — a man overcome by anger loses the light of reason and seeks to offend others with deeds and with words",
+   "what_frtrans": "Une femme vêtue de rouge brodé de noir, aveugle, avec l'écume à la bouche ; sur la tête, pour coiffure, une tête de rhinocéros, et près d'elle un cynocéphale",
+   "meaning_frtrans": "Le rouge — Stace appelle l'Ire rouge ; la broderie noire — l'Ire naît du mouvement du sang et recherche toujours la vengeance par le dommage et la mort d'autrui ; le rhinocéros — animal qui s'irrite tard, mais très féroce quand il est irrité ; le cynocéphale — les Égyptiens le dessinaient quand ils voulaient représenter la colère, parce qu'il est plus irascible que tout autre animal ; aveugle, avec l'écume à la bouche — l'homme vaincu par la colère perd la lumière de la raison et cherche, par des actes et par des paroles, à offenser autrui"
+  }
+ ],
+ "motifs": [
+  "helmet",
+  "flame",
+  "smoke",
+  "sword",
+  "torch",
+  "blind"
+ ],
+ "proposals": [
+  {
+   "id": "bear-crest",
+   "ru": "медвежий нашлемник",
+   "en": "bear crest",
+   "fr": "cimier en tête d'ours",
+   "category": "предмет",
+   "parent": null,
+   "syn": {
+    "ru": [
+     "медвежья голова на шлеме",
+     "медвежья голова"
+    ],
+    "en": [
+     "bear's head crest",
+     "bear's head"
+    ],
+    "fr": [
+     "tête d'ours"
+    ]
+   },
+   "what_text": "r345 [2],[4]: навершие шлема — медвежья голова (по образцу cat-crest «кошачий нашлемник»)"
+  },
+  {
+   "id": "rhinoceros-head",
+   "ru": "голова носорога",
+   "en": "rhinoceros head",
+   "fr": "tête de rhinocéros",
+   "category": "предмет",
+   "parent": null,
+   "syn": {
+    "ru": [
+     "носорог"
+    ],
+    "en": [
+     "rhinoceros"
+    ],
+    "fr": [
+     "rhinocéros"
+    ]
+   },
+   "what_text": "r345 [9],[11]: головной убор — голова носорога"
+  },
+  {
+   "id": "cynocephalus",
+   "ru": "кинокефал",
+   "en": "cynocephalus",
+   "fr": "cynocéphale",
+   "category": "животное",
+   "parent": "monkey",
+   "syn": {
+    "ru": [
+     "псоглавец",
+     "псоглавая обезьяна"
+    ],
+    "en": [
+     "dog-headed baboon"
+    ],
+    "fr": [
+     "singe cynocéphale"
+    ]
+   },
+   "what_text": "r345 [9],[12]: рядом с ней кинокефал; если не утвердят — привязать к monkey"
+  },
+  {
+   "id": "foam-at-mouth",
+   "ru": "пена у рта",
+   "en": "foam at the mouth",
+   "fr": "écume à la bouche",
+   "category": "черта фигуры",
+   "parent": null,
+   "syn": {
+    "ru": [
+     "пена"
+    ],
+    "en": [
+     "foam"
+    ],
+    "fr": [
+     "écume"
+    ]
+   },
+   "what_text": "[9],[13]"
+  }
+ ],
+ "notes": "Шлем: назван «cimiero» (навершие), сам шлем не назван — id helmet не ставил (сомнительно); «armata» не мотив. Красный/чёрный — цвет, не мотивы. rhinoceros-head и bear-head можно заменить на rhinoceros/bear, если владелец решит, что голова не отдельный мотив. «Цвет кожи красный, тёмный» перевод даёт так; в [3] «юным» совпадает с [2]. Физиогномические черты включены в what и meaning как «можно соблюсти и это» (по Аристотелю). Стихи и пословица в what не включены. Проверка: helmet добавлен — в переводах «навершие шлема / crest / cimier», cimiero есть нашлемник (как helmet у 1677 p2-213); armor по «armata» не ставлю (сомнительно, как у r546 и 1677 p1-146). Физиогномические черты в what перенесены на их место в тексте и помечены как необязательные («si potrà osservare ancora questo»)."
+}

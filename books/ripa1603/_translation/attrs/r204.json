@@ -1,0 +1,50 @@
+{
+ "id": "r204",
+ "attrs": [
+  {
+   "src_par": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "what": "На медали Юлии Маммеи, с надписью FELICITAS PVBLICA: женщина, сидящая в прекрасном царском кресле, с кадуцеем в правой руке и рогом изобилия, полным плодов, в левой, увенчанная венком из цветов",
+   "meaning": "Сидящее положение — счастье есть покой души в благе, в высшей степени познанном, желанном и достойном желания; кадуцей — знак мира и мудрости, а ещё добродетель; рог изобилия — плод, добытый трудами, без которых невозможно достичь счастья, а ещё богатство; цветы — признак радости, от которой счастливое состояние никогда не отделяется",
+   "what_en": "On the medal of Julia Mamaea, with the inscription FELICITAS PVBLICA: a woman seated on a fine royal seat, with the caduceus in her right hand and the cornucopia full of fruits in her left, wreathed with flowers",
+   "meaning_en": "The seated posture — felicity is a repose of the spirit in a good supremely known, desired and desirable; the caduceus — a sign of peace and of wisdom, and also virtue; the cornucopia — the fruit obtained from labours, without which it is impossible to arrive at felicity, and also wealth; the flowers — a sign of joy, from which the happy state is never separated",
+   "what_frtrans": "Sur la médaille de Julia Mammaea, avec l'inscription FELICITAS PVBLICA : une femme assise dans un beau siège royal, avec le caducée dans la main droite et la corne d'abondance pleine de fruits dans la gauche, la tête ceinte d'une guirlande de fleurs",
+   "meaning_frtrans": "La position assise — la félicité est un repos de l'âme dans un bien souverainement connu, désiré et désirable ; le caducée — signe de paix et de sagesse, et aussi la vertu ; la corne d'abondance — le fruit obtenu des fatigues, sans lesquelles il est impossible d'arriver à la félicité, et aussi la richesse ; les fleurs — signe d'allégresse, dont l'état heureux ne se sépare jamais"
+  }
+ ],
+ "motifs": [
+  "caduceus",
+  "cornucopia",
+  "flower-wreath",
+  "throne"
+ ],
+ "proposals": [
+  {
+   "id": "seated",
+   "ru": "сидение",
+   "en": "seated",
+   "fr": "assis",
+   "category": "поза и жест",
+   "parent": null,
+   "syn": {
+    "ru": [
+     "сидящая фигура"
+    ],
+    "en": [
+     "seated figure"
+    ],
+    "fr": [
+     "figure assise"
+    ]
+   },
+   "what_text": "r204: siede in vn bel seggio; r249 вар.2"
+  }
+ ],
+ "notes": "Сидение — в proposals r249 («seated»), общее с r204. chair — сомнительно: «seggio regale», в словаре chair = кресло/armchair; если владелец захочет, можно заменить на throne (в тексте трона нет). Концовка par. 6 о счастливых людях — мораль, в meaning не включена."
+}

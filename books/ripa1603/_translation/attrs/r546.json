@@ -1,0 +1,21 @@
+{
+ "id": "r546",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Вооружённый мужчина, пускающий стрелы",
+   "meaning": "Так его изображали египтяне, у Гораполлона",
+   "what_en": "A man in arms, who shoots arrows",
+   "meaning_en": "So the Egyptians depicted him, in Horapollo",
+   "what_frtrans": "Un homme armé, qui lance des flèches",
+   "meaning_frtrans": "C'est ainsi que le représentaient les Égyptiens chez Horapollon"
+  }
+ ],
+ "motifs": [
+  "arrow"
+ ],
+ "proposals": [],
+ "notes": "«Armato» — свойство фигуры, не предмет: motif armor не ставил. Проверка: «Рипа этот образ не толкует» снято — по ATTRS_RULES 2.5 эта формула только когда Рипа не говорит ничего, а здесь он говорит «так изображали египтяне»."
+}

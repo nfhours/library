@@ -1,0 +1,47 @@
+{
+ "id": "r188",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "Женщина в тонком покрывале, подпоясанном наискось и подобранном до середины голени, так что кажется, будто она легко бежит, с двумя большими крыльями, вся покрытая перьями, с глазами повсюду, по числу перьев, и многими ртами и ушами среди них, с трубой в правой руке",
+   "meaning": "Рипа сам этот образ не толкует, а приводит описание Вергилия: Молва — зло, быстрее которого нет никакого другого, и, идя, она набирает силы; быстрая ногами и лёгкая крыльями; сколько в её теле перьев, столько бдящих глаз, языков, ртов и ушей; она упорная вестница и ложного, и истинного",
+   "what_en": "A woman dressed in a thin veil, girded crosswise and gathered at mid-leg, so that she appears to run lightly, with two great wings, covered all over with feathers, with eyes everywhere on her, as many as feathers, and many mouths and ears among them, with a trumpet in her right hand",
+   "meaning_en": "Ripa does not explain this image himself but gives Virgil's description: Fame is an evil than which no other is swifter, and she gains strength as she goes; swift of foot and light of wing; as many feathers as there are on her body, so many watchful eyes, tongues, mouths and ears; she is a tenacious messenger of the false as of the true",
+   "what_frtrans": "Une femme vêtue d'un voile fin, retroussé en biais, relevé à mi-jambe, qui semble courir légèrement, avec deux grandes ailes, toute couverte de plumes, avec partout des yeux, autant que de plumes, et parmi eux beaucoup de bouches et d'oreilles, une trompette dans la main droite",
+   "meaning_frtrans": "Ripa n'explique pas lui-même cette image, mais donne la description de Virgile : la Renommée est un mal dont aucun autre n'est plus rapide, et en marchant elle acquiert des forces ; rapide des pieds et légère des ailes ; autant de plumes sur son corps, autant d'yeux vigilants, de langues, de bouches et d'oreilles ; elle est messagère tenace du faux comme du vrai"
+  }
+ ],
+ "motifs": [
+  "wing",
+  "eye",
+  "mouth",
+  "ear",
+  "trumpet"
+ ],
+ "proposals": [
+  {
+   "id": "feathered-body",
+   "ru": "тело в перьях",
+   "en": "feathered body",
+   "fr": "corps couvert de plumes",
+   "category": "черта фигуры",
+   "parent": null,
+   "syn": {
+    "ru": [
+     "покрыта перьями"
+    ],
+    "en": [
+     "covered with feathers"
+    ],
+    "fr": [
+     "couverte de plumes"
+    ]
+   },
+   "what_text": "r188: tutta pennata; столько глаз, сколько перьев"
+  }
+ ],
+ "notes": "Толкования атрибутов у Рипы нет (только стихи Вергилия) — в meaning отмечено так. Покрывало — одежда, не мотив veil/shroud, не привязано. Много ртов/ушей/глаз привязаны к mouth/ear/eye (сомнительно: словарь — единичные предметы)."
+}

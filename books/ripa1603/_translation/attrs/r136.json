@@ -1,0 +1,76 @@
+{
+ "id": "r136",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10
+   ],
+   "what": "Мальчик со смуглой кожей, с крыльями того же цвета на плечах, в позе летящего ввысь; на макушке большая и сияющая звезда; в левой руке урна, опрокинутая вниз, изливающая мельчайшие капли воды, в правой — зажжённый факел, обращённый назад; в воздухе ласточка",
+   "meaning": "Тёмный, смуглый цвет — сумерки лежат на границах ночи и дня, и есть сомнение, чему отдать этот промежуток времени; крылатый мальчик — часть времени и быстрота этого промежутка, который скоро проходит; полёт вверх — утренние сумерки поднимаются, погашенные зарёй, которая появляется на востоке; звезда над головой — называется Люцифер, «приносящий свет», ею египтяне обозначали утренние сумерки; мельчайшие капли из урны — летом выпадает роса, а зимой от мороза иней; факел, обращённый назад, — утренние сумерки как вестник дня; ласточка — обычно начинает петь перед рассветом, в сумерках",
+   "what_en": "A boy of dark complexion, with wings of the same colour at the shoulders, in the act of flying upward; on the top of his head a large and shining star; in his left hand an urn turned upside down, pouring very fine drops of water, in his right a lighted torch, turned towards the back; in the air a little swallow",
+   "meaning_en": "Dark colour — twilight lies on the boundaries between night and day, and one doubts to which that space of time should be granted; the winged boy — a part of time and the speed of this interval, which passes quickly; flying upward — the morning twilight rises, extinguished by the dawn that appears in the east; the star above his head — called Lucifer, bringer of light, by which the Egyptians signified the morning twilight; the very fine drops from the urn — in summer dew falls, and in winter, because of the frost, rime; the torch turned back — the morning twilight is the herald of the day; the swallow — usually begins singing before day, in the twilight",
+   "what_frtrans": "Jeune garçon à la carnation brune, avec aux épaules des ailes de la même couleur, en train de voler vers le haut ; au sommet de la tête une grande étoile rayonnante ; dans la main gauche une urne renversée vers le bas, versant de très fines gouttes d'eau, dans la droite un flambeau allumé, tourné vers l'arrière ; dans l'air une petite hirondelle",
+   "meaning_frtrans": "Couleur sombre — le crépuscule se trouve aux confins de la nuit et du jour, et l'on doute à qui accorder cet espace de temps ; le garçon ailé — une partie du temps et la rapidité de cet intervalle qui passe vite ; le vol vers le haut — le crépuscule du matin s'élève, éteint par l'aube qui apparaît à l'orient ; l'étoile au-dessus de la tête — elle s'appelle Lucifer, porteur de lumière, et les Égyptiens signifiaient par elle le crépuscule du matin ; les très fines gouttes de l'urne — en été tombe la rosée, et en hiver, à cause du gel, le givre ; le flambeau tourné vers l'arrière — le crépuscule du matin est le messager du jour ; l'hirondelle — a coutume de commencer à chanter avant le jour, dans le crépuscule"
+  }
+ ],
+ "motifs": [
+  "wing",
+  "star",
+  "urn",
+  "water",
+  "torch",
+  "swallow"
+ ],
+ "proposals": [
+  {
+   "id": "boy",
+   "ru": "мальчик",
+   "en": "boy",
+   "fr": "jeune garçon",
+   "category": "черта фигуры",
+   "parent": null,
+   "syn": {
+    "ru": [
+     "отрок",
+     "юный"
+    ],
+    "en": [
+     "youth"
+    ],
+    "fr": [
+     "garçon",
+     "enfant"
+    ]
+   },
+   "what_text": "[2],[4]: fanciullo alato"
+  },
+  {
+   "id": "flight",
+   "ru": "полёт",
+   "en": "flight",
+   "fr": "vol",
+   "category": "поза и жест",
+   "parent": null,
+   "syn": {
+    "ru": [
+     "летящий"
+    ],
+    "en": [
+     "flying"
+    ],
+    "fr": [
+     "en vol"
+    ]
+   },
+   "what_text": "[2],[5]: в позе летящего ввысь"
+  }
+ ],
+ "notes": "water — «капли воды» из урны (what); роса и иней — только в толковании, хотя в словаре есть dew, frost: не ставил, так как не изображены. Стихи, Анакреонт, Аврора (в стихах) не включены. Цвет и «смуглая кожа» — не мотив. «Утренние сумерки погашенные» — [?1] принято как в переводе (в meaning дано «погашенные зарёй»). child (младенец) для мальчика не подходит — предложен boy."
+}

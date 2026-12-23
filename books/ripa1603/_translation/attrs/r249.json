@@ -1,0 +1,116 @@
+{
+ "id": "r249",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "what": "Мужчина с яростью на лице и с повязкой, завязанной на глазах, в сильном движении, в позе человека, который хочет метнуть вдаль большой пук древкового оружия разного рода, сжимаемого в охапке, в короткой одежде",
+   "meaning": "Повязка на глазах — ум утрачен, когда Неистовство овладевает душой, ибо Неистовство есть слепота ума, лишённого света разума, и заставляет человека делать всё вопреки рассудку; оружие в охапке — Неистовство само носит с собой орудия, чтобы мстить и разжигать самого себя; короткая одежда — он не заботится ни о приличии, ни о достоинстве",
+   "what_en": "A man who shows rage in his face, with a band tied over his eyes, in vigorous movement and in the act of wishing to hurl far away a great bundle of various kinds of polearms, held pressed between his arms, in a short garment",
+   "meaning_en": "The band over the eyes — the intellect is left deprived when Fury takes dominion in the soul, Fury being blindness of the mind, wholly deprived of intellectual light, which leads a man to do everything contrary to reason; the weapons between his arms — Fury carries of itself the instruments for taking vengeance and for feeding itself; the short garment — he heeds neither decency nor decorum",
+   "what_frtrans": "Un homme qui montre de la rage sur le visage, avec un bandeau noué sur les yeux, dans un mouvement vigoureux et dans l'attitude de vouloir lancer au loin un gros faisceau de diverses sortes d'armes d'hast, tenues serrées dans ses bras, vêtu d'un habit court",
+   "meaning_frtrans": "Le bandeau sur les yeux — l'entendement reste privé de lumière quand la Fureur prend l'empire sur l'âme, la Fureur étant une cécité de l'esprit entièrement privée de la lumière intellectuelle, qui porte l'homme à tout faire hors de raison ; les armes dans ses bras — la Fureur porte d'elle-même les instruments pour se venger et pour s'attiser elle-même ; l'habit court — il ne regarde ni la bienséance ni le décorum"
+  },
+  {
+   "src_par": [
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "what": "Мужчина ужасного вида, сидящий на разном военном снаряжении, всем видом показывающий, что клокочет от ярости, с руками, связанными за спиной многими цепями, которые он силится разорвать, порываясь бежать",
+   "meaning": "Военное снаряжение — Неистовство есть служитель войны, как указывает Вергилий: во время войны оно подаёт оружие тем, чья душа воспламенена жаждой мести; связанные руки — Неистовство есть род безумия, которое должно быть связано и побеждено разумом; ужасный вид — человек, вышедший из себя от внезапного порыва гнева, принимает природу и облик дикого зверя или чего-либо ещё более страшного",
+   "what_en": "A man of horrible aspect, seated upon various war gear, showing himself to rage, with his hands bound behind his shoulders with many chains, which he makes an effort to break with the impetus of flight",
+   "meaning_en": "The war gear — Fury is the minister of war, as Virgil indicates: in time of war he supplies arms to those whose spirit is inflamed with vengeance; the bound hands — Fury is a kind of madness, which must be bound and conquered by reason; the horrible aspect — a man who has gone out of himself through the sudden impetus of anger takes on the nature and likeness of a wild beast, or of some other still more frightening thing",
+   "what_frtrans": "Un homme d'aspect horrible, assis sur divers attirails de guerre, montrant qu'il frémit, les mains liées derrière les épaules par de nombreuses chaînes, qu'il s'efforce de rompre par l'élan de sa fuite",
+   "meaning_frtrans": "L'attirail de guerre — la Fureur est ministre de la guerre, comme Virgile l'indique : en temps de guerre elle fournit les armes à ceux qui ont l'âme enflammée par la vengeance ; les mains liées — la Fureur est une espèce de folie, qui doit être liée et vaincue par la raison ; l'aspect horrible — un homme sorti de lui-même, par un soudain emportement de colère, prend la nature et l'apparence d'une bête sauvage, ou de quelque autre chose plus épouvantable"
+  },
+  {
+   "src_par": [
+    13
+   ],
+   "what": "Мужчина ужасного вида, со всклокоченными волосами, с большим зажжённым факелом в правой руке и головой Медузы в левой",
+   "meaning": "Рипа этот образ не толкует",
+   "what_en": "A horrible man with dishevelled hair, with a great lighted torch in his right hand and the head of Medusa in his left",
+   "meaning_en": "Ripa does not explain this image",
+   "what_frtrans": "Un homme horrible, aux cheveux hérissés, avec une grande torche allumée dans la main droite et la tête de Méduse dans la gauche",
+   "meaning_frtrans": "Ripa n'explique pas cette image"
+  }
+ ],
+ "motifs": [
+  "blindfold",
+  "weapon",
+  "chain",
+  "torch",
+  "medusa-head"
+ ],
+ "proposals": [
+  {
+   "id": "seated",
+   "ru": "сидение",
+   "en": "seated",
+   "fr": "assis",
+   "category": "поза и жест",
+   "parent": null,
+   "syn": {
+    "ru": [
+     "сидящая фигура"
+    ],
+    "en": [
+     "seated figure"
+    ],
+    "fr": [
+     "figure assise"
+    ]
+   },
+   "what_text": "r249 вар.2: «сидя … на снаряжении»; r204: «siede in vn bel seggio»"
+  },
+  {
+   "id": "bound-hands",
+   "ru": "связанные руки",
+   "en": "bound hands",
+   "fr": "mains liées",
+   "category": "поза и жест",
+   "parent": null,
+   "syn": {
+    "ru": [
+     "руки связаны",
+     "скованные руки"
+    ],
+    "en": [
+     "hands tied"
+    ],
+    "fr": [
+     "mains attachées"
+    ]
+   },
+   "what_text": "r249 вар.2: руки за спиной связаны цепями"
+  },
+  {
+   "id": "tousled-hair",
+   "ru": "всклокоченные волосы",
+   "en": "dishevelled hair",
+   "fr": "cheveux hérissés",
+   "category": "черта фигуры",
+   "parent": "loose-hair",
+   "syn": {
+    "ru": [
+     "растрёпанные волосы"
+    ],
+    "en": [
+     "tousled hair"
+    ],
+    "fr": [
+     "cheveux ébouriffés"
+    ]
+   },
+   "what_text": "r249 вар.3: capelli rabuffati"
+  }
+ ],
+ "notes": "Вар.3 без толкования у Рипы. «Гора оружия» (par. 9) — другое изображение того же поэта, в what не включено. Привязка weapon: «armi in hasta» (древковое) и «arnesi di guerra»; более точного id нет (pike — только пика). Сидение и связанные руки — в proposals. Привязка chain — вар.2."
+}
