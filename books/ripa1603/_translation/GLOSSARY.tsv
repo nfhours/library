@@ -2059,9 +2059,9 @@ lieua	рычаг	lever	levier	en: simple machine; fr: instrument	термин	ri
 scarpello	резец	chisel		en: sculptor's tool	термин	ripa1603-enfr
 Sguizzeri	швейцарцы	Swiss Hall	les Suisses	en: the “sala de Sguizzeri”, a hall in the palace; fr: la salle des Suisses, au palais	термин	ripa1603-enfr
 scoglio	скала	rock	rocher	en: a rock rising from the water; fr: écueil, roc	термин	ripa1603-enfr
-tenaglia	клещи	pincers		en: the instrument held by the old woman	термин	ripa1603-enfr
+tenaglia	клещи	pincers	tenaille	en: the instrument held by the old woman	термин	ripa1603-enfr
 verga incurua		curved staff		en: the lituus	термин	ripa1603-enfr
-cestello	корзинка	small basket		en: as in the Russian terms	термин	ripa1603-enfr
+cestello	корзинка	small basket	petite corbeille	en: as in the Russian terms	термин	ripa1603-enfr
 lasciuie			lascivité	fr: traduit « lascivité » (désordres de la chair)	термин	ripa1603-enfr
 vaccinia (Virgil)		bilberries		en: Latin plant name in the quotation, rendered “bilberries”	термин	ripa1603-enfr
 vaccinia	вакцинии		airelles	fr: mot latin de Virgile (baies ou fleurs sombres) rendu par « airelles »	термин	ripa1603-enfr
@@ -2114,7 +2114,7 @@ dote (dei Beati)			don	fr: les quatre dons (qualités) des bienheureux	терм�
 saetta	стрела	arrow	flèche	fr: trait	термин	ripa1603-enfr
 Clemenza (Seneca, de Clemenza)		On Clemency	la Clémence	en: сочинение Сенеки; fr: traité de Sénèque	термин	ripa1603-enfr
 processo		legal case file	dossier de procès	en: судебное дело; fr: pièces d'un procès	термин	ripa1603-enfr
-bastone	жезл		bâton	fr: attribut	термин	ripa1603-enfr
+bastone	жезл	stick	bâton	fr: attribut	термин	ripa1603-enfr
 spetie intelligibili			espèces intelligibles	fr: terme scolastique	термин	ripa1603-enfr
 cornetto da sonar di musica	музыкальный рожок	cornett for playing music	cornet (instrument de musique)	en: музыкальный рожок; fr: cornet pour jouer de la musique	термин	ripa1603-enfr
 Gioseffo (patriarca)	Иосиф	Joseph	Joseph	библейский Иосиф (сон фараона, r88); не Иосиф Флавий	имя	ripa1603-enfr
@@ -2207,7 +2207,7 @@ torchio (acceso)			torche (allumée)	fr: « torchio » pris pour torche, comme
 baio			bai	fr: couleur de cheval	термин	ripa1603-enfr
 mandorlo			amandier	fr: arbre	термин	ripa1603-enfr
 coppa d'oro			coupe d'or	fr: —	термин	ripa1603-enfr
-ingegno			talent	fr: faculté inventive de l'esprit	термин	ripa1603-enfr
+ingegno		talent	talent	fr: faculté inventive de l'esprit	термин	ripa1603-enfr
 inditio d'amore		sign of Love		en: «indicio» передано как «sign»; Taurisio в словаре есть (Taurisius)	термин	ripa1603-enfr
 monile			collier	fr: parure pendue au cou	термин	ripa1603-enfr
 pietra di paragone			pierre de touche	fr: —	термин	ripa1603-enfr
@@ -2330,7 +2330,7 @@ Emdosia	Эмдосия	Emdosia		en: name of the reed as printed, meaning unclear
 Trinacria, Trinacris, Triquestra, Sicania	Тринакрия, Тринакрис, Триквестра, Сикания	Trinacria, Trinacris, Triquetra, Sicania		en: names of Sicily	термин	ripa1603-enfr
 Sciliani	сицилийцы	Sicilians	Siciliens	fr: habitants de la Sicile, forme imprimée	термин	ripa1603-enfr
 canna Emdosia			canne Emdosia	fr: canne à sucre, nom tel qu'imprimé	термин	ripa1603-enfr
-apparato		pageant display		en: festive decoration or setting for a public event	термин	ripa1603-enfr
+apparato		pageant display	apparat	en: festive decoration or setting for a public event	термин	ripa1603-enfr
 puttini	младенцы	little children	petits enfants	en: diminutive of putto; “infants” would be too young for the gesture of adorning themselves; fr: pluriel de putto	термин	ripa1603-enfr
 Morali (de'Morali)			moralistes	fr: « l'opinione de'Morali » : les auteurs de morale, non un ouvrage	термин	ripa1603-enfr
 cappello (en Libertà)			bonnet	fr: le pileus romain de l'esclave affranchi ; non « chapeau »	термин	ripa1603-enfr
@@ -2440,3 +2440,23 @@ Fistula		pipe	flûte de Pan	en: wind instrument (Latin fistula, reed pipe), name
 Instituta ciuile		civil Institutes		en: Justinian's Institutes (Institutiones), cited as printed	термин	ripa1603-enfr
 De iure personarum		“On the law of persons”		en: title of a section of the Institutes	термин	ripa1603-enfr
 de fini (Cicerone)	«О пределах добра и зла»	De finibus		en: work by Cicero	термин	ripa1603-enfr
+Cancro			Cancer	fr: signe du zodiaque	термин	ripa1603-enfr
+Capricorno	Козерог	Capricorn	Capricorne	fr: signe du zodiaque; en: zodiac sign	термин	ripa1603-enfr
+equinottionale			équinoxial	fr: cercle de l'équinoxe	термин	ripa1603-enfr
+ghiri		dormice		en: animals inclined to sleep	термин	ripa1603-enfr
+Tasso (animal)			blaireau	fr: animal ; à ne pas confondre avec le poète le Tasse	термин	ripa1603-enfr
+zampollo			filet d'eau	fr: source jaillissante	термин	ripa1603-enfr
+zucca		gourd	courge	en: plant; fr: plante rampante à gros fruit	термин	ripa1603-enfr
+Francesco Gran Duca di Toscana			François, grand-duc de Toscane	fr: Francesco I de' Medici	термин	ripa1603-enfr
+basa			base	fr: support des signes célestes	термин	ripa1603-enfr
+Vergine (segno zodiacale)		the Virgin		en: Virgo, as printed	термин	ripa1603-enfr
+Leone		the Lion		en: zodiac sign (Leo)	термин	ripa1603-enfr
+Pesce (segno)		the Fish		en: Pisces, as printed	термин	ripa1603-enfr
+Sarra, Anna, Elcana, Zacharia		Sarah, Hannah, Elkanah, Zechariah		en: biblical names (“Anna” printed; Hannah is the traditional English form)	термин	ripa1603-enfr
+Anna			Anne	fr: femme d'Elqana, mère de Samuel	термин	ripa1603-enfr
+Giouenale			Juvénal	fr: poète satirique latin	термин	ripa1603-enfr
+verbene			verveines	fr: herbes sacrées répandues devant les temples	термин	ripa1603-enfr
+Superbia			orgueil	fr: le titre garde « Superbe » ; dans le texte, orgueil / orgueilleux (superbo)	термин	ripa1603-enfr
+seste (printed ceste)		compasses		en: “un paro di seste”, a pair of compasses	термин	ripa1603-enfr
+clamideta		little cloak	chlamydette	en: diminutive of clamide (chlamys); fr: petit manteau d'or (diminutif de chlamyde)	термин	ripa1603-enfr
+peso geometrico		geometric weight		en: literal rendering; the exact instrument is not specified	термин	ripa1603-enfr

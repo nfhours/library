@@ -24,8 +24,8 @@
 | b16 | r448–r472 | 25 | 48122 | готово | готово | 63 / 71 (все приняты; итальянский 11) | 1 (r462 «навершием» без шлема) | 0 (OBLICO, Mercurius qua, heustu, Sicutincensum, sensibile, infestolito, della Claua, si scuopre, sopire — так напечатано, по снимкам) | library 1f53790d; ripa-1603 2fa208a |
 | b17 | r473–r510 | 38 | 49766 | готово | готово | 38 / 81 (все приняты; итальянский 7) | 1 (r489 «навершием» без шлема) | 2 по снимкам: r488 «altró» → «altro», r496 «cósa» → «cosa» (ошибки транскрипции); ipsi, tratta, Giouane, gambi, allo ro — так напечатано | library 755475b8; ripa-1603 8966703 |
 | b18 | r511–r544 | 33 | 49025 | готово | готово | 46 / 69 (FR 1 отклонено — r540 «persuasiq ;» NBSP по build_tr; итальянский 6) | 2 (r528 абз. 9; r536 «писателями Закона») | 1 по снимку: r544 «guar,|niti» → перенос «guar-|niti» (0456/0457); l'impara, Speccio, destra ×2, notte, Megaglia — так напечатано | library 6dfa18d8; ripa-1603 796c957 |
-| b19 | r545–r583 | 38 | 47725 | готово | готово | 45 / 46 (все приняты; итальянский 4) | 0 | 0 (VV Giouane, Лукреций, Solo è pensoso, PierioValeriano — так напечатано, по снимкам) | library см. git log; ripa-1603 см. git log |
-| b20 | r584–r616 | 32 | 49639 | — | — | | | | |
+| b19 | r545–r583 | 38 | 47725 | готово | готово | 45 / 46 (все приняты; итальянский 4) | 0 | 0 (VV Giouane, Лукреций, Solo è pensoso, PierioValeriano — так напечатано, по снимкам) | library ff807410; ripa-1603 cc6e6f5 |
+| b20 | r584–r616 | 32 | 49639 | готово | готово | 57 / 76 (все приняты; итальянский 12) | 2 (r600 «которым предшествует Август»; r616 Лукреций ipse/ire) | 1 по снимку: r585 «altisimo» → «altissimo» (0485); parte, della cose, diedi, atra, floræ, Duo, viuat, ceste, ire — так напечатано | library см. git log; ripa-1603 см. git log |
 | b21 | r617–r646 | 32 | 49120 | — | — | | | | |
 | b22 | r647–r662 | 16 | 21238 | — | — | | | | |
 | b23 | пилотные: r49, r58, r136, r184, r188, r191, r204, r209, r210, r242, r249, r345, r527, r546, r589 | 15 | 22151 | — | — | | | | |
