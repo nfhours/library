@@ -1,0 +1,41 @@
+{
+ "id": "r131",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Женщина зрелых лет, с литуусом и пачкой записей в правой руке, с левой рукой в жесте увещевания",
+   "meaning": "Исправление — выпрямление кривого человеческого поступка, отдаляющегося от пути разума; это должны делать люди, у которых есть власть над исправляемыми, и потому её изображают с литуусом в руке, обычным знаком владычества у древних латинских царей и римских императоров; пачка записей означает жалобы, как бы материал для исправления",
+   "what_en": "A woman of mature age, with a lituus and a small bundle of writings in her right hand, with her left hand in the act of admonishing",
+   "meaning_en": "Correction is the act of straightening human action that is crooked and strays from the way of reason; this must be done by persons who have authority over those who are to be corrected, and so she is made with the lituus in her hand, used as a sign of lordship among the ancient Latin kings and Roman emperors; the small bundle of writings signifies complaints, as if the matter of correction",
+   "what_frtrans": "Une femme d'âge mûr, avec un lituus et un petit faisceau d'écrits dans la main droite, avec la main gauche dans l'attitude d'avertir",
+   "meaning_frtrans": "La correction est l'acte de redresser l'action humaine tordue, qui s'éloigne de la voie de la raison ; cela doit être fait par des personnes qui ont autorité sur ceux qui doivent être corrigés, et c'est pourquoi on la représente avec le lituus à la main, signe habituel de souveraineté chez les anciens rois latins et les empereurs romains ; le petit faisceau d'écrits signifie les plaintes, comme une matière de correction"
+  },
+  {
+   "src_par": [
+    6,
+    7,
+    8
+   ],
+   "what": "Старая морщинистая женщина, сидящая, с ферулой или плетью в левой руке, другой рукой пером исправляющая рукопись, добавляя и вычёркивая разные слова",
+   "meaning": "Старой и морщинистой её изображают, потому что исправление, будучи делом благоразумия в том, кто его совершает, причиняет досаду тому, кто даёт повод его совершить, и потому что оно применяется к недостаткам на пути поступков или созерцаний; плеть и перо, исправляющее рукописи: одна заботится телесной болью о гражданском общежитии, другое средствами познания — о философском блаженстве",
+   "what_en": "An old, wrinkled woman, seated, with a ferule or a scourge in her left hand, with the other emending a writing with a pen, adding and removing various words",
+   "meaning_en": "She is depicted old and wrinkled, because correction, as an effect of prudence in him who makes it, is a cause of vexation in him who gives occasion for it, and because correction is exercised on the failing that we commit in the way either of actions or of contemplations; the scourge and the pen that corrects writings: the one providing, by the displeasure of the body, for civil society, the other, by the terms of knowledge, for philosophical beatitude",
+   "what_frtrans": "Une vieille femme, ridée, assise, avec une férule ou un fouet dans la main gauche, corrigeant de l'autre avec la plume un écrit, en ajoutant et en retranchant divers mots",
+   "meaning_frtrans": "On la représente vieille et ridée, parce que la correction, effet de prudence chez celui qui l'exerce, est cause de chagrin chez celui qui donne occasion de la faire, et parce que la correction s'exerce sur le manquement que nous commettons sur la voie soit des actions, soit des contemplations ; le fouet et la plume qui corrige les écrits : l'un pourvoyant par la douleur du corps à la vie civile en société, l'autre par les termes de la connaissance à la béatitude philosophique"
+  }
+ ],
+ "motifs": [
+  "lituus",
+  "papers",
+  "scourge",
+  "pen"
+ ],
+ "proposals": [
+  "papers"
+ ],
+ "notes": "papers: пачка записей и исправляемая рукопись; lituus уже принят по r45, предложение снято"
+}

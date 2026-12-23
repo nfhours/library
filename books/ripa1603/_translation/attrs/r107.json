@@ -1,0 +1,23 @@
+{
+ "id": "r107",
+ "attrs": [
+  {
+   "src_par": [
+    3,
+    4
+   ],
+   "what": "Мужчина по правую руку от женщины, оба одеты в пурпур, с одной золотой цепью, сковывающей шею обоим, и с подвеской в виде сердца, которое каждый из них поддерживает одной рукой",
+   "meaning": "Цепь показывает, что брак составлен из любви, дружбы и доброжелательства между мужчиной и женщиной и установлен природой и божественными законами, по которым муж и жена — двое в одной плоти, которые не могут быть разделены иначе как смертью",
+   "what_en": "A man on the right hand of a woman, both dressed in purple, with a single golden chain binding the neck of both, and as its pendant a heart, held up by a hand of each of them",
+   "meaning_en": "The chain shows that marriage is composed of love, friendship and goodwill between the man and the woman, ordained by nature and by the divine laws, which require that the husband and the wife be two in one flesh, who cannot be divided except by death",
+   "what_frtrans": "Un homme à la droite d'une femme, tous deux vêtus de pourpre, avec une seule chaîne d'or enchaînant le cou de tous deux, et pour pendentif un cœur, que chacun d'eux soutient d'une main",
+   "meaning_frtrans": "La chaîne montre que le mariage est composé d'amour, d'amitié et de bienveillance entre l'homme et la femme, ordonné par la nature et par les lois divines, qui veulent que le mari et la femme soient deux en une seule chair et ne puissent être séparés que par la mort"
+  }
+ ],
+ "motifs": [
+  "chain",
+  "heart"
+ ],
+ "proposals": [],
+ "notes": "автор: Пьер Леоне Казелла; в тексте [4] цепь названа collana (RU «цепь», EN necklace, FR collier) — в attrs единое «цепь/chain/chaîne»"
+}

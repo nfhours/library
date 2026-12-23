@@ -1,0 +1,30 @@
+{
+ "id": "r101",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "what": "Женщина во власянице, скорбящая, с открытым ртом, в позе говорящей, с глазами, обращёнными к небу, из которых льются обильные слёзы, с венцом из колючих шипов на голове, с сердцем, также увенчанным шипами, в левой руке и с поднятой правой рукой, указательный палец которой направлен прямо к небу",
+   "meaning": "Власяница и слёзы — потому что, по святому Иоанну Златоусту, одно лишь сокрушение вызывает отвращение к пурпуру, желание власяницы, любовь к слезам и бегство от смеха; шип означает вину, приобретённую грехом, которая непрерывно грызёт и колет совесть, обозначенную венцом на голове; венец на сердце — истинное сокрушение сердца, рождающееся от безмерного страдания и сознания, что оскорбил Бога, высшее благо, и потерял Его милость; скорбь и слёзы — высшее страдание; поднятый указательный палец правой руки — твёрдое намерение больше не совершать греха; открытый рот — прочное намерение исповедаться в нём; поднятая и готовая творить добро правая рука обещает возмещение",
+   "what_en": "A woman dressed in a hair shirt, sorrowful, with her mouth open as if speaking and her eyes turned to heaven, which shed copious tears, with a crown of piercing thorns on her head, with a heart, likewise crowned with thorns, in her left hand and with her right hand raised, the index finger pointing straight towards heaven",
+   "meaning_en": "The hair shirt and the tears, because, according to Saint John Chrysostom, compunction alone makes one shudder at purple, long for the hair shirt, love tears and flee laughter; the thorn denotes the guilt incurred by sin, which continually gnaws and pricks the conscience, signified by the crown on her head; the crown on the heart, the true compunction of the heart, which arises from the immense sorrow and knowledge of having offended God, the supreme good, and of having lost His grace; the sorrow and the tears, the supreme sorrow; the raised index finger of the right hand, a firm resolve not to commit sin again; the open mouth, a steadfast resolve to confess it; the right hand raised and ready to do good promises satisfaction",
+   "what_frtrans": "Une femme vêtue d'un cilice, affligée, la bouche ouverte comme pour parler, les yeux tournés vers le ciel, qui versent d'abondantes larmes, avec une couronne d'épines piquantes sur la tête, tenant dans la main gauche un cœur également couronné d'épines, la main droite levée, l'index dressé vers le ciel",
+   "meaning_frtrans": "Le cilice et les larmes, parce que, selon saint Jean Chrysostome, la componction seule fait avoir horreur de la pourpre, désirer le cilice, aimer les larmes et fuir le rire ; l'épine désigne la faute contractée par le péché, qui mord et pique sans cesse la conscience, signifiée par la couronne qu'elle porte sur la tête ; la couronne sur le cœur, la vraie componction du cœur, qui naît de l'immense douleur et de la conscience d'avoir offensé Dieu, souverain bien, et d'avoir perdu Sa grâce ; l'affliction et les larmes, la souveraine douleur ; l'index levé de la main droite, la ferme résolution de ne plus commettre de péché ; la bouche ouverte, la solide résolution de s'en confesser ; la main droite levée et prompte à bien agir promet la satisfaction"
+  }
+ ],
+ "motifs": [
+  "thorn-crown",
+  "heart",
+  "raised-eyes",
+  "tears",
+  "raised-hand",
+  "pointing-hand"
+ ],
+ "proposals": [],
+ "notes": "сердце в терновом венце — heart, thorn-crown"
+}

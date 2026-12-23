@@ -1,0 +1,41 @@
+{
+ "id": "r108",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "what": "На медали Нервы: женщина с ростром корабля в правой руке, на котором воинский знак, а посередине его древка две соединённые руки, как когда дают слово, с надписью «CONCORDIA EXERCITVVM»",
+   "meaning": "Две соединённые руки — Согласие; знак и ростр — войска",
+   "what_en": "On the medal of Nerva: a woman with the rostrum of a ship in her right hand, on which stands a military standard, and in the middle of its pole two joined hands, as when one gives one's word, with the inscription “CONCORDIA EXERCITVVM”",
+   "meaning_en": "The two joined hands show Concord; the standard and the rostrum, the armies",
+   "what_frtrans": "Sur la médaille de Nerva : une femme avec un rostre de navire dans la main droite, sur lequel se trouve une enseigne militaire, et au milieu de sa hampe deux mains jointes, comme lorsqu'on donne sa foi, avec l'inscription « CONCORDIA EXERCITVVM »",
+   "meaning_frtrans": "Les deux mains jointes montrent la Concorde ; l'enseigne et le rostre, les armées"
+  },
+  {
+   "src_par": [
+    7
+   ],
+   "what": "Женщина вооружённая, с большим клубком змей в руках",
+   "meaning": "Она готова защищать себя оружием и вредить другим ядом, который доставляет гнев",
+   "what_en": "An armed woman with a great tangle of serpents in her hands",
+   "meaning_en": "She is prepared to defend herself with arms and to harm others with the poison that anger supplies",
+   "what_frtrans": "Une femme armée, avec un grand enchevêtrement de serpents dans les mains",
+   "meaning_frtrans": "Elle est prête à se défendre elle-même avec les armes et à nuire à autrui avec le venin que fournit la colère"
+  }
+ ],
+ "motifs": [
+  "rostrum",
+  "banner",
+  "clasped-hands",
+  "armor",
+  "snake"
+ ],
+ "proposals": [
+  "rostrum"
+ ],
+ "notes": "clasped-hands (две соединённые руки на древке знака, как при даче слова)"
+}

@@ -1,0 +1,25 @@
+{
+ "id": "r135",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "Женщина, одетая в золото, увенчанная как царица, рассыпающая цепи, деньги и драгоценные камни",
+   "meaning": "Учтивость — добродетель, которая часто закрывает глаза на чужие провинности, чтобы не закрыть путь собственной доброжелательности",
+   "what_en": "A woman dressed in gold, crowned like a queen, scattering necklaces, money and jewels",
+   "meaning_en": "Courtesy is a virtue that often closes its eyes to the faults of others, so as not to close the way to its own kindness",
+   "what_frtrans": "Une femme vêtue d'or, couronnée à la manière d'une reine, répandant des colliers, de l'argent et des joyaux",
+   "meaning_frtrans": "La courtoisie est une vertu qui ferme souvent les yeux sur les démérites d'autrui, pour ne pas fermer le passage à sa propre bienveillance"
+  }
+ ],
+ "motifs": [
+  "crown",
+  "chain",
+  "coin",
+  "jewel"
+ ],
+ "proposals": [],
+ "notes": "RU «цепи» = collane/necklaces/colliers; Рипа не толкует предметы по отдельности, дано общее определение добродетели."
+}

@@ -1,0 +1,23 @@
+{
+ "id": "r115",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "Женщина с двумя ключами в правой руке и с пирамидой в левой, на которой написано «Super hanc petram»",
+   "meaning": "В тексте не толкуется",
+   "what_en": "A woman with two keys in her right hand and a pyramid in her left, on which is written “Super hanc petram”",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Une femme avec deux clefs dans la main droite et une pyramide dans la gauche, sur laquelle est écrit « Super hanc petram »",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "key",
+  "pyramid"
+ ],
+ "proposals": [],
+ "notes": "«как изображена во дворце на Монте Кавалло» — указание места, не вариант"
+}

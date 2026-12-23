@@ -1,0 +1,30 @@
+{
+ "id": "r106",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "what": "Мужчина тёмного цвета, опирающийся правой ногой на квадратную фигуру или куб, с раскрытой книгой в левой руке, показывающий, что учится; с повязкой на рту, с завязанным кошелём в правой руке и с синим каменным дроздом, одинокой птицей, на голове",
+   "meaning": "Повязка на рту — молчание, которое обычно царит у меланхолика, холодного и сухого по природе, так как жар делает болтливым, а холод — причина молчания; раскрытая книга и внимание к учению — меланхолик предан наукам и преуспевает в них, избегая чужого общества; одинокий синий каменный дрозд на голове — птица, живущая в одиноких местах и не общающаяся с другими птицами; завязанный кошель — скупая природа, которая обычно по большей части царит у меланхоликов",
+   "what_en": "A man of dark colour, resting his right foot on a square figure or cube, with an open book in his left hand, showing that he is studying; with his mouth bound with a band, a tied purse in his right hand and a blue rock thrush, a solitary bird, on his head",
+   "meaning_en": "The band over the mouth, the silence that usually reigns in the melancholic, who is of a cold and dry nature, since heat makes a man talkative and cold is the cause of silence; the open book and the attention to study, that the melancholic is devoted to studies and makes progress in them, shunning the company of others; the solitary blue rock thrush on his head, a bird that lives in solitary places and does not consort with other birds; the closed purse, the avaricious nature that usually reigns for the most part in melancholics",
+   "what_frtrans": "Un homme de teint sombre, appuyant le pied droit sur une figure carrée ou cube, avec un livre ouvert dans la main gauche, montrant qu'il étudie ; la bouche ceinte d'un bandeau, avec une bourse liée dans la main droite et un merle bleu, oiseau solitaire, sur la tête",
+   "meaning_frtrans": "Le bandeau sur la bouche, le silence qui règne d'ordinaire chez le mélancolique, de nature froide et sèche, puisque la chaleur rend bavard et la froideur est cause du silence ; le livre ouvert et l'attention à l'étude, que le mélancolique est adonné aux études et y fait des progrès, fuyant la compagnie d'autrui ; le merle bleu solitaire sur la tête, oiseau qui habite des lieux solitaires et ne fréquente pas les autres oiseaux ; la bourse fermée, la nature avare qui règne le plus souvent chez les mélancoliques"
+  }
+ ],
+ "motifs": [
+  "cube",
+  "book",
+  "mouth-band",
+  "purse",
+  "bird"
+ ],
+ "proposals": [],
+ "notes": "опора ногой на куб Рипа не толкует"
+}

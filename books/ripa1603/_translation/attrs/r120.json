@@ -1,0 +1,43 @@
+{
+ "id": "r120",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "what": "Женщина с поднятой правой рукой, с копьём в левой, стоящая ногами на квадратном основании",
+   "meaning": "Постоянство — твёрдое расположение не уступать телесным страданиям, печали, усталости и тяготам на пути добродетели; поднятая рука — признак постоянства в принятых намерениях; квадратное основание означает твёрдость, потому что как его ни поставь, оно стоит прочно и со всех сторон уравновешено одинаково; копьё согласуется с поговоркой «Кто хорошо опирается, редко падает»: быть постоянным — значит стоять опёршись и твёрдо на доводах, которые побуждают разум к какому-либо делу",
+   "what_en": "A woman with her right hand raised, with a spear in her left, standing with her feet on a square base",
+   "meaning_en": "Constancy is a firm disposition not to yield to bodily pains, sadness, toil or any trouble on the way of virtue; the raised hand is a sign of constancy in the resolutions made; the square base signifies firmness, because on whichever side it is set it stands steady and equally balanced in its parts; the spear accords with the common saying “He who leans well seldom falls”: to be constant is to stand leaning on, and firm in, the reasons that move the intellect to something",
+   "what_frtrans": "Une femme avec la main droite levée, avec une lance dans la gauche, se tenant les pieds posés sur une base carrée",
+   "meaning_frtrans": "La constance est une disposition ferme à ne pas céder aux douleurs corporelles, à la tristesse, à la fatigue ni à aucune peine sur la voie de la vertu ; la main levée est l'indice de la constance dans les résolutions prises ; la base carrée signifie la fermeté, parce que, de quelque côté qu'elle se pose, elle reste stable et également équilibrée dans ses parties ; la lance s'accorde avec le dicton populaire « Qui s'appuie bien tombe rarement » : être constant, c'est se tenir appuyé et ferme sur les raisons qui meuvent l'entendement vers quelque chose"
+  },
+  {
+   "src_par": [
+    8,
+    9
+   ],
+   "what": "Женщина, обнимающая правой рукой колонну, с обнажённым мечом в левой руке над большим сосудом с зажжённым огнём, добровольно показывающая, что хочет сжечь себе кисть и руку",
+   "meaning": "В тексте не толкуется",
+   "what_en": "A woman who with her right arm holds a column embraced, with a bare sword in her left hand over a large vessel of lit fire, showing that she willingly wishes to burn her hand and arm",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Une femme qui, du bras droit, tient embrassée une colonne, avec une épée nue dans la main gauche au-dessus d'un grand vase de feu allumé, montrant qu'elle veut volontairement se brûler la main et le bras",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "raised-hand",
+  "spear",
+  "pedestal",
+  "column",
+  "sword",
+  "fire-vessel"
+ ],
+ "proposals": [],
+ "notes": "pedestal: квадратное основание под ногами (base quadra)"
+}

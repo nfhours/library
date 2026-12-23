@@ -53,6 +53,8 @@ for df in sorted(glob.glob(D + "/p*_draft.json")):
             if t == "-": continue
             if t in VOC: mo.append(t)
             else: pend.setdefault(t, [q, []])[1].append(i); mo.append(t)
+        for q in a.get("proposals") or []:   # предложение снято, потому что мотив уже в словаре, а в motifs не внесено
+            if isinstance(q, dict) and q["id"] in VOC and q["id"] not in mo and q["id"] not in (r.get("motifs_del") or []): print("ВНИМАНИЕ", i, q["id"], "есть в словаре, но не привязан")
         mo = list(dict.fromkeys(ALIAS.get(m, m) for m in mo)); par = {VOC[m]["parent"] for m in mo if m in VOC}
         for m in mo:
             if m not in VOC and m not in pend: print("НЕТ МОТИВА", i, m); bad += 1

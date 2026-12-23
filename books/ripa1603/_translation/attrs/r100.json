@@ -1,0 +1,30 @@
+{
+ "id": "r100",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    4,
+    5,
+    6,
+    7
+   ],
+   "what": "Женщина смеющаяся, старая, с морщинистым и неприятным лицом, с седой растрёпанной головой, в разорванной и залатанной одежде разных цветов, с несколькими стрелами или бичом в правой руке; перед ней обезьяна, подающая закрытую корзинку, которую женщина с одного края приоткрывает, показывая левой рукой разных гадких и ядовитых животных: гадюк, аспидов, жаб и тому подобных",
+   "meaning": "Лицо и вид фигуры — потому что назначение древней комедии было обращать пороки и поступки людей в смех и глупость; разорванная и залатанная одежда — из-за предмета, которым она занималась, и лиц, исполнявших такое представление (в нём нет царственных лиц, как в трагедии, ни значительных римских граждан, как в тогатной или претекстатной комедии); разные цвета одежды — разнородность и несообразность многих вещей, соединяемых в одном сочинении, и разнообразие стиля; обезьяна с корзинкой — мерзкое подражание, посредством которого она обнажала пороки и безобразия других; гадкие и ядовитые животные — эти пороки, которые она со смехом и глупостью открывает народу; стрелы в правой руке — острые слова и едкие поношения, которыми она вольно ранила и убивала молву и доброе имя отдельных людей",
+   "what_en": "A laughing woman, old, with a wrinkled and unpleasant face, grey dishevelled hair, and torn, patched garments of several different colours, with some arrows or a whip in her right hand; in front of her an ape offering a covered small basket, which she uncovers at one side, displaying with her left hand various ugly and poisonous animals: vipers, asps, toads and the like",
+   "meaning_en": "The face and form of the figure are such because the office of Old Comedy was to turn the vices and actions of men into laughter and foolishness; the torn and patched garments are for the subject she had in hand and for the persons who gave such a performance (no royal persons take part in it, as they do in tragedy, nor Roman citizens of standing, as in the togata or praetexta comedy); the various colours of her dress show the diversity and incongruity of the many things she put together in one composition, and the varied style; the ape with the small basket, the foul imitation by means of which she made manifest the vices and ugliness of others; the foul and poisonous animals, these vices, which she uncovers to the people with laughter and foolishness; the arrows in her right hand, the sharp sayings and bitter slanders with which she licentiously wounded and killed the reputation and good name of private individuals",
+   "what_frtrans": "Une femme riante, vieille, au visage ridé et déplaisant, à la tête chenue et ébouriffée, aux vêtements déchirés, rapiécés et de plusieurs couleurs, avec quelques flèches ou un fouet dans la main droite ; devant elle un singe lui présentant une petite corbeille couverte, qu'elle découvre d'un côté, montrant de la main gauche divers animaux laids et venimeux : des vipères, des aspics, des crapauds et autres semblables",
+   "meaning_frtrans": "Le visage et la forme de la figure, parce que la fonction de la comédie ancienne était de tourner en dérision et en sottise les vices et les actions des hommes ; les vêtements déchirés et rapiécés, à cause du sujet qu'elle avait entre les mains et des personnes qui donnaient une telle représentation (n'y interviennent pas des personnages royaux, comme dans la tragédie, ni des citoyens romains de rang, comme dans la comédie togata ou prétexte) ; les couleurs variées de son vêtement montrent la diversité et l'incongruité de nombreuses choses qu'elle mettait ensemble dans une composition, et la variété de son style ; le singe avec la petite corbeille, l'imitation sordide par laquelle elle rendait manifestes les vices et les laideurs d'autrui ; les animaux sordides et venimeux, ces vices, qu'elle découvre au peuple avec rire et sottise ; les flèches dans la main droite, les mots acérés et les âpres médisances avec lesquels elle blessait et tuait librement la renommée et la réputation de particuliers"
+  }
+ ],
+ "motifs": [
+  "arrow",
+  "scourge",
+  "monkey",
+  "basket",
+  "asp",
+  "toad"
+ ],
+ "proposals": [],
+ "notes": "бич = scourge (sferza); гадюки = snake"
+}

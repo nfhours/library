@@ -1,0 +1,43 @@
+{
+ "id": "r116",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "what": "Женщина с сердцем в руке перед глазами, с надписью золотыми буквами «οἰ κεῖα» (собственная совесть), стоящая босая между цветущим лугом и полем терний",
+   "meaning": "Совесть — знание, которое есть у каждого о делах и мыслях, скрытых от других людей; смотрящая на собственное сердце — в нём каждый держит скрытыми свои тайны, которые открыты лишь ему самому; босые ноги в названном месте показывают добрый и дурной путь: идя по ним, либо с добродетелями, либо с пороками, каждый способен ощутить и острые уколы греха, и сладостный запах добродетели",
+   "what_en": "A woman with a heart in her hand before her eyes, with an inscription in letters of gold “οἰ κεῖα” (one's own conscience), standing with bare feet between a meadow of flowers and a field of thorns",
+   "meaning_en": "Conscience is the knowledge that each person has of his works and of his thoughts, hidden from other men; she looks at her own heart, in which each person keeps his secrets hidden, plain to himself alone; the bare feet in the place described show the good and the evil way, along which each person, walking either with virtues or with vices, is apt to feel the sharp stings of sin as well as the sweet fragrance of virtue",
+   "what_frtrans": "Une femme avec un cœur dans la main, devant les yeux, portant une inscription en lettres d'or « οἰ κεῖα » (la conscience propre), debout pieds nus entre une prairie de fleurs et un champ d'épines",
+   "meaning_frtrans": "La conscience est la connaissance qu'a chacun de ses actes et de ses pensées, cachés aux autres hommes ; elle regarde son propre cœur, dans lequel chacun tient cachés ses secrets, qui ne sont découverts qu'à lui seul ; les pieds nus dans le lieu susdit montrent la bonne et la mauvaise voie, sur lesquelles chacun, en marchant, soit avec les vertus, soit avec les vices, est apte à sentir les âpres piqûres du péché comme le suave parfum de la vertu"
+  },
+  {
+   "src_par": [
+    7
+   ],
+   "what": "Женщина с прекраснейшим лицом, одетая в белое, с чёрной верхней одеждой, с железным напильником в правой руке и с грудью, открытой со стороны сердца, где её кусает змея или червь",
+   "meaning": "Змея или червь, который всегда уязвляет и гложет душу грешника",
+   "what_en": "A woman of most beautiful countenance, dressed in white with a black overgarment, with an iron file in her right hand and her breast uncovered on the side of the heart, where a serpent or a worm bites it",
+   "meaning_en": "The serpent or worm always goads and gnaws the soul of the sinner",
+   "what_frtrans": "Une femme d'aspect très beau, vêtue de blanc, avec un surcot noir, avec une lime de fer dans la main droite et la poitrine découverte du côté du cœur, où la mord un serpent, ou un ver",
+   "meaning_frtrans": "Le serpent ou le ver sans cesse aiguillonne et ronge l'âme du pécheur"
+  }
+ ],
+ "motifs": [
+  "heart",
+  "barefoot",
+  "flower",
+  "thorns",
+  "meadow",
+  "file",
+  "bare-breast",
+  "snake",
+  "worm"
+ ],
+ "proposals": [],
+ "notes": "Мотив meadow/flower/thorns — из первого варианта; напильник во втором не толкуется"
+}

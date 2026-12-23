@@ -5944,6 +5944,99 @@
      "мулы"
     ]
    }
+  },
+  {
+   "id": "rostrum",
+   "ru": "ростр корабля",
+   "en": "ship's rostrum",
+   "fr": "rostre",
+   "category": "предмет",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "ростр",
+     "нос корабля"
+    ]
+   }
+  },
+  {
+   "id": "patera",
+   "ru": "патера",
+   "en": "patera",
+   "fr": "patère",
+   "category": "предмет",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "патена"
+    ]
+   }
+  },
+  {
+   "id": "geryon",
+   "ru": "Герион",
+   "en": "Geryon",
+   "fr": "Géryon",
+   "category": "персонаж",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "tower",
+   "ru": "башня",
+   "en": "tower",
+   "fr": "tour",
+   "category": "место и постройка",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "Вавилонская башня"
+    ]
+   }
+  },
+  {
+   "id": "millet",
+   "ru": "просо",
+   "en": "millet",
+   "fr": "millet",
+   "category": "растение",
+   "parent": "grain",
+   "children": []
+  },
+  {
+   "id": "papers",
+   "ru": "бумаги, рукопись",
+   "en": "papers",
+   "fr": "papiers",
+   "category": "предмет",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "пачка записей",
+     "записи"
+    ],
+    "en": [
+     "writings",
+     "manuscript"
+    ],
+    "fr": [
+     "écrits",
+     "manuscrit"
+    ]
+   }
+  },
+  {
+   "id": "privet-wreath",
+   "ru": "венок из бирючины",
+   "en": "privet wreath",
+   "fr": "couronne de troène",
+   "category": "предмет",
+   "parent": "wreath",
+   "children": []
   }
  ]
 }

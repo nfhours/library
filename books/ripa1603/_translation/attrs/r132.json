@@ -1,0 +1,27 @@
+{
+ "id": "r132",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    6,
+    7
+   ],
+   "what": "Мужчина, увенчанный цветами бирючины, пышно одетый, с фонарём из ткани в руке, из тех, что поднимаются и опускаются, без света, с девизом «A LVMINE VITA»",
+   "meaning": "Бирючина — самые важные люди уподобили жизнь человека цветам из-за хрупкости и недолговечности нашего тела; роскошное одеяние показывает то, что свойственно телу: любить и принимать удовольствия и чувственные наслаждения и ненавидеть неудобства, суровость и неприятности; фонарь показывает, что тело не имеет действий без души, как фонарь без света не исполняет своей службы, как это объясняет девиз",
+   "what_en": "A man crowned with privet flowers, sumptuously dressed, with a lantern of cloth, of the kind that is raised and lowered, without light, in his hand, with the motto “A LVMINE VITA”",
+   "meaning_en": "Privet: very serious men have likened the life of man, in respect of the fragility and perishability of this body of ours, to flowers; the luxurious garment shows what is proper to the body, namely to love and embrace pleasures and sensual delights and to abhor discomforts, hardships and troubles; the lantern shows that the body has no operations without the soul, just as a lantern without light does not perform its office, as the motto declares",
+   "what_frtrans": "Un homme couronné de fleurs de troène, somptueusement vêtu, avec une lanterne de toile, de celles qui se haussent et se baissent, sans lumière, à la main, avec la devise « A LVMINE VITA »",
+   "meaning_frtrans": "Le troène : des hommes très graves ont comparé la vie de l'homme, en raison de la fragilité et de la caducité de notre corps, aux fleurs ; le vêtement voluptueux montre ce qui est propre au corps, c'est-à-dire aimer et embrasser les plaisirs et délectations sensuels et abhorrer les désagréments, les rudesses et les peines ; la lanterne montre que le corps n'a pas d'opérations sans l'âme, de même que la lanterne sans la lumière ne fait pas son office, comme la devise le déclare"
+  }
+ ],
+ "motifs": [
+  "privet-wreath",
+  "lantern"
+ ],
+ "proposals": [
+  "privet-wreath"
+ ],
+ "notes": ""
+}

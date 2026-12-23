@@ -1,0 +1,33 @@
+{
+ "id": "r112",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "Герион, вооружённый мужчина с тремя лицами, с головой, обвитой золотым венцом, шестью руками и столькими же ногами, с копьём в одной правой руке, обнажённым мечом в другой и скипетром в третьей; остальные три руки, левой стороны, опирающиеся на щит",
+   "meaning": "Герион был царём Испании, и так как у него было три царства, его назвали трёхтелым, то есть имевшим три тела; он был убит Геркулесом; другие говорят, что это были три брата, настолько согласные, что их считали одним",
+   "what_en": "Geryon, an armed man with three faces, his head bound with a golden crown, six arms and as many legs, with a spear in one right hand, a bare sword in another and a sceptre in the third; the other three hands, of the left side, resting on a shield",
+   "meaning_en": "Geryon, it is said, was king of Spain, and because he had three kingdoms he was called three-bodied, that is, one who had three bodies; he was killed by Hercules; others say that they were three brothers, so concordant that they were judged to be one",
+   "what_frtrans": "Géryon, homme armé, à trois visages, la tête ceinte d'une couronne d'or, avec six bras et autant de jambes, avec une lance dans l'une de ses mains droites, une épée nue dans l'autre et un sceptre dans la troisième ; les trois autres mains, du côté gauche, reposant sur un bouclier",
+   "meaning_frtrans": "On dit que Géryon fut roi d'Espagne et que, parce qu'il avait trois royaumes, on l'appela tricorps, c'est-à-dire qu'il avait trois corps ; il fut tué par Hercule ; d'autres disent qu'il s'agissait de trois frères, si concordants qu'on les jugeait n'en faire qu'un seul"
+  }
+ ],
+ "motifs": [
+  "armor",
+  "three-faces",
+  "crown",
+  "six-arms",
+  "six-legs",
+  "spear",
+  "sword",
+  "sceptre",
+  "shield",
+  "geryon"
+ ],
+ "proposals": [
+  "geryon"
+ ],
+ "notes": "Геркулес упомянут, не изображён"
+}

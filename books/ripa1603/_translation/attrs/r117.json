@@ -1,0 +1,30 @@
+{
+ "id": "r117",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "what": "Женщина, одетая в золото, с оливковым венком на голове, со связкой проса в правой руке и с золотым кругом в левой",
+   "meaning": "Золото и олива означают сохранение: олива — потому что сохраняет тела от тления, а золото — потому что с трудом портится; просо точно так же сохраняет города; круг, как то, что среди фигур не имеет ни начала, ни конца, может означать длительность вещей, которые сохраняются посредством кругового превращения",
+   "what_en": "A woman dressed in gold, with a wreath of olive on her head, with a bundle of millet in her right hand and a circle of gold in her left",
+   "meaning_en": "Gold and olive signify conservation: the latter because it preserves bodies from corruption, and the former because it is hard to corrupt; millet likewise preserves cities; the circle, since in figures it has neither beginning nor end, can signify the duration of things that are preserved by means of a circular transmutation",
+   "what_frtrans": "Une femme vêtue d'or, avec une guirlande d'olivier sur la tête, avec un faisceau de millet dans la main droite et un cercle d'or dans la gauche",
+   "meaning_frtrans": "L'or et l'olivier signifient la conservation : celui-ci parce qu'il préserve les corps de la corruption, et celui-là parce qu'il se corrompt difficilement ; le millet conserve pareillement les villes ; le cercle, comme ce qui, dans les figures, n'a ni commencement ni fin, peut signifier la durée des choses qui, par une transmutation circulaire, se conservent"
+  }
+ ],
+ "motifs": [
+  "gold",
+  "olive-crown",
+  "millet",
+  "circle"
+ ],
+ "proposals": [
+  "millet"
+ ],
+ "notes": "«Di Pier Leone Casella» — указание автора, вариант один"
+}

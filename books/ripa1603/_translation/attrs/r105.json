@@ -1,0 +1,28 @@
+{
+ "id": "r105",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "what": "Мужчина тучного тела и белого цвета, сидящий, одетый в шкуру барсука, с обеими руками за пазухой и склонённой головой, обвязанной куском чёрной ткани, который почти закрывает ему глаза; рядом черепаха",
+   "meaning": "Тучность происходит от холода и влажности; шкура барсука — как это животное сонливо и лениво, так и флегматик, у которого мало духов, и те подавлены преобладающим в нём холодом; чёрная ткань на голове — ум тупой и усыплённый, неспособный размышлять о том, что могло бы поднять его от вещей низких и презренных; склонённая голова и черепаха рядом — он ленив, небрежен и медлителен как в действиях разума, так и во всех действиях тела",
+   "what_en": "A man of fat body and white colour, seated, dressed in badger skin, with both hands in his bosom and his head bowed, bound with a black cloth that almost covers his eyes; beside him a tortoise",
+   "meaning_en": "Fatness derives from cold and moisture; the badger skin, because, just as this animal is drowsy and sluggish, so is the phlegmatic, having few spirits, and those oppressed by the cold that predominates in him; the black cloth on the head, a dull and sleepy wit, unable to meditate on what would raise him from low and vile things; the bowed head and the tortoise beside him, that he is lazy, negligent and slow, both in the operations of the intellect and in all those of the body",
+   "what_frtrans": "Un homme au corps gras et de teint blanc, assis, vêtu d'une peau de blaireau, avec les deux mains dans son sein et la tête penchée, ceinte d'un drap noir qui lui couvre presque les yeux ; à côté de lui une tortue",
+   "meaning_frtrans": "La graisse dérive de la froideur et de l'humidité ; la peau de blaireau, parce que, de même que cet animal est somnolent et paresseux, de même est le flegmatique, ayant peu d'esprits, et ceux-ci opprimés par la froideur qui prédomine en lui ; le drap noir sur la tête, l'esprit émoussé et endormi, peu capable de méditer ce qui serait cause de l'élever des choses viles et basses ; la tête penchée et la tortue à côté de lui, qu'il est paresseux, négligent et lent aussi bien dans les opérations de l'intellect que dans toutes celles du corps"
+  }
+ ],
+ "motifs": [
+  "tortoise",
+  "bowed-head",
+  "fur",
+  "hand-on-chest",
+  "headband"
+ ],
+ "proposals": [],
+ "notes": "hand-on-chest (руки за пазухой, привязано как в 1677); headband (чёрная ткань вокруг головы, почти до глаз); fur (шкура барсука как одежда)"
+}

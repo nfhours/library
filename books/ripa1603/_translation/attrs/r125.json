@@ -1,0 +1,39 @@
+{
+ "id": "r125",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "what": "Юноша в доспехах, с красным передником под корселетом, с обнажённым мечом, словно хочет направить его против какого-нибудь врага, с кошкой у ног с одной стороны и с собакой с другой",
+   "meaning": "Противоборство — сила противоположностей, из которых одна стремится одержать верх над другой, потому его изображают вооружённым и готовым защищаться и поражать врага; красный цвет показывает горделивость души и власть страстей, которые движутся и приводят в движение кровь; его изображают между собакой и кошкой, потому что оно берёт начало от несходных и противоположных природ",
+   "what_en": "An armed young man, with a red apron under his corselet, with a bare sword in the act of wishing to thrust it against some enemy, with a cat at his feet on one side and a dog on the other",
+   "meaning_en": "Strife is a force of contraries, of which one seeks to prevail over the other, and so he is depicted armed and ready to defend himself and to attack the enemy; the colour red shows the haughtiness of the spirit and the dominion of the passions, which are in motion and stir the blood; he is depicted between a dog and a cat, because strife takes its origin from dissimilar and contrary natures",
+   "what_frtrans": "Un jeune homme armé, avec un tablier rouge sous le corselet, avec une épée nue dans l'attitude de vouloir la pousser contre quelque ennemi, avec une chatte aux pieds d'un côté et un chien de l'autre",
+   "meaning_frtrans": "La contestation est une force de contraires, dont l'un cherche à l'emporter sur l'autre, et c'est pourquoi on le représente armé et prêt à se défendre et à attaquer l'ennemi ; la couleur rouge nous montre la fierté de l'âme et la domination des passions, qui sont en mouvement et meuvent le sang ; on le représente entre un chien et une chatte, parce qu'elle tire son origine de natures dissemblables et contraires"
+  },
+  {
+   "src_par": [
+    7
+   ],
+   "what": "Отрок, у которого под доспехами одежда красного цвета, с обнажённым кинжалом в правой руке и свирепым взглядом, с другим кинжалом в левой, отводящий руку назад, словно собирается нанести удар",
+   "meaning": "В тексте не толкуется",
+   "what_en": "A youth who under his armour has a garment of red colour, with a bare dagger in his right hand and a fierce look, with another dagger in his left, drawing the hand backwards, in the act of wishing to strike",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Un adolescent qui, sous l'armure, a un vêtement de couleur rouge, avec un poignard nu dans la main droite et un regard farouche, avec un autre poignard dans la gauche, tirant la main en arrière, dans l'attitude de vouloir frapper",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "cuirass",
+  "sword",
+  "cat",
+  "dog",
+  "dagger"
+ ],
+ "proposals": [],
+ "notes": "cuirass — corsaletto; «armato» = armor по решению владельца"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "r128",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "На погребальной церемонии герцога Пармского Алессандро Фарнезе в Риме: женщина со шлемом на голове, с мечом остриём вниз в ножнах в правой руке, с вытянутой левой рукой, с открытой ладонью, повёрнутой вверх",
+   "meaning": "В тексте не толкуется",
+   "what_en": "In the funeral procession of the duke of Parma, Alessandro Farnese, in Rome: a woman with a helmet on her head, with a sword with its point downwards in the scabbard in her right hand, with her left arm stretched out, with the hand open, the palm turned upwards",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Dans la pompe funèbre du duc de Parme Alexandre Farnèse, à Rome : une femme avec un casque sur la tête, avec une épée, la pointe en bas, dans le fourreau, dans la main droite, avec le bras gauche étendu, la main ouverte, la paume tournée vers le haut",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "helmet",
+  "sword"
+ ],
+ "proposals": [],
+ "notes": ""
+}

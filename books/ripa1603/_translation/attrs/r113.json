@@ -1,0 +1,23 @@
+{
+ "id": "r113",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "Женщина с распущенными волосами, поддерживающая обеими руками корабль",
+   "meaning": "Корабль — знак уверенности: на корабле мореплаватели решаются иметь дело с морскими волнами, которые грозят человеку гибелью, смертью и истреблением, когда он покидает землю; уверенность несёт знание о грозящей опасности и твёрдую веру в то, что удастся выйти из неё невредимым",
+   "what_en": "A woman with loose hair, supporting a ship with both hands",
+   "meaning_en": "The ship is a sign of confidence: with a ship sailors dare to deal with the waves of the sea, which seem to threaten ruin, death and destruction to man when he leaves the land; confidence brings with it knowledge of imminent danger and a firm belief that one will escape from it unharmed",
+   "what_frtrans": "Une femme aux cheveux épars, soutenant un navire des deux mains",
+   "meaning_frtrans": "Le navire est un signe de confiance : avec le navire, les navigateurs osent fréquenter les flots de la mer, qui semblent menacer l'homme de ruine, de mort et d'extermination lorsqu'il quitte la terre ; la confiance porte avec elle la connaissance du danger imminent et la ferme croyance d'en réchapper indemne"
+  }
+ ],
+ "motifs": [
+  "ship",
+  "loose-hair"
+ ],
+ "proposals": [],
+ "notes": ""
+}

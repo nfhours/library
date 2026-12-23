@@ -1,0 +1,43 @@
+{
+ "id": "r123",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Юноша в белой и жёлтой одежде, с обнажёнными руками и ногами, с крылатыми ступнями, с золотым яблоком в правой руке и с букетом цветов в левой, увенчанный оливой, с рубином, сияющим посреди груди",
+   "meaning": "В тексте не толкуется",
+   "what_en": "A young man in a white and yellow garment, with his arms and legs bare and his feet winged, with a golden apple in his right hand and a bunch of flowers in his left, crowned with olive, with a ruby shining in the middle of his breast",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Un jeune homme en vêtement blanc et jaune, avec les bras et les jambes nus et les pieds ailés, avec une pomme d'or dans la main droite et un bouquet de fleurs dans la gauche, couronné d'olivier, avec un rubis resplendissant au milieu de la poitrine",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    4,
+    5,
+    6
+   ],
+   "what": "Юноша, пышно одетый, с мечом на боку, с драгоценными камнями и перьями как украшением головы, с зеркалом в правой руке и с серебряным тазом, опёртым о бедро, в левой, полным монет и драгоценных камней",
+   "meaning": "Довольство рождается главным образом от знания блага, которым владеют, потому образ довольства смотрит на себя в зеркале, созерцает себя и наслаждается собой, богатым, красивым и пышным телом и душой; это показывают монеты и одежды",
+   "what_en": "A young man sumptuously dressed, with a sword at his side, with jewels and feathers as ornament for his head, with a mirror in his right hand and with a silver basin, resting against his thigh, in his left, full of coins and jewels",
+   "meaning_en": "Contentment arises chiefly from the knowledge of the good one possesses, and so the image of contentment looks at itself in the mirror, contemplates itself and enjoys itself, rich, beautiful and sumptuous in body and in soul, which the coins and the garments show",
+   "what_frtrans": "Un jeune homme somptueusement vêtu, avec une épée au côté, avec des pierreries et des plumes pour ornement de la tête, avec un miroir dans la main droite et, dans la gauche, un bassin d'argent tenu appuyé sur la cuisse, plein de monnaies et de pierreries",
+   "meaning_frtrans": "Le contentement naît principalement de la connaissance du bien possédé, c'est pourquoi l'image du contentement se regarde dans le miroir, se contemple et se réjouit, riche, belle et somptueuse de corps et d'âme ; c'est ce que montrent les monnaies et les vêtements"
+  }
+ ],
+ "motifs": [
+  "wing",
+  "golden-apple",
+  "bouquet",
+  "olive-crown",
+  "jewel",
+  "sword",
+  "feather",
+  "mirror",
+  "vessel",
+  "coin"
+ ],
+ "proposals": [],
+ "notes": "wing: крылатые ступни (piedi alati), сандалии не названы; vessel: серебряный таз"
+}

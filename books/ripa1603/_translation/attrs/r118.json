@@ -1,0 +1,26 @@
+{
+ "id": "r118",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Женщина с линейкой в левой руке и с циркулем в правой, с летящим рядом журавлём с камнем в одной лапе, одетая в тёмно-багровое",
+   "meaning": "Линейка и циркуль — средства достичь в деле той прямоты, какую задумал разум мастера; так добрые примеры и мудрые наставления ведут человека по прямому пути к истинной цели; журавль, по Альциато, соразмеряет свой полёт, потому и носит в лапах камень, чтобы не останавливаться и не идти слишком высоко или низко",
+   "what_en": "A woman with a ruler in her left hand and compasses in her right, with a crane in flight beside her with a stone in one foot, dressed in perse",
+   "meaning_en": "The ruler and the compasses are the means to attain in the work that straightness which the intellect of the craftsman forms; so good examples and wise teachings guide others along the straight way to the true end; the crane, according to Alciato, measures her flight, which is why she carries a stone in her feet, so as neither to cease nor to go too high or too low",
+   "what_frtrans": "Une femme avec une règle dans la main gauche et un compas dans la droite, avec une grue en vol à côté d'elle, avec une pierre dans une patte, vêtue de couleur pers",
+   "meaning_frtrans": "La règle et le compas sont des moyens d'obtenir par l'ouvrage cette droiture que l'entendement de l'artisan se forme ; de même, les bons exemples et les sages enseignements guident autrui par le droit chemin vers la vraie fin ; la grue, selon Alciat, mesure son vol, d'où elle porte une pierre dans ses pattes, pour ne pas cesser, ni aller trop haut ou trop bas"
+  }
+ ],
+ "motifs": [
+  "ruler",
+  "compass",
+  "crane",
+  "stone"
+ ],
+ "proposals": [],
+ "notes": "ruler: итал. regolo = линейка; в словаре подпись «мера длины» — проверить"
+}
