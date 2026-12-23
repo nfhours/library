@@ -1,0 +1,27 @@
+{
+ "id": "r563",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "what": "Отрок с сосудом в левой руке и пучком цветов в правой, с легавой собакой у ног, одетый в зелёный цвет, расписанный розами и другими цветами",
+   "meaning": "Сосуд — искусственный запах; пучок цветов — естественный; легавая собака — сила обоняния у всех собак велика, а у легавых величайшая: они одним обонянием находят зверей, укрытых в потаённых местах; зелёный цвет — с зелени листвы берут нежные и душистые цветы",
+   "what_en": "A youth with a vase in his left hand and a bunch of flowers in his right, with a pointer at his feet, dressed in green painted with roses and other flowers",
+   "meaning_en": "The vase — artificial scent; the bunch of flowers — natural scent; the pointer — the power of this sense is very strong in all dogs, greatest in pointers, which by smell alone find wild beasts hidden in the most secret places; green — the tender and fragrant flowers are taken from the greenery of the leaves",
+   "what_frtrans": "Un adolescent avec un vase dans la main gauche et un bouquet de fleurs dans la droite, avec un braque à ses pieds, vêtu de couleur verte, avec des roses peintes et d'autres fleurs",
+   "meaning_frtrans": "Le vase — l'odeur artificielle ; le bouquet de fleurs — la naturelle ; le braque — la faculté de ce sens est très vigoureuse chez tous les chiens, au plus haut degré chez les braques, qui par le seul odorat retrouvent les bêtes sauvages cachées dans des lieux très secrets ; le vert — c'est de la verdure des feuillages que l'on cueille les fleurs tendres et odorantes"
+  }
+ ],
+ "motifs": [
+  "vessel",
+  "bouquet",
+  "dog",
+  "rose"
+ ],
+ "proposals": [],
+ "notes": "vase = vessel; braque = dog"
+}

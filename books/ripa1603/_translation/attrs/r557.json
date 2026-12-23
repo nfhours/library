@@ -1,0 +1,27 @@
+{
+ "id": "r557",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "Мужчина, вооружённый, в красной одежде, с языками огня, с обнажёнными руками, с ногами, покрытыми двумя шкурами львиных лап, сделанными наподобие чулок, с медвежьей головой на голове, из которой выходят пламя и дым, с красным негодующим лицом, с несколькими цепями, разорванными на куски, в руке",
+   "meaning": "Красная одежда и пламя — негодование есть живое кипение крови; ноги и руки, устроенные так, — негодование может быть столь сильным в человеке по действию менее благородных страстей, что он становится подобен бессловесным животным и диким зверям; шкура медведя — медведь весьма склонен к негодованию; разорванные цепи — негодование пробуждает силу и мощь для преодоления всех трудностей",
+   "what_en": "A man, armed, dressed in red, with some flames of fire, with bare arms, with legs covered with two skins of lions' feet made in the manner of stockings, with a bear's head on his head from which flame and smoke issue, with a red and indignant face, with some chains broken in pieces in his hand",
+   "meaning_en": "The red garment and the flames — indignation is a lively boiling of the blood; the legs and arms in the manner described — indignation can be so powerful in a man, through the working of the less noble passions, that he becomes like the brute animals and the wild beasts; the bear's skin — the bear is most prone to indignation; the broken chains — indignation arouses the strength and vigour to overcome all difficulties",
+   "what_frtrans": "Un homme armé, vêtu de rouge, avec quelques flammes de feu, avec les bras nus, avec les jambes recouvertes de deux peaux de pattes de lions faites à la façon de bas, avec une tête d'ours sur la tête d'où sortent flamme et fumée, avec un visage rouge et courroucé, avec des chaînes brisées en morceaux à la main",
+   "meaning_frtrans": "Le vêtement rouge et les flammes — l'indignation est un vif bouillonnement du sang ; les jambes et les bras de la manière dite — l'indignation peut être si puissante chez l'homme, par l'œuvre des passions moins nobles, qu'il en devient semblable aux bêtes brutes et aux bêtes sauvages ; la peau de l'ours — l'ours est très enclin à l'indignation ; les chaînes brisées — l'indignation suscite la force et la vigueur pour surmonter toutes les difficultés"
+  }
+ ],
+ "motifs": [
+  "armor",
+  "flame",
+  "smoke",
+  "lion",
+  "bear",
+  "chain"
+ ],
+ "proposals": [],
+ "notes": "bear: медвежья голова на голове, не на шлеме"
+}

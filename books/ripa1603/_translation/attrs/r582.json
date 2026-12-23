@@ -1,0 +1,27 @@
+{
+ "id": "r582",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "what": "Женщина, одетая в белое, с одиноким воробьём на макушке, с зайцем под правой рукой и с книгой в левой, в месте отдалённом и уединённом",
+   "meaning": "Белый цвет одежды означает намерение того, кто живёт в уединении, — сохранять себя белым и чистым от всякого пятна, которое может запятнать душу, от дел, которые её окрашивают, и от мирских любовных увлечений, которые делают её мрачной; воробей по своей природе птица одинокая (псалом 91); заяц — потому что египтяне, желая обозначить человека одинокого, рисовали зайца в его логове: это животное живёт одно; книга показывает, что целью одинокого человека должно быть изучение мудрости и наук, иначе уединение — дело, достойное позора",
+   "what_en": "A woman dressed in white, with a solitary sparrow on the top of her head, with a hare under her right arm and a book in her left, in a remote and solitary place",
+   "meaning_en": "The white colour of the garment signifies the intention of the one who dwells in solitude, which is to keep himself spotless and pure from every sort of stain that may soil the soul, from business affairs, which colour it, and from worldly loves, which make it dark; the sparrow is by its nature a solitary bird (Psalm 91); the hare, because the Egyptians, wishing to signify a solitary man, depicted a hare in its form: this animal lives alone; the book shows that the aim of the solitary man must be the study of wisdom and learning, otherwise solitude is a thing worthy of infamy",
+   "what_frtrans": "Une femme vêtue de blanc, avec un moineau solitaire sur le sommet de la tête, avec un lièvre sous le bras droit et un livre dans la gauche, en un lieu écarté et solitaire",
+   "meaning_frtrans": "La couleur blanche du vêtement signifie l'intention de celui qui habite dans la solitude, qui est de se maintenir blanc et pur de toute sorte de tache qui pourrait souiller l'âme, des affaires qui la colorent et des amours mondaines qui la rendent sombre ; le moineau est par sa nature un oiseau solitaire (psaume 91) ; le lièvre, parce que les Égyptiens, voulant signifier l'homme solitaire, peignaient un lièvre dans son gîte : cet animal vit seul ; le livre montre que le but de l'homme solitaire doit être l'étude de la sagesse et de la doctrine, autrement la solitude est une chose digne d'infamie"
+  }
+ ],
+ "motifs": [
+  "sparrow",
+  "hare",
+  "book"
+ ],
+ "proposals": [],
+ "notes": "Мотивы ставились по what; стихи Петрарки не включались."
+}

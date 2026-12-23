@@ -1,0 +1,26 @@
+{
+ "id": "r573",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "На медали Джордано: женщина стоящая, опирающаяся на колонну, с копьём или скипетром в руке, с алтарём перед ней",
+   "meaning": "Тот, кто в ладу с Богом, которому подобает жертвоприношение, может спокойно отдыхать",
+   "what_en": "On the medal of Giordano: a woman standing, leaning on a column, with a spear or a sceptre in her hand, with an altar before her",
+   "meaning_en": "He who is on good terms with God, to whom sacrifice is due, can rest securely",
+   "what_frtrans": "Sur la médaille de Giordano : une femme debout, appuyée à une colonne, avec une lance ou un sceptre à la main, avec un autel devant elle",
+   "meaning_frtrans": "Celui qui est bien avec Dieu, à qui convient le sacrifice, peut se reposer en sécurité"
+  }
+ ],
+ "motifs": [
+  "column",
+  "spear",
+  "sceptre",
+  "altar"
+ ],
+ "proposals": [],
+ "notes": ""
+}

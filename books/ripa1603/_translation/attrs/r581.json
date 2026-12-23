@@ -1,0 +1,24 @@
+{
+ "id": "r581",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "Вооружённый мужчина с обнажённым мечом в правой руке и с ветвью дуба с её плодом в левой",
+   "meaning": "Подмога имеет две главные части: одной помогает и выручает других съестными припасами, чтобы отвратить опасность голода, другой противостоит силе врагов ради спасения того, кому подают подмогу; вооружённая — чтобы помогать слабым и нуждающимся против могущества врагов; дубовая ветвь, отягощённая желудями, — чтобы помогать в нужде голода, ведь люди в древности выручали себя в нужде этим плодом, посвящённым Юпитеру (Giove), который помогает (giova) и выручает весь мир",
+   "what_en": "An armed man with a bare sword in his right hand and in his left a branch of oak with its fruit",
+   "meaning_en": "Succour has two principal parts: with one it helps and succours others with provisions, to drive away the danger of hunger; with the other it resists the force of the enemies for the safety of the one who is succoured; armed, to help the weak and needy against the power of enemies; the oak branch laden with acorns, to help in the necessity of hunger, since in ancient times men succoured themselves in time of need by means of this fruit, which is dedicated to Jupiter (Gioue), who helps (gioua) and succours the whole world",
+   "what_frtrans": "Un homme armé, avec une épée nue dans la main droite et, dans la gauche, un rameau de chêne avec son fruit",
+   "meaning_frtrans": "Le secours a deux parties principales : l'une aide et secourt autrui par des vivres, pour écarter le danger de la faim ; avec l'autre, il résiste à la force des ennemis, pour le salut de celui qu'on secourt ; armé, pour aider les faibles et les nécessiteux contre la puissance des ennemis ; le rameau de chêne chargé de glands, pour aider dans les nécessités de la faim, les hommes s'étant autrefois secourus eux-mêmes en temps de nécessité au moyen de ce fruit, qui est consacré à Jupiter (Gioue), lequel aide (gioua) et secourt le monde entier"
+  }
+ ],
+ "motifs": [
+  "armor",
+  "sword",
+  "oak-branch"
+ ],
+ "proposals": [],
+ "notes": "armor по правилу 4б.4 (armato)."
+}

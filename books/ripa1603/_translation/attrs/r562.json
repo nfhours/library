@@ -1,0 +1,46 @@
+{
+ "id": "r562",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "У египтян: ухо быка",
+   "meaning": "Корова при желании случки громко мычит, и бык постоянно бодрствует, прислушиваясь к этому голосу; быть может, этим обозначено, что надо внимательно слушать прежде всего то, что особенно необходимо для нашего существования и сохранения",
+   "what_en": "Among the Egyptians: the ear of a bull",
+   "meaning_en": "When the cow desires coition she lets out very loud lowings, and the bull stays continually alert to this voice; perhaps this signifies that one must listen diligently, above all else, to that which is necessary for our endurance and preservation",
+   "what_frtrans": "Chez les Égyptiens : l'oreille du taureau",
+   "meaning_frtrans": "Quand la vache désire l'accouplement, elle pousse de très grands mugissements, et le taureau reste continuellement éveillé à cette voix ; cela signifie peut-être qu'on doit écouter diligemment, plus que toute autre chose, ce qui est nécessaire à la durée et à la conservation de nous-mêmes"
+  },
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Фигура, держащая руками ухо быка",
+   "meaning": "Чтобы эту фигуру лучше узнавали",
+   "what_en": "A figure holding in its hands the ear of a bull",
+   "meaning_en": "So that this figure may be better recognised",
+   "what_frtrans": "Une figure tenant avec les mains l'oreille d'un taureau",
+   "meaning_frtrans": "Pour que cette figure soit mieux reconnue"
+  },
+  {
+   "src_par": [
+    4
+   ],
+   "what": "Женщина, играющая на лютне, с оленихой рядом",
+   "meaning": "В тексте не толкуется",
+   "what_en": "A woman playing a lute, with a hind beside her",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Une femme jouant du luth, avec une biche à côté d'elle",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "ear",
+  "bull",
+  "lute",
+  "deer"
+ ],
+ "proposals": [],
+ "notes": "олениха = deer"
+}

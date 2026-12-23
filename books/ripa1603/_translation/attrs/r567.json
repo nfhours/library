@@ -1,0 +1,48 @@
+{
+ "id": "r567",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    4,
+    5,
+    6
+   ],
+   "what": "Юноша, одетый в разные цвета, с венком из разных цветов и плодов на голове и плюмажем, который, как видно, колышет ветер, с кифарой или тибией, или свирелью в левой руке, с правой рукой в перчатке",
+   "meaning": "Юноша — изменчивость чувств; разные цвета одежды — зрение; цветы — обоняние; плоды — вкус; музыкальный инструмент — слух; перчатка — осязание, назначение её защищать руку от холода, солнца и подобных вещей; плюмаж — чувства легко меняются, как колышется плюмаж от малого ветра",
+   "what_en": "A young man, dressed in various colours, with a wreath of various flowers and fruits on his head and a plume that appears to be moved by the wind, with a cithara, or tibia, or pipe in his left hand, with the right in a glove",
+   "meaning_en": "A young man — the fickleness of the senses; the various colours of the garment — sight; the flowers — smell; the fruits — taste; the musical instrument — hearing; the glove — touch, whose use is to protect the hand from the cold, from the sun and from similar things; the plume — the senses change easily, as the plume moves in a slight wind",
+   "what_frtrans": "Un jeune homme, vêtu de couleurs variées, avec une guirlande de fleurs et de fruits divers sur la tête et un panache qui paraît agité par le vent, avec une cithare, ou une tibia, ou encore une flûte de Pan dans la main gauche, avec la droite dans un gant",
+   "meaning_frtrans": "Un jeune homme — la mobilité des sens ; les couleurs variées du vêtement — la vue ; les fleurs — l'odorat ; les fruits — le goût ; l'instrument de musique — l'ouïe ; le gant — le toucher, dont l'usage est de défendre la main du froid, du soleil et d'autres choses semblables ; le panache — les sens changent facilement, comme le panache bouge au moindre vent"
+  },
+  {
+   "src_par": [
+    8
+   ],
+   "what": "Юноша, одетый в белое, с пауком на голове, с обезьяной, грифом, кабаном и рысью рядом с ним",
+   "meaning": "У каждого из этих животных, как считается, какое-то чувство острее и тоньше, чем у человека: кабан — слух, рысь — зрение, обезьяна — вкус, гриф — обоняние, паук — осязание",
+   "what_en": "A young man dressed in white, with a spider on his head, with a monkey, a vulture, a wild boar and a lynx near him",
+   "meaning_en": "Each of these animals is believed to have a sense sharper and more exquisite than man has: the boar — hearing, the lynx — sight, the monkey — taste, the vulture — smell, the spider — touch",
+   "what_frtrans": "Un jeune homme vêtu de blanc, avec une araignée sur la tête, avec un singe, un vautour, un sanglier et un loup-cervier près de lui",
+   "meaning_frtrans": "On croit que chacun de ces animaux a un sens plus aigu et plus exquis que celui de l'homme : le sanglier — l'ouïe, le lynx — la vue, le singe — le goût, le vautour — l'odorat, l'araignée — le toucher"
+  }
+ ],
+ "motifs": [
+  "flower-wreath",
+  "fruit",
+  "feather",
+  "cithara",
+  "tibia",
+  "panpipes",
+  "glove",
+  "spider",
+  "monkey",
+  "vulture",
+  "boar",
+  "lynx"
+ ],
+ "proposals": [
+  "glove"
+ ],
+ "notes": "feather: плюмаж на голове, не на шлеме"
+}

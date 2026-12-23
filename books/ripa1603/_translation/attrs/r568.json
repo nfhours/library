@@ -1,0 +1,47 @@
+{
+ "id": "r568",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    5,
+    6,
+    7,
+    8,
+    10,
+    11,
+    12,
+    13
+   ],
+   "what": "Девушка с распущенными волосами, в короткой и лёгкой одежде белого цвета, с ярмом или большим и тяжёлым камнем на плече, с босыми и крылатыми ногами, идущая по трудному месту, полному терний, с журавлём рядом, который держит камень одной ногой",
+   "meaning": "Юность — рабство противостоит неудобствам, лишениям и трудам; распущенные волосы — находящийся в рабстве обязан служить хозяину и не может заниматься своими делами; белый цвет одежды — чистая и непорочная верность, которая должна царить в рабе; ярмо на плече — издавна символ рабства; тяжёлый камень вместо ярма — тяжело нести бремя рабства; короткая одежда и босые крылатые ноги — рабству подобают готовность и быстрота; хождение по терниям — неудобства и трудности, постоянно терпимые в рабстве; журавль с камнем в ноге — бдительность, которую слуги должны иметь на службе господам",
+   "what_en": "A girl, dishevelled, in a short, unencumbered garment of white colour, carrying a yoke or a large, heavy stone on her shoulder, with bare, winged feet, walking through a rough place full of thorns, with a crane beside her that holds a stone in one foot",
+   "meaning_en": "Youth — servitude withstands hardships, discomforts and toils; dishevelled hair — one in servitude is bound to the services of the master and cannot attend to his own; the white colour of the garment — the candid and pure fidelity which must continually reign in the servant; the yoke on the shoulder — anciently a symbol of servitude; a heavy stone in place of the yoke — it is hard and heavy to bear the weight of servitude; the short garment and the bare, winged feet — readiness and speed befit servitude; walking on thorns — the hardships and difficulties that one in servitude continually suffers; the crane with the stone in its foot — the vigilance that servants must have in the service of their masters",
+   "what_frtrans": "Une jeune fille échevelée, vêtue d'un vêtement court et léger, de couleur blanche, portant sur l'épaule un joug ou une grosse et lourde pierre, avec les pieds nus et ailés, marchant par un lieu difficile et plein d'épines, avec une grue à côté d'elle qui tient une pierre avec un pied",
+   "meaning_frtrans": "La jeunesse — la servitude résiste aux incommodités, aux privations et aux fatigues ; les cheveux en désordre — celui qui est en servitude, obligé aux services du maître, ne peut s'occuper des siens ; la couleur blanche du vêtement — la fidélité candide et pure qui doit régner continuellement chez le serviteur ; le joug sur l'épaule — anciennement symbole de la servitude ; une lourde pierre au lieu du joug — il est dur et lourd de supporter le poids de la servitude ; le vêtement court et les pieds nus et ailés — la promptitude et la rapidité conviennent à la servitude ; marcher sur les épines — les incommodités et les difficultés que subit continuellement celui qui est en servitude ; la grue avec la pierre au pied — la vigilance que les serviteurs doivent avoir pour le service de leurs maîtres"
+  },
+  {
+   "src_par": [
+    3
+   ],
+   "what": "Та же девушка с зажжённой свечой на голове и с девизом «Io seruo altrui, è me stessa consumo»",
+   "meaning": "Девиз: «Служу другим и себя истощаю»",
+   "what_en": "The same girl with a lit candle on her head, with the motto “Io seruo altrui, è me stessa consumo”",
+   "meaning_en": "Motto: “I serve others, and consume myself”",
+   "what_frtrans": "La même jeune fille avec une chandelle allumée sur la tête, avec la devise « Io seruo altrui, è me stessa consumo »",
+   "meaning_frtrans": "Devise : « Je sers autrui, et je me consume moi-même »"
+  }
+ ],
+ "motifs": [
+  "loose-hair",
+  "yoke",
+  "stone",
+  "barefoot",
+  "wing",
+  "thorns",
+  "crane",
+  "candle"
+ ],
+ "proposals": [],
+ "notes": "wing: крылатые ноги"
+}

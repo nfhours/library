@@ -1,0 +1,24 @@
+{
+ "id": "r580",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Женщина, просто одетая, с ключом в правой руке, левой рукой на груди, с рыбой под ногами; с одной стороны от фигуры источник, из которого бьёт чистая вода",
+   "meaning": "В тексте не толкуется",
+   "what_en": "A woman dressed simply, with a key in her right hand, her left hand on her breast, a fish beneath her feet; on one side of the figure a fountain from which clear water gushes",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Une femme vêtue simplement, avec une clef dans la main droite, la gauche sur la poitrine, un poisson sous les pieds ; d'un côté de cette figure une fontaine d'où jaillit une eau claire",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "key",
+  "hand-on-chest",
+  "fish",
+  "fountain"
+ ],
+ "proposals": [],
+ "notes": "Вода источника отдельным мотивом water не ставилась (часть источника)."
+}

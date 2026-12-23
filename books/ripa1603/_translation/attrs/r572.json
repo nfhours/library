@@ -1,0 +1,23 @@
+{
+ "id": "r572",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Юноша крепкий, вооружённый как воин, с намотанной на правую руку львиной шкурой и с лисьей шкурой в левой руке, в позе готовности ко всякой нужде",
+   "meaning": "Нападать на врага силой, означенной львом, и коварством, или обманом, показанным в лисе",
+   "what_en": "A robust young man, armed as a warrior, with a lion's skin wrapped around his right arm and a fox's skin in his left hand, in the act of being ready for every need",
+   "meaning_en": "To attack the enemy with force, signified by the lion, and with fraud or deceit, shown by the fox",
+   "what_frtrans": "Un jeune homme robuste, armé en guerrier, avec une peau de lion enroulée autour du bras droit et une peau de renard dans la main gauche, dans l'attitude d'être prêt à tous les besoins",
+   "meaning_frtrans": "Attaquer l'ennemi par la force signifiée par le lion et par la fraude ou tromperie montrée par le renard"
+  }
+ ],
+ "motifs": [
+  "armor",
+  "lion",
+  "fox"
+ ],
+ "proposals": [],
+ "notes": ""
+}

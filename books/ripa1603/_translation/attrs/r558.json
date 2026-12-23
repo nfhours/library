@@ -1,0 +1,35 @@
+{
+ "id": "r558",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    4
+   ],
+   "what": "Женщина, у которой рот не только опоясан повязкой, но и запечатан, а всё остальное тело целиком покрыто большой мантией",
+   "meaning": "Мантия — как она покрывает все части тела, так скрытность скрывает и держит в тайне всё, что ей доверено",
+   "what_en": "A woman who has her mouth not only bound with a band but also sealed, and the rest of her person wholly covered by a great mantle",
+   "meaning_en": "The mantle — just as it covers all the parts of the body, so secrecy conceals and keeps hidden all the things that are confided to it",
+   "what_frtrans": "Une femme qui a non seulement la bouche ceinte d'un bandeau, mais aussi scellée, et dont le reste de la personne est tout couvert d'un grand manteau",
+   "meaning_frtrans": "Le manteau — de même qu'il recouvre toutes les parties du corps, ainsi le secret cèle et tient cachées toutes les choses qui lui sont confiées"
+  },
+  {
+   "src_par": [
+    3
+   ],
+   "what": "У древних: Ангерона, богиня скрытности, со связанным и запечатанным ртом",
+   "meaning": "Обозначить обязанность хранить молчание о своих и чужих тайнах",
+   "what_en": "Among the ancients: Angerona, goddess of secrecy, with her mouth bound and sealed",
+   "meaning_en": "To denote the obligation to keep silent about one's own secrets and those of others",
+   "what_frtrans": "Chez les anciens : Angerona, déesse du secret, la bouche liée et scellée",
+   "meaning_frtrans": "Désigner l'obligation de taire ses propres secrets et ceux d'autrui"
+  }
+ ],
+ "motifs": [
+  "mouth-band",
+  "mantle",
+  "angerona"
+ ],
+ "proposals": [],
+ "notes": "seal (запечатанный рот) не привязан как отдельный предмет"
+}

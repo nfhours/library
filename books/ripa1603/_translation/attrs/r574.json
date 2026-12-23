@@ -1,0 +1,60 @@
+{
+ "id": "r574",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "На медали Макрина: женщина, опирающаяся правой рукой на копьё, а левой на колонну",
+   "meaning": "Безопасность — твёрдость, которую человек чувствует в своём положении без опасности быть смещённым; колонна — твёрдость; копьё — власть и превосходство, с которых опасно упасть на землю, как доблесть — суметь на них с честью удержаться",
+   "what_en": "On a medal of Macrinus: a woman leaning on a spear with her right hand and on a column with her left",
+   "meaning_en": "Security is that firmness which a man feels in his condition, without danger of being removed; the column — firmness; the spear — authority and superiority, from which there is danger of falling to the ground, just as it is a virtue to know how to maintain oneself there with honour",
+   "what_frtrans": "Sur une médaille de Macrin : une femme qui s'appuie sur une lance de la main droite et sur une colonne de la gauche",
+   "meaning_frtrans": "La sûreté est cette fermeté que l'homme sent dans son état, sans danger d'en être écarté ; la colonne — la fermeté ; la lance — le commandement et la supériorité, dont il y a danger de tomber à terre, comme c'est une vertu de savoir s'y conserver avec honneur"
+  },
+  {
+   "src_par": [
+    5
+   ],
+   "what": "Женщина с оливковым венком на голове, сидящая, спящая, с копьём в правой руке, подпирающая левой рукой щёку и голову, с локтем той же руки на колонне",
+   "meaning": "В тексте не толкуется",
+   "what_en": "A woman with an olive wreath on her head, sitting, sleeping, with a spear in her right hand, resting her cheek and head on her left hand, with the elbow of the same arm on a column",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Une femme avec une guirlande d'olivier sur la tête, assise, dormant, avec une lance dans la main droite, appuyant sa joue et sa tête sur la main gauche, avec le coude du bras de cette même main posé sur une colonne",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    7
+   ],
+   "what": "На медали Отона: женщина с венцом в правой руке и копьём в левой, с надписью «Securitas P. R.»",
+   "meaning": "В тексте не толкуется",
+   "what_en": "On the medal of Otho: a woman with the crown in her right hand and a spear in her left, with the inscription “Securitas P. R.”",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Sur la médaille d'Othon : une femme avec la couronne dans la main droite et une lance dans la gauche, avec l'inscription « Securitas P. R. »",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    9
+   ],
+   "what": "На медали Опилия Макрина: женщина, опирающаяся левой рукой на палицу, а другой рукой на колонну, с надписью «Securitas temporum»",
+   "meaning": "В тексте не толкуется",
+   "what_en": "On the medal of Opilius Macrinus: a woman leaning with her left hand on a club and with the other on a column, with the inscription “Securitas temporum”",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Sur la médaille d'Opilius Macrin : une femme s'appuyant de la main gauche sur une massue et de l'autre sur une colonne, avec l'inscription « Securitas temporum »",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "spear",
+  "column",
+  "olive-crown",
+  "hand-on-cheek",
+  "crown",
+  "club"
+ ],
+ "proposals": [],
+ "notes": ""
+}

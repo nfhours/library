@@ -1,0 +1,43 @@
+{
+ "id": "r569",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    4,
+    5,
+    6,
+    7
+   ],
+   "what": "Женщина с бритой головой, худая, босая и плохо одетая, с лицом, отмеченным каким-то знаком, связанная цепями, с железами на ногах",
+   "meaning": "Бритая голова — у греков и латинян явный знак рабства; худоба, босые ноги и плохая одежда — скудость пищи, лишения и отсутствие того, что облегчило бы, оградило и прикрыло её нищету; лицо, отмеченное знаком, — яснейший знак лишения свободы; цепи и железа — тяжкие узы, постоянно гнетущие несчастную жизнь раба",
+   "what_en": "A woman with a shaven head, thin, barefoot and poorly dressed, with her face marked with some sign, bound with chains, with irons at the feet",
+   "meaning_en": "The shaven head — among the Greeks and Latins a manifest sign of servitude; being thin, barefoot and poorly dressed — the poverty of fare, the hardships, and the lack of anything that may relieve her, protect her and cover her miseries; the face marked with a sign — a very clear sign of the deprivation of liberty; the chains and the irons — the harsh bonds that continually oppress the unhappy life of the slave",
+   "what_frtrans": "Une femme au crâne rasé, maigre, pieds nus et mal vêtue, au visage marqué de quelque caractère, liée de chaînes, avec des fers aux pieds",
+   "meaning_frtrans": "Le crâne rasé — chez les Grecs et les Latins un signe manifeste de servitude ; être maigre, pieds nus et mal vêtue — la pauvreté de la nourriture, les incommodités, et le fait de n'avoir rien qui la soulage, la protège et couvre ses misères ; le visage marqué d'un caractère — un signe très clair de privation de la liberté ; les chaînes et les fers — les durs liens qui oppriment continuellement la vie malheureuse de l'esclave"
+  },
+  {
+   "src_par": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "what": "Женщина с распущенными волосами, босая, худая и связанная цепями, наручниками и железами на ногах",
+   "meaning": "Распущенные волосы — её мысль занята тем, чтобы освободиться от тягот цепей, и она не заботится об украшениях, и рабские мысли низки, подлы и земны; босая — у неё нет ничего, что поднимало бы её надежды, оберегало от препятствий и прикрывало её уродство; худая — скудость пищи; путы из цепей и железа — утрата свободы и верное обладание муками и скорбями",
+   "what_en": "A woman dishevelled, barefoot, thin and bound with chains, manacles and irons at the feet",
+   "meaning_en": "Dishevelled hair — her thought is occupied in freeing herself from the troubles of the chains and she does not attend to ornaments, and servile thoughts are low, base and earthly; barefoot — she has nothing that may raise her hopes, protect against her obstacles and cover her ugliness; thin — the poverty of fare; the ties of chains and irons — the loss of liberty and a certain possession of pains and sorrows",
+   "what_frtrans": "Une femme échevelée, pieds nus, maigre et liée de chaînes, de menottes et de fers aux pieds",
+   "meaning_frtrans": "Les cheveux en désordre — sa pensée est occupée à se délivrer des tracas des chaînes et elle ne s'occupe pas des ornements, et les pensées serviles sont basses, viles et terrestres ; pieds nus — elle n'a rien qui élève ses espoirs, qui protège contre ses obstacles et qui couvre ses laideurs ; maigre — la pauvreté de la nourriture ; les liens de chaînes et de fers — la perte de la liberté et une possession certaine de peines et de douleurs"
+  }
+ ],
+ "motifs": [
+  "barefoot",
+  "chain",
+  "fetters",
+  "loose-hair"
+ ],
+ "proposals": [],
+ "notes": "наручники и железа = fetters"
+}

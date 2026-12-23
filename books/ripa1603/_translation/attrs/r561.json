@@ -1,0 +1,39 @@
+{
+ "id": "r561",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Отрок с грифом в правой руке (так египтяне изображали зрение), с зеркалом в левой, со щитом под рукой и рядом, на котором нарисован орёл с двумя или тремя орлятами, глядящими на солнце, с девизом «cognitionis via»",
+   "meaning": "Зеркало — это благородное свойство есть восприятие, которое производит наш глаз, сияющий, как зеркало, или прозрачный, как вода, и принимающий видимые формы природных тел, как их принимает зеркало; орёл с орлятами, глядящими на солнце — орёл носит птенцов близко к солнцу, выкармливает выдержавших сияние и прогоняет остальных; эта исключительная способность, когда она не служит благородной цели, оборачивается ущербом и позором для того, кто ею пользуется",
+   "what_en": "A youth with a vulture in his right hand (the Egyptians represented sight so), with a mirror in his left, with a shield under his arm and beside him on which is painted an eagle with two or three eaglets that look at the sun, with the motto “cognitionis via”",
+   "meaning_en": "The mirror — this noble faculty is an apprehension made by our eye, resplendent like the mirror, or diaphanous like water, which receives the visible forms of natural bodies as the mirror receives them; the eagle with eaglets that look at the sun — the eagle carries its young near the sun, feeds those that endure the splendour and drives the others away; this singular power, when it does not serve a noble end, turns to the harm and disgrace of him who uses it",
+   "what_frtrans": "Un adolescent avec un vautour dans la main droite (ainsi les Égyptiens représentaient la vue), avec un miroir dans la gauche, avec un bouclier sous le bras et à côté de lui, où est peint un aigle avec deux ou trois aiglons qui regardent le soleil, avec la devise « cognitionis via »",
+   "meaning_frtrans": "Le miroir — cette noble faculté est une appréhension que fait notre œil, resplendissant comme le miroir, ou diaphane comme l'eau, qui reçoit les formes visibles des corps naturels comme le miroir les reçoit ; l'aigle avec des aiglons qui regardent le soleil — l'aigle porte ses petits près du soleil, recueille et nourrit ceux qui supportent l'éclat et chasse les autres ; cette puissance singulière, quand elle ne sert pas à une fin noble, tourne au dommage et au déshonneur de celui qui l'emploie"
+  },
+  {
+   "src_par": [
+    5
+   ],
+   "what": "Рысь, которую латиняне называют Lincio, рядом с этим образом",
+   "meaning": "За остроту её зрения",
+   "what_en": "The lynx, called by the Latins Lincio, near this image",
+   "meaning_en": "For the sharpness of its sight",
+   "what_frtrans": "Le loup-cervier, appelé Lincio par les Latins, près de cette image",
+   "meaning_frtrans": "Pour l'acuité de sa vue"
+  }
+ ],
+ "motifs": [
+  "vulture",
+  "mirror",
+  "shield",
+  "eagle",
+  "sun",
+  "lynx"
+ ],
+ "proposals": [],
+ "notes": ""
+}

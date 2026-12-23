@@ -1,0 +1,23 @@
+{
+ "id": "r559",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "Старик с фениксом в руке, который горит, внутри девятой сферы",
+   "meaning": "Старик — век есть срок самой долгой человеческой жизни, или сто лет, и срок жизни феникса; или движение на один градус девятой сферы",
+   "what_en": "An old man with a phoenix in his hand, which is burning, within the ninth sphere",
+   "meaning_en": "Old — the age is the span of the longest period of a man's life, or of a hundred years, and the span of the life of the phoenix; or the motion of one degree of the ninth sphere",
+   "what_frtrans": "Un vieillard avec un phénix à la main, qui brûle, à l'intérieur de la neuvième sphère",
+   "meaning_frtrans": "Vieux — le siècle est l'espace de l'âge le plus long de l'homme, ou de cent ans, et l'espace de la vie du phénix ; ou bien le mouvement d'un degré de la neuvième sphère"
+  }
+ ],
+ "motifs": [
+  "phoenix",
+  "celestial-sphere"
+ ],
+ "proposals": [],
+ "notes": "celestial-sphere: девятая сфера"
+}

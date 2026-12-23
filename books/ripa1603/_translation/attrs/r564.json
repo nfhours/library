@@ -1,0 +1,23 @@
+{
+ "id": "r564",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    4
+   ],
+   "what": "Женщина с корзиной, полной разных плодов, в правой руке и с персиком в левой",
+   "meaning": "Разнообразные плоды — они без искусственных средств по-разному дают о себе знать вкусу; персик нередко берут древние для сходной цели",
+   "what_en": "A woman with a basket full of various fruits in her right hand and a peach in her left",
+   "meaning_en": "A variety of fruits — these, without artifice, make themselves perceived in different ways by taste; the peach is often taken by the ancients for a similar purpose",
+   "what_frtrans": "Une femme avec une corbeille pleine de fruits divers dans la main droite et une pêche dans la gauche",
+   "meaning_frtrans": "Une variété de fruits — ceux-ci, sans artifice, se font sentir diversement au goût ; les anciens prennent souvent la pêche à un propos semblable"
+  }
+ ],
+ "motifs": [
+  "basket",
+  "peach"
+ ],
+ "proposals": [],
+ "notes": ""
+}

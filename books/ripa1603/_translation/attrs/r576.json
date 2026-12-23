@@ -1,0 +1,26 @@
+{
+ "id": "r576",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "what": "Девушка, одетая в белое, с белым голубем и фазаном в руке",
+   "meaning": "Девушка — по соответствию возрасту, который в начале познания подобен чистому листу, где ничего не написано, ведь простота есть простительное незнание добра и зла без злого умысла; белая одежда — потому что этот цвет совершенно простой, без смеси; голубь — знак истинной и достойной похвалы простоты, с которой достигают неба, данный Христом; фазан — порицаемая простота: он верит, что другие его не видят, когда спрятал голову и сам не может видеть",
+   "what_en": "A young girl dressed in white, with a white dove and a pheasant in her hand",
+   "meaning_en": "A young girl, because of the proportion of her age, which at the beginning of knowledge is like a blank sheet where nothing is written, since simplicity is a pardonable ignorance of good and evil without ill intent; white dress, because this colour is the simplest, that is, without composition; the dove, a sign of true and praiseworthy simplicity, with which one reaches heaven, given by Christ; the pheasant, blameworthy simplicity: it believes it is not seen by others when it has hidden its head and cannot see",
+   "what_frtrans": "Une jeune fille vêtue de blanc, avec une colombe blanche et un faisan à la main",
+   "meaning_frtrans": "Une jeune fille, à cause de la proportion avec l'âge, qui au début du savoir est semblable à une feuille blanche où rien n'est écrit, la simplicité n'étant rien d'autre qu'une ignorance excusable du bien et du mal, sans mauvaise intention ; vêtement blanc, parce que cette couleur est très simple, c'est-à-dire sans composition ; la colombe, signe de la vraie et louable simplicité, par laquelle on arrive au ciel, donné par le Christ ; le faisan, simplicité blâmable : il croit ne pas être vu des autres quand il a caché sa tête et qu'il ne peut pas voir"
+  }
+ ],
+ "motifs": [
+  "dove",
+  "pheasant"
+ ],
+ "proposals": [],
+ "notes": "Пояснение о Христе и голубе перенесено в meaning голубя."
+}

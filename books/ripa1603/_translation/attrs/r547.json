@@ -1,0 +1,58 @@
+{
+ "id": "r547",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "what": "Женщина, сидящая на высоком кресле, с чашей в руке, а рядом с ней алтарь, на котором змея, свернувшаяся кольцом, с поднятой головой",
+   "meaning": "Алтарь у древних — последнее убежище, он показывает Бога, от которого главным образом зависит всякое благо; кресло и сидение — что благополучие рождает покой, который есть его цель; праздное сидение — случайность, происшедшая без всякого труда или помысла; чаша — что благополучие нередко приходит через питьё, с помощью лекарств и снадобий, и вещи, необходимые для жизни как пища; змея — знак благополучия, потому что каждый год обновляется и молодеет, цепко держится за жизнь, сильна и здорова, и показывает выведение излишних соков, сбрасывая кожу, чтобы помолодеть",
+   "what_en": "A woman seated on a high seat, with a cup in her hand, and beside her an altar, on which is a serpent coiled, with its head raised",
+   "meaning_en": "The altar was among the ancients the last refuge, and shows God, on whom every good chiefly depends; the seat and the sitting, that well-being brings forth repose, which is its end; the idle sitting, the chance event arising without any effort or thought; the cup, that well-being is often received by means of drinking, with medicines and medicaments, and the things necessary to life for nourishment; the serpent is a sign of well-being, because every year it renews itself and grows young again, is most tenacious of life, strong and healthy, and shows the evacuation of superfluous humours, shedding its skin to grow young again",
+   "what_frtrans": "Une femme assise sur un haut siège, avec une coupe à la main, et à côté d'elle un autel, sur lequel un serpent ramassé en rond, la tête haute",
+   "meaning_frtrans": "L'autel était chez les anciens l'ultime refuge, et il montre Dieu, de qui dépend principalement tout bien ; le siège et le fait d'être assis, que le salut engendre le repos, qui en est la fin ; le fait d'être assis oisif, le hasard accidentel, né sans aucune action ni réflexion ; la coupe, que le salut se reçoit souvent par le moyen du boire, avec les médecines et les remèdes, et les choses nécessaires à la vie pour la nourriture ; le serpent est un signe de salut, parce que chaque année il se renouvelle et rajeunit, il est très tenace à la vie, fort et sain, et il montre l'évacuation des humeurs superflues, se dépouillant de sa peau pour rajeunir"
+  },
+  {
+   "src_par": [
+    11,
+    12
+   ],
+   "what": "На медали Антонина Пия: девочка с чашей в правой руке, из которой она поит змею, и с жезлом в левой, с надписью «Salus publica Aug.»",
+   "meaning": "В тексте не толкуется",
+   "what_en": "On the medal of Antoninus Pius: a girl with a cup in her right hand, with which she gives a serpent something to drink, and a wand in her left, with the inscription “Salus publica Aug.”",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Sur la médaille d'Antonin le Pieux : une fillette avec une coupe dans la main droite, avec laquelle elle donne à boire à un serpent, et une baguette dans la gauche, avec l'inscription « Salus publica Aug. »",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    14,
+    15
+   ],
+   "what": "На другой медали того же императора: женщина с копьём в левой руке и с чашей в правой, из которой она поит змею, обвившуюся вокруг пьедестала",
+   "meaning": "Копьё и пьедестал показывают твёрдость и устойчивость вместо кресла, о котором сказано выше, потому что нельзя просить благополучия, если оно не надёжно и не устойчиво или если грозит бедственная случайность либо падение; от этого её защищает копьё, на которое опирается фигура",
+   "what_en": "On another medal of the same emperor: a woman with a spear in her left hand and a cup in her right, with which she gives a serpent something to drink, which is coiled round a pedestal",
+   "meaning_en": "The spear and the pedestal show firmness and stability in place of the seat mentioned above, because one cannot ask for well-being when it is not secure and stable, or when it is in danger of some adverse accident, or even of falling; from this the spear makes it secure, and upon it this figure is supported",
+   "what_frtrans": "Sur une autre médaille du même empereur : une femme avec une lance dans la main gauche et une coupe dans la droite, avec laquelle elle donne à boire à un serpent enroulé autour d'un piédestal",
+   "meaning_frtrans": "La lance et le piédestal montrent la fermeté et la stabilité à la place du siège dit plus haut, parce qu'on ne peut demander le salut quand il n'est pas sûr et stable, ou qu'il court le danger d'un accident funeste, ou bien de tomber ; de quoi l'assure la lance, sur laquelle cette figure se soutient"
+  }
+ ],
+ "motifs": [
+  "chair",
+  "cup",
+  "altar",
+  "snake",
+  "wand",
+  "spear",
+  "pedestal"
+ ],
+ "proposals": [],
+ "notes": "Девочка (fanciulla) и поза не отмечены мотивами."
+}

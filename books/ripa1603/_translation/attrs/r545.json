@@ -1,0 +1,50 @@
+{
+ "id": "r545",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    4,
+    5
+   ],
+   "what": "Юноша, изящный, одетый в разные цвета, посреди зелёного и цветущего луга, с венком из роз на голове, которые начинают раскрываться",
+   "meaning": "Юный и красивый, потому что в возрасте самом юном и самом нежном легче допускается смех, который в большой мере рождается от радости; луг и цветы — о лугах говорят, что они смеются, когда зеленеют, а о цветах — когда раскрываются, потому оба подходят этой фигуре",
+   "what_en": "A young man, charming, dressed in various colours, in the middle of a green and flowery meadow, with a wreath of roses on his head, which are beginning to open",
+   "meaning_en": "Young and handsome, because laughter, which arises in large part from joy, is more easily borne at the youngest and most tender age; meadow and flowers: meadows are commonly said to laugh when they turn green, and flowers when they open, so both suit this figure",
+   "what_frtrans": "Un jeune homme, gracieux, vêtu de couleurs variées, au milieu d'un pré vert et fleuri, avec une guirlande de roses sur la tête, qui commencent à s'ouvrir",
+   "meaning_frtrans": "Jeune et beau, parce qu'à l'âge le plus jeune et le plus tendre le rire se supporte plus facilement, lui qui naît en grande partie de la joie ; le pré et les fleurs : on a coutume de dire que les prés rient quand ils verdoient, et les fleurs quand elles s'ouvrent, c'est pourquoi les deux conviennent à cette figure"
+  },
+  {
+   "src_par": [
+    7
+   ],
+   "what": "Отрок, одетый в зелёное одеяние, расписанное цветами, с шапочкой на голове, полной разных перьев",
+   "meaning": "Перья означают легкомыслие и непостоянство, откуда обычно рождается неумеренный смех, согласно изречению Мудреца: «Смех обилен в устах глупых»",
+   "what_en": "A youth, dressed in a green garment, painted with flowers, with a little cap on his head full of various feathers",
+   "meaning_en": "The feathers signify lightness and instability, from which immoderate laughter usually arises, according to the saying of the Wise Man: “Laughter abounds in the mouth of fools”",
+   "what_frtrans": "Un adolescent, vêtu d'un habit vert, peint de fleurs, avec un petit chapeau sur la tête plein de plumes variées",
+   "meaning_frtrans": "Les plumes signifient la légèreté et l'instabilité, d'où naît ordinairement le rire immodéré, selon la parole du Sage : « Le rire abonde dans la bouche des sots »"
+  },
+  {
+   "src_par": [
+    9
+   ],
+   "what": "Юноша, весёлый и красивый, с маской с искажённым и безобразным лицом в одной руке, с девизом «Amara risu tempera»",
+   "meaning": "Маска с искажённым и безобразным лицом, потому что безобразное и неприличное лишено благообразия, как сказал Аристотель в «Поэтике», и даёт повод для смеха",
+   "what_en": "A young man, cheerful and handsome, with a mask with a distorted and ugly face in one hand, with the motto “Amara risu tempera”",
+   "meaning_en": "The mask with a distorted and ugly face, because the ugly and the unseemly is without decorum, as Aristotle said in the Poetics, and gives occasion for laughter",
+   "what_frtrans": "Un jeune homme, joyeux et beau, avec un masque au visage tordu et laid dans une main, avec la devise « Amara risu tempera »",
+   "meaning_frtrans": "Le masque au visage tordu et laid, parce que le laid et l'indécent sont sans bienséance, comme l'a dit Aristote dans la Poétique, et donnent matière à rire"
+  }
+ ],
+ "motifs": [
+  "rose-wreath",
+  "meadow",
+  "flower",
+  "hat",
+  "feather",
+  "mask"
+ ],
+ "proposals": [],
+ "notes": ""
+}

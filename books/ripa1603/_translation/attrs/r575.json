@@ -1,0 +1,109 @@
+{
+ "id": "r575",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Мужчина без лица, с шапочкой на голове, нагой, с волчьей шкурой, накинутой наискось, со всем телом, покрытым глазами и ушами",
+   "meaning": "Человек без лица — говорят всем лицом: быстро языком, молча глазами, лбом и бровями; шапка — свобода говорить и молчать, а на голове без языка — лучше молчать, чем говорить, когда нет нужды; глаза и уши на одежде — многое следует видеть и слышать, а говорить мало; волчья шкура — волк, увидев кого-нибудь прежде, чем тот увидел его, лишает его дара речи, а сам молча убегает с добычей; потому древние рассудили употреблять её для памяти о молчании",
+   "what_en": "A man without a face, with a small cap on his head, naked, with a wolf's skin slung across him, with his whole body full of eyes and ears",
+   "meaning_en": "The man without a face — one speaks with the whole face: quickly with the tongue, silently with the eyes, the forehead and the brows; the cap — the liberty to speak and to be silent, and on a head without a tongue — silence is better than speaking when speech is not necessary; the eyes and ears on the garment — one should see and hear much but speak little; the wolf's skin — if the wolf sees someone before it is seen, it makes him lose his speech and, keeping silent, flees with the prey; so the ancients judged that it should be used as a memorial of silence",
+   "what_frtrans": "Un homme sans visage, avec un petit chapeau sur la tête, nu, avec une peau de loup en travers, avec tout le corps plein d'yeux et d'oreilles",
+   "meaning_frtrans": "L'homme sans visage — c'est avec tout le visage que l'on parle : promptement avec la langue, tacitement avec les yeux, avec le front et avec les sourcils ; le chapeau — la liberté de parler et de se taire, et sur une tête sans langue — il vaut mieux se taire que parler quand ce n'est pas nécessaire ; les yeux et les oreilles sur le vêtement — il faut beaucoup voir et entendre, mais parler peu ; la peau du loup — le loup, s'il voit quelqu'un avant d'être vu, lui fait perdre la parole et, en se taisant, s'enfuit avec la proie ; c'est pourquoi les anciens jugèrent qu'on devait l'employer en mémoire du silence"
+  },
+  {
+   "src_par": [
+    6,
+    7
+   ],
+   "what": "Женщина с повязкой, завязанной поперёк лица так, чтобы закрывать ей рот",
+   "meaning": "Макробий: фигура Ангероны с завязанным и запечатанным ртом — знак того, что умеющий терпеть и молчать, скрывая тревоги, в конце концов легко их побеждает и наслаждается жизнью радостной и приятной",
+   "what_en": "A woman with a band tied across her face, so that it covers her mouth",
+   "meaning_en": "Macrobius: the figure of Angerona with her mouth bound and sealed is a sign that he who knows how to suffer and keep silent, dissembling his troubles, in the end easily overcomes them and then enjoys a joyful and pleasant life",
+   "what_frtrans": "Une femme avec un bandeau noué en travers du visage, qui lui couvre la bouche",
+   "meaning_frtrans": "Macrobe : la figure d'Angerona avec la bouche liée et scellée est le signe que celui qui sait souffrir et se taire, dissimulant ses chagrins, les vainc à la fin aisément et jouit ensuite d'une vie joyeuse et agréable"
+  },
+  {
+   "src_par": [
+    9,
+    10,
+    11
+   ],
+   "what": "Отрок, держащий указательный палец у рта в знак того, чтобы молчали, с персиком с листьями в левой руке",
+   "meaning": "Персик посвящён Гарпократу, богу молчания: листья у него подобны человеческому языку, а плод — сердцу; молчать в своё время — добродетель; юным молчание изображают, потому что у юношей оно — знак скромности и добродетельное свойство",
+   "what_en": "A youth holding his index finger to his mouth, in the act of signalling that one should be silent, with a peach with its leaves in his left hand",
+   "meaning_en": "The peach was dedicated to Harpocrates, god of silence: it has leaves like the human tongue and the fruit resembles the heart; keeping silent in its time is a virtue; silence is depicted young because in the young it is a sign of modesty and a virtuous effect",
+   "what_frtrans": "Un adolescent tenant le doigt index à la bouche en faisant signe de se taire, avec une pêche avec ses feuilles dans la main gauche",
+   "meaning_frtrans": "Le pêcher fut consacré à Harpocrate, dieu du silence : il a des feuilles semblables à la langue humaine et le fruit ressemble au cœur ; se taire en son temps est une vertu ; on représente le silence jeune parce que chez les jeunes il est signe de modestie et effet vertueux"
+  },
+  {
+   "src_par": [
+    11
+   ],
+   "what": "У древних: Гарпократ юный, с крыльями и с лицом чёрного цвета",
+   "meaning": "Молчание — друг ночи, как говорят поэты",
+   "what_en": "Among the ancients: Harpocrates young, with wings and with a black face",
+   "meaning_en": "Silence is a friend of the night, as the poets say",
+   "what_frtrans": "Chez les anciens : Harpocrate jeune, avec des ailes et le visage de couleur noire",
+   "meaning_frtrans": "Le silence est ami de la nuit, comme le disent les poètes"
+  },
+  {
+   "src_par": [
+    13,
+    14,
+    15
+   ],
+   "what": "Старик, держащий палец у губ, с гусем рядом, у которого камень во рту",
+   "meaning": "Старость легко склоняет к молчанию, как возраст, полагающийся больше на заслуги и на приобретённую славу, чем на слова; гусь с камнем во рту — если мы не способны говорить так, чтобы приобрести похвалу, лучше молчать, чтобы мнение о нашем знании хотя бы не уменьшалось; гуси, пересекая гору Тавр, где обилие орлов, берут камень в рот, чтобы не выдать себя шумом",
+   "what_en": "An old man holding a finger to the lips of his mouth, with a goose near him with a stone in its mouth",
+   "meaning_en": "Old age easily persuades to silence, as an age that trusts more in merits and in acquired fame than in words; the goose with the stone in its mouth — if we do not find ourselves able to speak so as to gain praise, we should rather keep silent, so that the opinion of our knowledge is at least not diminished; geese crossing Mount Taurus, where there is a great abundance of eagles, take a stone in the mouth so as not to betray themselves with noise",
+   "what_frtrans": "Un vieillard tenant un doigt aux lèvres de la bouche, avec une oie près de lui avec une pierre dans la bouche",
+   "meaning_frtrans": "L'âge sénile porte facilement au silence, comme celui qui se fie davantage aux mérites et à la renommée acquise qu'aux paroles ; l'oie avec la pierre dans la bouche — si nous ne nous trouvons pas aptes à parler de façon à en acquérir de la louange, nous devons plutôt nous taire, afin que l'opinion de notre savoir du moins ne diminue pas ; les oies, devant passer par le mont Taurus où il y a grande abondance d'aigles, prennent une pierre dans la bouche pour ne pas se manifester par le bruit"
+  },
+  {
+   "src_par": [
+    17
+   ],
+   "what": "Мальчик с пальцем у рта, с чёрными крыльями за плечами, сидящий, не могущий держаться на ногах из-за слабости ног, с рогом изобилия в руке, с несколькими сосудами вокруг, полными чечевицы и других бобовых, и с персиками",
+   "meaning": "Персики — первые плоды, которые из религиозного чувства приносились молчанию",
+   "what_en": "A boy with a finger to his mouth, with black wings at his shoulders, sitting, unable to stand on his feet because of weakness of the legs, with a cornucopia in his hand, with some vessels around him full of lentils and other pulses, and with peaches",
+   "meaning_en": "The peaches — the first-fruits that were offered to silence out of religious observance",
+   "what_frtrans": "Un jeune garçon avec le doigt à la bouche, avec des ailes de couleur noire aux épaules, assis, ne pouvant se tenir debout à cause de la faiblesse de ses jambes, avec une corne d'abondance à la main, avec quelques vases autour de lui pleins de lentilles et d'autres légumes secs, et avec des pêches",
+   "meaning_frtrans": "Les pêches — les prémices que l'on offrait par religion au silence"
+  },
+  {
+   "src_par": [
+    18
+   ],
+   "what": "Крокодил рядом с ним",
+   "meaning": "Не имея языка, чтобы производить какой-либо шум, по праву может быть назван иероглифом молчания",
+   "what_en": "A crocodile near him",
+   "meaning_en": "Having no tongue to make any kind of noise, it may rightly be called a hieroglyph of silence",
+   "what_frtrans": "Un crocodile près de lui",
+   "meaning_frtrans": "N'ayant pas de langue pour faire aucune sorte de bruit, il pourra à bon droit être dit hiéroglyphe du silence"
+  }
+ ],
+ "motifs": [
+  "hat",
+  "nudity",
+  "wolf",
+  "eye",
+  "ear",
+  "mouth-band",
+  "angerona",
+  "hand-to-mouth",
+  "peach",
+  "harpocrates",
+  "wing",
+  "goose",
+  "stone",
+  "cornucopia",
+  "vessel",
+  "crocodile"
+ ],
+ "proposals": [],
+ "notes": "angerona: названа только в толковании варианта 2; чечевица и бобовые в сосудах не привязаны"
+}

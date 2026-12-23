@@ -8021,6 +8021,29 @@
      "пара ножниц"
     ]
    }
+  },
+  {
+   "id": "carpet",
+   "ru": "ковёр",
+   "en": "carpet",
+   "fr": "tapis",
+   "category": "предмет",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "ковер"
+    ]
+   }
+  },
+  {
+   "id": "glove",
+   "ru": "перчатка",
+   "en": "glove",
+   "fr": "gant",
+   "category": "предмет",
+   "parent": null,
+   "children": []
   }
  ]
 }

@@ -1,0 +1,43 @@
+{
+ "id": "r553",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "what": "Женщина с крыльями на голове, с зеркалом в правой руке и с шаром в левой, на котором треугольник",
+   "meaning": "Крылья — потому что нет науки там, где разум не поднимается к созерцанию вещей; зеркало показывает то, что говорят философы: «наука образуется отвлечением», потому что чувство, воспринимая случайные свойства, даёт разуму познание идеальных субстанций; шар показывает, что в науке нет противоречия мнений, как у шара нет противоположного движения; треугольник — что как три стороны образуют одну фигуру, так три термина в посылках производят доказательство и науку",
+   "what_en": "A woman with wings on her head, with a mirror in her right hand and a ball in her left, on which there is a triangle",
+   "meaning_en": "The wings, because there is no science where the intellect does not rise to the contemplation of things; the mirror shows what the philosophers say, that “science is formed by abstraction”, because the sense, in apprehending accidents, offers the intellect the knowledge of ideal substances; the ball shows that science has no contrariety of opinions, as the orb has no contrariety of motion; the triangle, that just as the three sides make a single figure, so three terms in propositions bring about demonstration and science",
+   "what_frtrans": "Une femme avec des ailes à la tête, avec un miroir dans la main droite et une boule dans la gauche, sur laquelle il y a un triangle",
+   "meaning_frtrans": "Les ailes, parce qu'il n'y a pas de science là où l'entendement ne s'élève pas à la contemplation des choses ; le miroir montre ce que disent les philosophes : « la science se fait par abstraction », car le sens, en saisissant les accidents, offre à l'entendement la connaissance des substances idéales ; la boule montre que la science n'a pas de contrariété d'opinions, comme l'orbe n'a pas de contrariété de mouvement ; le triangle, que de même que trois côtés font une seule figure, ainsi trois termes dans les propositions causent la démonstration et la science"
+  },
+  {
+   "src_par": [
+    10,
+    11
+   ],
+   "what": "Молодая женщина, с книгой в руке и с золотым столиком на трёх ножках на голове",
+   "meaning": "Книга — потому что без книг, лишь с голоса учителя, трудно постичь и удержать большое множество вещей, которые рождают в нас познание и науку; столик, или треножник, — знак науки и по благородству металла, которым украшают самые дорогие вещи, оказывая им честь, и по числу ножек: число три совершенно, будучи первым числом, к которому подходит название «всё», как наука совершенна и есть совершенство нашей души",
+   "what_en": "A young woman, with a book in her hand, and on her head a small golden table on three feet",
+   "meaning_en": "The book, because without books, with only the voice of the master, it is hard to grasp and retain a great abundance of things, which bring forth knowledge and science in ourselves; the small table, or tripod, is a sign of science, both for the nobility of the metal, with which the dearest things are adorned and honoured, and for the number of feet: the ternary number is perfect, since it is the first number to which the name of the whole is suited, as science is perfect and the perfection of our soul",
+   "what_frtrans": "Une jeune femme, avec un livre à la main, et sur la tête une petite table d'or à trois pieds",
+   "meaning_frtrans": "Le livre, parce que sans livres, avec la seule voix du maître, on peut difficilement comprendre et retenir une grande abondance de choses qui engendrent en nous-mêmes la connaissance et la science ; la petite table, ou trépied, est un indice de la science, et par la noblesse du métal, dont on orne les choses les plus chères pour les honorer, et par le nombre des pieds : le nombre ternaire est parfait, parce qu'il est le premier nombre auquel convient le nom de tout, comme la science est parfaite et perfection de notre âme"
+  }
+ ],
+ "motifs": [
+  "wing",
+  "mirror",
+  "ball",
+  "triangle",
+  "book",
+  "tripod"
+ ],
+ "proposals": [],
+ "notes": "Золотой столик = tripod (в переводе «столик, или треножник»); стих [8] повторяет вариант 1 — не вариант."
+}

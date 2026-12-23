@@ -1,0 +1,30 @@
+{
+ "id": "r555",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "what": "Девушка красивая, с лицом приятным, но мало украшенным, с головным убором простым и небрежным, над которым ветвь зелёного лавра, одетая в ткань нарядного цвета, с правой рукой на голове каменной статуи и с разными орудиями, необходимыми для занятий этим искусством, в другой руке, с ногами, поставленными на богатый ковёр",
+   "meaning": "Лицо приятное, но мало украшенное, потому что пока человек занят в фантазии приведением вещей искусства в соответствие с вещами природы, он не может много заботиться о теле; ветвь лавра, сохраняющая зелень в суровую зиму, показывает, что скульптура в своих произведениях остаётся красивой и живой вопреки злобе времени; одежда из ткани нарядного цвета соответствует скульптуре, которой занимаются ради удовольствия и которую поддерживают ради великолепия; рука на статуе показывает, что скульптура, хотя главным образом предмет для глаз, может быть так же предметом осязания; ковёр под ногами — что скульптура поддерживается великолепием и без него была бы ничтожной или, быть может, ничем",
+   "what_en": "A beautiful girl, with a pleasant but little adorned face, with the headdress of her head simple and careless, upon which there is a branch of green laurel, dressed in cloth of a lovely colour, with her right hand upon the head of a stone statue, and various instruments necessary for the practice of this art in the other, with her feet resting upon a rich carpet",
+   "meaning_en": "The pleasant but little adorned face, because while a man occupies himself with his fancy in making the things of art conform to those of nature, he cannot give much time to the care of the things of the body; the branch of laurel, which in the severity of winter keeps the green in its leaves, shows that sculpture in its works keeps itself beautiful and alive against the malignity of time; the dress of cloth of a lovely colour is in keeping with sculpture itself, which is practised for delight and maintained by magnificence; the hand upon the statue shows that, although sculpture is chiefly an object of the eyes, it can equally be an object of touch; the carpet under the feet, that sculpture is sustained by magnificence, and that without it it would be vile, or perhaps nothing",
+   "what_frtrans": "Une belle jeune fille, au visage agréable mais peu orné, avec une coiffure simple et négligée, sur laquelle il y a un rameau de laurier vert, vêtue d'une étoffe de belle couleur, la main droite sur la tête d'une statue de pierre, avec divers instruments nécessaires à l'exercice de cet art dans l'autre, les pieds posés sur un riche tapis",
+   "meaning_frtrans": "Le visage agréable mais peu orné, parce que, tandis que par la fantaisie l'homme s'occupe à conformer les choses de l'art à celles de la nature, il ne peut guère s'employer au soin des choses du corps ; le rameau de laurier, qui dans la sévérité de l'hiver conserve la verdeur dans ses feuilles, montre que la sculpture dans ses œuvres se conserve belle et vive contre la malignité du temps ; le vêtement d'étoffe de belle couleur est conforme à la sculpture elle-même, qui s'exerce par plaisir et se maintient par magnificence ; la main sur la statue montre que, bien que la sculpture soit principalement objet des yeux, elle peut être pareillement aussi objet du toucher ; le tapis sous les pieds, que la sculpture est soutenue par la magnificence, et que sans elle elle serait vile, ou peut-être nulle"
+  }
+ ],
+ "motifs": [
+  "laurel-branch",
+  "statue",
+  "carpet"
+ ],
+ "proposals": [
+  "carpet"
+ ],
+ "notes": "Орудия скульптора не перечислены — отдельный мотив не ставлю."
+}

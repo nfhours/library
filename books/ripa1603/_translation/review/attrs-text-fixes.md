@@ -83,3 +83,6 @@
 | b17 | r485 | fr [5] | Bien qu'il s'enracine, le lierre ne perd pas la vigueur, et bien qu'on fasse diligence, fait pourtant | S'il s'enracine bien, il ne perd pas la vigueur, et bien qu'on fasse diligence, il fait pourtant | «se bene si radica, non perde il vigore»: «если хорошо укореняется», как в RU и EN; уступка лишает фразу смысла; у «fait» нет подлежащего | внесено |
 | b18 | r516 | ru [8] | с золотым шлемом | с позолоченным шлемом | elmo dorato — позолоченный (EN gilded, FR doré; в r338 так же) | внесено |
 | b18 | r516 | ru [11] | Золотой шлем | Позолоченный шлем | то же | внесено |
+| b19 | r564 | fr [3] | parfois faux, et c'est pourquoi ils causent grand mal | parfois faux, ils causent pour cette raison grand mal | фраза осталась без главного предложения | внесено |
+| b19 | r575 | en [15] | of eagles. Fearful of their strength, they take | of eagles, fearful of their strength, they take | точка разорвала фразу: у geese that нет сказуемого | внесено |
+| b19 | r575 | fr [15] | d'aigles. Craintives de leur force | d'aigles, craintives de leur force | то же: у oies que нет сказуемого | внесено |
