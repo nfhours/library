@@ -20,8 +20,8 @@
 | b12 | r357–r373 | 17 | 48967 | готово | готово | 54 / 88 (приняты; FR 1 иначе — r361 ¶; итальянский 7) | 4 (r360 «Вальскасони» по печати; r366 «наше сердце»; r370 «игральная кость» ×2) | 0 (Carnaresi, Caninesi, perveder, gioe, Equibus и др. — так напечатано) | library 70a4655a; ripa-1603 ae81c3d |
 | b13 | r374–r398 | 25 | 42858 | готово | готово | 37 / 47 (все приняты; итальянский 7) | 2 (r374 «более»; r378 вечные блага — цель) | 0 (perslecti, tempata, iusuperbiti, lo corona и др. — так напечатано) | library 52b2468e; ripa-1603 66bcae7 |
 | b14 | r399–r411 | 13 | 47508 | готово | готово | 79 / 92 (все приняты; итальянский 3) | 4 (r399 помета partes; r400 помета «скирда» ×2; r410 «навершие») | 0 (Maioris, partes, suernarmenti, metà, tuttto, liguro — так напечатано) | library b3c7eac0; ripa-1603 1a9a385 |
-| b15 | r412–r447 | 36 | 49658 | готово | готово | 141 / 79 (EN 1 отклонено — r423 Apolline → Apollo; итальянский 16) | 3 (r423 ×2 грамматика; r445 пояснение пометы) | 0 (opinioae, Congiunge, oppressosi, FineoRè, Iunio, Aedem, sinistra ×2 и др. — так напечатано) | library см. git log; ripa-1603 см. git log |
-| b16 | r448–r472 | 25 | 48122 | — | — | | | | |
+| b15 | r412–r447 | 36 | 49658 | готово | готово | 141 / 79 (EN 1 отклонено — r423 Apolline → Apollo; итальянский 16) | 3 (r423 ×2 грамматика; r445 пояснение пометы) | 0 (opinioae, Congiunge, oppressosi, FineoRè, Iunio, Aedem, sinistra ×2 и др. — так напечатано) | library ee056ed8; ripa-1603 a776496 |
+| b16 | r448–r472 | 25 | 48122 | готово | готово | 63 / 71 (все приняты; итальянский 11) | 1 (r462 «навершием» без шлема) | 0 (OBLICO, Mercurius qua, heustu, Sicutincensum, sensibile, infestolito, della Claua, si scuopre, sopire — так напечатано, по снимкам) | library см. git log; ripa-1603 см. git log |
 | b17 | r473–r510 | 38 | 49766 | — | — | | | | |
 | b18 | r511–r544 | 33 | 49025 | — | — | | | | |
 | b19 | r545–r583 | 38 | 47725 | — | — | | | | |
