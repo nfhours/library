@@ -23,8 +23,8 @@
 | b15 | r412–r447 | 36 | 49658 | готово | готово | 141 / 79 (EN 1 отклонено — r423 Apolline → Apollo; итальянский 16) | 3 (r423 ×2 грамматика; r445 пояснение пометы) | 0 (opinioae, Congiunge, oppressosi, FineoRè, Iunio, Aedem, sinistra ×2 и др. — так напечатано) | library ee056ed8; ripa-1603 a776496 |
 | b16 | r448–r472 | 25 | 48122 | готово | готово | 63 / 71 (все приняты; итальянский 11) | 1 (r462 «навершием» без шлема) | 0 (OBLICO, Mercurius qua, heustu, Sicutincensum, sensibile, infestolito, della Claua, si scuopre, sopire — так напечатано, по снимкам) | library 1f53790d; ripa-1603 2fa208a |
 | b17 | r473–r510 | 38 | 49766 | готово | готово | 38 / 81 (все приняты; итальянский 7) | 1 (r489 «навершием» без шлема) | 2 по снимкам: r488 «altró» → «altro», r496 «cósa» → «cosa» (ошибки транскрипции); ipsi, tratta, Giouane, gambi, allo ro — так напечатано | library 755475b8; ripa-1603 8966703 |
-| b18 | r511–r544 | 33 | 49025 | готово | готово | 46 / 69 (FR 1 отклонено — r540 «persuasiq ;» NBSP по build_tr; итальянский 6) | 2 (r528 абз. 9; r536 «писателями Закона») | 1 по снимку: r544 «guar,|niti» → перенос «guar-|niti» (0456/0457); l'impara, Speccio, destra ×2, notte, Megaglia — так напечатано | library см. git log; ripa-1603 см. git log |
-| b19 | r545–r583 | 38 | 47725 | — | — | | | | |
+| b18 | r511–r544 | 33 | 49025 | готово | готово | 46 / 69 (FR 1 отклонено — r540 «persuasiq ;» NBSP по build_tr; итальянский 6) | 2 (r528 абз. 9; r536 «писателями Закона») | 1 по снимку: r544 «guar,|niti» → перенос «guar-|niti» (0456/0457); l'impara, Speccio, destra ×2, notte, Megaglia — так напечатано | library 6dfa18d8; ripa-1603 796c957 |
+| b19 | r545–r583 | 38 | 47725 | готово | готово | 45 / 46 (все приняты; итальянский 4) | 0 | 0 (VV Giouane, Лукреций, Solo è pensoso, PierioValeriano — так напечатано, по снимкам) | library см. git log; ripa-1603 см. git log |
 | b20 | r584–r616 | 32 | 49639 | — | — | | | | |
 | b21 | r617–r646 | 32 | 49120 | — | — | | | | |
 | b22 | r647–r662 | 16 | 21238 | — | — | | | | |
