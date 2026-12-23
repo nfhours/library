@@ -27,8 +27,8 @@
 | b19 | r545–r583 | 38 | 47725 | готово | готово | 45 / 46 (все приняты; итальянский 4) | 0 | 0 (VV Giouane, Лукреций, Solo è pensoso, PierioValeriano — так напечатано, по снимкам) | library ff807410; ripa-1603 cc6e6f5 |
 | b20 | r584–r616 | 32 | 49639 | готово | готово | 57 / 76 (все приняты; итальянский 12) | 2 (r600 «которым предшествует Август»; r616 Лукреций ipse/ire) | 1 по снимку: r585 «altisimo» → «altissimo» (0485); parte, della cose, diedi, atra, floræ, Duo, viuat, ceste, ire — так напечатано | library ef2f6ab9; ripa-1603 12d0812 |
 | b21 | r617–r646 | 32 | 49120 | готово | готово | 82 / 83 (все приняты; итальянский 15) | 2 (r638 «только среди богов»; r646 стих Альциато) | 0 (Inclusi, cielo, iugiusti, officiole, alij, flumine, diendo, Fumono, tempe, con testa, Gangio, conferma, linus, Leonina, Galieno, defende — так напечатано) | library 84334066; ripa-1603 f0fef94 |
-| b22 | r647–r662 | 16 | 21238 | — | — | | | | |
-| b23 | пилотные: r49, r58, r136, r184, r188, r191, r204, r209, r210, r242, r249, r345, r527, r546, r589 | 15 | 22151 | готово | готово | 20 / 25 (все приняты; итальянский 4) | 1 (r136 «crepero» в терминах) | 0 (Данте r49, è fuoco и Марциал r345 — так напечатано) | library см. git log; ripa-1603 см. git log |
+| b22 | r647–r662 | 16 | 21238 | готово | готово | 37 / 17 (все приняты; итальянский 1) | 1 (r647 «навершием шлема» → «навершием») | 0 (r661 «de nostri . errori» — так напечатано) | library см. git log; ripa-1603 см. git log |
+| b23 | пилотные: r49, r58, r136, r184, r188, r191, r204, r209, r210, r242, r249, r345, r527, r546, r589 | 15 | 22151 | готово | готово | 20 / 25 (все приняты; итальянский 4) | 1 (r136 «crepero» в терминах) | 0 (Данте r49, è fuoco и Марциал r345 — так напечатано) | library e447e924; ripa-1603 b50bf2c |
 
 Сквозная проверка 1 (после b05; журнал review/sweep-enfr-1.md): 65 правок (EN 39, FR 26) + 56 FR «on la peint» → «on la représente»; внесены через extra_<lang>.txt партий b01–b06; ripa-1603 04011b5, library cc9a6c3a.
 
