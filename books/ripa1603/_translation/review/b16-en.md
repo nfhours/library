@@ -244,6 +244,17 @@
 | статья | было | стало | почему |
 |---|---|---|---|
 | r460 | as John Goropius relates | as Johannes Goropius Becanus relates | словарь: Gio. Goropio = Johannes Goropius Becanus |
+| r456 | figure of the Ancients | figure of the ancients | ancients строчными (корпус: ancients 110, Ancients 0 в r1–r447) |
+| r459 | So the Ancients kept | So the ancients kept | ancients строчными (корпус: ancients 110, Ancients 0 в r1–r447) |
+| r462 | For this reason St Gregory | For this reason Saint Gregory | EN Saint, не St (решение прохода 1, словарь) |
+| r463 | in Virgil, in Book 1 | in Virgil, in book 1 | book N строчными (корпус: book N 371, Book N — только здесь; проход 1) |
+| r463 | Hence Virgil in Book 1 | Hence Virgil in book 1 | book N строчными (корпус: book N 371, Book N — только здесь; проход 1) |
+| r465 | Homer in Book 10 | Homer in book 10 | book N строчными (корпус: book N 371, Book N — только здесь; проход 1) |
+| r465 | in Book 14 of | in book 14 of | book N строчными (корпус: book N 371, Book N — только здесь; проход 1) |
+| r465 | And Virgil in Book 7 | And Virgil in book 7 | book N строчными (корпус: book N 371, Book N — только здесь; проход 1) |
+| r472 | on this subject St Ambrose | on this subject Saint Ambrose | EN Saint, не St (решение прохода 1, словарь) |
+| r472 | in book 2 of The Art of Love: | in book 2 of the Art of Love: | «book N of the Art of Love» — r46, r71, r103, r170, r193, r424 |
+| r467 | contempt of the World | contempt of the world | строчная (проход 3: «princes of the world») |
 
 ## Итальянский текст
 

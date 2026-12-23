@@ -277,6 +277,20 @@
 | 1 | 4 | стиль | amorosa punta, ouero stimolo d'amore | a loving prick, or goad of love | a loving sting, or goad of love | «Prick» в современном английском имеет грубое значение; «sting» передаёт punta без двусмысленности. | принято |
 | 2 | 9 | стихи | Speluncamq; petit, pedibus timor addidit alas | fear added wings to his feet. (Virgil) | fear added wings to his feet. / (Virgil) | Автор — отдельной строкой через « / ». | принято |
 
+## Правки при внесении
+
+| статья | было | стало | почему |
+|---|---|---|---|
+| r547 | among the Ancients the altar | among the ancients the altar | ancients строчными (корпус: ancients 110, Ancients 0 в r1–r447) |
+| r548 | by the Ancients in such | by the ancients in such | ancients строчными (корпус: ancients 110, Ancients 0 в r1–r447) |
+| r549 | opinion that the Ancients | opinion that the ancients | ancients строчными (корпус: ancients 110, Ancients 0 в r1–r447) |
+| r551 | And the Ancients who | And the ancients who | ancients строчными (корпус: ancients 110, Ancients 0 в r1–r447) |
+| r568 | as Our Lord Jesus Christ says | as our Lord Jesus Christ says | our строчная (Christ our Lord — 16 мест в r448–r616; проход 3 r349) |
+| r558 | [3] The Ancients used | [3] The ancients used | ancients строчными (корпус: ancients 110, Ancients 0 в r1–r447) |
+| r564 | by the Ancients for | by the ancients for | ancients строчными (корпус: ancients 110, Ancients 0 в r1–r447) |
+| r575 | custom of the Ancients | custom of the ancients | ancients строчными (корпус: ancients 110, Ancients 0 в r1–r447) |
+| r577 | by the changing colour of the dress | by the shot colour of the dress | cangiante = shot colour (корпус 20 мест, в т. ч. r577 [2]) |
+
 ## Итальянский текст
 
 Сверено по снимку H (сканы 0458, 0465, 0479; остальное — сверка RU-этапа, review/b19.md «Итальянский текст»).

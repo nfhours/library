@@ -276,12 +276,28 @@
 | 1 | 3 | стиль | La terra d'intorno si potrà fare rotta | La terre alentour pourra se faire rompue et soulevée | La terre alentour pourra être représentée rompue et soulevée | fare об образе – représenter (И3.13); «se faire rompue» – калька. | принято |
 | 2 | 4 | смысл | tamen impetus ire animai | Si l'élan du souffle[?1] ne fait pas irruption | Si l'élan même du souffle [?1] ne fait pas irruption | Помета объясняет чтение ipse, но «même» (ipse) в переводе нет. | принято |
 
+## Правки при внесении
+
+| статья | было | стало | почему |
+|---|---|---|---|
+| r595 | le Christ notre Seigneur, ni | le Christ Notre-Seigneur, ni | то же |
+| r598 | [7] §Printemps | [7] §Le Printemps | повторный § = название по таблице, как [1] |
+| r599 | [9] §Été | [9] §L'Esté | повторный § = название по таблице, как [1] |
+| r600 | [8] §Automne | [8] §L'Automne | повторный § = название по таблице, как [1] |
+| r601 | [7] §Hiver | [7] §L'Hyver | повторный § = название по таблице, как [1] |
+| r597 | §Les saisons. Comment elles furent représentées | §Les saisons. Comme elles furent représentées | «Come rappresentate» = «как», не «каким образом» (EN «As represented») |
+| r609 | où est peinte un compas | où est peint un compas | согласование: un compas (м. р.) |
+| r613 | « à gli orecchi, ò il cuore, vedendo » : la syntaxe est peu claire (qui voit : la jeune fille, ou la persuasion ?) ; rendu au plus près. | « à gli orecchi, ò il cuore, vedendo » : la syntaxe est peu claire (qui voit : la jeune fille, ou la persuasion ?) ; rendu au plus près. | NBSP U+00A0 внутри « » и перед : ; ? в помете (И2.5) |
+| r614 | « che le sia con facilità ordinate » : le sujet et l'accord (sia / ordinate) sont peu clairs ; rendu au plus près. | « che le sia con facilità ordinate » : le sujet et l'accord (sia / ordinate) sont peu clairs ; rendu au plus près. | NBSP U+00A0 внутри « » и перед : ; ? в помете (И2.5) |
+| r615 | « Per costui pur che l'huom, il ver dispregge » : le sens de ce vers est obscur (« pourvu que » ? « dispregge » = dédaigne ?) ; rendu au plus près. | « Per costui pur che l'huom, il ver dispregge » : le sens de ce vers est obscur (« pourvu que » ? « dispregge » = dédaigne ?) ; rendu au plus près. | NBSP U+00A0 внутри « » и перед : ; ? в помете (И2.5) |
+| r616 | « impetus ire animai » : imprimé « ire », le sens demande « ipse » (« impetus ipse animai »). | « impetus ire animai » : imprimé « ire », le sens demande « ipse » (« impetus ipse animai »). | NBSP U+00A0 внутри « » и перед : ; ? в помете (И2.5) |
+
 ## Итальянский текст
 
 Сверено по снимку H (сканы 0483, 0485, 0492; остальное — сверка RU-этапа, review/b20.md «Итальянский текст»).
 
 Исправлено в pages/ (ошибка транскрипции):
-- r586: «nell'altisimo grado» → «nell'altissimo grado» (0485; на снимке ſs).
+- r585: «nell'altisimo grado» → «nell'altissimo grado» (0485; на снимке ſs).
 
 Так напечатано, без правки:
 - r584: «doi parte inequale» (0483); r586: «diedi»; r592: «l'atra»; r594: «della cose, delle quale» (0492).

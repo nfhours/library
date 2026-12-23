@@ -245,6 +245,35 @@
 | статья | было | стало | почему |
 |---|---|---|---|
 | r460 | comme le raconte Jean Goropius, | comme le raconte Jean Goropius Becanus, | словарь: Gio. Goropio = Jean Goropius Becanus |
+| r454 | Les oiseaux du cimier se mettent à cause de | Les oiseaux du cimier sont représentés à cause de | «si fanno» об образе — représenter (RULES И3.11; EN «are depicted») |
+| r453 | je m'appelle ainsi Métanoïa. | je m'appelle ainsi Métanoia. | словарь Metanæa = Métanoia; «Новые термины» r453 и r475 — Métanoia |
+| r451 | se tire des saintes Écritures, | se tire de l'Écriture sainte, | Sacra Scrittura = l'Écriture sainte (решения проходов 2–3; r547, r614) |
+| r460 | ce même Notre Seigneur. | ce même Notre-Seigneur. | Notre-Seigneur с дефисом (проходы 1–2) |
+| r456 | des Anciens | des anciens | anciens строчными (проходы 1–3; EN ancients) |
+| r459 | les Anciens | les anciens | anciens строчными (проходы 1–3; EN ancients) |
+| r462 | [9] §Oisiveté. | [9] §Oisiveté | § без точки в конце (правило 8; EN без точки) |
+| r462 | [12] §Oisiveté. | [12] §Oisiveté | § без точки в конце (правило 8; EN без точки) |
+| r462 | [14] §Oisiveté. | [14] §Oisiveté | § без точки в конце (правило 8; EN без точки) |
+| r462 | [17] §Oisiveté. | [17] §Oisiveté | § без точки в конце (правило 8; EN без точки) |
+| r463 | [7] §Paix. | [7] §Paix | § без точки в конце (как [1] и [37]; EN без точки) |
+| r463 | [11] §Paix. | [11] §Paix | § без точки в конце (как [1] и [37]; EN без точки) |
+| r463 | [17] §Paix. | [17] §Paix | § без точки в конце (как [1] и [37]; EN без точки) |
+| r463 | [20] §Paix. | [20] §Paix | § без точки в конце (как [1] и [37]; EN без точки) |
+| r463 | [24] §Paix. | [24] §Paix | § без точки в конце (как [1] и [37]; EN без точки) |
+| r463 | [27] §Paix. | [27] §Paix | § без точки в конце (как [1] и [37]; EN без точки) |
+| r463 | [30] §Paix. | [30] §Paix | § без точки в конце (как [1] и [37]; EN без точки) |
+| r463 | [33] §Paix. | [33] §Paix | § без точки в конце (как [1] и [37]; EN без точки) |
+| r463 | [41] §Paix. | [41] §Paix | § без точки в конце (как [1] и [37]; EN без точки) |
+| r463 | [44] §Paix. | [44] §Paix | § без точки в конце (как [1] и [37]; EN без точки) |
+| r463 | [47] §Paix. | [47] §Paix | § без точки в конце (как [1] и [37]; EN без точки) |
+| r466 | [6] §Patience. | [6] §Patience | § без точки в конце (EN без точки) |
+| r466 | [8] §Patience. | [8] §Patience | § без точки в конце (EN без точки) |
+| r466 | [12] §Patience. | [12] §Patience | § без точки в конце (EN без точки) |
+| r463 | les Anciens | les anciens | anciens строчными (проходы 1–3; EN ancients) |
+| r465 | les Anciens | les anciens | anciens строчными (проходы 1–3; EN ancients) |
+| r472 | livre 2 de L'Art d'aimer | livre 2 de l'Art d'aimer | название сочинения внутри фразы — со строчным артиклем (l'Art d'aimer — корпус 9 мест) |
+| r471 | les Anciens | les anciens | anciens строчными (проходы 1–3; EN ancients) |
+| r467 | mépris du Monde | mépris du monde | строчная (проход 3: «princes du monde») |
 
 ## Итальянский текст
 

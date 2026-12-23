@@ -276,6 +276,24 @@
 |---|---|---|---|---|---|---|---|
 | 1 | 9 | стихи | Speluncamq; petit, pedibus timor addidit alas | la peur a donné des ailes à ses pieds. (Virgile) | la peur a donné des ailes à ses pieds. / (Virgile) | Автор — отдельной строкой через « / ». | принято |
 
+## Правки при внесении
+
+| статья | было | стало | почему |
+|---|---|---|---|
+| r547 | les Anciens | les anciens | anciens строчными (проходы 1–3; EN ancients) |
+| r548 | les Anciens | les anciens | anciens строчными (проходы 1–3; EN ancients) |
+| r549 | les Anciens | les anciens | anciens строчными (проходы 1–3; EN ancients) |
+| r551 | les Anciens | les anciens | anciens строчными (проходы 1–3; EN ancients) |
+| r564 | et de la gauche une pêche | et dans la gauche une pêche | «nella sinistra» — dans la |
+| r568 | dans Le Soldat fanfaron | dans le Soldat fanfaron | артикль названия внутри фразы строчный (l'Énéide, les Troyennes) |
+| r568 | dans Les Troyennes | dans les Troyennes | как r16, r103 («les Troyennes») |
+| r558 | [3] Les Anciens | [3] Les anciens | anciens строчными (проходы 1–3; EN ancients) |
+| r564 | les Anciens | les anciens | anciens строчными (проходы 1–3; EN ancients) |
+| r575 | les Anciens jugèrent | les anciens jugèrent | anciens строчными (проходы 1–3; EN ancients) |
+| r575 | des Anciens, qui | des anciens, qui | anciens строчными (проходы 1–3; EN ancients) |
+| r579 | [5] §Sincérité | [5] §Sincerité | повторный § = название по таблице («Sincerité», как [1]) |
+| r576 | le Christ, notre Seigneur, l'a donnée | le Christ Notre-Seigneur l'a donnée | то же |
+
 ## Итальянский текст
 
 Сверено по снимку H (сканы 0458, 0465, 0479; остальное — сверка RU-этапа, review/b19.md «Итальянский текст»).

@@ -329,6 +329,30 @@
 |---|---|---|---|---|---|---|---|
 | 1 | 2 | стиль | sarà vestita di giallo, nella destra mano terrà | est vêtue de jaune, tient dans la main droite | est vêtue de jaune et tient dans la main droite | Два сказуемых через запятую без союза. | принято |
 
+## Правки при внесении
+
+| статья | было | стало | почему |
+|---|---|---|---|
+| r483 | §Perseverance, comme peinte au Palais | §Perseverance, comme elle est peinte au Palais | «Come depinta» — «comme elle est peinte» (r33, r34, r39; проход 2 r174, проход 3 r398) |
+| r473 | Secunda secundæ, q. 63, art. 4, | Secunda secundæ, question 63, article 4, | question/article полностью, как EN той же фразы |
+| r477 | du Christ notre Seigneur, | du Christ Notre-Seigneur, | «le Christ Notre-Seigneur» — 11 мест в r448–r616, проходы 1–2 |
+| r494 | [9] §Piété | [9] §Pieté | повторный § = название статьи по таблице («Pieté», как [1]; 188 из 188 в корпусе, решение прохода 3 для r370) |
+| r494 | [15] §Piété | [15] §Pieté | повторный § = название статьи по таблице («Pieté», как [1]; 188 из 188 в корпусе, решение прохода 3 для r370) |
+| r494 | [18] §Piété | [18] §Pieté | повторный § = название статьи по таблице («Pieté», как [1]; 188 из 188 в корпусе, решение прохода 3 для r370) |
+| r494 | [20] §Piété | [20] §Pieté | повторный § = название статьи по таблице («Pieté», как [1]; 188 из 188 в корпусе, решение прохода 3 для r370) |
+| r494 | [26] §Piété | [26] §Pieté | повторный § = название статьи по таблице («Pieté», как [1]; 188 из 188 в корпусе, решение прохода 3 для r370) |
+| r494 | [23] §Piété des enfants | [23] §Pieté des enfants | то же: название статьи в старом написании и в составном § (как «§Equité sur plusieurs médailles») |
+| r489 | on les fait bouclés avec artifice | on les représente bouclés avec artifice | «si faranno» об образе — représenter, не «on les fait» (И3.11) |
+| r496 | [4] On fait les cheveux de la tête noirs | [4] On représente les cheveux de la tête noirs | «si fanno» об образе — représenter, не «on fait» (И3.11) |
+| r489 | comme le raconte Pierio là où | comme le raconte Pierio Valeriano là où | «il Pierio» раскрыт в EN той же фразы; EN и FR — одинаково (как r364, r592) |
+| r495 | pieds / (L'Arioste) | pieds / (l'Arioste) | строка автора — «(l'Arioste)», как r420 и корпус (решение прохода 3) |
+| r490 | par les Anciens, pour | par les anciens, pour | anciens строчными (проходы 1–3; EN ancients) |
+| r490 | par les Anciens par | par les anciens par | anciens строчными (проходы 1–3; EN ancients) |
+| r493 | les Anciens | les anciens | anciens строчными (проходы 1–3; EN ancients) |
+| r496 | [11] Les Anciens | [11] Les anciens | anciens строчными (проходы 1–3; EN ancients) |
+| r502 | [13] §Pauvreté de Doni | [13] §Pauvreté, d'après Doni | то же: d'après X (r160, r190, r245, r343) |
+| r504 | Voir « Les huit Béatitudes » | Voir « Les huit Beatitudes » | отсылка = название по таблице r48 («Les huit Beatitudes», как r406, r464, r493, r570) |
+
 ## Итальянский текст
 
 Сверено по снимку H (сканы 0410, 0416, 0418, 0424, 0426, 0429).

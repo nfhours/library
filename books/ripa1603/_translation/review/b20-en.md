@@ -279,12 +279,23 @@
 |---|---|---|---|---|---|---|---|
 | 1 | 4 | итальянский | tamen impetus ire animai | – | – | Напечатано «ire»; у Лукреция (VI, 577) «impetus ipse animai». Также точка после «terræ .» в середине фразы (ожидается запятая или ничего). Перевод и помета [?1] уже по смыслу. Сверить по снимку. | итальянский: см. раздел «Итальянский текст» |
 
+## Правки при внесении
+
+| статья | было | стало | почему |
+|---|---|---|---|
+| r586 | in Book 5 of | in book 5 of | book N строчными (корпус: book N 371, Book N — только здесь; проход 1) |
+| r592 | says in Book 55 | says in book 55 | book N строчными (корпус: book N 371, Book N — только здесь; проход 1) |
+| r594 | says in Epistle 5 | says in epistle 5 | строчная, как book/chapter (r16 «epistle 105») |
+| r601 | says in Ode 9 of the first book | says in ode 9 of the first book | строчная, как r353, r424, r598 (ode N) |
+| r614 | as St Augustine said to Volusian | as Saint Augustine said to Volusian | EN Saint, не St (решение прохода 1, словарь) |
+| r614 | addressee of St Augustine | addressee of Saint Augustine | EN Saint, не St (решение прохода 1, словарь) — в «Новых терминах» |
+
 ## Итальянский текст
 
 Сверено по снимку H (сканы 0483, 0485, 0492; остальное — сверка RU-этапа, review/b20.md «Итальянский текст»).
 
 Исправлено в pages/ (ошибка транскрипции):
-- r586: «nell'altisimo grado» → «nell'altissimo grado» (0485; на снимке ſs).
+- r585: «nell'altisimo grado» → «nell'altissimo grado» (0485; на снимке ſs).
 
 Так напечатано, без правки:
 - r584: «doi parte inequale» (0483); r586: «diedi»; r592: «l'atra»; r594: «della cose, delle quale» (0492).

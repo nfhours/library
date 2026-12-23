@@ -263,6 +263,22 @@
 | 1 | 4 | итальянский | gli habiti riccamenti guar, niti | – | – | Напечатано «riccamenti guar, niti», ожидается «riccamente guarniti» (слово разорвано запятой). Перевод уже по смыслу. Сверить по снимку. | итальянский: см. раздел «Итальянский текст» |
 | 2 | 5 | стиль | Cosi la riforma leua via | takes the vigour from the tree, so reformation removes | takes the vigour from the tree. So reformation removes | Фраза около 65 слов; разбивка как в RU. | принято |
 
+## Правки при внесении
+
+| статья | было | стало | почему |
+|---|---|---|---|
+| r515 | (“By decree of the Senate”) | (“by decree of the Senate”) | строчная, как r109, r463 |
+| r531 | according to St Thomas, Secunda secundæ, q. 66, art. 8, | according to Saint Thomas, Secunda Secundae, question 66, article 8, | Saint; Secunda Secundae (r293, r473); question/article полностью (корпус, проход 3 r378) |
+| r531 | - S. Tomaso = St Thomas = | - S. Tomaso = Saint Thomas = | Saint — в «Новых терминах» |
+| r528 | among the Ancients outer | among the ancients outer | ancients строчными (корпус: ancients 110, Ancients 0 в r1–r447) |
+| r536 | the definition of St Thomas | the definition of Saint Thomas | EN Saint, не St (решение прохода 1, словарь) |
+| r536 | as St Paul says, “through | as Saint Paul says, “through | EN Saint, не St (решение прохода 1, словарь) |
+| r536 | foundation, as St Paul said. | foundation, as Saint Paul said. | EN Saint, не St (решение прохода 1, словарь) |
+| r542 | So St Paul, threatening | So Saint Paul, threatening | EN Saint, не St (решение прохода 1, словарь) |
+| r544 | taken from St Paul in chapter | taken from Saint Paul in chapter | EN Saint, не St (решение прохода 1, словарь) |
+| r536 | recognizing through it | recognising through it | британская орфография -ise (-ize в корпусе 0) |
+| r544 | = Lucan’s Pharsalia | = Lucan's Pharsalia | апостроф ' (не ’) — в «Новых терминах» |
+
 ## Итальянский текст
 
 Сверено по снимку H (сканы 0439, 0440, 0442, 0445, 0453, 0456–0457).

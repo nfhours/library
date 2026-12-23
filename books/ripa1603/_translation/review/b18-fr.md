@@ -284,6 +284,19 @@
 |---|---|---|---|
 | r521 | braccio da misurare = bras à mesurer = instrument de mesure (coudée), traduit littéralement | braccio da misurare = aune = instrument de mesure (coudée) | словарь: aune |
 | r515 | Elio Pertinace = Élius Pertinax = empereur ; forme du glossaire « Pertinax » complétée par le prénom imprimé | Elio Pertinace = Pertinax = empereur | словарь: Pertinax |
+| r519 | qui aura au cou un collier | qui a au cou un collier | описание фигуры в настоящем времени (EN «which has») |
+| r515 | et de la droite une massue | et dans la droite une massue | «nella destra» — dans la (de la — только при con la; проходы 1–2) |
+| r515 | avec l'inscription « PROVIDENTIA DEORUM » | avec l'inscription « Prouidentia Deorum » | надпись — как напечатано (И4.17), как EN |
+| r515 | avec ces lettres : « PROVIDENTIA DEORUM » | avec ces lettres : « Prouidentia Deorum » | то же |
+| r515 | et « S. C. ». | et « S. C. » (« par décret du Sénat »). | перевод надписи в скобках, как EN и r109, r463 (И4.17) |
+| r516 | dans la sainte Écriture : | dans l'Écriture sainte : | то же |
+| r523 | les Anciens | les anciens | anciens строчными (проходы 1–3; EN ancients) |
+| r525 | les Anciens | les anciens | anciens строчными (проходы 1–3; EN ancients) |
+| r515 | vient de Dieu » . Et | vient de Dieu ». Et | лишний неразрывный пробел перед точкой |
+| r522 | pris racine . Et | pris racine. Et | лишний неразрывный пробел перед точкой |
+| r531 | la Secunda secundæ, q. 66, art. 8, | la Secunda secundæ, question 66, article 8, | question/article полностью, как EN и r460, r536 (проход 3 r378) |
+| r528 | les Anciens | les anciens | anciens строчными (проходы 1–3; EN ancients) |
+| r536 | saint Thomas dans la IIa IIae, à la question | saint Thomas dans la seconde partie de la seconde partie, à la question | «nella 2. della 2. parte» — как EN («the second part of the second part»); форма «IIa IIae» в корпусе нигде больше не встречается |
 
 ## Итальянский текст
 
