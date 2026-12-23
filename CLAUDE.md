@@ -25,7 +25,7 @@ git commit -m "Откат исходников Рипы 1603 к backup-before-ri
 git push origin main
 ```
 
-Проверка: `curl -s https://nfhours.github.io/ripa-1603/entries.json | grep -c 'branch of citron'` (в метке `0`, после выкладки `1`).
+Проверка: `curl -s https://nfhours.github.io/ripa-1603/entries.json | grep -c 'branch of citron'` (в метке `0`, после выкладки `2`).
 
 ### backup-before-ripa1603-enfr-2026-12-23
 
