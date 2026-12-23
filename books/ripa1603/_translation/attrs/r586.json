@@ -1,0 +1,59 @@
+{
+ "id": "r586",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    9
+   ],
+   "what": "Мужчина дородный и грузный, одетый в шкуру барсука, на ложе из мака, с виноградной лозой, отягчённой спелым виноградом, дающей ему тень; рядом грот, где виден ключ воды",
+   "meaning": "В тексте не толкуется",
+   "what_en": "A corpulent, heavy man, dressed in the skin of a badger, on a bed of poppy, with a vine laden with ripe grapes shading him; a grotto nearby, in which a spring of water can be seen",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Un homme corpulent et lourd, vêtu d'une peau de blaireau, sur un lit de pavot, avec une vigne chargée de raisin mûr lui faisant de l'ombre ; près de lui une grotte où l'on voit jaillir un filet d'eau",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "what": "Юноша с крыльями за плечами, томный, с рогом изобилия, из которого выходит дым, в правой руке, в двух одеждах: одна белая сверху, закрывает до пояса, а другая внизу чёрная и длинная; в левой руке жезл",
+   "meaning": "Чёрная и белая одежда — сон удобно питается мраком ночи, но и то и другое время может служить нуждающимся в них; рог изобилия, из которого выходит дым, — причина сна пары, которые, поднимаясь к голове, вызывают его и через него рассеиваются; жезл — по древнему обычаю Меркурию дали жезл, которым он распределял смертным сон или смерть; крылья и юный возраст — быстрота сна и приятность часов, проводимых во сне",
+   "what_en": "A young man with wings at his shoulders, languid, with a cornucopia from which smoke comes out in his right hand, with two garments: a white one above, which covers him down to the waist, and the other beneath, black and long; in his left hand a wand",
+   "meaning_en": "The black and the white garment: sleep is comfortably fostered in the darkness of night, but both times can serve those who have need of them; the cornucopia from which the smoke comes shows that the cause of sleep is vapours, which, rising to the head, bring it about, and through sleep they are dispersed; the wand: by ancient custom Mercury was given the wand, with which he dispensed to mortals either sleep or death; the wings and the youthful age show the swiftness of sleep and the pleasantness of the hours that are spent sleeping",
+   "what_frtrans": "Un jeune homme avec des ailes aux épaules, languissant, avec une corne d'abondance d'où sort de la fumée dans la main droite, avec deux vêtements : un blanc dessus, qui couvre jusqu'à la ceinture, et l'autre dessous, noir et long ; dans la main gauche une baguette",
+   "meaning_frtrans": "Le vêtement noir et le blanc : le sommeil se favorise commodément dans l'obscurité de la nuit, mais l'un et l'autre temps peuvent servir à ceux qui en ont besoin ; la corne d'abondance d'où sort la fumée montre que la cause du sommeil est les vapeurs, qui, montant à la tête, le causent et par son moyen se dissipent ; la baguette : selon l'ancienne coutume, on donna à Mercure la baguette, avec laquelle il dispensait aux mortels ou le sommeil ou la mort ; les ailes et l'âge juvénile montrent la vitesse du sommeil et l'agrément des heures que l'on passe en dormant"
+  },
+  {
+   "src_par": [
+    11
+   ],
+   "what": "У Дони: мужчина, который спит между двумя барсуками, а рядом с ним несколько сонь",
+   "meaning": "Барсуки и сони — животные, весьма склонные ко сну",
+   "what_en": "In Doni: a man who sleeps between two badgers, with some dormice beside him",
+   "meaning_en": "Badgers and dormice are animals very much inclined to sleep",
+   "what_frtrans": "Chez Doni : un homme qui dort entre deux blaireaux, avec quelques loirs auprès de lui",
+   "meaning_frtrans": "Les blaireaux et les loirs sont des animaux très enclins à dormir"
+  }
+ ],
+ "motifs": [
+  "badger",
+  "poppy",
+  "vine",
+  "grapes",
+  "cave",
+  "fountain",
+  "wing",
+  "cornucopia",
+  "smoke",
+  "wand",
+  "dormouse",
+  "bed"
+ ],
+ "proposals": [],
+ "notes": "Во втором варианте толкование чёрной/белой одежды дано в r586 [5]; «источник» (zampillo) = fountain."
+}

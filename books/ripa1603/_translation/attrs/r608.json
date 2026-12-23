@@ -1,0 +1,25 @@
+{
+ "id": "r608",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Женщина, одетая в серое, с большим лицом и лбом, едущая верхом на большой черепахе, которой управляет поводьями, увенчанная зизифусом",
+   "meaning": "Зизифус — дерево, очень медленно приносящее плоды",
+   "what_en": "A woman dressed in grey, with a large face and forehead, riding on a great tortoise, which she guides with the reins, crowned with jujube",
+   "meaning_en": "Jujube — a tree very slow to bear fruit",
+   "what_frtrans": "Une femme vêtue de gris, au visage et au front grands, à cheval sur une grande tortue, qu'elle dirige avec la bride, couronnée de jujubier",
+   "meaning_frtrans": "Le jujubier — un arbre très lent à donner du fruit"
+  }
+ ],
+ "motifs": [
+  "tortoise",
+  "bridle",
+  "jujube-wreath"
+ ],
+ "proposals": [
+  "jujube-wreath"
+ ],
+ "notes": "jujube-wreath — gingiolo прочтено как зизифус (возможно, можжевельник)"
+}

@@ -1,0 +1,87 @@
+{
+ "id": "r601",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Мужчина или старуха, седая и морщинистая, одетая в сукно и мех, сидящая за хорошо накрытым столом возле огня, показывающая, что ест и греется",
+   "meaning": "Старая, седая и морщинистая — потому что зиму называют старостью года: земля утомлена своими трудами, становится холодной, унылой и лишённой красоты; одежда из сукна и меха и накрытый стол возле огня — по Пьерио Валериано, при холоде и покое после трудов лета и при богатствах, данных землёй, мы как бы зовём себя жить роскошнее, чем в предыдущие времена года",
+   "what_en": "A man, or an old woman, white-haired and wrinkled, dressed in cloth and in skins, seated at a well-laid table beside the fire, appearing to be eating and warming himself",
+   "meaning_en": "Old, white-haired and wrinkled — because winter is called the old age of the year, the earth being weary of its labours and becoming cold, melancholy and deprived of beauty; the dress of cloth and of skins and the table laid beside the fire — after Pierio Valeriano, because of the cold and the rest after the many labours of summer and the riches given us by the earth, we seem to invite ourselves to live more sumptuously than in the preceding seasons",
+   "what_frtrans": "Un homme, ou une vieille femme, chenue et ridée, vêtue de drap et de peau, se tenant à une table bien dressée près du feu, faisant mine de manger et de se chauffer",
+   "meaning_frtrans": "Vieille, chenue et ridée — parce que l'hiver est appelé la vieillesse de l'année, la terre étant lasse de ses fatigues, devenant froide, mélancolique et privée de beauté ; l'habit de drap et de peau et la table dressée près du feu — d'après Pierio Valeriano, à cause du froid et du repos après les nombreux travaux de l'été et des richesses que nous donne la terre, il semble que nous nous invitions à vivre plus somptueusement que durant les saisons précédentes"
+  },
+  {
+   "src_par": [
+    5
+   ],
+   "what": "У Овидия («Метаморфозы», 2): старик, который всех превосходит ужасом, окоченевший, трясущийся и стучащий зубами, с волосами, покрытыми льдом от головы до ног, испускающий в дыхании туман, который почти затмевает блеск Солнца",
+   "meaning": "В тексте не толкуется",
+   "what_en": "In Ovid (Metamorphoses, 2): an old man who exceeds all in horror, stiff and shuddering, his teeth chattering, all his hair ice from head to foot, exhaling a mist that almost dims the splendour of the Sun",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Chez Ovide (Métamorphoses, 2) : un vieillard qui dépasse tous en horreur, raide, frémissant et claquant des dents, chacun de ses poils de glace, de la tête aux pieds, exhalant un brouillard qui obscurcit presque la splendeur du Soleil",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    6
+   ],
+   "what": "Вулкан у кузницы",
+   "meaning": "В тексте не толкуется",
+   "what_en": "Vulcan at the forge",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Vulcain à la forge",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    6
+   ],
+   "what": "Эол с ветрами",
+   "meaning": "Они создают бури, которые зимой бывают чаще, чем в другие времена года",
+   "what_en": "Aeolus with the winds",
+   "meaning_en": "They cause the storms, which are more frequent in winter than at other times",
+   "what_frtrans": "Éole avec les vents",
+   "meaning_frtrans": "Ils font les tempêtes, qui sont plus fréquentes en hiver qu'aux autres saisons"
+  },
+  {
+   "src_par": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "what": "Три старухи, носящие для головного убора фиолетовые покрывала, на которых видны иней, снег и светлейшие кристаллы, похожие на лёд; первая — Декабрь, со знаком Козерога, вторая — Январь, со знаком Водолея, третья — Февраль, несущая в качестве знака Рыб; цвет одежды тёмно-фиолетовый, но полный снега, инея и льда, и тем же украшены сапожки",
+   "meaning": "В тексте не толкуется",
+   "what_en": "Three old women who as headdress wear violet veils, on which hoarfrost, snow and very clear crystals resembling ice are seen; the first December, with the sign of Capricorn, the second January, with the sign of Aquarius, the third February, bearing Pisces as her device; the colour of the dress dark violet, but covered with snow, hoarfrost and ice, and the buskins trimmed in the same way",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Trois vieilles femmes portant comme coiffure des voiles violets, sur lesquels on voit de la gelée blanche, de la neige et de très clairs cristaux semblables à de la glace ; la première Décembre, avec le signe du Capricorne, la seconde Janvier, avec le signe du Verseau, la troisième Février, portant pour enseigne le Poisson ; la couleur du vêtement un violet sombre, mais plein de neige, de gelée blanche et de glace, et les brodequins garnis de même",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "fur",
+  "table",
+  "flame",
+  "vulcan",
+  "aeolus",
+  "wind",
+  "veil",
+  "frost",
+  "snow",
+  "capricorn",
+  "aquarius",
+  "pisces",
+  "boots",
+  "fog",
+  "forge"
+ ],
+ "proposals": [
+  "aeolus",
+  "forge"
+ ],
+ "notes": "flame — огонь, у которого греется фигура (очаг); «questi fanno le tempeste» [6] отнесено к Эолу с ветрами, не к Вулкану"
+}

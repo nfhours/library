@@ -1,0 +1,47 @@
+{
+ "id": "r615",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Мужчина с головой льва, одетый в переливчатое, с бичом в руке",
+   "meaning": "Свойство льва — устрашать того, кто на него смотрит, потому древние придавали Ужасу лицо этого животного; бич — признак того, что ужас принуждает души и ведёт их по-своему; цвета означают разные страсти, которым предаёт дух человек, позволяющий ужасу себя напугать; три причины, которые устрашают людей: грозный вид (в лице), вредные исходы (в биче), внезапные перемены вещей (в переливчатой одежде)",
+   "what_en": "A man with the head of a lion, dressed in shot colours, with a scourge in his hand",
+   "meaning_en": "It seems a property of the lion to terrify whoever looks at it, so the ancients gave Terror the face of this animal; the scourge is a sign that terror forces the spirits and leads them in its own way; the colours signify the various passions to which a man employs his spirit who lets himself be frightened by terror; the three causes that terrify men: fearsome appearances (in the face), harmful events (in the whip), sudden changes of things (in the dress of shot colours)",
+   "what_frtrans": "Un homme à tête de lion, vêtu de changeant, avec un fouet à la main",
+   "meaning_frtrans": "Il semble propre au lion d'effrayer celui qui le regarde, c'est pourquoi les anciens ont donné à la Terreur le visage de cet animal ; le fouet est l'indice que la terreur force les âmes et les mène à sa façon ; les couleurs signifient les diverses passions auxquelles s'emploie l'âme d'un homme qui se laisse épouvanter par la terreur ; les trois causes qui terrifient les hommes : les aspects redoutables (dans le visage), les événements nuisibles (dans le fouet), les changements soudains des choses (dans le vêtement changeant)"
+  },
+  {
+   "src_par": [
+    6
+   ],
+   "what": "У элейцев, на щите Агамемнона: Ужас с лицом льва, высеченный",
+   "meaning": "В тексте не толкуется",
+   "what_en": "Among the Eleans, on the shield of Agamemnon: Terror with the face of a lion, carved",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Chez les Éléens, sur le bouclier d'Agamemnon : la Terreur avec le visage de lion, sculptée",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    6
+   ],
+   "what": "Во многих других случаях: женщина, разъярённая и страшная",
+   "meaning": "Быть может, в память о Медузе, голову которой Домициан носил спереди на груди, на доспехах, чтобы внушать ужас и страх тому, кто на него смотрел",
+   "what_en": "On many other occasions: a woman, enraged and terrible",
+   "meaning_en": "Perhaps in memory of Medusa, whose head Domitian wore in front of his breast on his armour, to give terror and fear to whoever looked at him",
+   "what_frtrans": "En beaucoup d'autres occasions : une femme furieuse et terrible",
+   "meaning_frtrans": "Peut-être en mémoire de Méduse, dont la tête était portée par Domitien devant la poitrine sur son armure, pour donner terreur et épouvante à qui le regardait"
+  }
+ ],
+ "motifs": [
+  "lion",
+  "scourge",
+  "shield"
+ ],
+ "proposals": [],
+ "notes": "вариант 2 — Ужас с лицом льва на щите Агамемнона [6]; стихи [5] (много лиц, бесчисленные голоса) вариантом не взяты по правилу о стихах"
+}

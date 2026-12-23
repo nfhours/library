@@ -1,0 +1,32 @@
+{
+ "id": "r605",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "what": "Юноша с бледным лицом, одетый в скромное одеяние, сидящий, с раскрытой книгой в левой руке, в которую внимательно смотрит, и с пером для письма в правой, рядом с ним зажжённый светильник и петух",
+   "meaning": "Юноша — потому что юноша пригоден к трудам учения; бледный — потому что эти труды обычно изнуряют и ослабляют тело; скромное одеяние — потому что люди, преданные учению, обычно уделяют внимание умеренному и прочному; сидящий — покой и усидчивость, которых требует учение; внимание на раскрытую книгу — учение есть сильное приложение духа к познанию вещей; перо в правой руке — действие и намерение оставить, записывая, память о самом себе; зажжённый светильник — преданные учению расходуют больше масла, чем вина; петух — рвение и бдительность, обе необходимые для учения",
+   "what_en": "A young man with a pale face, dressed in modest dress, seated, with an open book in his left hand, at which he looks attentively, and a writing pen in his right, with a lit lamp and a cock beside him",
+   "meaning_en": "A young man — because the young man is fit for the labours of study; pale — because those labours tend to weaken and hinder the body; modest dress — because scholars tend to attend to moderate and solid things; seated — the quiet and assiduity that study requires; the attention on the open book — study is a vehement application of the mind to the knowledge of things; the pen in his right hand — the work and the intention of leaving, by writing, a memory of himself; the lit lamp — scholars consume more oil than wine; the cock — diligence and vigilance, both necessary to study",
+   "what_frtrans": "Un jeune homme au visage pâle, vêtu d'un habit modeste, assis, avec un livre ouvert dans la main gauche, dans lequel il regarde attentivement, et une plume à écrire dans la droite, avec une lampe allumée et un coq près de lui",
+   "meaning_frtrans": "Un jeune homme — parce que le jeune homme est apte aux fatigues de l'étude ; pâle — parce que celles-ci ont coutume d'épuiser et d'entraver le corps ; un habit modeste — parce que les studieux ont coutume de s'attacher aux choses modérées et solides ; assis — le repos et l'assiduité que requiert l'étude ; l'attention portée au livre ouvert — l'étude est une vive application de l'âme à la connaissance des choses ; la plume dans la main droite — l'opération et l'intention de laisser, en écrivant, mémoire de soi-même ; la lampe allumée — les studieux consomment plus d'huile que de vin ; le coq — la sollicitude et la vigilance, toutes deux nécessaires à l'étude"
+  }
+ ],
+ "motifs": [
+  "book",
+  "pen",
+  "lamp",
+  "rooster"
+ ],
+ "proposals": [],
+ "notes": ""
+}

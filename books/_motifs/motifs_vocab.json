@@ -8044,6 +8044,103 @@
    "category": "предмет",
    "parent": null,
    "children": []
+  },
+  {
+   "id": "wall",
+   "ru": "стена",
+   "en": "wall",
+   "fr": "mur",
+   "category": "место и постройка",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "en": [
+     "rampart"
+    ],
+    "fr": [
+     "muraille"
+    ]
+   }
+  },
+  {
+   "id": "trefoil",
+   "ru": "трилистник",
+   "en": "trefoil",
+   "fr": "trèfle",
+   "category": "растение",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "трава о трёх листьях"
+    ]
+   }
+  },
+  {
+   "id": "flora",
+   "ru": "Флора",
+   "en": "Flora",
+   "fr": "Flore",
+   "category": "персонаж",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "Хлорида"
+    ]
+   }
+  },
+  {
+   "id": "aeolus",
+   "ru": "Эол",
+   "en": "Aeolus",
+   "fr": "Éole",
+   "category": "персонаж",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "forge",
+   "ru": "кузница",
+   "en": "forge",
+   "fr": "forge",
+   "category": "место и постройка",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "кузнечный горн"
+    ]
+   }
+  },
+  {
+   "id": "jujube-wreath",
+   "ru": "венок из зизифуса",
+   "en": "jujube wreath",
+   "fr": "couronne de jujubier",
+   "category": "предмет",
+   "parent": "wreath",
+   "children": [],
+   "syn": {
+    "ru": [
+     "венец из зизифуса",
+     "венок из унаби"
+    ]
+   }
+  },
+  {
+   "id": "ruins",
+   "ru": "развалины",
+   "en": "ruins",
+   "fr": "ruines",
+   "category": "место и постройка",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "руины"
+    ]
+   }
   }
  ]
 }

@@ -1,0 +1,32 @@
+{
+ "id": "r597",
+ "attrs": [
+  {
+   "src_par": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "what": "На медали Антонина Каракаллы: четыре очень красивых мальчика, один больше другого; первый — с корзиной, полной цветов, на плечах; второй — с серпом в правой руке; третий — с корзиной, полной разных плодов, в левой руке и с мёртвым животным в правой; эти три мальчика нагие; четвёртый — одетый, с покрытой головой, с палкой на плечах, на которой висит мёртвая птица, и с другой мёртвой птицей, не такой, как первая, в левой руке",
+   "meaning": "В тексте не толкуется",
+   "what_en": "On the medal of Antoninus Caracalla: four very beautiful boys, each one bigger than the other; the first with a basket full of flowers on his shoulders; the second with a sickle in his right hand; the third with a basket full of various fruits in his left hand and a dead animal in his right; these three boys are naked; the fourth dressed, with his head veiled, with a staff on his shoulders from which a dead bird hangs, and in his left hand another dead bird, one different from the other",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Sur la médaille d'Antonin Caracalla : quatre très beaux jeunes garçons, l'un plus grand que l'autre ; le premier avec une corbeille pleine de fleurs sur les épaules ; le second avec une faucille dans la main droite ; le troisième avec un panier plein de fruits variés dans la main gauche et un animal mort dans la droite ; ces trois jeunes garçons sont nus ; le quatrième vêtu, la tête voilée, avec un bâton sur les épaules auquel pend un oiseau mort, et dans la main gauche un autre oiseau mort, différent de l'autre",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "basket",
+  "flower",
+  "sickle",
+  "fruit",
+  "nudity",
+  "staff",
+  "bird",
+  "veil"
+ ],
+ "proposals": [],
+ "notes": "[8] Флоренция — только заголовок без описания, не вариант"
+}

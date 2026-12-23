@@ -86,3 +86,8 @@
 | b19 | r564 | fr [3] | parfois faux, et c'est pourquoi ils causent grand mal | parfois faux, ils causent pour cette raison grand mal | фраза осталась без главного предложения | внесено |
 | b19 | r575 | en [15] | of eagles. Fearful of their strength, they take | of eagles, fearful of their strength, they take | точка разорвала фразу: у geese that нет сказуемого | внесено |
 | b19 | r575 | fr [15] | d'aigles. Craintives de leur force | d'aigles, craintives de leur force | то же: у oies que нет сказуемого | внесено |
+| b20 | r595 | ru [5] | в их тени бежит | в их тень бежит | «all'ombra d'esse corre assai gente»: люди сбегаются в тень крыльев; EN верно | внесено |
+| b20 | r595 | en [9] | the higher it sees itself | the higher it is seen | «quanto più si vede in alto» — видна; так в RU и FR | внесено |
+| b20 | r597 | ru [3] | один старше другого | один больше другого | «vn maggior dell'altro»: в EN и FR — bigger, plus grand; RU расходился с ними | внесено |
+| b20 | r612 | en [2] | and in hastening the work | and of hastening the work | potente ad hauerne assai, & ad accelerar: capable of having … and of hastening; фраза не согласована | внесено |
+| b20 | r615 | ru [4] | Есть также три причины, которые устрашают людей, а именно: | Это также и те три причины, которые устрашают людей, а именно: | Sono ancora queste le tre cagioni: названное и есть три причины; EN и FR верны | внесено |

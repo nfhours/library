@@ -1,0 +1,71 @@
+{
+ "id": "r599",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "what": "Девушка крепкого вида, увенчанная колосьями пшеницы, одетая в жёлтое, с зажжённым факелом в правой руке",
+   "meaning": "Девушка крепкого вида — потому что лето называют юностью года: жар земли сильнее и крепче, чтобы довести до зрелости цветы, порождённые весной; венок из колосьев пшеницы — главнейший плод, который приносит это время года; жёлтая одежда — по сходству с цветом созревших хлебов; зажжённый факел — большой жар, который Солнце даёт в это время",
+   "what_en": "A girl of robust appearance, crowned with ears of wheat, dressed in yellow, with a lit torch in her right hand",
+   "meaning_en": "A young girl of robust appearance — because summer is called the youth of the year, the heat of the earth being stronger and more robust in ripening the flowers produced by spring; the wreath of ears of wheat — the principal fruit that this season yields; a dress of yellow colour — for its likeness to the colour of ripe corn; the lit torch — the great heat that the Sun gives at this time",
+   "what_frtrans": "Une jeune fille d'aspect robuste, couronnée d'épis de blé, vêtue de jaune, avec un flambeau allumé dans la main droite",
+   "meaning_frtrans": "Une jeune fille d'aspect robuste — parce que l'été est appelé la jeunesse de l'année, la chaleur de la terre étant plus forte et plus robuste pour faire mûrir les fleurs produites par le printemps ; la guirlande d'épis de blé — le principal fruit que rend cette saison ; le vêtement de couleur jaune — par ressemblance avec la couleur des blés mûrs ; le flambeau allumé — la grande chaleur que le Soleil donne en ce temps"
+  },
+  {
+   "src_par": [
+    7
+   ],
+   "what": "У Овидия («Метаморфозы», 2): женщина с пылающим и сияющим лицом, с головой, обвитой разными колосьями, с зеркалом, которое на Солнце зажигает огонь",
+   "meaning": "Всё, что поражает луч, отражённый зеркалом, остаётся иссохшим, растопленным и сожжённым: он печёт травы, сжигает леса и сушит реки",
+   "what_en": "In Ovid (Metamorphoses, 2): a woman whose face burns and shines, her head girt with various ears of grain, with a mirror that kindles fire at the Sun",
+   "meaning_en": "Everything struck by the ray that the mirror beats back remains dry, melted and burnt: it cooks the grass, burns the woods and dries the rivers",
+   "what_frtrans": "Chez Ovide (Métamorphoses, 2) : une femme au visage qui brûle et resplendit, la tête ceinte de divers épis, avec un miroir qui allume le feu au Soleil",
+   "meaning_frtrans": "Tout ce que frappe le rayon renvoyé par le miroir reste sec, fondu et brûlé : il cuit les herbes, brûle les bois et assèche les fleuves"
+  },
+  {
+   "src_par": [
+    8
+   ],
+   "what": "У древних: Церера в одежде матроны, с пучком колосьев пшеницы и мака и с другими принадлежащими ей предметами",
+   "meaning": "В тексте не толкуется",
+   "what_en": "Among the ancients: Ceres in the dress of a matron, with a bunch of ears of wheat and of poppy, with other things belonging to her",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Chez les anciens : Cérès en habit de matrone, avec un bouquet d'épis de blé et de pavot et d'autres choses qui lui appartiennent",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "what": "Три девушки, увенчанные венками из колосьев пшеницы; первая — Июнь, со знаком Рака на голове, вторая — Июль, со Львом, третья — Август, несущая Деву; цвет одежды жёлтый, затканный лилиями, а на ногах золотые сапожки",
+   "meaning": "В тексте не толкуется",
+   "what_en": "Three girls wreathed with ears of wheat; the first June, with the sign of the Crab above her head, the second July, with Leo, the third August, bearing Virgo; the colour of the dress yellow, woven with lilies, and on their feet golden buskins",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Trois jeunes filles ornées de guirlandes d'épis de blé ; la première Juin, avec le signe du Crabe sur la tête, la seconde Juillet, avec le Lion, la troisième Août, portant la Vierge ; la couleur du vêtement le jaune, tissé de lis, et aux pieds des brodequins d'or",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "wheat-wreath",
+  "torch",
+  "ceres",
+  "ears-of-grain",
+  "poppy",
+  "cancer",
+  "leo",
+  "virgo",
+  "lily",
+  "boots",
+  "mirror"
+ ],
+ "proposals": [],
+ "notes": "стихи Овидия [7] не вариант"
+}

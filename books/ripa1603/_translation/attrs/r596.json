@@ -1,0 +1,43 @@
+{
+ "id": "r596",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "what": "Женщина, одетая в чёрное, с поднятым указательным пальцем правой руки, стоящая на квадратном основании и опирающаяся левой рукой на копьё, поставленное на статую Сатурна, которая находится на земле",
+   "meaning": "Чёрный цвет — устойчивость и постоянство, потому что его нельзя превратить в другой цвет; стояние на квадратном основании — постоянный и прочный вид вещей; правая рука и поднятый палец — по сходству с жестом тех, кто хочет оставаться твёрдым в своём намерении; деревянное копьё показывает устойчивость, как тростник — противоположное, по своей слабости; статуя Сатурна, на которую поставлено копьё, — что истинной устойчивости не может быть там, где есть время, поскольку все вещи, над которыми оно действует, неизбежно подвержены изменению",
+   "what_en": "A woman dressed in black, with her right hand and index finger raised, standing on a square base and leaning with her left hand on a spear that rests on a statue of Saturn standing on the ground",
+   "meaning_en": "Black — stability and constancy, because it cannot be turned into any other colour; standing on the square base — the constant and firm appearance of things; the right hand and the raised finger — in imitation of the gesture of those who wish to stand firm in their resolve; the wooden spear shows stability, as the reed shows the contrary, because of its weakness; the statue of Saturn on which the spear rests — that true stability cannot exist where there is time, since all the things on which time works are inevitably subject to change",
+   "what_frtrans": "Une femme vêtue de noir, avec la main droite et l'index levé, debout sur une base carrée et s'appuyant de la main gauche à une lance posée sur une statue de Saturne qui se trouve à terre",
+   "meaning_frtrans": "Le noir — la stabilité et la constance, parce qu'il ne peut être transformé en aucune autre couleur ; se tenir debout sur la base carrée — l'apparence constante et ferme des choses ; la main droite et le doigt levé — par ressemblance avec le geste de ceux qui montrent vouloir rester fermes dans leur résolution ; la lance de bois montre la stabilité, comme le roseau montre le contraire, à cause de sa faiblesse ; la statue de Saturne sur laquelle est posée la lance — que la vraie stabilité ne peut exister là où est le temps, toutes les choses sur lesquelles il opère étant inévitablement soumises au changement"
+  },
+  {
+   "src_par": [
+    11
+   ],
+   "what": "Женщина, сидящая на высоком пьедестале, с шаром колонны под ногами и множеством медалей в подоле",
+   "meaning": "В тексте не толкуется",
+   "what_en": "A woman sitting on a high pedestal, with a ball of a column under her feet and many medals in her lap",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Une femme assise sur un haut piédestal, avec une boule de colonne sous les pieds et de nombreuses médailles dans le giron",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "pointing-hand",
+  "pedestal",
+  "spear",
+  "statue",
+  "saturn",
+  "ball",
+  "medallion"
+ ],
+ "proposals": [],
+ "notes": "ball — «palla di colonna» (вариант 2) неясно, шар от колонны или шар на колонне; column не привязана"
+}

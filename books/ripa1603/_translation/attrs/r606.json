@@ -1,0 +1,27 @@
+{
+ "id": "r606",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "На медалях Нерона: юная дева, увенчанная лавром, с корзиночкой в левой руке, полной разных цветов и душистых листьев, которые она правой рукой с великим смирением рассыпает над алтарём, у подножия которого ложе с большими и разными украшениями",
+   "meaning": "Ложе — лектистерний: римляне расстилали такие ложа в храмах и возле алтарей, когда хотели молить богов быть милостивыми или умилостивить их гнев; цветы и душистые листья — их рассыпали перед храмами и внутри них; лавр — девы шли в храмы все в венках, неся лавр",
+   "what_en": "On the medals of Nero: a young maiden crowned with laurel, with, in her left hand, a small basket full of various flowers and fragrant leaves, which with her right hand she scatters over an altar with great submission, at the foot of which there is a couch with large and varied ornaments",
+   "meaning_en": "The couch — the lectisternium: the Romans spread such couches in the temples and near the altars when they wished to pray the gods to be propitious or to appease their wrath; the flowers and fragrant leaves — scattered before and within the temples; the laurel — the virgins went to the temples all crowned, carrying laurel",
+   "what_frtrans": "Sur les médailles de Néron : une jeune vierge couronnée de laurier, avec, dans la main gauche, une petite corbeille pleine de fleurs variées et de feuillages odorants, qu'elle répand de la main droite, avec une grande soumission, sur un autel, au pied duquel se trouve un lit avec de grands et divers ornements",
+   "meaning_frtrans": "Le lit — le lectisterne : les Romains étendaient ces lits dans les temples et près des autels quand ils voulaient prier les dieux de leur être propices ou apaiser leur colère ; les fleurs et les feuillages odorants — on les répandait devant et dans les temples ; le laurier — les vierges allaient aux temples toutes couronnées, portant le laurier"
+  }
+ ],
+ "motifs": [
+  "laurel-crown",
+  "basket",
+  "flower",
+  "leaf",
+  "altar",
+  "bed"
+ ],
+ "proposals": [],
+ "notes": "толкование взято из исторического пояснения о лектистерниях [3], прямого объяснения атрибутов у Рипы нет"
+}

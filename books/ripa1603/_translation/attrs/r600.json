@@ -1,0 +1,70 @@
+{
+ "id": "r600",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "what": "Женщина зрелого возраста, полная, богато одетая, с венком из виноградных гроздей с их листьями на голове и с рогом изобилия с разными плодами в правой руке",
+   "meaning": "Зрелый возраст — потому что осень называют зрелостью года: земля расположена приносить плоды, уже созревшие от угасшего жара, и сложить семена и листья, как бы утомившись рождать; полная и богато одетая — потому что осень богаче других времён года; венок из винограда и рог изобилия, полный разных плодов, — что осень весьма обильна винами, плодами и всем, что служит смертным",
+   "what_en": "A woman of mature age, stout and richly dressed, with a wreath of grapes with their leaves on her head and a cornucopia of various fruits in her right hand",
+   "meaning_en": "Mature age — because the season of autumn is called the manhood of the year, the earth being disposed to yield the fruits, already ripened by the heat now spent, and to lay down the seeds and leaves, almost weary of generating; stout and richly dressed — because autumn is richer than the other seasons; the wreath of grapes and the cornucopia full of various fruits — that autumn is most abundant in wines, fruits and all things for the use of mortals",
+   "what_frtrans": "Une femme d'âge viril, grasse et richement vêtue, avec une guirlande de raisins avec leurs feuilles sur la tête et une corne d'abondance de fruits divers dans la main droite",
+   "meaning_frtrans": "L'âge viril — parce que la saison de l'automne est appelée la virilité de l'année, la terre étant disposée à rendre les fruits déjà mûris par la chaleur éteinte, et à déposer les semences et les feuilles, presque lasse d'engendrer ; grasse et richement vêtue — parce que l'automne est plus riche que les autres saisons ; la guirlande de raisins et la corne d'abondance pleine de fruits divers — que l'automne est très abondant en vins, en fruits et en toutes les choses à l'usage des mortels"
+  },
+  {
+   "src_par": [
+    6
+   ],
+   "what": "У Овидия («Метаморфозы», 2): более зрелый мужчина с красным лицом и седеющей бородой, неопрятный, тучный и полный сусла, с заражённым дыханием, в венках из спелого винограда, фиг, колючих плюсок, каштанов и желудей",
+   "meaning": "В тексте не толкуется",
+   "what_en": "In Ovid (Metamorphoses, 2): a man more mature, with a red face and a beard already turning white, unkempt, stout and full of must, with foul breath, in wreaths of ripe grapes, figs, burrs, chestnuts and acorns",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Chez Ovide (Métamorphoses, 2) : un homme plus mûr, au visage rouge et à la barbe qui blanchit déjà, sale, gras et plein de moût, à l'haleine infecte, avec des guirlandes de raisins mûrs, de figues, de bogues, de châtaignes et de glands",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    7
+   ],
+   "what": "Вакх, обременённый виноградом, с тигром, который, прыгая, хочет вырвать у него из рук виноград",
+   "meaning": "В тексте не толкуется",
+   "what_en": "Bacchus laden with grapes, with the tiger, which, leaping, wants to snatch the grapes from his hand",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Bacchus chargé de raisins, avec le tigre qui, en bondissant, veut lui ravir les raisins de la main",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "what": "Три женщины зрелого возраста, у которых для головного убора украшения из драгоценных камней, увенчанные венками из виноградных листьев, с гроздьями и другими плодами; первая — Сентябрь, со знаком Весов, вторая — Октябрь, со Скорпионом, третья — Ноябрь, со Стрельцом; цвет одежды переливчатый красный с синим, украшенный теми же плодами, что и на венках, с золотыми сапожками на ногах",
+   "meaning": "В тексте не толкуется",
+   "what_en": "Three women of mature age, who as headdress have ornaments of jewels, wreathed with vine leaves, with grapes and other fruits; the first September, with Libra for her sign, the second October, with Scorpio, the third November, with Sagittarius; the colour of the dress shot red and blue, trimmed with the same fruits as the wreaths, with golden buskins on the feet",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Trois femmes d'âge viril qui, comme coiffure, ont des ornements de joyaux, ornées de guirlandes de feuilles de vigne, avec des raisins et d'autres fruits ; la première Septembre, avec la Balance pour signe, la seconde Octobre, avec le Scorpion, la troisième Novembre, avec le Sagittaire ; la couleur du vêtement un changeant rouge et bleu, orné des mêmes fruits que les guirlandes, avec des brodequins d'or aux pieds",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "vine-wreath",
+  "cornucopia",
+  "bacchus",
+  "grapes",
+  "tiger",
+  "jewel",
+  "libra",
+  "scorpio",
+  "sagittarius",
+  "boots",
+  "beard"
+ ],
+ "proposals": [],
+ "notes": "Вакханка и Помона [7] — без описания, не вариант; стихи Овидия [6] не вариант"
+}

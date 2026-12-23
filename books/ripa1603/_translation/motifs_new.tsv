@@ -207,3 +207,10 @@ chest|сундук|chest|coffre|предмет||ларь|||r538
 shears|ножницы|shears|ciseaux|предмет||пара ножниц|||r544
 carpet|ковёр|carpet|tapis|предмет||ковер|||r555
 glove|перчатка|glove|gant|предмет|||||r567
+wall|стена|wall|mur|место и постройка||стена|rampart|muraille|r590
+trefoil|трилистник|trefoil|trèfle|растение||трава о трёх листьях|||r592
+flora|Флора|Flora|Flore|персонаж||Хлорида|||r598
+aeolus|Эол|Aeolus|Éole|персонаж|||||r601
+forge|кузница|forge|forge|место и постройка||кузнечный горн|||r601
+jujube-wreath|венок из зизифуса|jujube wreath|couronne de jujubier|предмет|wreath|венец из зизифуса;венок из унаби|||r608
+ruins|развалины|ruins|ruines|место и постройка||руины|||r611

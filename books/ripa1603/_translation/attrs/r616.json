@@ -1,0 +1,26 @@
+{
+ "id": "r616",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Мужчина с надутыми щеками и лицом, искривлённым в странную и дикую позу, выходящий с большой силой из пещеры или из трещин земли, с длинными разметавшимися волосами; земля вокруг разорвана и поднята, с деревьями, повалёнными на землю, поломанными, с корнями, обращёнными к небу",
+   "meaning": "Землетрясение — дрожь, которую производит земля из-за испарений, заключённых в её недрах: они, ища выход, сотрясают её и прокладывают себе путь наружу с явным её раскрытием (Лукреций)",
+   "what_en": "A man with puffed-out cheeks and his face twisted into a strange and fierce attitude, emerging with great force from a cave or from the fissures of the earth, with long, loose hair; the earth around broken and raised up, with trees thrown to the ground, shattered, with their roots turned towards the sky",
+   "meaning_en": "The earthquake is the tremor that the earth makes because of the exhalations shut up in its bowels: seeking an outlet, they shake it and make their way out through an evident opening in it (Lucretius)",
+   "what_frtrans": "Un homme aux joues gonflées et au visage tordu en une attitude étrange et farouche, sortant avec grande force d'une caverne ou des fissures de la terre, avec des crins longs et épars ; la terre alentour rompue et soulevée, avec des arbres jetés à terre, fracassés, les racines tournées vers le ciel",
+   "meaning_frtrans": "Le tremblement de terre est ce tremblement que fait la terre à cause des exhalaisons enfermées dans ses entrailles : cherchant une issue, elles la secouent et se frayent un chemin pour sortir au dehors par une ouverture évidente de celle-ci (Lucrèce)"
+  }
+ ],
+ "motifs": [
+  "puffed-cheeks",
+  "cave",
+  "loose-hair",
+  "tree"
+ ],
+ "proposals": [],
+ "notes": "Рипа толкует не отдельные атрибуты, а само явление; meaning — общее объяснение землетрясения."
+}

@@ -1,0 +1,24 @@
+{
+ "id": "r594",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Девушка, одетая так, как сказано выше, со сложенными руками, обращёнными к небу, и с поднятыми глазами",
+   "meaning": "Глаза к небу и сложенные руки — Бог, податель всех благ и истинное основание человеческих надежд, даёт их и совершенно обладает ими в Самом Себе, тогда как мир и люди, смертные и не уверенные в своей долговечности, не могут произвести верного и надёжного блага; девушка — надежда должна быть здоровой и хорошо обоснованной, крепкой и приятной, поскольку нельзя надеяться на то, чего не любишь, и надежда есть ожидание вещей, в которые мы веруем, как говорит святой Иероним",
+   "what_en": "A young girl, dressed in the manner described above, with her hands joined towards heaven and her eyes raised",
+   "meaning_en": "Eyes raised to heaven and hands joined: God, the giver of all goods and the true foundation of human hopes, gives them and possesses them perfectly in Himself, whereas the world and men, who are mortal and uncertain of their own duration, cannot produce a certain and secure good; a young girl: hope must be sound and well founded, vigorous and pleasant, since one cannot hope for what one does not love, and hope is an expectation of the things in which we have faith, as Saint Jerome says",
+   "what_frtrans": "Une jeune fille, vêtue de la manière dite ci-dessus, les mains jointes vers le ciel et les yeux levés",
+   "meaning_frtrans": "Les yeux levés au ciel et les mains jointes : Dieu, donateur de tous les biens et vrai fondement des espérances humaines, les donne et les possède parfaitement en Lui-même, tandis que le monde et les hommes, mortels et incertains de la durée d'eux-mêmes, ne peuvent produire un bien certain et sûr ; une jeune fille : l'espérance doit être saine et bien fondée, vigoureuse et agréable, car on ne peut espérer ce que l'on n'aime pas, et l'espérance est une attente des choses auxquelles nous avons foi, comme dit saint Jérôme"
+  }
+ ],
+ "motifs": [
+  "joined-hands",
+  "raised-eyes"
+ ],
+ "proposals": [],
+ "notes": "Одежда «как сказано выше» — отсылка к r592; в what оставлена как в тексте."
+}

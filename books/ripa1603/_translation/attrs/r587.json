@@ -1,0 +1,41 @@
+{
+ "id": "r587",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Женщина, одетая в пёстрое, с золотым венцом и полным кошелём в правой руке и с верёвкой в левой",
+   "meaning": "Пёстрый цвет — разнообразие жребиев; золотой венец и петля — знак того, что по жребию одному достаётся счастье, другому несчастье",
+   "what_en": "A woman dressed in a mixed colour, with a golden crown and a full purse in her right hand and a rope in her left",
+   "meaning_en": "The mixed colour signifies the variety of lots; the golden crown and the noose are a sign that by lot happiness falls to one person and misfortune to another",
+   "what_frtrans": "Une femme vêtue de couleur mêlée, avec une couronne d'or et une bourse pleine dans la main droite et une corde dans la gauche",
+   "meaning_frtrans": "La couleur mêlée signifie la variété des sorts ; la couronne d'or et le lacet sont le signe que, par le sort, à l'un échoit le bonheur, à d'autres le malheur"
+  },
+  {
+   "src_par": [
+    6,
+    7,
+    8
+   ],
+   "what": "Девушка слепая, но в цветущем возрасте, с одеждой, словно надуваемой ветром, дующим с одной стороны, и с несколькими драгоценными камнями и украшениями знатности в подоле",
+   "meaning": "Слепая — жребий и Фортуна не следуют заслугам людей и почти по природе благоприятствуют заслуге меньшей цены; цветущий и юный возраст обычно бывает матерью немногих заслуг; ветры, надувающие одежду, — жребию помогают речи и расположение людей влиятельных, или дуновение народной благосклонности; подол, полный самоцветов, — жребий занимается тем, чтобы люди изобиловали неожиданными благами",
+   "what_en": "A young girl, blind, but of fresh age, with her dress seeming to be swelled by the wind blowing from one side, and with some jewels and ornaments of nobility in her lap",
+   "meaning_en": "Blind: lot and Fortune do not follow the merit of men, and almost by nature are inclined to favour the merit of lesser worth; fresh, youthful age tends to be the mother of few merits; the winds that swell the dress show that lot is helped by the words and favour of influential men, or by popular favour; the lap full of gems: lot busies herself in making men abound in unexpected goods",
+   "what_frtrans": "Une jeune fille aveugle, mais d'âge tendre, dont le vêtement semble gonflé par le vent soufflant d'un côté, et qui porte dans son giron quelques pierreries et ornements de noblesse",
+   "meaning_frtrans": "Aveugle : le sort et la Fortune ne suivent pas le mérite des hommes et, presque naturellement, s'attachent à favoriser le mérite de moindre prix ; l'âge tendre et juvénile est d'ordinaire mère de peu de mérites ; les vents qui gonflent le vêtement montrent que le sort est aidé par les paroles et par la faveur des hommes influents, ou bien par la faveur populaire ; le giron plein de gemmes : le sort s'exerce à combler les hommes de biens inattendus"
+  }
+ ],
+ "motifs": [
+  "crown",
+  "purse",
+  "rope",
+  "blind",
+  "wind",
+  "jewel"
+ ],
+ "proposals": [],
+ "notes": ""
+}

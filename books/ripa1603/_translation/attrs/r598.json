@@ -1,0 +1,71 @@
+{
+ "id": "r598",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "what": "Девочка, увенчанная миртом, с руками, полными разных цветов, и с несколькими молодыми резвящимися животными рядом",
+   "meaning": "Девочка — потому что весну называют детством года: земля полна порождающих соков, от которых растут листва, цветы и плоды; венок из мирта — по Горацию; цветы и резвящиеся животные — по Овидию («Фасты», I)",
+   "what_en": "A girl crowned with myrtle, whose hands are full of various flowers, with some young animals that frolic beside her",
+   "meaning_en": "A girl — because spring is called the infancy of the year, the earth being full of generative humours, by which leaves, flowers and fruits grow; the wreath of myrtle — after Horace; the flowers and the animals that frolic — after Ovid (Fasti, book 1)",
+   "what_frtrans": "Une fillette couronnée de myrte, les mains pleines de fleurs variées, avec quelques jeunes animaux qui s'ébattent près d'elle",
+   "meaning_frtrans": "Une fillette — parce que le printemps est appelé l'enfance de l'année, la terre étant pleine d'humeurs génératrices, par lesquelles croissent feuillages, fleurs et fruits ; la guirlande de myrte — d'après Horace ; les fleurs et les animaux qui s'ébattent — d'après Ovide (Fastes, livre 1)"
+  },
+  {
+   "src_par": [
+    6
+   ],
+   "what": "Флора, увенчанная цветами, с руками, полными цветов",
+   "meaning": "В тексте не толкуется",
+   "what_en": "Flora, crowned with flowers, her hands full of flowers",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Flore couronnée de fleurs, les mains pleines de fleurs",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    6
+   ],
+   "what": "У Овидия («Метаморфозы», 2): девица, смеющаяся, играющая и пляшущая, в зелёном платье, усыпанном белыми, алыми и жёлтыми цветами, с прекрасным лицом из роз и молока, с жемчужными зубами и коралловыми губами, с венками из разных цветов, которые плетут ей, резвясь с ней, её шаловливые амуры",
+   "meaning": "В тексте не толкуется",
+   "what_en": "In Ovid (Metamorphoses, 2): a maiden laughing, playing and dancing, in a green skirt strewn with white, vermilion and yellow flowers, with a fair face of roses and milk, teeth of pearl and lips of coral, with wreaths of various flowers made for her by her wanton loves, playing with her",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Chez Ovide (Métamorphoses, 2) : une demoiselle qui rit, joue et danse, à la jupe verte semée de fleurs blanches, vermeilles et jaunes, au beau visage de roses et de lait, aux dents de perles et aux lèvres de corail, avec des guirlandes de fleurs variées que lui font ses lascifs amours, en jouant avec elle",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    8,
+    9,
+    10
+   ],
+   "what": "Три девочки с белокурыми и вьющимися косами, на которых прекраснейшие украшения из жемчуга и других драгоценных камней, увитыми венками из разных прекрасных цветов, так что косы служат головным убором и основанием для небесных знаков; первая — Март, со знаком Овна на макушке среди драгоценных камней и цветов, вторая — Апрель, с Тельцом, третья — Май, с Близнецами; одежда у каждой зелёного цвета, сплошь расшитая разными цветами, такие же цветы в обеих руках, а на ногах золотые сапожки",
+   "meaning": "В тексте не толкуется",
+   "what_en": "Three girls with blond and curly tresses, with most beautiful ornaments of pearls and other jewels, wreathed with various lovely flowers, so that the tresses serve as headdress and base for the celestial signs; the first March, with the sign of Aries on top of her head among the jewels and flowers, the second April, with Taurus, the third May, with Gemini; the dress of each green, all embroidered with various flowers, of which they also hold some in both hands, and on their feet golden buskins",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Trois fillettes aux tresses blondes et crêpées, avec de très beaux ornements de perles et d'autres joyaux, ornées de guirlandes de fleurs variées et gracieuses, de sorte que les tresses font coiffure et base aux signes célestes ; la première Mars, avec le signe du Bélier au sommet de la tête, entre les joyaux et les fleurs, la seconde Avril, avec le Taureau, la troisième Mai, avec les Gémeaux ; le vêtement de chacune de couleur verte, tout brodé de fleurs variées, dont elles tiennent aussi des deux mains, et aux pieds des brodequins d'or",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "myrtle-wreath",
+  "flower",
+  "flora",
+  "flower-wreath",
+  "pearl",
+  "jewel",
+  "aries",
+  "taurus",
+  "gemini",
+  "boots",
+  "cupid"
+ ],
+ "proposals": [
+  "flora"
+ ],
+ "notes": "cupid — амуры только в стихах Овидия; pearl в варианте Овидия — сравнение, привязан по жемчугу в косах [8]"
+}

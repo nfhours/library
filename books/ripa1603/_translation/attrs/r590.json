@@ -1,0 +1,23 @@
+{
+ "id": "r590",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Женщина, которая проходит сквозь стену с одной стороны на другую",
+   "meaning": "Тонкость имеет сходство с благоразумием: как благоразумный проникает во все вещи, так тонкость в теле блаженных проникает через все пространства",
+   "what_en": "A woman who passes through a wall from one side to the other",
+   "meaning_en": "Subtlety has a likeness to prudence: just as the prudent man penetrates all things, so subtlety, in the bodies of the blessed, penetrates all spaces",
+   "what_frtrans": "Une femme qui traverse une muraille de part en part",
+   "meaning_frtrans": "La subtilité a de la ressemblance avec la prudence : comme le prudent pénètre toutes choses, de même la subtilité, dans le corps des bienheureux, pénètre tous les espaces"
+  }
+ ],
+ "motifs": [
+  "wall"
+ ],
+ "proposals": [
+  "wall"
+ ],
+ "notes": ""
+}
