@@ -4497,10 +4497,10 @@
       : (it.textOnly ? [] : (it.img||[])).map(function(src,k){
           // Iconologie: рядом с каждой картинкой <имя>.webp лежит <имя>_display.webp (бумага прозрачна,
           // тушь почти чёрная, мягкий край запечён в файл, как у Картари); показываем его,
-          // по клику открывается полная картинка (<имя>.webp).
-          if(book.slug==="iconologie" && /\.(jpe?g|webp)$/i.test(src)){
+          // по клику открывается полная картинка (<имя>.webp). Рипа 1603: по клику — тоже _display, на светлом фоне (zoomLightbox, как гравюры Картари).
+          if((book.slug==="iconologie" || isR3(book)) && /\.(jpe?g|webp)$/i.test(src)){
             var disp = imgBase+src.replace(/\.(jpe?g|webp)$/i,"_display.webp");
-            return '<figure class="ic-fig ic-fig-eng" data-src="'+esc(imgBase+src)+'"><img class="ic-eng-display" loading="lazy" src="'+esc(disp)+'" alt="'+esc(t("engravingAlt",{title:titleOf(it)}))+'">'+
+            return '<figure class="ic-fig ic-fig-eng" data-src="'+esc(isR3(book) ? disp : imgBase+src)+'"><img class="ic-eng-display" loading="lazy" src="'+esc(disp)+'" alt="'+esc(t("engravingAlt",{title:titleOf(it)}))+'">'+
               (it.img.length>1?'<figcaption>'+t("figOf",{k:k+1,n:it.img.length})+'</figcaption>':"")+'</figure>';
           }
           var full = aud ? imgBase+src.replace(/\.(jpe?g|webp)$/i,"_full.webp") : imgBase+src;
@@ -4604,6 +4604,7 @@
     root.querySelectorAll(".ic-fig").forEach(function(f){ f.addEventListener("click",function(e){
       if(alc && e.target.closest && e.target.closest(".ic-alc-fld")) return; // текст перевода выделяется, не открывает просмотр
       if(alc){ openImgFull((book.alc.pages[it.id]||[]).map(function(pg){ return alcHeavy(book)+"pages/"+pg[0]+"_full.webp"; }), titleOf(it), {at:+f.getAttribute("data-k"), cls:"ic-svx-alc"}); return; }
+      if(isR3(book)){ zoomLightbox(f.getAttribute("data-src")); return; }
       if(rp) openImgFull(f.getAttribute("data-src"), titleOf(it)); else lightbox(f.getAttribute("data-src")); }); });
     if(showOrig && (hasScans||hasFr)) bindOriginal(it, pagesBase, null, book);
     if(isR3(book)) r3Decorate(book, it, root.querySelector(".ic-rp .ic-sec .ic-text"), pend ? "it" : state.lang);

@@ -83,6 +83,10 @@ const ok = (n, c, x) => { if (!c) bad++; console.log((c ? 'ok   ' : 'FAIL ') + n
     ok('plates: r89, r410, r646 have two engravings each', ['r89', 'r410', 'r646'].every(id => gal.ids.filter(x => x === id).length === 2));
     await p.evaluate(() => { const im = document.querySelector('.ic-gal-item img'); im.scrollIntoView(); }); await W(800);
     ok('plates: first thumbnail loads', (await p.evaluate(() => document.querySelector('.ic-gal-item img').naturalWidth)) > 0);
+    // тон библиотеки: миниатюры из обработанных файлов (прозрачная бумага)
+    const th = await p.evaluate(() => { const im = document.querySelector('.ic-gal-item[data-id="r184"] img'); im.scrollIntoView(); return new Promise(r => { const g = new Image(); g.crossOrigin = 'anonymous'; g.onerror = () => r({ src: im.src, clear: -1 }); g.onload = () => { const c = document.createElement('canvas'); c.width = g.width; c.height = g.height; const x = c.getContext('2d');
+      try { x.drawImage(g, 0, 0); const d = x.getImageData(0, 0, c.width, c.height).data; let n = 0; for (let i = 3; i < d.length; i += 4) if (d[i] < 20) n++; r({ src: im.src, clear: n / (d.length / 4) }); } catch (e) { r({ src: im.src, err: e.message }); } }; g.src = im.src; }); });
+    ok('plates: r184 thumbnail is the processed file (transparent paper)', new RegExp('thumb/' + byId.r184.img[0].replace(/\.webp$/, '') + '_t\\.webp$').test(th.src) && th.clear > 0.3, th);
     await p.evaluate(() => document.querySelector('.ic-gal-item[data-id="r184"]').click()); await W(1200);
     ok('plates → card r184', (await p.evaluate(() => location.hash)) === '#/ripa1603/r184');
 
@@ -95,6 +99,16 @@ const ok = (n, c, x) => { if (!c) bad++; console.log((c ? 'ok   ' : 'FAIL ') + n
       lit: /\[\?/.test((document.querySelector('.ic-sec .ic-text') || {}).textContent || ''), pg: (document.querySelector('.ic-rbar-pos-pg') || {}).textContent }));
     ok('card r184: Eternità / Вечность, p. 138', c.h1 === 'Eternità' && c.ru === 'Вечность' && /138/.test(c.pg), c);
     ok('card r184: engraving loads', c.img > 0);
+    // тон библиотеки: карточка и полный экран берут <имя>_display.webp
+    const disp = DATA + 'img/' + byId.r184.img[0].replace(/\.webp$/, '_display.webp');
+    const fig = await p.evaluate(() => { const f = document.querySelector('.ic-figs .ic-fig'), i = f.querySelector('img'), s = getComputedStyle(f); return { cls: f.className, src: i.src, data: f.getAttribute('data-src'), bg: s.backgroundColor, bw: s.borderTopWidth, pad: s.paddingTop }; });
+    ok('card r184: shows the _display file, no frame or backing (ic-fig-eng)', /ic-fig-eng/.test(fig.cls) && fig.src === disp && fig.bg === 'rgba(0, 0, 0, 0)' && fig.bw === '0px' && fig.pad === '0px', fig);
+    await p.evaluate(() => document.querySelector('.ic-figs .ic-fig').click());
+    await p.waitForFunction(() => { const i = document.querySelector('.ic-lb-zoom img'); return i && i.naturalWidth > 0; }, null, { timeout: 15000 }).catch(() => {});
+    const fs = await p.evaluate(() => { const d = document.querySelector('.ic-lb-zoom'), i = d && d.querySelector('img'); return d && { src: i.src, w: i.naturalWidth, bg: getComputedStyle(d).backgroundColor, dark: !!document.querySelector('.ic-svx-one') }; });
+    ok('card r184: full screen opens the _display file on the light background', fs && fs.src === disp && fs.w > 0 && /^rgba?\(236, 229, 212/.test(fs.bg) && !fs.dark, fs);
+    await p.evaluate(() => { const b = document.querySelector('.ic-lb-zoom button'); if (b) b.click(); }); await W(300);
+    ok('card r184: full screen closes', await p.evaluate(() => !document.querySelector('.ic-lb')));
     ok('card r184: «Перевод», no duplicate title subhead, § subheads as h3', c.sec === 'Перевод' && c.first === 'P' && c.subs.length >= 1 && c.subs.every(s => s === 'Вечность' || s.length > 0), c);
     ok('card r184: «Что изображено» = attrs (этап 4а)', c.what.length === (byId.r184.attrs || []).length && c.what.every((w, k) => w === byId.r184.attrs[k].what), c.what.length);
     ok('card r184: [?N] rendered as °', !c.lit && (await p.evaluate(() => document.querySelectorAll('.ic-sec .ic-text .ic-qm').length)) === (byId.r184.text_ru.join(' ').match(/\[\?\d+\]/g) || []).length);
