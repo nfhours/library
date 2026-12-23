@@ -1,0 +1,37 @@
+{
+ "id": "r353",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    5,
+    6,
+    7,
+    8
+   ],
+   "what": "Женщина тёмного цвета кожи, одетая в красное, с красивым венком из листьев ясеня, усыпанных манной, на голове, с рогом изобилия, полным винограда разных сортов, белого и чёрного, в правой руке и с ветвью дрока, отягощённой шёлковыми коконами, и ветвью хлопчатника с листьями и плодом в левой; на земле связка сахарного тростника",
+   "meaning": "Тёмный цвет кожи и красная одежда — действие жара Солнца, которое ей весьма дружественно; венок из ясеня с манной — небо здесь весьма благосклонно и щедро проливает радостную и целебную росу манны, а манна, собираемая на ясене, лучшая и совершеннейшая, потому венок из этого дерева; разные сорта винограда — обилие благородных вин, делающих памятными страну и её имя; ветвь дрока с шёлковыми коконами, хлопок и сахарный тростник — прочие особые плоды, которыми область более всего представляется: там делают огромное количество шёлка, хлопка и сахара",
+   "what_en": "A woman of dark complexion dressed in red, with a fine wreath of ash leaves strewn with manna on her head, with a cornucopia full of grapes of various kinds, white and black, in her right hand and a branch of broom laden with silk cocoons and a branch of cotton with leaves and fruit in her left; on the ground a bundle of sugar canes",
+   "meaning_en": "The dark complexion and the red dress — the workings of the heat of the Sun, which is very friendly to her; the wreath of ash with manna — the sky here is most benign and a joyful and health-giving dew of manna rains abundantly, and the manna gathered on the ash is the best and most perfect, hence the wreath of this tree; the various grapes — the abundance of the generous wines that make the country and its name memorable; the branch of broom with silk cocoons, the cotton and the sugar canes — the other more special fruits by which the province is chiefly represented: a very great quantity of silk, cotton and sugar is made there",
+   "what_frtrans": "Une femme de carnation sombre, vêtue de rouge, avec une belle guirlande de feuilles de frêne parsemées de manne sur la tête, avec une corne d'abondance pleine de raisins de diverses espèces, blancs et noirs, dans la main droite et un rameau de genêt chargé de cocons de soie et un rameau de cotonnier avec les feuilles et le fruit dans la gauche ; à terre un faisceau de cannes à sucre",
+   "meaning_frtrans": "La carnation sombre et le vêtement rouge — l'action de la chaleur du Soleil, qui lui est très amie ; la guirlande de frêne chargée de manne — le ciel en ce lieu est très bénin et il y pleut largement une rosée joyeuse et salutaire de manne, et celle que l'on récolte sur le frêne est la meilleure et la plus parfaite, c'est pourquoi la guirlande est de cet arbre ; les diverses espèces de raisins — l'abondance des vins généreux qui rendent mémorables le pays et son nom ; le rameau de genêt aux cocons de soie, le coton et les cannes à sucre — les autres fruits plus spéciaux par lesquels la province est représentée davantage : on en fait une très grande quantité de soie, de coton et de sucre"
+  }
+ ],
+ "motifs": [
+  "ash-wreath",
+  "manna",
+  "cornucopia",
+  "grapes",
+  "broom-branch",
+  "cocoon",
+  "cotton-branch",
+  "sugar-cane"
+ ],
+ "proposals": [
+  "ash-wreath",
+  "manna",
+  "cotton-branch",
+  "sugar-cane"
+ ],
+ "notes": "Корень bombagio/bambace = хлопчатник, в переводе «ветвь хлопчатника»."
+}

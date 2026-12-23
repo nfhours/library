@@ -1,0 +1,34 @@
+{
+ "id": "r355",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "what": "Женщина мужественного и крепкого вида, одетая в зелёное, стоящая в крутом и гористом месте, с копьём в правой руке и с корзинкой, полной шафрана, в левой, которую она с большой грацией протягивает; рядом с ней, с одной из сторон, прекраснейший конь",
+   "meaning": "Крутое и гористое место — такова эта провинция; зелёная одежда и мужественный, крепкий вид — люди, живущие в горах, сильны, крепки и выносливее тех, кто живёт в местах ровных, так как больше упражняют тело; корзина, полная шафрана, — область производит величайшее количество шафрана; конь — благородные и очень известные кони Королевства, самые сильные из которых в этой стране, и конь, животное по природе благородное и служащее делу войны, приписывается воинственным самнитам; копьё — их собственное имя, так как греческое слово σαυνία означает «копьё», а также знак доблести и великой отваги",
+   "what_en": "A woman of virile and robust appearance, dressed in green, standing in a steep and mountainous place, with a spear in her right hand and with a small basket full of saffron in her left, which she graciously offers; beside her, on one side, a most beautiful horse",
+   "meaning_en": "The steep and mountainous place, because the province is of such a kind; the green dress and the virile, robust appearance, because men who live in the mountains are vigorous, robust and stronger than those who live in flat places, since they exercise the body more; the basket full of saffron, because this region produces a very great quantity of saffron; the horse denotes the noble and very famous horses of the Kingdom, of which the strongest are in this country, and the horse, a noble animal by nature and serving in war, is attributed to the warlike Samnites; the spear stands for their own name, since the Greek word σαυνία means “spear”, and is also a sign of virtue and great valour",
+   "what_frtrans": "Une femme d'aspect viril et robuste, vêtue de vert, se tenant en un lieu escarpé et montagneux, avec une lance dans la main droite et avec une petite corbeille pleine de safran dans la gauche, qu'elle présente avec grâce ; près d'elle, d'un côté, un très beau cheval",
+   "meaning_frtrans": "Le lieu escarpé et montagneux, parce que cette province est ainsi faite ; la robe verte et l'aspect viril et robuste, parce que les hommes qui habitent les montagnes sont vigoureux, robustes et plus forts que ceux qui habitent les lieux plats, exerçant plus leur corps ; la corbeille pleine de safran, parce que cette région produit une très grande quantité de safran ; le cheval désigne les chevaux généreux et très renommés du Royaume, dont les plus forts se trouvent dans ce pays, et le cheval, animal généreux de sa nature et servant à la guerre, est attribué aux Samnites, hommes belliqueux ; la lance signifie leur propre nom, le mot grec σαυνία signifiant lance, et elle est aussi signe de vertu et de grande valeur"
+  }
+ ],
+ "motifs": [
+  "spear",
+  "basket",
+  "saffron",
+  "horse",
+  "mountain"
+ ],
+ "proposals": [
+  "saffron"
+ ],
+ "notes": ""
+}

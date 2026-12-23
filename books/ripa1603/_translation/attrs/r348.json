@@ -1,0 +1,34 @@
+{
+ "id": "r348",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11
+   ],
+   "what": "Худая женщина мужественного и свирепого вида на утёсе или камне, в подобранном платье с золотым шитьём, с корселетом на теле и шлемом на голове, с раскрытой правой рукой, посередине которой нарисован глаз, и с пальмовой ветвью, которую она изящно подаёт левой рукой, с рулём у правого бока и щитом с двумя или тремя дротиками у левого",
+   "meaning": "Худая и на камне — большая часть провинции бесплодна; платье с золотым шитьём — великое обилие денег, золота, серебра и прочих богатств; пальмовая ветвь в левой руке — провинция получает немалую честь каждый год от этого растения, так как Верховный Понтифик в Великий пост благословляет его белые ветви и раздаёт кардиналам, прелатам и прочим первым лицам; раскрытая правая рука с глазом посередине — усердие народов, которым они восполняют природную скудость страны; свирепый вид, корселет, шлем, щит, дротики и подобранная одежда — лигуры всегда были отличными и доблестными солдатами, пользовались щитами и были хорошими метателями; руль — наилучшее правление республики и управление мореплаванием",
+   "what_en": "A lean woman of manly and fierce aspect, upon a rock or stone, in a girt-up dress with gold embroidery, with a corselet on her body and a helmet on her head, with her right hand open and an eye painted in the middle of it, and a branch of palm which she offers with great grace with her left hand, with a rudder beside her on the right side and, on the left, a shield with two or three darts",
+   "meaning_en": "Lean and upon a stone — the greater part of the province is barren; dress with gold embroidery — the great abundance of money, gold, silver and other riches; branch of palm in the left hand — the province receives no small honour every year from this plant, since the supreme pontiff in Lent blesses its white branches and distributes them to cardinals, prelates and other principal persons; open right hand with an eye in the middle — the industry of these peoples, with which they make up for the natural deficiency of the country; fierce aspect, corselet, helmet, shield, darts and girt-up dress — the Ligurians have always been excellent and valiant soldiers, used shields and were good throwers of spears; rudder — the excellent government of the Republic and the handling of navigation",
+   "what_frtrans": "Une femme maigre, d'aspect viril et farouche, sur un rocher ou une pierre, en vêtement retroussé brodé d'or, avec un corselet sur le corps et un heaume sur la tête, la main droite ouverte avec un œil peint au milieu, et un rameau de palmier qu'elle présente avec une belle grâce de la main gauche, avec un gouvernail près de son côté droit et, du côté gauche, un bouclier avec deux ou trois dards",
+   "meaning_frtrans": "Maigre et sur une pierre — la plus grande partie de la province est stérile ; vêtement brodé d'or — la grande abondance de deniers, d'or, d'argent et d'autres richesses ; rameau de palmier dans la main gauche — la province reçoit chaque année un honneur considérable de cette plante, puisque le souverain pontife, pendant le Carême, bénit ses rameaux blancs et les distribue aux cardinaux, aux prélats et à d'autres personnages éminents ; main droite ouverte avec un œil au milieu — l'industrie de ces peuples, par laquelle ils suppléent au manque naturel du pays ; aspect farouche, corselet, heaume, bouclier, dards et vêtement retroussé — les Ligures ont toujours été d'excellents et vaillants soldats, se servaient de boucliers et étaient bons lanceurs ; gouvernail — l'excellent gouvernement de la république et la conduite de la navigation"
+  }
+ ],
+ "motifs": [
+  "rock",
+  "cuirass",
+  "helmet",
+  "eye",
+  "palm-branch",
+  "rudder",
+  "shield",
+  "javelin"
+ ],
+ "proposals": [],
+ "notes": "sasso/scoglio = rock; dardi = javelin (дротик); armor ставлю по «armata»"
+}

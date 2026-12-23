@@ -1,0 +1,45 @@
+{
+ "id": "r351",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    4,
+    6
+   ],
+   "what": "Древний Сатурн, то есть мужчина с длинной, густой, седой бородой, в пещере, с серпом в руке",
+   "meaning": "Сатурн в пещере обозначает эту область: она получила название Лаций оттого, что там скрывался Сатурн, когда бежал от своего сына Юпитера, лишившего его царства; серп — собственное орудие, или знак, Сатурна: ему приписывают его потому, что, как говорят некоторые, он был изобретателем серпа и учил жителей Италии возделывать поля и собирать урожай зерна и всех хлебов; другие говорят, что это оружие дала ему мать, когда он выступил против отца, и что им он оскопил Небо",
+   "what_en": "Ancient Saturn, that is, a man with a long, thick, grey beard, in a cave, with a sickle in his hand",
+   "meaning_en": "Saturn in the cave designates this province: it acquired the name of Latium from Saturn's having hidden there while fleeing from his son Jupiter, who had deprived him of his kingdom; the sickle is Saturn's proper instrument, or device: it is attributed to him because, as some say, he was its inventor and taught the inhabitants of Italy to cultivate the fields and to harvest grain and all the crops; others say that this weapon was given to him by his mother when he went against his father, and that with it he castrated Uranus",
+   "what_frtrans": "L'antique Saturne, c'est-à-dire un homme à la barbe longue, épaisse et blanche, dans une grotte, une faucille à la main",
+   "meaning_frtrans": "Saturne dans la grotte désigne cette province : elle a reçu le nom de Latium de ce que Saturne s'y cacha lorsqu'il fuyait son fils Jupiter, qui l'avait privé de son royaume ; la faucille est l'instrument propre, ou enseigne, de Saturne : on la lui attribue parce que, disent certains, il en fut l'inventeur et enseigna aux habitants de l'Italie à cultiver les champs et à faire la récolte du blé et de toutes les céréales ; d'autres disent que cette arme lui fut donnée par sa mère quand il alla contre son père, et qu'avec elle il castra Uranus"
+  },
+  {
+   "src_par": [
+    2,
+    7,
+    9,
+    10
+   ],
+   "what": "Женщина, сидящая над пещерой на куче разного оружия и доспехов, с большим шлемом на голове, украшенным сверху красивыми перьями, с венцом или ветвью лавра в правой руке и с паразонием, то есть коротким, широким мечом с тупым концом, в левой",
+   "meaning": "Женщина, сидящая над пещерой, показывает Рим: расположенный в Лации, он как знаменитейшее место особо обозначает эту страну и делает общим с ней весь свой блеск и свою славу, и в древности Рим назывался Сатурнией; ветвь лавра или венец — победа и триумфы, в знак чего их изображают над оружием, а также обилие лавров в этой области и рассказ Плиния: орёл, похитив белую курицу с веточкой лавра во рту, уронил её невредимой на колени Ливии Друзиллы; гадатели велели сохранить курицу и цыплят, а ветку посадить, и от неё выросла большая роща, из которой императоры, торжествуя, брали ветвь в руку и венец на голову",
+   "what_en": "A woman seated above the cave on a heap of various arms and armour, with a great helmet on her head adorned at the top with fine feathers, with a crown or a branch of laurel in her right hand and the parazonium, which is a short, broad sword with a blunt point, in her left",
+   "meaning_en": "The woman seated above the cave shows Rome: situated in Latium, she, as a most famous thing, declares this country in a singular way and makes all her splendour and glory common to it, and in ancient times Rome was named Saturnia; the branch of laurel or the crown — victory and triumphs, as a sign of which it is represented above the arms, and also the abundance of laurels in this province and Pliny's story: an eagle, having snatched a white hen with a sprig of laurel in its mouth, let it fall unharmed into the lap of Livia Drusilla; the soothsayers said that the hen and her chicks should be preserved and the branch planted, and from it grew a great wood, from which the emperors, when triumphing, carried a branch in their hand and a crown on their head",
+   "what_frtrans": "Une femme assise au-dessus de la grotte sur un monceau d'armes et d'armures diverses, avec un grand heaume sur la tête orné au sommet de belles plumes, une couronne ou un rameau de laurier dans la main droite et le parazonium, qui est une épée courte, large et sans pointe, dans la gauche",
+   "meaning_frtrans": "La femme assise au-dessus de la grotte montre Rome : située dans le Latium, elle fait, comme chose très fameuse, singulièrement connaître ce pays et lui communique tout son éclat et sa gloire, et Rome eut anciennement le nom de Saturnia ; le rameau de laurier ou la couronne — victoire et triomphes, en signe de quoi on le représente au-dessus des armes, et aussi l'abondance de lauriers dans cette province et le récit de Pline : un aigle, ayant ravi une poule blanche qui avait dans le bec un petit rameau de laurier, la laissa tomber saine et sauve dans le giron de Livie Drusilla ; les devins dirent de conserver la poule et les poussins et de planter le rameau, d'où poussa une grande forêt, de laquelle les empereurs, lorsqu'ils triomphaient, portaient un rameau en main et une couronne sur la tête"
+  }
+ ],
+ "motifs": [
+  "saturn",
+  "beard",
+  "cave",
+  "sickle",
+  "helmet",
+  "feather",
+  "laurel-crown",
+  "laurel-branch",
+  "sword"
+ ],
+ "proposals": [],
+ "notes": "Две фигуры одной композиции (Сатурн и женщина-Рим) записаны отдельными вариантами. Перья на шлеме = feather. Парaзоний = sword (короткий меч)."
+}

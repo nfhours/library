@@ -53,3 +53,7 @@
 | b09 | r298 | en [40] | with the sphere showing the tenth hour | with the hand showing the tenth hour | sfera у часов — стрелка (так и в RU), а не сфера | внесено |
 | b09 | r298 | fr [40] | avec la sphère qui montre la dixième heure | avec l'aiguille qui montre la dixième heure | sfera у часов — стрелка (так и в RU), а не сфера | внесено |
 | b09 | r301 | ru [5] | ясного света Веры | яснейшего света Веры | luce chiarissima; EN и FR верны | внесено |
+| b11 | r349 | fr [6] | presque la maîtresse de toute la Toscane | la maîtresse de presque toute la Toscane | gouernatrice quasi di tutta la Toscana: правительница почти всей Тосканы (так RU и EN) | внесено |
+| b11 | r350 | ru [2] | она держит вне тени храм, на который смотрят несколько лучей. | она держит вне тени храм с несколькими лучами и смотрит на него. | [2] riguardando относится к фигуре: она смотрит на храм; лучи — у храма (ср. [10] «tempio risplendente») | внесено |
+| b11 | r350 | en [2] | she holds up a temple outside the shade, with a few rays looking upon it. | she holds up a temple outside the shade, with a few rays, gazing upon it. | [2] riguardando относится к фигуре: она смотрит на храм; лучи — у храма (ср. [10] «tempio risplendente») | внесено |
+| b11 | r350 | fr [2] | elle soutient un temple hors de l'ombre, que regardent quelques rayons ; | elle soutient un temple hors de l'ombre, avec quelques rayons, en le regardant ; | [2] riguardando относится к фигуре: она смотрит на храм; лучи — у храма (ср. [10] «tempio risplendente») | внесено |

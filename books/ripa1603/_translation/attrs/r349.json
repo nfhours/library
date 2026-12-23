@@ -1,0 +1,45 @@
+{
+ "id": "r349",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "what": "Красивая женщина в богатых тканях, поверх которых мантия Великого герцогства из красного бархата, подбитая горностаем, с венцом великого герцога на голове, в одежде под мантией, подобной белой альбе из тончайшего льна; с левой стороны разное оружие и Арно, река, то есть старик с бородой и длинными волосами, лежащий, опираясь локтем на урну, из которой течёт вода, с головой, охваченной венком из бука, и с лежащим рядом львом; с правой стороны древний алтарь с разными орудиями жрецов; с красной лилией и книгой в левой руке",
+   "meaning": "Красота — провинция, жемчужина Италии, имеет все дары природы и искусства; одежда и венец Великого герцогства — преимущество, которое более всего украшает провинцию: Светлейший дом Медичи; красная лилия — герб главнейшего города, столицы и правительницы почти всей Тосканы; книга — провинция плодовита учёными людьми во всех науках и одна держит открытыми три университета: в Перудже, Пизе и Сиене; белая одежда под мантией — верность нравов, чистота ума, искренняя вера; Арно рядом — главная река, текущая посреди Тосканы, от которой она получает много удобств и пользы; оружие — в Тоскане есть и всегда были люди, прославленные в ратном деле, особенно луккцы; древний алтарь с орудиями — знак ложной религии древних богов, столь знаменитой в Тоскане",
+   "what_en": "A beautiful woman dressed in rich cloths, over which she wears the mantle of the Grand Duchy, of red velvet lined with ermine, with the crown of the Grand Duke on her head, in a garment beneath the mantle like a white alb of the finest linen; on the left side various arms and the river Arno, that is, an old man with a beard and long hair, lying down, resting with one elbow on an urn from which water flows, with his head girt with a wreath of beech, and a lion lying beside him; on the right an ancient altar with various priestly instruments; with a red lily and a book in her left hand",
+   "meaning_en": "Beauty — the province, the jewel of Italy, has all the gifts of nature and art; dress and crown of the Grand Duchy — the prerogative that most adorns the province, the Most Serene House of the Medici; red lily — the emblem of the principal city, the metropolis and governor of almost all Tuscany; book — the province is very fruitful in men of letters in all the sciences, she alone keeping open three universities, those of Perugia, Pisa and Siena; white garment beneath the mantle — loyalty of conduct, purity of mind, sincere faith; the Arno beside her — the principal river, which passes through the middle of Tuscany and from which she receives many comforts and advantages; arms — in Tuscany there are, and always have been, men illustrious in the profession of arms, in particular the Lucchesi; ancient altar with the instruments — a sign of that false religion towards the ancient gods, so celebrated in Tuscany",
+   "what_frtrans": "Une belle femme vêtue de riches étoffes, par-dessus lesquelles elle porte le manteau du grand-duché, de velours rouge doublé d'hermine, avec la couronne du grand-duc sur la tête, dans un vêtement de dessous, sous le manteau, semblable à une aube blanche de lin très fin ; du côté gauche diverses armes et l'Arno, fleuve, c'est-à-dire un vieillard avec une barbe et de longs cheveux, couché, appuyé d'un coude sur une urne d'où sort de l'eau, la tête ceinte d'une guirlande de hêtre, avec un lion couché à côté de lui ; du côté droit un autel à l'antique avec divers instruments sacerdotaux ; avec un lis rouge et un livre dans la main gauche",
+   "meaning_frtrans": "La beauté — la province, joyau de l'Italie, a tous les dons de la nature et de l'art ; le vêtement et la couronne du grand-duché — la prérogative qui orne le plus la province : la Sérénissime maison des Médicis ; le lis rouge — l'emblème de la ville principale, métropole et maîtresse de presque toute la Toscane ; le livre — la province est très féconde en hommes lettrés dans toutes les sciences, car à elle seule elle tient ouvertes trois universités, celles de Pérouse, de Pise et de Sienne ; le vêtement blanc sous le manteau — la loyauté des mœurs, la pureté de l'esprit, la foi sincère ; l'Arno à côté d'elle — le fleuve principal qui traverse le milieu de la Toscane et dont elle reçoit beaucoup de commodités et d'avantages ; les armes — il y a, et il y a toujours eu, en Toscane des hommes illustres dans la profession des armes, en particulier les Lucquois ; l'autel à l'antique avec les instruments — le signe de cette fausse religion envers les anciens dieux, si célèbre en Toscane"
+  }
+ ],
+ "motifs": [
+  "mantle",
+  "crown",
+  "weapon",
+  "river",
+  "beard",
+  "urn",
+  "water",
+  "beech-wreath",
+  "lion",
+  "altar",
+  "priestly-instruments",
+  "lily",
+  "book",
+  "fur"
+ ],
+ "proposals": [
+  "beech-wreath",
+  "priestly-instruments"
+ ],
+ "notes": "fur: мех только как подбивка мантии"
+}

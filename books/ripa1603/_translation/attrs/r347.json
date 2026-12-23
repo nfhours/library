@@ -1,0 +1,33 @@
+{
+ "id": "r347",
+ "attrs": [
+  {
+   "src_par": [
+    3,
+    9,
+    10,
+    12,
+    13,
+    14,
+    16
+   ],
+   "what": "Прекраснейшая женщина в пышном и богатом одеянии, сидящая на шаре, с головой, увенчанной венцом из башен и стен, со скипетром или копьём в правой руке и рогом изобилия, полным разных плодов, в левой, с прекраснейшей звездой над головой",
+   "meaning": "Красота — достоинство и великое превосходство вещей, которые в Италии находили и находят; богатое и пышное одеяние — многие реки, озёра, источники, жилы целебнейших вод, разные рудники металлов, мраморы и прочие тонкие камни; венец из башен и стен — украшение и благородство городов, местечек, замков и селений; скипетр или копьё — власть и господство над всеми прочими народами благодаря превосходству редких доблестей, не только в оружии, но и в словесности; рог изобилия, полный разных плодов, — плодородие, большее, чем у всех прочих провинций мира; звезда над головой — звезда Венеры, вечером называемая Геспером, по которой Италию назвали Гесперией; сидение на шаре — Италия госпожа и царица всего мира",
+   "what_en": "A most beautiful woman dressed in a sumptuous and rich garment, sitting on a globe, with her head crowned with a crown of towers and walls, with a sceptre or a spear in her right hand and a cornucopia full of various fruits in her left, with a most beautiful star above her head",
+   "meaning_en": "Beauty — the dignity and great excellence of the things that have been and are still found in Italy; rich and sumptuous garment — the many rivers, lakes, fountains, veins of most healthful waters, various mines of metals, marbles and other fine stones; crown of towers and walls — the ornament and nobility of the cities, towns, castles and villages; sceptre or spear — the empire and dominion over all the other nations through the excellence of her rare virtues, not only in arms but also in letters; cornucopia full of various fruits — a fertility greater than that of all the other provinces of the world; star above her head — the star of Venus, in the evening called Hesperus, after which Italy was called Hesperia; sitting on the globe — Italy is lady and queen of the whole world",
+   "what_frtrans": "Une très belle femme vêtue d'un vêtement somptueux et riche, assise sur un globe, la tête couronnée de tours et de murailles, avec un sceptre ou une lance dans la main droite et une corne d'abondance pleine de fruits divers dans la main gauche, avec une très belle étoile au-dessus de la tête",
+   "meaning_frtrans": "La beauté — la dignité et la grande excellence des choses qui se sont toujours trouvées et se trouvent encore en Italie ; le vêtement riche et somptueux — les nombreux fleuves, les lacs, les fontaines, les sources d'eaux très salutaires, diverses mines de métaux, les marbres et d'autres pierres fines ; la couronne de tours et de murailles — l'ornement et la noblesse des villes, bourgs, châteaux et villages ; le sceptre ou la lance — l'empire et la domination sur toutes les autres nations par l'excellence de ses rares vertus, non seulement dans les armes, mais aussi dans les lettres ; la corne d'abondance pleine de fruits variés — une fertilité plus grande que celle de toutes les autres provinces du monde ; l'étoile au-dessus de la tête — l'étoile de Vénus, appelée le soir Hespérus, d'après laquelle l'Italie fut appelée Hespérie ; l'assise sur le globe — l'Italie est la maîtresse et la reine du monde entier"
+  }
+ ],
+ "motifs": [
+  "globe",
+  "mural-crown",
+  "sceptre",
+  "spear",
+  "cornucopia",
+  "fruit",
+  "star"
+ ],
+ "proposals": [],
+ "notes": "звезда: Рипа отсылает к «причине, сказанной выше» (Гесперия/звезда Венеры), сама причина в meaning не расписана, чтобы не домысливать"
+}

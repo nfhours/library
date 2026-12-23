@@ -1,0 +1,29 @@
+{
+ "id": "r356",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "what": "Красивая женщина мужественного вида, опирающаяся правой рукой на щит, пересечённый древковым оружием; на голове шлем с навершием в виде дятла; в левой руке пучок колосьев пшеницы, который она словно протягивает; рядом с ней собака",
+   "meaning": "Красота — прелесть провинции, хорошо разделённой природой на долины, холмы, равнины, ручьи и реки; мужественный вид, рука, опирающаяся на щит и другое оружие, — добрые воины, которые выходят из этой провинции; дятел на шлеме — герб этого края: дятел, птица Марса, был вожатым и вёл легионы сабинян в Марке; собака — верность жителей и то, что в этой провинции есть собаки большой цены и доброты",
+   "what_en": "A beautiful woman of virile appearance, who leans with her right hand on a targe crossed by pole-arms; with a helmet on her head and a woodpecker as its crest; with a bunch of ears of wheat in her left hand, as if offering them; beside her a dog",
+   "meaning_en": "The beauty shows the loveliness of the province, which nature has well divided into valleys, hills, plains, brooks and rivers; the virile appearance and the hand leaning on the targe and other arms show the good soldiers who come from this province; the woodpecker as crest is the emblem of this region: the woodpecker, a bird of Mars, was the guide who led the legions of the Sabines into the Marches; the dog shows the loyalty of its people and that in this province there are dogs of great esteem and goodness",
+   "what_frtrans": "Une belle femme d'aspect viril, qui s'appuie de la main droite sur une targe traversée d'armes d'hast ; avec le heaume sur la tête et, pour cimier, un pic ; avec un bouquet d'épis de blé dans la main gauche, comme pour les présenter ; près d'elle un chien",
+   "meaning_frtrans": "La beauté montre l'agrément de la province, que la nature a bien divisée en vallées, collines, plaines, ruisseaux et fleuves ; l'aspect viril et la main appuyée sur la targe et sur d'autres armes montrent les bons soldats qui sortent de cette province ; le pic en cimier est l'armoirie de cette région : le pic, oiseau de Mars, fut le guide qui conduisit les légions des Sabins dans les Marches ; le chien montre leur fidélité et qu'il y a dans cette province des chiens de grande estime et de grande qualité"
+  }
+ ],
+ "motifs": [
+  "shield",
+  "weapon",
+  "helmet",
+  "woodpecker",
+  "ears-of-grain",
+  "dog"
+ ],
+ "proposals": [],
+ "notes": "колосья пшеницы Рипа прямо не толкует; в [5] сказано лишь, что провинция снабжала хлебом Рим и другие провинции — в meaning не внесено"
+}

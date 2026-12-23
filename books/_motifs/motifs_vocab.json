@@ -7023,6 +7023,94 @@
    "category": "животное",
    "parent": null,
    "children": []
+  },
+  {
+   "id": "priestly-instruments",
+   "ru": "орудия жрецов",
+   "en": "priestly instruments",
+   "fr": "instruments sacerdotaux",
+   "category": "предмет",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "жреческие орудия"
+    ]
+   }
+  },
+  {
+   "id": "ash-wreath",
+   "ru": "венок из ясеня",
+   "en": "ash wreath",
+   "fr": "guirlande de frêne",
+   "category": "предмет",
+   "parent": "wreath",
+   "children": [],
+   "syn": {
+    "ru": [
+     "венок из листьев ясеня"
+    ]
+   }
+  },
+  {
+   "id": "manna",
+   "ru": "манна",
+   "en": "manna",
+   "fr": "manne",
+   "category": "предмет",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "cotton-branch",
+   "ru": "ветвь хлопчатника",
+   "en": "cotton branch",
+   "fr": "rameau de cotonnier",
+   "category": "растение",
+   "parent": "branch",
+   "children": [],
+   "syn": {
+    "ru": [
+     "хлопок"
+    ]
+   }
+  },
+  {
+   "id": "sugar-cane",
+   "ru": "сахарный тростник",
+   "en": "sugar cane",
+   "fr": "canne à sucre",
+   "category": "растение",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "сахарные тростники"
+    ]
+   }
+  },
+  {
+   "id": "tarantula",
+   "ru": "тарантул",
+   "en": "tarantula",
+   "fr": "tarentule",
+   "category": "животное",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "тарантулы"
+    ]
+   }
+  },
+  {
+   "id": "saffron",
+   "ru": "шафран",
+   "en": "saffron",
+   "fr": "safran",
+   "category": "растение",
+   "parent": null,
+   "children": []
   }
  ]
 }

@@ -1,0 +1,36 @@
+{
+ "id": "r354",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "what": "Женщина смуглого цвета кожи, одетая в тонкое покрывало, на котором несколько тарантулов, похожих на крупных пауков, полосатых, разных цветов, в позе танцующей, с красивым венком из оливы с плодами на голове, с пучком колосьев пшеницы и ветвью миндаля с листьями и плодами в правой руке; с одной стороны от неё аист со змеёй в клюве, с другой — разные музыкальные инструменты, в частности тамбурин и дудка",
+   "meaning": "Смуглая кожа и тонкое покрывало — великий жар и сухость, которые в Апулии большей частью бывают; тарантулы — животные самые известные и единственные в этой провинции, они показывают разнообразие их яда; разные музыкальные инструменты — яд смягчается и побеждается музыкой, поэтому играют днём и ночью, пока укушенный не исцелится; поза танцующей — долгая пляска вызывает пот и побеждает злокачественность яда; аист со змеёй в клюве — это животное ни в какой другой части Италии не вьёт гнезда, а за убийство аистов грозит смерть, потому что они держат страну чистой от змей; колосья пшеницы, венок из оливы и ветвь миндаля — изобилие в этой провинции пшеницы, ячменя, масла и миндаля",
+   "what_en": "A woman of sunburnt complexion, dressed in a thin veil on which there are some tarantulas, like large spiders striped in various colours, in the act of dancing, with a fine wreath of olive with its fruit on her head, with a bunch of ears of wheat and a branch of almond with leaves and fruits in her right hand; on one side of her a stork with a serpent in its mouth, on the other various instruments for playing, in particular a tambourine and a fife",
+   "meaning_en": "The sunburnt complexion and the thin veil show the great heat and dryness that are for the most part found in Apulia; the tarantulas are animals very well known and found only in this province, and show the diversity of their venom; the various instruments for playing show that the venom is relieved and overcome by music, so it is the custom to have music played day and night until the victim is healed; the act of dancing, because long dancing provokes sweat and overcomes the malignity of the venom; the stork with the serpent in its mouth, because this animal makes its nest nowhere else in Italy but in this province, and there is a penalty of death for anyone who kills storks, because they keep the country clean of serpents; the ears of wheat, the wreath of olive and the branch of almond show the abundance in this province of wheat, barley, oil and almonds",
+   "what_frtrans": "Une femme à la carnation brûlée, vêtue d'un voile léger sur lequel se trouvent quelques tarentules, semblables à de grosses araignées rayées de diverses couleurs, en train de danser, avec une belle guirlande d'olivier avec son fruit sur la tête, avec un bouquet d'épis de blé et un rameau d'amandier avec ses feuilles et ses fruits dans la main droite ; d'un côté d'elle une cigogne qui tient un serpent dans le bec, de l'autre divers instruments de musique, en particulier un tambourin et un fifre",
+   "meaning_frtrans": "La carnation brûlée et le voile léger montrent la grande chaleur et la sécheresse que l'on trouve le plus souvent dans les Pouilles ; les tarentules sont des animaux très connus et propres à cette province, et montrent la diversité de leur venin ; les divers instruments de musique montrent que le venin s'apaise et se vainc par la musique, c'est pourquoi l'on fait jouer sans cesse, jour et nuit, jusqu'à ce que la personne mordue soit guérie ; l'attitude de danser, parce que la longue danse, en provoquant la sueur, finit par vaincre la malignité du venin ; la cigogne avec le serpent dans le bec, parce que cet animal ne fait son nid en aucune autre partie de l'Italie que dans celle-ci, et qu'il y a peine de mort pour qui tue les cigognes, à cause du bienfait qu'elles apportent en tenant le pays net de serpents ; les épis de blé, la guirlande d'olivier et le rameau d'amandier montrent qu'il y a dans cette province une abondance de blé, d'orge, d'huile et d'amandes"
+  }
+ ],
+ "motifs": [
+  "veil",
+  "tarantula",
+  "olive-crown",
+  "ears-of-grain",
+  "almond-branch",
+  "stork",
+  "snake",
+  "tambourine",
+  "flute"
+ ],
+ "proposals": [
+  "tarantula"
+ ],
+ "notes": "pifaro/fife = flute (флейта) за неимением отдельного мотива; поза танцующей мотивом не отмечена"
+}
