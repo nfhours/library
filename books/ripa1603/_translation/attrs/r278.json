@@ -1,0 +1,27 @@
+{
+ "id": "r278",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "what": "Женщина, подобная Минерве, с оливковой ветвью в правой руке, со щитом на левой руке и с дротиком в той же руке, с морионом на голове",
+   "meaning": "Осанка, подобная Минерве, показывает, что мудрость есть начало доброго правления; морион — государство должно быть укреплено и в безопасности от силы извне; олива и дротик — война и мир суть блага государства: война даёт опыт, доблесть и отвагу, мир — досуг, посредством которого мы приобретаем знание и благоразумие в управлении; оливу дают в правую руку, потому что мир достойнее войны, как её цель, и составляет большую часть общественного счастья",
+   "what_en": "A woman resembling Minerva, with an olive branch in her right hand, with a shield on her left arm and a dart in the same hand, with a morion on her head",
+   "meaning_en": "The bearing like that of Minerva shows that wisdom is the principle of good government; the morion, that the republic must be fortified and secure from external force; the olive and the dart, that war and peace are goods of the republic: war because it gives experience, valour and daring, peace because it provides the leisure by means of which we acquire knowledge and prudence in governing; the olive is given in the right hand because peace is more worthy than war, as its end, and is a great part of public happiness",
+   "what_frtrans": "Une femme semblable à Minerve, avec un rameau d'olivier dans la main droite, avec un bouclier au bras gauche et un dard dans la même main, avec un morion sur la tête",
+   "meaning_frtrans": "Le port semblable à celui de Minerve montre que la sagesse est le principe du bon gouvernement ; le morion, que la république doit être fortifiée et à l'abri de la force du dehors ; l'olivier et le dard, que la guerre et la paix sont des biens de la république : la guerre parce qu'elle donne expérience, valeur et audace, la paix parce qu'elle fournit le loisir, par lequel nous acquérons science et prudence dans le gouvernement ; l'olivier est donné dans la main droite parce que la paix est plus digne que la guerre, comme sa fin, et qu'elle est une grande part du bonheur public"
+  }
+ ],
+ "motifs": [
+  "olive-branch",
+  "shield",
+  "javelin",
+  "morion"
+ ],
+ "proposals": [],
+ "notes": "minerva: фигура только подобна Минерве, не она сама"
+}

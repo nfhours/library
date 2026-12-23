@@ -1,0 +1,35 @@
+{
+ "id": "r258",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Женщина с отвесом в одной руке и циркулем в другой",
+   "meaning": "В отвесе представлено движение, время и тяжесть тел; в циркуле — линия, поверхность и глубина, в которых состоит общий предмет геометрии",
+   "what_en": "A woman with a plumb line in one hand and a pair of compasses in the other",
+   "meaning_en": "In the plumb line are represented motion, time and the weight of bodies; in the compasses, the line, the surface and the depth, in which the general subject of geometry consists",
+   "what_frtrans": "Une femme avec un fil à plomb dans une main et un compas dans l'autre",
+   "meaning_frtrans": "Dans le fil à plomb se représentent le mouvement, le temps et la pesanteur des corps ; dans le compas, la ligne, la surface et la profondeur, en quoi consiste le sujet général de la géométrie"
+  },
+  {
+   "src_par": [
+    3,
+    4
+   ],
+   "what": "Женщина с циркулем в правой руке и треугольником в левой",
+   "meaning": "В тексте не толкуется",
+   "what_en": "A woman with a pair of compasses in her right hand and a triangle in her left",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Une femme avec un compas dans la main droite et un triangle dans la gauche",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "plumb-line",
+  "compass",
+  "triangle"
+ ],
+ "proposals": [],
+ "notes": ""
+}

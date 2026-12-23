@@ -1,0 +1,22 @@
+{
+ "id": "r276",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Женщина, богато одетая, со многими золотыми венцами и венками в руке",
+   "meaning": "Венцы и венки — награда за многие добродетельные поступки",
+   "what_en": "A woman, richly dressed, with many golden crowns and wreaths in her hand",
+   "meaning_en": "The crowns and wreaths are a reward for many virtuous actions",
+   "what_frtrans": "Une femme richement vêtue, avec de nombreuses couronnes d'or et guirlandes dans la main",
+   "meaning_frtrans": "Les couronnes et guirlandes sont la récompense de nombreuses actions vertueuses"
+  }
+ ],
+ "motifs": [
+  "crown",
+  "wreath"
+ ],
+ "proposals": [],
+ "notes": ""
+}

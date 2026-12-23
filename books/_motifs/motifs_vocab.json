@@ -5602,9 +5602,6 @@
    "parent": "fruit",
    "children": [],
    "syn": {
-    "ru": [
-     "олива"
-    ],
     "en": [
      "olive"
     ],
@@ -5955,8 +5952,7 @@
    "children": [],
    "syn": {
     "ru": [
-     "ростр",
-     "нос корабля"
+     "ростр"
     ]
    }
   },
@@ -5967,12 +5963,7 @@
    "fr": "patère",
    "category": "предмет",
    "parent": null,
-   "children": [],
-   "syn": {
-    "ru": [
-     "патена"
-    ]
-   }
+   "children": []
   },
   {
    "id": "geryon",
@@ -6750,6 +6741,183 @@
    "syn": {
     "ru": [
      "удилище"
+    ]
+   }
+  },
+  {
+   "id": "picklock",
+   "ru": "отмычка",
+   "en": "picklock",
+   "fr": "crochet",
+   "category": "предмет",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "грималдело"
+    ]
+   }
+  },
+  {
+   "id": "ladder",
+   "ru": "лестница",
+   "en": "ladder",
+   "fr": "échelle",
+   "category": "предмет",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "верёвочная лестница"
+    ]
+   }
+  },
+  {
+   "id": "plane-wreath",
+   "ru": "венок из платана",
+   "en": "plane wreath",
+   "fr": "couronne de platane",
+   "category": "предмет",
+   "parent": "wreath",
+   "children": [],
+   "syn": {
+    "ru": [
+     "венец из платана"
+    ]
+   }
+  },
+  {
+   "id": "ornithogalum-wreath",
+   "ru": "венок из орнитогала",
+   "en": "star-of-Bethlehem wreath",
+   "fr": "couronne d'ornithogale",
+   "category": "предмет",
+   "parent": "wreath",
+   "children": [],
+   "syn": {
+    "ru": [
+     "венец из орнитогала"
+    ]
+   }
+  },
+  {
+   "id": "almond-branch",
+   "ru": "ветвь миндаля",
+   "en": "almond branch",
+   "fr": "rameau d'amandier",
+   "category": "растение",
+   "parent": "branch",
+   "children": [],
+   "syn": {
+    "ru": [
+     "миндальная ветка",
+     "цветущая миндальная ветка"
+    ]
+   }
+  },
+  {
+   "id": "necklace",
+   "ru": "ожерелье",
+   "en": "necklace",
+   "fr": "collier",
+   "category": "предмет",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "монисто"
+    ]
+   }
+  },
+  {
+   "id": "basin",
+   "ru": "таз",
+   "en": "basin",
+   "fr": "bassin",
+   "category": "предмет",
+   "parent": "vessel",
+   "children": []
+  },
+  {
+   "id": "ostrich",
+   "ru": "страус",
+   "en": "ostrich",
+   "fr": "autruche",
+   "category": "животное",
+   "parent": "bird",
+   "children": []
+  },
+  {
+   "id": "angel",
+   "ru": "ангел",
+   "en": "angel",
+   "fr": "ange",
+   "category": "персонаж",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "ангелочек"
+    ]
+   }
+  },
+  {
+   "id": "coot",
+   "ru": "лысуха",
+   "en": "coot",
+   "fr": "foulque",
+   "category": "животное",
+   "parent": "bird",
+   "children": []
+  },
+  {
+   "id": "goose",
+   "ru": "гусь",
+   "en": "goose",
+   "fr": "oie",
+   "category": "животное",
+   "parent": "bird",
+   "children": [],
+   "syn": {
+    "ru": [
+     "гусёнок"
+    ]
+   }
+  },
+  {
+   "id": "jasper",
+   "ru": "яшма",
+   "en": "jasper",
+   "fr": "jaspe",
+   "category": "предмет",
+   "parent": "jewel",
+   "children": []
+  },
+  {
+   "id": "lupin-branch",
+   "ru": "ветвь люпина",
+   "en": "branch of lupins",
+   "fr": "rameau de lupins",
+   "category": "растение",
+   "parent": "branch",
+   "children": [],
+   "syn": {
+    "ru": [
+     "люпин"
+    ]
+   }
+  },
+  {
+   "id": "bean-branch",
+   "ru": "ветвь боба",
+   "en": "branch of bean",
+   "fr": "rameau de fève",
+   "category": "растение",
+   "parent": "branch",
+   "children": [],
+   "syn": {
+    "ru": [
+     "боб"
     ]
    }
   }

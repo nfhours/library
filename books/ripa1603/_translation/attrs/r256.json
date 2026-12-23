@@ -1,0 +1,25 @@
+{
+ "id": "r256",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "По мнению язычников: мальчик с прекраснейшими волосами, увенчанный платаном, со змеёй в руке",
+   "meaning": "Так его видят изваянным на некоторых древних медалях",
+   "what_en": "According to the Gentiles: a boy with most beautiful hair, crowned with plane, with a serpent in his hand",
+   "meaning_en": "So it is seen carved on some ancient medals",
+   "what_frtrans": "Selon les Gentils : un jeune garçon aux très beaux cheveux, couronné de platane, avec un serpent dans la main",
+   "meaning_frtrans": "C'est ainsi qu'on le voit sculpté sur quelques médailles antiques"
+  }
+ ],
+ "motifs": [
+  "plane-wreath",
+  "snake"
+ ],
+ "proposals": [
+  "plane-wreath"
+ ],
+ "notes": "Рипа замечает, что так он изваян на некоторых древних медалях — в what не вынесено."
+}

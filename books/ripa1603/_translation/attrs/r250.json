@@ -1,0 +1,24 @@
+{
+ "id": "r250",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "По Альциато: вооружённый мужчина с устрашающим и свирепым видом, с красным цветом лица, с обнажённым мечом в правой руке, в угрожающей позе, со щитом на левой руке, посреди которого лев",
+   "meaning": "В тексте не толкуется",
+   "what_en": "According to Alciato: an armed man with a frightening and fierce look, with a red colour in his face, with a bare sword in his right hand, in a threatening attitude, with a shield on his left arm, in the middle of which there is a lion",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Selon Alciat : un homme armé, à l'aspect effrayant et farouche, avec le visage de couleur rouge, avec l'épée nue dans la main droite, dans une attitude menaçante, avec un bouclier sur le bras gauche, au milieu duquel se trouve un lion",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "armor",
+  "sword",
+  "shield",
+  "lion"
+ ],
+ "proposals": [],
+ "notes": "Описание — по Альциато."
+}

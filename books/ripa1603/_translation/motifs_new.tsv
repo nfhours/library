@@ -9,7 +9,7 @@ cynocephalus|кинокефал|cynocephalus|cynocéphale|животное|monke
 feathered-body|тело в перьях|feathered body|corps couvert de plumes|черта фигуры||покрыта перьями|covered with feathers|couverte de plumes|r188
 talaria|талары|talaria|talonnières|предмет||крылатые сандалии|winged sandals|sandales ailées|r191
 milk|молоко|milk|lait|предмет|||||r589
-olive|оливки|olives|olives|растение|fruit|олива|olive|olive|r1
+olive|оливки|olives|olives|растение|fruit||olive|olive|r1
 hemp|конопля|hemp|chanvre|растение||пучок конопли|bunch of hemp|bouquet de chanvre|r1
 broom-branch|ветка дрока|branch of broom|rameau de genêt|растение|branch|дрок|broom|genêt|r1
 cocoon|шёлковые коконы|silk cocoons|cocons de soie|предмет||кокон|cocoon|cocon|r1
@@ -34,8 +34,8 @@ weasel|ласка|weasel|belette|животное|||||r45
 lituus|литуус|lituus|lituus|предмет|staff|авгурский жезл;авгурский посох|||r45
 privet|бирючина|privet|troène|растение|||||r50
 mule|мул|mule|mulet|животное||мулы|||r60
-rostrum|ростр корабля|ship's rostrum|rostre|предмет||ростр;нос корабля|||r108
-patera|патера|patera|patère|предмет||патена|||r109
+rostrum|ростр корабля|ship's rostrum|rostre|предмет||ростр|||r108
+patera|патера|patera|patère|предмет|||||r109
 geryon|Герион|Geryon|Géryon|персонаж|||||r112
 tower|башня|tower|tour|место и постройка||Вавилонская башня|||r114
 millet|просо|millet|millet|растение|grain||||r117
@@ -103,3 +103,17 @@ hemlock|цикута|hemlock|ciguë|растение|||||r243
 linden-branch|ветвь липы|branch of lime tree|rameau de tilleul|растение|branch|ветка липы;липа|||r243
 icicle|сосулька|icicle|glaçon|небесное||сосульки|||r244
 fishing-rod|удочка|fishing rod|canne à pêche|предмет||удилище|||r245
+picklock|отмычка|picklock|crochet|предмет||грималдело|||r253
+ladder|лестница|ladder|échelle|предмет||верёвочная лестница|||r253
+plane-wreath|венок из платана|plane wreath|couronne de platane|предмет|wreath|венец из платана|||r256
+ornithogalum-wreath|венок из орнитогала|star-of-Bethlehem wreath|couronne d'ornithogale|предмет|wreath|венец из орнитогала|||r260
+almond-branch|ветвь миндаля|almond branch|rameau d'amandier|растение|branch|миндальная ветка;цветущая миндальная ветка|||r261
+necklace|ожерелье|necklace|collier|предмет||монисто|||r270
+basin|таз|basin|bassin|предмет|vessel||||r270
+ostrich|страус|ostrich|autruche|животное|bird||||r270
+angel|ангел|angel|ange|персонаж||ангелочек|||r275
+coot|лысуха|coot|foulque|животное|bird||||r277
+goose|гусь|goose|oie|животное|bird|гусёнок|||r280
+jasper|яшма|jasper|jaspe|предмет|jewel||||r281
+lupin-branch|ветвь люпина|branch of lupins|rameau de lupins|растение|branch|люпин|||r285
+bean-branch|ветвь боба|branch of bean|rameau de fève|растение|branch|боб|||r285

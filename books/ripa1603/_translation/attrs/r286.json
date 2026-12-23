@@ -1,0 +1,30 @@
+{
+ "id": "r286",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "what": "Женщина, благородно одетая в пурпур, с запечатанной грамотой, свисающей с шеи до груди, с колонной с маленькой статуэткой наверху в головном уборе, в платье, всё усеянном павлиньими глазами, с зажжённым светильником, сделанным по обычаю древних, в правой руке; для скульптурной статуи или картины — с колонной рядом, на которую она опирается левой рукой",
+   "meaning": "Пурпур — одеяние, общее для неё и для Чести, как для качеств царских и благороднейших; грамота — подлинный знак знатности, которая есть истинная кормилица степенности, надменности, славы и пышности; колонна (на голове её помещают для маскарадов) — в память о славных деяниях, которые питают степенность; павлиньи глаза — степенность доставляет пышность и рождается вместе с честолюбием; светильник — степенные люди суть светильник для черни и простонародья",
+   "what_en": "A woman nobly dressed in purple, with a sealed document hanging from her neck down to the breast, with a column with a small statuette on top in her headdress, in a garment all strewn with peacock's eyes, with a lighted lamp made after the custom of the ancients in her right hand; for a sculpted statue or a painting, with the column beside her, her left arm resting upon it",
+   "meaning_en": "Purple is a garment common to her and to Honour, as to regal and most noble qualities; the document is an authentic sign of nobility, which is the true nurse of gravity, of loftiness, of glory and of pomp; the column (placed on the head for masquerades) is in memory of the glorious actions that foster gravity; the peacock's eyes, that gravity furnishes pomp and is born with ambition; the lamp, that grave men are the lamp of the plebs and of the common people",
+   "what_frtrans": "Une femme noblement vêtue de pourpre, avec un écrit scellé qui lui pend au cou jusqu'à la poitrine, avec dans la coiffure de la tête une colonne avec une petite statuette dessus, dans un vêtement tout parsemé d'yeux de paon, avec une lampe allumée, faite selon l'usage des anciens, dans la main droite ; pour une statue de sculpture ou une peinture, avec la colonne à côté, la figure s'y appuyant du bras gauche",
+   "meaning_frtrans": "La pourpre est un vêtement commun à celle-ci et à l'Honneur, comme à des qualités royales et très nobles ; le brevet est un signe authentique de noblesse, laquelle est la vraie nourrice de gravité, de fierté, de gloire et de faste ; la colonne (placée sur la tête pour les mascarades) est en mémoire des actions glorieuses qui entretiennent la gravité ; les yeux de paon, que la gravité fournit la pompe et naît avec l'ambition ; la lampe, que les hommes graves sont la lampe de la plèbe et du peuple"
+  }
+ ],
+ "motifs": [
+  "letter",
+  "column",
+  "statue",
+  "peacock",
+  "lamp"
+ ],
+ "proposals": [],
+ "notes": "peacock: только павлиньи глаза на платье, самой птицы нет"
+}

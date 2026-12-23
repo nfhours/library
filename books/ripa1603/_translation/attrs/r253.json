@@ -1,0 +1,49 @@
+{
+ "id": "r253",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "Юноша в лёгкой одежде, с капюшоном на голове и в войлочных или кожаных башмаках, с закрытым фонарём в одной руке и с отмычкой и верёвочной лестницей в другой, с одеждой, усеянной пчёлами",
+   "meaning": "Пчёл изображают на одежде, быть может, потому, что они отовсюду крадут у цветов сладкое, чтобы собрать его всё вместе в своём доме; или чтобы указать на ложный род пчёл, который латиняне называют трутнем (fuco) и который только ест мёд, сделанный трудом других, как воры, которые расходуют добро, добытое потом и бедами других",
+   "what_en": "A young man dressed in light garb, with a hood on his head and shoes of felt or of leather, with a closed lantern in one hand and in the other a picklock and a rope ladder, with the garment full of bees",
+   "meaning_en": "The bees on the garment are made, perhaps, because they go robbing the flowers on all sides of their sweetness in order then to gather it all together in their own house; or to hint at a false kind of bee, called drone (fuco) by the Latins, which does nothing but eat the honey made by the labour of the others, like thieves who consume goods acquired by the sweat and the miseries of others",
+   "what_frtrans": "Un jeune homme vêtu d'un habit leste, avec un capuchon sur la tête et des souliers de feutre ou de peau, avec une lanterne fermée dans une main et, dans l'autre, un crochet et une échelle de corde, avec l'habit plein d'abeilles",
+   "meaning_frtrans": "On représente les abeilles sur le vêtement peut-être parce qu'elles vont dérobant de tous côtés aux fleurs le doux, pour l'amasser ensuite tout ensemble dans leur propre maison, ou bien pour indiquer une fausse sorte d'abeilles, appelée faux bourdon (fuco) par les Latins, qui ne fait que manger le miel fait par la peine des autres, comme les voleurs qui consomment le bien acquis par la sueur et les misères d'autrui"
+  },
+  {
+   "src_par": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "what": "Юноша бледный, одетый в волчью шкуру, с обнажёнными руками и ногами и с крылатыми ступнями, посреди ночи, с кошелём в левой руке и ножом в правой, с отмычкой, с ушами, подобными заячьим, с очень ошеломлённым видом",
+   "meaning": "Юношей изображают, чтобы отметить неблагоразумие и безрассудство, свойственные юношам и более всего ворам; бледность лица и заячьи уши — постоянное подозрение и вечный страх вора, всегда боящегося быть обнаруженным, потому он бежит света и ненавидит его, друг ночи; волчья шкура — потому что волк живёт лишь чужим добром и грабежом, как вор; отмычка и нож не нуждаются в объяснении; обнажённые руки и ноги — ловкость, а крылья на ногах — быстрота, которую вор добывает из страха перед заслуженными наказаниями",
+   "what_en": "A pale young man, dressed in a wolf's skin, with bare arms and legs and with winged feet, in the middle of a night, with a purse in his left hand and a knife in his right, with a picklock, with ears like those of the hare, and with a very astonished appearance",
+   "meaning_en": "Depicted as a young man to denote the imprudence and rashness that belong to the young and most of all to thieves; the paleness of the face and the hare's ears signify the continual suspicion and perpetual fear in which the thief lives, always fearing to be discovered, so he flees and hates the light, a friend of the night; the wolf's skin, because the wolf lives only on other people's goods and on plunder, like the thief; the picklock and the knife need no great explanation; the bare arms and legs show dexterity, and the wings on the feet the speed that the thief procures for fear of the punishments he deserves",
+   "what_frtrans": "Un jeune homme pâle, vêtu d'une peau de loup, les bras et les jambes nus, avec des pieds ailés, au milieu d'une nuit, avec une bourse dans la main gauche et un couteau dans la droite, avec un crochet, avec des oreilles semblables à celles du lièvre et un aspect très effaré",
+   "meaning_frtrans": "On le représente comme un jeune homme pour noter l'imprudence et la témérité propres aux jeunes gens, et tout à fait propres aux voleurs ; la pâleur du visage et les oreilles de lièvre signifient le soupçon continuel et la peur perpétuelle dans lesquels vit le voleur, craignant toujours d'être découvert, c'est pourquoi il fuit et hait la lumière, ami de la nuit ; la peau de loup, parce que le loup ne vit que du bien d'autrui et de rapines, comme le voleur ; le crochet et le couteau n'ont pas besoin de beaucoup d'explication ; les bras et les jambes nus montrent l'adresse, et les ailes aux pieds la vélocité que le voleur se procure par crainte des supplices mérités"
+  }
+ ],
+ "motifs": [
+  "bee",
+  "lantern",
+  "picklock",
+  "ladder",
+  "wolf",
+  "wing",
+  "purse",
+  "knife",
+  "hare"
+ ],
+ "proposals": [
+  "picklock",
+  "ladder"
+ ],
+ "notes": "hare: у фигуры только заячьи уши; wolf: только шкура"
+}

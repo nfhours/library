@@ -1,0 +1,38 @@
+{
+ "id": "r285",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Женщина с аистом и ветвью люпина или боба в руке",
+   "meaning": "Аист, по словам Гораполлона, больше всех других животных отплачивает родителям в старости: на том же месте, где они его вскормили, готовит им гнездо, выщипывает им ненужные перья и кормит, пока не вырастут хорошие и пока они сами не смогут находить пищу, потому египтяне украшали им скипетры и держали его в большом уважении; люпин и боб — по Плинию, как они удобряют поле, на котором выросли, так и мы по долгу благодарности должны всегда удваивать добрую судьбу тем, кто улучшает её для нас",
+   "what_en": "A woman with a stork and a branch of lupins or of bean in her hand",
+   "meaning_en": "The stork, according to Horapollo, restores its parents in old age more than any other animal: in the very place where it was nourished by them, it prepares the nest for them, plucks out their useless feathers and gives them food until the good ones have grown and they can find food by themselves, so the Egyptians adorned sceptres with it and held it in very great regard; the lupin and the bean, according to Pliny, as they enrich the field where they have grown, so we, by the debt of gratitude, must always double the good fortune of those who improve ours",
+   "what_frtrans": "Une femme avec une cigogne et un rameau de lupins ou de fève en main",
+   "meaning_frtrans": "La cigogne, selon Horapollon, soulage ses parents dans leur vieillesse plus que tout autre animal : à l'endroit même où ils l'ont nourrie, elle leur prépare le nid, leur arrache les plumes inutiles et leur donne à manger jusqu'à ce que les bonnes soient poussées et qu'ils puissent trouver eux-mêmes leur nourriture, c'est pourquoi les Égyptiens en ornaient les sceptres et la tenaient en grande considération ; le lupin et la fève, selon Pline, comme ils engraissent le champ où ils ont poussé, ainsi nous, par devoir de gratitude, nous devons toujours redoubler la bonne fortune de ceux qui l'améliorent pour nous"
+  },
+  {
+   "src_par": [
+    3
+   ],
+   "what": "Слон рядом с этой фигурой",
+   "meaning": "Слон, по Пьерио Валериано, ставится как знак благодарности и учтивости; по Элиану, слон вступил в бой за своего хозяина и, когда тот был побеждён и убит, взял его хоботом и отнёс в своё стойло, показывая величайшую скорбь и горечь",
+   "what_en": "An elephant beside this figure",
+   "meaning_en": "The elephant is placed by Pierio Valeriano for gratitude and courtesy; according to Aelian, an elephant entered into combat for its master and, when the master was overcome and killed, took him up with its proboscis and carried him to its stable, showing very great grief and bitterness",
+   "what_frtrans": "Un éléphant près de cette figure",
+   "meaning_frtrans": "L'éléphant, selon Pierio Valeriano, est mis pour la gratitude et la courtoisie ; selon Élien, un éléphant entra au combat pour son maître et, celui-ci ayant été vaincu et tué, le prit avec sa trompe et le porta à son étable, en montrant une très grande douleur et amertume"
+  }
+ ],
+ "motifs": [
+  "stork",
+  "elephant",
+  "lupin-branch",
+  "bean-branch"
+ ],
+ "proposals": [
+  "lupin-branch",
+  "bean-branch"
+ ],
+ "notes": "сомнительно: ветвь люпина/боба — общий мотив branch (мотива люпина нет)"
+}

@@ -39,3 +39,10 @@
 | b07 | r211 | fr [10] | d'entre les érables touffus | d'entre les peupliers touffus | oppi — тополя: у Вергилия populeas inter frondes (Эн. VIII, 32), в старом итальянском oppio значило и «тополь»; RU и EN «тополя» | внесено |
 | b07 | r239 | ru [2] | слон с прямым хоботом | слон с поднятым хоботом | con la probosside dritta — хобот поднят торчком, как в EN (erect) и FR (dressée); «прямой» расходится с ними | внесено |
 | b07 | r244 | ru [2] | потому что и он — истинный символ | потому что и она — истинный символ | anc'essa относится к трости (canna), женский род | внесено |
+| cross1 | r147 | fr [2] | dans l'attitude d'offenser | dans l'attitude de frapper | offendere здесь — ранить; offenser по-французски «оскорбить» (RU ранить, EN wounding) | внесено |
+| cross1 | r147 | fr [8] | dans l'attitude d'offenser | dans l'attitude de frapper | offendere здесь — ранить; offenser по-французски «оскорбить» (RU ранить, EN wounding) | внесено |
+| cross1 | r148 | fr [2] | une lumière allumée | une lampe allumée | lume acceso — зажжённый светильник (RU, EN lamp) | внесено |
+| b08 | r257 | fr [3] | et que le hibou, comme | et le hibou, comme | в итальянском «e il gufo … è» — слова Рипы о мнении древних, а не продолжение Плутарха; RU и EN верны | внесено |
+| b08 | r274 | fr [5] | et lis les actes, quels qu'ils soient, du père Salviati | et choisis n'importe lesquels des actes du père Salviati | лат. lege здесь «выбирай» (сложи пирамиду и возьми деяния Сальвиати), как в RU и EN | внесено |
+| b08 | r286 | ru [3] | как качество царское и благороднейшее | как для качеств царских и благороднейших | [3] «come à qualità Regali, & nobilissime» — множественное: о Степенности и Чести, не о пурпуре (FR верно) | внесено |
+| b08 | r286 | en [3] | as being a regal and most noble quality | as to regal and most noble qualities | [3] «come à qualità Regali, & nobilissime» — множественное: о Степенности и Чести, не о пурпуре (FR верно) | внесено |

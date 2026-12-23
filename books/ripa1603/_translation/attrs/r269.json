@@ -1,0 +1,22 @@
+{
+ "id": "r269",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Мужчина, одетый в пурпур, со скипетром в правой руке и с консульскими фасциями в другой",
+   "meaning": "Скипетр — истинный знак естественной юрисдикции; консульские фасции носили как знак того же самого",
+   "what_en": "A man dressed in purple, with a sceptre in his right hand and the consular fasces in the other",
+   "meaning_en": "The sceptre is a true sign of natural jurisdiction; the consular fasces were carried as a sign of this same thing",
+   "what_frtrans": "Un homme vêtu de pourpre, avec un sceptre dans la main droite et les faisceaux consulaires dans l'autre",
+   "meaning_frtrans": "Le sceptre est le véritable signe de la juridiction naturelle ; les faisceaux consulaires, on les portait pour signifier cette même chose"
+  }
+ ],
+ "motifs": [
+  "sceptre",
+  "fasces"
+ ],
+ "proposals": [],
+ "notes": ""
+}

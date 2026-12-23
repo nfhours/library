@@ -1,0 +1,73 @@
+{
+ "id": "r275",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "what": "Женщина с золотым венцом на голове и с трубой в правой руке",
+   "meaning": "Труба — потому что ею объявляют народам желания государей; венец — знак награды, которой заслуживает каждый знаменитый человек, и власти, которую благодетель имеет над теми, кто получил от него благодеяния",
+   "what_en": "A woman with a golden crown on her head and a trumpet in her right hand",
+   "meaning_en": "The trumpet, because with it the desires of princes are made known to the peoples; the crown is a sign of the reward that every famous man deserves, and of the lordship that the benefactor has over those who have received benefits from him",
+   "what_frtrans": "Une femme avec une couronne d'or sur la tête et une trompette dans la main droite",
+   "meaning_frtrans": "La trompette, parce que par elle on publie aux peuples les désirs des princes ; la couronne est l'indice de la récompense que mérite chaque homme célèbre, et de l'autorité qu'a le bienfaiteur sur ceux qui ont reçu de lui des bienfaits"
+  },
+  {
+   "src_par": [
+    6,
+    7
+   ],
+   "what": "Женщина, одетая в золото, вся сияющая, с рогом изобилия в левой руке и с золотой фигуркой в правой",
+   "meaning": "Золотая фигурка представляет истину; так её можно видеть на многих монетах и других памятниках древних",
+   "what_en": "A woman dressed in gold, all resplendent, with a cornucopia in her left hand and in her right hand a small golden figure",
+   "meaning_en": "The small golden figure represents truth; in this way she is seen on many coins and other memorials of the ancients",
+   "what_frtrans": "Une femme vêtue d'or, toute resplendissante, avec une corne d'abondance dans la gauche et, dans la droite, une petite figure d'or",
+   "meaning_frtrans": "La petite figure d'or représente la vérité ; de cette manière on la voit sur beaucoup de monnaies et autres souvenirs des anciens"
+  },
+  {
+   "src_par": [
+    8,
+    9
+   ],
+   "what": "Женщина с ангелочком в правой руке и с рогом изобилия, полным ветвей, цветов и плодов, под правой ногой",
+   "meaning": "Так её можно видеть на многих монетах и других памятниках древних",
+   "what_en": "A woman with a little angel in her right hand and beneath her right foot a cornucopia full of leaves, flowers and fruit",
+   "meaning_en": "In this way she is seen on many coins and other memorials of the ancients",
+   "what_frtrans": "Une femme avec un petit ange dans la main droite et, sous le pied droit, une corne d'abondance pleine de feuillages, de fleurs et de fruits",
+   "meaning_frtrans": "De cette manière on la voit sur beaucoup de monnaies et autres souvenirs des anciens"
+  },
+  {
+   "src_par": [
+    10,
+    11
+   ],
+   "what": "Женщина с открытой грудью и обнажёнными руками, с фигуркой в короткой одежде в правой руке (в одной руке она несёт венок, в другой — пальму), со сферой со знаками Зодиака в левой руке",
+   "meaning": "Так её можно видеть на многих монетах и других памятниках древних",
+   "what_en": "A woman with bare breasts and bare arms, with a small scantily dressed figure in her right hand (it carries a wreath in one hand and a palm in the other), with a sphere with signs of the Zodiac in her left hand",
+   "meaning_en": "In this way she is seen on many coins and other memorials of the ancients",
+   "what_frtrans": "Une femme avec les seins et les bras nus, avec dans la main droite une petite figure sommairement vêtue (elle porte dans une main une guirlande et dans l'autre une palme), avec dans la main gauche une sphère avec les signes du Zodiaque",
+   "meaning_frtrans": "De cette manière on la voit sur beaucoup de monnaies et autres souvenirs des anciens"
+  }
+ ],
+ "motifs": [
+  "crown",
+  "trumpet",
+  "cornucopia",
+  "angel",
+  "leaf",
+  "flower",
+  "fruit",
+  "bare-breast",
+  "wreath",
+  "palm-branch",
+  "celestial-sphere",
+  "zodiac"
+ ],
+ "proposals": [
+  "angel"
+ ],
+ "notes": "сомнительно: золотая фигурка (figuretta) и фигурка в короткой одежде не отмечены мотивом; sfera con segni del Zodiaco = celestial-sphere + zodiac; palma = palm-branch"
+}

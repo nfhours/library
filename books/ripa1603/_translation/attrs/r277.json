@@ -1,0 +1,40 @@
+{
+ "id": "r277",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "what": "Женщина, одетая в цвет ржавчины, с длинной шеей, как у журавля, и очень большим животом",
+   "meaning": "Длинная шея — в память о Филостене Эрицинии, столь прожорливом, что он желал иметь шею, подобную журавлиной, чтобы дольше наслаждаться пищей, пока она спускается в живот; величина и толщина живота относятся к следствию обжорства, а обжорой называется тот, кто поместил высшее благо в чреве и опустошает его, чтобы наполнить, и наполняет, чтобы опустошить; одежда цвета ржавчины — низость души, побеждённой и порабощённой этим пороком и лишённой добродетели: как ржавчина пожирает железо, от которого рождается, так обжора пожирает своё имущество и богатства, которыми питался и вырос",
+   "what_en": "A woman dressed in the colour of rust, with a long neck like a crane's and a very large belly",
+   "meaning_en": "The long neck is in memory of Philoxenus son of Eryxis, so gluttonous that he wished to have a neck like that of cranes, in order to enjoy food longer while it went down into the belly; the size and thickness of the belly refers to the effect of gluttony, and a glutton is said to be one who has placed the highest good in the belly, and empties it to fill it, and fills it to empty it; the dress of the colour of rust, the ignobility of the spirit conquered and subjugated by this foul vice and stripped of virtue: as rust devours the iron from which it is born, so the glutton devours his substance and riches, by means of which he had been nourished and raised",
+   "what_frtrans": "Une femme vêtue de la couleur de la rouille, au cou long comme la grue, et au ventre très grand",
+   "meaning_frtrans": "Le cou long, en mémoire de Philoxène fils d'Éryxis, si glouton qu'il désirait avoir le cou semblable à celui des grues, pour jouir plus longtemps de la nourriture tandis qu'elle descendait dans le ventre ; la grandeur et la grosseur du ventre se rapportent à l'effet de la gloutonnie, et on appelle glouton celui qui a mis le souverain bien dans le ventre, et le vide pour le remplir, et le remplit pour le vider ; le vêtement de la couleur de la rouille, le manque de noblesse de l'âme vaincue et asservie par ce vilain vice et dépouillée de vertu : comme la rouille dévore le fer dont elle naît, ainsi le glouton dévore ses substances et richesses, au moyen desquelles il s'était nourri et élevé"
+  },
+  {
+   "src_par": [
+    7
+   ],
+   "what": "Женщина, сидящая на свинье, с лысухой в левой руке и опирающаяся правой рукой на страуса",
+   "meaning": "Свинья — потому что свиньи, как рассказывает Пьерио Валериано, бесконечно прожорливы; лысуха — птица также прожорливая; страус — по словам Альциато, он похож на тех, кто никогда не молчит и ни в какое время не знает мира со своим горлом",
+   "what_en": "A woman seated on a pig, with a coot in her left hand and leaning with her right on an ostrich",
+   "meaning_en": "The pig, because pigs, as Pierio Valeriano relates, are infinitely gluttonous; the coot, a bird likewise gluttonous; the ostrich, of which Alciato says that it resembles those who are never silent nor are ever at peace with their gluttony",
+   "what_frtrans": "Une femme assise sur un porc, avec une foulque dans la main gauche et s'appuyant de la droite sur une autruche",
+   "meaning_frtrans": "Le porc, parce que les porcs, comme le raconte Pierio Valeriano, sont infiniment gloutons ; la foulque, oiseau également glouton ; l'autruche, dont Alciat dit qu'elle ressemble à ceux qui ne se taisent jamais et qui ne sont en aucun temps en paix avec leur gorge"
+  }
+ ],
+ "motifs": [
+  "big-belly",
+  "pig",
+  "coot",
+  "ostrich"
+ ],
+ "proposals": [
+  "coot"
+ ],
+ "notes": "журавль только в сравнении шеи, мотив crane не ставится"
+}

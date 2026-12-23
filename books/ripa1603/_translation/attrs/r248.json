@@ -1,0 +1,40 @@
+{
+ "id": "r248",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "У Данте в «Аде»: женщины безобразнейшего вида, в одеждах чёрного цвета, запятнанные кровью, опоясанные змеями, со змеиными волосами, с веткой кипариса в одной руке, а в другой с трубой, из которой выходят пламя и чёрный дым",
+   "meaning": "Древние поэты вообразили их женщинами, назначенными мучить в аду души злодеев",
+   "what_en": "In Dante's Inferno: women of most hideous aspect, in garments of black colour, stained with blood, girdled with serpents, with serpentine hair, with a branch of cypress in one hand and in the other a trumpet, from which flame and black smoke come out",
+   "meaning_en": "The ancient poets imagined them as women appointed to torment the souls of evildoers in hell",
+   "what_frtrans": "Chez Dante, dans l'Enfer : des femmes d'aspect très laid, vêtues de noir, tachées de sang, ceintes de serpents, avec des cheveux de serpents, avec un rameau de cyprès dans une main et, dans l'autre, une trompette d'où sortent une flamme et une fumée noire",
+   "meaning_frtrans": "Les anciens poètes les ont imaginées comme des femmes destinées à tourmenter en enfer les âmes des malfaiteurs"
+  },
+  {
+   "src_par": [
+    4,
+    5
+   ],
+   "what": "По Стацию: фурия с меньшими змеями гадючьих волос, затеняющими нечестивое лицо, с глазами под мрачным лбом, загнанными в две большие пещеры, откуда исходит страшный свет, с кожей, обрызганной ядом, с тёмным лицом цвета огня, с ужасным покровом, спускающимся с плеч и стянутым на груди, потрясающая обеими руками, с факелом с погребальным пламенем в одной руке и со свирепой змеёй, которой она бьёт воздух, в другой",
+   "meaning": "С её лица на смертных падают сухая жажда, прожорливый голод, горестные недуги и безжалостная смерть",
+   "what_en": "According to Statius: a fury with the lesser serpents of her viperous hair casting shadow on the impious face, with eyes driven into two great caves beneath the gloomy brow, out of which a frightening light comes, with skin sprinkled with venom, with a dark face tinged with a colour of fire, with a horrid cloth descending from the shoulders and drawn tight at the breast, shaking both hands, with a torch with funereal flames in one hand and in the other a fierce serpent with which she strikes the air",
+   "meaning_en": "From her face parched thirst, ravenous hunger, grievous ills and pitiless death fall upon mortals",
+   "what_frtrans": "Selon Stace : une furie avec les plus petits serpents de sa chevelure de vipères qui font ombre au visage impie, avec les yeux chassés dans deux grandes cavernes sous le front sinistre, d'où vient une lumière effrayante, avec la peau parsemée de venin, avec un visage sombre teint d'une couleur de feu, avec un horrible voile qui descend des épaules et se resserre sur la poitrine, secouant les deux mains, avec la torche aux flammes funèbres dans une main et, dans l'autre, un serpent farouche dont elle frappe l'air",
+   "meaning_frtrans": "De son visage l'aride soif, la faim vorace, les tristes maux et la mort impitoyable tombent sur les mortels"
+  }
+ ],
+ "motifs": [
+  "furies",
+  "snake",
+  "snake-hair",
+  "cypress-branch",
+  "trumpet",
+  "flame",
+  "smoke",
+  "torch"
+ ],
+ "proposals": [],
+ "notes": "Вариант Стация: стихи (Фиваида); толкования нет. Покров (panno) мотивом не отмечен: veil/shroud в словаре иного смысла."
+}

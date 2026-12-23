@@ -1,0 +1,45 @@
+{
+ "id": "r255",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "what": "Женщина в платье синего цвета с волнистым узором, сплошь расписанном глазами и ушами, с крыльями за плечами, с петухом на левой руке и с пучком шипов в правой руке",
+   "meaning": "Петух — потому что это животное в высшей степени ревниво, бдительно, бодрствует и осторожно; крылья — быстрота и стремительность её меняющихся мыслей; глаза и уши на платье — неусыпная забота ревнивца видеть и тонко различать каждое малейшее действие и знак любимого человека; пучок шипов — мучительнейшие тревоги ревнивца, которые непрерывно колют его, как острейшие шипы",
+   "what_en": "A woman with a dress of blue with waves, painted all over with eyes and ears, with wings on her shoulders, with a cock in her left arm and a bunch of thorns in her right hand",
+   "meaning_en": "The cock, because this animal is most jealous, vigilant, awake and alert; the wings signify the swiftness and speed of her changing thoughts; the eyes and ears on the dress, the assiduous care of the jealous person to see and subtly understand every least act and sign of the person loved by him; the bunch of thorns, his most piercing troubles, which continually prick him like very sharp thorns",
+   "what_frtrans": "Une femme avec une robe de bleu à ondes, peinte tout entière d'yeux et d'oreilles, avec des ailes aux épaules, avec un coq sur le bras gauche et un bouquet d'épines dans la main droite",
+   "meaning_frtrans": "Le coq, parce que cet animal est très jaloux, vigilant, éveillé et avisé ; les ailes signifient la promptitude et la vélocité de ses pensées variées ; les yeux et les oreilles sur la robe, le soin assidu du jaloux à voir et à entendre subtilement le moindre acte et le moindre signe de la personne qu'il aime ; le bouquet d'épines, ses soucis très cuisants, qui le piquent continuellement comme des épines très aiguës"
+  },
+  {
+   "src_par": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "what": "Женщина, одетая так, как сказано выше, с растением гелиотропа в правой руке",
+   "meaning": "Цвет одежды — собственное значение Ревности, потому что это цвет моря, которое никогда не бывает так спокойно, чтобы не возникало подозрение; так среди скал Ревности человек, даже уверенный в верности другого, не проходит без страха и тревоги; гелиотроп всегда поворачивается вокруг Солнца и навстречу ему, следуя его движению, как ревнивец шагами, словами и мыслью всегда обращён к созерцанию красот, которые он по чрезмерной любви считает редкими и единственными в мире",
+   "what_en": "A woman dressed in the manner described above, with a heliotrope plant in her right hand",
+   "meaning_en": "The colour of the dress is properly the meaning of Jealousy, since it is the colour of the sea, which is never so calm that no suspicion rises from it; so among the rocks of Jealousy, however certain a man may be of another's faith, he never passes without fear and trouble; the heliotrope always turns round and towards the Sun, following its motion, as the jealous person, with steps, words and thought, is always turned to the contemplation of the beauties that he, out of excessive love, esteems rare and unique in the world",
+   "what_frtrans": "Une femme vêtue de la manière susdite, avec une plante d'héliotrope dans la main droite",
+   "meaning_frtrans": "La couleur du vêtement est la signification propre de la Jalousie, car c'est la couleur de la mer, qui n'est jamais si tranquille qu'il n'en surgisse un soupçon ; ainsi, parmi les écueils de la Jalousie, quelque certain que l'homme soit de la foi d'autrui, il ne passe jamais sans crainte et tourment ; l'héliotrope tourne toujours autour du Soleil et en face de lui, suivant son mouvement, ainsi le jaloux, par ses pas, ses paroles et sa pensée, est toujours tourné vers la contemplation des beautés qu'il estime, par excès d'amour, rares et uniques au monde"
+  }
+ ],
+ "motifs": [
+  "rooster",
+  "wing",
+  "eye",
+  "ear",
+  "thorns",
+  "heliotrope"
+ ],
+ "proposals": [],
+ "notes": "Абзац 11 («в одной руке гелиотроп») отнесён ко второму варианту (в [9] гелиотроп в правой руке)."
+}

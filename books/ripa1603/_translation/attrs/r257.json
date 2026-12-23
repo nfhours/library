@@ -1,0 +1,23 @@
+{
+ "id": "r257",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "По мнению язычников: мужчина большой, чёрный, с устрашающим лицом, с длинной чёрной бородой и длинными чёрными волосами, с филином в руке",
+   "meaning": "В таком виде злой гений явился Марку Бруту, убийце Цезаря (по Плутарху); филин, как считали древние, — птица дурного предзнаменования",
+   "what_en": "According to the Gentiles: a large man, black, with a frightening face, with a long black beard and long black hair, with an owl in his hand",
+   "meaning_en": "In this form the evil genius appeared to Marcus Brutus, the slayer of Caesar (according to Plutarch); the owl, as the ancients believed, is a bird of ill omen",
+   "what_frtrans": "Selon les Gentils : un homme grand, noir, au visage effrayant, avec la barbe et les cheveux longs et noirs, avec un hibou dans la main",
+   "meaning_frtrans": "Sous cette forme le mauvais génie apparut à Marc Brutus, meurtrier de César (selon Plutarque) ; le hibou, comme le jugeaient les anciens, est un oiseau de mauvais augure"
+  }
+ ],
+ "motifs": [
+  "owl",
+  "beard"
+ ],
+ "proposals": [],
+ "notes": "Плутарх (явление Бруту) и стих Вергилия в meaning не включены."
+}

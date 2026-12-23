@@ -1,0 +1,28 @@
+{
+ "id": "r280",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "Вооружённая женщина, с журавлём в качестве навершия шлема, с мечом в правой руке и с зажжённым факелом в левой, а рядом с ней гусёнок или же гусь",
+   "meaning": "Факел с журавлём означает бдительность; то же означает гусь, который двенадцать раз просыпается за всю ночь и, пробуждаясь, поднимает большой шум голосом (так гусёнок разбудил римских воинов, спавших на страже Капитолия, и они преградили галлам вход); эти два животных означают, что бдительность и верность в высшей степени необходимы страже, в сопровождении силы сопротивляться, что показано в доспехах и в мече",
+   "what_en": "An armed woman, with a crane for a crest, with a sword in her right hand and a lighted torch in her left, and with a gosling or goose beside her",
+   "meaning_en": "The torch with the crane signifies vigilance; the goose signifies the same, for it wakes twelve times in the whole night and, in waking, makes much noise with its voice (so a gosling woke the Roman soldiers sleeping on guard on the Capitol, and they prevented the Gauls from entering); these two animals denote that vigilance and fidelity are most necessary to the guard, accompanied by the strength to resist, which is shown in the armour and in the sword",
+   "what_frtrans": "Une femme armée, avec une grue pour cimier, avec l'épée dans la main droite et un flambeau allumé dans la gauche, et avec un oison ou oie près d'elle",
+   "meaning_frtrans": "Le flambeau avec la grue signifie la vigilance ; l'oie signifie la même chose, car elle se réveille douze fois pendant toute la nuit et, en se réveillant, fait beaucoup de bruit avec sa voix (ainsi un oison réveilla les soldats romains qui dormaient à la garde du Capitole, et ils interdirent l'entrée aux Gaulois) ; ces deux animaux dénotent que la vigilance et la fidélité sont très nécessaires à la garde, accompagnées de la force de résister, ce qui se montre dans l'armure et dans l'épée"
+  }
+ ],
+ "motifs": [
+  "crane",
+  "sword",
+  "torch",
+  "goose",
+  "helmet"
+ ],
+ "proposals": [
+  "goose"
+ ],
+ "notes": "armor по правилу «armata»; журавль на шлеме — crane"
+}

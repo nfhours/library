@@ -1,0 +1,72 @@
+{
+ "id": "r261",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Девочка, увенчанная золотым венцом, богато одетая, с цветущей миндальной веткой в руке",
+   "meaning": "Золотой венец показывает, что из ступеней возраста человека ступень юности наиболее желанна и в себе самая совершенная; богатая одежда — что выставление напоказ благ свойственно этому возрасту; ветка миндаля — как миндаль первое дерево, которое цветами даёт надежду на изобилие других плодов, так юноши заранее показывают, какого совершенства должна быть их жизнь в зрелые годы",
+   "what_en": "A girl crowned with a crown of gold and richly dressed, with a branch of flowering almond in her hand",
+   "meaning_en": "The crown of gold shows that, of the degrees of man's age, that of youth is the most choiceworthy and in itself the most perfect; the rich garment, that the display of possessions belongs to this age; the almond branch, that just as the almond is the first tree that with its flowers gives hope of the abundance of the other fruits, so the young give a foretaste of the perfection that their life must have in their mature years",
+   "what_frtrans": "Une fillette couronnée d'une couronne d'or et richement vêtue, avec un rameau d'amandier fleuri à la main",
+   "meaning_frtrans": "La couronne d'or montre que, parmi les degrés de l'âge de l'homme, celui de la jeunesse est le plus désirable et le plus parfait en soi ; le vêtement riche, que l'étalage des biens est propre à cet âge ; le rameau d'amandier, que, de même que l'amandier est le premier arbre qui, avec ses fleurs, donne l'espoir de l'abondance des autres fruits, ainsi les jeunes gens donnent un échantillon de la perfection que doit avoir leur vie dans les années mûres"
+  },
+  {
+   "src_par": [
+    4
+   ],
+   "what": "У древних: Вакх и Аполлон, держащиеся за руку",
+   "meaning": "Человек в юности и по силе тела, и по силе дарования могуществен и достоин похвалы",
+   "what_en": "Among the ancients: Bacchus and Apollo, taking each other by the hand",
+   "meaning_en": "Man in youth, both by vigour of body and by strength of wit, is powerful and praiseworthy",
+   "what_frtrans": "Chez les anciens : Bacchus et Apollon se tenant par la main",
+   "meaning_frtrans": "L'homme, dans la jeunesse, est puissant et digne de louange, et par la vigueur du corps et par la force de l'esprit"
+  },
+  {
+   "src_par": [
+    5,
+    6
+   ],
+   "what": "Женщина прекрасных лет, увенчанная венком из цветов, с золотой чашей в правой руке",
+   "meaning": "Поэты называют юность цветом лет, и она драгоценна, как золотая чаша; так была изображена Геба, богиня юности",
+   "what_en": "A woman of fair age garlanded with flowers, with a cup of gold in her right hand",
+   "meaning_en": "Youth is called by the poets the flower of the years, and it is precious like the cup of gold; and so Hebe, goddess of youth, was depicted",
+   "what_frtrans": "Une femme d'un bel âge, ornée d'une guirlande de fleurs, avec une coupe d'or dans la main droite",
+   "meaning_frtrans": "Les poètes appellent la jeunesse la fleur des années, et elle est précieuse comme la coupe d'or ; c'est ainsi que fut représentée Hébé, déesse de la jeunesse"
+  },
+  {
+   "src_par": [
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "what": "Юноша гордый, одетый в разные цвета, с венком из простых цветов; с одной стороны от него охотничья собака, а с другой хорошо убранный конь, и правой рукой он в позе разбрасывающего деньги",
+   "meaning": "Гордый, с животными и разбрасыванием денег — особая склонность юноши быть гордым, любителем охоты и расточителем денег; разнообразие цветов — частая смена мыслей и юношеских намерений; венок из цветов без плодов — юноши больше влекутся к прекрасному и кажущемуся, нежели к полезному и действительному",
+   "what_en": "A proud young man, dressed in various colours, with a garland of simple flowers; on one side of him a hunting dog and on the other a well-harnessed horse, and with his right hand in the act of scattering money",
+   "meaning_en": "Proud, with the animals and the scattering of money — the particular inclination of the young man to be proud, a lover of hunting and a spendthrift of money; the variety of colours, the frequent change of the thoughts and resolutions of the young; the crown of flowers without fruits, that the young are more taken with what is beautiful and apparent than with what is useful and real",
+   "what_frtrans": "Un jeune homme altier, vêtu de diverses couleurs, avec une guirlande de fleurs simples ; d'un côté de lui un chien de chasse et de l'autre un cheval bien harnaché, et de la main droite en train de répandre de l'argent",
+   "meaning_frtrans": "Altier, avec les animaux et la démonstration de répandre de l'argent — l'inclination particulière du jeune homme, qui est d'être altier, amateur de chasse et prodigue d'argent ; la variété des couleurs, le changement fréquent des pensées et des résolutions juvéniles ; la couronne de fleurs sans fruits, que les jeunes gens sont plus épris du beau et de l'apparent que de l'utile et du réel"
+  }
+ ],
+ "motifs": [
+  "crown",
+  "almond-branch",
+  "bacchus",
+  "apollo",
+  "flower-wreath",
+  "cup",
+  "hebe",
+  "dog",
+  "horse",
+  "coin"
+ ],
+ "proposals": [
+  "almond-branch"
+ ],
+ "notes": "hebe: названа как образец изображения; coin: в тексте danari, деньги"
+}

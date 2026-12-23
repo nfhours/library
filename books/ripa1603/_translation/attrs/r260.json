@@ -1,0 +1,55 @@
+{
+ "id": "r260",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "Юноша прекрасного вида, крылатый, везомый двумя красными конями и ведомый Авророй; в остальном такой же, как предыдущий",
+   "meaning": "Крылатый, потому что он часть времени; два красных коня — двое сумерек, которые составляют искусственный день, то есть всё то время, когда виден свет над землёй; Аврора ведёт день, потому что всегда предшествует его появлению",
+   "what_en": "A young man of fair appearance, winged, drawn by two red horses and guided by Aurora, in the rest like the one above",
+   "meaning_en": "Winged since he is part of time; the two red horses are the two twilights that make the artificial day, which is all the time that light is seen above the earth; Aurora is said to guide the day because she always precedes its appearing",
+   "what_frtrans": "Un jeune homme de bel aspect, ailé, tiré par deux chevaux rouges et guidé par l'Aurore ; pour le reste il est comme celui qui précède",
+   "meaning_frtrans": "Ailé parce qu'il est une partie du temps ; les deux chevaux rouges sont les deux crépuscules qui font le jour artificiel, qui est tout le temps où l'on voit de la lumière sur la terre ; on dit que l'Aurore guide le jour parce qu'elle précède toujours son apparition"
+  },
+  {
+   "src_par": [
+    4,
+    5,
+    6
+   ],
+   "what": "Юноша, одетый в белое и сияющий, крылатый, увенчанный орнитогалом, белым цветком, с павлином в руке, у которого хвост опущен и сложен так, что закрывает глаза на перьях",
+   "meaning": "Орнитогал начинает раскрываться, когда показывается Солнце, и закрывается, когда оно скрывается, подобно тому как день, по словам поэтов, раскрывается при восходе и закрывается на закате; хвост павлина закрыт, потому что днём скрываются все звёзды, обозначаемые глазами на хвосте павлина, по примеру древних, которые вообразили Юнону, означающую воздух более чистый и совершенный, на колеснице, запряжённой павлинами",
+   "what_en": "A young man dressed in white and resplendent, winged, crowned with star-of-Bethlehem, a white flower, with a peacock in his hand, its tail lowered and closed in such a way that it covers the eyes of the feathers",
+   "meaning_en": "The star-of-Bethlehem begins to open when the Sun uncovers itself and closes when it hides, just as the day is said by the poets also to open at sunrise and to close at sunset; the peacock's tail is closed because by day all the stars hide, which are signified by the eyes of the peacock's tail, following the example of the ancients, who imagined Juno, signifying the purer and more perfect air, drawn in her chariot by peacocks",
+   "what_frtrans": "Un jeune homme vêtu de blanc et resplendissant, ailé, couronné d'ornithogale, fleur blanche, avec un paon dans la main, dont la queue est baissée et fermée de manière à couvrir les yeux des plumes",
+   "meaning_frtrans": "L'ornithogale commence à s'ouvrir quand le Soleil se découvre et se ferme quand il se cache, de même que les poètes disent que le jour aussi s'ouvre au lever du Soleil et se ferme au coucher ; la queue du paon est fermée parce que de jour toutes les étoiles se cachent, signifiées par les yeux de la queue du paon, à l'exemple des anciens, qui imaginèrent Junon, signifiant l'air le plus pur et le plus parfait, tirée sur son char par des paons"
+  },
+  {
+   "src_par": [
+    7,
+    8
+   ],
+   "what": "Юноша крылатый, с пучком цветов в правой руке и зажжённым факелом в левой",
+   "meaning": "В тексте не толкуется",
+   "what_en": "A winged young man with a bunch of flowers in his right hand and a lit torch in his left",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Un jeune homme ailé avec un bouquet de fleurs dans la main droite et une torche allumée dans la gauche",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "wing",
+  "horse",
+  "aurora",
+  "ornithogalum-wreath",
+  "peacock",
+  "bouquet",
+  "torch"
+ ],
+ "proposals": [
+  "ornithogalum-wreath"
+ ],
+ "notes": "вариант 1 «в остальном как предыдущий»: колесница, круг и облака из r259 не привязаны"
+}

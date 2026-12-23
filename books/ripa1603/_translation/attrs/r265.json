@@ -1,0 +1,22 @@
+{
+ "id": "r265",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "Мужчина, благородно одетый, с головой, полной маков",
+   "meaning": "Маки означают признак любви у тех древних, что предсказывали будущее жребием: желая испытать, любим ли влюблённый взаимно, они брали листья цветущего мака, клали их на кулак, ударяли по ним ладонью правой руки изо всех сил и по шуму под ударом судили о любви",
+   "what_en": "A nobly dressed man, with his head full of poppies",
+   "meaning_en": "The poppies signify a sign of love among those ancients who predicted things to come by the casting of lots: wishing to test whether the lover was loved in return, they took the leaves of the flowering poppy, placed them on the fist, struck them with all force with the palm of the right hand, and from the noise under the blow judged the love",
+   "what_frtrans": "Un homme noblement vêtu, la tête pleine de pavots",
+   "meaning_frtrans": "Les pavots signifient l'indice d'amour chez ces anciens qui prédisaient l'avenir par le jet des sorts : voulant éprouver si l'amant était aimé en retour, ils prenaient les feuilles du pavot fleuri, se les posaient sur le poing, les frappaient de toute leur force avec la paume de la main droite et jugeaient l'amour au bruit qu'elles faisaient sous le coup"
+  }
+ ],
+ "motifs": [
+  "poppy"
+ ],
+ "proposals": [],
+ "notes": "Замечание Рипы, что это суеверие, в meaning не включено."
+}

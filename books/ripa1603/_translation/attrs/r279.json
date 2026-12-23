@@ -1,0 +1,45 @@
+{
+ "id": "r279",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "what": "Женщина со свитком в правой руке, написанным латинскими буквами, которые гласят: «Vox litterata, & articulata; debito modo pronunciata», с плетью в левой и с молоком, которое льётся у неё из грудей",
+   "meaning": "Свиток поясняет и определяет сущность грамматики; плеть показывает, что вначале мальчиков обучают, большей частью применяя наказание, которое располагает их и делает способными к учению; молоко означает, что сладость науки исходит из груди и из недр грамматики",
+   "what_en": "A woman with a scroll in her right hand, written in Latin letters which say: “Vox litterata, & articulata; debito modo pronunciata”, with a whip in her left and with milk flowing from her breasts",
+   "meaning_en": "The scroll declares and defines the being of grammar; the whip shows that at the beginning boys are taught for the most part by the use of punishment, which disposes them and makes them capable of discipline; the milk signifies that the sweetness of knowledge issues from the breast and the bowels of grammar",
+   "what_frtrans": "Une femme avec un cartouche dans la main droite, écrit en lettres latines qui disent : « Vox litterata, & articulata ; debito modo pronunciata », avec un fouet dans la gauche et avec du lait qui coule de ses seins",
+   "meaning_frtrans": "Le cartouche déclare et définit l'être de la grammaire ; le fouet montre qu'au commencement on enseigne aux enfants le plus souvent en usant du châtiment, qui les dispose et les rend capables de discipline ; le lait signifie que la douceur de la science sort de la poitrine et des entrailles de la grammaire"
+  },
+  {
+   "src_par": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "what": "Женщина с железным рашпилем в правой руке и с сосудом в левой, который льёт воду на нежное растение",
+   "meaning": "Грамматика — первая среди семи свободных искусств, правило и разум ясной и правильной речи; рашпиль показывает, что грамматика пробуждает и оттачивает умы; сосуд с водой — знак, что водой растят ещё нежные растения дарований, новых для мира, чтобы в свой срок они давали плоды учения и знания",
+   "what_en": "A woman with an iron rasp in her right hand and with a vase in her left, which pours water over a tender plant",
+   "meaning_en": "Grammar is the first among the seven liberal arts, the rule and reason of speaking openly and correctly; the rasp shows that grammar awakens and sharpens the intellects; the vase of water is a sign that with water the still tender plants of the minds new to the world are made to grow, so that in their time they may give fruits of doctrine and of knowledge",
+   "what_frtrans": "Une femme avec une râpe de fer dans la main droite et avec un vase dans la gauche, qui répand de l'eau sur une tendre plante",
+   "meaning_frtrans": "La grammaire est le premier des sept arts libéraux, règle et raison du parler ouvert et correct ; la râpe montre que la grammaire éveille et aiguise les intelligences ; le vase d'eau est l'indice que par l'eau on fait croître les plantes encore tendres des esprits nouveaux au monde, afin qu'elles donnent en leur temps des fruits de doctrine et de savoir"
+  }
+ ],
+ "motifs": [
+  "scroll",
+  "scourge",
+  "milk",
+  "breast",
+  "vessel",
+  "water",
+  "plant",
+  "file"
+ ],
+ "proposals": [],
+ "notes": "сомнительно: «sferza» = scourge (в переводе «плеть / whip / fouet»); «raspa» — предложен rasp, отдельно от file"
+}
