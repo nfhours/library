@@ -1,0 +1,29 @@
+{
+ "id": "r478",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    4,
+    5,
+    6
+   ],
+   "what": "Мужчина, одетый в чёрное, на подкладке рыжевато-коричневого цвета, стоящий на коленях, ударяющий правой рукой себя в грудь, с головой слегка склонённой, с глазами, обращёнными к небу, безудержно плачущий, с пеликаном рядом",
+   "meaning": "Цвет одежды и битьё в грудь означают скорбь и признание вины в совершённых ошибках; стояние на коленях и взгляд на небо — просьба о прощении за обиды, нанесённые Богу по собственной вине; пеликан, говорит святой Иероним, убив клювом своих птенцов, остаётся в гнезде три дня, непрерывно плача, что есть истинное действие раскаяния; слёзы — знак того, что мы истинно раскаялись",
+   "what_en": "A man dressed in black, lined with tawny, kneeling, striking his chest with his right hand, with his head somewhat bowed and his eyes turned to heaven, weeping unrestrainedly, with a pelican beside him",
+   "meaning_en": "The colour of the garment and the striking of the chest signify sorrow and the acknowledgement of guilt for the errors committed; kneeling and gazing at heaven is asking pardon for the offences done to God through one's own fault; the pelican, Saint Jerome says, after killing its young with its beak, stays three days in the nest weeping continually, which is the true effect of repentance; tears are a sign that we are truly repentant",
+   "what_frtrans": "Un homme vêtu de noir, doublé de tanné, à genoux, se frappant la poitrine de la main droite, la tête un peu penchée, les yeux tournés vers le ciel, pleurant à chaudes larmes, avec un pélican à côté de lui",
+   "meaning_frtrans": "La couleur du vêtement et le fait de se frapper la poitrine signifient la douleur et l'aveu de culpabilité pour les erreurs commises ; être à genoux en regardant le ciel, c'est demander pardon des offenses faites à Dieu par sa propre faute ; le pélican, dit saint Jérôme, après avoir tué ses petits avec le bec, reste trois jours dans le nid à pleurer continuellement, ce qui est un véritable effet de la repentance ; les larmes sont le signe que nous sommes véritablement repentis"
+  }
+ ],
+ "motifs": [
+  "kneeling",
+  "hand-on-chest",
+  "raised-eyes",
+  "bowed-head",
+  "tears",
+  "pelican"
+ ],
+ "proposals": [],
+ "notes": "hand-on-chest: бьёт себя в грудь правой рукой"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "r508",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Женщина на коленях, со сложенными руками, с головой, высоко поднятой к небу, с пламенем огня, выходящим изо рта",
+   "meaning": "Колени на земле и сложенные вместе руки показывают внешнее действие человека; голова, обращённая к небу, и пламя — внутреннее чувство ума и сердца",
+   "what_en": "A woman on her knees, with her hands joined, with her head raised towards heaven, and a flame of fire coming out of her mouth",
+   "meaning_en": "The knees on the ground and the hands joined together show the outward effect of the man; the head turned to heaven and the flame, the inward feeling of the mind and of the heart",
+   "what_frtrans": "Une femme à genoux, les mains jointes, la tête levée vers le ciel, avec une flamme de feu qui sort de sa bouche",
+   "meaning_frtrans": "Les genoux à terre et les mains jointes ensemble montrent l'effet extérieur de l'homme ; la tête tournée vers le ciel et la flamme, l'affect intérieur de l'esprit et du cœur"
+  }
+ ],
+ "motifs": [
+  "kneeling",
+  "joined-hands",
+  "raised-eyes",
+  "flame"
+ ],
+ "proposals": [],
+ "notes": "raised-eyes: к небу обращена голова, взор прямо не назван"
+}

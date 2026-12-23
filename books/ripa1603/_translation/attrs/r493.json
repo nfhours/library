@@ -1,0 +1,29 @@
+{
+ "id": "r493",
+ "attrs": [
+  {
+   "src_par": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "what": "Женщина, одетая в чёрное, с распущенными волосами, правой рукой рвущая себе волосы, увенчанные венком из сельдерея, с веткой боба с цветами и плодом в левой руке и с ласточкой рядом",
+   "meaning": "Чёрная одежда всегда была знаком печали и плача; распущенные и вырванные волосы, а также венок из сельдерея означают плач, потому что древние употребляли сельдерей для устройства ложа мёртвым; ветку боба помещают, следуя мнению древних латинян, что это растение траура и печали, так как на цветах написано слово плача; ласточку помещают для обозначения плача, так как её пение очень жалобно, потому поэты изображают её Прокной, оплакивающей обиду, нанесённую ей Тереем, её мужем",
+   "what_en": "A woman dressed in black, dishevelled, tearing her hair with her right hand, the hair crowned with a wreath of celery, with a branch of bean with flowers and fruit in her left hand, and with a swallow beside her",
+   "meaning_en": "The black dress was always a sign of sorrow and weeping; the loosened and torn hair, and likewise the wreath of celery, signify weeping, because the ancients used celery to make the bed for the dead; the branch of bean is placed in following the opinion of the ancient Latins, who held that this was a plant of mourning and sorrow, saying that the word of weeping is written on its flowers; the swallow is placed for weeping, its song being very plaintive, so the poets feign it to be Procne, weeping over the wrong done to her by Tereus her husband",
+   "what_frtrans": "Une femme vêtue de noir, échevelée, s'arrachant les cheveux de la main droite, les cheveux couronnés d'une guirlande d'ache, avec un rameau de fève avec fleurs et fruit dans la main gauche, et avec une hirondelle près d'elle",
+   "meaning_frtrans": "Le vêtement noir fut toujours signe de tristesse et de pleurs ; les cheveux épars et arrachés, et de même la guirlande d'ache, signifient les pleurs, parce que les anciens employaient l'ache pour faire le lit aux morts ; le rameau de fève se met pour suivre l'opinion des anciens Latins, qui soutenaient que c'était une plante de deuil et de tristesse, disant que sur les fleurs est écrit le mot de pleurs ; l'hirondelle se met pour les pleurs, son chant étant très plaintif ; d'où les poètes la feignent Procné, qui pleure l'outrage que lui a fait Térée, son mari"
+  }
+ ],
+ "motifs": [
+  "loose-hair",
+  "celery-wreath",
+  "bean-branch",
+  "swallow"
+ ],
+ "proposals": [
+  "celery-wreath"
+ ],
+ "notes": "Para 2 = «Vedi» (отсылка на Восемь блаженств), не вариант. Рассказ о Пифагоре не включён."
+}

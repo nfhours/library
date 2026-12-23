@@ -7880,6 +7880,119 @@
      "торсели и пили"
     ]
    }
+  },
+  {
+   "id": "laurel-tree",
+   "ru": "лавр",
+   "en": "laurel",
+   "fr": "laurier",
+   "category": "растение",
+   "parent": "tree",
+   "children": [],
+   "syn": {
+    "ru": [
+     "лавровое дерево"
+    ]
+   }
+  },
+  {
+   "id": "turning-post",
+   "ru": "мета",
+   "en": "turning-post",
+   "fr": "borne",
+   "category": "предмет",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "поворотный столб"
+    ],
+    "en": [
+     "meta"
+    ]
+   }
+  },
+  {
+   "id": "celery-wreath",
+   "ru": "венок из сельдерея",
+   "en": "celery wreath",
+   "fr": "couronne d'ache",
+   "category": "предмет",
+   "parent": "wreath",
+   "children": [],
+   "syn": {
+    "ru": [
+     "венец из сельдерея"
+    ]
+   }
+  },
+  {
+   "id": "festoon",
+   "ru": "гирлянда",
+   "en": "festoon",
+   "fr": "feston",
+   "category": "предмет",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "фестон"
+    ]
+   }
+  },
+  {
+   "id": "painting-instruments",
+   "ru": "орудия живописи",
+   "en": "instruments of painting",
+   "fr": "instruments de la peinture",
+   "category": "предмет",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "инструменты живописца"
+    ],
+    "en": [
+     "painter's tools"
+    ]
+   }
+  },
+  {
+   "id": "wagtail",
+   "ru": "трясогузка",
+   "en": "wagtail",
+   "fr": "bergeronnette",
+   "category": "животное",
+   "parent": "bird",
+   "children": [],
+   "syn": {
+    "ru": [
+     "трясохвостка"
+    ]
+   }
+  },
+  {
+   "id": "beetle",
+   "ru": "жук",
+   "en": "beetle",
+   "fr": "scarabée",
+   "category": "животное",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "скарабей"
+    ]
+   }
+  },
+  {
+   "id": "squirrel",
+   "ru": "белка",
+   "en": "squirrel",
+   "fr": "écureuil",
+   "category": "животное",
+   "parent": null,
+   "children": []
   }
  ]
 }

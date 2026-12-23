@@ -1,0 +1,27 @@
+{
+ "id": "r490",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Венера, скромно одетая в чёрное, подпоясанная золотым поясом, украшенным драгоценными камнями, с уздой в правой руке и с мерной линейкой в левой",
+   "meaning": "Чтобы обозначить честное удовольствие, древние называют Венеру Чёрной, по Павсанию в «Аркадии», потому что некоторые удовольствия люди обычно берут скрытно и честно ночью, в отличие от прочих животных; пояс — как Гомер описывает Венеру: Венера тогда честна и достойна похвалы, когда держится внутри порядка законов, которые древние означали этим поясом; узда и мера — потому что и в пределах законов удовольствия должны быть умеренными и сдержанными",
+   "what_en": "Venus dressed in black, modestly, girded with a golden girdle adorned with jewels, with a bridle in her right hand and a measuring rod in her left",
+   "meaning_en": "To signify honest pleasure, Venus is called Black by the ancients, as Pausanias writes in Arcadia, because some pleasures are usually taken by men secretly and modestly at night, unlike the other animals; the girdle, as Venus is described by Homer: Venus is then honest and praiseworthy when she is kept within the bounds of the laws, signified by the ancients by that girdle; the bridle and the measure, because even within the limits of the laws pleasures must be moderate and restrained",
+   "what_frtrans": "Vénus vêtue de noir, avec décence, ceinte d'une ceinture d'or ornée de pierreries, avec un frein dans la main droite et une règle à mesurer dans la gauche",
+   "meaning_frtrans": "Pour signifier le plaisir honnête, Vénus est appelée Noire par les anciens, selon ce qu'écrit Pausanias dans l'Arcadie, parce que certains plaisirs, les hommes ont coutume de les prendre en secret et avec décence, de nuit, à la différence des autres animaux ; la ceinture, comme Vénus est décrite par Homère : Vénus est alors honnête et digne de louange quand elle se tient resserrée dans l'ordre des lois, signifiées par les anciens par cette ceinture ; le frein et la mesure, parce que, même dans les limites des lois, les plaisirs doivent être modérés et retenus"
+  }
+ ],
+ "motifs": [
+  "venus",
+  "belt",
+  "jewel",
+  "bridle",
+  "ruler"
+ ],
+ "proposals": [],
+ "notes": "bracciolare da misurare = мерная линейка (ruler = «мера длины»); сомнительно."
+}

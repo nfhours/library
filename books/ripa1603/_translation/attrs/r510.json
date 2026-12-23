@@ -1,0 +1,29 @@
+{
+ "id": "r510",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "what": "Женщина с двумя головами, одетая в жёлтое, с белкой в правой руке и циркулем в левой",
+   "meaning": "Жёлтая одежда означает мудрость, без которой нельзя иметь предусмотрительность; белку Плиний ставит как образ предусмотрительности: когда она хочет отдохнуть на воздухе, хвост служит ей, чтобы укрываться от жара солнечных лучей и от напора ветров и дождей, и природным чутьём она предвидит перемену погоды; две головы показывают, что для предвидения грядущего очень полезно знание прошедшего; циркуль показывает, что для предвидения нужно измерять качества, порядки, расположения, времена и все случайности рассуждением здравого суждения и рассудительной мысли",
+   "what_en": "A woman with two heads, dressed in yellow, with a squirrel in her right hand and compasses in her left",
+   "meaning_en": "The yellow dress signifies wisdom, without which one cannot have foresight; the squirrel is set down for foresight by Pliny: when it wishes to rest in the open air, its tail serves to cover it against the heat of the Sun's rays and against the force of the winds and rains, and it foresees by natural instinct the change of weather; the two heads show that, in order to foresee things to come, knowledge of past things is very useful; the compasses show that, in order to foresee, one must measure the qualities, the orders, the dispositions, the times and all the accidents with the discourse of sound judgement and discreet thought",
+   "what_frtrans": "Une femme à deux têtes, vêtue de jaune, avec un écureuil dans la main droite et un compas dans la gauche",
+   "meaning_frtrans": "Le vêtement jaune signifie la sagesse, sans laquelle on ne peut avoir la prévoyance ; l'écureuil est donné par Pline pour la prévoyance : quand il veut se reposer à l'air, la queue lui sert à se couvrir contre l'ardeur des rayons du Soleil et contre l'assaut des vents et des pluies, et il prévoit par instinct naturel le changement du temps ; les deux têtes montrent que, pour prévoir les choses à venir, la connaissance des choses passées est très utile ; le compas montre que, pour prévoir, on doit mesurer les qualités, les ordres, les dispositions, les temps et tous les accidents par le discours d'un sage jugement et d'une pensée discrète"
+  }
+ ],
+ "motifs": [
+  "two-heads",
+  "squirrel",
+  "compass"
+ ],
+ "proposals": [
+  "squirrel"
+ ],
+ "notes": ""
+}

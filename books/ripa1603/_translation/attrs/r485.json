@@ -1,0 +1,25 @@
+{
+ "id": "r485",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "what": "Женщина, одетая в чёрное, с множеством плюща, растущего на её одежде, со свинцовым кубом на голове",
+   "meaning": "Цвет одежды означает твёрдость, устойчивость и невежество, от которых рождается упорство; свинцовый куб — тяжёл и труден для сдвига, а свинец есть признак невежества, матери и кормилицы упорства; плющ показывает, что мнения упрямцев действуют в их душах, как плющ: если он хорошо укореняется, то не теряет силы, и много раз обрушивает на землю то самое место, на котором держался",
+   "what_en": "A woman dressed in black, with much ivy growing upon her dress, with a die of lead on her head",
+   "meaning_en": "The colour of the garment signifies firmness, stability and ignorance, from which pertinacity is born; the die of lead is heavy and difficult to move, and lead is a sign of ignorance, the mother and nurse of pertinacity; the ivy shows that the opinions of the obstinate in their minds have the same effect as ivy: if it takes root well, it does not lose its vigour, and many times it brings down to the ground the very place upon which it was supported",
+   "what_frtrans": "Une femme vêtue de noir, avec beaucoup de lierre qui lui pousse sur le vêtement, avec un dé de plomb sur la tête",
+   "meaning_frtrans": "La couleur du vêtement signifie la fermeté, la stabilité et l'ignorance, d'où naît l'opiniâtreté ; le dé de plomb est lourd et difficile à mouvoir, et le plomb est un indice de l'ignorance, mère et nourrice de l'opiniâtreté ; le lierre montre que les opinions des obstinés dans leurs âmes font le même effet que le lierre : s'il s'enracine bien, il ne perd pas la vigueur, et fait bien des fois tomber à terre le lieu même sur lequel il se soutenait"
+  }
+ ],
+ "motifs": [
+  "ivy",
+  "cube"
+ ],
+ "proposals": [],
+ "notes": "dado: RU «куб», EN «die», FR «dé» — мотив cube (по RU и «dado di piombo»); EN-перевод «die» — возможное расхождение со словарём"
+}

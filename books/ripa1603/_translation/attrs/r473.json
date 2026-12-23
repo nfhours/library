@@ -1,0 +1,41 @@
+{
+ "id": "r473",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "what": "Безобразная женщина с правой кистью сжатой и рукой слегка прижатой к груди, с левой рукой вытянутой, с открытой ладонью, со свитком с девизом «EADEM NON OMNIBVS» в качестве головного убора, с лицом, обращённым в сторону, смотрящая влево, с парой весов под ногами",
+   "meaning": "Девиз показывает, что пристрастность не даёт каждому того, что ему подобает; безобразной её изображают, потому что в ней заключены многие пороки; правая рука сжатая и подтянутая, левая вытянутая и открытая — пристрастность действует не по справедливости, которая даёт обеими руками каждому столько, сколько ему подобает, а, руководимая корыстью или иной превратной причиной, распределяет несправедливо; лицо, обращённое влево, — у пристрастного нет прямой души и стремления обращать ум к истине, он склоняется больше к одному, чем к другому; весы под ногами — превратная природа пристрастности, которая с презрением стремится попрать праведную справедливость",
+   "what_en": "An ugly woman, with her right hand clenched and her arm somewhat drawn in towards her chest, with her left arm stretched out and the hand open, with a scroll with the motto “EADEM NON OMNIBVS” as a headdress, with her face turned, looking towards the left, with a pair of scales under her feet",
+   "meaning_en": "The motto shows that partiality does not give to everyone what is due to him; she is depicted ugly because many vices are comprised in her; the right hand clenched and drawn in and the left stretched out and open mean that partiality does not act according to justice, which gives with both hands to each as much as is due to him, but, guided by self-interest or some other perverse cause, distributes unjustly; the face turned towards the left shows that the partial man has neither an upright spirit nor the will to turn his mind to the truth, but turns more to one than to another; the scales under her feet signify the perverse nature of partiality, which with contempt seeks to trample upon upright justice",
+   "what_frtrans": "Une femme laide, avec la main droite fermée et le bras un peu replié vers la poitrine, avec le gauche étendu, la main ouverte, avec pour coiffure un cartouche portant la devise « EADEM NON OMNIBVS », avec le visage tourné, regardant du côté gauche, avec une paire de balances sous les pieds",
+   "meaning_frtrans": "La devise montre que la partialité ne donne pas à tous ce qui leur convient ; on la représente laide, parce qu'en elle se trouvent compris de nombreux vices ; la main droite fermée et repliée, la gauche étendue et ouverte, signifient que la partialité n'agit pas selon la justice, qui donne des deux mains à chacun ce qui lui convient, mais que, guidée par l'intérêt ou par quelque autre cause perverse, elle distribue injustement ; le visage tourné du côté gauche montre que le partial n'a pas l'âme droite, ni ne tourne son esprit vers le vrai, mais plus vers l'un que vers l'autre ; les balances sous les pieds signifient la nature perverse de la partialité, qui cherche avec mépris à fouler aux pieds la juste justice"
+  },
+  {
+   "src_par": [
+    7
+   ],
+   "what": "Фигура с весами под ногами, с даром в левой руке для мальчика прекраснейшего вида, благородно одетого и увенчанного лавровым венком, и с плетью в правой руке, которой она гонит другого мальчика, подобного первому и тоже увенчанного лавром",
+   "meaning": "Это показывает заслугу того и другого мальчика, а также дурную склонность и превратные дела пристрастности",
+   "what_en": "A figure with the scales under her feet, with a gift in her left hand for a boy of most beautiful appearance, nobly dressed and crowned with a wreath of laurel, and with a whip in her right hand, with which she drives away another boy like the first, also crowned with laurel",
+   "meaning_en": "This shows the merit of both boys, and the bad inclination and perverse conduct of partiality",
+   "what_frtrans": "Une figure avec les balances sous les pieds, avec un présent dans la main gauche pour un jeune garçon d'un très bel aspect, noblement vêtu et couronné d'une guirlande de laurier, et avec un fouet dans la main droite, avec lequel elle chasse un autre jeune garçon semblable au premier et couronné de laurier lui aussi",
+   "meaning_frtrans": "Cela montre le mérite de l'un et de l'autre garçon, et la mauvaise inclination et l'œuvre perverse de la partialité"
+  }
+ ],
+ "motifs": [
+  "scroll",
+  "scales",
+  "laurel-crown",
+  "scourge",
+  "child"
+ ],
+ "proposals": [],
+ "notes": ""
+}

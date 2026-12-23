@@ -1,0 +1,61 @@
+{
+ "id": "r483",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "Мальчик, держащийся руками за пальмовую ветвь, поднятую довольно высоко над землёй",
+   "meaning": "Детством показаны первые приложения души к добру; пальма означает добродетель, поскольку она не умеет оставаться под тяжестью, но поднимается, когда тяжесть наваливается на неё, подобно добродетели, которая познаётся, когда порок даёт ей повод к сопротивлению; мальчик не может оставить ветвь пальмы, на которой висит вдали от земли, не расставшись вместе с ней и с жизнью при падении, так и настойчивость сама себя теряет, оставляя добрые дела",
+   "what_en": "A boy holding himself up with his hands on a palm branch raised well above the ground",
+   "meaning_en": "Through boyhood are shown the first applications of the spirit to good; the palm signifies virtue, because it cannot remain subject to weights, but rises when the weight presses upon it, like virtue, which is known when vice gives it occasion to resist; the boy cannot let go of the palm branch from which he hangs, far from the ground, without also losing his life along with it by falling, and so perseverance loses itself by abandoning good works",
+   "what_frtrans": "Un jeune garçon se soutenant avec les mains à une branche de palmier élevée assez haut au-dessus de la terre",
+   "meaning_frtrans": "Par l'enfance se montrent les premières applications de l'âme au bien ; le palmier signifie la vertu, parce qu'il ne sait pas rester soumis aux poids, mais s'élève quand le poids s'appesantit sur lui, comme la vertu, que l'on reconnaît quand le vice lui donne l'occasion de résister ; le jeune garçon ne peut lâcher la branche de palmier, dont il pend, loin de la terre, sans laisser aussi la vie en tombant, et ainsi la persévérance se perd elle-même en abandonnant les bonnes œuvres"
+  },
+  {
+   "src_par": [
+    5
+   ],
+   "what": "Женщина, одетая в белое и чёрное, обнимающая лавр",
+   "meaning": "Белое и чёрное, как крайности цветов, означают твёрдое намерение; лавр Рушелли, как и Дони, берёт для настойчивости, глядя на его свойство сохранять листву и кору всегда зелёными",
+   "what_en": "A woman dressed in white and black, embracing a laurel",
+   "meaning_en": "White and black, being the extremes of colours, signify firm purpose; Ruscelli, as also Doni, sets down the laurel for perseverance, in view of its keeping its leaves and bark always green",
+   "what_frtrans": "Une femme vêtue de blanc et de noir, embrassant un laurier",
+   "meaning_frtrans": "Le blanc et le noir, étant les extrémités des couleurs, signifient un ferme propos ; Ruscelli, ainsi que Doni, pose le laurier pour la persévérance, en considérant l'effet de conserver le feuillage et l'écorce toujours verts"
+  },
+  {
+   "src_par": [
+    6
+   ],
+   "what": "Та же фигура, одетая в синее",
+   "meaning": "Синее — по сходству с небесным цветом, который никогда не меняется сам по себе",
+   "what_en": "The same figure, dressed in blue",
+   "meaning_en": "Blue, in likeness of the sky-blue colour, which never changes of itself",
+   "what_frtrans": "La même figure, vêtue de bleu",
+   "meaning_frtrans": "Le bleu, par ressemblance avec la couleur du ciel, qui ne se change jamais d'elle-même"
+  },
+  {
+   "src_par": [
+    7,
+    8
+   ],
+   "what": "Во дворце покойного кардинала Орсини у Пасквино: женщина со змеёй, свёрнутой в кольцо, с хвостом во рту, в правой руке и с пучком зажжённых аркебузных фитилей в левой",
+   "meaning": "В тексте не толкуется",
+   "what_en": "In the Palace of the late Cardinal Orsini, at Pasquino: a woman with a serpent coiled in a circle with its tail in its mouth in her right hand, and with a bunch of lit arquebus matches in her left",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Au Palais de feu le cardinal Orsini, à Pasquino : une femme avec un serpent replié en cercle, la queue dans la bouche, dans la main droite, et avec un faisceau de mèches d'arquebuse allumées dans la gauche",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "palm-branch",
+  "laurel-tree",
+  "ouroboros",
+  "wick"
+ ],
+ "proposals": [
+  "laurel-tree"
+ ],
+ "notes": "цвет синий у «turchino» — по переводу «синее/blue/bleu»; wick — «corde d'Archibugio accese» (фитили), сомнительно"
+}

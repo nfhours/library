@@ -1,0 +1,47 @@
+{
+ "id": "r487",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Женщина, одетая в тёмный рыжевато-коричневый цвет, с мертвенно-бледным и страшным лицом, с повязкой на лбу, с обнажёнными руками и ногами, в платье, раскрытом по бокам, с грязной и замаранной сорочкой, видной в разрез, с грудями, тоже грязными и прикрытыми прозрачным покрывалом, и с волком у ног",
+   "meaning": "Фигура вполне ясна сама по себе; волк означает мор: по Филострату, Паламед, увидев нескольких волков, бегущих по горе Ида, велел принести жертву Аполлону, надеясь предотвратить опасность чумы, которая, как он видел, нависала над ними; известно, что во время чумы на полях видят больше волков, чем обычно",
+   "what_en": "A woman dressed in dark tawny, with a pallid and frightening face, her forehead bound, her arms and legs bare, her dress open at the sides, the shift seen through the opening soiled and dirty, her breasts likewise seen, filthy too and covered by a transparent veil, and with a wolf at her feet",
+   "meaning_en": "The figure is quite clear in itself; the wolf signifies pestilence: according to Philostratus, Palamedes, seeing some wolves running over Mount Ida, had a sacrifice made to Apollo, hoping to remedy the danger of the plague, which he saw hanging over them; it is known that in time of plague more wolves than usual are seen in the countryside",
+   "what_frtrans": "Une femme vêtue d'un tanné sombre, au visage blême et effrayant, au front bandé, aux bras et aux jambes nus, à la robe ouverte sur les flancs, avec la chemise, souillée et sale, que l'on voit par l'ouverture, aux seins eux aussi sordides et recouverts d'un voile transparent, et avec un loup à ses pieds",
+   "meaning_frtrans": "La figure est assez claire par elle-même ; le loup signifie la pestilence : selon Philostrate, Palamède, voyant des loups courir par le mont Ida, fit faire un sacrifice à Apollon, espérant porter remède au danger de la peste qu'il voyait menacer ; on sait qu'en temps de peste on voit par les campagnes plus de loups qu'à l'ordinaire"
+  },
+  {
+   "src_par": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "what": "Женщина старая, худая и страшная, с жёлтой кожей, растрёпанная, с венком из тёмных облаков на голове, одетая в серое, усеянное гуморами и испарениями желтоватого цвета, сидящая на шкурах ягнят, овец и других животных, с бичом с собранными окровавленными верёвками в руке",
+   "meaning": "Как эта фигура из-за старости и болезненного цвета неприятна на вид, так и чума из-за гнусного и тоскливого общего вида ужасна и отвратительна; жёлтая кожа показывает заражение тел, ведь этот цвет бывает только у тех, кто нездоров телом; облака показывают, что чума — собственное действие неба и дурно устроенного воздуха; серый цвет — тот цвет, который виден в небе во время мора; шкуры многих животных означают смертность, так как вред от этого заражения воздуха ощущают не только люди, но и звери, которые в жизни зависят от них; бич показывает, что чума одинаково бьёт и хлещет каждого, не щадя ни возраста, ни пола, ни званий, ни достоинств, ни чего-либо иного, ради чего люди обычно из человеческого уважения сдерживаются в наказании",
+   "what_en": "A woman, old, emaciated and frightening, of yellow complexion, dishevelled, with a wreath of dark clouds on her head, dressed in grey, sprinkled with humours and vapours of a sallow yellow colour, seated on some skins of lambs, sheep and other animals, with a scourge with its cords gathered together, bloody, in her hand",
+   "meaning_en": "Just as this figure is unpleasant to look at because of her old age and emaciated colour, so plague, because of its ugly and gloomy appearance everywhere, is horrible and detestable; the yellow complexion shows the infection of bodies, this colour being found only in those who are in poor bodily health; the clouds show that plague is the proper effect of the sky and of ill-conditioned air; grey is the colour that appears in the sky in time of pestilence; the skins of many animals signify mortality, since not only men but also the beasts, which depend on them for their living, suffer harm from this infection of the air; the scourge shows that plague strikes and lashes everyone equally, sparing neither age, nor sex, nor rank, nor dignity, nor any other thing for which human respect is usually kept in punishment",
+   "what_frtrans": "Une femme vieille, maigre et effrayante, au teint jaune, échevelée, avec une guirlande de nuées sombres sur la tête, vêtue de gris, parsemé d'humeurs et de vapeurs d'un jaune sale, assise sur des peaux d'agneaux, de brebis et d'autres animaux, avec un fouet aux cordes rassemblées, ensanglantées, à la main",
+   "meaning_frtrans": "Comme cette figure est déplaisante à voir par sa vieillesse et sa couleur maigre, ainsi la peste, par son aspect général laid et mélancolique, est horrible et détestable ; le teint jaune montre l'infection des corps, cette couleur ne se trouvant que chez ceux qui sont peu sains de corps ; les nuées montrent que la peste est un effet propre du ciel et de l'air en mauvais état ; le gris est la couleur qui apparaît dans le ciel en temps de pestilence ; les peaux de nombreux animaux signifient la mortalité, car cette infection de l'air nuit non seulement aux hommes, mais aussi aux bêtes qui, pour vivre, dépendent d'eux ; le fouet montre que la peste frappe et fouette également chacun, n'épargnant ni l'âge, ni le sexe, ni les rangs, ni les dignités, ni quoi que ce soit d'autre pour quoi l'on a coutume de retenir dans le châtiment le respect humain"
+  }
+ ],
+ "motifs": [
+  "wolf",
+  "veil",
+  "loose-hair",
+  "wreath",
+  "cloud",
+  "scourge",
+  "headband",
+  "breast",
+  "lamb",
+  "sheep"
+ ],
+ "proposals": [],
+ "notes": "lamb, sheep — только шкуры, на которых сидит фигура"
+}

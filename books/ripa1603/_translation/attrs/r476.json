@@ -1,0 +1,46 @@
+{
+ "id": "r476",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Мужчина, одетый в чёрное, с головным убором, полным косточек персика, с множеством шипов на одежде, обращённых остриями к телу",
+   "meaning": "Косточки персика показывают: как они разделены многими разными желобками, хотя сделаны из плотного и твёрдого вещества, так и наша душа, хотя она бессмертна, разделена мыслями на разные части; шипы показывают, что мысли колют и мучают душу, как шипы мучают и терзают тело человека, давая ему повод к меланхолии, которая отмечена чёрным цветом одежды",
+   "what_en": "A man dressed in black, with a headdress full of peach stones, with many thorns on his garment turned with their points towards the flesh",
+   "meaning_en": "The peach stones show that, just as they are divided by many and various little channels, although they are of solid and hard matter, so our soul, although it is immortal, is nevertheless divided by thoughts into various parts; the thorns reveal that thoughts prick and torment the spirit no differently from the way thorns torment and afflict a man's body, giving him occasion for melancholy, which is noted in the black colour of the garment",
+   "what_frtrans": "Un homme vêtu de noir, avec une coiffure pleine de noyaux de pêche, avec de nombreuses épines sur le vêtement, tournées pointes vers la chair",
+   "meaning_frtrans": "Les noyaux de pêche montrent que, de même qu'ils sont divisés par de nombreux canaux variés, bien qu'ils soient d'une matière solide et dure, de même est notre âme, laquelle, bien qu'immortelle, est cependant divisée en diverses parties par les pensées ; les épines manifestent que les pensées piquent et tourmentent l'âme tout comme les épines tourmentent et affligent le corps de l'homme, lui donnant occasion de mélancolie, que l'on note dans la couleur noire du vêtement"
+  },
+  {
+   "src_par": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "what": "Старик, бледный, худой и меланхоличный, одетый в переливчатое, с волосами, поднятыми вверх, с парой крыльев на голове и на плечах, с щекой, опирающейся на левую руку, с совсем запутанным клубком нити в правой руке, с орлом рядом",
+   "meaning": "Стариком его изображают, потому что мысли глубже врезаны и сильнее в старости, чем в юности; бледен, худ и меланхоличен он потому, что мысли, особенно рождающиеся от неприятности, терзают, изнуряют и истощают человека; переливчатая одежда означает, что мысли различны и что из часа в час их возникает бесконечно много; крылья — мысль есть стремительнейшее движение ума, которое летит мгновенно туда, куда его направляет намерение; волосы, поднятые вверх, и левая рука у щеки — знаки возвышения ума, рождённого покоем тела; клубок запутанной нити подобен мысли, которая, чем больше вращается, тем больше умножается, и порой так запутывается, что лишает надежды распутаться, но порой мысль и даёт решение делам, что показывает и нить, бывшая проводником Тезею; орёл, птица благородная и высокого полёта, показывает благородство мысли",
+   "what_en": "An old man, pale, thin and melancholy, dressed in shot colours, with his hair turned upwards, with a pair of wings on his head and on his shoulders, with his cheek resting on his left hand, with a skein of thread, all tangled, in his right, with an eagle beside him",
+   "meaning_en": "He is represented old because thoughts are more deeply engraved and more powerful in old age than in youth; he is pale, thin and melancholy because thoughts, especially those that arise from some displeasure, cause a man to be afflicted, wasted and consumed by them; the garment of shot colours signifies that thoughts are various and that from one hour to the next infinite numbers of them arise; the wings — thought is a most swift motion of the mind, which flies at once wherever intention turns it; the hair turned upwards and the left hand at the cheek are signs of the elevation of the mind, born of the quiet of the body; the tangle of thread is like thought, which the more it turns round, the more it multiplies and grows greater, and sometimes becomes so entangled that it makes one lose hope of extricating oneself, but sometimes thought gives resolution to affairs, as the thread too shows, which was a guide to Theseus; the eagle, a noble bird of lofty flight, shows the nobility of thought",
+   "what_frtrans": "Un vieillard pâle, maigre et mélancolique, vêtu de changeant, les cheveux relevés vers le haut, avec une paire d'ailes à la tête et aux épaules, la joue appuyée sur la main gauche, avec un écheveau de fil tout embrouillé dans la droite, avec un aigle près de lui",
+   "meaning_frtrans": "On le représente vieux, parce que les pensées sont plus profondément gravées et plus puissantes dans la vieillesse que dans la jeunesse ; il est pâle, maigre et mélancolique, parce que les pensées, surtout celles qui naissent de quelque déplaisir, sont cause que l'homme s'en afflige, s'en macère et s'en consume ; le vêtement changeant signifie que les pensées sont diverses et que d'une heure à l'autre il en surgit d'infinies ; les ailes — la pensée est un mouvement très rapide de l'esprit, qui vole aussitôt là où l'intention le tourne ; les cheveux relevés vers le haut et la main gauche à la joue sont des signes de l'élévation de l'esprit, née du repos du corps ; l'écheveau de fil embrouillé est semblable à la pensée, laquelle, plus elle tourne, plus elle se multiplie et grandit, et parfois s'embrouille de telle sorte qu'elle fait perdre l'espoir de se démêler, mais parfois la pensée donne une solution aux affaires, ce que montre aussi le fil, qui fut le guide de Thésée ; l'aigle, oiseau noble et de grand vol, montre la noblesse de la pensée"
+  }
+ ],
+ "motifs": [
+  "peach",
+  "thorns",
+  "wing",
+  "hand-on-cheek",
+  "thread",
+  "eagle"
+ ],
+ "proposals": [],
+ "notes": "peach: в тексте только косточки персика, не плод"
+}

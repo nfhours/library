@@ -1,0 +1,23 @@
+{
+ "id": "r500",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Юноша простой и природной красоты, со свирелью в руке, в сапожках со штрипками, чтобы показать обнажённую ступню, с надписью над ним «Pastorum carmina ludo»",
+   "meaning": "Сапожки со штрипками — чтобы показать обнажённую ступню; надпись: «Играю песни пастухов»",
+   "what_en": "A young man of simple and natural beauty, with a syrinx in his hand, wearing buskins with stirrup straps, so that he shows his bare foot, with the words “Pastorum carmina ludo” above",
+   "meaning_en": "The buskins with stirrup straps are so that he shows his bare foot; the words: “I play the songs of shepherds”",
+   "what_frtrans": "Un jeune homme d'une beauté simple et naturelle, avec une syrinx à la main, chaussé de brodequins à étrier afin de montrer le pied nu, avec les paroles « Pastorum carmina ludo » au-dessus",
+   "meaning_frtrans": "Les brodequins à étrier sont pour montrer le pied nu ; les paroles : « Je joue des chants de bergers »"
+  }
+ ],
+ "motifs": [
+  "panpipes",
+  "boots",
+  "barefoot"
+ ],
+ "proposals": [],
+ "notes": "barefoot: ступня видна при сапожках"
+}

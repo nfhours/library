@@ -1,0 +1,41 @@
+{
+ "id": "r495",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Женщина с большим лицом и лбом, с толстым носом, с тонкими ногами, сидящая на земле",
+   "meaning": "По Ариосто, Леность сидит на земле, не может ходить и плохо держится на ногах",
+   "what_en": "A woman with a large face and forehead and a thick nose, with thin legs, seated on the ground",
+   "meaning_en": "According to Ariosto, Laziness sits on the ground, cannot walk and hardly keeps upright on her feet",
+   "what_frtrans": "Une femme au visage et au front grands, au gros nez, aux jambes minces, assise à terre",
+   "meaning_frtrans": "Selon l'Arioste, l'Indolence est assise à terre, ne peut marcher et se tient mal sur ses pieds"
+  },
+  {
+   "src_par": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "what": "Женщина с распущенными волосами, с опущенной головой, одетая в жалкую и рваную одежду, сидящая, с обеими руками, спрятанными за пазухой, и с ногами одна на другой, с лежащим рядом ослом или черепахой",
+   "meaning": "Название «ленивый» есть эпитет зимы, а Леность — её родственная дочь: как тепло в человеческих телах есть причина движения и быстрых действий, так холод производит неподвижность, оцепенение и медлительность; опущенная голова, сидение, положение рук и ног: так египтяне (по Пьерио Валериано, кн. 35) представили леность, желая означить, что ленивый человек словно неподвижен и лишён всякого рода доброго дела; растрёпанные волосы и жалкая, рваная одежда означают несчастное положение лености: ленивый человек всегда беден, низок и ничего не стоит духом и телом, потому что не приобретает ни добродетели, ни богатства, ни чести (по Гесиоду); осёл, потому что многие считают это животное весьма ленивым (Пьерио, кн. 12); то же означает и черепаха (Пьерио, кн. 28)",
+   "what_en": "A woman dishevelled, with her head bowed, dressed in a mean and torn garment, seated, with both hands covered in her bosom and one foot over the other, with an ass lying beside her, or else a tortoise",
+   "meaning_en": "The name of “lazy” is an epithet of winter, and Laziness is its collateral daughter: just as heat in human bodies is the cause of movement and of swift actions, so cold produces immobility, stupidity and slowness; the bowed head, the sitting, the hands and feet: the Egyptians (according to Pierio Valeriano, book 35) represented laziness in this form, wishing to signify that the lazy man is as if immobile and deprived of every kind of good action; the dishevelled head and the mean, torn dress denote the unhappy condition of laziness: the lazy man is always poor in himself, mean and of no worth, in spirit as in body, because he acquires neither virtue, nor riches, nor honour (according to Hesiod); the ass, this animal being reputed by many to be very lazy (Pierio, book 12); the tortoise signifies it too (Pierio, book 28)",
+   "what_frtrans": "Une femme échevelée, qui tient la tête inclinée, vêtue d'un habit vil et déchiré, assise, avec les deux mains couvertes dans son sein et les pieds l'un sur l'autre, avec un âne couché près d'elle, ou bien une tortue",
+   "meaning_frtrans": "La dénomination de « paresseux » est une épithète de l'hiver, et l'Indolence est sa fille collatérale : de même que la chaleur dans les corps humains est cause du mouvement et des actions promptes, ainsi le froid produit l'immobilité, la stupidité et la lenteur ; la tête inclinée, la position assise, les mains et les pieds : les Égyptiens (selon Pierio Valeriano, livre XXXV) la représentèrent sous cette forme, voulant signifier que l'homme paresseux est comme immobile et privé de toute sorte de bonne action ; la tête échevelée et l'habit vil et déchiré dénotent la condition malheureuse de l'indolence : l'homme paresseux est de lui-même toujours pauvre, vil et sans aucun prix, tant pour l'âme que pour le corps, parce qu'il n'acquiert ni vertu, ni richesses, ni honneur (selon Hésiode) ; l'âne, cet animal étant tenu par beaucoup pour très paresseux (Pierio, livre XII) ; la tortue le signifie aussi (Pierio, livre XXVIII)"
+  }
+ ],
+ "motifs": [
+  "loose-hair",
+  "bowed-head",
+  "hidden-hands",
+  "donkey",
+  "tortoise"
+ ],
+ "proposals": [],
+ "notes": "Первый вариант (стихи Ариосто) — только облик, толкования нет."
+}
