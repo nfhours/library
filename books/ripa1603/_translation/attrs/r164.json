@@ -1,0 +1,27 @@
+{
+ "id": "r164",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "what": "Матрона почтенного вида, увенчанная оливой, с циркулем в левой руке и жезлом в правой, с рулём рядом",
+   "meaning": "Жезл означает власть господина над его слугами; руль показывает заботу и управление, которые должен иметь отец о детях, чтобы в море юношеских услад они не уклонились от пути добродетелей; венок из оливы показывает, что хороший хозяин дома непременно должен сохранять мир в своём доме; циркуль учит, насколько каждый должен соразмерять свои силы и сообразно им вести себя как в расходах, так и в прочем, для содержания своей семьи и её продолжения, посредством меры; матрона — потому что этому возрасту подобает управление домом благодаря опыту в делах мира",
+   "what_en": "A matron of venerable aspect, crowned with olive, with a pair of compasses in her left hand and a rod in her right, and a rudder beside her",
+   "meaning_en": "The rod signifies the command that the master has over his servants; the rudder shows the care and guidance that the father must give to his children, so that in the sea of youthful delights they may not turn aside from the course of the virtues; the wreath of olive shows that the good householder must necessarily keep peace in his house; the compasses teach how much each person must measure his strength and govern himself accordingly, both in spending and in other things, for the maintenance of his family and its perpetuity, by means of measure; she is depicted as a matron, as if that age were suited to the government of the house, because of the experience she has of the things of the world",
+   "what_frtrans": "Une matrone d'aspect vénérable, couronnée d'olivier, avec un compas dans la main gauche et une baguette dans la droite, et un gouvernail à côté d'elle",
+   "meaning_frtrans": "La baguette signifie l'empire qu'a le maître sur ses serviteurs ; le gouvernail montre le soin et la direction que le père doit avoir de ses fils, afin que, dans la mer des délices de la jeunesse, ils ne détournent pas leur cours des vertus ; la guirlande d'olivier montre que le bon maître de maison doit nécessairement maintenir la paix dans sa demeure ; le compas enseigne combien chacun doit mesurer ses forces et se gouverner selon elles, tant dans la dépense que dans les autres choses, pour le maintien de sa famille et sa perpétuité, au moyen de la mesure ; on la représente matrone, comme si le gouvernement de la maison convenait à cet âge, par l'expérience qu'il a des choses du monde"
+  }
+ ],
+ "motifs": [
+  "olive-crown",
+  "compass",
+  "wand",
+  "rudder"
+ ],
+ "proposals": [],
+ "notes": "bacchetta = wand (RU жезл; EN rod; FR baguette)"
+}

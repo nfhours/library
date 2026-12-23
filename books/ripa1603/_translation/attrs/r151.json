@@ -1,0 +1,24 @@
+{
+ "id": "r151",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Женщина в красной одежде, со шпорой в правой руке и с часами в левой",
+   "meaning": "Прилежание — действенное желание сделать что-либо, чтобы увидеть завершение; часы и шпора показывают два следствия прилежания: выигранное время и стимул, которым и другие побуждаются делать то же; время измеряет прилежание, а шпора порождает его",
+   "what_en": "A woman dressed in red, with a spur in her right hand and a clock in her left",
+   "meaning_en": "Diligence is an effective desire to do something in order to see its end; the clock and the spur show the two effects of diligence: time gained and the goad by which others are incited to do the same; time is what measures diligence, and the spur what makes it arise",
+   "what_frtrans": "Une femme vêtue de rouge, avec un éperon dans la main droite et une horloge dans la gauche",
+   "meaning_frtrans": "La diligence est un désir efficace de faire quelque chose pour en voir la fin ; l'horloge et l'éperon montrent les deux effets de la diligence : le temps gagné et l'aiguillon par lequel les autres sont incités à faire de même ; le temps est ce qui mesure la diligence, et l'éperon ce qui la fait naître"
+  }
+ ],
+ "motifs": [
+  "spur",
+  "clock"
+ ],
+ "proposals": [],
+ "notes": ""
+}

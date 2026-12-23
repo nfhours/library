@@ -1,0 +1,49 @@
+{
+ "id": "r162",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Женщина, одетая в золото, с пылающим пламенем в левой руке, несколько опущенным, для нагого мальчика, зажигающего от него свечу, указывающая мальчику прямую дорогу посреди великой тьмы",
+   "meaning": "Золотая одежда подобна чистоте учёности, в которой ищут обнажённую истину, показывая вместе с тем её цену; пламя в руке, несколько опущенное, есть свет знания, сообщаемый более слабому и менее способному разуму, ещё погружённому в вещи чувственные и материальные; приноравливаясь к его невысокому уровню, учёность указывает мальчику добрый путь истины и отводит его от пропасти заблуждения, которое пребывает в густой тьме общего невежества толпы; учёность уподобляется пламени, потому что указывает душе дорогу, оживляет её и не теряет своего света, зажигая другой огонь",
+   "what_en": "A woman dressed in gold, with a burning flame in her left hand, somewhat low, for a naked boy lighting a candle from it, and showing the boy a straight road in the midst of a great darkness",
+   "meaning_en": "The garment of gold represents the purity of learning, in which naked truth is sought, its worth being shown at the same time; the flame in the hand, somewhat low, is the light of knowledge communicated to the weaker and less capable intellect, still wrapped up in sensible and material things; adapting itself to this lowliness, learning shows the boy the good way of truth, keeping him from the precipice of error that lies in the dark shadows of the common ignorance of the crowd; learning is likened to a flame, because it shows the road to the soul, gives it life, and loses none of its light in kindling another fire",
+   "what_frtrans": "Une femme vêtue d'or, avec une flamme ardente dans la main gauche, un peu abaissée, pour un jeune garçon nu qui y allume une chandelle, et montrant au garçon un chemin droit au milieu d'une grande obscurité",
+   "meaning_frtrans": "Le vêtement d'or ressemble à la pureté de la doctrine, dans laquelle on cherche la vérité nue, en montrant en même temps son prix ; la flamme dans la main, un peu abaissée, est la lumière du savoir, communiquée à l'intellect plus faible et moins capable, encore enveloppé dans les choses sensibles et matérielles ; s'accommodant à sa bassesse, la doctrine montre au garçon le bon chemin de la vérité, en l'écartant du précipice de l'erreur, qui se tient dans les sombres ténèbres de l'ignorance commune du vulgaire ; la doctrine est assimilée à la flamme, parce qu'elle enseigne le chemin à l'âme, la vivifie, et ne perd pas sa lumière en allumant un autre feu"
+  },
+  {
+   "src_par": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "what": "Женщина зрелых лет, одетая в фиолетовое, сидящая с распростёртыми руками, словно желающая обнять другого, со скипетром в правой руке, на верху которого солнце, с раскрытой книгой на коленях, под множеством росы, падающей с ясного неба",
+   "meaning": "Зрелый возраст показывает, что учёность приобретается не без долгого времени; фиолетовый цвет означает важность, которая есть украшение учёности; раскрытая книга и распростёртые руки равно обозначают, что учёность сама по себе в высшей степени щедра; скипетр с солнцем — знак власти, которую имеет учёность над ужасами ночи невежества; падение множества росы с неба обозначает учёность по свидетельству египтян (Гораполлон): как роса размягчает молодые растения, а старые делает твёрдыми, так учёность, с их собственного согласия, обогащает собой гибкие умы, а других, от природы невежественных, оставляет в стороне",
+   "what_en": "A mature woman, dressed in violet, seated with her arms open, as if wishing to embrace others, with a sceptre in her right hand, at the top of which is a sun, with an open book in her lap, beneath a great quantity of dew falling from the clear sky",
+   "meaning_en": "The mature age shows that learning is not acquired without much time; the colour violet signifies gravity, which is an ornament of learning; the open book and the open arms likewise denote that learning is most liberal of itself; the sceptre with the sun is a sign of the dominion that learning has over the horrors of the night of ignorance; the falling of a great quantity of dew from heaven denotes learning, according to the authority of the Egyptians (Horapollo): for just as dew softens young plants and hardens old ones, so learning enriches with itself, by their own consent, pliant minds, and leaves aside others that are ignorant by nature",
+   "what_frtrans": "Une femme d'âge mûr, vêtue de violet, assise, les bras ouverts, comme si elle voulait embrasser autrui, avec un sceptre dans la main droite, au sommet duquel il y a un soleil, avec un livre ouvert sur les genoux, sous une grande quantité de rosée tombant du ciel serein",
+   "meaning_frtrans": "L'âge mûr montre que ce n'est pas sans beaucoup de temps que l'on apprend les doctrines ; la couleur violette signifie la gravité, qui est l'ornement de la doctrine ; le livre ouvert et les bras ouverts dénotent pareillement que la doctrine est très libérale d'elle-même ; le sceptre avec le soleil est l'indice de l'empire qu'a la doctrine sur les horreurs de la nuit de l'ignorance ; la chute du ciel d'une grande quantité de rosée note la doctrine, selon l'autorité des Égyptiens (Horapollon) : comme la rosée attendrit les jeunes plantes et durcit les vieilles, ainsi la doctrine enrichit d'elle-même, de leur propre consentement, les esprits souples, et laisse de côté d'autres, ignorants par nature"
+  }
+ ],
+ "motifs": [
+  "flame",
+  "candle",
+  "child",
+  "road",
+  "open-arms",
+  "sceptre",
+  "sun",
+  "book",
+  "dew"
+ ],
+ "proposals": [
+  "road"
+ ],
+ "notes": "gold garment: мотив gold не ставил (одежда)"
+}

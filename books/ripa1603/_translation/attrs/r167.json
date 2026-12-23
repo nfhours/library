@@ -1,0 +1,59 @@
+{
+ "id": "r167",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Женщина, держащая обеими руками красивый сосуд, полный огня; с одной стороны саламандра посреди огня, с другой феникс, также в пламени, над которым сияющее солнце; или вместо феникса пираллида, животное с перьями",
+   "meaning": "Саламандра — по Плинию, животное, подобное ящерице, усеянное звёздами, которое появляется лишь в пору долгих дождей, а в ясную погоду пропадает; оно так холодно, что гасит огонь, если коснётся его, не иначе чем лёд; говорят также, что оно живёт в огне и скорее гасит его, чем получает от него какой-либо вред (Аристотель); пираллида — по Плинию и Томаи — живёт, пока находится в огне, а когда огонь гаснет, летит недалеко и тотчас умирает",
+   "what_en": "A woman holding with both hands a handsome vase full of fire; on one side a salamander in the midst of a fire, on the other a phoenix, likewise in a flame, above which is a resplendent sun; or in place of the phoenix the pyrallis, an animal with feathers",
+   "meaning_en": "The salamander, according to Pliny, is an animal like the lizard, full of stars, which never comes except in time of long rains, and in fair weather is gone; it is so cold that it puts out the fire it touches, no differently than ice would; it is also said to live in the fire, and rather extinguishes it than receives any harm from it (Aristotle); the pyrallis, according to Pliny and Tomai, lives as long as it stays in the fire; when the fire is put out, it flies a short distance away and dies at once",
+   "what_frtrans": "Une femme tenant des deux mains un beau vase plein de feu ; d'un côté une salamandre au milieu d'un feu, de l'autre un phénix également dans une flamme, au-dessus de laquelle brille un soleil resplendissant ; ou bien, à la place du phénix, la pyrallis, animal à plumes",
+   "meaning_frtrans": "La salamandre, selon Pline, est un animal semblable au lézard, plein d'étoiles, qui ne vient jamais qu'au temps des longues pluies, et manque par temps serein ; il est si froid qu'il éteint le feu qu'il touche, non autrement que ne le ferait la glace ; l'on dit aussi qu'il se tient et vit dans le feu, et plutôt l'éteint qu'il n'en reçoit aucun dommage (Aristote) ; la pyrallis, selon Pline et Tomai, vit autant qu'elle reste dans le feu, et, quand celui-ci s'éteint, vole peu loin et meurt aussitôt"
+  },
+  {
+   "src_par": [
+    6,
+    7
+   ],
+   "what": "Отрок нагой, живого цвета, с красным покрывалом наискось, по-разному складывающимся в форме пламени, с лысой головой и одним пучком волос, торчащим вверх, с кругом с образом Луны над головой, с одной ногой, повисшей в воздухе, и с ветрами, дующими под подошвами его ног, под областью огня",
+   "meaning": "Круг с образом Луны над головой показывает, что эта стихия занимает среди стихий высшее место; нога, повисшая в воздухе, показывает её лёгкость",
+   "what_en": "A naked youth of lively colour, with a red veil across his body, folded in various ways in the form of flame, with a bald head and a single tuft of hair standing upward, with a circle with the image of the Moon above the head, with one foot suspended in the air, and with the winds blowing beneath the soles of his feet, beneath the region of fire",
+   "meaning_en": "The circle with the image of the Moon above the head shows that this one among the elements has the highest place; the foot suspended in the air shows its lightness",
+   "what_frtrans": "Un adolescent nu, d'une couleur vive, avec un voile rouge en travers, se pliant diversement en forme de flamme, avec la tête chauve et une seule touffe de cheveux dressée vers le haut, avec un cercle avec l'image de la Lune au-dessus de la tête, avec un pied suspendu en l'air, et avec les vents qui soufflent sous la plante de ses pieds, sous la région du feu",
+   "meaning_frtrans": "Le cercle avec l'image de la Lune au-dessus de la tête montre que cet élément, parmi les éléments, a la place supérieure ; le pied suspendu en l'air montre sa légèreté"
+  },
+  {
+   "src_par": [
+    9
+   ],
+   "what": "Женщина с горящим на голове фениксом, с молнией Юпитера в правой руке, с искрами, сверкающими все до одной, одетая в красное",
+   "meaning": "В тексте не толкуется",
+   "what_en": "A woman with the phoenix on her head, which burns, with the thunderbolt of Jupiter in her right hand, with all its sparks sparkling, dressed in red",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Une femme avec le phénix sur la tête, qui brûle, avec la foudre de Jupiter dans la main droite, avec les étincelles toutes scintillantes, vêtue de rouge",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "fire-vessel",
+  "salamander",
+  "phoenix",
+  "sun",
+  "flame",
+  "pyralis",
+  "veil",
+  "circle",
+  "moon",
+  "wind",
+  "lightning",
+  "nudity"
+ ],
+ "proposals": [
+  "wind"
+ ],
+ "notes": "forelock — «лысая голова с одним пучком волос вверх» (вариант 2) не то же, что чёлка спереди и лысина сзади; не привязан"
+}

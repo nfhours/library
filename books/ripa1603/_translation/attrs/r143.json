@@ -1,0 +1,29 @@
+{
+ "id": "r143",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "what": "Сидящая женщина с распущенными волосами, в разорванной серой одежде, которая больше тянет к белому, чем к чёрному, с руками на коленях и опущенной головой, а рядом с ней овца",
+   "meaning": "Распущенные волосы показывают медлительность и леность в делах; руки на коленях — потому что нерадивый человек вял и ленив и непригоден ко всем занятиям, требующим усердия; разорванная одежда представляет нищету и бедствие, которые настигают тех, кто по нерадивости не умеет распорядиться собой; голова опущена, потому что нерадивый не смеет поднять голову в сравнении с другими людьми и идти путём похвалы, которая состоит в совершении трудных дел; овца очень глупа и не умеет принять решение ни в каком случае, как сказал Данте",
+   "what_en": "A seated woman with dishevelled hair, in a torn grey dress that tends more towards white than black, with her hands on her knees and her head bowed, and beside her a sheep",
+   "meaning_en": "Dishevelled hair shows slowness and sluggishness in working; the hands on the knees, because the shiftless man is slow and sluggish and unfit for all pursuits of industry; the torn dress represents the poverty and hardship that befall those who through shiftlessness do not know how to manage themselves; the head is bowed because the shiftless man does not dare to raise his head in comparison with other men, nor to walk on the path of praise, which consists in doing difficult things; the sheep is very stupid and does not know how to take a decision in any event, as Dante said",
+   "what_frtrans": "Une femme assise aux cheveux épars, dans un vêtement gris déchiré tirant plus sur le blanc que sur le noir, les mains sur les genoux et la tête basse, et à côté d'elle une brebis",
+   "meaning_frtrans": "Les cheveux épars montrent la lenteur et la paresse dans l'action ; les mains sur les genoux, parce que l'homme de peu est lent et paresseux et incapable de toutes les activités industrieuses ; le vêtement déchiré représente la pauvreté et la gêne qui surviennent à ceux qui, par fainéantise, ne savent pas se conduire ; la tête est penchée parce que l'homme de peu n'ose pas lever la tête, en comparaison des autres hommes, ni marcher sur le chemin de la louange, qui consiste dans l'accomplissement de choses difficiles ; la brebis est très stupide et ne sait prendre de parti dans aucune circonstance, comme l'a dit Dante"
+  }
+ ],
+ "motifs": [
+  "loose-hair",
+  "bowed-head",
+  "sheep"
+ ],
+ "proposals": [
+  "sheep"
+ ],
+ "notes": ""
+}

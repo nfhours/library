@@ -1,0 +1,41 @@
+{
+ "id": "r139",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Женщина с красным лицом и в красной одежде, с устрашающим взглядом, с соловьём на макушке, обеими руками душащая мальчика в пелёнках",
+   "meaning": "Красная одежда показывает, что все её мысли кровавы; соловей указывает на басню о Прокне и Филомеле, истинный признак жестокости; величайшее следствие жестокости — убивать того, кто никому не вредит, но невинен в малейшем преступлении",
+   "what_en": "A woman with a red face and in a red dress, with a frightening gaze, with a nightingale on top of her head, choking with both hands a boy in swaddling clothes",
+   "meaning_en": "The red dress shows that all her thoughts are bloody; the nightingale alludes to the fable of Procne and Philomela, a true sign of cruelty; the greatest effect of cruelty is to kill someone who harms no one, but is innocent of even the smallest crime",
+   "what_frtrans": "Une femme au visage rouge et au vêtement rouge, au regard effrayant, avec un rossignol sur le sommet de la tête, étouffant des deux mains un jeune garçon dans ses langes",
+   "meaning_frtrans": "Le vêtement rouge montre que toutes ses pensées sont sanguinaires ; par le rossignol on fait allusion à la fable de Procné et de Philomèle, véritable indice de cruauté ; le plus grand effet de la cruauté est de tuer celui qui ne nuit à personne et qui est innocent du moindre délit"
+  },
+  {
+   "src_par": [
+    6,
+    7,
+    8
+   ],
+   "what": "Смеющаяся женщина в одежде цвета ржавчины, с крупным алмазом посередине груди, стоящая, упёршись руками в бока, глядящая на пожар домов и на убийство мальчиков, валяющихся в собственной крови",
+   "meaning": "Жестокость — твёрдость души, при которой радуются бедам других, и потому ей изображают алмаз, камень самый твёрдый, которого за эту твёрдость очень прославляют поэты, когда говорят о жестокости женщин; пожар и убийство, на которые она глядит с весёлым лицом, — величайшие признаки жестокости",
+   "what_en": "A laughing woman dressed in rust colour, with a large diamond in the middle of her breast, standing with her hands resting on her hips, gazing at a burning of houses and at the slaughter of boys rolling in their own blood",
+   "meaning_en": "Cruelty is a hardness of spirit that makes one rejoice in the calamities of others, and so she is given the diamond, a very hard stone which, because of its hardness, is much celebrated by the poets on the subject of the cruelty of women; the fire and the slaughter, which she watches with a cheerful face, are the greatest signs of cruelty",
+   "what_frtrans": "Une femme riante, vêtue de couleur de rouille, avec un gros diamant au milieu de la poitrine, debout, les mains appuyées sur les hanches, regardant un incendie de maisons et le massacre de jeunes garçons qui se roulent dans leur propre sang",
+   "meaning_frtrans": "La cruauté est une dureté de l'âme qui fait se réjouir des calamités d'autrui, et c'est pourquoi on la représente avec le diamant, pierre très dure que sa dureté fait très célébrer par les poètes à propos de la cruauté des femmes ; l'incendie et le massacre qu'elle regarde d'un visage joyeux sont les plus grands signes de cruauté"
+  }
+ ],
+ "motifs": [
+  "nightingale",
+  "child",
+  "diamond",
+  "hand-on-hip"
+ ],
+ "proposals": [
+  "diamond"
+ ],
+ "notes": "flame (пожар домов) — фигура лишь глядит на пожар; не привязан"
+}

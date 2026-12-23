@@ -1,0 +1,31 @@
+{
+ "id": "r144",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "what": "Женщина с высунутым изо рта языком, в шкуре дикобраза, с обнажёнными руками и ногами, с вытянутым указательным пальцем правой руки, с пучком павлиньих перьев в левой, опирающаяся этой рукой на осла, который стоит с поднятой головой, скаля зубы и показывая их",
+   "meaning": "Насмешка — когда человек обращает в шутку чужое зло и недостаток ради собственного удовольствия, довольный тем, что провинившийся почувствует стыд; высунутый язык — знак, что кем-то мало дорожат, и потому природа учит этому детей; шкура дикобраза колюча и показывает, что насмешник без оружия подобен дикобразу, который колет того, кто к нему приближается; палец — потому что главная забота насмешника замечать чужие несовершенства; павлиньи перья — в память о гордыне павлина, считающего себя прекраснее всех, ведь нет никого, кто смеялся бы над чужими дурными нравами и не признавал бы те же нравы далёкими от самого себя; осла в таком виде использовали для этой цели древние, как свидетельствует Пьерио Валериано",
+   "what_en": "A woman with her tongue out of her mouth, dressed in porcupine skin, with bare arms and feet, with the index finger of her right hand extended, with a bunch of peacock feathers in her left, resting that hand on a donkey, which stands with its head raised, grinning and showing its teeth",
+   "meaning_en": "Derision is when a man takes the evil and defect of another as a jest, satisfying himself for his own pleasure that the offender should feel shame for it; sticking the tongue out is a sign that little account is taken of someone, and so nature teaches children to do it; the skin of a porcupine is spiny and shows that without weapons the derider is like the porcupine, which pricks whoever comes near it; the finger, because the derider's chief thought is to note the imperfections of others; the peacock's feathers are in memory of the pride of the peacock, which considers itself the most beautiful of all, because there is no one who laughs at the bad habits of others who does not see those same habits as far removed from himself; the donkey was used by the ancients in this manner for this purpose, as Pierio Valeriano bears witness",
+   "what_frtrans": "Une femme avec la langue hors de la bouche, vêtue d'une peau de porc-épic, les bras et les pieds nus, l'index de la main droite tendu, avec un bouquet de plumes de paon dans la gauche, appuyant cette main sur un âne qui se tient la tête haute, ricanant et montrant les dents",
+   "meaning_frtrans": "La dérision est lorsque l'homme prend en plaisanterie le mal et le défaut d'autrui, se satisfaisant pour son propre plaisir que le coupable en ressente de la honte ; tirer la langue est le signe qu'on tient quelqu'un en peu de cas, et c'est pourquoi la nature l'enseigne aux jeunes garçons ; la peau de porc-épic est épineuse et montre que, sans armes, le moqueur est comme le porc-épic, qui pique celui qui s'en approche ; le doigt, parce que la principale pensée du moqueur est de relever les imperfections d'autrui ; les plumes du paon sont en souvenir de l'orgueil du paon, qui s'estime le plus beau de tous, car il n'y a personne qui rie des mauvaises mœurs d'autrui sans reconnaître ces mêmes mœurs comme éloignées de lui-même ; l'âne, de cette manière, fut employé par les anciens à ce propos, comme en témoigne Pierio Valeriano"
+  }
+ ],
+ "motifs": [
+  "tongue",
+  "porcupine",
+  "barefoot",
+  "pointing-hand",
+  "peacock",
+  "donkey"
+ ],
+ "proposals": [],
+ "notes": "peacock — в тексте только пучок павлиньих перьев; porcupine — только шкура"
+}

@@ -1,0 +1,25 @@
+{
+ "id": "r142",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Вооружённая женщина с обнажённым мечом в правой руке, а рядом с ней дракон",
+   "meaning": "Для хорошей охраны крайне необходимы две вещи: предвидеть опасности и бодрствовать, чтобы они не пришли внезапно, и сила противостоять внешним силам; потому её просто изображают с драконом, которому, по Альциато, поручена охрана вещей, так что он бережёт рощи и священные храмы; доспехи защищают и придают смелость, когда опасность близка",
+   "what_en": "A woman in armour, with a bare sword in her right hand, and beside her a dragon",
+   "meaning_en": "For good safekeeping two things are most necessary: to foresee dangers and to stay awake, so that they do not come unexpectedly, and the power to resist external forces; so she is depicted simply with the dragon, to which, according to Alciato, the guardianship of things has been given, so that it tends groves and sacred temples; the armour defends and gives courage in imminent dangers",
+   "what_frtrans": "Une femme armée, avec une épée nue dans la main droite, et à côté d'elle un dragon",
+   "meaning_frtrans": "Pour la bonne garde, deux choses absolument nécessaires sont requises : prévoir les dangers et rester éveillé, afin qu'ils ne viennent pas à l'improviste, et la puissance de résister aux forces extérieures ; c'est pourquoi on la représente simplement avec le dragon, à qui, selon Alciat, la garde des choses a été confiée, si bien qu'il veille sur les bois et sur les temples sacrés ; les armures défendent et donnent de l'audace dans les dangers proches"
+  }
+ ],
+ "motifs": [
+  "armor",
+  "sword",
+  "dragon"
+ ],
+ "proposals": [],
+ "notes": ""
+}

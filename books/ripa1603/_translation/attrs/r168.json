@@ -1,0 +1,59 @@
+{
+ "id": "r168",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Женщина с поднятыми, развеянными ветром волосами, сидящая на облаках, с красивым павлином в руке, с разными птицами, летающими по воздуху, и с хамелеоном у ног",
+   "meaning": "Павлин — животное, посвящённое Юноне, богине воздуха; хамелеон — животное, которое ничего не ест и не пьёт, но питается воздухом и им живёт (Плиний)",
+   "what_en": "A woman with her hair raised and scattered to the wind, sitting on clouds, with a handsome peacock in her hand, with various birds flying through the air, and with a chameleon at her feet",
+   "meaning_en": "The peacock is an animal consecrated to Juno, goddess of the air; the chameleon is an animal that eats nothing and drinks nothing, but feeds and lives on air alone (Pliny)",
+   "what_frtrans": "Une femme aux cheveux soulevés et épars au vent, assise sur les nuées, avec un beau paon à la main, avec divers oiseaux volant dans l'air, et avec un caméléon aux pieds",
+   "meaning_frtrans": "Le paon est un animal consacré à Junon, déesse de l'air ; le caméléon est un animal qui ne mange rien ni ne boit, mais se nourrit et vit seulement d'air (Pline)"
+  },
+  {
+   "src_par": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "what": "Девушка приятного вида, одетая в белое и прозрачное, прозрачнее, чем у воды, как бы поддерживающая обеими руками круг облаков, который окружает её вокруг одежды, с небесной дугой над облаками, с Солнцем над головой, использующим её волосы вместо лучей, с крыльями за плечами и парусом под босыми ногами; можно изображать и хамелеона",
+   "meaning": "Солнце показывает, что эта стихия прозрачна по своей природе, больше других чувствует и сообщает также блага Солнца; парус показывает, что естественное место воздуха над водами; хамелеон — животное, которое питается воздухом, как пишут и как верят",
+   "what_en": "A young girl of lovely aspect, dressed in white and transparent, more so than that of water, appearing to support with both hands a circle of clouds that surrounds her about the garment, with the celestial arc above the clouds, with the Sun above her head, making use of her tresses for its rays, with wings on her shoulders and a sail beneath her bare feet; one may also depict the chameleon",
+   "meaning_en": "The Sun shows this element to be diaphanous by its nature, to feel more than the others, and also to communicate the benefits of the Sun; the sail shows that its natural place is above the waters; the chameleon is an animal that feeds on air, as is written and believed",
+   "what_frtrans": "Une jeune fille d'aspect gracieux, vêtue de blanc et de transparent, plus que celui de l'eau, semblant soutenir des deux mains un cercle de nuées qui l'entoure autour du vêtement, avec l'arc céleste au-dessus des nuées, avec le Soleil au-dessus de la tête, se servant de sa chevelure en guise de rayons, avec des ailes aux épaules et une voile sous les pieds nus ; on pourra peindre aussi le caméléon",
+   "meaning_frtrans": "Le Soleil montre que cet élément est diaphane de sa nature, qu'il ressent plus que les autres, et qu'il communique aussi les bienfaits du Soleil ; la voile montre que sa situation naturelle est au-dessus des eaux ; le caméléon est un animal qui se nourrit d'air, selon ce que l'on écrit et croit"
+  },
+  {
+   "src_par": [
+    10
+   ],
+   "what": "Женщина, держащая обеими руками радугу, или небесную дугу, с каландрой на голове с распростёртыми крыльями и раскрытым клювом, одетая в очень светлое синее",
+   "meaning": "В тексте не толкуется",
+   "what_en": "A woman holding with both hands the iris, or celestial arc, with a calandra lark on her head with its wings spread and its beak open, dressed in a very bright blue",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Une femme tenant des deux mains l'iris, ou arc céleste, avec une calandre sur la tête aux ailes déployées et au bec ouvert, vêtue de bleu très éclairé",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "loose-hair",
+  "cloud",
+  "peacock",
+  "chameleon",
+  "rainbow",
+  "sun",
+  "wing",
+  "barefoot",
+  "sail",
+  "calandra-lark"
+ ],
+ "proposals": [
+  "sail",
+  "calandra-lark"
+ ],
+ "notes": "«più dell'altro dell'acqua» (вариант 2) прочтено в RU как стихия, в EN и FR как цвет (помета [?1]); в attrs дано нейтрально"
+}

@@ -6259,6 +6259,222 @@
      "тибии"
     ]
    }
+  },
+  {
+   "id": "diamond",
+   "ru": "алмаз",
+   "en": "diamond",
+   "fr": "diamant",
+   "category": "предмет",
+   "parent": "jewel",
+   "children": [],
+   "syn": {
+    "ru": [
+     "бриллиант"
+    ]
+   }
+  },
+  {
+   "id": "sheep",
+   "ru": "овца",
+   "en": "sheep",
+   "fr": "brebis",
+   "category": "животное",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "fire-steel",
+   "ru": "огниво",
+   "en": "fire steel",
+   "fr": "briquet",
+   "category": "предмет",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "кресало"
+    ]
+   }
+  },
+  {
+   "id": "flint",
+   "ru": "кремень",
+   "en": "flint",
+   "fr": "pierre à feu",
+   "category": "предмет",
+   "parent": "stone",
+   "children": []
+  },
+  {
+   "id": "fog",
+   "ru": "туман",
+   "en": "fog",
+   "fr": "brouillard",
+   "category": "небесное",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "knife",
+   "ru": "нож",
+   "en": "knife",
+   "fr": "couteau",
+   "category": "предмет",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "heron",
+   "ru": "цапля",
+   "en": "heron",
+   "fr": "héron",
+   "category": "животное",
+   "parent": "bird",
+   "children": []
+  },
+  {
+   "id": "goad",
+   "ru": "стрекало",
+   "en": "goad",
+   "fr": "aiguillon",
+   "category": "предмет",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "стимул"
+    ]
+   }
+  },
+  {
+   "id": "road",
+   "ru": "дорога",
+   "en": "road",
+   "fr": "chemin",
+   "category": "место и постройка",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "путь",
+     "стезя"
+    ]
+   }
+  },
+  {
+   "id": "wind",
+   "ru": "ветры",
+   "en": "winds",
+   "fr": "vents",
+   "category": "небесное",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "ветер"
+    ]
+   }
+  },
+  {
+   "id": "sail",
+   "ru": "парус",
+   "en": "sail",
+   "fr": "voile",
+   "category": "предмет",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "calandra-lark",
+   "ru": "каландра",
+   "en": "calandra lark",
+   "fr": "calandre",
+   "category": "животное",
+   "parent": "bird",
+   "children": [],
+   "syn": {
+    "ru": [
+     "жаворонок-каландра"
+    ]
+   }
+  },
+  {
+   "id": "reed-wreath",
+   "ru": "венок из тростника",
+   "en": "reed wreath",
+   "fr": "guirlande de roseaux",
+   "category": "предмет",
+   "parent": "wreath",
+   "children": [],
+   "syn": {
+    "ru": [
+     "венок из болотного тростника"
+    ]
+   }
+  },
+  {
+   "id": "coral",
+   "ru": "коралл",
+   "en": "coral",
+   "fr": "corail",
+   "category": "предмет",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "кораллы"
+    ]
+   }
+  },
+  {
+   "id": "city",
+   "ru": "город",
+   "en": "city",
+   "fr": "cité",
+   "category": "место и постройка",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "город на голове"
+    ]
+   }
+  },
+  {
+   "id": "olive-leaf",
+   "ru": "оливковые листья",
+   "en": "olive leaves",
+   "fr": "feuilles d'olivier",
+   "category": "растение",
+   "parent": "leaf",
+   "children": [],
+   "syn": {
+    "ru": [
+     "ожерелье из оливковых листьев"
+    ]
+   }
+  },
+  {
+   "id": "corpse",
+   "ru": "мёртвое тело",
+   "en": "dead body",
+   "fr": "corps mort",
+   "category": "предмет",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "труп",
+     "покойник"
+    ],
+    "en": [
+     "corpse"
+    ],
+    "fr": [
+     "cadavre"
+    ]
+   }
   }
  ]
 }

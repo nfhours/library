@@ -1,0 +1,29 @@
+{
+ "id": "r153",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "what": "Женщина в сером одеянии, тянущем к белому, с ветвью кипариса в левой руке, с кинжалом в груди или с ножом, словно вот-вот падающая, а на земле сломанный циркуль",
+   "meaning": "Серый цвет означает отчаяние; ветвь кипариса показывает, что как это дерево, будучи срублено, не возрождается и от побегов, так человек, отдавшийся отчаянию, угашает в себе всякое семя добродетели и достойных, славных дел; сломанный циркуль показывает, что разум в отчаявшемся иссяк и он больше не пользуется им верно и справедливо, и потому её изображают с ножом в груди",
+   "what_en": "A woman dressed in grey that tends towards white, with a branch of cypress in her left hand, with a dagger in her breast, or a knife, as if almost falling, and on the ground a broken compass",
+   "meaning_en": "The grey colour signifies despair; the branch of cypress shows that, just as this tree, once cut, does not rise again from its shoots, so the man who has given himself over to despair extinguishes in himself every seed of virtue and of worthy and illustrious deeds; the broken compass shows that reason has failed in the desperate man, and that he no longer has its right and just use, and therefore she is represented with the knife in her breast",
+   "what_frtrans": "Une femme vêtue de gris tirant sur le blanc, avec un rameau de cyprès dans la main gauche, avec un poignard dans la poitrine, ou bien un couteau, comme sur le point de tomber, et à terre un compas brisé",
+   "meaning_frtrans": "La couleur grise signifie le désespoir ; le rameau de cyprès montre que, comme cet arbre, une fois coupé, ne renaît pas, pas même de rejets, de même l'homme livré en proie au désespoir éteint en soi toute semence de vertu et d'actions dignes et illustres ; le compas brisé montre que la raison a fait défaut chez le désespéré et qu'il n'en a plus l'usage droit et juste, et c'est pourquoi on la représente avec le couteau dans la poitrine"
+  }
+ ],
+ "motifs": [
+  "cypress-branch",
+  "dagger",
+  "knife",
+  "compass"
+ ],
+ "proposals": [
+  "knife"
+ ],
+ "notes": ""
+}

@@ -1,0 +1,26 @@
+{
+ "id": "r155",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "Мужчина в одежде цвета медянки, держащий в левой руке цаплю и ласкающий её правой, а рядом с ним свинья, топчущая розы и цветы",
+   "meaning": "Цвет одежды означает злобность ума, которая есть корень презрения к добродетели и любви к пороку; это ясно показывают ласки, какие он оказывает цапле, птице, полной обмана и бесчисленных пороков; свинью, топчущую розы, рисовали по обычаю египтяне, когда хотели изобразить человека дурных нравов; Священное Писание ставит розы и другие благовония как знак чистоты жизни и нравов",
+   "what_en": "A man dressed in the colour of verdigris, with a heron in his left hand which he caresses with his right, and beside him a pig trampling roses and flowers",
+   "meaning_en": "The colour of the dress signifies malignity of mind, which is the root of contempt for virtue and of loving vice, as is clearly shown by the caresses he gives the heron, a bird full of deceit and of infinite vices; the pig trampling roses is after the custom of the Egyptians, when they wished to represent an ill-mannered man; Holy Scripture sets roses and other fragrances for sincerity of life and manners",
+   "what_frtrans": "Un homme vêtu de couleur de vert-de-gris, avec un héron dans la main gauche qu'il caresse de la droite, et à côté de lui un porc qui foule aux pieds des roses et des fleurs",
+   "meaning_frtrans": "La couleur du vêtement signifie la malignité de l'esprit, qui est la racine du mépris de la vertu et de l'amour du vice, ce qui se montre clairement par les caresses qu'il fait au héron, oiseau plein de tromperie et d'une infinité de vices ; le porc qui foule aux pieds des roses est selon l'usage des Égyptiens, lorsqu'ils voulaient représenter un homme de mauvaises mœurs ; l'Écriture sainte place les roses et d'autres parfums pour la sincérité de la vie et des mœurs"
+  }
+ ],
+ "motifs": [
+  "heron",
+  "pig",
+  "rose"
+ ],
+ "proposals": [
+  "heron"
+ ],
+ "notes": ""
+}

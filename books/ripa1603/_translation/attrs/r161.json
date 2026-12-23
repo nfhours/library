@@ -1,0 +1,26 @@
+{
+ "id": "r161",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "Мужчина, сидящий на льве, у которого во рту узда, с этой уздой в одной руке и со стрекалом, колющим льва, в другой",
+   "meaning": "Лев у древних египтян изображал дух и его силу; мужчина, изображённый таким образом (по Пьерио Валериано), показывает, что разум должен держать узду над духом там, где тот слишком дерзок, и колоть его там, где он оказывается медлителен и сонлив",
+   "what_en": "A man seated on a lion that has a bridle in its mouth, with the bridle in one hand and in the other a goad pricking the lion",
+   "meaning_en": "Among the ancient Egyptians the lion was represented as the spirit and its strength; a man depicted in this manner (according to Pierio Valeriano) shows that reason must hold the bridle on the spirit when it is too bold, and prick it on when it shows itself slow and drowsy",
+   "what_frtrans": "Un homme assis sur un lion qui a le frein dans la bouche, avec ce frein dans une main et dans l'autre un aiguillon piquant le lion",
+   "meaning_frtrans": "Chez les anciens Égyptiens, le lion fut figuré pour l'âme et pour sa force ; un homme figuré de cette manière (selon Pierio Valeriano) montre que la raison doit tenir le frein à l'âme là où elle est trop hardie, et la piquer là où elle se montre lente et somnolente"
+  }
+ ],
+ "motifs": [
+  "lion",
+  "bridle",
+  "goad"
+ ],
+ "proposals": [
+  "goad"
+ ],
+ "notes": "freno = bridle (в EN bridle, в FR frein)"
+}
