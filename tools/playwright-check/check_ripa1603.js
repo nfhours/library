@@ -158,13 +158,13 @@ const ok = (n, c, x) => { if (!c) bad++; console.log((c ? 'ok   ' : 'FAIL ') + n
     ok('loupe hit → article with highlighted word', (await p.evaluate(() => location.hash)) === '#/ripa1603/r1' && await p.evaluate(() => !!document.querySelector('mark.ic-ch-mark')));
 
     // EN / FR: итальянский оригинал с пояснением
-    for (const [lang, head, title, sec] of [['en', 'Italian original', 'Eternity', 'The English translation is in preparation'], ['fr', 'Original italien', 'Eternité', 'La traduction française est en préparation']]) {
+    for (const [lang, head, title, start] of [['en', 'Translation', 'Eternity', /^A woman with three heads/], ['fr', 'Traduction', 'Eternité', /^Une femme à trois têtes/]]) {
       await open('#/ripa1603/r184', lang);
       const e = await p.evaluate(() => ({ ru: (document.querySelector('.ic-head .ic-h-ru') || {}).textContent, h3: (document.querySelector('.ic-sec h3') || {}).textContent,
         note: (document.querySelector('.ic-tr-pending') || {}).textContent, lang: (document.querySelector('.ic-sec .ic-text') || {}).lang,
         t: ((document.querySelector('.ic-sec .ic-text') || {}).textContent || '').slice(0, 60), toggle: !!document.querySelector('.ic-orig-toggle'), cyr: /[а-яё]/i.test((document.querySelector('.ic-sec .ic-text') || {}).textContent || '') }));
-      ok(lang + ': title ' + title + ', section «' + head + '», note, Italian text, no Cyrillic', e.ru === title && e.h3 === head && (e.note || '').indexOf(sec) === 0 && e.lang === 'it' && /^DONNA con tre teste/.test(e.t) && !e.cyr, e);
-      ok(lang + ': Original panel = scans only (text would repeat)', !e.toggle);
+      ok(lang + ': title ' + title + ', section «' + head + '», translated text, no pending note, no Cyrillic', e.ru === title && e.h3 === head && !e.note && e.lang !== 'it' && start.test(e.t) && !e.cyr, e);
+      ok(lang + ': Original panel has the Italian text toggle', e.toggle);
       await open('#/ripa1603/r406', lang);
       await p.evaluate(() => document.querySelector('[data-rb="scan"]').click()); await W(1200);
       await p.evaluate(() => (document.querySelector('.ic-ov-b[data-view="text"]') || { click() {} }).click()); await W(500);
