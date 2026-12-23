@@ -27,13 +27,13 @@
   }
  ],
  "motifs": [
-  "armor",
   "spear",
   "shield",
   "holm-oak",
   "lightning",
   "porcupine",
-  "laurel-tree"
+  "laurel-tree",
+  "armor"
  ],
  "proposals": [
   "holm-oak"

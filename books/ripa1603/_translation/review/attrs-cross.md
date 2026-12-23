@@ -81,3 +81,71 @@
 | статья | вариант, поле | было | стало | почему |
 |---|---|---|---|---|
 | r193 | мотивы | bull | calf | телёнок = calf (r400) |
+
+# Сквозная проверка 3
+
+| статья | вариант, поле | было | стало | почему |
+|---|---|---|---|---|
+| r376 | мотивы | — | water | сосуд с водой: вода названа, как в r455, r609 |
+| r382 | мотивы | wing | — | раскрытые крылья куропатки, а не самой фигуры; у птиц в r449 и r454 не привязаны |
+| r415 | 4 what_en | On a medal of Sextus | On the medal of Sextus | формула «на медали …» (правило 7.9); в переводе статьи тоже определённый артикль (nella medaglia) |
+| r415 | 4 what_frtrans | Sur une médaille de Sextus | Sur la médaille de Sextus | формула «на медали …» (правило 7.9); в переводе статьи тоже определённый артикль (nella medaglia) |
+| r418 | мотивы | — | eagle, lion | части названного животного = само животное, как lion, goat, dragon в r417 и lion в r419 |
+| r420 | мотивы | — | snake-tail | длинный хвост, как у змеи, назван (вариант 2), ср. r323 |
+| r424 | мотивы | — | magpie | перья сороки названы (вариант 7); перья названной птицы = сама птица, как heron в r306 |
+| r430 | 2 what_en | Another way: | They can also be depicted thus: | формула «Можно изобразить и так», как в r60, r244, r609; RU и FR уже такие |
+| r433 | мотивы | — | wreath | венок из ракушек и улиток: своего дочернего мотива нет, как венок из облаков в r487 |
+| r436 | мотивы | — | water | падающие капли воды названы, как в r136 |
+| r439 | мотивы | — | cobweb | паук плетёт паутину: паутина названа, как в r455 |
+| r444 | 2 what_en | On a medal of Geta | On the medal of Geta | формула «на медали …» (правило 7.9); в переводе статьи тоже определённый артикль (nella medaglia) |
+| r444 | 2 what_frtrans | Sur une médaille de Geta | Sur la médaille de Geta | формула «на медали …» (правило 7.9); в переводе статьи тоже определённый артикль (nella medaglia) |
+| r450 | мотивы | open-arms | — | протягивает руки, чтобы взять узду, а не раскрывает их; протянутые руки не привязаны и в r656 |
+| r451 | мотивы | ear | — | касание уха — жест hand-at-ear, само ухо не привязано и в r199, r397 |
+| r477 | мотивы | — | bowed-head | склонённая голова названа, как в r105, r299, r478 |
+| r494 | 3 what_en | On a medal of Tiberius | On the medal of Tiberius | формула «на медали …» (правило 7.9); в переводе статьи тоже определённый артикль (nella medaglia) |
+| r494 | 3 what_frtrans | Sur une médaille de Tibère | Sur la médaille de Tibère | формула «на медали …» (правило 7.9); в переводе статьи тоже определённый артикль (nella medaglia) |
+| r494 | 5 what_en | On a medal of Antoninus | On the medal of Antoninus | формула «на медали …» (правило 7.9); в переводе статьи тоже определённый артикль (nella medaglia) |
+| r494 | 5 what_frtrans | Sur une médaille d'Antonin | Sur la médaille d'Antonin | формула «на медали …» (правило 7.9); в переводе статьи тоже определённый артикль (nella medaglia) |
+| r494 | 7 what | У Антонина Пия: | Как изображена у Антонина Пия: | слова перевода статьи [27]; EN As depicted by, FR Représentée par |
+| r505 | 1 what_frtrans | vers la terre , montrant | vers la terre, montrant | лишний пробел перед запятой |
+
+# Сквозная проверка 4
+
+| статья | вариант, поле | было | стало | почему |
+|---|---|---|---|---|
+| r518 | мотивы | — | necklace | collana d'oro: в EN и FR названо ожерелье (necklace, collier), как в r270, r613 |
+| r609 | 2 what_en | In some: two | According to some: two | alcuni dipingono; «In some» по-английски не читается |
+| r609 | 2 what_frtrans | Chez certains : | Selon certains : | пара According to … / Selon … |
+| r612 | мотивы | stick | staff | bastone, палка = staff, как в r52, r270, r403, r597 |
+| r632 | 2 what_en | Another way: a man | He can also be depicted thus: a man | формула «Можно изобразить и так», как в r60, r628 |
+| r632 | 2 what_frtrans | Autre manière : | On pourra aussi le représenter ainsi : | формула «Можно изобразить и так», как в r60, r628 |
+| r642 | мотивы | stick | staff | bastone, палка = staff, как в r52, r270, r403, r597 |
+| r647 | мотивы | armor | helmet | навершие (cimiero) — часть шлема, как в r528, r531, r588; armor — родитель |
+
+# Сквозная проверка 4b
+
+| статья | вариант, поле | было | стало | почему |
+|---|---|---|---|---|
+| r61 | 1 what | уке и с таларами н | уке и с талариями н | talari — крылатые сандалии: по-русски «таларии» («талар» — мантия) |
+| r61 | 1 meaning |  людях; талары и |  людях; таларии и | talari — крылатые сандалии: по-русски «таларии» («талар» — мантия) |
+| r191 | 1 what | урия, с таларами н | урия, с талариями н | talari — крылатые сандалии: по-русски «таларии» («талар» — мантия) |
+| r191 | 1 meaning | курий с таларами и | курий с талариями и | talari — крылатые сандалии: по-русски «таларии» («талар» — мантия) |
+| r191 | 1 meaning | няется; талары и | няется; таларии и | talari — крылатые сандалии: по-русски «таларии» («талар» — мантия) |
+| r629 | 2 what | чами, с таларами,  | чами, с талариями,  | talari — крылатые сандалии: по-русски «таларии» («талар» — мантия) |
+| r629 | 2 meaning | Талары — | Таларии — | talari — крылатые сандалии: по-русски «таларии» («талар» — мантия) |
+| r518 | 1 what | золотая цепь с подвеской | золотое ожерелье с подвеской | collana — ожерелье (EN necklace, FR collier) |
+| r518 | мотивы | chain | — | ожерелье = necklace |
+| r635 | 1 what_en | A bristling man | A fearsome man | horrido — ужасный (RU, FR) |
+| r636 | 1 what | мягкой тёмной тучей | мокрой тёмной тучей | molle здесь — мокрая (nembo, ali humide), как в EN damp |
+| r636 | 1 what_frtrans | sombre et mou | sombre et humide | molle — мокрая |
+| r525 | 1 what_frtrans | passereau | moineau | passero solitario — moineau solitaire, как в r582 |
+| r525 | 1 meaning_frtrans | passereau | moineau | passero solitario — moineau solitaire, как в r582 |
+| r647 | мотивы | helmet | armor | названы доспехи и навершие (cimiero), сам шлем не назван, как в r294, r489 |
+
+# Сквозная проверка 5
+
+| статья | вариант, поле | было | стало | почему |
+|---|---|---|---|---|
+| r51 | 1 meaning |  или не без неё до такой степени, чтобы справедливость подверглась опасности быть замедленной или задержанной |  или хотя бы не без неё | спорное место итальянского (помета [?2] в статье): из толкования убрано |
+| r51 | 1 meaning_en |  to such a degree that justice comes into danger of being delayed or hindered |  | спорное место итальянского (помета [?2] в статье): из толкования убрано |
+| r51 | 1 meaning_frtrans |  au point que la justice vienne à être en danger d'être retardée ou empêchée |  | спорное место итальянского (помета [?2] в статье): из толкования убрано |

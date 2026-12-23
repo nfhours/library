@@ -98,3 +98,16 @@
 | b21 | r634 | en [2] | that is to say. | as we may wish to call him. | «che dir vogliamo» — «как нам угодно его называть» (RU и FR верны); «that is to say» — другой смысл | внесено |
 | b21 | r645 | en [25] | bodily virtue. Because of its robust strength, it is written that Admetus | bodily virtue, because of its robust strength. It is written that Admetus | «per la robusta fortezza d'esso» объясняет, почему кабан — добродетель тела, а не почему пишут об Адмете (RU верен) | внесено |
 | b21 | r645 | fr [25] | la vertu corporelle. À cause de la robuste force de celui-ci, on écrit qu'Admète | la vertu corporelle, à cause de la robuste force de celui-ci. On écrit qu'Admète | то же: причина относится к кабану | внесено |
+| cross4 | r61 | ru [2] | огах у него талары: т | огах у него таларии: т | talari — крылатые сандалии: по-русски «таларии» («талар» — мантия) | внесено |
+| cross4 | r61 | ru [7] | Талары и  | Таларии и  | talari — крылатые сандалии: по-русски «таларии» («талар» — мантия) | внесено |
+| cross4 | r191 | ru [2] | Меркурия, с таларами на | Меркурия, с талариями на | talari — крылатые сандалии: по-русски «таларии» («талар» — мантия) | внесено |
+| cross4 | r191 | ru [3] |  Меркурия с таларами и  |  Меркурия с талариями и  | talari — крылатые сандалии: по-русски «таларии» («талар» — мантия) | внесено |
+| cross4 | r191 | ru [4] | Талары и  | Таларии и  | talari — крылатые сандалии: по-русски «таларии» («талар» — мантия) | внесено |
+| cross4 | r453 | ru [4] | ачем у тебя талары? Я | ачем у тебя таларии? Я | talari — крылатые сандалии: по-русски «таларии» («талар» — мантия) | внесено |
+| cross4 | r629 | ru [4] | ногах у неё талары, и | ногах у неё таларии, и | talari — крылатые сандалии: по-русски «таларии» («талар» — мантия) | внесено |
+| cross4 | r629 | ru [5] | Талары —  | Таларии —  | talari — крылатые сандалии: по-русски «таларии» («талар» — мантия) | внесено |
+| cross4 | r518 | ru [2] | золотая цепь, на которой подвеской | золотое ожерелье, на котором подвеской | collana — ожерелье (EN necklace, FR collier) | внесено |
+| cross4 | r635 | en [2] | A bristling man | A fearsome man | horrido — ужасный (RU, FR) | внесено |
+| cross4 | r636 | ru [2] | мягкая тёмная туча | мокрая тёмная туча | molle здесь — мокрая (nembo, ali humide), как в EN damp | внесено |
+| cross4 | r636 | fr [2] | un nuage sombre et mou | un nuage sombre et humide | molle здесь — мокрая (nembo, ali humide), как в EN damp | внесено |
+| cross4 | r525 | fr [2] | un passereau solitaire | un moineau solitaire | passero solitario — moineau solitaire, как в r582 | внесено |

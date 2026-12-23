@@ -9,7 +9,7 @@
     5,
     6
    ],
-   "what": "Женщина прекраснейшего и приятного вида; на шее у неё золотая цепь с подвеской в виде человеческого глаза; в правой руке циркуль, линейка, угольник, висящий отвес и зеркало, в левой две книги с надписями снаружи: на одной «Ptolomei» («Птолемея»), на другой «Vitellionis» («Вителлиона»); в одежде внизу цвет тёмный, и по мере подъёма он становится всё светлее, так что наверху светлейший",
+   "what": "Женщина прекраснейшего и приятного вида; на шее у неё золотое ожерелье с подвеской в виде человеческого глаза; в правой руке циркуль, линейка, угольник, висящий отвес и зеркало, в левой две книги с надписями снаружи: на одной «Ptolomei» («Птолемея»), на другой «Vitellionis» («Вителлиона»); в одежде внизу цвет тёмный, и по мере подъёма он становится всё светлее, так что наверху светлейший",
    "meaning": "Прекрасный и приятный вид — потому что перспектива приятна и в высшей степени радостна; подвеска с глазом — потому что она получает название от видения, так как вся основана на видимых образах и на действии зрения; орудия показывают её свойства и действия; в зеркале прямые образы отражаются, и эта наука, пользуясь светом прямым и отражённым, показывает прекрасные чудеса; книги — труды двух авторов, которые превосходно о ней писали и ею весьма прославлены, так что благодаря авторам эта наука делается очень ясной; цвета в одеждах, меняющиеся от тёмного к светлому, показывают, что действия перспективы совершаются светлотой света и темнотой тени, с некоторой постепенностью, в зависимости от расстояний и отражений",
    "what_en": "A woman of most beautiful and graceful appearance; round her neck a gold necklace with a human eye as its pendant; in her right hand compasses, a ruler with a square, a hanging plumb line and a mirror, and in her left two books with inscriptions on the outside, “Ptolomei” (“Of Ptolemy”) on one and “Vitellionis” (“Of Witelo”) on the other; in the lower part of her dress the colour is dark, and as it rises step by step it becomes lighter, until at the top it is the lightest",
    "meaning_en": "The beautiful and graceful appearance, because perspective is delightful and most pleasant; the pendant with the eye, because she takes her name from seeing, as the one that rests wholly on visible species and the act of vision; by the instruments her condition and operations are shown; in the mirror straight figures are reflected, and this science, making use of straight and of reflected light, makes fine marvels seen; the books are the works of two authors who, for having treated of it excellently, are much celebrated for it, so that through the authors this science is made very manifest; the colours varied in the dress from dark to light show that the operations of perspective are done with the brightness of light and the darkness of shadow in a certain gradation, according to distances and reflections",
@@ -37,7 +37,7 @@
   "plumb-line",
   "mirror",
   "book",
-  "chain"
+  "necklace"
  ],
  "proposals": [],
  "notes": "var.1: RU «линейку, угольник» / EN «a ruler with a square» / FR «une règle avec une équerre» — слова по переводам статьи (итальянский «Riga, con Squadra»); ruler и square привязаны оба. necklace для «золотой цепи» (итал. collana)."

@@ -4,10 +4,10 @@ three-heads|три головы|three heads|trois têtes|черта фигуры
 head-in-hand|голова в руке|head held in the hand|tête tenue à la main|предмет|||||r184
 bear-crest|медвежий нашлемник|bear crest|cimier en tête d'ours|предмет||медвежья голова на шлеме|bear's head on a helmet|tête d'ours sur un casque|r345
 rhinoceros|носорог|rhinoceros|rhinocéros|животное|||||r217
-rhinoceros-head|голова носорога|rhinoceros head|tête de rhinocéros|предмет|rhinoceros||||r345
+rhinoceros-head|голова носорога|rhinoceros head|tête de rhinocéros|животное|rhinoceros||||r345
 cynocephalus|кинокефал|cynocephalus|cynocéphale|животное|monkey|псоглавец|dog-headed baboon|babouin|r345
 feathered-body|тело в перьях|feathered body|corps couvert de plumes|черта фигуры||покрыта перьями|covered with feathers|couverte de plumes|r188
-talaria|талары|talaria|talonnières|предмет||крылатые сандалии|winged sandals|sandales ailées|r191
+talaria|таларии|talaria|talonnières|предмет||крылатые сандалии|winged sandals|sandales ailées|r191
 milk|молоко|milk|lait|предмет|||||r589
 olive|оливки|olives|olives|растение|fruit||olive|olive|r1
 hemp|конопля|hemp|chanvre|растение||пучок конопли|bunch of hemp|bouquet de chanvre|r1
@@ -36,17 +36,17 @@ mule|мул|mule|mulet|животное||мулы|||r60
 rostrum|ростр корабля|ship's rostrum|rostre|предмет||ростр|||r108
 patera|патера|patera|patère|предмет|||||r109
 geryon|Герион|Geryon|Géryon|персонаж|||||r112
-tower|башня|tower|tour|место и постройка||Вавилонская башня|||r114
+tower|башня|tower|tour|место и постройка|||||r114
 millet|просо|millet|millet|растение|grain||||r117
 papers|бумаги, рукопись|papers|papiers|предмет||пачка записей;записи|writings;manuscript|écrits;manuscrit|r131
 privet-wreath|венок из бирючины|privet wreath|couronne de troène|предмет|wreath|бирючина|||r132
 woodpecker|дятел|woodpecker|pic|животное|bird|пик|||r64
-cypress-wreath|венок из кипариса|cypress wreath|guirlande de cyprès|предмет|wreath|кипарисовый венок|||r68
+cypress-wreath|венок из кипариса|cypress wreath|couronne de cyprès|предмет|wreath|кипарисовый венок|||r68
 island|остров|island|île|место и постройка|||||r70
 whale|кит|whale|baleine|животное|||||r72
 sea-horse|морской конь|sea-horse|cheval marin|животное|horse||||r72
 mural-crown|башенный венец|mural crown|couronne de tours|предмет|crown|корона из башен|crown of towers||r73
-lynx|рысь|lynx|loup-cervier|животное||шкура рыси|||r75
+lynx|рысь|lynx|lynx|животное||шкура рыси||loup-cervier|r75
 seaweed|водоросли|seaweed|algues|растение|||||r81
 scythe|коса|scythe|faux|предмет|farming-tool||||r84
 crutch|костыль|crutch|béquille|предмет|||||r86
@@ -69,12 +69,12 @@ heron|цапля|heron|héron|животное|bird||||r155
 goad|стрекало|goad|aiguillon|предмет||стимул|||r161
 road|дорога|road|chemin|место и постройка||путь;стезя|||r162
 wind|ветры|winds|vents|небесное||ветер|||r167
-sail|парус|sail|voile|предмет|||||r168
+sail|парус|sail|voile de navire|предмет|||||r168
 calandra-lark|каландра|calandra lark|calandre|животное|bird|жаворонок-каландра|||r168
-reed-wreath|венок из тростника|reed wreath|guirlande de roseaux|предмет|wreath|венок из болотного тростника|||r169
+reed-wreath|венок из тростника|reed wreath|couronne de roseaux|предмет|wreath|венок из болотного тростника|||r169
 coral|коралл|coral|corail|предмет||кораллы|||r169
-city|город|city|cité|место и постройка||город на голове|||r170
-olive-leaf|оливковые листья|olive leaves|feuilles d'olivier|растение|leaf|ожерелье из оливковых листьев|||r170
+city|город|city|cité|место и постройка|||||r170
+olive-leaf|оливковые листья|olive leaves|feuilles d'olivier|растение|leaf||||r170
 corpse|мёртвое тело|dead body|corps mort|предмет||труп;покойник|corpse|cadavre|r170
 parrot|попугай|parrot|perroquet|животное|bird||||r171
 cage|клетка|cage|cage|предмет|||||r171
@@ -92,10 +92,10 @@ mustard-wreath|венок из горчицы|mustard wreath|couronne de moutard
 egg|яйцо|egg|œuf|предмет||яйца|||r197
 bed|ложе|bed|lit|предмет||брачное ложе;постель|||r197
 gourd|тыква|gourd|courge|растение|||||r206
-beech-wreath|венок из бука|beech wreath|guirlande de hêtre|предмет|wreath||||r212
-poplar-wreath|венок из тополя|poplar wreath|guirlande de peuplier|предмет|wreath||||r213
-willow-wreath|венок из ивы|willow wreath|guirlande de saule|предмет|wreath||||r218
-locust|саранча|locust|sauterelle|животное||саранча|||r228
+beech-wreath|венок из бука|beech wreath|couronne de hêtre|предмет|wreath||||r212
+poplar-wreath|венок из тополя|poplar wreath|couronne de peuplier|предмет|wreath||||r213
+willow-wreath|венок из ивы|willow wreath|couronne de saule|предмет|wreath||||r218
+locust|саранча|locust|sauterelle|животное|||||r228
 mast|мачта|mast|mât|предмет|||||r235
 hyena|гиена|hyena|hyène|животное|||||r241
 hemlock|цикута|hemlock|ciguë|растение|||||r243
@@ -125,11 +125,10 @@ clepsydra|клепсидра|clepsydra|clepsydre|предмет|clock|водян
 badger|барсук|badger|blaireau|животное|||||r298
 dormouse|соня|dormouse|loir|животное|||||r298
 priestly-instruments|орудия жрецов|priestly instruments|instruments sacerdotaux|предмет||жреческие орудия|||r349
-ash-wreath|венок из ясеня|ash wreath|guirlande de frêne|предмет|wreath|венок из листьев ясеня|||r353
+ash-wreath|венок из ясеня|ash wreath|couronne de frêne|предмет|wreath|венок из листьев ясеня|||r353
 manna|манна|manna|manne|предмет|||||r353
 cotton-branch|ветвь хлопчатника|cotton branch|rameau de cotonnier|растение|branch|хлопок|||r353
 sugar-cane|сахарный тростник|sugar cane|canne à sucre|растение||сахарные тростники|||r353
-tarantula|тарантул|tarantula|tarentule|животное||тарантулы|||r354
 saffron|шафран|saffron|safran|растение|||||r355
 flax-wreath|венок из льна|flax wreath|couronne de lin|предмет|wreath|венок изо льна|||r357
 madder|марена|madder|garance|растение|||||r357
@@ -142,7 +141,7 @@ corsesca|корсека|corsesca|corsèque|оружие|weapon||||r361
 mouflon|муфлон|mouflon|mouflon|животное||муфало|||r362
 sardonia|сардония|sardonia|sardonie|растение||лютик;сардонская трава|||r362
 leopard|леопард|leopard|léopard|животное||шкура леопарда|leopard skin|peau de léopard|r372
-faun|Фавн|Faunus|Faune|персонаж||фавн|||r373
+faun|Фавн|Faunus|Faunus|персонаж||фавн|||r373
 rocket-wreath|венок из руколы|rocket wreath|couronne de roquette|предмет|wreath|венец из руколы|||r373
 ibis|ибис|ibis|ibis|животное|bird||||r306
 linen-cloth|льняное полотно|linen cloth|drap de lin|предмет|||||r314
@@ -169,12 +168,13 @@ fife|дудка|fife|fifre|предмет|musical-instrument|пифаро|||r424
 juniper-branch|ветвь можжевельника|juniper branch|branche de genévrier|растение|branch|ветка можжевельника|||r429
 sponge|губка|sponge|éponge|предмет|||||r434
 spider|паук|spider|araignée|животное|||||r439
+tarantula|тарантул|tarantula|tarentule|животное|spider|тарантулы|||r354
 bush|куст|bush|buisson|растение||кусты|||r440
 vervain-branch|ветвь вербены|vervain branch|rameau de verveine|растение|branch|ветка вербены;вербена|||r441
 sulphur|сера|sulphur|soufre|предмет|||||r441
 tinder|трут|tinder|amadou|предмет|||||r446
 candlestick|подсвечник|candlestick|chandelier|предмет|||||r446
-shepherd-pipe|пастушья свирель|shepherd's pipe|flûte de berger|предмет|musical-instrument|свирель;сампонья|||r399
+shepherd-pipe|пастушья свирель|shepherd's pipe|flûte de berger|предмет|musical-instrument|сампонья|||r399
 vat|чан|vat|cuve|предмет|vessel|чан для винограда;давильный чан|||r399
 millet-wreath|венок из проса|millet wreath|couronne de millet|предмет|wreath|венок из проса и чумизы|||r399
 calf|телёнок|calf|veau|животное|||||r400
@@ -207,7 +207,7 @@ chest|сундук|chest|coffre|предмет||ларь|||r538
 shears|ножницы|shears|ciseaux|предмет||пара ножниц|||r544
 carpet|ковёр|carpet|tapis|предмет||ковер|||r555
 glove|перчатка|glove|gant|предмет|||||r567
-wall|стена|wall|mur|место и постройка||стена|rampart|muraille|r590
+wall|стена|wall|mur|место и постройка|||rampart|muraille|r590
 trefoil|трилистник|trefoil|trèfle|растение||трава о трёх листьях|||r592
 flora|Флора|Flora|Flore|персонаж||Хлорида|||r598
 aeolus|Эол|Aeolus|Éole|персонаж|||||r601
@@ -216,7 +216,7 @@ jujube-wreath|венок из зизифуса|jujube wreath|couronne de jujubie
 ruins|развалины|ruins|ruines|место и постройка||руины|||r611
 holm-oak|каменный дуб|holm oak|yeuse|растение|oak||||r647
 houseleek|вечноживущая трава|houseleek|joubarbe|растение||молодило|||r648
-houseleek-wreath|венок из вечноживущей травы|houseleek wreath|guirlande de joubarbe|предмет|wreath||||r648
+houseleek-wreath|венок из вечноживущей травы|houseleek wreath|couronne de joubarbe|предмет|wreath||||r648
 sisyphus|Сизиф|Sisyphus|Sisyphe|персонаж|||||r652
 palm-tree|пальма|palm tree|palmier|растение|tree|пальмовое дерево|||r654
 groundsel|крестовник|groundsel|séneçon|растение||ветка крестовника|||r628

@@ -5520,7 +5520,7 @@
    "ru": "голова носорога",
    "en": "rhinoceros head",
    "fr": "tête de rhinocéros",
-   "category": "предмет",
+   "category": "животное",
    "parent": "rhinoceros",
    "children": []
   },
@@ -5566,7 +5566,7 @@
   },
   {
    "id": "talaria",
-   "ru": "талары",
+   "ru": "таларии",
    "en": "talaria",
    "fr": "talonnières",
    "category": "предмет",
@@ -5972,12 +5972,7 @@
    "fr": "tour",
    "category": "место и постройка",
    "parent": null,
-   "children": [],
-   "syn": {
-    "ru": [
-     "Вавилонская башня"
-    ]
-   }
+   "children": []
   },
   {
    "id": "millet",
@@ -6043,7 +6038,7 @@
    "id": "cypress-wreath",
    "ru": "венок из кипариса",
    "en": "cypress wreath",
-   "fr": "guirlande de cyprès",
+   "fr": "couronne de cyprès",
    "category": "предмет",
    "parent": "wreath",
    "children": [],
@@ -6101,13 +6096,16 @@
    "id": "lynx",
    "ru": "рысь",
    "en": "lynx",
-   "fr": "loup-cervier",
+   "fr": "lynx",
    "category": "животное",
    "parent": null,
    "children": [],
    "syn": {
     "ru": [
      "шкура рыси"
+    ],
+    "fr": [
+     "loup-cervier"
     ]
    }
   },
@@ -6368,7 +6366,7 @@
    "id": "sail",
    "ru": "парус",
    "en": "sail",
-   "fr": "voile",
+   "fr": "voile de navire",
    "category": "предмет",
    "parent": null,
    "children": []
@@ -6391,7 +6389,7 @@
    "id": "reed-wreath",
    "ru": "венок из тростника",
    "en": "reed wreath",
-   "fr": "guirlande de roseaux",
+   "fr": "couronne de roseaux",
    "category": "предмет",
    "parent": "wreath",
    "children": [],
@@ -6422,12 +6420,7 @@
    "fr": "cité",
    "category": "место и постройка",
    "parent": null,
-   "children": [],
-   "syn": {
-    "ru": [
-     "город на голове"
-    ]
-   }
+   "children": []
   },
   {
    "id": "olive-leaf",
@@ -6436,12 +6429,7 @@
    "fr": "feuilles d'olivier",
    "category": "растение",
    "parent": "leaf",
-   "children": [],
-   "syn": {
-    "ru": [
-     "ожерелье из оливковых листьев"
-    ]
-   }
+   "children": []
   },
   {
    "id": "corpse",
@@ -6638,7 +6626,7 @@
    "id": "beech-wreath",
    "ru": "венок из бука",
    "en": "beech wreath",
-   "fr": "guirlande de hêtre",
+   "fr": "couronne de hêtre",
    "category": "предмет",
    "parent": "wreath",
    "children": []
@@ -6647,7 +6635,7 @@
    "id": "poplar-wreath",
    "ru": "венок из тополя",
    "en": "poplar wreath",
-   "fr": "guirlande de peuplier",
+   "fr": "couronne de peuplier",
    "category": "предмет",
    "parent": "wreath",
    "children": []
@@ -6656,7 +6644,7 @@
    "id": "willow-wreath",
    "ru": "венок из ивы",
    "en": "willow wreath",
-   "fr": "guirlande de saule",
+   "fr": "couronne de saule",
    "category": "предмет",
    "parent": "wreath",
    "children": []
@@ -7038,7 +7026,7 @@
    "id": "ash-wreath",
    "ru": "венок из ясеня",
    "en": "ash wreath",
-   "fr": "guirlande de frêne",
+   "fr": "couronne de frêne",
    "category": "предмет",
    "parent": "wreath",
    "children": [],
@@ -7082,20 +7070,6 @@
    "syn": {
     "ru": [
      "сахарные тростники"
-    ]
-   }
-  },
-  {
-   "id": "tarantula",
-   "ru": "тарантул",
-   "en": "tarantula",
-   "fr": "tarentule",
-   "category": "животное",
-   "parent": null,
-   "children": [],
-   "syn": {
-    "ru": [
-     "тарантулы"
     ]
    }
   },
@@ -7264,7 +7238,7 @@
    "id": "faun",
    "ru": "Фавн",
    "en": "Faunus",
-   "fr": "Faune",
+   "fr": "Faunus",
    "category": "персонаж",
    "parent": null,
    "children": []
@@ -7557,7 +7531,23 @@
    "fr": "araignée",
    "category": "животное",
    "parent": null,
-   "children": []
+   "children": [
+    "tarantula"
+   ]
+  },
+  {
+   "id": "tarantula",
+   "ru": "тарантул",
+   "en": "tarantula",
+   "fr": "tarentule",
+   "category": "животное",
+   "parent": "spider",
+   "children": [],
+   "syn": {
+    "ru": [
+     "тарантулы"
+    ]
+   }
   },
   {
    "id": "bush",
@@ -7625,7 +7615,6 @@
    "children": [],
    "syn": {
     "ru": [
-     "свирель",
      "сампонья"
     ]
    }
@@ -8169,7 +8158,7 @@
    "id": "houseleek-wreath",
    "ru": "венок из вечноживущей травы",
    "en": "houseleek wreath",
-   "fr": "guirlande de joubarbe",
+   "fr": "couronne de joubarbe",
    "category": "предмет",
    "parent": "wreath",
    "children": []
