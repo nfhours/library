@@ -2,6 +2,31 @@
 
 ## Метки отката
 
+### backup-before-ripa1603-align-2026-12-23
+
+Состояние `main` обоих репозиториев перед выкладкой этапа 3в Рипы 1603 (сверка RU/EN/FR, cedro = цитрон). Метки есть локально и в `origin`.
+
+- `nfhours/library`: метка `backup-before-ripa1603-align-2026-12-23` = `2f7ef4d1` (app.js v282; код сайта в 3в не менялся).
+- `nfhours/ripa-1603`: метка `backup-before-ripa1603-align-2026-12-23` = `6b0ed7b` (EN/FR этапа 3б; r406 «кедр / cedar / cédrat»).
+
+Откат — как для меток ниже, новым коммитом, с подстановкой имени этой метки:
+
+```sh
+# данные Рипы 1603 (в клоне nfhours/ripa-1603 на ветке main) — этого достаточно, сайт показывает данные отсюда
+git fetch origin --tags
+git restore --source=backup-before-ripa1603-align-2026-12-23 --staged --worktree -- .
+git commit -m "Откат данных к backup-before-ripa1603-align-2026-12-23"
+git push origin main
+
+# исходники перевода в библиотеке (в клоне nfhours/library на ветке main), если нужно
+git fetch origin --tags
+git restore --source=backup-before-ripa1603-align-2026-12-23 --staged --worktree -- books/ripa1603 _docs
+git commit -m "Откат исходников Рипы 1603 к backup-before-ripa1603-align-2026-12-23"
+git push origin main
+```
+
+Проверка: `curl -s https://nfhours.github.io/ripa-1603/entries.json | grep -c 'branch of citron'` (в метке `0`, после выкладки `1`).
+
 ### backup-before-ripa1603-enfr-2026-12-23
 
 Состояние `main` обоих репозиториев перед выкладкой EN/FR Рипы 1603 (этап 3б). Метки есть локально и в `origin`.

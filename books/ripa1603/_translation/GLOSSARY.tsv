@@ -1480,7 +1480,7 @@ flemma	флегма	phlegm	flegme	гумор (r103)	понятия	ripa1603
 malenconia	меланхолия	melancholy	mélancolie	чёрная желчь (r103)	понятия	ripa1603
 sanguigno	сангвиник	sanguine	sanguin	(r104)	понятия	ripa1603
 tasso (animale)	барсук	badger	blaireau	(r105)	животные и растения	ripa1603
-passero solitario	одинокий воробей	blue rock thrush	merle bleu	буквально, с пометой: это синий каменный дрозд (r106)	животные и растения	ripa1603
+passero solitario	синий каменный дрозд	blue rock thrush	merle bleu	Monticola solitarius, не воробей (r106); все три языка — одна птица (этап 3в)	животные и растения	ripa1603
 nottola	нетопырь	bat	chauve-souris	(r137)	животные и растения	ripa1603
 rostro di naue	ростр корабля	ship's rostrum	rostre	(r108)	атрибуты и предметы	ripa1603
 Pier Leone Casella	Пьер Леоне Казелла	Pier Leone Casella	Pier Leone Casella	(r117)	автор	ripa1603
@@ -2351,7 +2351,7 @@ Germanico		Germanicus		en: emperor, name of September for a time	термин	ri
 Pliade		Pleiades		en: star cluster	термин	ripa1603-enfr
 Iano		Janus		en: god	термин	ripa1603-enfr
 falce fenara		hay scythe	faux à foin	en: tool	термин	ripa1603-enfr
-sampogna		shepherd's pipe	cornemuse	en: pastoral reed pipe; fr: instrument du berger	термин	ripa1603-enfr
+sampogna	свирель	shepherd's pipe	flûte de berger	пастушья свирель (r399, апрельский пастух); fr не cornemuse — этап 3в	термин	ripa1603-enfr
 Phrisio			Phrixos	fr: berger du bélier à la toison d'or	термин	ripa1603-enfr
 guisciole			griottes (visciole) ; scafe	fr: fèves en cosses ; briccocole = abricots ; pere moscarole = poires muscades ; cocuzze = courges ; citroli = concombres ; brugne = prunes	термин	ripa1603-enfr
 moscatello			muscats ; nocchie	fr: noisettes ; fonghi = champignons ; sorbe = cormes ; nespole = nèfles ; tartuffi = truffes	термин	ripa1603-enfr
@@ -2360,7 +2360,7 @@ gomere		ploughshares	socs	en: vomeri, the iron blades of the plough; fr: vomeri,
 bidenti		mattocks		en: two-pronged hoes	термин	ripa1603-enfr
 biocca		broody hen		en: hen with chicks	термин	ripa1603-enfr
 Damasceno		John Damascene		en: Saint John of Damascus	термин	ripa1603-enfr
-cedro			cédrat	fr: cédratier/cédrat (agrume), et non le cèdre ; ici « ramo di cedro con il frutto »	термин	ripa1603-enfr
+cedro	цитрон	citron	cédratier	цитрон (Citrus medica), не кедр: r406 «ramo di cedro con il frutto»; у Валериано глава «Cedrus, sive Citrus» — символ милосердия (дерево с душистыми плодами). Решение владельца, этап 3в	термин	ripa1603-enfr
 pastorale (verga)			houlette / crosse	fr: « riuolta in guisa di pastorale » rendu par « crosse », « verga pastorale » par « houlette de pasteur »	термин	ripa1603-enfr
 panichi			panic	fr: céréale (millet des oiseaux)	термин	ripa1603-enfr
 scarpelli			ciseaux	fr: ciseaux de sculpteur	термин	ripa1603-enfr

@@ -31,6 +31,7 @@ HEAD_FIX = {
     ("fr", "r204"): ("Félicité sur la médaille de Julia Mammaea, avec cette inscription",
                      "Félicité sur la médaille de Julia Mammaea avec cette inscription"),
     ("fr", "r574"): ("Sûreté, ou sûreté", "Sûreté"),
+    ("en", "r76"): ("Chariot of Dawn", "Chariot of Aurora"),   # решение 3б (Aurora — фигура), таблица исправлена в 3в
 }
 
 

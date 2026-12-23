@@ -6,7 +6,8 @@
 
 1. apply_review.py --lang en / fr: правки журналов pK/review_<lang>.md (+ decide_/extra_<lang>.txt) -> pK/out_<lang>/,
    журналы партии review/bNN-en.md, review/bNN-fr.md (с разделом italian_<lang>.md, если он есть);
-2. normalize_tr.py, owner3b.py (решения владельца, этап 3б); проверка build_tr.py --dir по каждой порции (при ошибках - стоп);
+2. normalize_tr.py, owner3b.py (решения владельца, этап 3б), post_fix.py (pK/post_<lang>.txt — правки по итоговому
+   тексту, этап 3в) и снова normalize_tr.py, owner3b.py; проверка build_tr.py --dir по каждой порции (при ошибках - стоп);
 3. копирование в _translation/en/, fr/;
 4. ru-fixes.tsv всех порций -> review/bNN-ru-fixes.tsv, правки apply_fix.py в ru/<id>.md (только новые строки),
    build_ru.py по исправленным статьям;
@@ -39,6 +40,10 @@ def main():
     run(os.path.join(TOOLS, "normalize_tr.py"), *files, quiet=True)
     o = run(os.path.join(TOOLS, "owner3b.py"), repo, *files, quiet=True)   # решения владельца, этап 3б
     if "расхождений [1] § 0" not in o: print(o); sys.exit("owner3b: [1] § не совпадает с таблицей")
+    o = run(os.path.join(TOOLS, "post_fix.py"), W, quiet=True)   # правки по итоговому тексту, этап 3в
+    if "не внесено 0" not in o: print(o); sys.exit("post_fix: есть не внесённые правки")
+    run(os.path.join(TOOLS, "normalize_tr.py"), *files, quiet=True)
+    run(os.path.join(TOOLS, "owner3b.py"), repo, *files, quiet=True)
     for p in sorted(glob.glob(os.path.join(W, "p*"))):
         pid = open(os.path.join(p, "ids.txt")).read().split()
         for lg in ("en", "fr"):

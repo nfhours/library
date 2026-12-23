@@ -1,0 +1,260 @@
+ru r42 а тело у неё очень большое => а живот у неё очень большой || IT corpo molto grande à guisa d'idropico (рука на нём) — живот, как EN belly, FR ventre
+ru r37 потому искусство и изображают => потому Искусство и изображают || IT si dipinge l'arte — фигура статьи, с прописной во всех языках (И8.2)
+ru r74 везут две совы, как ночные птицы => везут два филина, как ночные птицы || IT gufi — филины (словарь gufo: филин/owl/hibou); FR hiboux, RU было «совы»
+ru r106 а на голове у него воробей, одинокая птица[?1]. => а на голове у него синий каменный дрозд, одинокая птица[?1]. || IT passero solitario — синий каменный дрозд (Monticola solitarius); EN blue rock thrush, FR merle bleu; RU было «воробей» — выровнено по EN/FR (И8.1)
+ru r106 изображают одинокого воробья, так как => изображают синего каменного дрозда, так как || IT il passero solitario — синий каменный дрозд; EN/FR blue rock thrush / merle bleu (И8.1)
+ru r106 (абзац 6), потому переведено буквально. => (абзац 6); переведено «синий каменный дрозд», как в EN и FR. || помета [?1] под новый перевод
+ru r106 - passero solitario = одинокий воробей = буквально; это синий каменный дрозд (Monticola solitarius), см. [?1] => - passero solitario = синий каменный дрозд = Monticola solitarius, а не воробей, см. [?1] || «Новые термины» под новый перевод (GLOSSARY: строку passero solitario поправить так же)
+ru r162 на верху которого Солнце => на верху которого солнце || IT vn Sole на скипетре — предмет на изображении, строчными (правило 21, И2.8)
+ru r162 Скипетр с Солнцем => Скипетр с солнцем || IT lo scettro con il Sole — солнце на скипетре, предмет, строчными
+ru r177 Это же, и яснее, показывает невежество, которое изображается следом. => Это же, и яснее, показывает Невежество, которое изображается следом. || IT «l'ignoranza, che appresso si dipinge» — фигура следующей статьи; EN «Ignorance, who is depicted next»
+ru r189 масло — имя твоё => масло — имя Твоё || IT «Oleum effusum nomen tuum», сказано о Христе — обращение во 2-м лице с прописной (И8.3); EN «Your», FR «Ton»
+ru r200 «Верующий в меня => «Верующий в Меня || IT «Qui credit in me» — речь Христа в 1-м лице (И8.3)
+ru r213 Родословной Богов => Родословной богов || языческие боги со строчной (правило 21), как в 23 других местах «Родословной богов»
+ru r215 Родословной Богов => Родословной богов || языческие боги со строчной (правило 21), как в 23 других местах «Родословной богов»
+ru r245 в своём «Аде» обман с лицом => в своём «Аде» Обман с лицом || IT dipinge … la fraude — фигура статьи (Герион), олицетворение с прописной (правило 21, И8.2)
+ru r282 вливание Божественной благодати в наши сердца => вливание божественной благодати в наши сердца || IT della diuina gratia — богословское понятие, не фигура; EN divine grace, FR grâce divine строчными; RU в книге пишет «божественной благодатью» строчными
+ru r286 Свиток — подлинный знак знатности => Грамота — подлинный знак знатности || IT breue = та же scrittura sigillata из [2] (RU там «грамота», FR brevet по словарю); RU было «свиток»
+ru r291 какой мы описали добродетель на её месте => какой мы описали Добродетель на её месте || IT la virtù al suo luogo — фигура статьи «Добродетель» (EN Virtue, FR la Vertu); олицетворение
+ru r294 от алтаря моего оторви => от алтаря Моего оторви || Исх 21:14 ab altari meo — речь Бога в 1-м лице, с прописной (И8.3)
+ru r343 тень дуба или клёна. => тень цера или клёна. || IT cerro — по словарю цер (EN Turkey oak, FR chêne chevelu); RU было «дуба»
+ru r390 знак Брака => знак брака || IT «per segno di Matrimonio» — брак как обряд, понятие в общем смысле (И8.2); EN/FR marriage/mariage строчными
+ru r393 совершающему Духовное размышление => совершающему духовное размышление || IT «vsa la Meditation Spirituale» — практика, понятие в общем смысле (И8.2); EN/FR spiritual meditation/méditation spirituelle строчными
+ru r395 служит Медицине => служит медицине || IT «ministrano la Medicina» — врачебное дело, понятие в общем смысле (И8.2); EN/FR medicine/médecine строчными
+ru r395 бога Медицины => бога медицины || IT «Dio della Medicina» — Эскулап, бог врачевания, понятие в общем смысле (И8.2); EN/FR god of medicine/dieu de la médecine строчными
+ru r399 - [?2] НЕТ ПОЯСНЕНИЯ => - [?2] «partes»: напечатано «Libra dies, somnique partes vbi fecerit horas»; у Вергилия pares («равные»), смысл требует этого чтения; переведено «сравняют». || у пометы RU не было пояснения; по EN [?2] / FR [?3]
+ru r407 Для вселенной Боккаччо в указанном месте => Для Вселенной Боккаччо в указанном месте || IT «PER il Mondo dipinse» — фигура статьи (И8.2, пример r407); EN World, FR Monde
+ru r407 желая обозначить вселенную этой фигурой => желая обозначить Вселенную этой фигурой || IT «volendo significare il Mondo per questa figura» — понятие как фигура; EN World, FR Monde
+ru r407 Египтяне, желая написать вселенную => Египтяне, желая написать Вселенную || IT «scriuer il Mondo» — изобразить фигуру Мира иероглифом; EN World, FR Monde
+ru r412 изобразил смерть со скелетом => изобразил Смерть со скелетом || IT «dipinse la morte» — фигура статьи (И8.2); во всех трёх языках было строчными
+ru r450 сказавшего: «Иго моё приятно» => сказавшего: «Иго Моё приятно» || речь Христа в 1-м лице (IT Iugum meum) — с прописной (И8.3); EN My, FR Mon уже с прописной
+ru r450 Женщина босая и подпоясанная, которая => Женщина босая, в подобранной одежде, которая || IT succinta — в подобранной одежде (словарь habito succinto); EN robe girded up, FR robe retroussée; RU было «подпоясанная»
+ru r462 ¶В этом приюте лежит тяжкий сон / в стороне — праздность, тучная => ¶В этом приюте лежит тяжкий Сон / в стороне — Праздность, тучная || И8.2: у Ариосто Сон и Праздность — олицетворения (IT il graue sonno giace / L'otio da vn canto); EN уже «Idleness»
+ru r475 «Господи, ты омоешь меня, и я стану => «Господи, Ты омоешь меня, и я стану || И8.3: обращение Давида к Богу во 2-м лице (IT «Signore tu mi lauerai») — Ты
+ru r475 следует за мною, не может быть моим учеником => следует за Мною, не может быть Моим учеником || И8.3: речь Христа в 1-м лице (IT «sequitur me … meus esse discipulus») — Мною, Моим
+ru r511 две большие сумки с деньгами, из которых => два больших кошеля с деньгами, из которых || IT borse — по словарю borsa = кошель (EN purses, FR bourses); RU было «сумки»
+ru r575 молчание изображают иные в этом возрасте => Молчание изображают иные в этом возрасте || И8.2: фигура статьи (IT si fà il silentio da alcuni di questa età) — с прописной во всех языках
+ru r617 крылатыми ногами; стоит печальный, а под => крылатыми ногами; он печален, а под || IT «starà mesto» — «будет печален», позы нет; EN «he is sad», FR «il est triste»; RU добавлял «стоит»
+ru r616 - [?1] НЕТ ПОЯСНЕНИЯ => - [?1] «impetus ire animai»: в печати «ire», по смыслу требуется «ipse» («impetus ipse animai» — сам порыв дыхания); переведено по исправлению. || в RU помета без пояснения; восстановлено по EN/FR (IT ire → ipse)
+ru r406 ветвь кедра[?1] с плодом => ветвь цитрона[?1] с плодом || cedro = цитрон (решение владельца, этап 3в): Валериано, гл. «Cedrus, sive Citrus»; на гравюре пальма — errata
+ru r406 и ветвь кедра означает то же => и ветвь цитрона означает то же || cedro = цитрон (решение владельца, этап 3в): Валериано, гл. «Cedrus, sive Citrus»; на гравюре пальма — errata
+ru r406 там, где говорит о кедре. => там, где говорит о цитроне. || cedro = цитрон (решение владельца, этап 3в): Валериано, гл. «Cedrus, sive Citrus»; на гравюре пальма — errata
+ru r406 «cedro»: по-итальянски «кедр» или «цитрон», по тексту неясно; переведено «кедра». => «cedro»: по-итальянски и кедр, и цитрон; переведено «цитрон». Рипа ссылается на Пьерио Валериано: в книгах, приложенных к его «Иероглифике», глава «Cedrus, sive Citrus» называет символом милосердия дерево с душистыми и вкусными плодами, которыми евреи отмечали праздник. На гравюре по ошибке пальма — это отмечено в списке опечаток книги. || cedro = цитрон (решение владельца, этап 3в): Валериано, гл. «Cedrus, sive Citrus»; на гравюре пальма — errata
+ru r400 - [?3] НЕТ ПОЯСНЕНИЯ => - [?3] «faccia vna metà»: напечатано «metà» («половина»); по смыслу, вероятно, «meta» (скирда, стог снопов); переведено «скирду». || пустая помета: пояснение по EN/FR (найдено при сверке 3в)
+fr r2 Elle est engourdie, inerte => L'oisif s'engourdit || IT TORPET INERS — «бездеятельный коснеет»; RU/EN дают субъект «бездеятельный / the idle man», FR было «Elle est engourdie, inerte»
+fr r18 La rose signifie l'affabilité => La rose signifie l'agrément || IT piaceuolezza — приятность / pleasantness / agrément (как в заголовке r8); FR было affabilité (= affabilità)
+fr r31 jeune homme de stature robuste et fier de visage => jeune homme de stature robuste et au visage farouche || IT fiera in viso — грозное лицо; FR «fier» = гордый (RU грозным, EN fierce)
+fr r40 L'Astrologie, mot => L'astrologie, mot || IT Astrologia… parola — речь о слове, не о фигуре: строчная (И8.2), как EN/RU
+fr r42 vêtue en servante => vêtue en esclave || IT in habito di serua; по толкованию ([5] seruitù, [6] schiaui) — рабыня, как RU «рабыни», EN female slave
+fr r45 qui était une baguette courbe, dont => qui était un bâton courbe, dont || IT verga incurua — по словарю «палка» / curved staff; FR baguette = жезл/прут
+fr r45 Le lituus est une courte baguette, courbée du côté où elle est le plus robuste => Le lituus est un court bâton, courbé du côté où il est le plus robuste || IT virga breuis (литуус) — палка / staff, как RU и EN
+fr r46 l'aurore est très amie => l'Aurore est très amie || IT l'aurora è molto amica de i poeti — понятие как лицо, RU «Аврора», EN Aurora с прописной (И8.2)
+fr r47 Et je te donnerai => Et Je te donnerai || речь Христа в 1-м лице (Et tibi dabo) — Je с прописной (И8.3)
+en r37 So art is depicted => So Art is depicted || IT si dipinge l'arte — фигура статьи, с прописной (И8.2)
+fr r37 on représente l'art avec => on représente l'Art avec || IT si dipinge l'arte — фигура статьи, с прописной (И8.2)
+en r48 degree of Beatitude => degree of beatitude || IT Grado di Beatitudine — в общем смысле, строчная по норме EN (И8.5), как RU/FR
+en r53 in his first Psalm => in his first psalm || IT 1. Salmo; И8.5 EN (Chicago): psalm без номера строчными, FR psaume
+en r89 one of the least of mine, you have done to me. => one of the least of Mine, you have done to Me. || И8.3: речь Христа в 1-м лице (meis, mihi) — с прописной; RU уже «Моих, Мне»
+fr r89 à l'un de mes plus petits, c'est à moi que vous => à l'un de Mes plus petits, c'est à Moi que vous || И8.3: речь Христа в 1-м лице (meis, mihi) — с прописной; RU уже «Моих, Мне»
+fr r89 et que veux-je, sinon qu'il brûle => et que veux-Je, sinon qu'il brûle || И8.3: речь Христа в 1-м лице (quid volo) — Je с прописной; RU «Я»
+fr r84 [3] Une mort, avec une faux => [3] Une Mort, avec une faux || IT «Vna morte» — фигура статьи (Колесница Смерти), олицетворение; RU «Смерть», EN «A Death» с прописной
+en r100 She is called old comedy to distinguish her => She is called Old Comedy to distinguish her || И8.5: EN жанр «Old Comedy» с прописной (IT Comedia vecchia)
+en r100 the schools of old comedy delighted => the schools of Old Comedy delighted || И8.5: EN жанр «Old Comedy» с прописной
+en r100 and similar things. new comedy then reformed => and similar things. New Comedy then reformed || И8.5: EN жанр «New Comedy» с прописной (IT Comedia nuoua); к тому же строчная в начале фразы
+en r100 the arrangement of new comedy have => the arrangement of New Comedy have || И8.5: EN жанр «New Comedy» с прописной
+en r100 the above-mentioned old comedy, as => the above-mentioned Old Comedy, as || И8.5: EN жанр «Old Comedy» с прописной
+en r100 the office of old comedy was => the office of Old Comedy was || И8.5: EN жанр «Old Comedy» с прописной
+en r100 says of old comedy as follows => says of Old Comedy as follows || И8.5: EN жанр «Old Comedy» с прописной
+en r100 ¶After these came old comedy, and => ¶After these came Old Comedy, and || И8.5: EN жанр «Old Comedy» с прописной (Гораций, vetus comœdia)
+en r100 the writers of old comedy: => the writers of Old Comedy: || И8.5: EN жанр «Old Comedy» с прописной
+en r100 to whom the old comedy belonged => to whom the Old Comedy belonged || И8.5: EN жанр «Old Comedy» с прописной (Гораций, Comœdia prisca)
+fr r136 représenterons le crépuscule de couleur brune. => représenterons le crépuscule de couleur sombre. || IT di color bruno (о сумерках) — словарь bruno: тёмный/dark/sombre (r136); RU «тёмного, смуглого», EN dark; FR было brune
+en r122 as valid as those of the Emperor himself => as valid as those of the emperor himself || И8.5: EN the emperor строчными без имени (IT Imperatore)
+fr r122 comme celles de l'Empereur lui-même => comme celles de l'empereur lui-même || И8.5: FR l'empereur строчными (IT Imperatore)
+en r158 Divination was attributed to Apolline, => Divination was attributed to Apollo, || IT Apolline — Аполлон; RU Аполлону, FR Apollon; EN оставлена итальянская форма имени
+en r172 “Emulous virtue gave the spurs.” => “Emulous virtue gave the goads.” || IT stimulos — стрекала (словарь stimolo: goad / aiguillon); RU «стрекала», FR «aiguillons», EN было spurs (spur = sperone, другой предмет фигуры)
+en r162 at the top of which is a Sun => at the top of which is a sun || IT vn Sole на скипетре — предмет на изображении, строчными (И2.8: a sun on her breast)
+fr r162 il y a un Soleil => il y a un soleil || IT vn Sole на скипетре — предмет на изображении, строчными (И2.8: un soleil sur la poitrine)
+en r162 The sceptre with the Sun => The sceptre with the sun || IT lo scettro con il Sole — солнце на скипетре, предмет, строчными
+fr r162 Le sceptre avec le Soleil => Le sceptre avec le soleil || IT lo scettro con il Sole — солнце на скипетре, предмет, строчными
+en r176 on the 23rd[?1], => on the 23rd, || IT alli 23 (снимок 0154); в r175 итальянский исправлен по снимку 0151 на 23, RU/FR без пометы — помета EN устарела
+en r176 - [?1] “23.”: printed 23 September; in the article “The Spring Equinox” the autumn equinox is dated the 13th. The two articles disagree; translated as printed. => нет || устаревшая помета: в r175 дата исправлена на 23 по снимку 0151 (review/b06-en.md), расхождения статей нет; RU/FR пометы не имеют
+fr r177 Et l'erreur va presque toujours avec l'ignorance. => Et l'Erreur va presque toujours avec l'ignorance. || IT «questo va quasi sempre con l'ignoranza» — о фигуре статьи; RU «Заблуждение», EN «this figure»; FR выровнен прописной
+fr r177 le montre l'ignorance, que l'on représente ensuite. => le montre l'Ignorance, que l'on représente ensuite. || IT «l'ignoranza, che appresso si dipinge» — фигура следующей статьи; EN «Ignorance, who is depicted next»
+fr r182 se tient en attitude orgueilleuse et altière => se tient dans une attitude orgueilleuse et altière || IT «sta in atto superbo, & altiero» — И8.4: in atto + прилагательное = dans une attitude
+en r183 love of honours and Realms => love of honours and realms || IT «Regni» — прописная по норме EN не нужна (RU «царствам», FR «royaumes» строчными)
+fr r188 La renommée est un mal, dont => La Renommée est un mal, dont || IT «La fama è vn mal» (Вергилий) — Молва как лицо; RU «Молва», EN «Fame» с прописной
+en r200 He who believes in me, even => He who believes in Me, even || IT «Qui credit in me» — речь Христа в 1-м лице (И8.3)
+fr r200 Celui qui croit en moi, même => Celui qui croit en Moi, même || IT «Qui credit in me» — речь Христа в 1-м лице (И8.3)
+fr r200 et je te donnerai, dit le Seigneur => et Je te donnerai, dit le Seigneur || IT «dabo tibi, dicit Dominus» — речь Бога в 1-м лице (И8.3); EN «I will give»
+fr r228 Ceux que j'aime, je les reprends => Ceux que J'aime, Je les reprends || Quos amo, arguo, & castigo — слова Бога (Откр 3:19), речь Бога в 1-м лице с прописной (И8.3)
+fr r233 La fortune ne s'arrête jamais => La Fortune ne s'arrête jamais || Fortuna nunquam sistit (Авсоний) — олицетворение, RU «Фортуна», EN «Fortune» (И8.2)
+fr r239 se trouve un lion en posture fière => se trouve un lion dans une attitude fière || IT in atto fiero — «dans une attitude …» (И8.4)
+fr r245 tient à la main un roseau avec un hameçon => tient à la main une canne à pêche avec un hameçon || IT canna con l'hamo — удочка; RU «удочку», EN «fishing rod», FR было «roseau»
+en r245 Inferno fraud with the face => Inferno Fraud with the face || IT dipinge … la fraude — фигура статьи, олицетворение с прописной (И8.2)
+fr r245 Enfer la fraude avec le visage => Enfer la Fraude avec le visage || IT dipinge … la fraude — фигура статьи, олицетворение с прописной (И8.2)
+fr r250 avec l'épée nue dans la main droite, en posture menaçante => avec l'épée nue dans la main droite, dans une attitude menaçante || И8.4: IT stando in atto minaccieuole — «dans une attitude»; было en posture
+en r267 The Judge is so called from judging => The judge is so called from judging || IT Giudice è detto da giudicare — слово, не фигура; строчная, как в FR и в EN [5]
+en r271 The scales signify that divine justice gives rule => The scales signify that Divine Justice gives rule || IT la Giustitia diuina — фигура статьи (толкование её весов); RU Божественное правосудие с прописной
+fr r271 La balance signifie que la justice divine donne la règle => La balance signifie que la Justice divine donne la règle || IT la Giustitia diuina — фигура статьи; RU Божественное правосудие с прописной
+en r271 through which Spirit divine justice is communicated => through which Spirit Divine Justice is communicated || IT la Diuina giustitia — как в RU (Божественное правосудие), фигура статьи
+fr r271 Esprit par lequel la justice divine se communique => Esprit par lequel la Justice divine se communique || IT la Diuina giustitia — как в RU (Божественное правосудие), фигура статьи
+en r271 without offence to divine justice; => without offence to Divine Justice; || IT della diuina Giustitia — как в RU (Божественного правосудия)
+fr r271 sans offense de la justice divine, => sans offense de la Justice divine, || IT della diuina Giustitia — как в RU (Божественного правосудия)
+en r271 given and taken away by divine justice, => given and taken away by Divine Justice, || IT per Giustitia diuina — как в RU (по Божественному правосудию)
+fr r271 ôtés par la justice divine, => ôtés par la Justice divine, || IT per Giustitia diuina — как в RU (по Божественному правосудию)
+en r259 for the reason given in the figure of the year => for the reason given in the figure of the Year || IT nella figura dell'anno — отсылка к фигуре «Год» (r27 The Year); RU «Год» с прописной
+fr r259 pour la raison dite à la figure de l'année => pour la raison dite à la figure de l'Année || IT nella figura dell'anno — отсылка к фигуре «Год» (r27 Année); RU «Год» с прописной
+fr r274 l'Illustrissime Seigneur Cardinal Salviati => l'Illustrissime Seigneur cardinal Salviati || И8.5: титул cardinal во FR строчными; RU «господина кардинала»
+fr r274 Lorenzo Salviati, Seigneur non moins héritier => Lorenzo Salviati, seigneur non moins héritier || И8.5: нарицательное «seigneur» строчными; RU «господина, не менее наследника», EN «a lord»
+fr r274 ajoute encore aux hospices un Siège => ajoute encore aux hospices un siège || IT Sedem — нарицательное; EN a seat, RU обитель — строчными
+en r274 add also roofs dedicated to the Pierian Choir => add also roofs dedicated to the Pierian choir || IT Pierio Choro — нарицательное «хор»; RU пиерийскому хору, FR chœur piérien
+en r274 the pleasant roofs dedicated to the Aonian Choir => the pleasant roofs dedicated to the Aonian choir || IT Aonio Choro — нарицательное «хор»; RU аонийскому хору, FR chœur aonien
+en r274 she who touches heaven with her crown => she who touches heaven with her summit || IT vertice — вершина (RU вершиной, FR de son sommet); EN crown читалось как венец-предмет
+fr r279 La Grammaire est le premier des sept arts => La grammaire est le premier des sept arts || IT Grammatica è prima tra le sette arti liberali — искусство, не фигура; ниже FR сам пишет la grammaire
+en r282 “Turn to me, and I will turn to you.” => “Turn to Me, and I will turn to you.” || И8.3: речь Бога в 1-м лице (Conuertimini ad me); RU «ко Мне, и Я»
+fr r282 Revenez à moi, et je reviendrai à vous => Revenez à Moi, et Je reviendrai à vous || И8.3: речь Бога в 1-м лице (Conuertimini ad me, ego); RU «ко Мне, и Я»
+en r286 The scroll is an authentic sign => The document is an authentic sign || IT breue = sealed scrittura из [2] (EN там «document», FR brevet); EN было scroll
+en r294 away from my altar => away from My altar || Exod 21:14 ab altari meo — речь Бога в 1-м лице (И8.3)
+fr r294 de mon autel, etc. => de Mon autel, etc. || Ex 21,14 ab altari meo — речь Бога в 1-м лице (И8.3)
+fr r293 elle tend en acte public une pièce => elle tend dans une attitude publique une pièce || IT in atto publico — in atto с прилагательным → dans une attitude … (И8.4, r293 в списке)
+fr r297 ♀ en belle attitude, et => ♀ dans une belle attitude, et || IT in bella attitudine → dans une attitude … (И8.4)
+fr r297 en attitude gracieuse et belle, une => dans une attitude gracieuse et belle, une || IT in atto gratioso & bello → dans une attitude … (И8.4)
+en r297 to depict the hours => to depict the Hours || IT dipinger l'hore — фигуры статьи (RU Оры, дальше EN Hours); олицетворение
+en r297 that the hours are ministers => that the Hours are ministers || IT l'hore sono ministre del Sole — Оры как лица (RU Оры); олицетворение
+fr r297 représenter les heures => représenter les Heures || IT dipinger l'hore — фигуры статьи (RU Оры, дальше FR Heures); олицетворение
+fr r297 que les heures sont les ministres => que les Heures sont les ministres || IT l'hore sono ministre del Sole — Оры как лица (RU Оры); олицетворение
+fr r298 puisque la Vierge avait => puisque la vierge avait || IT Virgo (Прозерпина у Овидия) — не Дева Мария; FR la Vierge = Богородица; по норме строчная (И8.5)
+en r298 The Queen of Erebus => The queen of Erebus || IT Regina Erebi — Прозерпина; нарицательное, по норме EN строчная (И8.5), FR la reine
+en r299 a band around her neck => a girdle around her neck || IT vna cinta al collo — пояс (RU пояс, FR ceinture); EN было band
+en r299 its creator, its lowest part => its Creator, its lowest part || IT sui conditoris — Создатель = Бог, с прописной (RU Создателя; правило 8)
+en r299 to its creator.” => to its Creator.” || IT ad suum conditorem — Бог, с прописной (RU Создателю; правило 8)
+fr r299 et de son créateur, son être => et de son Créateur, son être || IT sui conditoris — Бог, с прописной (RU Создателя; правило 8)
+fr r299 ordonné à son créateur[?1]. » => ordonné à son Créateur[?1]. » || IT ad suum conditorem — Бог, с прописной (RU Создателю; правило 8)
+fr r299 ordonné à son créateur », d'après => ordonné à son Créateur », d'après || помета [?1]: цитата перевода выровнена с текстом (Créateur)
+fr r296 L'honneur est le nom => L'Honneur est le nom || IT Honore è nome… — о понятии статьи; RU «Честь», EN «Honour» с прописной; при сомнении — как RU (правило 8)
+fr r304 très saint Sacrifice de la Messe => très saint sacrifice de la messe || И8.5: FR обряды строчными (IT santissimo Sacrificio della Messa); норма Imprimerie nationale
+en r325 in the manner of the Barbarians => in the manner of the barbarians || И8.5: EN по норме строчными (IT Barbari); ср. в той же статье [9] «barbarian garment», RU «варваров», FR «barbares»
+en r333 he being the noblest idea => He being the noblest idea || Правило 8: местоимение о Христе с прописной (IT «per essere nobilissimo lui» — о Христе из [4])
+fr r333 puisque lui est l'idée => puisque Lui est l'idée || Правило 8: местоимение о Христе с прописной (IT «nobilissimo lui» — о Христе)
+fr r340 l'excès de la force => l'excès de la Force || IT l'eccesso della Fortezza — RU «Мужества», EN «Fortitude» с прописной; FR выровнен
+en r345 because Wrath often changes => because wrath often changes || IT l'Ira spesso si muta — понятие в общем смысле, RU «гнев» строчными (правило 21); EN выровнен
+fr r345 parce que l'Ire change souvent => parce que l'ire change souvent || IT l'Ira spesso si muta — понятие в общем смысле, RU «гнев» строчными (правило 21); FR выровнен
+en r350 increase your Church with => increase Your Church with || молитва, обращение к Богу во 2-м лице (И8.3); RU «Церковь Твою»
+fr r350 accrois ton Église => accrois Ton Église || молитва, обращение к Богу во 2-м лице (И8.3); RU «Церковь Твою»
+en r347 more than ever the Supreme Pontiff => more than ever the supreme pontiff || IT Sommo Pontefice без имени — строчными по Chicago (И8.5, the pope)
+en r348 since the Supreme Pontiff in Lent => since the supreme pontiff in Lent || IT Sommo Pontefice без имени — строчными по Chicago (И8.5)
+en r348 most illustrious lord Cardinals => most illustrious lord cardinals || IT Signori Cardinali без имени — строчными по Chicago (И8.5)
+en r348 armies of the Pope and of Venice => armies of the pope and of Venice || IT Papali — the pope без имени строчными (И8.5)
+en r348 by sea for the Pope, => by sea for the pope, || IT per il Papa — the pope без имени строчными (И8.5)
+en r349 his most fortunate Pontificate => his most fortunate pontificate || IT Pontificato — строчными по Chicago (И8.5)
+en r349 so great a Pontiff => so great a pontiff || IT tanto Pontefice без имени — строчными по Chicago (И8.5)
+en r352 a great friend of Robert, King of Naples => a great friend of Robert, king of Naples || И8.5: EN титул в приложении к имени строчными (IT Roberto Rè di Napoli); FR уже roi de Naples
+en r355 the stud of the King and of the Prince of Bisignano => the stud of the king and of the prince of Bisignano || И8.5: EN титулы без имени строчными (IT del Rè, del Principe di Bisignano); FR du prince
+fr r355 de la race du Roi, du prince => de la race du roi, du prince || И8.5: FR le roi без имени строчными (IT del Rè)
+en r356 of Perugia, Bishop of Alatri => of Perugia, bishop of Alatri || И8.5: EN титул в приложении строчными (IT Vescouo d'Alatri); FR évêque d'Alatri
+en r356 the supreme charge of it from his Holiness => the supreme charge of it from His Holiness || норма EN: почётное обращение His Holiness с прописной (IT sua Beatitudine; RU Его Святейшества, FR Sa Béatitude)
+en r357 for the Holy Faith, together => for the holy faith, together || И8.5: EN по норме строчными (IT S. Fede); FR sainte foi
+en r357 now Marquises of Bagni => now marquises of Bagni || И8.5: EN титул без имени строчными (IT Marchesi di Bagni); FR marquis
+en r358 since the King of the Romans receives => since the king of the Romans receives || И8.5: EN титул без имени строчными (IT il Rè de'Romani); FR le roi des Romains
+en r358 the Majesty of the Emperor is crowned => the Majesty of the emperor is crowned || И8.5: EN the emperor без имени строчными (IT dell'Imperatore), как в r122; FR de l'empereur
+en r358 from the Archbishop of Cologne at Aachen => from the archbishop of Cologne at Aachen || И8.5: EN титул без имени строчными (IT Arciuescouo di Colonia); FR l'archevêque
+en r358 by the Archbishop of Milan => by the archbishop of Milan || И8.5: EN титул без имени строчными (IT Arciuescouo di Milano); FR l'archevêque
+en r358 by the Supreme Pontiff in the church => by the supreme pontiff in the church || И8.5: EN без имени строчными (IT Sommo Pontefice); FR le souverain pontife
+en r358 Charles Emmanuel, Duke of Savoy => Charles Emmanuel, duke of Savoy || И8.5: EN титул в приложении к имени строчными (IT Duca di Sauoia); FR duc de Savoie
+en r359 the seat of the Marquisate in the city => the seat of the marquisate in the city || И8.5: EN нарицательное строчными (IT Marchesato); FR marquisat
+en r360 for the service of the Prince, and => for the service of the prince, and || И8.5: EN без имени строчными (IT del Principe); FR du prince
+en r371 a sceptre in her right hand and a hat in her left => a sceptre in her right hand and a cap in her left || IT cappello (в Libertà — pileo, колпак вольноотпущенника); RU колпак, FR bonnet; EN было hat
+en r371 The hat is given to her, as we said => The cap is given to her, as we said || IT cappello = pileo (колпак); RU колпак, FR bonnet; EN было hat
+en r371 they had him wear the hat. => they had him wear the cap. || IT cappello = pileo (колпак); RU колпак, FR bonnet; EN было hat
+en r371 so she is rightly depicted with the hat. => so she is rightly depicted with the cap. || IT cappello = pileo (колпак); RU колпак, FR bonnet; EN было hat
+en r371 in her right hand a hat with an inscription. => in her right hand a cap with an inscription. || IT cappello = pileo (колпак); RU колпак, FR bonnet; EN было hat
+en r371 A woman who holds a hat in her right hand => A woman who holds a cap in her right hand || IT cappello = pileo (колпак); RU колпак, FR bonnet; EN было hat
+en r381 which was once the hieroglyph of Empire. => which was once the hieroglyph of empire. || IT Ieroglifico dell'Imperio — понятие (держава), не олицетворение; RU державы, FR l'empire, EN в [4] the empire; EN было Empire
+en r383 to prick not the body, as the porcupine does => to prick not life, as the porcupine does || IT «pungere non la vita come quella» — жизнь (ср. r385 «nella vita, ò nella robba»); RU «жизнь», FR «la vie», EN было body
+fr r399 revêtu de légumes => revêtu de légumineuses || IT «legumi» — бобовые; RU «бобовыми», EN «pulses»; FR «légumes» сегодня читается как «овощи»
+fr r399 fait mine de jouer d'une cornemuse => fait mine de jouer d'une flûte de berger || IT «sampogna» у Евстафия — пастушья свирель (syrinx); RU «свирель», EN «shepherd's pipe»; FR было cornemuse (волынка)
+fr r399 - sampogna = cornemuse = instrument du berger => - sampogna = flûte de berger = flûte pastorale (syrinx d'Eustathe), non la cornemuse || выравнивание с RU свирель / EN shepherd's pipe; Новые термины
+en r412 painted death with the skeleton => painted Death with the skeleton || IT «dipinse la morte» — фигура статьи (И8.2), как ниже «the masks of Death»
+fr r412 a peint la mort avec l'ossature => a peint la Mort avec l'ossature || IT «dipinse la morte» — фигура статьи (И8.2), как ниже «les masques de la Mort»
+en r408 Antenor, King of the Phoenicians => Antenor, king of the Phoenicians || И8.5: титул в приложении по норме EN строчными (IT Rè de'Phenici; FR roi)
+en r420 Phineus, King of Arcadia => Phineus, king of Arcadia || И8.5: титул в приложении по норме EN строчными (IT Rè d'Arcadia; FR roi; ниже «the said king»)
+en r450 holds a Crucifix in her left hand => holds a crucifix in her left hand || IT Crocefisso — предмет, по норме EN строчная (И8.5); RU/FR распятие/crucifix
+en r450 The Crucifix and the religious habit => The crucifix and the religious habit || IT Crocefisso — предмет, по норме EN строчная (И8.5)
+en r450 also in the Pontificate, adorning => also in the pontificate, adorning || IT Pontificato — по норме EN (Chicago) строчная; RU понтификате, FR pontificat
+en r450 all His lawful Vicars. => all His lawful vicars. || IT Vicarij — нарицательное без имени, по норме EN строчная; RU наместникам, FR vicaires
+en r432 The sea is depicted as an old man => The Sea is depicted as an old man || IT Si dipinge il mare — фигура статьи (олицетворение), с прописной как заголовок The Sea; FR тоже выровнен
+fr r432 On représente la mer en vieillard => On représente la Mer en vieillard || IT Si dipinge il mare — фигура статьи (олицетворение), как «On représente la Nonchalance» и EN The Sea
+en r460 as incense in your sight => as incense in Your sight || И8.3: обращение к Богу во 2-м лице (IT in conspectu tuo, Domine); RU «Твоим»
+fr r460 monte droit vers toi, Seigneur, comme l'encens en ta présence => monte droit vers Toi, Seigneur, comme l'encens en Ta présence || И8.3: обращение к Богу во 2-м лице (IT Domine … tuo); RU «Твоим»
+en r460 taught to the Apostles when they asked Him => taught to the apostles when they asked Him || И8.5: EN the apostles строчными без имени (IT Apostoli); RU «апостолам»
+en r460 by the Angel Gabriel, by Saint Elizabeth => by the angel Gabriel, by Saint Elizabeth || И8.5: EN the angel Gabriel (IT Angelo Gabriello)
+fr r460 enseigné aux Apôtres quand ils Lui demandèrent => enseigné aux apôtres quand ils Lui demandèrent || И8.5: FR les apôtres строчными (IT Apostoli)
+fr r460 par l'Ange Gabriel, par sainte Élisabeth et par la Sainte Église => par l'ange Gabriel, par sainte Élisabeth et par la sainte Église || И8.5: FR l'ange Gabriel, la sainte Église (IT Angelo Gabriello, Santa Chiesa)
+fr r460 dont les chaînes sont des couronnes ou rosaires => dont les chaînes sont des chapelets ou rosaires || IT corone, ò rosarij — чётки; словарь corona (чётки) = chapelet; RU «чётки», EN «chaplets»
+fr r460 Les couronnes, qui sont comme des chaînes à l'encensoir, y sont mises parce que par elles on fait oraison, et en elles consistent => Les chapelets, qui sont comme des chaînes à l'encensoir, y sont mis parce que par eux on fait oraison, et en eux consistent || IT Le Corone (чётки) — словарь corona (чётки) = chapelet; RU «Чётки», EN «chaplets»
+en r469 the success he had with our unhappy first Mother => the success he had with our unhappy first mother || И8.5: EN по норме языка — our first mother (Ева) строчными; FR уже «première mère»
+fr r469 Le péché est représenté jeune et aveugle => Le Péché est représenté jeune et aveugle || И8.2: фигура статьи (IT Il Peccato si dipinge), как «Anger is depicted young»; EN «Sin is depicted»
+fr r467 La folie est représentée convenablement => La Folie est représentée convenablement || И8.2: фигура статьи (IT La pazzia si fà … nel modo sopradetto); EN «Madness is fittingly depicted»
+en r462 ¶In this lodging heavy sleep lies => ¶In this lodging heavy Sleep lies || И8.2: у Ариосто Сон — олицетворение (IT il graue sonno giace), рядом Idleness с прописной
+fr r462 ¶Dans ce logis, le lourd sommeil gît / l'oisiveté d'un côté => ¶Dans ce logis, le lourd Sommeil gît / l'Oisiveté d'un côté || И8.2: у Ариосто Сон и Праздность — олицетворения (IT il graue sonno / L'otio); EN «Idleness»
+en r475 “Lord, you will wash me, and I shall => “Lord, You will wash me, and I shall || И8.3: обращение к Богу во 2-м лице (IT «Signore tu mi lauerai») — You
+fr r475 Seigneur, tu me laveras, et je => Seigneur, Tu me laveras, et je || И8.3: обращение к Богу во 2-м лице (IT «Signore tu mi lauerai») — Tu
+en r475 follow me cannot be my disciple => follow Me cannot be My disciple || И8.3: речь Христа в 1-м лице (IT «sequitur me … meus esse discipulus») — Me, My
+fr r475 ne me suit pas ne peut être mon disciple => ne Me suit pas ne peut être Mon disciple || И8.3: речь Христа в 1-м лице (IT «sequitur me … meus esse discipulus») — Me, Mon
+fr r475 que nous a donnée le saint Baptême => que nous a donnée le saint baptême || И8.5: таинства строчными по норме FR (IT «sacro Battesimo»)
+en r475 through holy Baptism and => through holy baptism and || И8.5: baptism строчными по норме EN (Chicago) (IT «sacro Battesimo»)
+en r505 “Vengeance is mine, and I will repay.” => “Vengeance is Mine, and I will repay.” || И8.3: речь Бога в 1-м лице (IT «mihi vindictam, & ego retribuam»), RU уже «Мне … Я» — Mine
+fr r505 À moi la vengeance, et moi je rendrai => À Moi la vengeance, et Moi Je rendrai || И8.3: речь Бога в 1-м лице (IT «mihi vindictam, & ego retribuam»), RU уже «Мне … Я» — Moi, Je
+en r515 (“The foresight of the gods”). This is on => (“The providence of the gods”). This is on || IT Prouidentia Deorum — провидение (RU «Провидение богов», FR «La providence des dieux», заголовок EN Providence); EN было foresight (= Previdenza, r510)
+en r515 (“The foresight of the gods”) and “S. C.” => (“The providence of the gods”) and “S. C.” || IT Prouidentia Deorum — провидение; EN было foresight
+fr r519 Soyez purs, comme je suis pur et net => Soyez purs, comme Je suis pur et net || речь Бога в 1-м лице (io son mondo) — с прописной, И8.3; RU «как Я чист» уже с прописной
+en r528 by means of reason enlightened by his grace. => by means of reason enlightened by His grace. || местоимение о Христе (sua gratia) — с прописной, правило 8; в той же фразе уже «His teaching»
+fr r528 par le moyen de la raison illuminée par sa grâce. => par le moyen de la raison illuminée par Sa grâce. || местоимение о Христе (sua gratia) — с прописной, правило 8; в той же фразе уже «Sa doctrine»
+en r536 the Holy Spirit shines with the light of its rays => the Holy Spirit shines with the light of His rays || IT lo Spirito santo … de suoi raggi — местоимение о Святом Духе с прописной, правило 8
+fr r536 l'Esprit saint resplendit de la lumière de ses rayons => l'Esprit saint resplendit de la lumière de Ses rayons || IT lo Spirito santo … de suoi raggi — местоимение о Святом Духе с прописной, правило 8
+en r539 kindles a fire with its wings in the heat of the sun => kindles a fire with its wings in the heat of the Sun || IT al calor del Sole — солнце как светило, правило 8 (FR уже Soleil)
+en r549 the humility of a Christian like the Apostles of Christ => the humility of a Christian like the apostles of Christ || И8.5: apostles без имени строчными (IT Apostoli di Christo; RU «апостолы»)
+fr r549 l'humilité d'un chrétien, comme les Apôtres du Christ => l'humilité d'un chrétien, comme les apôtres du Christ || И8.5: apôtres без имени строчными (IT Apostoli di Christo; RU «апостолы»)
+en r553 they should go to the Oracle of Pythian Apollo => they should go to the oracle of Pythian Apollo || И8.5: oracle — нарицательное, строчными по норме (IT Oracolo, RU «оракулу»)
+en r553 immediately sent it back to the Oracle, saying => immediately sent it back to the oracle, saying || И8.5: oracle строчными по норме (IT Oracolo, RU «оракулу»)
+fr r553 qu'on irait à l'Oracle d'Apollon Pythien => qu'on irait à l'oracle d'Apollon Pythien || И8.5: oracle строчными по норме (IT Oracolo, RU «оракулу»)
+fr r553 la renvoya aussitôt à l'Oracle, disant => la renvoya aussitôt à l'oracle, disant || И8.5: oracle строчными по норме (IT Oracolo, RU «оракулу»)
+fr r555 On représente la sculpture au visage agréable => On représente la Sculpture au visage agréable || И8.2: фигура статьи (IT Si dipinge la scoltura) — с прописной, как EN Sculpture is depicted
+fr r566 On représente le sens nu, parce qu'il => On représente le Sens nu, parce qu'il || И8.2: фигура статьи (IT Il senso si dipinge ignudo) — с прописной, как EN Sensuality is depicted
+fr r568 On représente la servitude jeune => On représente la Servitude jeune || И8.2: фигура статьи (IT Giouane si dipinge la seruitù) — с прописной, как EN Servitude is depicted
+fr r569 On représente la servitude échevelée => On représente la Servitude échevelée || И8.2: фигура статьи (IT Scapigliata si dipinge la seruitù) — с прописной, как EN Servitude is depicted
+en r575 silence is depicted by some at this age => Silence is depicted by some at this age || И8.2: фигура статьи (IT si fà il silentio) — с прописной во всех языках
+fr r575 certains représentent le silence de cet âge => certains représentent le Silence de cet âge || И8.2: фигура статьи (IT si fà il silentio) — с прописной во всех языках
+fr r545 Le rire est le fils de la joie => Le Rire est le fils de la joie || И8.2: понятие как лицо (IT Il Riso è figliuolo dell'allegrezza); FR [4] уже «le Rire»
+en r576 “Let the little children come to me” => “Let the little children come to Me” || речь Христа в 1-м лице (Sinite paruulos venire ad me) — с прописной, И8.3; RU «ко Мне»
+fr r576 Laissez venir à moi les petits enfants => Laissez venir à Moi les petits enfants || речь Христа в 1-м лице (venire ad me) — с прописной, И8.3; RU «ко Мне»
+fr r596 Dieu, et je ne change pas => Dieu, et Je ne change pas || речь Бога в 1-м лице (Ego Deus, & non mutor) — с прописной, И8.3
+fr r605 se trouvent une lumière allumée et un coq => se trouvent une lampe allumée et un coq || IT lume acceso (масляный светильник, абз. 9 «plus d'huile») — RU светильник, EN lamp; FR было «lumière» (свет)
+fr r605 La lumière allumée montre => La lampe allumée montre || IT il lume acceso — светильник/lamp; FR было «lumière»
+en r614 She sits upon a globe, or a blue ball => She sits upon a sphere, or a blue ball || IT «globo, ouero vna palla turchina»: globo рядом с palla — сфера (словарь, И8.1), как RU «на сфере»; EN было globe
+fr r614 assise sur un globe, ou une boule bleue => assise sur une sphère, ou une boule bleue || IT «globo, ouero vna palla turchina»: globo рядом с palla — сфера (словарь, И8.1), как RU «на сфере»; FR было globe
+en r621 dressed in dark, gloomy brown => dressed in a dark, gloomy colour || IT «di color bruno, & fosco»: bruno (цвет) — тёмный/dark/sombre по словарю (r621); EN было brown, как RU «тёмный и мрачный цвет»
+fr r621 vêtu d'une couleur brune et sombre => vêtu d'une couleur sombre et obscure || IT «di color bruno, & fosco»: bruno (цвет) — тёмный/dark/sombre по словарю (r621); FR было brune, как RU «тёмный и мрачный цвет»
+fr r625 on la représente vêtue de la peau de lion => on le représente vêtu de la peau de lion || IT «si dipinge vestito con la pelle di Leone»: фигура — HVOMO (vestito), RU «мужчину изображают одетым», EN «he»; FR было «vêtue» (женская фигура)
+en r638 is uncovered in me, you tell it => is uncovered in Me, you tell it || речь Христа в 1-м лице (IT «in me»; RU «во Мне») — с прописной, И8.3
+fr r638 ce que je dis avant la plénitude du temps => ce que Je dis avant la plénitude du temps || речь Христа в 1-м лице (IT «quel che dico»; RU «Я говорю») — с прописной, И8.3
+fr r638 sera découverte en moi, dites-le vous, quand je serai monté => sera découverte en Moi, dites-le vous, quand Je serai monté || речь Христа в 1-м лице (IT «in me … quando sarò salito»; RU «во Мне … Я взойду») — с прописной, И8.3
+en r650 meditate on your justifications => meditate on Your justifications || обращение Давида к Богу (IT «iustificationibus tuis»; RU «Твоих») — с прописной, И8.3
+fr r650 je méditerai sur tes justifications => je méditerai sur Tes justifications || обращение Давида к Богу (IT «iustificationibus tuis»; RU «Твоих») — с прописной, И8.3
+en r642 has a staff in her right hand => has a stick in her right hand || IT bastone (бьёт мальчика) — словарь stick; RU «палка», FR «bâton»; EN было staff (посох)
+en r646 On the medal of Domitian Gallienus[?1], and on that of Galba. => On the medal of Domitian, Gallienus[?1], and on that of Galba. || IT «Domitiano Galieno» — RU и FR читают двух императоров (через запятую); EN было одно имя
+en r646 printed as one name, “Domitian Gallienus”; possibly two emperors (Domitian and Gallienus) are meant; translated as printed. => there is no comma in the print, but no emperor bore this double name; evidently Domitian and Gallienus; translated with a comma. || помета [?1] под новое чтение, как в RU/FR
+fr r645 en belle attitude => dans une belle attitude || IT «con bella attitudine» — «en attitude …» не употребляется, И8.4: «dans une attitude …»
+fr r662 au nom de celui-ci nous devons prier => en Son nom nous devons prier || IT «in nome del quale» — о Христе; RU «во имя Его», EN «In His name»; местоимение о Христе с прописной (правило 8)
+en r406 a branch of cedar[?1] with its fruit => a branch of citron[?1] with its fruit || cedro = цитрон (решение владельца, этап 3в): Валериано, гл. «Cedrus, sive Citrus»; на гравюре пальма — errata
+en r406 the branch of cedar signifies the same => the branch of citron signifies the same || cedro = цитрон (решение владельца, этап 3в): Валериано, гл. «Cedrus, sive Citrus»; на гравюре пальма — errata
+en r406 where he treats of the cedar. => where he treats of the citron. || cedro = цитрон (решение владельца, этап 3в): Валериано, гл. «Cedrus, sive Citrus»; на гравюре пальма — errata
+en r406 “cedro”: in Italian it can be the cedar or the citron; the text does not make clear which; translated “cedar”. => “cedro”: in Italian both the cedar and the citron; translated “citron”. Ripa cites Pierio Valeriano: in the books appended to his Hieroglyphica, the chapter “Cedrus, sive Citrus” makes a symbol of mercy of the tree with fragrant, tasty fruit that the Jews used at a feast. The engraving shows a palm by mistake, as the book's own list of errata notes. || cedro = цитрон (решение владельца, этап 3в): Валериано, гл. «Cedrus, sive Citrus»; на гравюре пальма — errata
+fr r406 un rameau de cédrat[?1] avec son fruit => un rameau de cédratier[?1] avec son fruit || cedro = цитрон (решение владельца, этап 3в): Валериано, гл. «Cedrus, sive Citrus»; на гравюре пальма — errata
+fr r406 le rameau de cédrat signifie => le rameau de cédratier signifie || cedro = цитрон (решение владельца, этап 3в): Валериано, гл. «Cedrus, sive Citrus»; на гравюре пальма — errata
+fr r406 là où il traite du cédrat. => là où il traite du cédratier. || cedro = цитрон (решение владельца, этап 3в): Валериано, гл. «Cedrus, sive Citrus»; на гравюре пальма — errata
+fr r406 « cedro » : en italien, le cèdre ou le cédratier ; le texte ne permet pas de trancher ; traduit « cédrat ». => « cedro » : en italien, le cèdre comme le cédratier ; traduit « cédratier ». Ripa renvoie à Pierio Valeriano : dans les livres joints à ses Hiéroglyphiques, le chapitre « Cedrus, sive Citrus » fait un symbole de miséricorde de l'arbre aux fruits parfumés et savoureux dont les Juifs se servaient pour une fête. La gravure montre par erreur une palme, comme le relève l'errata du livre. || cedro = цитрон (решение владельца, этап 3в): Валериано, гл. «Cedrus, sive Citrus»; на гравюре пальма — errata
+fr r277 se rapporte à le manque de noblesse => se rapporte au manque de noblesse || грамматика FR (замечено при сверке 3в)
+fr r487 eux aussi sordides et recouvertes d'un voile => eux aussi sordides et recouverts d'un voile || согласование: les seins — м. р. (замечено при сверке 3в)
+fr r20 d'une gravité magnanime,, tient => d'une gravité magnanime, tient || двойная запятая (замечено при сверке 3в)

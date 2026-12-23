@@ -218,7 +218,7 @@
 | r73 | Carro della Terra | Колесница Земли | Chariot of Earth | Char de la Terre | нет |  |
 | r74 | Carro della Notte | Колесница Ночи | Chariot of Night | Char de la Nuit | нет |  |
 | r75 | Carro di Bacco | Колесница Вакха | Chariot of Bacchus | Char de Bacchus | нет |  |
-| r76 | Carro dell'Aurora | Колесница Зари | Chariot of Dawn | Char de l'Aurore | нет |  |
+| r76 | Carro dell'Aurora | Колесница Зари | Chariot of Aurora | Char de l'Aurore | нет |  |
 | r77 | Carro del giorno naturale | Колесница естественного дня | Chariot of the Natural Day | Char du jour naturel | нет |  |
 | r78 | Carro del giorno artificiale | Колесница искусственного дня | Chariot of the Artificial Day | Char du jour artificiel | нет |  |
 | r79 | Carro dell'Anno | Колесница Года | Chariot of the Year | Char de l'Année | нет |  |
