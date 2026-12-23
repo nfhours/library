@@ -1,0 +1,52 @@
+{
+ "id": "r455",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Женщина с изумлённым видом, смотрящая на многие паутины, которые держит обеими руками",
+   "meaning": "Паутины сплетены с большим старанием и сделаны трудом из-за своей тонкости, но подвержены любой малой помехе, потому что всё их портит; так и напрасные дела, не имея основания в истинных и совершенных доводах, от любого ничтожного столкновения рассеиваются и падают на землю",
+   "what_en": "A woman with an astonished look, gazing at many cobwebs that she holds in both hands",
+   "meaning_en": "The webs are woven with great diligence and made with effort because of their fineness, yet are subject to every slight obstacle, since everything spoils them; in the same way vain works, not having the foundation of true and perfect reasons, are scattered by every base encounter and fall to the ground",
+   "what_frtrans": "Une femme d'un air stupéfait, regardant de nombreuses toiles d'araignée qu'elle tient des deux mains",
+   "meaning_frtrans": "Les toiles sont tissées avec grand soin et fabriquées avec peine à cause de leur finesse, mais exposées au moindre obstacle, parce que tout les abîme ; ainsi les œuvres vaines, n'ayant pas de fondement en raisons vraies et parfaites, sont dissipées par toute rencontre vile et vont à terre"
+  },
+  {
+   "src_par": [
+    4
+   ],
+   "what": "Мужчина, мавр, нагой, держащий одной рукой сосуд с водой и обливающий ею себя, а другой показывающий, что хочет стереть с себя чернокожесть",
+   "meaning": "Символ напрасных дел, которые в конце концов не могут иметь похвального исхода, поскольку нет должных средств и должного расположения",
+   "what_en": "A man, a Moor, naked, holding a vessel of water in one hand and pouring it over himself, and with the other appearing to want to remove his blackness",
+   "meaning_en": "A symbol of vain works, which in the end cannot have a praiseworthy outcome, because the due means and the due disposition are lacking",
+   "what_frtrans": "Un homme maure, nu, tenant d'une main un vase d'eau et se la répandant sur le corps, et de l'autre montrant qu'il veut ôter sa noirceur",
+   "meaning_frtrans": "Le symbole des œuvres vaines, qui à la fin ne peuvent avoir une issue louable, faute des moyens requis et de la disposition requise"
+  },
+  {
+   "src_par": [
+    6
+   ],
+   "what": "Женщина, рассекающая мечом огромное пламя огня, или, как говорится в пословице, толкущая воду в ступе",
+   "meaning": "В тексте не толкуется",
+   "what_en": "A woman cutting a great flame of fire with a sword, or, as the proverb says, pounding water in a mortar",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Une femme tranchant avec une épée une grande flamme de feu, ou bien, comme on dit en proverbe, pilant l'eau dans le mortier",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "cobweb",
+  "vessel",
+  "water",
+  "nudity",
+  "sword",
+  "flame",
+  "mortar"
+ ],
+ "proposals": [
+  "cobweb",
+  "mortar"
+ ],
+ "notes": "mortar: ступа только в варианте по пословице («если можно изобразить правдоподобно»)"
+}

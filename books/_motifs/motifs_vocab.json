@@ -7750,6 +7750,136 @@
      "ветвь кассии"
     ]
    }
+  },
+  {
+   "id": "embroidery",
+   "ru": "вышивка",
+   "en": "embroidery",
+   "fr": "broderie",
+   "category": "предмет",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "вышивание"
+    ]
+   }
+  },
+  {
+   "id": "goldfinch",
+   "ru": "щегол",
+   "en": "goldfinch",
+   "fr": "chardonneret",
+   "category": "животное",
+   "parent": "bird",
+   "children": []
+  },
+  {
+   "id": "aegithus",
+   "ru": "эгитал",
+   "en": "aegithus",
+   "fr": "égithe",
+   "category": "животное",
+   "parent": "bird",
+   "children": []
+  },
+  {
+   "id": "fern",
+   "ru": "папоротник",
+   "en": "fern",
+   "fr": "fougère",
+   "category": "растение",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "ветка папоротника"
+    ]
+   }
+  },
+  {
+   "id": "sea-scorpion",
+   "ru": "морской скорпион",
+   "en": "sea scorpion",
+   "fr": "scorpion marin",
+   "category": "животное",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "cobweb",
+   "ru": "паутина",
+   "en": "cobweb",
+   "fr": "toile d'araignée",
+   "category": "предмет",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "паутины"
+    ]
+   }
+  },
+  {
+   "id": "mortar",
+   "ru": "ступа",
+   "en": "mortar",
+   "fr": "mortier",
+   "category": "предмет",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "door",
+   "ru": "дверь",
+   "en": "door",
+   "fr": "porte",
+   "category": "место и постройка",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "запертая дверь"
+    ]
+   }
+  },
+  {
+   "id": "beaver",
+   "ru": "бобр",
+   "en": "beaver",
+   "fr": "castor",
+   "category": "животное",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "circe",
+   "ru": "Цирцея",
+   "en": "Circe",
+   "fr": "Circé",
+   "category": "персонаж",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "волшебница Цирцея"
+    ]
+   }
+  },
+  {
+   "id": "coin-dies",
+   "ru": "штемпели для чеканки монет",
+   "en": "coin dies",
+   "fr": "coins monétaires",
+   "category": "предмет",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "верхние и нижние штемпели",
+     "торсели и пили"
+    ]
+   }
   }
  ]
 }

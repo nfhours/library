@@ -1,0 +1,23 @@
+{
+ "id": "r458",
+ "attrs": [
+  {
+   "src_par": [
+    3,
+    5,
+    6
+   ],
+   "what": "Женщина скромно украшенная, с лицом не очень красивым и не очень безобразным, показывающая себя смелой и готовой хвататься за то, что ей представляется, с крыльями на руках и на плечах, как сказал Гиппократ",
+   "meaning": "Лицо ни красивое, ни неприятное — нет мнения столь неразумного, чтобы его нельзя было поддержать правдоподобным видом и доводом, и нет столь твёрдого, чтобы его нельзя было тысячью способов порицать и опровергнуть; крылья на руках и на плечах — быстрота, с которой мнения принимают и оставляют, почти в одно и то же время, тотчас пробегая по всему миру и нередко нося на себе одежды невежества",
+   "what_en": "A woman modestly adorned, with a face not very beautiful nor very ugly, showing herself bold and quick to seize upon whatever is presented to her, with wings on her hands and on her shoulders, as Hippocrates said",
+   "meaning_en": "The face neither beautiful nor displeasing — there is no opinion so unreasonable that it cannot be sustained by some plausible appearance and reason, nor any so firm that it is not easily blamed and overthrown in a thousand ways; the wings on the hands and on the shoulders — the speed with which opinions are taken up and let go, almost at one and the same time, running at once through the whole world and often carrying the garments of ignorance",
+   "what_frtrans": "Une femme décemment ornée, au visage ni très beau ni très laid, se montrant audacieuse et prompte à s'attacher à tout ce qui se présente à elle, avec des ailes aux mains et aux épaules, comme dit Hippocrate",
+   "meaning_frtrans": "Le visage ni beau ni déplaisant — il n'est aucune opinion si déraisonnable qu'elle ne puisse être soutenue par quelque apparence vraisemblable et quelque raison, ni aucune si ferme qu'elle ne soit facilement blâmée et abattue de mille manières ; les ailes aux mains et aux épaules — la vitesse avec laquelle les opinions se prennent et se quittent, presque en un même temps, courant aussitôt par tout le monde et portant souvent les vêtements de l'ignorance"
+  }
+ ],
+ "motifs": [
+  "wing"
+ ],
+ "proposals": [],
+ "notes": "[2] «Hippocrate» — ссылка на источник, префикс не ставился: в [3] Гиппократ назван автором только про крылья."
+}

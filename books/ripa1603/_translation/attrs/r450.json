@@ -1,0 +1,80 @@
+{
+ "id": "r450",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "what": "Женщина с благородным и скромным лицом, одетая в монашеское одеяние, с распятием в левой руке и ярмом в правой, с девизом «SVAVE»",
+   "meaning": "Благородное лицо — благородные больше любят достойное и больше друзья разума, от которого главным образом происходит послушание; распятие и монашеское одеяние — знаки того, что ради любви к религии послушание в высшей степени похвально; ярмо с девизом «SVAVE» — лёгкость послушания, когда оно добровольно (импреза Льва X, взятая из слов Христа «Иго Моё приятно»)",
+   "what_en": "A woman with a noble and modest face, dressed in a religious habit, with a crucifix in her left hand and a yoke in her right, with a motto that says “SVAVE”",
+   "meaning_en": "The noble face — the noble are greater lovers of what is honest and greater friends of reason, from which obedience chiefly derives; the crucifix and the religious habit — signs that obedience is supremely commendable for the love of religion; the yoke with the motto “SVAVE” — the ease of obedience when it is spontaneous (the impresa of Leo X, taken from the saying of Christ “My yoke is easy”)",
+   "what_frtrans": "Une femme au visage noble et modeste, vêtue d'un habit religieux, avec un crucifix dans la main gauche et un joug dans la droite, avec une devise qui dit « SVAVE »",
+   "meaning_frtrans": "Le visage noble — les nobles sont plus amateurs de l'honnête et plus amis de la raison, dont l'obéissance dérive principalement ; le crucifix et l'habit religieux — signes que, par amour de la religion, l'obéissance est extrêmement digne de louange ; le joug avec la devise « SVAVE » — la facilité de l'obéissance quand elle est spontanée (devise de Léon X, tirée de la parole du Christ « Mon joug est doux »)"
+  },
+  {
+   "src_par": [
+    7
+   ],
+   "what": "Женщина скромная и смиренная, с опущенной головой и глазами, обращёнными к небу, откуда исходит луч сияния, с которого свисает узда, и радостно протягивающая руки, чтобы взять её",
+   "meaning": "Для объяснения всей фигуры, по словам Рипы, достаточно того немногого, что сказано выше",
+   "what_en": "A modest and humble woman, with her head bowed and her eyes turned to heaven, from which a ray of splendour comes forth, with a bridle hanging from it, and gladly holding out her arms to take it",
+   "meaning_en": "For the explanation of the whole figure, Ripa says, the little that has been said above suffices",
+   "what_frtrans": "Une femme modeste et humble, la tête inclinée et les yeux tournés vers le ciel, d'où sort un rayon de splendeur, auquel pend un frein, et tendant joyeusement les bras pour le prendre",
+   "meaning_frtrans": "Pour l'explication de l'ensemble de la figure, selon Ripa, le peu qui a été dit plus haut suffit"
+  },
+  {
+   "src_par": [
+    7
+   ],
+   "what": "У египтян: собака с головой, повёрнутой к спине",
+   "meaning": "Нет животного более послушного, чем эта собака, которая по простому слову хозяина даже отказывается от еды, вопреки обыкновению других животных, чтобы услышать и повиноваться его знаку",
+   "what_en": "Among the Egyptians: a dog with its head turned towards its back",
+   "meaning_en": "No animal is found more obedient than this dog, which even leaves off taking food, contrary to the custom of other animals, at the simple word of its master, so as to hear and obey his sign",
+   "what_frtrans": "Chez les Égyptiens : un chien la tête tournée vers le dos",
+   "meaning_frtrans": "On ne trouve aucun animal plus obéissant que ce chien, qui, contrairement à la coutume des autres animaux, cesse même de prendre sa nourriture à la simple parole du maître, pour entendre et obéir à son signe"
+  },
+  {
+   "src_par": [
+    9,
+    10,
+    11
+   ],
+   "what": "Женщина, одетая в белое, идущая и глядящая к небу, в котором луч сияния, и несущая крест на плече",
+   "meaning": "Послушание должно быть чистым от корысти, которая его пятнает (белая одежда), полным надежд на бессмертные награды, которые делают для него надёжным путь (взгляд на сияние неба), и терпеливым к тяжестям законов, трудных для чувства, которые его облагораживают (крест на плече)",
+   "what_en": "A woman dressed in white, walking and looking towards heaven, in which there is a ray of splendour, and carrying a cross on her shoulder",
+   "meaning_en": "Obedience must be clean of the interests that stain it (the white dress), full of hopes of immortal rewards that secure its way (looking at the splendour of heaven), and patient under the burdens of laws hard for the senses, which ennoble it (the cross on her shoulder)",
+   "what_frtrans": "Une femme vêtue de blanc, marchant et regardant vers le ciel, où se trouve un rayon de splendeur, et portant une croix sur l'épaule",
+   "meaning_frtrans": "L'obéissance doit être purifiée des intérêts qui la souillent (le vêtement blanc), pleine d'espérances de récompenses immortelles qui lui assurent la voie (le regard vers la splendeur du ciel) et patiente envers les charges des lois difficiles pour les sens, qui l'anoblissent (la croix sur l'épaule)"
+  },
+  {
+   "src_par": [
+    13
+   ],
+   "what": "Женщина босая, в подобранной одежде, показывающая готовность, с веретеном с шерстью в руке, которое поворачивается в одну и в другую сторону, смотря как его двигают",
+   "meaning": "Веретено поворачивается так, как должен двигаться послушный по знакам того, кто приказывает законно",
+   "what_en": "A woman barefoot and with her robe girded up, showing readiness, with a wool spindle in her hand, which turns first to one side and then to the other according to how it is moved",
+   "meaning_en": "The spindle turns as the obedient person must move at the commands of one who commands lawfully",
+   "what_frtrans": "Une femme pieds nus et la robe retroussée, montrant sa promptitude, avec un fuseau de laine à la main, qui tourne d'un côté et de l'autre selon qu'il est mû",
+   "meaning_frtrans": "Le fuseau tourne comme doit se mouvoir l'obéissant aux signes de celui qui commande légitimement"
+  }
+ ],
+ "motifs": [
+  "crucifix",
+  "yoke",
+  "bowed-head",
+  "raised-eyes",
+  "rays",
+  "bridle",
+  "open-arms",
+  "dog",
+  "cross",
+  "barefoot",
+  "spindle"
+ ],
+ "proposals": [],
+ "notes": "spindle: filatorio di lana, предмет понят как веретено (уже отмечено у текста)"
+}

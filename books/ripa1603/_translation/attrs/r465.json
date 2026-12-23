@@ -1,0 +1,35 @@
+{
+ "id": "r465",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "what": "Женщина, держащая в одной руке жезл, а в другой — чашу, со львами, медведями, волками, кабанами, собаками и подобными им рядом с ней с одной стороны и со множеством камней с другой (Цирцея)",
+   "meaning": "Для любовной страсти берут Цирцею, могущественнейшую волшебницу, превращавшую людей по своей воле; жезл — потому что, по Гомеру, она, дав выпить своё зелье спутникам Улисса, коснулась их головы жезлом и превратила их в зверей; чаша — соки трав и напитки, выводившие людей из себя и делавшие их подобными камням и бессловесным животным; животные и камни — любовная страсть властвует над людьми, увлечёнными приятным чувству, делая их животными по их склонности: гневливые становятся медведями и львами, плотские — свиньями, завистливые — собаками, обжоры — волками",
+   "what_en": "A woman holding a wand in one hand and a cup in the other, with lions, bears, wolves, boars, dogs and the like near her on one side, and many stones on the other (Circe)",
+   "meaning_en": "Circe is taken for the passion of love, a most powerful sorceress who transformed men at her will; the wand, because, according to Homer, she gave the companions of Ulysses a potion to drink and, touching their heads with the wand, transformed them into wild beasts; the cup, the juices of herbs and drinks with which she drove men out of themselves, making them like stones and brute animals; the animals and stones, because the passion of love takes dominion over men captured by the taste for things pleasing to the senses, making them brutes according to their inclination: the wrathful become bears and lions, the carnal swine, the envious dogs, the gluttonous wolves",
+   "what_frtrans": "Une femme tenant d'une main une baguette et de l'autre une coupe, avec près d'elle, d'un côté, des lions, des ours, des loups, des sangliers, des chiens et semblables, et de l'autre côté beaucoup de pierres (Circé)",
+   "meaning_frtrans": "On prend Circé pour la passion d'amour, magicienne très puissante qui transformait les hommes à son gré ; la baguette, parce que, selon Homère, elle donna à boire un de ses breuvages aux compagnons d'Ulysse et, leur ayant touché la tête de la baguette, les transforma en bêtes sauvages ; la coupe, les sucs d'herbes et les boissons avec lesquels elle faisait sortir les hommes hors d'eux-mêmes, les rendant semblables à des pierres et à des animaux bruts ; les animaux et les pierres, parce que la passion d'amour prend empire sur les hommes pris par le goût de choses agréables au sens, les rendant presque des animaux bruts selon leur inclination : les coléreux deviennent ours et lions, les charnels, porcs, les envieux, chiens, les gourmands, loups"
+  }
+ ],
+ "motifs": [
+  "wand",
+  "cup",
+  "lion",
+  "bear",
+  "wolf",
+  "boar",
+  "dog",
+  "stone",
+  "circe"
+ ],
+ "proposals": [
+  "circe"
+ ],
+ "notes": "Цирцея в what добавлена в скобках как названная в тексте; если не нужно, убрать."
+}

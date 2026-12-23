@@ -75,3 +75,9 @@
 | r346 | 2 what_en | After Girolamo | According to Girolamo | формула «по …», как в r250 и других |
 | r346 | 2 what_frtrans | D'après Girolamo | Selon Girolamo | формула «по …», как в r250 и других |
 | r346 | мотивы | — | fishing-rod | удилище с крючком, как в r245 |
+
+# Сквозная проверка 2c
+
+| статья | вариант, поле | было | стало | почему |
+|---|---|---|---|---|
+| r193 | мотивы | bull | calf | телёнок = calf (r400) |

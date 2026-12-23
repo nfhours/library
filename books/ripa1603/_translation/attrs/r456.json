@@ -1,0 +1,23 @@
+{
+ "id": "r456",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "У древних: женщина, показывающая обе руки открытыми, с глазом посередине каждой ладони",
+   "meaning": "Руки — действия, истинное орудие наших главнейших и необходимых действий; глаз — качество дела, которое должно быть явным и ясным, не подобным светильнику, что даёт свет другим, а сам не видит, а подобным глазу, который своим светом украшает и обогащает самого себя: дела совершают не из тщеславия и не ради иной низменной цели, а только чтобы творить добро себе и другим",
+   "what_en": "Among the ancients: a woman showing both hands open, each with an eye in the middle of the palm",
+   "meaning_en": "The hands — actions, the true instrument of our principal and necessary actions; the eye — the quality of the work, which must be manifest and clear, not like the lamp, which gives light to others and does not see for itself, but like the eye, which with its light adorns and enriches itself: actions must be carried out neither for vainglory nor for any other base end, but only to benefit oneself and others",
+   "what_frtrans": "Chez les anciens : une femme montrant les deux mains ouvertes, avec un œil au milieu de la paume de chacune",
+   "meaning_frtrans": "Les mains — les opérations, véritable instrument de nos opérations les plus principales et nécessaires ; l'œil — la qualité de l'œuvre, qui doit être manifeste et claire, non semblable à la lampe, qui donne de la lumière aux autres et ne voit pas par elle-même, mais à l'œil, qui de sa lumière s'orne et s'enrichit lui-même : les opérations ne doivent s'exercer ni par vaine gloire ni pour aucune autre fin vile, mais seulement pour faire du bien à soi et aux autres"
+  }
+ ],
+ "motifs": [
+  "eye"
+ ],
+ "proposals": [],
+ "notes": "Ладони с глазами — привязан только eye; жеста «открытые ладони» в словаре нет."
+}

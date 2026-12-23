@@ -1,0 +1,27 @@
+{
+ "id": "r470",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "what": "Женщина, одетая в жёлтое, белое и тёмное рыжевато-коричневое, с красивым головным убором, на котором сидит сова, с несколькими верхними и нижними штемпелями в руке",
+   "meaning": "Цвета одежды означают виды монет, которые делаются из золота, серебра и металла; верхние и нижние штемпели — орудия для чеканки монет; сова у греков означала деньги, потому что почти все греки, желая угодить афинянам, носившим это животное как эмблему, чеканили его на своих монетах; деньги называли и именем сов — по памятной хитрости слуги Гилиппа, из-за которой совы чеканились на монетах в Афинах",
+   "what_en": "A woman dressed in yellow, in white and in dark tawny, with a fine headdress on which there is an owl, with some trussels and piles in her hand",
+   "meaning_en": "The colours of the dress signify the kinds of coin, which are made of gold, of silver and of metal; the trussels and the piles are instruments for striking coins; the owl among the Greeks signified money, because almost all the Greeks, to please the Athenians, who bore this animal as their device, stamped it on their coins; money is also called by the name of owls, because of a memorable piece of cunning by a servant of Gylippus, on account of which owls were stamped on coins in Athens",
+   "what_frtrans": "Une femme vêtue de jaune, de blanc et de tanné foncé, avec une belle coiffure sur laquelle se tient une chouette, avec quelques trousseaux et piles en main",
+   "meaning_frtrans": "Les couleurs du vêtement signifient les sortes de monnaies, qui se font d'or, d'argent et de métal ; les trousseaux et les piles sont des instruments pour frapper les monnaies ; la chouette chez les Grecs signifiait l'argent, parce que presque tous les Grecs, pour complaire aux Athéniens, qui portaient cet animal pour enseigne, l'imprimaient sur leurs monnaies ; on appelle aussi l'argent du nom de chouettes, à cause d'une ruse mémorable d'un serviteur de Gylippe, pour laquelle les chouettes s'imprimaient sur les monnaies à Athènes"
+  }
+ ],
+ "motifs": [
+  "owl",
+  "coin-dies"
+ ],
+ "proposals": [
+  "coin-dies"
+ ],
+ "notes": "torselli/pile: в переводах «верхние и нижние штемпели» / trussels and piles / trousseaux et piles. Золото/серебро как цвета-материал не мотивы."
+}

@@ -1,0 +1,25 @@
+{
+ "id": "r461",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "what": "Женщина, одетая в чёрное, с головой, окружённой туманом, с головой осла, которую она держит обеими руками",
+   "meaning": "Чёрная одежда подобает упрямству: как ткань, окрашенная в чёрное, не принимает другого цвета, так упрямый человек не умеет обратиться к свету истины; туман вокруг головы — упрямые видят недалеко и потому стоят твёрдо на своём мнении; голова осла — невежество, мать упрямства: осёл в высшей степени глуп, одинаково во всём довольствуется и добром и злом",
+   "what_en": "A woman dressed in black, with her head surrounded by mist, with the head of an ass held in both hands",
+   "meaning_en": "The black dress is fitting for obstinacy: just as cloth dyed black cannot take any other colour, so an obstinate man does not know how to turn to the light of truth; the mist around the head, because the obstinate see only a little distance ahead and so stand firm in their opinion; the head of the ass is ignorance, the mother of obstinacy: the ass is the most stupid animal, content equally with both good and evil",
+   "what_frtrans": "Une femme vêtue de noir, la tête entourée de brouillard, avec une tête d'âne tenue à deux mains",
+   "meaning_frtrans": "Le vêtement noir convient à l'obstination : comme le drap teint en noir ne peut prendre aucune autre couleur, de même un homme obstiné ne sait se tourner vers la lumière de la vérité ; le brouillard autour de la tête, parce que les obstinés voient peu loin et restent donc fermes dans leur opinion ; la tête d'âne est l'ignorance, mère de l'obstination : l'âne est un animal très stupide, qui se satisfait également du bien comme du mal"
+  }
+ ],
+ "motifs": [
+  "fog",
+  "donkey"
+ ],
+ "proposals": [],
+ "notes": "[5] sensibile/insensibile — сомнительное место итальянского, в meaning не включено."
+}

@@ -1,0 +1,46 @@
+{
+ "id": "r467",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Мужчина зрелого возраста, одетый в длинное и чёрное, смеющийся, сидящий верхом на тростнике, с бумажной вертушкой, забавным инструментом и игрушкой детей, в правой руке",
+   "meaning": "Безумие — делать вещи без приличия и вне общего обыкновения людей, по лишённости рассуждения; смех легко бывает признаком безумия, по слову Соломона; для человека зрелого возраста безумием справедливо назовут отчуждение от дел управления семьёй и государством ради детских игр, не имеющих значения",
+   "what_en": "A man of mature age, dressed in a long garment, and in black, laughing, sitting astride a reed, with a paper pinwheel, a pleasing instrument and plaything of children, in his right hand",
+   "meaning_en": "Madness is to do things without decorum and outside the common usage of men, through a privation of reasoning; laughter is easily a sign of madness, according to the saying of Solomon; for a man of mature age it will reasonably be called madness to withdraw from the government of the household and of the Republic in order to practise childish games of no consequence",
+   "what_frtrans": "Un homme d'âge mûr, vêtu d'un long vêtement de couleur noire, riant, à cheval sur un roseau, avec un moulinet de papier, instrument plaisant et jouet d'enfants, dans la main droite",
+   "meaning_frtrans": "La folie, c'est faire les choses sans décorum et hors de l'usage commun des hommes, par privation de discernement ; le rire est facilement signe de folie, selon le mot de Salomon ; pour un homme d'âge mûr, on dira avec raison que c'est une folie de s'écarter du gouvernement de la famille et de la République pour pratiquer des jeux puérils et sans aucune importance"
+  },
+  {
+   "src_par": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "what": "Как изображено в «Увенчании Петрарки»: девушка с распущенными волосами и босая, с медвежьей шкурой через плечо, в одежде переливчатого цвета, с зажжённой свечой в правой руке и с Солнцем рядом с ней",
+   "meaning": "Безумие — общее название всякого расстройства ума от меланхолии, гнева, боли, страха или от природного несовершенства; девушка, с распущенными волосами и босая — потому что безумец не ценит ни себя, ни других и далёк от всякого гражданского общения, не зная его блага; переливчатый цвет одежды — непостоянство, которое царит в безумии; медвежья шкура — безумцами большей частью управляет гнев; свеча рядом с Солнцем — признак безумия полагать, что увидишь больше благодаря малому светильнику, чем благодаря великой силе Солнца",
+   "what_en": "As represented in Petrarch's Coronation: a girl, dishevelled and barefoot, with a bear skin slung from her shoulder, her dress of shot colour, with a lit candle in her right hand and with the Sun close by",
+   "meaning_en": "Madness is the general name for every alteration that befalls the mind, whether from melancholy, anger, sorrow, fear, or natural imperfection; she is a girl, dishevelled and barefoot, for the madman esteems neither himself nor others and is far from all civil conversation, through not knowing its good; the shot colour of the dress denotes the instability that reigns in madness; the bear's skin signifies that madmen for the most part are ruled by anger; the candle near the Sun, for it is a sign of madness to presume to see better by the power of a little light than by the great virtue of the Sun",
+   "what_frtrans": "Comme elle est représentée dans le Couronnement de Pétrarque : une jeune fille échevelée et pieds nus, avec une peau d'ours en bandoulière, le vêtement de couleur changeante, avec une chandelle allumée dans la main droite et avec le Soleil près d'elle",
+   "meaning_frtrans": "La folie est le nom général de toute altération qui survient dans l'esprit, par mélancolie, colère, douleur, crainte, ou par imperfection naturelle ; elle est une jeune fille échevelée et pieds nus, parce que le fou n'a d'estime ni pour lui-même ni pour les autres et qu'il est éloigné de toute conversation civile, faute d'en connaître le bien ; la couleur changeante du vêtement dénote l'instabilité qui règne dans la folie ; la peau d'ours signifie que les fous sont pour la plupart gouvernés par la colère ; la chandelle près du Soleil, parce que c'est un signe de folie de présumer voir davantage par la force d'une petite lumière que par la grande vertu du Soleil"
+  }
+ ],
+ "motifs": [
+  "reed",
+  "pinwheel",
+  "loose-hair",
+  "barefoot",
+  "bear",
+  "candle",
+  "sun"
+ ],
+ "proposals": [],
+ "notes": "bear: только медвежья шкура ([7]); свеча в [7] в правой руке, в [12] в левой — оставлено по описанию [7]"
+}

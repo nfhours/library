@@ -1,0 +1,22 @@
+{
+ "id": "r468",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Женщина с маленьким и бледным лицом, в позе бегства, в испуге, с поднятыми вверх руками, с волосами, стоящими дыбом, с устрашающим чудовищем за спиной",
+   "meaning": "Малость лица, как говорят физиономисты, свидетельствует о малодушии; волосы стоят дыбом от действия страха",
+   "what_en": "A woman with a small, pallid face, in the act of fleeing in terror, with her hands raised high, with her hair standing on end, with a frightening monster behind her shoulders",
+   "meaning_en": "The smallness of the face argues pusillanimity, as the physiognomists say; the hair stands on end through the effect of fear",
+   "what_frtrans": "Une femme au visage petit et blême, en train de fuir avec effroi, les mains levées en l'air, avec les cheveux dressés, avec un monstre épouvantable derrière elle, dans son dos",
+   "meaning_frtrans": "La petitesse du visage dénote la pusillanimité, comme disent les physionomistes ; les cheveux sont dressés par l'effet de la peur"
+  }
+ ],
+ "motifs": [
+  "raised-hand",
+  "monster"
+ ],
+ "proposals": [],
+ "notes": "Чудовище не толкуется. Отсылка к статьям о боязни и испуге — не вариант."
+}

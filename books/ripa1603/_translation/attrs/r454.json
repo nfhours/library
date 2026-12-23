@@ -1,0 +1,48 @@
+{
+ "id": "r454",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    4,
+    5,
+    6
+   ],
+   "what": "Старик вооружённый, носящий в качестве навершия шлема двух птиц, то есть щегла и эгитала, обеих с раскрытыми крыльями, в позе сражающихся друг с другом, с обнажённым мечом в правой руке и со щитом на левой руке, в середине которого нарисованы тростник с листьями и ветка папоротника",
+   "meaning": "Старик — с годами ненависть обычно бывает укоренённой, как, напротив, гнев — у юных, вооружённых, чтобы защитить себя и напасть на других; птицы на навершии — ненависть, которую они питают друг к другу, так как их кровь нельзя смешать, а будучи смешана, она вся отделяется одна от другой, проявляя ненависть даже после смерти; тростник и папоротник на щите — также смертельная ненависть, потому что если они посажены близко одно к другому, одно из них непременно засыхает",
+   "what_en": "An old man in armour, who wears as a crest two birds, namely a goldfinch and an aegithus, both with wings spread, in the act of fighting each other, with a bare sword in his right hand and a shield on his left arm, in the middle of which is painted a reed with its leaves and a branch of fern",
+   "meaning_en": "The old man — in advanced years hatred tends to stay rooted, whereas anger, on the contrary, belongs to the young, armed to defend themselves and to harm others; the birds of the crest — the hatred that they bear one another, because their blood cannot be mixed, and when mixed it all separates, the one from the other, so that they carry on their hatred even after death; the reed and the fern on the shield — likewise mortal hatred, because if they are planted near one another, one of them necessarily withers",
+   "what_frtrans": "Un vieillard armé, qui porte pour cimier deux oiseaux, c'est-à-dire un chardonneret et un égithe, tous deux les ailes ouvertes, dans l'attitude de combattre l'un contre l'autre, avec une épée nue dans la main droite et un bouclier sur le bras gauche, au milieu duquel est peint un roseau avec ses feuilles et un rameau de fougère",
+   "meaning_frtrans": "Le vieillard — dans l'âge avancé la haine tend à rester enracinée, alors qu'à l'inverse la colère l'est chez les jeunes, armés pour se défendre et offenser autrui ; les oiseaux du cimier — la haine qu'ils exercent entre eux, car leur sang ne peut se mêler et, mêlé, tout se sépare de l'un à l'autre, exerçant la haine même après la mort ; le roseau et la fougère sur le bouclier — pareillement la haine mortelle, car, s'ils sont plantés l'un près de l'autre, l'un se dessèche nécessairement"
+  },
+  {
+   "src_par": [
+    8
+   ],
+   "what": "У египтян: старик, вооружённый оружием, чтобы защищаться и нападать, стоящий посередине между морским скорпионом и крокодилом, которые в позе схватки, готовые сойтись в бою",
+   "meaning": "Так изображали ненависть египтяне, потому что из этих двух животных, как только одно видит другое, они сами сходятся, чтобы убить друг друга",
+   "what_en": "Among the Egyptians: an old man, armed with weapons for defence and for attack, standing in the middle between a sea scorpion and a crocodile, which are in the act of coming to blows in battle",
+   "meaning_en": "The Egyptians depicted hatred thus, because, of these two animals, as soon as the one sees the other, they spontaneously come together to kill each other",
+   "what_frtrans": "Chez les Égyptiens : un vieillard, armé d'armes pour se défendre et pour attaquer, se tenant au milieu, entre un scorpion marin et un crocodile qui sont en train de se jeter l'un sur l'autre pour combattre",
+   "meaning_frtrans": "Les Égyptiens représentaient ainsi la haine, parce que, de ces deux animaux, dès que l'un voit l'autre, ils se rencontrent spontanément pour s'entre-tuer"
+  }
+ ],
+ "motifs": [
+  "goldfinch",
+  "aegithus",
+  "sword",
+  "shield",
+  "reed",
+  "fern",
+  "sea-scorpion",
+  "crocodile",
+  "helmet"
+ ],
+ "proposals": [
+  "goldfinch",
+  "aegithus",
+  "fern",
+  "sea-scorpion"
+ ],
+ "notes": "Птицы на шлеме: помета goldfinch/aegithus + bird (родитель досчитывается; bird можно убрать). helmet не назван (только cimiero)."
+}

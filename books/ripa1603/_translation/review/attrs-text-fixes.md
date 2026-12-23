@@ -78,3 +78,5 @@
 | b14 | r399 | fr [64] | par le cours du Soleil, qui est dit Verseau parce que | par le cours du Soleil ; et le signe est dit Verseau parce que | то же | внесено |
 | b14 | r407 | ru [7] | а свои воздействия посылают женской природе | и посылают свои воздействия женской природы | «mandano le loro impressioni di natura feminile» (скан 351 проверен): «женской природы» относится к воздействиям, как в EN и FR | внесено |
 | b14 | r409 | fr [5] | fille de Thétis et | fille de Téthys et | мать Азии, жена Океана — Тефида (Téthys), а не нереида Фетида; RU и EN верны; в GLOSSARY исправить строку «Thetis» fr | внесено |
+| b16 | r454 | en [8] | because of these two animals, as soon as | because, of these two animals, as soon as | perche di questi due animali subito che l'uno vede l'altro: «потому что из этих двух животных…»; без запятой читается «из-за этих двух животных», фраза распадается | внесено |
+| b16 | r467 | en [2] | sits on horseback upon a reed | sits astride a reed | «à cavallo sopra una canna» — верхом на тростнике; on horseback означает «на лошади» | внесено |

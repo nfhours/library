@@ -1,0 +1,24 @@
+{
+ "id": "r452",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "Мужчина вооружённый, с двумя головами, четырьмя руками и четырьмя кистями",
+   "meaning": "Обязанный человек несёт на себе двоих: одного — чтобы заботиться о самом себе, другого — чтобы удовлетворять других; две головы — разделённые помыслы души, четыре руки — разные действия",
+   "what_en": "A man in armour, with two heads, four arms and four hands",
+   "meaning_en": "The man under obligation sustains two persons, the one to attend to himself, the other to satisfy others; the two heads — the divided thoughts of the mind, the four arms — the diverse actions",
+   "what_frtrans": "Un homme armé, à deux têtes, quatre bras et quatre mains",
+   "meaning_frtrans": "L'homme obligé soutient deux personnes, l'une pour s'occuper de lui-même, l'autre pour satisfaire autrui ; les deux têtes — les pensées de l'esprit partagées, les quatre bras — les opérations diverses"
+  }
+ ],
+ "motifs": [
+  "armor",
+  "two-heads",
+  "four-arms"
+ ],
+ "proposals": [],
+ "notes": ""
+}

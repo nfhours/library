@@ -1,0 +1,31 @@
+{
+ "id": "r459",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Женщина, богато одетая, сидящая на золотом кресле, окружённая многими золотыми и серебряными сосудами, ларцами с драгоценными камнями и мешочками с деньгами, с императорским венцом в правой руке и скипетром в левой, и с овцой рядом",
+   "meaning": "Благородные одежды, кресла и золотые сосуды, ларцы с драгоценными камнями, венцы и скипетры — следствия богатств, потому пригодны, чтобы дать нам понятие о роскоши; овцы — признак роскоши: из всего, что в них есть, можно извлечь деньги и богатства, древние считали по их числу богатства людей (отсюда название pecunia), и говорилось, что в древности у овец была золотая шерсть",
+   "what_en": "A richly dressed woman, seated on a golden chair surrounded by many vessels of gold and silver, chests of jewels and little bags of money, with an imperial crown in her right hand and a sceptre in her left, and a sheep near her",
+   "meaning_en": "The noble garments, the chairs and vessels of gold, the chests of jewels, the crowns and the sceptres — effects of riches, so they are suitable for giving us knowledge of opulence; sheep — a sign of opulence: from all that is found in them money and riches can be drawn, the ancients reckoned men's riches by their number (hence the name pecunia), and it is said that in ancient times sheep had golden wool",
+   "what_frtrans": "Une femme richement vêtue, assise sur un siège d'or entouré de nombreux vases d'or et d'argent, de coffres de pierreries et de petits sacs d'argent, avec une couronne impériale dans la main droite et un sceptre dans la gauche, et une brebis près d'elle",
+   "meaning_frtrans": "Les vêtements nobles, les sièges et les vases d'or, les coffres de pierreries, les couronnes et les sceptres — effets des richesses, donc propres à nous donner la connaissance de l'opulence ; les brebis — indice d'opulence : de tout ce qui se trouve en elles on peut tirer de l'argent et des richesses, les anciens comptaient les richesses des hommes par leur nombre (d'où le nom de la pecunia), et l'on dit qu'anciennement les brebis avaient la laine d'or"
+  }
+ ],
+ "motifs": [
+  "chair",
+  "vessel",
+  "casket",
+  "jewel",
+  "purse",
+  "coin",
+  "crown",
+  "sceptre",
+  "sheep"
+ ],
+ "proposals": [],
+ "notes": "Золото как материал не мотив. «Деньги» в мешочках: purse + coin."
+}
