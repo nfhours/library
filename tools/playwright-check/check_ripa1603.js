@@ -166,7 +166,9 @@ const ok = (n, c, x) => { if (!c) bad++; console.log((c ? 'ok   ' : 'FAIL ') + n
       ok(lang + ': title ' + title + ', section «' + head + '», note, Italian text, no Cyrillic', e.ru === title && e.h3 === head && (e.note || '').indexOf(sec) === 0 && e.lang === 'it' && /^DONNA con tre teste/.test(e.t) && !e.cyr, e);
       ok(lang + ': Original panel = scans only (text would repeat)', !e.toggle);
       await open('#/ripa1603/r406', lang);
-      ok(lang + ': «Vedi …» link in Italian text', (await p.evaluate(() => (document.querySelector('a.ic-see') || {}).textContent)) === byId.r406.links_it[0][1]);
+      await p.evaluate(() => document.querySelector('[data-rb="scan"]').click()); await W(1200);
+      await p.evaluate(() => (document.querySelector('.ic-ov-b[data-view="text"]') || { click() {} }).click()); await W(500);
+      ok(lang + ': «Vedi …» link in the Italian original (translated article r406)', (await p.evaluate(() => (document.querySelector('.ic-orig-view a.ic-see') || {}).textContent)) === byId.r406.links_it[0][1]);
       await open('#/ripa1603/list', lang);
       ok(lang + ': list titles in ' + lang, (await p.evaluate(() => document.querySelector('.ic-row-item[data-id="r184"] .ic-tv-ru').textContent)) === title);
     }
