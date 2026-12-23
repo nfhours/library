@@ -1,0 +1,24 @@
+{
+ "id": "r241",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Шкура гиены, а рядом с ней другая — пантеры",
+   "meaning": "Так древние выражали меньшую силу, побеждённую большей: из-за противоположности этих двух животных, когда шкуры лежат рядом, шкура гиены портит и разрушает шкуру пантеры",
+   "what_en": "A hyena's skin with a panther's next to it",
+   "meaning_en": "So the ancients expressed a lesser force overcome by a greater, because of the contrariety of these two animals: when the skins lie close together, the hyena's skin spoils and corrupts the panther's",
+   "what_frtrans": "Une peau de hyène avec une autre de panthère auprès",
+   "meaning_frtrans": "Ainsi les anciens exprimaient une force moindre vaincue par une plus grande, à cause de la contrariété de ces deux animaux : lorsque les peaux sont proches, celle de la hyène gâte et corrompt celle de la panthère"
+  }
+ ],
+ "motifs": [
+  "hyena",
+  "panther"
+ ],
+ "proposals": [
+  "hyena"
+ ],
+ "notes": "перья орла, портящие перья других птиц [2]: пример того же действия; «questi effetti» может включать и их, но как изображение они прямо не названы"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "r222",
+ "attrs": [
+  {
+   "src_par": [
+    3
+   ],
+   "what": "Нимфа тёмного рыжевато-коричневого цвета, изливающая из урны воду того же цвета",
+   "meaning": "В тексте не толкуется",
+   "what_en": "A nymph of a dark tawny colour, pouring out of the urn water of the same colour",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Une nymphe de couleur tanné sombre, versant par l'urne de l'eau de la même couleur",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "nymphs",
+  "urn",
+  "water"
+ ],
+ "proposals": [],
+ "notes": "nymphs — сомнительно: одна нимфа."
+}

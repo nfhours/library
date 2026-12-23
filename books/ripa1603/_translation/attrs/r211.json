@@ -1,0 +1,65 @@
+{
+ "id": "r211",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    4,
+    5,
+    7,
+    8
+   ],
+   "what": "На прекраснейшей мраморной статуе в Ватикане: лежащий, под правой рукой волчица, под которой двое маленьких мальчиков, берущих у неё ртом молоко; под той же рукой урна, из которой в величайшем изобилии течёт вода; в левой руке рог изобилия, полный разных плодов, в правой — весло; с бородой и длинными волосами, увенчанный прекрасным венком из разных плодов и цветов",
+   "meaning": "Реки изображают лежащими, чтобы показать, что их свойство — течь по земле; двое мальчиков с волчицей — в память о братьях Ромуле и Реме, основателях Рима, найденных брошенными на берегу Тибра; рог изобилия с разнообразием плодов — плодородие страны, по которой он течёт; весло — судоходная река, удобная для торговли; увенчание — в память о победах римлян",
+   "what_en": "On a very beautiful marble statue in the Vatican: reclining, a she-wolf under the right arm, beneath her two tiny boys who take milk from her with their mouths; under the same arm an urn, from which water issues in very great abundance; in the left hand a cornucopia full of various fruits, in the right an oar; with a beard and long hair, crowned with a beautiful wreath of various fruits and flowers",
+   "meaning_en": "Rivers are depicted lying down, to show that their property is to go over the land; the two tiny boys with the wolf, in memory of the brothers Romulus and Remus, founders of Rome, who were found exposed on the bank of the Tiber; the cornucopia with its variety of fruits, the fertility of the country through which he passes; the oar, that it is a navigable river, convenient for trade; the crowning, in memory of the victories of the Romans",
+   "what_frtrans": "Sur une très belle statue de marbre au Vatican : couché, sous le bras droit une louve, sous laquelle deux tout petits garçons qui prennent avec la bouche le lait d'elle ; sous le même bras une urne, de laquelle sort de l'eau en très grande abondance ; dans la main gauche une corne d'abondance pleine de fruits divers, dans la droite une rame ; avec la barbe et les cheveux longs, couronné d'une belle guirlande de fruits divers et de fleurs",
+   "meaning_frtrans": "On représente les fleuves couchés, pour montrer que leur propriété est d'aller par terre ; les deux petits garçons avec la louve, en mémoire de Romulus et Rémus, frères, fondateurs de Rome, trouvés exposés sur la rive du Tibre ; la corne d'abondance avec la diversité des fruits, la fertilité du pays où il passe ; la rame, que c'est un fleuve navigable et commode pour les marchandises ; le couronnement, en mémoire des victoires des Romains"
+  },
+  {
+   "src_par": [
+    6
+   ],
+   "what": "Тот же, но в некоторых местах увенчанный не только цветами и плодами, но и лавром",
+   "meaning": "Увенчание — в память о победах римлян",
+   "what_en": "The same, but in some places crowned not only with flowers and fruits but with laurel",
+   "meaning_en": "The crowning is in memory of the victories of the Romans",
+   "what_frtrans": "Le même, mais en certains endroits couronné non seulement de fleurs et de fruits, mais de laurier",
+   "meaning_frtrans": "Le couronnement est en mémoire des victoires des Romains"
+  },
+  {
+   "src_par": [
+    9,
+    10,
+    11,
+    12,
+    14
+   ],
+   "what": "Как изображён Вергилием («Энеида», 7): бог этого места, выходящий из спокойной реки среди густых деревьев и частых листьев, одетый в тонкое лазурное покрывало (можно сделать его и жёлтым), с волосами, увенчанными тростником с листьями",
+   "meaning": "Лазурный цвет одежды показывает ясность воды, которая тогда яснее всего, когда лучше воспринимает цвет неба; покрывало можно сделать и жёлтым, потому что так изображает его Вергилий («жёлтый от многого песка»); венок из тростника подходит ко всем рекам, потому что тростник легко растёт в местах, богатых водой",
+   "what_en": "As depicted by Virgil (Aeneid, book 7): the god of the place, coming forth from the calm river among thick trees and dense foliage, clothed in a fine cerulean veil (it can also be made yellow), with his hair girt with leafy reed",
+   "meaning_en": "The cerulean colour of the dress shows the clearness of the water, which is clearer when it better takes on the colour of the sky; the veil can also be made yellow, because Virgil depicts him so (“yellow with much sand”); the wreath of reed suits all rivers, because reeds readily grow in watery places",
+   "what_frtrans": "Tel que Virgile le dépeint (Énéide, livre 7) : le dieu du lieu, sortant du fleuve tranquille parmi des arbres touffus et des feuillages épais, vêtu d'un fin voile céruléen (on peut aussi le faire jaune), les cheveux ceints de roseau feuillu",
+   "meaning_frtrans": "La couleur céruléenne du vêtement montre la clarté des eaux, qui est plus grande quand elles reçoivent mieux la couleur du ciel ; on pourra aussi faire le voile jaune, parce que c'est ainsi que Virgile le dépeint (« jaune de beaucoup de sable ») ; la guirlande de roseau convient à tous les fleuves, parce que les roseaux naissent facilement dans des lieux aquatiques"
+  }
+ ],
+ "motifs": [
+  "wolf",
+  "child",
+  "urn",
+  "water",
+  "cornucopia",
+  "fruit",
+  "flower",
+  "oar",
+  "beard",
+  "laurel-crown",
+  "veil",
+  "tiber",
+  "reed-wreath",
+  "river",
+  "tree"
+ ],
+ "proposals": [],
+ "notes": "veil — одежда-покрывало, не на голове; tree — фон у Вергилия. [10] oppi: RU и EN «тополя», FR «érables» (решение GLOSSARY) — переводы расходятся"
+}

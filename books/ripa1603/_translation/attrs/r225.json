@@ -1,0 +1,42 @@
+{
+ "id": "r225",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    4,
+    5
+   ],
+   "what": "С суровым видом, с пальмовым венцом на голове; с одной стороны, как и другие реки, опирающийся на урну, а с другой рядом с ним носорог",
+   "meaning": "Суровый вид — потому что его жители мало привержены к возделыванию земли и, следовательно, мало цивилизованны; носорог — животное страны, где проходит эта река",
+   "what_en": "Of a stern appearance, with a crown of palm on his head, leaning on one side, like the other rivers, on the urn, and on the other side a rhinoceros beside him",
+   "meaning_en": "The stern appearance, since his inhabitants are little given to cultivation and consequently little civilised; the rhinoceros, an animal of the country where this river passes",
+   "what_frtrans": "D'aspect rigide, avec une couronne de palme sur la tête, appuyé d'un côté, comme les autres fleuves, sur l'urne ; de l'autre côté un rhinocéros",
+   "meaning_frtrans": "L'aspect rigide, ses habitants étant peu adonnés à la culture et, par conséquent, peu civilisés ; le rhinocéros, animal du pays où passe ce fleuve"
+  },
+  {
+   "src_par": [
+    6,
+    7,
+    8
+   ],
+   "what": "Как изображён на похоронах Микеланджело Буонарроти во Флоренции: старик, увенчанный самоцветами, как другие реки, с урной, а рядом птица грифон",
+   "meaning": "В тексте не толкуется",
+   "what_en": "As depicted at the funeral of Michelangelo Buonarroti in Florence: an old man garlanded with gems, like the other rivers, with the urn, and beside him the griffin bird",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Tel qu'il est peint dans les obsèques de Michel-Ange Buonarroti à Florence : un vieillard enguirlandé de gemmes, comme les autres fleuves, avec l'urne, et à côté l'oiseau griffon",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "palm-crown",
+  "urn",
+  "jewel",
+  "griffin",
+  "rhinoceros"
+ ],
+ "proposals": [
+  "rhinoceros"
+ ],
+ "notes": "rhinoceros: слово «носорог» сейчас стоит синонимом у rhinoceros-head (r345); если новый мотив не заводить, вернуть rhinoceros-head"
+}

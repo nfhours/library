@@ -1,0 +1,22 @@
+{
+ "id": "r223",
+ "attrs": [
+  {
+   "src_par": [
+    3
+   ],
+   "what": "Река вся красного цвета, с урной того же цвета на плече, из которой изливается вода, красная и кипящая",
+   "meaning": "Красная кипящая вода — по Данте («Ад», 14): кипенье красной воды",
+   "what_en": "A river entirely red in colour, with the urn on his shoulder of the same colour, from which he pours water that is both red and boiling",
+   "meaning_en": "The red and boiling water, according to Dante (Inferno, canto 14): the boiling of the red water",
+   "what_frtrans": "Un fleuve tout de couleur rouge, avec l'urne sur l'épaule, de la même couleur, de laquelle il verse de l'eau, rouge et bouillante",
+   "meaning_frtrans": "L'eau rouge et bouillante, d'après Dante (Enfer, chant 14) : le bouillonnement de l'eau rouge"
+  }
+ ],
+ "motifs": [
+  "urn",
+  "water"
+ ],
+ "proposals": [],
+ "notes": ""
+}

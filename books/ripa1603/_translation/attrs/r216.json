@@ -1,0 +1,24 @@
+{
+ "id": "r216",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    5
+   ],
+   "what": "На медали Траяна: старик, лежащий, как остальные, с урной с одной стороны, а с другой — тигр",
+   "meaning": "Название Тигр река получила за быстроту, а также потому, что в местах, где она проходит, как говорят, много этих зверей",
+   "what_en": "On the medal of Trajan: an old man, lying, like the others, with the urn at one side and on the other a tiger",
+   "meaning_en": "The river is said to have had the name of Tigris from its swiftness, and also because in the place where it passes there are said to be a quantity of these wild beasts",
+   "what_frtrans": "Sur la médaille de Trajan : un vieil homme, couché, comme les autres, avec l'urne d'un côté et de l'autre un tigre",
+   "meaning_frtrans": "On dit que le fleuve a eu ce nom de Tigre à cause de sa vitesse, ainsi que parce que, dans le lieu où il passe, il y a quantité de ces bêtes sauvages"
+  }
+ ],
+ "motifs": [
+  "urn",
+  "tiger"
+ ],
+ "proposals": [],
+ "notes": ""
+}

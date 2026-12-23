@@ -1,0 +1,27 @@
+{
+ "id": "r224",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    4,
+    5
+   ],
+   "what": "С важным и благосклонным видом, с венком из цветов и плодов на голове; с одной стороны опирающийся на урну, а с другой рядом с ним верблюд",
+   "meaning": "Венок из цветов и плодов — знак того, что страна, орошаемая им, сверх меры плодородна, а её жители живут благоустроенно; верблюд — животное, весьма свойственное стране, где находится эта река",
+   "what_en": "Of grave and jovial appearance, with a wreath of flowers and fruits on his head, leaning on one side on the urn, and on the other a camel beside him",
+   "meaning_en": "The wreath of flowers and fruits, a sign that the country watered by him is fertile beyond measure and its inhabitants live in a civilised way; the camel, an animal very characteristic of the country where this river is",
+   "what_frtrans": "D'aspect grave et jovial, avec une couronne de fleurs et de fruits sur la tête, appuyé d'un côté sur l'urne ; de l'autre côté un chameau",
+   "meaning_frtrans": "La couronne de fleurs et de fruits, signe que le pays arrosé par lui est fertile outre mesure et que ses habitants vivent civilement ; le chameau, animal très propre au pays où est ce fleuve"
+  }
+ ],
+ "motifs": [
+  "wreath",
+  "flower",
+  "fruit",
+  "urn",
+  "camel"
+ ],
+ "proposals": [],
+ "notes": ""
+}

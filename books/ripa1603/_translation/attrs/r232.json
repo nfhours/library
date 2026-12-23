@@ -1,0 +1,23 @@
+{
+ "id": "r232",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Женщина вооружённая, как сказано; в правой руке дубина Геркулеса, на голове вместо шлема — львиная голова, как видно на античных статуях",
+   "meaning": "В тексте не толкуется",
+   "what_en": "A woman armed, as has been said; in her right hand the club of Hercules, and on her head, for a helmet, a lion's head, as is seen in ancient statues",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Une femme armée, comme on l'a dit ; dans la main droite la massue d'Hercule, et sur la tête, en guise de heaume, une tête de lion, comme on le voit dans les statues antiques",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "club",
+  "helmet",
+  "lion"
+ ],
+ "proposals": [],
+ "notes": "Hercules назван только как владелец дубины — мотив hercules не ставлю (сомнительно). RU статьи «дубина», не «палица»."
+}

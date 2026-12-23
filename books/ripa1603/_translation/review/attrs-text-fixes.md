@@ -35,3 +35,7 @@
 | b06 | r192 | en [2] | and through the bones joined in various knots | and of the bones, joined in various knots, | то же | внесено |
 | b06 | r192 | fr [2] | et à travers les os joints en divers nœuds | et des os, joints en divers nœuds, | то же | внесено |
 | b06 | r196 | fr [3] | C'est pourquoi on dit cela selon le vulgaire, car | Toutefois, cela se dit selon le vulgaire, car | però здесь противительное: оговорка к сказанному о власти судьбы; RU «Однако», EN «however» верны | внесено |
+| b07 | r206 | ru [3] | и, обнимая то здесь, то там, / его ветви, гордая сверх всякой меры, / сосна засмеялась и так ей говорит: | и пока она, гордая сверх всякой меры, / обнимает то здесь, то там её ветви, / сосна смеётся над этим и так ей говорит: | обнимает ветви и горда тыква (abbraccia, superba), а не сосна; «его ветви» не согласовано с «сосна»; EN и FR верны | внесено |
+| b07 | r211 | fr [10] | d'entre les érables touffus | d'entre les peupliers touffus | oppi — тополя: у Вергилия populeas inter frondes (Эн. VIII, 32), в старом итальянском oppio значило и «тополь»; RU и EN «тополя» | внесено |
+| b07 | r239 | ru [2] | слон с прямым хоботом | слон с поднятым хоботом | con la probosside dritta — хобот поднят торчком, как в EN (erect) и FR (dressée); «прямой» расходится с ними | внесено |
+| b07 | r244 | ru [2] | потому что и он — истинный символ | потому что и она — истинный символ | anc'essa относится к трости (canna), женский род | внесено |

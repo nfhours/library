@@ -1,0 +1,26 @@
+{
+ "id": "r231",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Женщина, вооружённая панцирем, шлемом и щитом; в правой руке у неё обнажённый меч, вокруг которого красивыми кольцами обвита змея; на шлеме лавровый венец, переплетённый с золотом, а вместо навершия — девиз «HIS FRVGIBVS»",
+   "meaning": "Меч означает силу и доблесть тела, а змея — благоразумие и добродетель души; благодаря этим двум добродетелям люди низкого положения часто поднимаются до триумфального лаврового венца, то есть до высоких воинских почестей",
+   "what_en": "A woman armed with cuirass, helmet and shield; in her right hand a bare sword, around which a serpent is wound in fair coils; upon the helmet a crown of laurel interwoven with gold, with a motto for a crest that says: “HIS FRVGIBVS”",
+   "meaning_en": "The sword signifies the strength and valour of the body, and the serpent the prudence and virtue of the spirit, by which two virtues men of base condition are often seen to rise to the triumphal crown of laurel, that is, to the high honours of military life",
+   "what_frtrans": "Une femme armée d'une cuirasse, d'un heaume et d'un bouclier ; dans la main droite une épée nue, autour de laquelle s'enroule en beaux anneaux un serpent ; sur le heaume une couronne de laurier entrelacée d'or, avec une devise en guise de cimier, qui dit : « HIS FRVGIBVS »",
+   "meaning_frtrans": "L'épée signifie la force et la valeur du corps, et le serpent la prudence et la vertu de l'âme, deux vertus par lesquelles on voit souvent des hommes de basse condition s'élever à la couronne triomphale de laurier, c'est-à-dire aux grands honneurs militaires"
+  }
+ ],
+ "motifs": [
+  "cuirass",
+  "helmet",
+  "shield",
+  "sword",
+  "snake",
+  "laurel-crown"
+ ],
+ "proposals": [],
+ "notes": "gold — сомнительно (золото в переплетении венка названо мимоходом)."
+}

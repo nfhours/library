@@ -1,0 +1,27 @@
+{
+ "id": "r235",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "Женщина на корабле без руля, с мачтой и парусом, сломанными ветром",
+   "meaning": "Корабль — наша смертная жизнь, которую каждый человек стремится привести в тихую гавань покоя; парус, сломанная мачта и остальные разбитые снасти показывают лишение покоя, потому что злая судьба — несчастный исход, лежащий вне намерения того, кто действует по выбору",
+   "what_en": "A woman on a ship without a rudder, with the mast and the sail broken by the wind",
+   "meaning_en": "The ship is our mortal life, which every man seeks to steer to some tranquil port of rest; the sail, the broken mast and the other broken gear show the privation of tranquillity, bad fortune being an unhappy outcome, beyond the intention of the one who acts by choice",
+   "what_frtrans": "Une femme sur un navire sans gouvernail, dont le mât et la voile sont brisés par le vent",
+   "meaning_frtrans": "Le navire est notre vie mortelle, que tout homme cherche à conduire vers quelque port tranquille de repos ; la voile, le mât brisé et les autres agrès rompus montrent la privation du repos, la mauvaise fortune étant un événement malheureux, hors de l'intention de celui qui agit par choix"
+  }
+ ],
+ "motifs": [
+  "ship",
+  "mast",
+  "torn-sails",
+  "fortuna"
+ ],
+ "proposals": [
+  "mast"
+ ],
+ "notes": "rudder не ставлю: руля нет."
+}

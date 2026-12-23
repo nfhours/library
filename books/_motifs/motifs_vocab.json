@@ -5505,24 +5505,24 @@
    }
   },
   {
+   "id": "rhinoceros",
+   "ru": "носорог",
+   "en": "rhinoceros",
+   "fr": "rhinocéros",
+   "category": "животное",
+   "parent": null,
+   "children": [
+    "rhinoceros-head"
+   ]
+  },
+  {
    "id": "rhinoceros-head",
    "ru": "голова носорога",
    "en": "rhinoceros head",
    "fr": "tête de rhinocéros",
    "category": "предмет",
-   "parent": null,
-   "children": [],
-   "syn": {
-    "ru": [
-     "носорог"
-    ],
-    "en": [
-     "rhinoceros"
-    ],
-    "fr": [
-     "rhinocéros"
-    ]
-   }
+   "parent": "rhinoceros",
+   "children": []
   },
   {
    "id": "cynocephalus",
@@ -6197,6 +6197,7 @@
    "children": [],
    "syn": {
     "ru": [
+     "олива",
      "дерево оливы"
     ]
    }
@@ -6634,6 +6635,121 @@
     "ru": [
      "брачное ложе",
      "постель"
+    ]
+   }
+  },
+  {
+   "id": "gourd",
+   "ru": "тыква",
+   "en": "gourd",
+   "fr": "courge",
+   "category": "растение",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "beech-wreath",
+   "ru": "венок из бука",
+   "en": "beech wreath",
+   "fr": "guirlande de hêtre",
+   "category": "предмет",
+   "parent": "wreath",
+   "children": []
+  },
+  {
+   "id": "poplar-wreath",
+   "ru": "венок из тополя",
+   "en": "poplar wreath",
+   "fr": "guirlande de peuplier",
+   "category": "предмет",
+   "parent": "wreath",
+   "children": []
+  },
+  {
+   "id": "willow-wreath",
+   "ru": "венок из ивы",
+   "en": "willow wreath",
+   "fr": "guirlande de saule",
+   "category": "предмет",
+   "parent": "wreath",
+   "children": []
+  },
+  {
+   "id": "locust",
+   "ru": "саранча",
+   "en": "locust",
+   "fr": "sauterelle",
+   "category": "животное",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "mast",
+   "ru": "мачта",
+   "en": "mast",
+   "fr": "mât",
+   "category": "предмет",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "hyena",
+   "ru": "гиена",
+   "en": "hyena",
+   "fr": "hyène",
+   "category": "животное",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "hemlock",
+   "ru": "цикута",
+   "en": "hemlock",
+   "fr": "ciguë",
+   "category": "растение",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "linden-branch",
+   "ru": "ветвь липы",
+   "en": "branch of lime tree",
+   "fr": "rameau de tilleul",
+   "category": "растение",
+   "parent": "branch",
+   "children": [],
+   "syn": {
+    "ru": [
+     "ветка липы",
+     "липа"
+    ]
+   }
+  },
+  {
+   "id": "icicle",
+   "ru": "сосулька",
+   "en": "icicle",
+   "fr": "glaçon",
+   "category": "небесное",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "сосульки"
+    ]
+   }
+  },
+  {
+   "id": "fishing-rod",
+   "ru": "удочка",
+   "en": "fishing rod",
+   "fr": "canne à pêche",
+   "category": "предмет",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "удилище"
     ]
    }
   }

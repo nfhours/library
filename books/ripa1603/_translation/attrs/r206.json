@@ -1,0 +1,29 @@
+{
+ "id": "r206",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "Женщина, одетая в белое и жёлтое, с золотым венцом на голове, опоясанная разными драгоценными камнями; в правой руке скипетр, рука поднята, и вокруг него обвивается листьями тыква, растущая из земли возле её ног; в левой руке таз, полный монет и самоцветов",
+   "meaning": "Белая и жёлтая одежда — знак довольства, венец и скипетр — власти, таз — больших богатств, в которых и состоит недолгое и суетное счастье; оно подобно тыкве, которая за очень короткое время вырастает очень высокой, а потом за малое время теряет всю силу и падает на землю (как сказал Альциато)",
+   "what_en": "A woman dressed in white and yellow, with a crown of gold on her head, girded with various gems; a sceptre in her right hand, the arm raised, around which a gourd twines with its leaves, rising from the ground near her feet; in her left hand a basin full of coins and gems",
+   "meaning_en": "The white and yellow dress is a sign of contentment, the crown and sceptre of dominion, and the basin of great riches, in which brief and vain felicity consists; it resembles the gourd, which grows very tall in a very short space of time and then in a very short time loses all its vigour and falls to the ground (as Alciato said)",
+   "what_frtrans": "Une femme vêtue de blanc et de jaune, avec une couronne d'or sur la tête, ceinte de diverses gemmes ; dans la main droite un sceptre, le bras levé, auquel s'enlace avec son feuillage une courge qui sort de terre près de ses pieds ; dans la main gauche un bassin plein de monnaies et de gemmes",
+   "meaning_frtrans": "Le vêtement blanc et jaune est l'indice du contentement, la couronne et le sceptre de la souveraineté, et le bassin de grandes richesses, choses dans lesquelles consiste la félicité brève et vaine ; elle ressemble à la courge, qui, devenue très haute en un très bref espace de temps, perd ensuite en très peu de temps toute sa vigueur et tombe à terre (comme l'a dit Alciat)"
+  }
+ ],
+ "motifs": [
+  "crown",
+  "jewel",
+  "sceptre",
+  "gourd",
+  "vessel",
+  "coin"
+ ],
+ "proposals": [
+  "gourd"
+ ],
+ "notes": "vessel — сомнительно: таз (baccile)."
+}

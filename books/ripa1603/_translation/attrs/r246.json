@@ -1,0 +1,38 @@
+{
+ "id": "r246",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Женщина в лёгкой, свободной одежде, растрёпанная, с крыльями за плечами и с мальчиком на руках, в позе бегущей",
+   "meaning": "В тексте не толкуется",
+   "what_en": "A woman in unencumbered dress, with dishevelled hair, with wings at her shoulders and a boy in her arms, in the act of fleeing",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Une femme vêtue d'un habit dégagé, échevelée, avec des ailes aux épaules et un jeune garçon dans les bras, en train de fuir",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "what": "Женщина, легко одетая, крылатая, в позе бегущей, с распущенными косами, повёрнутая спиной",
+   "meaning": "Крылатая — потому что Бегство не бывает Бегством без проворства; рассыпанные волосы — малая забота о самом себе в случае внезапного бегства; лёгкое платье — потому что у неё не должно быть ничего, что мешало бы ей; спина повёрнута — потому что на латыни «повернуть спину» означает не что иное, как бежать",
+   "what_en": "A woman lightly dressed, winged, in the act of fleeing, with her tresses scattered, turning her back",
+   "meaning_en": "Winged, because Flight is not Flight unless it is done with promptness; the scattered hair is the little care one takes of oneself in a case of sudden flight; the light clothing, because she must have nothing that gives her impediment; the back turned, because in Latin speech to turn the back means nothing other than to flee",
+   "what_frtrans": "Une femme légèrement vêtue, ailée, en train de fuir, les tresses éparses, tournant le dos",
+   "meaning_frtrans": "Ailée, car la Fuite n'est pas Fuite si elle n'est pas prompte ; les cheveux épars, le peu de soin que l'on prend de soi-même en cas de fuite soudaine ; l'habit léger, car elle ne doit avoir aucune chose qui lui donne de l'embarras ; le dos tourné, car, en locution latine, tourner le dos ne veut rien dire d'autre que fuir"
+  }
+ ],
+ "motifs": [
+  "wing",
+  "loose-hair",
+  "child"
+ ],
+ "proposals": [],
+ "notes": ""
+}

@@ -1,0 +1,43 @@
+{
+ "id": "r212",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "what": "Старик с бородой и длинными волосами, лежащий, опираясь локтем на урну, из которой течёт вода, с головой, охваченной венком из бука; рядом лежащий лев, держащий лапами красную лилию",
+   "meaning": "Лев и красная лилия означают древний герб Флоренции, главного города Тосканы, через который проходит Арно (флорентийцы избрали красную лилию на белом поле и льва — царя всех животных); венок из бука — Арно выходит из правого бока горы Апеннин из места Фальтерона, где много буков",
+   "what_en": "An old man with a beard and long hair, lying, resting with one elbow on an urn from which water flows, with his head girt with a beech wreath; beside him a lion lying, holding a red lily in its paws",
+   "meaning_en": "The lion and the red lily denote the ancient arms of Florence, the principal city of Tuscany, through the middle of which the Arno passes (the Florentines chose the red lily on a white field and the lion, as king of all animals); the beech wreath, because the Arno issues from the right side of the Apennine mountain, from a place called Falterona, where there is a great abundance of beeches",
+   "what_frtrans": "Un vieillard à la barbe et aux cheveux longs, couché, accoudé sur une urne d'où sort de l'eau, avec la tête ceinte d'une guirlande de hêtre ; à côté de lui un lion couché, tenant dans ses pattes un lis rouge",
+   "meaning_frtrans": "Le lion et le lis rouge désignent les anciennes armes de Florence, principale ville de la Toscane, par le milieu de laquelle passe l'Arno (les Florentins choisirent le lis rouge sur champ blanc et le lion, comme roi de tous les animaux) ; la guirlande de hêtre, parce que l'Arno sort du côté droit du mont Apennin, d'un lieu appelé Falterona, où il y a grande abondance de hêtres"
+  },
+  {
+   "src_par": [
+    7
+   ],
+   "what": "Та же фигура, но с рогом изобилия",
+   "meaning": "Рог изобилия — потому что там, где он протекает, лежат плодородные места Тосканы",
+   "what_en": "The same figure, but with the cornucopia",
+   "meaning_en": "The cornucopia, since where he passes there are fertile places of Tuscany",
+   "what_frtrans": "La même figure, mais avec la corne d'abondance",
+   "meaning_frtrans": "La corne d'abondance, puisque les lieux par où il passe sont fertiles, en Toscane"
+  }
+ ],
+ "motifs": [
+  "beard",
+  "urn",
+  "water",
+  "beech-wreath",
+  "lion",
+  "lily",
+  "cornucopia"
+ ],
+ "proposals": [
+  "beech-wreath"
+ ],
+ "notes": "Герб Флоренции и Геркулес-печать — не атрибуты."
+}

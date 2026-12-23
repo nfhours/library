@@ -1,0 +1,25 @@
+{
+ "id": "r226",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Мужчина-мавр, с венцом из лучей вокруг головы, опирающийся на урну, а с одной стороны рядом с ним лев",
+   "meaning": "Лучи на голове и тёмная кожа — потому что река находится под знойным поясом, а жители тех мест — мавры, словно обожжённые Солнцем; лев — главнейшее животное страны, которую орошает эта река",
+   "what_en": "A Moorish man, with a crown of rays around his head, leaning on the urn, and on one side a lion beside him",
+   "meaning_en": "The rays on the head and the dark complexion, because the river lies under the torrid zone, and the inhabitants where it passes are Moors, almost burnt by the Sun; the lion, the most important animal of the country that this river waters",
+   "what_frtrans": "Un homme maure, avec une couronne de rayons autour de la tête, appuyé sur l'urne, et d'un côté un lion",
+   "meaning_frtrans": "Les rayons sur la tête et la carnation maure, parce que le fleuve est sous la zone torride et que les habitants du pays où il passe sont maures et presque brûlés par le Soleil ; le lion, l'animal le plus important du pays que ce fleuve arrose"
+  }
+ ],
+ "motifs": [
+  "radiant-crown",
+  "urn",
+  "lion"
+ ],
+ "proposals": [],
+ "notes": ""
+}

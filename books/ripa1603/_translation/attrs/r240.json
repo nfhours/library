@@ -1,0 +1,40 @@
+{
+ "id": "r240",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "В эмблеме Альциато: Купидон с крыльями за плечами, с луком и стрелами в руках и с колчаном у бедра; левая рука поднята к небу, откуда падают языки огня вместе со многими сломанными стрелами, которые сыплются вокруг него со всех сторон",
+   "meaning": "Показывается, что Амур столь могуч, что ломает силу Юпитера и зажигает весь мир; Любовь — огонь более сильный, чем крылатая молния",
+   "what_en": "In an emblem of Alciato: Cupid with wings at his shoulders, with bow and arrows in his hand and with a quiver at his side; his left hand raised towards heaven, from which some flames of fire descend, together with many broken arrows that rain around him from all sides",
+   "meaning_en": "It is shown that Love can do so much that he breaks the force of Jupiter and sets the whole world on fire; Love is a stronger fire than the winged thunderbolt",
+   "what_frtrans": "Dans un emblème d'Alciat : Cupidon avec des ailes aux épaules, un arc et des flèches à la main et un carquois au côté ; la main gauche levée vers le ciel, d'où descendent quelques flammes de feu avec beaucoup de flèches brisées qui pleuvent autour de lui de toutes parts",
+   "meaning_frtrans": "Cela montre qu'Amour a tant de pouvoir qu'il brise la force de Jupiter et embrase tout le monde ; l'Amour est un feu plus fort que la foudre ailée"
+  },
+  {
+   "src_par": [
+    3
+   ],
+   "what": "У того же автора, Альциато: Амур на колеснице, запряжённой львами",
+   "meaning": "Означает то же самое — силу Амура",
+   "what_en": "According to the same author, Alciato: Love in a chariot drawn by lions",
+   "meaning_en": "Signifies the same thing — the strength of Love",
+   "what_frtrans": "Chez le même auteur, Alciat : Amour sur un char tiré par des lions",
+   "meaning_frtrans": "Signifie la même chose — la force d'Amour"
+  }
+ ],
+ "motifs": [
+  "cupid",
+  "wing",
+  "bow",
+  "arrow",
+  "quiver",
+  "raised-hand",
+  "flame",
+  "chariot",
+  "lion"
+ ],
+ "proposals": [],
+ "notes": ""
+}

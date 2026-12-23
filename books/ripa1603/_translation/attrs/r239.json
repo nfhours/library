@@ -1,0 +1,39 @@
+{
+ "id": "r239",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Женщина крепкого сложения, с бычьими рогами на голове, рядом с ней слон с поднятым хоботом",
+   "meaning": "Египтяне, желая обозначить сильного мужчину, показывали его слоном; рога, и особенно бычьи, показывают то же самое; бык и слон — самые сильные и мощные из животных",
+   "what_en": "A robust woman, with a bull's horns on her head, beside her an elephant with its trunk erect",
+   "meaning_en": "The Egyptians, wishing to signify a strong man, showed him with the elephant; the horns, and especially the bull's, show the same thing; the bull and the elephant are the strongest and most vigorous of animals",
+   "what_frtrans": "Une femme robuste, avec des cornes de taureau sur la tête, auprès d'elle un éléphant, la trompe dressée",
+   "meaning_frtrans": "Les Égyptiens, voulant signifier un homme fort, le montraient par l'éléphant ; les cornes aussi, et spécialement celles du taureau, montrent la même chose ; le taureau et l'éléphant sont les plus forts et les plus vigoureux des animaux"
+  },
+  {
+   "src_par": [
+    4
+   ],
+   "what": "Женщина, вооружённая панцирем, в шлеме на голове; правой рукой держит обнажённый меч, а левой — зажжённый факел; рядом с ней лев в свирепой позе, который убивает ягнёнка",
+   "meaning": "В тексте не толкуется",
+   "what_en": "A woman armed with a cuirass, with a helmet on her head; in her right hand a bare sword and in her left a lit torch, and beside her a lion, in a fierce attitude, that kills a lamb",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Une femme armée d'une cuirasse et d'un heaume sur la tête ; dans la main droite une épée nue et dans la gauche un flambeau allumé, et à ses côtés un lion dans une attitude fière, qui tue un agneau",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "horns",
+  "elephant",
+  "cuirass",
+  "helmet",
+  "sword",
+  "torch",
+  "lion",
+  "lamb"
+ ],
+ "proposals": [],
+ "notes": "bull отдельно не ставлю: изображены только рога быка."
+}

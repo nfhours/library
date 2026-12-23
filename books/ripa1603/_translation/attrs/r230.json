@@ -1,0 +1,27 @@
+{
+ "id": "r230",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Женщина, вооружённая панцирем, шлемом, мечом и копьём; на левой руке щит с нарисованной на нём головой льва, над которой палица",
+   "meaning": "Этим понимается сила тела, а львиной головой — благородство души",
+   "what_en": "A woman armed with cuirass, helmet, sword and lance; on her left arm a shield with a lion's head painted on it, above which stands a club",
+   "meaning_en": "By this is meant strength of body, and by the lion's head, generosity of spirit",
+   "what_frtrans": "Une femme armée d'une cuirasse, d'un heaume, d'une épée et d'une lance ; au bras gauche un bouclier sur lequel est peinte une tête de lion, au-dessus de laquelle se trouve une massue",
+   "meaning_frtrans": "Par là on entend la force du corps, et par la tête de lion la générosité de l'âme"
+  }
+ ],
+ "motifs": [
+  "cuirass",
+  "helmet",
+  "sword",
+  "spear",
+  "shield",
+  "lion",
+  "club"
+ ],
+ "proposals": [],
+ "notes": "«per questo» [2]: неясно, одна палица или всё вооружение означает силу тела; оставлено дословно"
+}

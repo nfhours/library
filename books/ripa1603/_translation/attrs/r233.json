@@ -1,0 +1,67 @@
+{
+ "id": "r233",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Как изображает Дони: женщина с завязанными глазами, на дереве, бьющая длинным копьём по его ветвям, с которых падают различные орудия, относящиеся к разным занятиям: скипетры, книги, венцы, драгоценные камни, оружие и тому подобное; вокруг дерева стоящие люди",
+   "meaning": "Фортуна — только случайный исход, который может быть в вещах и очень редко бывает без намерения действующего; слепая — чтобы показать, что она не благоволит одному человеку больше другого, но всех без различия любит и ненавидит, показывая те признаки, какие ей преподносит случай; люди вокруг дерева свидетельствуют об изречении древних «Каждый сам кузнец своей судьбы»",
+   "what_en": "As Doni depicts her: a woman blindfolded, on a tree, striking with a very long spear its branches, from which fall various instruments belonging to various professions, such as sceptres, books, crowns, jewels, arms, etc.; men standing around the tree",
+   "meaning_en": "Fortune is only that chance outcome which may occur in things and which very rarely happens without the intention of the agent; blind, to show that she favours no one man more than another, but loves and hates all indifferently, showing them those signs that chance presents to her; the men around the tree bear witness to the ancient saying “Each man is the maker of his own fortune”",
+   "what_frtrans": "Telle que la dépeint Doni : une femme aux yeux bandés, sur un arbre, frappant d'une lance assez longue ses branches, d'où tombent divers instruments appartenant à diverses professions, comme sceptres, livres, couronnes, joyaux, armes, etc. ; des hommes se tenant autour de l'arbre",
+   "meaning_frtrans": "La Fortune est seulement ce succès fortuit qui peut survenir dans les choses et qui arrive très rarement sans l'intention de l'agent ; aveugle, pour montrer qu'elle ne favorise pas plus un homme qu'un autre, mais les aime et les hait tous indifféremment, en leur montrant les signes que le hasard lui présente ; les hommes autour de l'arbre donnent témoignage de l'ancien dicton « Chacun est l'artisan de sa propre fortune »"
+  },
+  {
+   "src_par": [
+    4
+   ],
+   "what": "Женщина, сидящая на шаре, с крыльями на плечах",
+   "meaning": "В тексте не толкуется",
+   "what_en": "A woman seated on a ball, with wings at her shoulders",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Une femme assise sur une boule, portant des ailes aux épaules",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    6
+   ],
+   "what": "Женщина с небесным шаром на голове и с рогом изобилия в руке",
+   "meaning": "Небесный шар показывает, что как он в непрерывном движении, так и Фортуна всегда движется и меняет лицо для каждого, то возвышая, то унижая; рог изобилия — потому что она кажется распределительницей богатств и благ этого мира, чтобы показать, что они переходят из рук в руки, как вращается небесный шар; шар может также означать, что Фортуна побеждается и превозмогается небесным устроением, направляемым Господином Фортуны и Природы",
+   "what_en": "A woman with the celestial globe on her head and the cornucopia in her hand",
+   "meaning_en": "The celestial globe shows that, just as it is in continual motion, so Fortune is always moving and changes face for each person, now raising and now lowering; the cornucopia, because she seems to be the dispenser of the riches and goods of this world, to show that these pass from hand to hand as the celestial globe turns; the globe may also signify that Fortune is conquered and overcome by the celestial disposition, which is governed by the Lord of Fortune and of Nature",
+   "what_frtrans": "Une femme avec le globe céleste sur la tête et la corne d'abondance à la main",
+   "meaning_frtrans": "Le globe céleste montre que, de même qu'il est en mouvement continuel, ainsi la Fortune se meut toujours et change de visage pour chacun, tantôt en élevant, tantôt en abaissant ; la corne d'abondance, parce qu'elle semble être la dispensatrice des richesses et des biens de ce monde, pour montrer que ceux-ci circulent de main en main comme le fait le globe céleste ; le globe peut aussi signifier que la Fortune est vaincue et surmontée par la disposition céleste, régie par le Seigneur de la Fortune et de la Nature"
+  },
+  {
+   "src_par": [
+    8
+   ],
+   "what": "Женщина, которая в правой руке держит рог изобилия и лавровую ветвь, а левой рукой опирается на руль",
+   "meaning": "Означает, что она дарит торжество любому, кому захочет, и показывается это лавровой ветвью",
+   "what_en": "A woman who holds in her right hand a cornucopia and a laurel branch, and with her left hand leans on a rudder",
+   "meaning_en": "Signifies that she makes anyone she wishes triumph, and the demonstration of this is represented by the laurel branch",
+   "what_frtrans": "Une femme qui tient de la main droite une corne d'abondance et un rameau de laurier, et de la main gauche s'appuie sur un gouvernail",
+   "meaning_frtrans": "Cela signifie qu'elle fait triompher qui elle veut ; et la démonstration en est donnée par le rameau de laurier"
+  }
+ ],
+ "motifs": [
+  "blindfold",
+  "tree",
+  "spear",
+  "sceptre",
+  "book",
+  "crown",
+  "jewel",
+  "ball",
+  "wing",
+  "celestial-sphere",
+  "cornucopia",
+  "laurel-branch",
+  "rudder",
+  "fortuna"
+ ],
+ "proposals": [],
+ "notes": "Первый вариант: «сидящая на шаре» (v2) — ball; «Так её изображает Дони» не включено в what (ссылка)."
+}

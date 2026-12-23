@@ -1,0 +1,35 @@
+{
+ "id": "r244",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Женщина с исхудалым и скорбным лицом, бедно одетая, держащая обеими руками много тех сосулек, что зимой свисают с крыш домов",
+   "meaning": "Сосульки древние египтяне ставили как знак хрупкости человеческой жизни",
+   "what_en": "A woman with a gaunt and afflicted face, poorly dressed, holding in both hands many of those icicles that hang in winter from the roofs of houses",
+   "meaning_en": "The ancient Egyptians used icicles for the frailty of human life",
+   "what_frtrans": "Une femme au visage émacié et affligé, pauvrement vêtue, tenant à deux mains beaucoup de ces glaçons qui pendent l'hiver des toits des maisons",
+   "meaning_frtrans": "Les anciens Égyptiens posaient les glaçons pour la fragilité de la vie humaine"
+  },
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Можно изобразить и так: та же фигура, сильно согнутая от тяжести лет, опирающаяся на слабую тростниковую трость",
+   "meaning": "Тростник — истинный символ хрупкости, как и старость: когда человек достигает её, он легко чувствует малейший ущерб и легко бывает им подавлен",
+   "what_en": "It could also be done thus: the same figure, much bowed through the heaviness of years, leaning on a weak reed",
+   "meaning_en": "The reed is a true symbol of frailty, like old age, to which when a man arrives he easily feels every slightest injury and is easily overwhelmed by it",
+   "what_frtrans": "On peut aussi la faire ainsi : la même figure, très courbée sous le poids des années, s'appuyant sur un roseau fragile",
+   "meaning_frtrans": "Le roseau est un vrai symbole de la fragilité, comme la vieillesse, à laquelle, quand un homme arrive, il sent facilement la moindre atteinte et en reste facilement accablé"
+  }
+ ],
+ "motifs": [
+  "icicle",
+  "reed"
+ ],
+ "proposals": [
+  "icicle"
+ ],
+ "notes": "Пузыри на воде («некоторые обозначали») — упоминание без фигуры, не вариант."
+}

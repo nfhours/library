@@ -1,0 +1,22 @@
+{
+ "id": "r208",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "У египетских жрецов (по Пьерио): Меркурий на четырёхугольном основании без ног",
+   "meaning": "Показывает твёрдость и силу произносимых слов, которые без помощи рук или ног могут сами делать то дело, которого от них ждут",
+   "what_en": "Among the Egyptian priests (according to Pierio): Mercury on a square base without feet",
+   "meaning_en": "It shows the firmness and force of words carried out, which without the help of hands or feet can by themselves perform the office that is expected of them",
+   "what_frtrans": "Chez les prêtres égyptiens (d'après Pierio) : Mercure sur une base carrée sans pieds",
+   "meaning_frtrans": "Cela montre la fermeté et la force des paroles exécutées, lesquelles, sans l'aide des mains ni des pieds, peuvent d'elles-mêmes remplir l'office qu'on attend d'elles"
+  }
+ ],
+ "motifs": [
+  "mercury",
+  "pedestal"
+ ],
+ "proposals": [],
+ "notes": "«без ног» — как в переводе, двусмысленность сохранена."
+}

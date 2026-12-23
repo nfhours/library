@@ -1,0 +1,43 @@
+{
+ "id": "r227",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "Молодая красивая женщина в позе человека, погружённого в великие мысли, прикрытая одеждой, разорванной во многих местах, так что во многих местах видно голое тело, поднимающаяся на очень трудную и каменистую гору, вне дороги и в необитаемом месте, с закрытой книгой под мышкой",
+   "meaning": "Юная, как дочь добродетели, вне дороги и в необитаемом месте — чтобы показать причастность к материнскому нраву и склонности; юность — также любопытство её вопросов; прекрасный и свежий возраст многих привлекает, но их отталкивают трудность пути и нищенская бедность одежд; задумчивость — потому что она одинока, одинока — чтобы искать самоё себя в покое, избегая тревог мирских собраний; плохая одежда — потому что человек, занятый самим собой вдали от обитаемых мест, мало заботится об украшениях тела; закрытая книга — тайны природы, которые трудно познать, и их причины, которые трудно постичь",
+   "what_en": "A young and beautiful woman in the attitude of one with great thoughts, covered with a garment torn in various parts, so that the bare flesh appears in many places, climbing a very rough and stony mountain, off the road and in an uninhabited place, with a closed book under her arm",
+   "meaning_en": "Young, as a daughter of virtue, off the road and in an uninhabited place, to show that she shares in the genius and inclination of her mother; her youth is also the curiosity of her enquiries; her fair and fresh age attracts many, but they are drawn back by the difficulty of the road and the beggarly poverty of her clothes; pensiveness is because she is solitary, and solitary in order to seek herself in quiet, fleeing the troubles of worldly company; poor dress is because a man who, away from inhabited places, attends to himself pays little heed to the adornments of the body; the closed book is the secrets of nature, which are known with difficulty, and their causes, which can be grasped only with difficulty",
+   "what_frtrans": "Une jeune femme belle, dans l'attitude d'avoir de grandes pensées, recouverte d'un vêtement déchiré en divers endroits, de sorte que la chair nue apparaisse en de nombreux endroits, gravissant une montagne très difficile et rocailleuse, hors de la route et en un lieu inhabité, avec un livre fermé sous le bras",
+   "meaning_frtrans": "Jeune, comme fille de la vertu, hors de la route et en un lieu inhabité, pour montrer la participation au génie et à l'inclination maternels ; la jeunesse, c'est aussi la curiosité de ses questions ; l'âge beau et frais en attire beaucoup, mais ils sont tirés en arrière par la difficulté du chemin et par la pauvreté mendiante des vêtements ; la pensivité, parce qu'elle est solitaire, solitaire pour se chercher elle-même dans la quiétude, fuyant les tracas des conversations mondaines ; le mauvais vêtement, parce qu'un homme qui, hors des lieux habités, s'occupe de lui-même, se soucie peu des parures du corps ; le livre fermé, ce sont les secrets de la nature, qui se savent difficilement, et leurs causes, qui se peuvent difficilement saisir"
+  },
+  {
+   "src_par": [
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ],
+   "what": "Как изображена Боэцием в «Утешении философией»: женщина стоящая, показывающая своим обликом, что достойна великой чести и почтения, с глазами, обращёнными к небу, с более благородной и более острой живой силой, чем обычно бывает у людей; цвет кожи прекрасный, сверхъестественный; одежды из тончайшей нити, составленные с удивительным искусством, блестящего цвета, однако отчасти туманного и тёмного, в некоторых местах разорванные; на нижнем краю одежды греческая буква P, на верхней части — буква T, между ними ступени наподобие лестницы, по которым с нижней буквы поднимаются к верхней; в правой руке несколько книг, в левой — царский скипетр",
+   "meaning": "В тексте не толкуется",
+   "what_en": "As depicted by Boethius in The Consolation of Philosophy: a woman standing, who shows in her countenance that she is worthy of great honour and reverence, with her eyes turned to heaven, with a nobler and keener living power than the common run of men has; the colour of her complexion lovely and supernatural; garments of the finest thread, made with marvellous artifice, of a lustrous colour, yet somewhat dim and dusky, and torn in some places; on the lowest edge of the garment a Greek P, and on the upper part a T, between them certain steps drawn in the manner of a ladder, by which one climbs from the lower letter to the higher; in her right hand some books, and in her left a royal sceptre",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Telle que la peint Boèce dans la Consolation de Philosophie : une femme debout, qui montre par son aspect qu'elle est digne de grand honneur et de révérence, avec les yeux tournés vers le ciel, avec une puissance vive plus noble et plus aiguë que celle qu'a le cours commun des hommes ; la couleur de sa carnation belle et surnaturelle ; des vêtements d'un fil très fin, composés avec un art admirable, d'une couleur luisante, néanmoins quelque peu nébuleuse et sombre, et déchirés en certains endroits ; à l'extrémité du vêtement un P grec, et dans la partie supérieure un T, entre eux certains degrés dessinés à la manière d'une échelle, par lesquels on monte de la lettre inférieure à la plus haute ; dans la main droite quelques livres, et dans la gauche un sceptre royal",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "book",
+  "mountain",
+  "steps",
+  "sceptre",
+  "raised-eyes"
+ ],
+ "proposals": [],
+ "notes": "У Боэция толкования нет."
+}

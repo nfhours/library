@@ -1,0 +1,30 @@
+{
+ "id": "r218",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    5
+   ],
+   "what": "В описании Овидия («Метаморфозы», 9): с бородой и длинными волосами; с одной стороны лба рог, а с другой стороны другого нет, и видно место, где он сломан; увенчанный ивой и тростником; под одной из рук две урны: из одной течёт вода, а из другой нет",
+   "meaning": "Сломанный рог — Геркулес победил Ахелоя, обратившегося в быка, сломав и отняв у него рог; венцы из тростника и ивы скрывают на лбу этот ущерб (слова самой реки у Овидия); одна урна изливает воду, а другая нет — потому что Геркулес собрал воды реки, текшей двумя руслами и затоплявшей поля, в одном месте и сделал страну плодородной и обильной",
+   "what_en": "As described by Ovid (Metamorphoses, book 9): with a beard and long hair; a horn on one side of the forehead, and on the other side, the other horn being absent, the break of it is seen; garlanded with willow and reeds; under one of his arms two urns, from one of which water issues, and from the other none",
+   "meaning_en": "The broken horn: Hercules defeated Achelous, changed into a bull, by breaking off and taking one horn; the crowns of reeds and willow hide the harm to his brow (the river's own words in Ovid); one urn pours water and the other does not, because Hercules gathered the waters of the river, which ran in two beds and flooded the fields, into a single place and made the country fertile and abundant",
+   "what_frtrans": "Tel que le décrit Ovide (Métamorphoses, livre 9) : avec la barbe et les cheveux longs ; d'un côté du front une corne, et de l'autre côté, l'autre n'y étant pas, on voit la cassure de celle-ci ; enguirlandé de saule et de roseaux ; sous l'un de ses bras deux urnes, de l'une desquelles sort de l'eau, et de l'autre non",
+   "meaning_frtrans": "La corne cassée : Hercule vainquit Achéloos, changé en taureau, en lui brisant et lui arrachant une corne ; les couronnes de roseaux et de saule cachent à son front le dommage (paroles du fleuve lui-même chez Ovide) ; une urne verse de l'eau et l'autre non, parce qu'Hercule rassembla en un seul lieu les eaux du fleuve, qui coulait en deux lits et inondait les champs, et rendit le pays fertile et abondant"
+  }
+ ],
+ "motifs": [
+  "beard",
+  "horns",
+  "willow-wreath",
+  "reed-wreath",
+  "urn",
+  "water"
+ ],
+ "proposals": [
+  "willow-wreath"
+ ],
+ "notes": "reed-wreath предложен в r213."
+}

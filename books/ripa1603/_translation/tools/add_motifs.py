@@ -15,7 +15,11 @@ if "--accept" in sys.argv:
                 y = q.get("syn") or {}; o.write("|".join([i, q["ru"], q["en"], q["fr"], q["category"], q.get("parent") or ""] + [";".join(y.get(l) or []) for l in ("ru", "en", "fr")] + [q["art"]]) + "\n")
     with open(os.path.join(T, "motifs_alias.tsv"), "a", encoding="utf-8") as o:
         for i in sorted(no): o.write(f"{i}|-  # {P[i]['art']}\n")
-raw = open(V, encoding="utf-8").read(); d = json.loads(raw); old = json.dumps(d["motifs"], ensure_ascii=False)
+raw = open(V, encoding="utf-8").read()
+if "--rebuild" in sys.argv:   # словарь заново: версия origin/main + весь motifs_new.tsv (после правки или удаления строк tsv)
+    import subprocess
+    raw = subprocess.run(["git", "-C", T, "show", "origin/main:books/_motifs/motifs_vocab.json"], capture_output=True, text=True, check=True).stdout
+d = json.loads(raw); old = json.dumps(d["motifs"], ensure_ascii=False)
 n0 = len(d["motifs"]); by = {m["id"]: m for m in d["motifs"]}; names = {}
 for m in d["motifs"]:
     for l in ("ru", "en", "fr"): names.setdefault((l, m[l].lower()), m["id"])

@@ -1,0 +1,22 @@
+{
+ "id": "r221",
+ "attrs": [
+  {
+   "src_par": [
+    3
+   ],
+   "what": "Река вся чёрного цвета, изливающая из урны воду того же цвета",
+   "meaning": "Чёрный цвет — по Вергилию («Энеида», 6): Коцит обтекает чёрным изгибом",
+   "what_en": "A river entirely black in colour, pouring out of its urn water of the same colour",
+   "meaning_en": "The black colour, according to Virgil (Aeneid, book 6): Cocytus flows around in a dark winding",
+   "what_frtrans": "Un fleuve tout de couleur noire, versant par l'urne de l'eau de la même couleur",
+   "meaning_frtrans": "La couleur noire, d'après Virgile (Énéide, livre 6) : le Cocyte coule tout autour dans un sein noir"
+  }
+ ],
+ "motifs": [
+  "urn",
+  "water"
+ ],
+ "proposals": [],
+ "notes": ""
+}

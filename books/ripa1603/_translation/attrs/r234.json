@@ -1,0 +1,24 @@
+{
+ "id": "r234",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "На медали Антонина Геты: женщина сидящая, правой рукой опирающаяся на колесо вместо небесного шара, в левой руке рог изобилия",
+   "meaning": "В тексте не толкуется",
+   "what_en": "On the medal of Antoninus Geta: a seated woman, leaning with her right arm on a wheel, in place of the celestial globe, and in her left hand a cornucopia",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Sur la médaille d'Antonin Géta : une femme assise, appuyée du bras droit sur une roue, à la place du globe céleste, et dans la main gauche une corne d'abondance",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "wheel",
+  "cornucopia",
+  "fortuna"
+ ],
+ "proposals": [],
+ "notes": ""
+}

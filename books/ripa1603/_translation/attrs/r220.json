@@ -1,0 +1,22 @@
+{
+ "id": "r220",
+ "attrs": [
+  {
+   "src_par": [
+    3
+   ],
+   "what": "Река блёклого рыжевато-коричневого цвета, выбрасывающая из урны воду и песок",
+   "meaning": "Вода и песок из урны — по Вергилию («Энеида»): водоворот, мутный от грязи, кипит и выбрасывает весь песок Коцита",
+   "what_en": "A river of a faded tawny colour, throwing water and sand out of its urn",
+   "meaning_en": "The water and sand from the urn, according to Virgil (Aeneid): a whirlpool, turbid with mud, seethes and belches out all the sand of Cocytus",
+   "what_frtrans": "Un fleuve d'un tanné terne, jetant par l'urne de l'eau et du sable",
+   "meaning_frtrans": "L'eau et le sable de l'urne, d'après Virgile (Énéide) : un tourbillon, trouble de vase, bouillonne et rejette tout le sable du Cocyte"
+  }
+ ],
+ "motifs": [
+  "urn",
+  "water"
+ ],
+ "proposals": [],
+ "notes": "Песок не в словаре, не предложен."
+}

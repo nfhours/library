@@ -1,0 +1,25 @@
+{
+ "id": "r217",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "На медали Траяна: старик, как остальные опирающийся на урну, из которой льётся вода, с головой, покрытой покрывалом",
+   "meaning": "Голову покрывают покрывалом потому, что достоверно не знали, откуда он берёт начало (по Авсонию)",
+   "what_en": "On the medal of Trajan: an old man leaning, like the others, on the urn, which pours out water, with his head covered with a veil",
+   "meaning_en": "The head is covered with a veil, because the origin of his birth was not known for certain (according to Ausonius)",
+   "what_frtrans": "Sur la médaille de Trajan : un vieillard qui s'appuie, comme les autres, sur l'urne, laquelle verse de l'eau, avec la tête couverte d'un voile",
+   "meaning_frtrans": "On lui couvre la tête d'un voile, parce qu'on ne savait pas avec certitude l'origine de sa naissance (d'après Ausone)"
+  }
+ ],
+ "motifs": [
+  "urn",
+  "water",
+  "veil"
+ ],
+ "proposals": [],
+ "notes": ""
+}

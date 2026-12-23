@@ -1,0 +1,39 @@
+{
+ "id": "r203",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Женщина, одетая в белое, как Вера, с кольцом или печатью между двумя пальцами правой руки, а рядом с ней белая собака",
+   "meaning": "Печать — знак Верности, потому что ею запирают и скрывают тайны; собака — вернейшее из животных, поэтому она занимает место возле этого образа по свидетельству Плиния (собака Тита Лабиена)",
+   "what_en": "A woman dressed in white, like Faith, with a ring or seal between two fingers of her right hand, and beside her a white dog",
+   "meaning_en": "The seal is a sign of Fidelity, because with it secrets are locked up and hidden; the dog, being most faithful, has a place beside this image on the authority of Pliny (the dog of Titus Labienus)",
+   "what_frtrans": "Une femme vêtue de blanc, comme la Foi, avec un anneau ou un sceau entre deux doigts de la main droite, et à côté d'elle un chien blanc",
+   "meaning_frtrans": "Le sceau est un signe de Fidélité, parce qu'avec lui on ferme et l'on cache les secrets ; le chien, parce qu'il est très fidèle, a sa place auprès de cette image, d'après l'autorité de Pline (le chien de Titus Labienus)"
+  },
+  {
+   "src_par": [
+    6,
+    7,
+    8
+   ],
+   "what": "Женщина, одетая в белое, с ключом в правой руке и собакой у ног",
+   "meaning": "Ключ — знак скрытности, которую следует хранить в делах, относящихся к верности дружбы; верность, по особому природному инстинкту, обозначается собакой",
+   "what_en": "A woman, dressed in white, with a key in her right hand and a dog at her feet",
+   "meaning_en": "The key is a sign of the secrecy that must be kept in matters belonging to the fidelity of friendship; fidelity is also signified by the dog, through a singular instinct of nature",
+   "what_frtrans": "Une femme, vêtue de blanc, avec une clé dans la main droite et un chien à ses pieds",
+   "meaning_frtrans": "La clé est l'indice du secret qu'il faut garder sur les choses qui touchent à la fidélité de l'amitié ; cette fidélité est signifiée aussi, par un singulier instinct de nature, par le chien"
+  }
+ ],
+ "motifs": [
+  "ring",
+  "seal",
+  "dog",
+  "key"
+ ],
+ "proposals": [],
+ "notes": "Эраст — пример в тексте, не вариант."
+}

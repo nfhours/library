@@ -1,0 +1,29 @@
+{
+ "id": "r228",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "what": "Мужчина, одетый в красное, с плетью в правой руке и молнией в левой, воздух мутный, земля, на которой он стоит, полна саранчи",
+   "meaning": "Мужской пол — ради силы и власти над виновными и злодеями; красный цвет — гнев и месть; плеть — наказание для людей, более достойных прощения, чтобы исправить их и вернуть на добрый путь; молния — знак наказания тех, кто упорно пребывает в грехе, полагая, что в конце жизни легко добьётся от Бога прощения, а также падение тех, кто окольными и несправедливыми путями достиг высочайших ступеней славы; саранча, наполняющая воздух и землю, — всеобщее наказание, которое Бог посылает порой на народы, намёк на бичи Египта, посланные из-за упорства фараона",
+   "what_en": "A man dressed in red, with a whip in his right hand and a thunderbolt in his left, the air turbid and the ground where he stands full of locusts",
+   "meaning_en": "The male sex stands for vigour and power over the guilty and the wicked; the colour red signifies anger and vengeance; the whip is the punishment of men most worthy of pardon, to correct them and bring them back to the good way; the thunderbolt is a sign of the punishment of those who obstinately persevere in sin, believing that at the end of their life they will easily obtain pardon from God, and also the fall of those who have reached the highest degrees of glory by crooked and unjust ways; the locusts that fill the air and the earth are the universal punishment that God sometimes sends upon peoples, alluding to the scourges of Egypt, sent on account of the obstinate will of Pharaoh",
+   "what_frtrans": "Un homme vêtu de rouge, avec un fouet dans la main droite et un foudre dans la gauche, l'air étant trouble et la terre où il se trouve pleine de sauterelles",
+   "meaning_frtrans": "Le sexe masculin, pour la vigueur et la puissance sur les coupables et les scélérats ; la couleur rouge signifie la colère et la vengeance ; le fouet est la peine infligée aux hommes les plus dignes de pardon, pour les corriger et les ramener dans le bon chemin ; le foudre est le signe du châtiment de ceux qui persévèrent obstinément dans le péché, croyant obtenir aisément de Dieu le pardon à la fin de leur vie, et aussi la chute de ceux qui, par des voies tortueuses et injustes, sont parvenus aux plus hauts degrés de la gloire ; les sauterelles qui remplissent l'air et la terre, c'est le châtiment universel que Dieu envoie parfois sur les peuples, allusion aux fléaux d'Égypte, envoyés à cause de la volonté obstinée de Pharaon"
+  }
+ ],
+ "motifs": [
+  "scourge",
+  "lightning",
+  "locust"
+ ],
+ "proposals": [
+  "locust"
+ ],
+ "notes": "scourge (плеть/whip/fouet) = scourge словаря"
+}

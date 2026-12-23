@@ -1,0 +1,27 @@
+{
+ "id": "r238",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "На медали Адриана: прекраснейшая женщина, лежащая на устланном ложе, с рулём у ног",
+   "meaning": "Это Золотая Фортуна, которую обычно ставили в опочивальне императоров, пока они жили и правили империей, как бы их собственную Фортуну",
+   "what_en": "On the medal of Hadrian: a most beautiful woman, lying on a spread bed with a rudder at her feet",
+   "meaning_en": "This is that Golden Fortune which used to be placed in the chamber of the emperors while they lived and ruled the empire, as their Fortune",
+   "what_frtrans": "Sur la médaille d'Hadrien : une très belle femme étendue sur un lit garni avec un gouvernail aux pieds",
+   "meaning_frtrans": "C'est cette Fortune d'or que l'on avait coutume de placer dans la chambre des empereurs tant qu'ils vivaient et gouvernaient l'empire, comme pour leur Fortune"
+  }
+ ],
+ "motifs": [
+  "bed",
+  "rudder",
+  "fortuna"
+ ],
+ "proposals": [
+  "bed"
+ ],
+ "notes": ""
+}

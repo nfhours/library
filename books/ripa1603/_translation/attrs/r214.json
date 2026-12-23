@@ -1,0 +1,29 @@
+{
+ "id": "r214",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "what": "Старик, лежащий, как остальные, опираясь на урну, из которой течёт много воды, увенчанный венком из разных цветов и плодов, с веслом в правой руке",
+   "meaning": "Венок из разных цветов и плодов — там, где он проходит, приятно и плодородно (как показывает Вергилий); весло — благородная река судоходна, потому что по ней возят разные вещи для употребления людей",
+   "what_en": "An old man, lying, like the others, leaning on an urn from which a great quantity of water flows, crowned with a wreath of various flowers and fruits, with an oar in his right hand",
+   "meaning_en": "The wreath of various flowers and fruits, to show that wherever he passes the country is pleasant and fruitful (as Virgil shows); the oar, that this noble river is navigable, because by it various things are conveyed for the use of men",
+   "what_frtrans": "Un vieillard, couché, comme les autres, appuyé sur une urne d'où sort une abondance d'eau, couronné d'une guirlande de fleurs diverses et de fruits, avec une rame dans la main droite",
+   "meaning_frtrans": "La guirlande de fleurs diverses et de fruits, pour montrer que là où il passe, c'est agréable et fertile (comme le montre Virgile) ; la rame, que ce noble fleuve est navigable, parce que par lui on transporte diverses choses pour l'usage des hommes"
+  }
+ ],
+ "motifs": [
+  "urn",
+  "water",
+  "wreath",
+  "flower",
+  "fruit",
+  "oar"
+ ],
+ "proposals": [],
+ "notes": ""
+}

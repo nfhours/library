@@ -1,0 +1,49 @@
+{
+ "id": "r213",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "По изображению разных авторов, в частности Проба: опирающийся, как другие реки, на урну, с головой, охваченной венком из тростника, с бычьим лицом и рогами",
+   "meaning": "Бычье лицо и рога — потому что шум течения этой реки похож на рёв быка, а её берега изогнуты наподобие рогов (по Сервию и Пробу); венок из тростника — древние увенчивали реки тростником, потому что тростник лучше растёт в местах, богатых водой, чем в сухих",
+   "what_en": "As depicted by various authors, in particular by Probus: leaning, like the other rivers, on the urn, with his head girt with a wreath of reeds, with the face of a bull with horns",
+   "meaning_en": "The bull's face and horns, because the sound made by the course of this river is like the bellowing of an ox and its banks are curved in the manner of horns (according to Servius and Probus); the wreath of reed, since the ancients crowned rivers with reeds, because the reed grows better in watery places than in dry ones",
+   "what_frtrans": "Selon la peinture de divers auteurs, en particulier de Probus : appuyé, comme les autres fleuves, sur l'urne, la tête ceinte d'une guirlande de roseaux, avec un visage de taureau à cornes",
+   "meaning_frtrans": "Le visage de taureau et les cornes, parce que le bruit que fait le cours de ce fleuve est semblable au mugissement du bœuf et que ses rives sont courbées en forme de cornes (d'après Servius et Probus) ; la guirlande de roseau, car les anciens couronnaient les fleuves de roseaux, parce que le roseau naît et croît mieux dans les lieux aquatiques que dans les lieux arides"
+  },
+  {
+   "src_par": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "what": "Старик с длинными седыми волосами и бородой, опирающийся на урну, из которой течёт много воды и которая даёт семь рукавов, и в ней лебедь; в одной руке рог изобилия, в другой — ветвь дерева, с которой сочится жёлтая влага; на голове венок из тополя",
+   "meaning": "Венок из тополя — не только потому, что река окружена этими деревьями, но и в память о баснословном рассказе о сёстрах Фаэтона, превращённых в тополя на берегу По, а лебедь — в память о Кикне, царе Лигурии, превращённом в лебедя, и потому, что лебедей в реке много; рог изобилия — По разливается, когда тают снега, но не присваивает ничего из отнятого, а там, где проходит, оставляет землю более тучной и богатой (Плиний); ветвь — вокруг По без посадки растут деревья, которые к концу лета выделяют жёлтую влагу наподобие слёз, из неё делают янтарь (Боккаччо)",
+   "what_en": "An old man with long white hair and beard, leaning on the urn, from which a great quantity of water flows and which makes seven branches, with a swan in it; in one hand a cornucopia, in the other a branch of a tree, from which a yellow humour is seen to weep; on his head a wreath of poplar",
+   "meaning_en": "The poplar wreath, not only because the river is surrounded by these trees but in memory of the fabulous tale of the sisters of Phaethon, transformed into poplars on the bank of the Po; the swan, in memory of Cycnus, king of Liguria, changed into a swan, and because a great quantity of swans are seen in the river; the cornucopia, because the Po swells when the snows melt but does not appropriate anything of what it takes away, and where it passes leaves the land richer and more abundant (Pliny); the branch, because around the Po trees grow without being planted, which towards the end of summer sweat a yellow humour in the manner of tears, made into amber (Boccaccio)",
+   "what_frtrans": "Un vieillard aux cheveux et à la barbe longs et blancs, appuyé sur l'urne, d'où sort une abondance d'eau qui forme sept bras, avec un cygne dans celle-ci ; dans une main la corne d'abondance, dans l'autre un rameau d'arbre, duquel on voit couler goutte à goutte une humeur jaune ; sur la tête une guirlande de peuplier",
+   "meaning_frtrans": "La guirlande de peuplier, non seulement parce que le fleuve est entouré de ces arbres, mais en mémoire de ce que l'on raconte fabuleusement des sœurs de Phaéton, transformées en peupliers sur la rive du Pô ; le cygne, en mémoire de Cycnus, roi de Ligurie, changé en cygne, et parce qu'on voit une grande quantité de cygnes dans ce fleuve ; la corne d'abondance, parce que le Pô grossit quand les neiges fondent, mais ne s'approprie rien de ce qu'il enlève, et là où il passe, le terrain reste plus gras et plus riche (Pline) ; le rameau, parce qu'autour du Pô naissent des arbres sans être plantés, qui vers la fin de l'été suent une humeur jaune en manière de larmes, qu'on compose en ambre (Boccace)"
+  }
+ ],
+ "motifs": [
+  "urn",
+  "reed-wreath",
+  "bull",
+  "horns",
+  "beard",
+  "water",
+  "swan",
+  "cornucopia",
+  "branch",
+  "poplar-wreath"
+ ],
+ "proposals": [
+  "poplar-wreath"
+ ],
+ "notes": "Сомнительно: семь рукавов — не толкуется отдельно."
+}

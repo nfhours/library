@@ -1,0 +1,36 @@
+{
+ "id": "r215",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    5,
+    6,
+    7,
+    8
+   ],
+   "what": "На мраморной статуе в Ватикане: лежащий, с длинными волосами и бородой, с головой, увенчанной цветами, листвой и плодами, опирающийся левой рукой на сфинкса, у которого лицо девушки до самой груди, а остальное тело льва; между сфинксом и телом Нила выходит большое количество воды; левой рукой он держит рог изобилия, полный листвы, цветов и плодов; на самом теле реки и на лежащем рядом крокодиле шестнадцать маленьких мальчиков, радостно резвящихся",
+   "meaning": "Сфинкс — знаменитое чудовище Египта, где протекает река; крокодил — тоже животное Египта, большей частью живущее на берегу Нила; большое количество воды — разлив Нила; шестнадцать мальчиков — шестнадцать локтей высоты разлива, самого большого из бывших, а радость младенцев — выгода, которую получают от разлива жители сухих и безводных мест; от него земли становятся плодородными, что означают рог изобилия и венок",
+   "what_en": "On a marble statue in the Vatican: reclining, with long hair and beard, his head garlanded with flowers, leaves and fruits, with his left arm resting on a sphinx, which has the face of a young girl as far as the breasts and the rest of the body of a lion; between the sphinx and the body of the Nile a great quantity of water coming out; in his left hand a cornucopia full of leaves, flowers and fruits; upon the person of the river, as also upon a crocodile placed beside him, sixteen tiny boys, joyfully playing",
+   "meaning_en": "The sphinx, a famous monster of Egypt, where the river passes; the crocodile, also an animal of Egypt, usually staying on the bank of the Nile; the great quantity of water, the flooding of the Nile; the sixteen boys, sixteen cubits of height of the flood, the greatest it has ever made, and the joy of the little boys, the benefit the people of those arid and dry places draw from the flood; by it the lands are made fertile, which the cornucopia and the wreath signify",
+   "what_frtrans": "Sur une statue de marbre au Vatican : couché, avec une chevelure et une barbe longues, la tête enguirlandée de fleurs, de feuillages et de fruits, le bras gauche appuyé sur un sphinx, dont le visage jusqu'aux mamelles est celui d'une jeune fille et le reste du corps celui d'un lion ; entre le sphinx et le corps du Nil une grande quantité d'eau qui sort ; dans la main gauche une corne d'abondance pleine de feuillages, de fleurs et de fruits ; sur la personne du fleuve, ainsi que sur un crocodile placé à côté de lui, seize tout petits garçons, qui ont l'air de jouer avec allégresse",
+   "meaning_frtrans": "Le sphinx, monstre fameux de l'Égypte, où passe le fleuve ; le crocodile, lui aussi animal de l'Égypte, qui se tient le plus souvent sur la rive du Nil ; la grande quantité d'eau, l'inondation du Nil ; les seize enfants, seize coudées de hauteur de l'inondation, la plus grande qu'il ait faite, et l'allégresse des petits enfants, l'utilité que tirent de cette inondation les gens de ces lieux arides et secs ; par elle les terres deviennent fertiles, ce que signifient la corne d'abondance et la guirlande"
+  }
+ ],
+ "motifs": [
+  "beard",
+  "wreath",
+  "flower",
+  "leaf",
+  "fruit",
+  "sphinx",
+  "water",
+  "cornucopia",
+  "crocodile",
+  "child",
+  "nile"
+ ],
+ "proposals": [],
+ "notes": "Исправление скана «scherzare» принято в переводе."
+}
