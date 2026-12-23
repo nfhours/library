@@ -1,0 +1,51 @@
+{
+ "id": "r64",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "what": "Свирепый и грозный на вид Марс, вооружённый панцирем, сплошь покрытым устрашающими чудовищами, со шлемом на голове и с дятлом на навершии, с копьём в правой руке, со щитом кровавого блеска на левой руке, с мечом у бедра, стоящий на колеснице, запряжённой двумя хищными волками",
+   "meaning": "Грозный вид внушает ужас и пугает врагов; чудовища на доспехах показывают, что при Марсе неистовство, нечестие и другие подобные страсти; дятел посвящён Марсу за остроту клюва; копьё означает власть; щит — битву; меч — жестокость; стоит на колеснице, потому что в древности сражающиеся пользовались повозками; волки посвящены Марсу и показывают ненасытную жадность тех, кто следует за войсками",
+   "what_en": "A fierce and terrible-looking Mars, armed with a cuirass entirely covered with fearsome monsters, with a helmet on his head and the woodpecker as crest, with a spear in his right hand, with a shield of bloody splendour on his left arm, with a sword at his side, standing on a chariot drawn by two ravenous wolves",
+   "meaning_en": "The terrible aspect inspires terror and frightens enemies; the monsters on the armour show that fury, impiety and other such passions dwell with Mars; the woodpecker is dedicated to Mars for the sharpness of its beak; the spear signifies dominion; the shield, combat; the sword, cruelty; he stands on a chariot because in ancient times fighters used little chariots; the wolves are dedicated to Mars and show the insatiable greed of those who follow armies",
+   "what_frtrans": "Un Mars farouche et terrible d'aspect, armé d'une cuirasse toute couverte de monstres effrayants, avec le heaume sur la tête et le pic pour cimier, avec une lance dans la main droite, avec un bouclier d'un éclat sanguin sur le bras gauche, avec l'épée au flanc, debout sur un char tiré par deux loups rapaces",
+   "meaning_frtrans": "L'aspect terrible donne de la terreur et épouvante les ennemis ; les monstres sur l'armure montrent que, chez Mars, il y a la fureur, l'impiété et d'autres passions semblables ; le pic est dédié à Mars pour l'acuité de son bec ; la lance signifie l'empire ; le bouclier, le combat ; l'épée, la cruauté ; il se tient sur le char parce que, anciennement, les combattants usaient de petits chars ; les loups sont dédiés à Mars et montrent l'insatiable avidité de ceux qui suivent les armées"
+  },
+  {
+   "src_par": [
+    9
+   ],
+   "what": "По Гомеру: колесница Марса, запряжённая двумя конями",
+   "meaning": "Кони — животные, пригодные для боя",
+   "what_en": "According to Homer: the chariot of Mars drawn by two horses",
+   "meaning_en": "Horses are animals fit for fighting",
+   "what_frtrans": "Selon Homère : le char de Mars tiré par deux chevaux",
+   "meaning_frtrans": "Les chevaux sont des animaux propres au combat"
+  }
+ ],
+ "motifs": [
+  "cuirass",
+  "monster",
+  "helmet",
+  "woodpecker",
+  "spear",
+  "shield",
+  "sword",
+  "chariot",
+  "wolf",
+  "mars",
+  "horse"
+ ],
+ "proposals": [
+  "woodpecker"
+ ],
+ "notes": "Гомер/Вергилий: кони вместо волков — упоминание, не вариант"
+}

@@ -1,0 +1,30 @@
+{
+ "id": "r80",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "what": "Женщина на колеснице, влекомой двумя свирепейшими драконами; на голове венок из колосьев пшеницы; в правой руке пучок мака, в левой зажжённый факел",
+   "meaning": "Драконы показывают кривые борозды, которые делают быки при пахоте земли (под Церерой понимают землю), или же змею, изгнанную Эврилохом с острова Саламин, которая, спасшись в храме Цереры, осталась там её служителем; венок из колосьев означает, что Церера — земля, полная и щедрая производительница хлеба; мак — её плодородие; пылающий факел, полагает Рипа, означает время лета, когда сильнее всего жгут лучи Солнца, созревают злаки и выжигают стерню, отчего земля становится жирной и приносит величайшее изобилие",
+   "what_en": "A woman upon a chariot drawn by two most fierce dragons; on her head a wreath of ears of wheat; in her right hand a small bunch of poppy, in her left a lighted torch",
+   "meaning_en": "The dragons show the crooked furrows that oxen make when they plough the earth (Ceres being understood as the earth), or the serpent driven out by Eurylochus from the island of Salamis, which, having taken refuge in the temple of Ceres, stayed there as her minister; the wreath of ears of wheat signifies that Ceres is the earth, full and abundant producer of grain; the poppy signifies its fertility; the burning torch, Ripa believes, is to be understood as the time of summer, when the rays of the Sun burn most, the crops ripen and the stubble is burned, so that the earth becomes fat and yields very great abundance",
+   "what_frtrans": "Une femme sur un char tiré par deux dragons très féroces ; sur la tête une guirlande d'épis de blé ; dans la main droite un petit bouquet de pavot, dans la gauche un flambeau allumé",
+   "meaning_frtrans": "Les dragons montrent les sillons tortueux que font les bœufs quand ils labourent la terre (c'est la terre qu'on entend par Cérès), ou bien le serpent chassé de l'île de Salamine par Eurylokhos, qui, s'étant réfugié dans le temple de Cérès, y demeura comme son ministre ; la guirlande d'épis de blé signifie que Cérès est la terre, pleine et large productrice de blé ; le pavot, sa fertilité ; le flambeau ardent, croit Ripa, doit s'entendre du temps de l'été, quand les rayons du Soleil brûlent le plus, que les blés mûrissent et qu'on brûle le chaume, si bien que la terre devient grasse et rend une très grande abondance"
+  }
+ ],
+ "motifs": [
+  "ceres",
+  "chariot",
+  "dragon",
+  "wheat-wreath",
+  "poppy",
+  "torch"
+ ],
+ "proposals": [],
+ "notes": "Бык и змея Эврилоха упомянуты только в толковании, не в описании"
+}

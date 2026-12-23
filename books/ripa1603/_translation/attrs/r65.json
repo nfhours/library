@@ -1,0 +1,46 @@
+{
+ "id": "r65",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "what": "Весёлый и благосклонный Юпитер сорока лет, нагой, с лазурной тканью, затканной разными цветами, через плечо, с копьём в правой руке и молнией в левой, стоящий на колеснице, запряжённой двумя орлами",
+   "meaning": "Нагим изображают, потому что в древности образы богов и царей делали нагими, чтобы показать, что их могущество каждому явно; цветы означают веселье и благосклонность планеты; копьё — знак старшинства; молния обозначает наказание, но он держит её левой рукой, чтобы не быть суровым, что показала бы правая рука с замахом для броска; орлы посвящены Юпитеру и обозначают его высокие и благородные помыслы, щедрость и то, что он приносит пользу другим; их дают ему и за доброе знамение перед войной с Сатурном, в которой он остался победителем, и потому, что Юпитер толкуется как самый чистый воздух, откуда рождаются молнии, а орёл один среди всех птиц поднимается на большую высоту",
+   "what_en": "A cheerful and benign Jupiter, forty years old, naked, with an azure cloth woven with various flowers slung across his shoulder, with a spear in his right hand and a thunderbolt in his left, standing upright on a chariot drawn by two eagles",
+   "meaning_en": "He is depicted naked because in ancient times the images of the gods and of kings were made naked, to show that their power was manifest to everyone; the flowers signify the cheerfulness and benignity of this planet; the spear is a sign of pre-eminence; the thunderbolt denotes punishment, but he holds it in his left hand so as not to be severe, which would be shown by the right hand in the act of hurling it; the eagles are dedicated to Jupiter and denote his high and noble thoughts, his liberality and that he is beneficial to others; they are also given to him for the good augury he had before the war against Saturn, from which he emerged victorious, and because Jupiter is interpreted as the purest air, from which lightning is born, and the eagle alone among all the birds rises to a great height",
+   "what_frtrans": "Un Jupiter joyeux et bienveillant, âgé de quarante ans, nu, avec une étoffe azur tissée de diverses fleurs en bandoulière, avec une lance dans la main droite et un foudre dans la gauche, debout sur un char tiré par deux aigles",
+   "meaning_frtrans": "On le représente nu parce qu'anciennement les images des dieux et des rois furent faites nues, pour montrer que leur puissance était manifeste à chacun ; les fleurs signifient la joie et la bienveillance de cette planète ; la lance est un signe de supériorité ; le foudre note le châtiment, mais il le tient de la main gauche pour n'être pas rigoureux, ce que montrerait la main droite dans l'attitude de le lancer ; les aigles sont dédiées à Jupiter et désignent ses pensées hautes et nobles, sa libéralité et le fait d'être utile à autrui ; on les lui donne aussi pour le bon augure qu'il eut avant la guerre contre Saturne, dont il resta vainqueur, et parce que Jupiter est interprété comme l'air le plus pur, d'où naissent les foudres, et que l'aigle seule entre tous les oiseaux s'élève à une grande hauteur"
+  },
+  {
+   "src_par": [
+    2,
+    4
+   ],
+   "what": "На древних медалях Антонина Пия и Гордиана: нагой Юпитер",
+   "meaning": "Нагим изображают, потому что в древности образы богов и царей делали нагими, чтобы показать, что их могущество каждому явно",
+   "what_en": "On the ancient medals of Antoninus Pius and of Gordian: a naked Jupiter",
+   "meaning_en": "He is depicted naked because in ancient times the images of the gods and of kings were made naked, to show that their power was manifest to everyone",
+   "what_frtrans": "Sur les médailles anciennes d'Antonin le Pieux et de Gordien : un Jupiter nu",
+   "meaning_frtrans": "On le représente nu parce qu'anciennement les images des dieux et des rois furent faites nues, pour montrer que leur puissance était manifeste à chacun"
+  }
+ ],
+ "motifs": [
+  "nudity",
+  "flower",
+  "spear",
+  "lightning",
+  "chariot",
+  "eagle",
+  "jupiter"
+ ],
+ "proposals": [],
+ "notes": "Ткань с цветами — только цветы в motifs; медаль — отдельный вариант без других подробностей; «giouare» и поход на Сатурна опущены (этимология, рассказ)"
+}

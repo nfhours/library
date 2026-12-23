@@ -1,0 +1,30 @@
+{
+ "id": "r88",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "what": "Измождённая и плохо одетая женщина, с ветвью ивы в правой руке и пемзой в левой; рядом тощая корова",
+   "meaning": "Тощесть показывает действие нехватки вещей, необходимых человеческой жизни: деньги, щедро тратимые в счастливые времена, в бесплодные почти целиком переходят во власть немногих, и бедняки остаются измождёнными и плохо одетыми из-за недостатка хлеба и денег; пемза и ива бесплодны, а бесплодие — главная причина недорода, но иногда он возникает и от ненасытной жадности торговцев; тощая корова — знак недорода, как показал Иосиф, истолковав сон фараона",
+   "what_en": "A gaunt and ill-clad woman, with a branch of willow in her right hand and a pumice stone in her left; beside her a lean cow",
+   "meaning_en": "Leanness shows the effect of the lack of the things necessary to human life: money, spent freely in happier times, in barren seasons passes almost wholly into the dominion of a few, and the poor remain gaunt and ill-clad through want of bread and of money; the pumice stone and the willow are sterile, and sterility is the principal cause of dearth, but sometimes it also arises from the insatiable greed of merchants; the lean cow is a sign of dearth, as Joseph showed when he explained the dream of Pharaoh",
+   "what_frtrans": "Une femme émaciée et mal vêtue, avec une branche de saule dans la main droite et une pierre ponce dans la gauche ; près d'elle une vache maigre",
+   "meaning_frtrans": "La maigreur montre l'effet du manque des choses nécessaires à la vie humaine : l'argent, qu'on dépense largement en des temps plus heureux, passe, dans les saisons stériles, presque tout entier au pouvoir d'un petit nombre, et les pauvres restent émaciés et mal vêtus faute de pain et d'argent ; la pierre ponce et le saule sont stériles, et la stérilité est la cause principale de la disette, mais elle naît parfois aussi de l'insatiable cupidité des marchands ; la vache maigre est un signe de disette, comme Joseph le montra quand il expliqua le songe de Pharaon"
+  }
+ ],
+ "motifs": [
+  "willow-branch",
+  "pumice",
+  "cow"
+ ],
+ "proposals": [
+  "willow-branch",
+  "pumice",
+  "cow"
+ ],
+ "notes": ""
+}

@@ -1,0 +1,37 @@
+{
+ "id": "r72",
+ "attrs": [
+  {
+   "src_par": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "what": "Нептун как вода: старик с бородой и волосами цвета морской воды и с тканью на себе того же цвета, с трезубцем в правой руке; стоящий на морской раковине с колёсами, влекомой двумя китами или двумя морскими конями посреди моря, где видны разные рыбы",
+   "meaning": "Нептуну по жребию досталась вода, потому его назвали богом моря; цвет бороды, волос и ткани означает цвет моря; трезубец указывает на три природы воды: воды источников и рек сладкие, морские солёные и горькие, озёрные не горьки, но и вкусу не приятны; колесница показывает его движение по поверхности, которое совершается с вращением и шумом, как у колёс колесницы; кони — Нептун был их изобретателем (ударив трезубцем по земле, он вывел из неё коня и, по Диодору, первым их укротил)",
+   "what_en": "Neptune as water: an old man, with beard and hair of the colour of sea water and a cloth about him of the same colour, with a trident in his right hand; standing upon a sea-shell with wheels, drawn by two whales, or by two sea-horses, in the midst of the sea, where various fishes are seen",
+   "meaning_en": "To Neptune water fell by lot, and for this reason he was called god of the sea; the colour of the beard, the hair and the cloth signifies the colour of the sea; the trident shows the three natures of water: those of springs and rivers are sweet, those of the sea are salt and bitter, and those of lakes are neither bitter nor pleasant to the taste; the chariot shows his movement on the surface, which takes place with a turning and a noise, as the wheels of a chariot do; the horses show that Neptune was their inventor (striking the earth with his trident, he made a horse come out of it and, according to Diodorus, he was the first to tame them)",
+   "what_frtrans": "Neptune, pour l'eau : un vieillard avec la barbe et les cheveux de la couleur de l'eau marine, et une étoffe de la même couleur sur lui, avec un trident dans la main droite ; se tenant sur une conque marine à roues, tirée par deux baleines, ou bien par deux chevaux marins, au milieu de la mer, où l'on voit divers poissons",
+   "meaning_frtrans": "À Neptune l'eau échut par le sort, et c'est pourquoi on l'appela dieu de la mer ; la couleur de la barbe, des cheveux et de l'étoffe signifie la couleur de la mer ; le trident montre les trois natures de l'eau : celles des fontaines et des fleuves sont douces, celles de la mer sont salées et amères, et celles des lacs ne sont pas amères, ni pourtant agréables au goût ; le char montre son mouvement à la surface, qui se fait avec une révolution et un bruit, comme le font les roues d'un char ; les chevaux montrent que Neptune en fut l'inventeur (en frappant la terre de son trident, il en fit sortir un cheval et, selon Diodore, il fut le premier à les dompter)"
+  }
+ ],
+ "motifs": [
+  "neptune",
+  "beard",
+  "trident",
+  "shell",
+  "chariot",
+  "whale",
+  "sea-horse",
+  "sea",
+  "fish"
+ ],
+ "proposals": [
+  "whale",
+  "sea-horse"
+ ],
+ "notes": "Рипа также говорит, что древние изображали Нептуна то спокойным, то разгневанным — не отдельный вариант (нет описания атрибутов)"
+}

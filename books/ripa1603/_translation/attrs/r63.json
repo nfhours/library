@@ -1,0 +1,47 @@
+{
+ "id": "r63",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "what": "Смелый нагой отрок с золотистыми волосами, осыпанными лучами, с вытянутой правой рукой, на раскрытой ладони которой три фигурки, представляющие трёх Граций, с луком и стрелами в левой руке и с убитой стрелами змеёй под ногами, стоящий на колеснице",
+   "meaning": "Юность означает силу Солнца, которое всегда в расцвете своего тепла производит новое и прекрасное; Грации показывают, что всё прекрасное и доброе в этом мире становится видимым благодаря его свету и в большой мере им порождено; мёртвая змея и стрелы намекают на басню о Пифоне, убитом Аполлоном, выдуманную, чтобы показать полезные действия силы Солнца на земле: оно высушивает излишнюю влагу и устраняет гниение",
+   "what_en": "A bold naked youth with golden hair scattered with rays, with his right arm stretched out and in the open hand three small figures representing the three Graces, with the bow and arrows in his left hand and a serpent killed with the darts under his feet, standing on a chariot",
+   "meaning_en": "Youth signifies the power of the Sun, which, ever vigorous in its heat, produces new and beautiful things; the Graces show that whatever is beautiful and good in this world appears by his light and is produced in great part by him; the dead serpent and the arrows allude to the fable of Python killed by Apollo, invented to show the beneficial effects of the force of the Sun on the earth: it dries up the superfluities of the humours and dissolves corruptions",
+   "what_frtrans": "Un adolescent hardi et nu, avec une chevelure dorée parsemée de rayons, le bras droit étendu et dans la main ouverte trois petites figures qui représentent les trois Grâces, avec l'arc et les flèches dans la main gauche et un serpent tué à coups de traits sous les pieds, debout sur un char",
+   "meaning_frtrans": "La jeunesse signifie la vertu du Soleil, qui produit toujours, par la vigueur de sa chaleur, des choses nouvelles et belles ; les Grâces montrent que tout ce qu'il y a de beau et de bon dans ce monde apparaît par sa lumière et en est en grande partie produit ; le serpent mort et les flèches évoquent la fable de Python tué par Apollon, inventée pour montrer les effets bienfaisants de la force du Soleil sur la terre : il dessèche les superfluités des humeurs et dissout les corruptions"
+  },
+  {
+   "src_par": [
+    8,
+    9
+   ],
+   "what": "Колесница Солнца, украшенная богатыми самоцветами: дышло и ось золотые, изгибы колёс охвачены золотым обручем, спицы из серебра и самоцветов, четыре колеса, запряжена четырьмя конями: красным Пироо, белым Эоо, огненно-красным, переходящим в жёлтое, Этеоном и жёлтым, склоняющимся к чёрному, Флегоном",
+   "meaning": "Четыре колеса — четыре смены времён за годовой путь; кони показывают свойство и ход дня: Пироо красен, потому что при восходе Солнце красно из-за паров; Эоо бел, потому что Солнце, прогнав пары, сияет и ясно; Этеон огненно-красен, потому что Солнце, остановившись на третьей части неба, наиболее сияет; Флегон жёлт, склоняясь к чёрному, потому что Солнце склоняется к земле и, заходя, затемняет её",
+   "what_en": "The chariot of the Sun, adorned with rich gems: pole and axle of gold, wheel rims bound with a band of gold, spokes of silver and gems, four wheels, drawn by four horses: the red Pyrois, the white Eous, the flaming red, tending to yellow, Aethon and the yellow, verging on black, Phlegon",
+   "meaning_en": "The four wheels are four changes of the seasons in the course of a year; the horses show the quality and the course of the day: Pyrois is red because the Sun is red as it rises, the vapours being in the way; Eous is white because the Sun, having driven off the vapours, is resplendent and clear; Aethon is flaming red because the Sun, stationed in the third part of the heaven, shows itself most resplendent; Phlegon is yellow, verging on black, because the Sun declines towards the earth and, setting, darkens it",
+   "what_frtrans": "Le char du Soleil, orné de riches gemmes : timon et essieu d'or, courbures des roues cerclées d'une bande d'or, rayons d'argent et de gemmes, quatre roues, tiré par quatre chevaux : le rouge Pyroïs, le blanc Éoüs, Éthon d'un rouge enflammé tirant sur le jaune et Phlégon jaune, tirant sur le noir",
+   "meaning_frtrans": "Les quatre roues sont quatre changements des saisons dans la course d'une année ; les chevaux montrent la qualité et le cheminement du jour : Pyroïs est rouge parce que le Soleil est rouge à son lever, les vapeurs faisant obstacle ; Éoüs est blanc parce que le Soleil, ayant chassé les vapeurs, est resplendissant et clair ; Éthon est d'un rouge enflammé parce que le Soleil, arrêté au tiers du ciel, se montre plus resplendissant ; Phlégon est jaune, tirant sur le noir, parce que le Soleil décline vers la terre et, en se couchant, l'obscurcit"
+  }
+ ],
+ "motifs": [
+  "nudity",
+  "rays",
+  "grace",
+  "bow",
+  "arrow",
+  "snake",
+  "chariot",
+  "wheel",
+  "horse",
+  "jewel"
+ ],
+ "proposals": [],
+ "notes": "jewel — из стихов Овидия о колеснице; Рипа в [6] говорит о Грациях в левой руке, в описании [2] они в правой: взято по [2]"
+}

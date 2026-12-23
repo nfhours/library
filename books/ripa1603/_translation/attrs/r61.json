@@ -1,0 +1,44 @@
+{
+ "id": "r61",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    6,
+    7
+   ],
+   "what": "Нагой юноша с одним лишь покровом через плечо, с золотыми волосами, среди которых вплетены золотые перья, или же с небольшой шляпой с двумя крылышками, по одному с каждой стороны, с кадуцеем в руке и с таларами на ногах, стоящий на колеснице с множеством камней, запряжённой двумя аистами",
+   "meaning": "Кадуцеем Меркурий (по мнению язычников) воскрешал мёртвых, как красноречие воскрешает память о людях; талары и перья показывают быстроту слов, которые вмиг исчезают; камни указывают на обычай древних: проходя мимо статуй Меркурия, каждый бросал камень к его ногам; аисты посвящены Меркурию, потому что ибис есть род аиста, рождающийся в Египте, где царствовал Меркурий, и потому, что, спасаясь от Тифея, он превратился в аиста",
+   "what_en": "A naked young man with a single cloth slung across his shoulder, with golden hair among which golden feathers are joined together, or else with a little cap with two small wings, one on each side, with the caduceus in his hand and with the talaria on his feet, standing on a chariot with many stones, drawn by two storks",
+   "meaning_en": "With the caduceus Mercury (according to the pagans) raised the dead, just as eloquence raises the memories of men; the talaria and the feathers show the swiftness of words, which vanish in an instant; the stones allude to the custom of the ancients, who, when they passed near the statues of Mercury, each threw a stone at its feet; the storks are consecrated to Mercury, because the ibis is a kind of stork, born in Egypt, where Mercury reigned, and because, fleeing from Typhoeus, he turned himself into a stork",
+   "what_frtrans": "Un jeune homme nu avec une seule étoffe en bandoulière, avec des cheveux d'or et parmi eux des plumes d'or attachées ensemble, ou bien avec un petit chapeau à deux petites ailes, une de chaque côté, avec le caducée à la main et les talonnières aux pieds, debout sur un char avec de nombreuses pierres, tiré par deux cigognes",
+   "meaning_frtrans": "Avec le caducée Mercure (selon les païens) ressuscitait les morts, comme l'éloquence fait revivre le souvenir des hommes ; les talonnières et les plumes montrent la rapidité des paroles, qui disparaissent en un instant ; les pierres indiquent la coutume des anciens : lorsqu'ils passaient près des statues de Mercure, chacun lui jetait une pierre aux pieds ; les cigognes sont consacrées à Mercure, parce que l'ibis est une espèce de cigogne, qui naît en Égypte, où Mercure régna, et parce que, fuyant Typhée, il se changea en cigogne"
+  },
+  {
+   "src_par": [
+    5
+   ],
+   "what": "Вместо аистов — два петуха",
+   "meaning": "Меркурий, бог красноречия и речи, сродни бдительности, которая обозначается петухом",
+   "what_en": "Instead of the storks, two cocks",
+   "meaning_en": "Mercury, god of eloquence and of speech, has an affinity with vigilance, which is signified by the cock",
+   "what_frtrans": "À la place des cigognes, deux coqs",
+   "meaning_frtrans": "Mercure, dieu de l'éloquence et de la parole, a de la convenance avec la vigilance, qui est signifiée par le coq"
+  }
+ ],
+ "motifs": [
+  "nudity",
+  "feather",
+  "hat",
+  "wing",
+  "caduceus",
+  "talaria",
+  "chariot",
+  "stone",
+  "stork",
+  "rooster",
+  "mercury"
+ ],
+ "proposals": [],
+ "notes": "feather: перья в волосах, не на шлеме"
+}

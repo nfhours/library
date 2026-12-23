@@ -1,0 +1,24 @@
+{
+ "id": "r77",
+ "attrs": [
+  {
+   "src_par": [
+    3
+   ],
+   "what": "Мужчина в круге, с зажжённым факелом в руке, на колеснице, влекомой четырьмя конями",
+   "meaning": "Четыре коня означают четыре части дня: восход, закат и двое сумерек, или же полдень и полночь, которая тоже бежит впереди Солнца",
+   "what_en": "A man in a circle, with a lighted torch in his hand, upon a chariot drawn by four horses",
+   "meaning_en": "The four horses signify the four parts of the day: the rising and the setting, and the two twilights; or midday and midnight, which also runs ahead of the Sun",
+   "what_frtrans": "Un homme dans un cercle, avec un flambeau allumé à la main, sur un char tiré par quatre chevaux",
+   "meaning_frtrans": "Les quatre chevaux signifient les quatre parties du jour : le lever, le coucher et les deux crépuscules ; ou bien le midi et le minuit, qui lui aussi court devant le Soleil"
+  }
+ ],
+ "motifs": [
+  "circle",
+  "chariot",
+  "torch",
+  "horse"
+ ],
+ "proposals": [],
+ "notes": "Автор статьи — Данти, не вариант"
+}

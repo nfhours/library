@@ -1,0 +1,41 @@
+{
+ "id": "r99",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "what": "Женщина в одежде цыганки, но в платье разных цветов, с музыкальным рожком в правой руке и маской в левой, с сокками на ногах",
+   "meaning": "Одежда цыганки — комедия имеет лёгкие предложения и трудные действия, а этот род людей весьма щедр на обещания другим благ судьбы, которые они с трудом могут передать из-за собственной бедности; разнообразие цветов означает различные и разные действия, которые выражаются в этом роде поэзии: случайности человеческой жизни, добродетели, пороки и мирские условия во всяком состоянии и качестве людей, кроме царского состояния; сокки, которые древние употребляли при представлении комедий, показывают средний уровень слога и лиц; рожок и маска употреблялись в комедиях древних и означают: один — созвучие, другая — подражание",
+   "what_en": "A woman in the dress of a gypsy woman, but with a garment of various colours, with a cornett for playing music in her right hand and a mask in her left, and with socks on her feet",
+   "meaning_en": "The dress of a gypsy woman: comedy has easy propositions and difficult actions, and this kind of people is most generous in promising others the goods of fortune, which, because of their own poverty, they can only with difficulty bestow; the diversity of colours denotes the various and diverse actions that are expressed in this kind of poetry: the accidents of human life, virtues, vices, and worldly conditions, in every estate and quality of people, except the royal estate; the socks, which the ancients used in performing comedies, show the middling level of style and of the persons; the cornett and the mask were used in the comedies of the ancients, and they denote, the one harmony, the other imitation",
+   "what_frtrans": "Une femme en habit de bohémienne, mais avec un vêtement de plusieurs couleurs, avec un cornet pour jouer de la musique dans la main droite et un masque dans la gauche, et des socques aux pieds",
+   "meaning_frtrans": "L'habit de bohémienne : la comédie a des propositions faciles et des actions difficiles, et cette sorte de gens est très prodigue en promesses à autrui de biens de fortune, qu'elle peut difficilement communiquer, à cause de sa propre pauvreté ; la diversité des couleurs note les actions variées et diverses qui s'expriment dans cette sorte de poésie : les accidents de la vie humaine, les vertus, les vices et les conditions du monde, en tout état et qualité de gens, sauf dans l'état royal ; les socques, que les anciens employaient pour réciter les comédies, montrent le niveau moyen du style et des personnes ; le cornet et le masque étaient employés dans les comédies des anciens, et ils notent, l'un l'harmonie, l'autre l'imitation"
+  },
+  {
+   "src_par": [
+    7,
+    5
+   ],
+   "what": "Женщина зрелых лет, благородного вида, с тибией в руке, с сокками на ногах, с множеством завитков и большим переплетением узлов в головном уборе, с девизом «Describo mores hominum»",
+   "meaning": "Сокки — комическая обувь",
+   "what_en": "A woman of mature years and noble aspect, with a tibia in her hand, with socks on her feet, with many twists and a great intricacy of knots in the arrangement of her headdress, with the motto “Describo mores hominum”",
+   "meaning_en": "The socks are comic footwear",
+   "what_frtrans": "Une femme d'âge mûr, d'aspect noble, avec la tibia dans la main, des socques aux pieds, beaucoup de torsions et un grand enchevêtrement de nœuds dans la coiffure, avec la devise « Describo mores hominum »",
+   "meaning_frtrans": "Les socques sont des chaussures comiques"
+  }
+ ],
+ "motifs": [
+  "cornett",
+  "mask",
+  "sock",
+  "tibia"
+ ],
+ "proposals": [
+  "tibia"
+ ],
+ "notes": ""
+}

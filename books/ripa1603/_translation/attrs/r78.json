@@ -1,0 +1,24 @@
+{
+ "id": "r78",
+ "attrs": [
+  {
+   "src_par": [
+    3
+   ],
+   "what": "Мужчина на колеснице, влекомой четырьмя конями, с факелом в руке; его ведёт Аврора",
+   "meaning": "Четыре коня — по причине, сказанной выше (у колесницы естественного дня); факел — из-за света, который он приносит",
+   "what_en": "A man upon a chariot drawn by four horses, with a torch in his hand; guided by Aurora",
+   "meaning_en": "The four horses, for the reason given above (in the Chariot of the Natural Day); the torch, for the light it brings",
+   "what_frtrans": "Un homme sur un char tiré par quatre chevaux, avec un flambeau à la main ; conduit par l'Aurore",
+   "meaning_frtrans": "Les quatre chevaux, pour la raison dite plus haut (au Char du jour naturel) ; le flambeau, pour la lumière qu'il apporte"
+  }
+ ],
+ "motifs": [
+  "chariot",
+  "horse",
+  "torch",
+  "aurora"
+ ],
+ "proposals": [],
+ "notes": "aurora: ведёт фигуру, сама не описана"
+}

@@ -6037,6 +6037,228 @@
    "category": "предмет",
    "parent": "wreath",
    "children": []
+  },
+  {
+   "id": "woodpecker",
+   "ru": "дятел",
+   "en": "woodpecker",
+   "fr": "pic",
+   "category": "животное",
+   "parent": "bird",
+   "children": [],
+   "syn": {
+    "ru": [
+     "пик"
+    ]
+   }
+  },
+  {
+   "id": "cypress-wreath",
+   "ru": "венок из кипариса",
+   "en": "cypress wreath",
+   "fr": "guirlande de cyprès",
+   "category": "предмет",
+   "parent": "wreath",
+   "children": [],
+   "syn": {
+    "ru": [
+     "кипарисовый венок"
+    ]
+   }
+  },
+  {
+   "id": "island",
+   "ru": "остров",
+   "en": "island",
+   "fr": "île",
+   "category": "место и постройка",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "whale",
+   "ru": "кит",
+   "en": "whale",
+   "fr": "baleine",
+   "category": "животное",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "sea-horse",
+   "ru": "морской конь",
+   "en": "sea-horse",
+   "fr": "cheval marin",
+   "category": "животное",
+   "parent": "horse",
+   "children": []
+  },
+  {
+   "id": "mural-crown",
+   "ru": "башенный венец",
+   "en": "mural crown",
+   "fr": "couronne de tours",
+   "category": "предмет",
+   "parent": "crown",
+   "children": [],
+   "syn": {
+    "ru": [
+     "корона из башен"
+    ],
+    "en": [
+     "crown of towers"
+    ]
+   }
+  },
+  {
+   "id": "lynx",
+   "ru": "рысь",
+   "en": "lynx",
+   "fr": "loup-cervier",
+   "category": "животное",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "шкура рыси"
+    ]
+   }
+  },
+  {
+   "id": "seaweed",
+   "ru": "водоросли",
+   "en": "seaweed",
+   "fr": "algues",
+   "category": "растение",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "scythe",
+   "ru": "коса",
+   "en": "scythe",
+   "fr": "faux",
+   "category": "предмет",
+   "parent": "farming-tool",
+   "children": []
+  },
+  {
+   "id": "crutch",
+   "ru": "костыль",
+   "en": "crutch",
+   "fr": "béquille",
+   "category": "предмет",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "evangelists",
+   "ru": "евангелисты",
+   "en": "evangelists",
+   "fr": "évangélistes",
+   "category": "персонаж",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "willow-branch",
+   "ru": "ветвь ивы",
+   "en": "willow branch",
+   "fr": "branche de saule",
+   "category": "растение",
+   "parent": "branch",
+   "children": []
+  },
+  {
+   "id": "pumice",
+   "ru": "пемза",
+   "en": "pumice stone",
+   "fr": "pierre ponce",
+   "category": "предмет",
+   "parent": "stone",
+   "children": []
+  },
+  {
+   "id": "cow",
+   "ru": "корова",
+   "en": "cow",
+   "fr": "vache",
+   "category": "животное",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "olive-tree",
+   "ru": "оливковое дерево",
+   "en": "olive tree",
+   "fr": "olivier",
+   "category": "растение",
+   "parent": "tree",
+   "children": [],
+   "syn": {
+    "ru": [
+     "дерево оливы"
+    ]
+   }
+  },
+  {
+   "id": "cinnamon-branch",
+   "ru": "ветка коричного дерева",
+   "en": "cinnamon branch",
+   "fr": "branche de cinnamome",
+   "category": "растение",
+   "parent": "branch",
+   "children": [],
+   "syn": {
+    "ru": [
+     "коричное дерево",
+     "цинамон"
+    ]
+   }
+  },
+  {
+   "id": "laurel-branch",
+   "ru": "ветка лавра",
+   "en": "laurel branch",
+   "fr": "branche de laurier",
+   "category": "растение",
+   "parent": "branch",
+   "children": [],
+   "syn": {
+    "ru": [
+     "ветвь лавра",
+     "лавровая ветвь"
+    ]
+   }
+  },
+  {
+   "id": "fasces",
+   "ru": "консульские фасции",
+   "en": "fasces",
+   "fr": "faisceaux",
+   "category": "предмет",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "фасции",
+     "пучок прутьев с топором"
+    ]
+   }
+  },
+  {
+   "id": "tibia",
+   "ru": "тибия",
+   "en": "tibia",
+   "fr": "tibia",
+   "category": "предмет",
+   "parent": "musical-instrument",
+   "children": [],
+   "syn": {
+    "ru": [
+     "тибии"
+    ]
+   }
   }
  ]
 }

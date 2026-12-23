@@ -1,0 +1,40 @@
+{
+ "id": "r91",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "what": "Женщина, одетая в белое, с венком из руты на голове, с веткой лавра в правой руке и горлицей в левой",
+   "meaning": "Рута обладает свойством сдерживать похоть остротой своего запаха и гасит пламя Венеры; ветка лавра — дерево имеет величайшее сходство с целомудрием: оно должно быть вечным, как вечна зелень лавра, и противостоять пламени любви, как листья и ветви лавра, брошенные в огонь; горлица учит собственным примером никогда не осквернять честь и верность брака, общаясь всегда только с той, которую избрал себе в подруги с самого начала",
+   "what_en": "A woman dressed in white, with a wreath of rue on her head, a branch of laurel in her right hand and a turtle dove in her left",
+   "meaning_en": "Rue has the property of restraining lust through the sharpness of its smell, and quenches the flames of Venus; the branch of laurel: this tree bears a very great resemblance to chastity, which must be perpetual, as the green of the laurel is perpetual, and must resist the flames of love, as the leaves and branches of laurel resist when thrown on the fire; the turtle dove teaches us by her own example never to stain the honour and the faith of marriage, associating always only with the one whom she chose at the beginning as her mate",
+   "what_frtrans": "Une femme vêtue de blanc, avec une guirlande de rue sur la tête, une branche de laurier dans la main droite et une tourterelle dans la gauche",
+   "meaning_frtrans": "La rue a la propriété de réprimer la luxure par l'acuité de son odeur et éteint les flammes de Vénus ; la branche de laurier : cet arbre ressemble extrêmement à la chasteté, qui doit être perpétuelle, comme est perpétuel le vert du laurier, et résister aux flammes de l'amour, comme résistent ses feuilles et ses rameaux jetés sur le feu ; la tourterelle nous enseigne par son propre exemple à ne jamais souiller l'honneur et la foi du mariage, en ne vivant toujours qu'avec celle que l'on a choisie dès le début pour compagne"
+  },
+  {
+   "src_par": [
+    6
+   ],
+   "what": "Горностай",
+   "meaning": "Горностая можно изобразить из-за великой заботы, которую он проявляет о том, чтобы не запачкать свою белизну, подобную белизне целомудренного человека",
+   "what_en": "The ermine",
+   "meaning_en": "The ermine can be depicted for the great care it takes not to soil its whiteness, similar to that of a chaste person",
+   "what_frtrans": "L'hermine",
+   "meaning_frtrans": "On peut peindre l'hermine à cause du grand soin qu'elle a de ne pas salir sa blancheur, semblable à celle d'une personne chaste"
+  }
+ ],
+ "motifs": [
+  "rue-wreath",
+  "laurel-branch",
+  "turtledove",
+  "ermine"
+ ],
+ "proposals": [
+  "laurel-branch"
+ ],
+ "notes": ""
+}

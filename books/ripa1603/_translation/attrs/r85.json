@@ -1,0 +1,22 @@
+{
+ "id": "r85",
+ "attrs": [
+  {
+   "src_par": [
+    3
+   ],
+   "what": "Молва, такая же, как изображена на своём месте, стоящая на колеснице, влекомой двумя слонами",
+   "meaning": "В тексте не толкуется (Рипа ссылается на объяснение Молвы в другом месте)",
+   "what_en": "Fame, as depicted in her own place, standing upon a chariot drawn by two elephants",
+   "meaning_en": "Not explained in the text (Ripa refers to the explanation of Fame elsewhere)",
+   "what_frtrans": "La Renommée, telle qu'elle est peinte à sa place, se tenant sur un char tiré par deux éléphants",
+   "meaning_frtrans": "Non expliqué dans le texte (Ripa renvoie à l'explication de la Renommée ailleurs)"
+  }
+ ],
+ "motifs": [
+  "chariot",
+  "elephant"
+ ],
+ "proposals": [],
+ "notes": "Фигура Молвы как таковая описана в другой статье — атрибуты оттуда сюда не переносятся; проверить, нужна ли формула отсылки в meaning"
+}

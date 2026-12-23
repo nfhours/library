@@ -1,0 +1,33 @@
+{
+ "id": "r71",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "what": "Юнона как воздух: матрона, сидящая на богато украшенном кресле, с белым покрывалом на голове, которую охватывает повязка на манер древнего царского венца, полная зелёных, красных и лазурных драгоценных камней; цвет лица сияющий; одежда цвета стекла, а поверх неё другая, из тёмного покрывала; вокруг колен полоса разных цветов; в правой руке молния, в левой бубен; на колеснице, влекомой двумя прекраснейшими павлинами",
+   "meaning": "Разные цвета и прочее, сказанное выше, означают перемены воздуха по тем явлениям, что в нём возникают: дождь, ясная погода, порыв ветров, туман, буря, снег, роса, молнии, громы (это означает бубен, который она держит в руке), а также кометы, радуга, испарения, воспламенённые зарницы и облака; павлины — птицы, посвящённые этой богине",
+   "what_en": "Juno as air: a matron seated upon a nobly adorned chair, with a white veil covering her head, which is encircled by a band in the manner of an ancient and royal crown, full of green, red and azure jewels; the colour of her face radiant; a dress the colour of glass, and over it another of dark veil; around her knees a band of various colours; a thunderbolt in her right hand and a tambourine in her left; upon a chariot drawn by two most beautiful peacocks",
+   "meaning_en": "The various colours and the other things mentioned above signify the changes of the air, through the phenomena that appear in it, such as rain, fair weather, the violence of the winds, mist, storm, snow, dew, lightning, thunder (and this is what the tambourine she holds in her hand signifies), and besides these, comets, the rainbow, vapours, kindled flashes of lightning and clouds; the peacocks are birds consecrated to this goddess",
+   "what_frtrans": "Junon, pour l'air : une matrone assise sur un siège noblement orné, avec un voile blanc qui lui couvre la tête, laquelle est entourée d'un bandeau à la façon d'une couronne antique et royale, pleine de pierreries vertes, rouges et azur ; la couleur du visage resplendissante ; un vêtement de la couleur du verre, et par-dessus un autre, de voile sombre ; autour des genoux une bande de diverses couleurs ; un foudre dans la main droite et un tambourin dans la gauche ; sur un char tiré par deux très beaux paons",
+   "meaning_frtrans": "Les diverses couleurs et les autres choses susdites signifient les changements de l'air, par les accidents qui y apparaissent, comme la pluie, la sérénité, l'impétuosité des vents, le brouillard, la tempête, la neige, la rosée, les foudres, les tonnerres (et c'est ce que signifie le tambourin qu'elle tient en main), en outre les comètes, l'arc-en-ciel, les vapeurs, les éclairs enflammés et les nuées ; les paons sont des oiseaux consacrés à cette déesse"
+  }
+ ],
+ "motifs": [
+  "juno",
+  "chair",
+  "veil",
+  "headband",
+  "jewel",
+  "lightning",
+  "tambourine",
+  "chariot",
+  "peacock"
+ ],
+ "proposals": [],
+ "notes": "juno: фигура названа Юноной у Марциана Капеллы (воздух) — привязка по названию; headband: 'fascia a uso di corona antica' передано как повязка на челе"
+}

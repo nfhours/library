@@ -1,0 +1,38 @@
+{
+ "id": "r66",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "what": "Старик, безобразный, грязный и медлительный, с головой, обёрнутой такой же безобразной тканью, печальный на вид, меланхолического темперамента, в разорванной одежде, с серпом в правой руке и с маленьким мальчиком в левой, которого он, раскрыв рот, словно хочет пожрать, стоящий на колеснице, запряжённой двумя чёрными быками или двумя большими змеями; на колеснице Тритон с буккиной у рта, показывающий, что трубит в неё, с хвостами, врытыми в пол колесницы, словно воткнутыми в землю",
+   "meaning": "Печальным изображают, чтобы показать меланхолический темперамент планеты; Сатурн у древних означал время, потому он старик, возрасту которого подобает меланхолия; обёрнутая голова и медлительный вид показывают зловещий аспект звезды Сатурна и её медлительность; грязным — потому что Сатурну свойственно попускать бесчестные нравы; серп — потому что время жнёт и срезает все вещи, или же возделывание полей, которому он научил италийцев; мальчик, которого он пожирает, показывает, что время уничтожает те самые дни, отцом которых оно является; чёрные быки — потому что их приносили ему в жертву, и они знак земледелия; Тритон с врытыми хвостами означает, что история началась во времена Сатурна, а до него всё было неизвестно и темно",
+   "what_en": "An old man, ugly, dirty and slow, with his head wrapped in a cloth that is likewise ugly, sad in countenance, of a melancholic temperament, in tattered dress, with a sickle in his right hand and with a little boy in his left, whom he appears, with his mouth open, to want to devour, standing upright on a chariot drawn by two black oxen or by two great serpents; on the chariot a Triton with the buccina at his mouth, showing that he sounds it, with his tails buried in the floor of the chariot, as if fixed in the ground",
+   "meaning_en": "He is depicted sad to show the melancholic temperament of this planet; Saturn among the ancients signified time, so he is old, an age to which melancholy is suited; the wrapped head and slow aspect show the sinister aspect of the star of Saturn and its slowness; he is dirty because it is proper to Saturn to grant dishonest customs; the sickle, because time reaps and cuts down all things, or the cultivation of the fields, which he taught to the Italians; the boy he devours shows that time destroys those very days of which it is the father; the black oxen, because such were sacrificed to him, and they are an indication of agriculture; the Triton with buried tails signifies that history began in the times of Saturn, and that before him all things were uncertain and obscure",
+   "what_frtrans": "Un vieillard laid, sale et lent, la tête enveloppée d'un linge également laid, d'aspect triste, de complexion mélancolique, avec un vêtement déchiré, avec une faucille dans la main droite et un petit garçon dans la gauche, qu'il montre la bouche ouverte, comme voulant le dévorer, debout sur un char tiré par deux bœufs noirs ou par deux grands serpents ; sur le char un Triton, le buccin à la bouche, faisant mine de le sonner, avec les queues enfoncées dans le plancher du char, comme fichées en terre",
+   "meaning_frtrans": "On le représente triste pour montrer la complexion mélancolique de cette planète ; Saturne signifiait le temps chez les anciens, c'est pourquoi il est vieux, âge auquel convient la mélancolie ; la tête enveloppée et l'aspect lent montrent l'aspect funeste de l'étoile de Saturne et sa lenteur ; il est sale parce qu'il est propre à Saturne de concéder les mœurs déshonnêtes ; la faucille, parce que le temps moissonne et tranche toutes choses, ou la culture des champs, qu'il enseigna aux Italiens ; le garçon qu'il dévore montre que le temps détruit ces mêmes jours dont il est le père ; les bœufs noirs, parce qu'on lui sacrifiait de tels bœufs, et ils sont un indice de l'agriculture ; le Triton aux queues enfoncées signifie que l'histoire commença aux temps de Saturne, et qu'avant lui toutes choses étaient incertaines et obscures"
+  }
+ ],
+ "motifs": [
+  "sickle",
+  "child",
+  "chariot",
+  "bull",
+  "snake",
+  "tritons",
+  "horn",
+  "saturn"
+ ],
+ "proposals": [],
+ "notes": "horn: буккина — раковина Тритона, в тексте раковиной не названа"
+}

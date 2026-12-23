@@ -1,0 +1,72 @@
+{
+ "id": "r62",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "what": "Молодая, нагая и прекрасная Венера с венком из роз и мирта, с морской раковиной в одной руке",
+   "meaning": "Нагой её представляли из-за влечения к похотливым объятиям, или потому, что тот, кто гонится за похотливыми удовольствиями, остаётся обобранным и лишённым всякого блага; мирт и розы посвящены богине из-за сходства запахов с Венерой и потому, что мирт придаёт похоти силу; раковина показывает, что Венера родилась из моря",
+   "what_en": "A young, naked and beautiful Venus with a wreath of roses and myrtle, with a sea-shell in one hand",
+   "meaning_en": "She was represented naked for the appetite for wanton embraces, or because he who pursues lascivious pleasures remains stripped and deprived of every good; myrtle and roses are consecrated to the goddess because of the conformity of their scents with Venus and because myrtle gives vigour to lust; the shell shows that Venus was born of the sea",
+   "what_frtrans": "Une Vénus jeune, nue et belle, avec une guirlande de roses et de myrte, avec une conque marine dans une main",
+   "meaning_frtrans": "Elle fut représentée nue à cause de l'appétit des embrassements lascifs, ou parce que celui qui court après les plaisirs lascifs reste dépouillé et privé de tout bien ; le myrte et les roses sont consacrés à la déesse à cause de l'affinité de leurs parfums avec Vénus et parce que le myrte apporte de la vigueur à la luxure ; la conque montre que Vénus est née de la mer"
+  },
+  {
+   "src_par": [
+    6
+   ],
+   "what": "По Апулею: колесница Венеры, запряжённая голубями",
+   "meaning": "Голуби сверх меры похотливы, и нет такого времени года, когда бы они не были вместе в своих любовных усладах",
+   "what_en": "According to Apuleius: the chariot of Venus drawn by doves",
+   "meaning_en": "Doves are extremely lascivious, and there is no time of the year in which they do not remain together in their amorous pleasures",
+   "what_frtrans": "Selon Apulée : le char de Vénus tiré par des colombes",
+   "meaning_frtrans": "Les colombes sont lascives à l'excès, et il n'est aucun moment de l'année où elles ne restent ensemble dans leurs plaisirs amoureux"
+  },
+  {
+   "src_par": [
+    7
+   ],
+   "what": "По Горацию, Овидию и Стацию: колесница Венеры, запряжённая лебедями",
+   "meaning": "Услады влюблённых подобны пению лебедя, которое тем слаще, чем ближе это животное к смерти: влюблённый тем больше наслаждается, чем больше мучится в любви",
+   "what_en": "According to Horace, Ovid and Statius: the chariot of Venus drawn by swans",
+   "meaning_en": "The pleasures of lovers are like the song of the swan, which is the sweeter the nearer the animal is to dying: the lover enjoys more the more he suffers in love",
+   "what_frtrans": "Selon Horace, Ovide et Stace : le char de Vénus tiré par des cygnes",
+   "meaning_frtrans": "Les plaisirs des amants sont semblables au chant du cygne, qui est d'autant plus doux que cet animal est plus proche de la mort : l'amoureux jouit d'autant plus qu'il souffre davantage en amour"
+  },
+  {
+   "src_par": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "what": "По Джиральди: нагая Венера на колеснице, запряжённой двумя лебедями и двумя голубями, с головой, обвитой миртом, и с пламенем у груди, с шаром, или сферой в виде мира, в правой руке и тремя золотыми яблоками в левой, позади неё три Грации с переплетёнными руками",
+   "meaning": "Сфера показывает, что Венера — владычица и хранительница вселенной; три яблока — в память о суде Париса, во хвалу её несравненной красоты; Грации — прислужницы Венеры, которые прельщают и легко развращают души, недостаточно утверждённые в добродетели",
+   "what_en": "According to Giraldi: a naked Venus on a chariot drawn by two swans and two doves, with her head girt with myrtle and with a flame at her breast, with a ball, or a globe in the form of the world, in her right hand and three golden apples in her left, and behind her the three Graces with their arms intertwined",
+   "meaning_en": "The globe shows that Venus is mistress and preserver of the universe; the three apples are in memory of the judgement of Paris, in praise of her singular beauty; the Graces are the handmaidens of Venus, who allure and easily corrupt souls that are not well established in virtue",
+   "what_frtrans": "Selon Giraldi : une Vénus nue sur un char tiré par deux cygnes et deux colombes, la tête ceinte de myrte et avec une flamme sur la poitrine, avec une boule, ou bien un globe, en forme du monde, dans la main droite et trois pommes d'or dans la gauche, et derrière elle les trois Grâces, les bras enlacés",
+   "meaning_frtrans": "Le globe montre que Vénus est souveraine et conservatrice de l'univers ; les trois pommes sont en mémoire du jugement de Pâris, à la louange de sa beauté singulière ; les Grâces sont les demoiselles de Vénus, qui attirent et corrompent facilement les âmes mal affermies dans la vertu"
+  }
+ ],
+ "motifs": [
+  "nudity",
+  "rose-wreath",
+  "myrtle-wreath",
+  "shell",
+  "chariot",
+  "dove",
+  "swan",
+  "flame",
+  "ball",
+  "globe",
+  "golden-apple",
+  "grace",
+  "venus"
+ ],
+ "proposals": [],
+ "notes": "Г.8: «сфера» RU = globe EN/FR (в переводе так); Грации в одном варианте с яблоками"
+}

@@ -1,0 +1,27 @@
+{
+ "id": "r86",
+ "attrs": [
+  {
+   "src_par": [
+    3
+   ],
+   "what": "Старик с двумя большими крыльями за плечами, опирающийся на два костыля, с песочными часами на макушке; стоящий на колеснице, влекомой двумя быстрейшими оленями",
+   "meaning": "В тексте не толкуется",
+   "what_en": "An old man with two great wings on his shoulders, leaning on two crutches, with an hourglass on the top of his head; standing upon a chariot drawn by two very swift stags",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Un vieillard avec deux grandes ailes aux épaules, appuyé sur deux béquilles, avec un sablier sur le sommet de la tête ; se tenant sur un char tiré par deux cerfs très rapides",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "wing",
+  "crutch",
+  "hourglass",
+  "chariot",
+  "deer"
+ ],
+ "proposals": [
+  "crutch"
+ ],
+ "notes": ""
+}

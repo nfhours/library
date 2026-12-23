@@ -1,0 +1,27 @@
+{
+ "id": "r96",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    8
+   ],
+   "what": "На медали Вителлия: сидящая женщина с веткой лавра в одной руке и жезлом в другой, поодаль",
+   "meaning": "Сидящая — кротость и покой; жезл показывает, что она может и не хочет применять строгость; ветка лавра показывает, что ею очищались те, кто оскорбил богов",
+   "what_en": "On the medal of Vitellius: a seated woman with a branch of laurel in one hand and a staff in the other, at some little distance",
+   "meaning_en": "Seated, she signifies gentleness and calm; the staff shows that she can use rigour and does not wish to; the branch of laurel shows that with it those who had offended the gods were purified",
+   "what_frtrans": "Sur la médaille de Vitellius : une femme assise, avec une branche de laurier dans une main et un bâton dans l'autre, un peu à l'écart",
+   "meaning_frtrans": "Assise, elle signifie la douceur et le calme ; le bâton montre qu'elle peut user de rigueur et ne le veut pas ; la branche de laurier montre que l'on se purifiait avec elle quand on avait offensé les dieux"
+  }
+ ],
+ "motifs": [
+  "laurel-branch",
+  "staff"
+ ],
+ "proposals": [],
+ "notes": "RU «жезл», EN «staff», FR «bâton» — мотив staff (в словаре ближе всего)"
+}

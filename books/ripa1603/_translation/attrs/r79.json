@@ -1,0 +1,22 @@
+{
+ "id": "r79",
+ "attrs": [
+  {
+   "src_par": [
+    3
+   ],
+   "what": "Мужчина на колеснице с четырьмя белыми конями, которых ведут четыре времени года",
+   "meaning": "В тексте не толкуется",
+   "what_en": "A man upon a chariot with four white horses guided by the four seasons",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Un homme sur un char avec quatre chevaux blancs conduits par les quatre saisons",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "chariot",
+  "horse"
+ ],
+ "proposals": [],
+ "notes": "Четыре времени года — персонификации, в словаре нет, не предмет"
+}

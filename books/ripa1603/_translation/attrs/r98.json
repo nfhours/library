@@ -1,0 +1,23 @@
+{
+ "id": "r98",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Женщина с жезлом или скипетром в правой руке и книгой в левой",
+   "meaning": "Познание вещей приобретается через внимательное чтение книг, что есть власть души",
+   "what_en": "A woman with a wand or a sceptre in her right hand and a book in her left",
+   "meaning_en": "Knowledge of things is acquired by means of the attentive reading of books, which is a dominion of the soul",
+   "what_frtrans": "Une femme avec une baguette, ou bien un sceptre, dans la main droite et un livre dans la gauche",
+   "meaning_frtrans": "La connaissance des choses s'acquiert par la lecture attentive des livres, ce qui est un empire de l'âme"
+  }
+ ],
+ "motifs": [
+  "wand",
+  "sceptre",
+  "book"
+ ],
+ "proposals": [],
+ "notes": ""
+}

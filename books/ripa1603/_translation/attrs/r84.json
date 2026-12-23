@@ -1,0 +1,25 @@
+{
+ "id": "r84",
+ "attrs": [
+  {
+   "src_par": [
+    3
+   ],
+   "what": "Смерть с косой в руке, стоящая на колеснице, влекомой двумя чёрными быками, под которой лежат разные мёртвые люди: папы, императоры, цари, кардиналы и другие государи и властители",
+   "meaning": "По Горацию, бледная смерть равной ногой стучит в хижины бедняков и в башни царей",
+   "what_en": "A Death, with a scythe in her hand, standing upon a chariot drawn by two black oxen, beneath which lie various dead persons: popes, emperors, kings, cardinals and other princes and lords",
+   "meaning_en": "According to Horace, pale death knocks with impartial foot at the cottages of the poor and the towers of kings",
+   "what_frtrans": "Une Mort, avec une faux de faucheur à la main, se tenant sur un char tiré par deux bœufs noirs, sous lequel gisent diverses personnes mortes : des papes, des empereurs, des rois, des cardinaux et d'autres princes et seigneurs",
+   "meaning_frtrans": "Selon Horace, la pâle mort frappe d'un pied égal les cabanes des pauvres et les tours des rois"
+  }
+ ],
+ "motifs": [
+  "chariot",
+  "bull",
+  "scythe"
+ ],
+ "proposals": [
+  "scythe"
+ ],
+ "notes": "Стихи Горация и Стация — цитаты, не толкование атрибутов; быки: it. «boui», RU «быков», EN «oxen» -> bull; пол фигуры («una morte» — EN «her») мотивом не отмечен"
+}

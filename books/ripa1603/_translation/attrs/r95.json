@@ -1,0 +1,59 @@
+{
+ "id": "r95",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "На медали императора Севера: женщина, сидящая на льве, с копьём в левой руке и стрелой в правой, которую она не мечет, а отбрасывает прочь, с надписью «INDVLGENTIA AVG. INCAR.»",
+   "meaning": "Лев — символ снисхождения, потому что, как рассказывают знатоки природы, если он силой одолеет человека и повергнет его наземь, то, если тот не ранил его, он не терзает и не вредит ему, кроме разве самого лёгкого толчка; стрела, отброшенная прочь, — знак снисхождения, так как она не пускается в ход во вред тем, кто достоин наказания",
+   "what_en": "On a medal of the Emperor Severus: a woman seated on a lion, with a spear in her left hand and an arrow in her right, which she appears not to hurl but to throw away, with the inscription “INDVLGENTIA AVG. INCAR.”",
+   "meaning_en": "The lion is the symbol of clemency, because, as the naturalists relate, if he overcomes a man by force and throws him to the ground, he does not tear or harm him, provided he has not been wounded by him, except with the very lightest shake; the arrow thrown away is a sign of clemency, since it is not used to the prejudice of those who deserve punishment",
+   "what_frtrans": "Sur une médaille de l'empereur Sévère : une femme assise sur un lion, avec une lance dans la main gauche et une flèche dans la droite, qu'elle semble ne pas lancer mais jeter au loin, avec l'inscription « INDVLGENTIA AVG. INCAR. »",
+   "meaning_frtrans": "Le lion est le symbole de la clémence, parce que, comme le racontent les naturalistes, s'il terrasse un homme de force et le jette à terre, si cet homme ne l'a pas blessé, il ne le déchire ni ne l'offense, sinon d'une très légère secousse ; la flèche jetée au loin est un signe de clémence, puisqu'on ne s'en sert pas au préjudice de ceux qui sont dignes de châtiment"
+  },
+  {
+   "src_par": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "what": "Женщина, попирающая гору оружия, с оливковой ветвью в протянутой правой руке, опирающаяся левой рукой на ствол того же дерева, с которого свисают консульские фасции",
+   "meaning": "Оливковая ветвь — знак мира; опора на ствол оливы показывает, что снисхождение — не что иное, как склонность души к милосердию; оружие, брошенное на землю, с подвешенными консульскими фасциями означает нежелание применять силу против виновных, как можно было бы по строгости справедливости",
+   "what_en": "A woman treading on a mountain of arms, with an olive branch held out in her right hand, leaning with her left arm on a trunk of the same tree, from which hang the consular fasces",
+   "meaning_en": "The olive branch is a sign of peace; leaning on the trunk of the olive shows that clemency is nothing other than the inclination of the spirit towards mercy; the arms thrown on the ground with the consular fasces hung up indicate the unwillingness to exercise force against the guilty, as one could by the rigour of justice",
+   "what_frtrans": "Une femme foulant un monceau d'armes, avec une branche d'olivier tendue dans la main droite, appuyée du bras gauche à un tronc du même arbre, auquel pendent les faisceaux consulaires",
+   "meaning_frtrans": "La branche d'olivier est un signe de paix ; l'appui au tronc de l'olivier montre que la clémence n'est autre chose que l'inclination de l'âme à la miséricorde ; les armes jetées par terre avec les faisceaux consulaires suspendus indiquent le refus d'exercer la force contre les coupables, comme on pourrait le faire par la rigueur de la justice"
+  },
+  {
+   "src_par": [
+    11
+   ],
+   "what": "Женщина с судебным делом в левой руке, которое она перечёркивает пером правой, с несколькими книгами под ногами",
+   "meaning": "В тексте не толкуется",
+   "what_en": "A woman with a legal case file in her left hand, which she strikes out with a pen with her right, and some books under her feet",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Une femme avec un dossier de procès dans la main gauche, qu'elle raie de la plume de la droite, et quelques livres sous les pieds",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "lion",
+  "spear",
+  "arrow",
+  "olive-branch",
+  "tree",
+  "fasces",
+  "pen",
+  "book",
+  "papers"
+ ],
+ "proposals": [
+  "fasces",
+  "case-file"
+ ],
+ "notes": "tree — ствол оливы, отдельного id оливы нет"
+}

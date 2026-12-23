@@ -1,0 +1,40 @@
+{
+ "id": "r73",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "what": "Матрона с головным убором в виде башенного венца; платье, вышитое разными листьями деревьев, зелёной травой и цветами; в правой руке скипетр, в левой ключ; сидящая на четырёхугольной колеснице о четырёх колёсах, на которой несколько пустых сидений, влекомой двумя львами",
+   "meaning": "Венец в форме башни показывает, что её следует понимать как землю, окружность которой подобна диадеме, украшенной городами, башнями, замками и селениями; платье с вышивкой, трава и цветы обозначают леса и бесчисленные виды вещей, которыми покрыта поверхность земли; скипетр означает царства, богатства и могущество властителей земли; ключ (по Исидору) показывает, что зимой земля запирается и скрывает семя, а весной, когда оно прорастает, говорят, что земля отпирается; львы показывают обычай земледелия при посеве, потому что, идя по пыли, они хвостом портят свои следы, как и земледельцы, засыпающие борозды после посева; пустые сиденья означают, что дома и города часто остаются пустыми из-за войны или чумы, или что на земле много мест необитаемы, или что земля держит много сидений пустыми для тех, кому предстоит родиться",
+   "what_en": "A matron with a headdress in the form of a crown of towers; a robe embroidered with various leaves of trees, with green grasses and flowers; a sceptre in her right hand and a key in her left; seated upon a square chariot with four wheels, upon which there are several empty seats, drawn by two lions",
+   "meaning_en": "The crown in the form of a tower shows that she is to be understood as the earth, the circuit of the earth being like a diadem adorned with cities, towers, castles and villages; the robe with its embroideries, the grasses and the flowers denote the forests and the infinite kinds of things with which the surface of the earth is covered; the sceptre signifies the kingdoms, the riches and the power of the lords of the earth; the key (according to Isidore) shows that in winter the earth shuts itself up and hides the seed, and in spring, when it sprouts, the earth is said to open; the lions show the practice of agriculture in sowing, because lions, when they journey through dust, spoil the traces of their feet with the tail, as farmers do who cover the furrows after sowing; the empty seats mean that houses and cities often remain empty through war or plague, or that many places on the earth are uninhabited, or that the earth keeps many seats empty for those who are yet to be born",
+   "what_frtrans": "Une matrone avec, pour coiffure sur la tête, une couronne de tours ; un vêtement brodé de feuilles variées d'arbres, d'herbes vertes et de fleurs ; un sceptre dans la main droite et une clef dans la gauche ; assise sur un char carré à quatre roues, sur lequel se trouvent plusieurs sièges vides, tiré par deux lions",
+   "meaning_frtrans": "La couronne en forme de tour montre qu'elle doit être comprise comme la terre, le tour de la terre étant à la manière d'un diadème orné de villes, de tours, de châteaux et de villages ; le vêtement avec ses broderies, les herbes et les fleurs dénotent les forêts et les espèces infinies de choses dont la surface de la terre est couverte ; le sceptre signifie les royaumes, les richesses et la puissance des seigneurs de la terre ; la clef (selon Isidore) montre que la terre, au temps de l'hiver, se ferme et cache la semence, et qu'au printemps, quand elle germe, on dit que la terre s'ouvre ; les lions montrent l'usage de l'agriculture dans l'ensemencement, car les lions, quand ils font leur chemin dans la poussière, brouillent avec la queue les traces de leurs pieds, comme le font les cultivateurs qui recouvrent les sillons après avoir semé ; les sièges vides signifient que les maisons et les villes restent souvent vides à cause de la guerre ou de la peste, ou que beaucoup de lieux de la terre sont inhabités, ou que la terre tient toujours beaucoup de sièges vides pour ceux qui doivent naître"
+  }
+ ],
+ "motifs": [
+  "mural-crown",
+  "leaf",
+  "plant",
+  "flower",
+  "sceptre",
+  "key",
+  "chariot",
+  "chair",
+  "lion"
+ ],
+ "proposals": [
+  "mural-crown"
+ ],
+ "notes": "Берекинтия в стихах Вергилия — цитата, не атрибут; chair: «сиденья» (sedie) = chair по решению владельца; plant: «зелёная трава» -> plant"
+}

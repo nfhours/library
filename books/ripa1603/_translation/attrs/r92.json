@@ -1,0 +1,25 @@
+{
+ "id": "r92",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "Женщина, одетая в зелёное, на лугу, полном разных цветов, с опущенной головой, с кротом рядом",
+   "meaning": "Крот показывает слепоту, лишение света глаз, по древнему обычаю египтян, как рассказывает Гораполлон; голова, склонённая к недолговечным цветам земли, показывает затмение ума: цветы — мирские наслаждения, которые прельщают душу и держат её занятой без пользы",
+   "what_en": "A woman dressed in green, in a meadow full of various flowers, with her head bowed and a mole beside her",
+   "meaning_en": "The mole shows blindness, the privation of the light of the eyes, by the ancient custom of the Egyptians, as Horapollo relates; the head bowed towards the perishable flowers of the earth shows the clouding of the mind: the flowers are worldly delights, which entice the soul and keep it occupied to no profit",
+   "what_frtrans": "Une femme vêtue de vert, dans un pré plein de fleurs variées, la tête baissée, avec une taupe auprès d'elle",
+   "meaning_frtrans": "La taupe figure la cécité, la privation de la lumière des yeux, selon la coutume ancienne des Égyptiens, comme le raconte Horapollon ; la tête penchée vers les fleurs périssables de la terre figure l'obscurcissement de l'esprit : les fleurs sont les délices du monde, qui séduisent l'âme et la tiennent occupée sans profit"
+  }
+ ],
+ "motifs": [
+  "mole",
+  "meadow",
+  "flower",
+  "bowed-head"
+ ],
+ "proposals": [],
+ "notes": ""
+}

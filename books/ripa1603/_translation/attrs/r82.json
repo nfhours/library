@@ -1,0 +1,28 @@
+{
+ "id": "r82",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Жестокий отрок на огненной колеснице, влекомой четырьмя конями, много белее снега; с луком в руке и стрелами у боков; на плечах два больших крыла тысячи цветов, всё остальное нагое",
+   "meaning": "Против него не годится ни шлем, ни щит",
+   "what_en": "A cruel youth upon a chariot of fire, drawn by four steeds far whiter than snow; with a bow in his hand and arrows at his sides; upon his shoulders two great wings of a thousand colours, all the rest naked",
+   "meaning_en": "Against him neither helmet nor shield avails",
+   "what_frtrans": "Un garçon cruel sur un char de feu, tiré par quatre destriers bien plus blancs que neige ; l'arc à la main et des flèches aux flancs ; sur les épaules deux grandes ailes de mille couleurs, et tout le reste nu",
+   "meaning_frtrans": "Contre lui ne vaut heaume ni bouclier"
+  }
+ ],
+ "motifs": [
+  "cupid",
+  "chariot",
+  "horse",
+  "bow",
+  "arrow",
+  "wing",
+  "nudity",
+  "flame"
+ ],
+ "proposals": [],
+ "notes": "flame: колесница названа огненной, пламя отдельно не названо"
+}

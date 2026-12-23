@@ -1,0 +1,39 @@
+{
+ "id": "r67",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "what": "Минерва, вооружённая по-старинному, в длинной до ног одежде под доспехами, с высеченной на груди головой Медузы, в шлеме, у которого на навершии сфинкс, а с каждой стороны по грифону, с копьём в руке, на конце которого обвился дракон, со щитом из хрусталя у ног, на который она опирается левой рукой, на колеснице в форме треугольника с тремя равными сторонами, запряжённой двумя совами",
+   "meaning": "Колесница-треугольник означает, что Минерве приписывается изобретение оружия, искусства ткать, вышивать, и архитектуры; вооружена, потому что дух мудрого хорошо подготовлен против ударов судьбы; копьё означает остроту ума; щит — мир, который управляется мудростью; дракон на копье обозначает бдительность в науках или то, что девы должны хорошо себя оберегать; Горгона на панцире показывает страх, который мудрый человек внушает злым; грифоны и сфинкс на шлеме обозначают, что мудрость разрешает всякую неопределённость; совы посвящены Минерве, и глаза богини того же цвета, что у совы, которая видит ночью, как мудрый человек видит трудные и скрытые вещи",
+   "what_en": "Minerva armed in the ancient manner, with a robe under the armour reaching down to her feet, with the head of Medusa carved on her breast, with a helmet which has a sphinx as its crest and a griffin on each side, with a spear in her hand around the end of which a dragon is coiled, with a shield of crystal at her feet on which she rests her left hand, on a chariot in the form of a triangle, equal on all three sides, drawn by two owls",
+   "meaning_en": "The triangular chariot signifies that to Minerva are attributed the invention of arms, of the art of weaving and embroidering, and of architecture; she is armed because the spirit of the wise man stands well prepared against the blows of fortune; the lance signifies the sharpness of wit; the shield, the world, which is ruled with wisdom; the dragon coiled around the lance denotes vigilance in the disciplines, or that virgins must guard themselves well; the Gorgon on the cuirass shows the terror that the wise man inspires in the wicked; the griffins and the sphinx above the helmet denote that wisdom resolves every ambiguity; the owls are consecrated to Minerva, and the eyes of the goddess are of the same colour as those of the owl, which sees well at night, as the wise man sees difficult and hidden things",
+   "what_frtrans": "Minerve armée à l'antique, avec une robe sous l'armure qui descend jusqu'aux pieds, avec la tête de Méduse sculptée sur la poitrine, avec un casque qui a pour cimier un sphinx et de chaque côté un griffon, avec une lance à la main autour de l'extrémité de laquelle est enroulé un dragon, avec un bouclier de cristal aux pieds sur lequel elle appuie la main gauche, sur un char en forme de triangle aux trois côtés égaux, tiré par deux chouettes",
+   "meaning_frtrans": "Le char triangulaire signifie qu'on attribue à Minerve l'invention des armes, de l'art de tisser, de broder, et l'architecture ; elle est armée parce que l'âme du sage est bien préparée contre les coups de la fortune ; la lance signifie l'acuité de l'esprit ; le bouclier, le monde, qui se gouverne par la sagesse ; le dragon enroulé autour de la lance désigne la vigilance dans les disciplines, ou que les vierges doivent bien se garder ; la Gorgone sur la cuirasse montre l'épouvante que l'homme sage inspire aux méchants ; les griffons et le sphinx sur le heaume désignent que la sagesse résout toute ambiguïté ; les chouettes sont consacrées à Minerve, et les yeux de la déesse sont de la même couleur que ceux de la chouette, qui voit fort bien la nuit, comme l'homme sage voit les choses difficiles et cachées"
+  }
+ ],
+ "motifs": [
+  "medusa-head",
+  "helmet",
+  "sphinx",
+  "griffin",
+  "spear",
+  "dragon",
+  "shield",
+  "chariot",
+  "triangle",
+  "owl",
+  "minerva"
+ ],
+ "proposals": [],
+ "notes": "triangle: форма колесницы"
+}

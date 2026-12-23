@@ -1,0 +1,26 @@
+{
+ "id": "r74",
+ "attrs": [
+  {
+   "src_par": [
+    3
+   ],
+   "what": "Женщина, подобная матроне, на колеснице о четырёх колёсах; у Тибулла — с двумя чёрными конями, у некоторых других колесницу везут два филина; у Вергилия — с двумя большими чёрными крыльями, распростёртыми так, что кажется, будто она летит; у Овидия — с венком из мака на голове",
+   "meaning": "Четыре колеса показывают четыре стражи ночи; чёрные кони означают темноту ночи; филины — ночные птицы; крыльями она показывает, что покрывает землю; венок из мака означает сон",
+   "what_en": "A woman, like a matron, upon a chariot with four wheels; in Tibullus with two black horses, in some others drawn by two owls; in Virgil with two great black wings, spread in such a way that she seems to fly; in Ovid with her head girded with a wreath of poppy",
+   "meaning_en": "The four wheels show the four watches of the night; the black horses signify the darkness of night; the owls are nocturnal birds; by the wings she shows that she overshadows the earth; the wreath of poppy signifies sleep",
+   "what_frtrans": "Une femme, comme une matrone, sur un char à quatre roues ; chez Tibulle avec deux chevaux noirs, chez d'autres tirée par deux hiboux ; chez Virgile avec deux grandes ailes noires, déployées de façon qu'elle semble voler ; chez Ovide la tête ceinte d'une guirlande de pavot",
+   "meaning_frtrans": "Les quatre roues montrent les quatre veilles de la nuit ; les chevaux noirs signifient l'obscurité de la nuit ; les hiboux sont des oiseaux nocturnes ; par les ailes elle montre qu'elle couvre la terre ; la guirlande de pavot signifie le sommeil"
+  }
+ ],
+ "motifs": [
+  "nyx",
+  "chariot",
+  "horse",
+  "owl",
+  "wing",
+  "poppy-wreath"
+ ],
+ "proposals": [],
+ "notes": ""
+}

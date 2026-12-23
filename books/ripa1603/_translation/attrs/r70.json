@@ -1,0 +1,36 @@
+{
+ "id": "r70",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    8,
+    9,
+    10
+   ],
+   "what": "Вулкан, нагой, безобразный, закопчённый, хромой, со шляпой небесного цвета на голове, с молотом в одной руке и клещами в левой, стоящий на острове, у подножия которого большое пламя огня, а посреди него различные виды оружия; остров поставлен на колесницу, запряжённую двумя собаками",
+   "meaning": "Вулкан означает огонь, которым мы пользуемся на земле; безобразен, потому что таким родился; остров — Лемнос, куда он упал, сброшенный с неба отцом и матерью, отчего остался хромым; хромота означает, что пламя огня стремится вверх неровно; нагим и в синей шляпе изображают, чтобы показать, что огонь чист и беспримесен; молот и клещи означают железо, сделанное с помощью огня; собаки — потому что в древности верили, что они охраняли храм Вулкана на Монджибелло, лаяли только на нечестивых и злых и ласкались к тем, кто шёл туда почтительно; пламя и оружие — знак победы тех, кто в древности делал из оружия врагов гору и сжигал её в жертву Вулкану",
+   "what_en": "Vulcan, naked, ugly, smoke-blackened, lame, with a sky-blue hat on his head, with a hammer in one hand and tongs in the left, standing on an island, at the foot of which there is a great flame of fire, and in the midst of it various kinds of arms; the island is set on a chariot drawn by two dogs",
+   "meaning_en": "Vulcan stands for the fire that we use on earth; he is ugly because he was born so; the island is Lemnos, where he fell, hurled from heaven by his father and mother, and so remained lame; his lameness signifies that the flame of fire tends upward unevenly; he is depicted naked and with a blue hat to show that fire is pure and sincere; the hammer and the tongs signify iron made with fire; the dogs, because it was believed in ancient times that they guarded the temple of Vulcan on Mount Etna, barked only at the impious and wicked, and fawned on those who went there devoutly; the flame and the arms are a sign of the victory of those who in ancient times made a heap of the enemies' arms and burned it as a sacrifice to Vulcan",
+   "what_frtrans": "Vulcain, nu, laid, enfumé, boiteux, avec un chapeau de couleur bleu céleste sur la tête, avec un marteau dans une main et une tenaille dans la gauche, debout sur une île, au pied de laquelle se trouve une grande flamme de feu, et au milieu d'elle diverses sortes d'armes ; l'île est placée sur un char tiré par deux chiens",
+   "meaning_frtrans": "Vulcain signifie le feu dont nous nous servons sur terre ; il est laid parce qu'il naquit ainsi ; l'île est Lemnos, où il tomba, précipité du ciel par son père et sa mère, ce dont il resta boiteux ; sa claudication signifie que la flamme du feu tend vers le haut de façon inégale ; on le représente nu et avec le chapeau bleu pour montrer que le feu est pur et sincère ; le marteau et la tenaille signifient le fer travaillé par le feu ; les chiens, parce que l'on croyait anciennement qu'ils gardaient le temple de Vulcain sur le Mongibello, n'aboyaient qu'aux impies et aux méchants et faisaient fête à ceux qui y allaient avec dévotion ; la flamme et les armes sont un signe de la victoire de ceux qui, anciennement, faisaient un monceau des armes des ennemis et le brûlaient en sacrifice à Vulcain"
+  }
+ ],
+ "motifs": [
+  "nudity",
+  "hat",
+  "hammer",
+  "pincers",
+  "flame",
+  "weapon",
+  "island",
+  "chariot",
+  "dog",
+  "vulcan"
+ ],
+ "proposals": [
+  "tongs",
+  "island"
+ ],
+ "notes": "Остров назван Лемнос в §5; стихи Кастеллини — не вариант; «шляпа небесного цвета» = hat"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "r87",
+ "attrs": [
+  {
+   "src_par": [
+    3
+   ],
+   "what": "Отец, Сын, а над ними Дух Святой на колеснице, влекомой четырьмя евангелистами",
+   "meaning": "В тексте не толкуется",
+   "what_en": "The Father, the Son, and above them the Holy Spirit, in a chariot drawn by the four evangelists",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Le Père, le Fils, et au-dessus d'eux l'Esprit saint, sur un char tiré par les quatre évangélistes",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "chariot",
+  "evangelists"
+ ],
+ "proposals": [
+  "evangelists"
+ ],
+ "notes": "Дух Святой без указания голубя — dove не привязан"
+}

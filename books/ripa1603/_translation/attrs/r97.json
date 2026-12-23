@@ -1,0 +1,24 @@
+{
+ "id": "r97",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "Сидящая женщина с зажжённым факелом, с раскрытой книгой рядом, на которую она указывает указательным пальцем правой руки",
+   "meaning": "Зажжённый факел означает, что как нашим телесным глазам для видения нужен свет, так нашему внутреннему глазу, который есть разум, для получения познания нужно внешнее орудие чувств, особенно зрения, и это показывается светом факела («Нет ничего в разуме, чего прежде не было бы в чувстве», Аристотель); раскрытая книга показывает то же: познание вещей совершается в нас, когда мы либо видим её, либо слышим, как её читают",
+   "what_en": "A seated woman with a lighted torch, with an open book beside her, which she indicates with the index finger of her right hand",
+   "meaning_en": "The lighted torch signifies that, just as our bodily eyes need light in order to see, so our inner eye, which is the intellect, needs, in order to receive cognition, the extrinsic instrument of the senses, and particularly that of sight, and this is shown by the light of the torch (“Nothing is in the intellect which was not first in the senses”, Aristotle); the open book shows this too: either by seeing it or by hearing it read, the cognition of things comes about in us",
+   "what_frtrans": "Une femme assise, avec une torche allumée, avec un livre ouvert près d'elle, qu'elle indique de l'index de la main droite",
+   "meaning_frtrans": "La torche allumée signifie que, de même que nos yeux corporels ont besoin de la lumière pour voir, de même notre œil intérieur, qui est l'entendement, a besoin, pour recevoir la connaissance, de l'instrument extrinsèque des sens, et particulièrement de celui de la vue, et cela se montre par la lumière de la torche (« Rien n'est dans l'intellect qui n'ait d'abord été dans le sens », Aristote) ; le livre ouvert le montre aussi : soit en le voyant, soit en l'entendant lire, se fait en nous la connaissance des choses"
+  }
+ ],
+ "motifs": [
+  "torch",
+  "book",
+  "pointing-hand"
+ ],
+ "proposals": [],
+ "notes": ""
+}
