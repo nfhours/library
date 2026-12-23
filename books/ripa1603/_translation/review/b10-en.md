@@ -306,7 +306,20 @@
 
 | статья | было | стало | почему |
 |---|---|---|---|
+| r306 | translated “apron”, as in r289. | translated “apron”, as in the article “War”. | пояснение к °: без служебных ссылок (этап 3б, п. 3) |
+| r308 | a hieroglyph of wit and | a hieroglyph of Wit and | прописная по RU |
+| r318 | The moon likewise is most changeable | The Moon likewise is most changeable | прописная по RU |
+| r318 | changes like the moon, | changes like the Moon, | прописная по RU |
+| r320 | The eye shows prudence, | The eye shows Prudence, | прописная по RU |
+| r331 | (compare [3]: the clock | (compare paragraph 3: the clock | пояснение к °: без служебных ссылок (этап 3б, п. 3) |
+| r334 | Christ calls his People and names his flock | Christ calls His people and names His flock | местоимение о Боге; people — строчная по RU |
+| r325 | the Barbarian garment | the barbarian garment | прописная по RU |
 | r343 | §Envy, by Alciato | §Envy, after Alciato | остаток заголовка с автором: after, как r190, r311 |
+| r338 | perfection of the Intellect, | perfection of the intellect, | прописная по RU |
+| r338 | The Intellect is by nature | The intellect is by nature | прописная по RU |
+| r339 | By Intelligence we mean | By intelligence we mean | прописная по RU |
+| r341 | It shows that Intelligence arises | It shows that intelligence arises | прописная по RU |
+| r346 | very inclined to Avarice, | very inclined to avarice, | прописная по RU |
 
 ## Итальянский текст
 

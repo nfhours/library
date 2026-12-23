@@ -110,10 +110,11 @@
    - *pare* — *it seems / il semble*;
    - *benche* — *although / bien que*;
    - *però* — *so, for this reason / c'est pourquoi* («потому», не «однако»).
-8. **Прописные:**
-   - **EN:** *gods, goddess, animals, heaven* — строчными; *God* (христианский) и олицетворение статьи — с прописной («Anger is depicted young»); «anger often changes the body» — строчными.
-   - **FR:** *dieu, déesse* — строчными, *Dieu* — с прописной; олицетворение — как в EN. Этнонимы-существительные с прописной (*les Égyptiens*), прилагательные и языки строчными (*égyptien, le latin*).
-   - Местоимения о Боге и Христе в EN и FR — строчными (*he, him / il, lui*): это норма современных языков, в отличие от русского правила шага 5.
+8. **Прописные — как в русском переводе книги** (решение владельца, этап 3б; правило выведено из `ru/`). Сомнение — смотреть, как в RU в том же месте.
+   - **С прописной:** имена; *God / Dieu* и имена христианского Бога (*the Lord / le Seigneur, Christ / le Christ, the Holy Spirit / le Saint-Esprit*), *the Virgin / la Vierge* (Мария); олицетворение, когда речь о самой фигуре статьи («Anger is depicted young») или когда понятие действует как лицо (*Nature wished…, the temple of Honour, Fortune / la Fortune*); *Sun, Moon / Soleil, Lune* как светила («the Sun enters Libra»); знаки зодиака (*Lion, Scorpion / Lion, Scorpion*); устойчивые религиозные выражения (*the Kingdom of Heaven / le royaume des Cieux*).
+   - **Строчными:** то же понятие в общем смысле («anger often changes the body»); солнце, луна как предмет на изображении («a sun on her breast / un soleil sur la poitrine»); животные, растения, предметы; *gods, goddess / dieux, déesse*; *heaven / ciel* вне устойчивых выражений.
+   - **FR:** этнонимы-существительные с прописной (*les Égyptiens*), прилагательные и языки строчными (*égyptien, le latin*).
+   - **Местоимения о Боге и Христе — с прописной, как в RU** (решение владельца, этап 3б): EN *He, Him, His, Himself*; FR *Il, Lui, Le* (прямое дополнение), *Son, Sa, Ses, Lui-même*. О языческих богах — строчными.
 
 ### И3. Устойчивые формулы
 
@@ -207,3 +208,19 @@
 25. **Проверяющий (Opus)** сверяет EN и FR с итальянским фраза за фразой и с русским. Расхождение трёх языков разбирается по итальянскому:
     - ошибся EN или FR — замечание в журнал языка;
     - ошибся RU — строка в `review/<партия>-ru-fixes.tsv`, основная сессия правит `ru/<id>.md` и пересобирает `text_ru`.
+
+### И7. Решения владельца, этап 3б (23.12.2026)
+
+Механическая часть вносится `tools/owner3b.py` (вызывается из `finish_enfr.py`), остальное — правками в `extra_<lang>.txt` партий.
+
+1. **Названия FR** — формулировки Бодуэна 1677 сохраняются, орфография современная (*Désir, Désespoir, Impiété, Vérité, Piété, L'Été, L'Hiver, Poème…*). **EN** — британская орфография везде, включая названия (*Neighbour, Favour, Honour, Labours, Valour, Defence, Candour, Rigour, Vigour, Tranquillity, Judgement, Licence, towards*). Источник — `_text/titles_1603.tsv`; у статей «та же» свои ru/en/fr записаны в таблицу.
+2. **`[1] §`** начинается точно с названия из таблицы (во всех трёх языках), без точки в конце. Остаток заголовка «по такому-то» — *, after X / , d'après X* (r190, r547, r575); «на медали» — *on the medal of / sur la médaille de* без запятой (r191, r198, r204, r606).
+3. **Aurora / dawn (EN):** *Aurora* — богиня или фигура-олицетворение (в т. ч. название r76 «Chariot of Aurora», r46, r592); *dawn* — время суток.
+4. **stocco** — EN *rapier*, FR *estoc*.
+5. **Сочинения:** Вергилий — *Eclogues / les Bucoliques* (одна эклога — *Eclogue 2 / l'églogue 2*); Гораций — *Art of Poetry / l'Art poétique* (Аристотель — *Poetics / la Poétique*); Клавдиан — *In Praise of Stilicho / l'Éloge de Stilicon*.
+6. **FR *in atto di*:** поза — *dans l'attitude de*, действие — *en train de*; *en acte de, en attitude de, en posture de, en geste de* не употребляются.
+7. **Прописные и местоимения о Боге** — правило 8.
+8. **«Gio. Matteo»** — как напечатано; **Euripe** во FR — оставить.
+9. **Строка автора после стихов** — у каждой цитаты стихами, во всех языках (r637 [6] — Петрарка).
+10. **Служебные разделы** («Сомнительные места», «Новые термины») могут быть на русском.
+

@@ -259,10 +259,33 @@
 | r178 | Reverend Fra Ignazio of Perugia | Reverend Friar Ignazio of Perugia | «R.F.» — Friar, как в r9, r173 |
 | r175 | «similmente i poli del mondo» | “similmente i poli del mondo” | пометы EN: итальянские слова в “ ” (RULES, сквозная проверка 2) |
 | r176 | «23.» | “23.” | пометы EN: итальянские слова в “ ” (RULES, сквозная проверка 2) |
+| r171 | at her side an estoc, | at her side a rapier, | stocco = rapier |
+| r176 | in r175 the autumn equinox is dated the 13th | in the article “The Spring Equinox” the autumn equinox is dated the 13th | пояснение к °: без служебных ссылок (этап 3б, п. 3) |
+| r175 | was created by him in the first degree | was created by Him in the first degree | местоимение о Боге |
+| r175 | when the sun enters the sign of Aries | when the Sun enters the sign of Aries | прописная: светило (правило 8; в RU строчная) |
+| r175 | when the sun enters the said sign | when the Sun enters the said sign | прописная: светило (правило 8; в RU строчная) |
+| r175 | just as the sun in winter | just as the Sun in winter | прописная: светило (правило 8; в RU строчная) |
+| r177 | when he appeared to his disciples | when He appeared to His disciples | местоимение о Боге |
 | r181 | winds and rain.\n | winds and rain. / (Anguillara)\n | строка автора, как во FR и как в [3] той же статьи и r180 [7] («la sopradetta autorità») |
+| r180 | an eternal Spring. | an eternal spring. | прописная по RU |
+| r180 | that in the Golden Age truth | that in the golden age truth | прописная по RU |
+| r181 | adding Summer, Autumn and Winter | adding summer, autumn and winter | прописная по RU |
+| r181 | than the one of the Golden Age | than the one of the golden age | прописная по RU |
+| r181 | from the first, the Golden Age. | from the first, the golden age. | прописная по RU |
+| r181 | had his Kingdom taken from him | had his kingdom taken from him | прописная по RU |
+| r181 | began in the Silver Age, | began in the silver age, | прописная по RU |
+| r181 | according as the sun was in Cancer | according as the Sun was in Cancer | прописная: светило (правило 8; в RU строчная) |
+| r183 | spread their wings towards Heaven; | spread their wings towards heaven; | прописная по RU |
+| r183 | went to shine in Heaven among | went to shine in heaven among | прописная по RU |
+| r189 | the Psalm says | the psalm says | прописная по RU |
+| r185 | that the sun and the moon are perpetual parents | that the Sun and the Moon are perpetual parents | прописная: светило (правило 8; в RU строчная) |
+| r195 | offspring of the moon, | offspring of the Moon, | прописная: светило (правило 8; в RU строчная) |
 | r199 | Ambrose’s work | Ambrose's work | апостроф прямой ' (сквозная 1) |
 | r199 | Sacramento dell’Altare | Sacramento dell'Altare | апостроф прямой ' (сквозная 1) |
 | r200 | l’anima con | l'anima con | апостроф прямой ' (сквозная 1) |
+| r199 | We must believe in him (as he truly is) | We must believe in Him (as He truly is) | местоимение о Боге |
+| r200 | and in his providence and power | and in His providence and power | местоимение о Боге |
+| r200 | in conformity with his saying | in conformity with His saying | местоимение о Боге |
 
 ## Итальянский текст
 

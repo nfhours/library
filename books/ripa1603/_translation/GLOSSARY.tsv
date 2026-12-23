@@ -25,7 +25,7 @@ Christoforo Landino, Cristoforo Landini	Кристофоро Ландино	Cris
 Marc'Antonio Cataldi	Марк Антонио Катальди	Marcantonio Cataldi	Marcantonio Cataldi	автор сонетов	авторы	ripa1603
 Gio. Zaratino Castellini, Giouan Zarattino Castellini	Джованни Заратино Кастеллини	Giovanni Zaratino Castellini	Giovanni Zaratino Castellini	друг Рипы	авторы	ripa1603
 Giouan Buondelmonte	Джован Буондельмонте	Giovan Buondelmonte	Giovan Buondelmonte	автор сонетов	авторы	ripa1603
-Ignatio Danti, Egnatio Danti	Иньяцио Данти	Ignazio Danti	Ignazio Danti	епископ Алатри, математик	авторы	ripa1603
+Ignatio Danti, Egnatio Danti, Ignatio	Иньяцио Данти	Ignazio Danti	Ignazio Danti	епископ Алатри, математик	авторы	ripa1603
 Cesare Caporali, Cesare Caporale	Чезаре Капорали	Cesare Caporali	Cesare Caporali	автор	авторы	ripa1603
 Francesco Bonauentura	Франческо Бонавентура	Francesco Bonaventura	Francesco Bonaventura	автор стихов	авторы	ripa1603
 Luigi Tansillo	Луиджи Тансилло	Luigi Tansillo	Luigi Tansillo	автор	авторы	ripa1603
@@ -109,7 +109,7 @@ Ezechiele, Ezechielle	Иезекииль	Ezekiel	Ézéchiel		авторы	ripa16
 Christo Signor Nostro, Christo N.S.	Христос, Господь наш	Christ our Lord	Christ Notre-Seigneur		авторы	ripa1603
 Eneide	«Энеида»	Aeneid	Énéide	Вергилий	сочинения	ripa1603
 Georgica, Georg.	«Георгики»	Georgics	Géorgiques	Вергилий	сочинения	ripa1603
-Buccolica, Egloga	«Буколики», эклога	Bucolics, eclogue	Bucoliques, églogue	Вергилий	сочинения	ripa1603
+Buccolica, Boccolica, Egloga	«Буколики», эклога	Eclogues, eclogue	Bucoliques, églogue	Вергилий (r45, r214, r243); одна эклога — Eclogue 2 / l'églogue 2	сочинения	ripa1603
 Metamorfosi, Metamorf., Metham.	«Метаморфозы»	Metamorphoses	Métamorphoses	Овидий	сочинения	ripa1603
 Fasti	«Фасты»	Fasti	Fastes	Овидий	сочинения	ripa1603
 De Ponto	«Письма с Понта»	Letters from Pontus	Pontiques	Овидий	сочинения	ripa1603
@@ -125,7 +125,7 @@ Ethica, Etica	«Этика»	Ethics	Éthique	Аристотель	сочинен
 Rettorica, Rhetorica	«Риторика»	Rhetoric	Rhétorique	сочинение; как наука – риторика	сочинения	ripa1603
 Fisonomia, de Fisonomia	«Физиогномика»	Physiognomy	Physiognomonie	Аристотель (приписывается)	сочинения	ripa1603
 Politica, Pol.	«Политика»	Politics	Politique	Аристотель	сочинения	ripa1603
-Poetica	«Поэтика»	Poetics	Poétique		сочинения	ripa1603
+Poetica	«Поэтика»	Poetics	Poétique	Аристотель, Скалигер; у Горация — Art of Poetry / Art poétique (строка «Poetica (Horatio)»)	сочинения	ripa1603
 Topica	«Топика»	Topics	Topiques		сочинения	ripa1603
 Tusculane	«Тускуланские беседы»	Tusculan Disputations	Tusculanes	Цицерон	сочинения	ripa1603
 De Diuinatione	«О дивинации»	On Divination	De la divination	Цицерон	сочинения	ripa1603
@@ -733,7 +733,6 @@ Ennosigeo	Эннозигей	Ennosigaeus	Ennosigée	«сотрясатель з�
 Eolo	Эол	Aeolus	Éole		бог	cartari
 Borea	Борей	Boreas	Borée	он же Аквилон, Трамонтана	бог	cartari
 Aquilone	Аквилон	Aquilo	Aquilon		бог	cartari
-Austro	Аустр	Auster	Auster	южный ветер; он же Нот, Остр	бог	cartari
 Noto	Нот	Notus	Notus		бог	cartari
 Ostro	Остр	Ostro	Ostro	морское название южного ветра	бог	cartari
 Leuante	Левант	Levante	Levant	восточный ветер у моряков	бог	cartari
@@ -1409,7 +1408,7 @@ Morali (di S. Gregorio)	«Моралии»	Moralia	Morales	Григорий Ве
 de corona Militis	«О венке воина»	De corona militis	De la couronne du soldat	Тертуллиан (r12)	сочинения	ripa1603
 de benef.	«О благодеяниях»	De beneficiis	Des bienfaits	Сенека (r2)	сочинения	ripa1603
 de ira	«О гневе»	De ira	De la colère	Сенека (r16)	сочинения	ripa1603
-Stilicon. laudem	«Похвала Стилихону»	In Praise of Stilicho	Éloge de Stilicon	Клавдиан (r16)	сочинения	ripa1603
+Stilicon. laudem, Laudi di Stilicone, in Stilicon laudem, In Stilicon.	«Похвала Стилихону»	In Praise of Stilicho	Éloge de Stilicon	Клавдиан (r16, r42, r430, r472)	сочинения	ripa1603
 Arte amandi, de arte amandi	«Наука любви»	The Art of Love	L’Art d’aimer	Овидий (r18, b02)	сочинения	ripa1603
 Trionfo del tempo	«Триумф Времени»	Triumph of Time	Triomphe du Temps	Петрарка (r27)	сочинения	ripa1603
 Soliloquij	«Монологи»	Soliloquies	Soliloques	(r2)	сочинения	ripa1603
@@ -1435,7 +1434,6 @@ Cardinal d'Augusta	кардинал Аугсбургский	Cardinal of Augsbur
 Trifone Grammatico	Трифон, греческий грамматик	Tryphon the grammarian	Tryphon le grammairien	(r54)	автор	ripa1603
 S. Giouan Chrisostomo	святой Иоанн Златоуст	Saint John Chrysostom	saint Jean Chrysostome	(r54)	автор	ripa1603
 Historie de gl'animali	«История животных»	History of Animals	Histoire des animaux	Аристотель (r41)	сочинения	ripa1603
-Boccolica	«Буколики»	Eclogues	Bucoliques	Вергилий (r45)	сочинения	ripa1603
 Epistole (Horatio)	«Послания»	Epistles	Épîtres	Гораций (r42)	сочинения	ripa1603
 Ode (Horatio)	«Оды»	Odes	Odes	Гораций (r42)	сочинения	ripa1603
 Tipheo	Тифей	Typhoeus	Typhée	великан (r61)	герой	ripa1603
@@ -1489,7 +1487,7 @@ Pier Leone Casella	Пьер Леоне Казелла	Pier Leone Casella	Pier Le
 de gradibus superbiae	«О степенях гордости»	On the Steps of Humility and Pride	Des degrés de l'orgueil	сочинение святого Бернарда	сочинения	ripa1603
 Formione	«Формион»	Phormio	Phormion	комедия Теренция	сочинения	ripa1603
 Captiui	«Пленники»	The Captives	Les Captifs	комедия Плавта	сочинения	ripa1603
-stocco	шпага	estoc	estoc	колющее оружие; spada – «меч»	предметы	ripa1603
+stocco	шпага	rapier	estoc	колющее оружие; spada – «меч» (EN rapier, FR estoc — решение владельца, этап 3б)	предметы	ripa1603
 ardiolo	цапля	heron	héron	лат. ardeola; та же птица в «Infamia» (0248), с пометой	животные	ripa1603
 Tobia (слепой отец)	Товит	Tobit	Tobit	слепой отец; сын – Товия	библейские	ripa1603
 stimolo	стрекало	goad	aiguillon	stimulos в латинских стихах – тоже «стрекала»	предметы	ripa1603
@@ -1602,7 +1600,6 @@ Teogonia	«Теогония»	Theogony	Théogonie	Гесиод	сочинени�
 fanciulla	девочка	girl	fillette	как fanciullo – «мальчик»	термины	ripa1603
 regolo	линейка	ruler	règle	ср. regolo Lesbio – «лесбосское правило»	предметы	ripa1603
 Taurisio	Таурисий	Taurisius	Taurisius	у Пьерио	авторы	ripa1603
-fasci consolari	консульские фасции	consular fasces	faisceaux consulaires		предметы	ripa1603
 stationi	дни стаций	station days	stations	римские стационные богослужения	термины	ripa1603
 Incurabili (S. Giacomo de gl')	Сан-Джакомо дельи Инкурабили	San Giacomo degli Incurabili	San Giacomo degli Incurabili	церковь и больница в Риме	места	ripa1603
 Arco di Camigliano	Арка Камильяно	Arco di Camigliano	arc de Camigliano	площадь названа по арке	места	ripa1603
@@ -2039,7 +2036,6 @@ rubicondo	красный (густо-красный)		d'un rouge vif	fr: couleur
 cauolo	капуста		chou	fr: chou pommé, sur lequel la figure pose le pied	термин	ripa1603-enfr
 fauo di mele	медовая сота		rayon de miel	fr: favo, alvéoles de cire pleines de miel	термин	ripa1603-enfr
 Tisifon		Tisiphone		en: одна из Эриний	термин	ripa1603-enfr
-Claudiano, in Stilicon laudem			Claudien, Éloge de Stilicon	fr: œuvre de Claudien	термин	ripa1603-enfr
 Ouidio de Arte amandi		The Art of Love		en: Ovid, Ars amatoria (в словаре есть)	термин	ripa1603-enfr
 scapigliata	растрёпана	dishevelled	échevelée	fr: cheveux dénoués	термин	ripa1603-enfr
 pomi granati (fiori di)			fleurs de grenadier	fr: fleurs du grenadier	термин	ripa1603-enfr
@@ -2118,7 +2114,7 @@ bastone	жезл	stick	bâton	fr: attribut	термин	ripa1603-enfr
 spetie intelligibili			espèces intelligibles	fr: terme scolastique	термин	ripa1603-enfr
 cornetto da sonar di musica	музыкальный рожок	cornett for playing music	cornet (instrument de musique)	en: музыкальный рожок; fr: cornet pour jouer de la musique	термин	ripa1603-enfr
 Gioseffo (patriarca)	Иосиф	Joseph	Joseph	библейский Иосиф (сон фараона, r88); не Иосиф Флавий	имя	ripa1603-enfr
-Poetica (Horatio)		Art of Poetry	Poétique	en: Horace's Ars poetica; Ripa prints "Poetica"; fr: œuvre d'Horace, même mot que pour Scaliger	термин	ripa1603-enfr
+Poetica (Horatio)	«Поэтика»	Art of Poetry	Art poétique	Гораций, Ars poetica; у Рипы «Poetica» (r100, r261, r424)	термин	ripa1603-enfr
 comedia togata, pretestata	комедия тогатная, претекстатная	togata or praetexta comedy	comédie togata, prétexte	en: Roman comedies of citizens' life; fr: comédies romaines de la vie des citoyens	термин	ripa1603-enfr
 S. Gio: Grisostomo	святой Иоанн Златоуст	Saint John Chrysostom	saint Jean Chrysostome	en: author of the book on compunction; fr: auteur du livre sur la componction du cœur	термин	ripa1603-enfr
 de compunct. cord.		On Compunction of the Heart		en: title given in full; the abbreviation is plain	термин	ripa1603-enfr
@@ -2379,7 +2375,6 @@ Pausania, lib. della Grecia	Павсаний, книга о Греции		Pausan
 Preparatione Euangelica			Préparation évangélique	fr: œuvre d'Eusèbe	термин	ripa1603-enfr
 Hinnedi, Ninnedi		Hymnids		en: nymphs of meadows and flowers (Boccaccio); printed Hinnedi / Ninnedi	термин	ripa1603-enfr
 Commentatore d'Apollonio	комментатор Аполлония	Commentator on Apollonius		en: unnamed	термин	ripa1603-enfr
-Laudi di Stilicone	«Похвала Стилихону»	Praises of Stilicho	Éloge de Stilicon	en: work of Claudian; fr: selon le dictionnaire	термин	ripa1603-enfr
 chiocchiole			escargots de mer	fr: chiocciole marine	термин	ripa1603-enfr
 Orione		Orion		en: constellation	термин	ripa1603-enfr
 Pleiade		the Pleiades		en: constellation	термин	ripa1603-enfr
@@ -2397,7 +2392,6 @@ torselli, torsegli		trussels		en: upper coin dies, with pile (lower die); “ins
 pile		piles		en: lower coin dies	термин	ripa1603-enfr
 nottole		owls		en: Plutarch's owls of Athenian coinage, so “owls” rather than “bats”	термин	ripa1603-enfr
 pila	нижний штемпель		pile	fr: coin inférieur (dormant) pour frapper la monnaie	термин	ripa1603-enfr
-Claudiano, lib.2 In Stilicon.		Claudian, In Praise of Stilicho (book 2)		en: Claudian's In Stilichonem	термин	ripa1603-enfr
 ad Vercellen.			Ad Vercellen.	fr: abréviation de l'italien conservée telle quelle (lettre de saint Ambroise aux Vercellois), non développée	термин	ripa1603-enfr
 De vilitate conditionis humanæ			De la misère de la condition humaine	fr: traité d'Innocent III	термин	ripa1603-enfr
 Secunda secundæ			la Secunda secundæ	fr: partie de la Somme théologique de saint Thomas	термин	ripa1603-enfr
@@ -2480,3 +2474,5 @@ Tebaide	«Фиваида»	Thebaid	Thébaïde	en: work of Statius; fr: poème de
 Prouerbio	пословица	proverb	proverbe	fr: « Fumantem vrsi nasum ne tetigeris »	термин	ripa1603-enfr
 Elcio, elce		holm oak		en: Quercus ilex, отличается от quercia (oak)	термин	ripa1603-enfr
 elce, elcio			yeuse	fr: arbre peint sur le bouclier (« Elcio » dans le texte)	термин	ripa1603-enfr
+Claudiano, in Stilicon laudem			Claudien, Éloge de Stilicon	fr: œuvre de Claudien	термин	ripa1603-enfr
+Claudiano, lib.2 In Stilicon.		Claudian, In Praise of Stilicho (book 2)		en: Claudian's In Stilichonem	термин	ripa1603-enfr

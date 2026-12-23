@@ -123,6 +123,15 @@
 | статья | было | стало | почему |
 |---|---|---|---|
 | r136 | / (L'Arioste) | / (l'Arioste) | строка автора — «(l'Arioste)» со строчной (решения проходов 3–4) |
+| r49 | de ce vrai éternel qui resplendit au Ciel. | de ce vrai éternel qui resplendit au ciel. | прописная по RU |
+| r49 | les étoiles furent les notes, et le Ciel le papier. | les étoiles furent les notes, et le ciel le papier. | прописная по RU |
+| r49 | la première beauté ne faisant qu'un avec lui. | la première beauté ne faisant qu'un avec Lui. | местоимение о Боге |
+| r49 | par sa bonté, à ses créatures, | par Sa bonté, à Ses créatures, | местоимение о Боге |
+| r49 | comme des temples qui lui sont consacrés, où | comme des temples qui Lui sont consacrés, où | местоимение о Боге |
+| r49 | et de ce qu'il exprima en l'imaginant | et de ce qu'Il exprima en l'imaginant | местоимение о Боге |
+| r136 | par l'aube qui apparaît à l'Orient. | par l'aube qui apparaît à l'orient. | прописная по RU |
+| r136 | a coutume de venir d'Orient devant le Soleil. | a coutume de venir d'orient devant le Soleil. | прописная по RU |
+| r345 | très enclin à l'Ire, | très enclin à l'ire, | прописная по RU |
 
 ## Итальянский текст
 

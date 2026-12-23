@@ -184,6 +184,7 @@
 | r370 | person toward whom | person towards whom | towards (проходы 1–2: toward 0) |
 | r371 | «Metodico»: | “Metodico”: | EN-пометы: итальянские слова в “ ” |
 | r372 | «questo hà più bianco»: | “questo hà più bianco”: | EN-пометы: “ ” |
+| r371 | liberty being an absolute possession | Liberty being an absolute possession | прописная по RU |
 
 ## Итальянский текст
 

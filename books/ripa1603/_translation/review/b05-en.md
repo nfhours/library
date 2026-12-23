@@ -273,8 +273,27 @@
 
 | статья | было | стало | почему |
 |---|---|---|---|
+| r149 | with an estoc in her right hand | with a rapier in her right hand | stocco = rapier (решение владельца 6) |
+| r149 | The estoc with two points | The rapier with two points | stocco = rapier |
+| r149 | which is particularly required in Dialectic. | which is particularly required in dialectic. | прописная по RU |
+| r149 | Clitomachus likened Dialectic to the Moon | Clitomachus likened dialectic to the Moon | прописная по RU |
+| r149 | And so it is called Dialectic, which means dispute. | And so it is called dialectic, which means dispute. | прописная по RU |
 | r159 | of St Jerome and St Cyprian | of Saint Jerome and Saint Cyprian | Saint вместо St (словарь S. Girolamo = Saint Jerome) |
+| r157 | So Christ our Lord, when he was transfigured | So Christ our Lord, when He was transfigured | местоимение о Боге |
+| r162 | And reasonably Learning is likened to a flame | And reasonably learning is likened to a flame | прописная по RU |
+| r162 | which is an ornament of Learning. | which is an ornament of learning. | прописная по RU |
+| r162 | great quantity of dew from Heaven denotes | great quantity of dew from heaven denotes | прописная по RU |
+| r165 | says that it signifies Almsgiving. | says that it signifies almsgiving. | прописная по RU |
+| r165 | Rather he promises, and truly gives, | Rather He promises, and truly gives, | местоимение о Боге |
+| r166 | The Four Elements, from whose composition | The four elements, from whose composition | прописная по RU |
+| r166 | And these four Elements will be well | And these four elements will be well | прописная по RU |
+| r166 | that is, King and rich Lord of the earth | that is, king and rich lord of the earth | прописная по RU |
+| r167 | above which is a resplendent Sun. | above which is a resplendent sun. | солнце на изображении — строчными (правило 8; RU выровнен) |
 | r170 | and guide the sea, whence around you sit [?2] | and guide the sea, where around you sit [?2] | RULES И: без архаизмов (whence) |
+| r169 | Doris, Galatea, the Naiads and other names | Doris, Galatea, the naiads and other names | прописная по RU |
+| r170 | and the stones in the body of the Earth, | and the stones in the body of the earth, | прописная по RU |
+| r170 | which also signify the two Poles. | which also signify the two poles. | прописная по RU |
+| r170 | world between one Pole and the other | world between one pole and the other | прописная по RU |
 
 ## Итальянский текст
 

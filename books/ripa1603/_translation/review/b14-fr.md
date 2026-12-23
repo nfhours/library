@@ -185,9 +185,39 @@
 
 | статья | было | стало | почему |
 |---|---|---|---|
+| r399 | de même que la vierge est stérile | de même que la Vierge est stérile | прописная по RU (знак зодиака) |
+| r399 | Il tient dans la main droite le capricorne, | Il tient dans la main droite le Capricorne, | прописная по RU (знак зодиака) |
+| r399 | Par le capricorne, signe céleste | Par le Capricorne, signe céleste | прописная по RU (знак зодиака) |
+| r399 | Il est appelé capricorne parce que | Il est appelé Capricorne parce que | прописная по RU (знак зодиака) |
 | r400 | il y aura une vache qui paît | il y a une vache qui paît | описание фигуры — настоящее время (RULES И3.11); EN «there is» |
 | r400 | dans toutes les Écritures saintes | dans toute l'Écriture sainte | Écriture sainte в единственном числе (11 мест корпуса; r406, r412) |
+| r403 | un bâton, en posture menaçante. | un bâton, dans une attitude menaçante. | in atto minaccievole — поза |
+| r407 | qui tient les pieds en posture de fermeté | qui tient les pieds dans l'attitude de la fermeté | in atto di — поза |
+| r400 | accusé devant le Peuple | accusé devant le peuple | прописная по RU |
+| r401 | on a la définition du mois, qui | on a la définition du Mois, qui | прописная по RU |
+| r406 | signifient l'inclination à la miséricorde | signifient l'inclination à la Miséricorde | прописная по RU |
+| r406 | le vrai symbole de la miséricorde dans | le vrai symbole de la Miséricorde dans | прописная по RU |
+| r406 | dénote que la miséricorde est à la manière | dénote que la Miséricorde est à la manière | прописная по RU |
+| r406 | qui est la vraie miséricorde et qui | qui est la vraie Miséricorde et qui | прописная по RU |
+| r407 | qui regardent vers le Ciel, la barbe | qui regardent vers le ciel, la barbe | строчная: ciel вне устойчивых выражений, как в RU |
+| r407 | ces cornes tournées vers le Ciel montrent | ces cornes tournées vers le ciel montrent | строчная: ciel вне устойчивых выражений, как в RU |
+| r407 | au-dessus des autres Éléments | au-dessus des autres éléments | прописная по RU |
+| r407 | que les deux Éléments supérieurs | que les deux éléments supérieurs | прописная по RU |
+| r407 | dénote les quatre Éléments | dénote les quatre éléments | прописная по RU |
+| r407 | signifie le Ciel et son mouvement circulaire | signifie le ciel et son mouvement circulaire | строчная: ciel вне устойчивых выражений (RU «Небо» — см. журнал) |
+| r407 | ils entendaient les étoiles du Monde | ils entendaient les étoiles du monde | прописная по RU |
+| r407 | opérant chaque année un changement dans le Monde | opérant chaque année un changement dans le monde | прописная по RU |
+| r407 | gouvernées dans le Monde par la providence divine | gouvernées dans le monde par la providence divine | прописная по RU |
 | r408 | puissants princes du Monde, | puissants princes du monde, | строчная (вне статьи «Monde») |
+| r408 | L'une des parties principales du Monde. | L'une des parties principales du monde. | прописная по RU |
+| r408 | première et principale partie du Monde | première et principale partie du monde | прописная по RU |
+| r408 | que l'autre partie du Monde. | que l'autre partie du monde. | прописная по RU |
+| r408 | supérieure et reine de tout le Monde. | supérieure et reine du monde entier. | прописная по RU |
+| r409 | L'Asie est la moitié du Monde | L'Asie est la moitié du monde | прописная по RU |
+| r409 | la division de la Cosmographie, elle n'est que la troisième partie de ce Monde. | la division de la cosmographie, elle n'est que la troisième partie de ce monde. | прописная по RU |
+| r410 | l'une des quatre parties du Monde, est appelée | l'une des quatre parties du monde, est appelée | прописная по RU |
+| r410 | éprise du Soleil | éprise du soleil | прописная по RU |
+| r411 | les Tables des quatre parties du Monde | les Tables des quatre parties du monde | прописная по RU |
 
 ## Итальянский текст
 

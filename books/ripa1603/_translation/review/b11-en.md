@@ -154,6 +154,9 @@
 |---|---|---|---|
 | r349 | worship of Christ Our Lord | worship of Christ our Lord | Christ our Lord — 19 мест корпуса, Our — 1 |
 | r347 | у Рипы «Timeo» | у Рипы “Timeo” | в en/ нет « » (как проход 2) |
+| r347 | Italy is Lady and Queen of the whole world | Italy is lady and queen of the whole world | прописная по RU |
+| r349 | has his People offer | has his people offer | прописная по RU |
+| r349 | actions of singular Charity and of rare example of his Holiness | actions of singular charity and of rare example of his holiness | прописная по RU |
 | r352 | translated “there ... are found” | translated “there … are found” | многоточие одним знаком …, как в корпусе (12 мест) |
 | r351 | Saturn’s hav | Saturn's hav | апостроф ' (проход 3) |
 | r351 | Saturn’s fir | Saturn's fir | апостроф ' (проход 3) |
@@ -161,6 +164,8 @@
 | r352 | acchus’s sid | acchus's sid | апостроф ' (проход 3) |
 | r352 |  Ceres’s, ar |  Ceres's, ar | апостроф ' (проход 3) |
 | r352 | e city’s gen | e city's gen | апостроф ' (проход 3) |
+| r350 | On one side are the Twins, who hold | On one side are the twins, who hold | прописная по RU (gemelli — близнецы, не знак) |
+| r350 | the cornucopia be held by the Twins | the cornucopia be held by the twins | прописная по RU (gemelli — близнецы, не знак) |
 | r355 | «come ella à tutto il paese» | “come ella à tutto il paese” | пометы EN: итальянские слова в “ ” (RULES, сквозная проверка 2) |
 | r356 | «aut vt Straboni placet» | “aut vt Straboni placet” | пометы EN: итальянские слова в “ ” (RULES, сквозная проверка 2) |
 

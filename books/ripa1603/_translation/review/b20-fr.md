@@ -281,16 +281,40 @@
 | статья | было | стало | почему |
 |---|---|---|---|
 | r595 | le Christ notre Seigneur, ni | le Christ Notre-Seigneur, ni | то же |
+| r594 | les possède parfaitement en lui-même. | les possède parfaitement en Lui-même. | местоимение о Боге |
+| r595 | ni la faveur de sa grâce. | ni la faveur de Sa grâce. | местоимение о Боге |
+| r584 | Cette figure est en posture de revenir en arrière | Cette figure est dans l'attitude de revenir en arrière | in atto di — поза |
+| r584 | Il est en posture de revenir en arrière | Il est dans l'attitude de revenir en arrière | in atto di — поза |
+| r588 | ce bras en avant en posture de garde | ce bras en avant dans l'attitude de la garde | in atto di — поза |
+| r588 | une épée nue en posture de frapper | une épée nue dans l'attitude de frapper | in atto di — поза |
+| r588 | avec l'épée en posture de frapper | avec l'épée dans l'attitude de frapper | in atto di — поза |
+| r585 | ou bien parce que le Capricorne a coutume de gravir | ou bien parce que le capricorne a coutume de gravir | прописная по RU |
+| r587 | entre le sort et la fortune, c'est pourquoi | entre le sort et la Fortune, c'est pourquoi | прописная по RU |
+| r586 | décrivant le sommeil qui fit tomber Palinure | décrivant le Sommeil qui fit tomber Palinure | прописная: Сон (бог) у Вергилия; в RU строчная — ошибка RU, см. журнал |
+| r588 | au deuxième des Cinq derniers chants, parle | au deuxième des cinq derniers chants, parle | прописная по RU |
+| r590 | La Subtilité a de la ressemblance avec la prudence | La subtilité a de la ressemblance avec la prudence | прописная по RU |
+| r590 | dans le corps des Bienheureux, pénètre | dans le corps des bienheureux, pénètre | прописная по RU |
+| r594 | saint Jérôme dans la 5e Épître, | saint Jérôme dans la 5e épître, | прописная по RU |
 | r598 | [7] §Printemps | [7] §Le Printemps | повторный § = название по таблице, как [1] |
 | r599 | [9] §Été | [9] §L'Esté | повторный § = название по таблице, как [1] |
 | r600 | [8] §Automne | [8] §L'Automne | повторный § = название по таблице, как [1] |
 | r601 | [7] §Hiver | [7] §L'Hyver | повторный § = название по таблице, как [1] |
 | r597 | §Les saisons. Comment elles furent représentées | §Les saisons. Comme elles furent représentées | «Come rappresentate» = «как», не «каким образом» (EN «As represented») |
+| r596 | en Dieu lui-même, qui a dit de sa propre bouche | en Dieu Lui-même, qui a dit de Sa propre bouche | местоимение о Боге |
+| r602 | passaient pour ses ennemies | passaient pour Ses ennemies | местоимение о Боге |
+| r603 | Elle a dans une main la Lune, parce que les fous | Elle a dans une main la lune, parce que les fous | прописная по RU |
 | r609 | où est peinte un compas | où est peint un compas | согласование: un compas (м. р.) |
 | r613 | « à gli orecchi, ò il cuore, vedendo » : la syntaxe est peu claire (qui voit : la jeune fille, ou la persuasion ?) ; rendu au plus près. | « à gli orecchi, ò il cuore, vedendo » : la syntaxe est peu claire (qui voit : la jeune fille, ou la persuasion ?) ; rendu au plus près. | NBSP U+00A0 внутри « » и перед : ; ? в помете (И2.5) |
 | r614 | « che le sia con facilità ordinate » : le sujet et l'accord (sia / ordinate) sont peu clairs ; rendu au plus près. | « che le sia con facilità ordinate » : le sujet et l'accord (sia / ordinate) sont peu clairs ; rendu au plus près. | NBSP U+00A0 внутри « » и перед : ; ? в помете (И2.5) |
 | r615 | « Per costui pur che l'huom, il ver dispregge » : le sens de ce vers est obscur (« pourvu que » ? « dispregge » = dédaigne ?) ; rendu au plus près. | « Per costui pur che l'huom, il ver dispregge » : le sens de ce vers est obscur (« pourvu que » ? « dispregge » = dédaigne ?) ; rendu au plus près. | NBSP U+00A0 внутри « » и перед : ; ? в помете (И2.5) |
 | r616 | « impetus ire animai » : imprimé « ire », le sens demande « ipse » (« impetus ipse animai »). | « impetus ire animai » : imprimé « ire », le sens demande « ipse » (« impetus ipse animai »). | NBSP U+00A0 внутри « » и перед : ; ? в помете (И2.5) |
+| r609 | (comme en r331) | (comme dans l'article « Inquiétude de l'âme ») | пояснение к °: без служебных ссылок (этап 3б, п. 3) |
+| r611 | est placée là-haut dans le Ciel, très haut | est placée là-haut dans le ciel, très haut | прописная по RU |
+| r614 | avec l'un, plus jeune, le Ciel, avec l'autre | avec l'un, plus jeune, le ciel, avec l'autre | прописная по RU |
+| r614 | elle regarde le Ciel et la terre montrent | elle regarde le ciel et la terre montrent | прописная по RU |
+| r614 | Elle est assise sur le Ciel étoilé, | Elle est assise sur le ciel étoilé, | прописная по RU |
+| r615 | donner à la terreur le visage de cet animal | donner à la Terreur le visage de cet animal | прописная по RU |
+| r615 | il choisit / la Terreur et l'envoie | il choisit / la terreur et l'envoie | прописная по RU |
 
 ## Итальянский текст
 

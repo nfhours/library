@@ -286,9 +286,35 @@
 | r586 | in Book 5 of | in book 5 of | book N строчными (корпус: book N 371, Book N — только здесь; проход 1) |
 | r592 | says in Book 55 | says in book 55 | book N строчными (корпус: book N 371, Book N — только здесь; проход 1) |
 | r594 | says in Epistle 5 | says in epistle 5 | строчная, как book/chapter (r16 «epistle 105») |
+| r594 | possesses them perfectly in himself. | possesses them perfectly in Himself. | местоимение о Боге |
+| r595 | and the favour of his grace. | and the favour of His grace. | местоимение о Боге |
+| r585 | or because Capricorn is accustomed to climb mountains | or because capricorn is accustomed to climb mountains | прописная по RU |
+| r587 | made between lot and fortune, and so | made between lot and Fortune, and so | прописная по RU |
+| r588 | in the second of the last five Cantos, speaks | in the second of the last five cantos, speaks | прописная по RU |
+| r590 | in the bodies of the Blessed, penetrates | in the bodies of the blessed, penetrates | прописная по RU |
+| r592 | this inscription: “P. R.” (“Roman People”) | this inscription: “P. R.” (“Roman people”) | прописная по RU |
 | r601 | says in Ode 9 of the first book | says in ode 9 of the first book | строчная, как r353, r424, r598 (ode N) |
+| r596 | and in God himself, who said with his own mouth | and in God Himself, who said with His own mouth | местоимение о Боге |
+| r602 | believed to be his enemies | believed to be His enemies | местоимение о Боге |
+| r598 | a girl because Spring is called the infancy | a girl because spring is called the infancy | прописная по RU |
+| r598 | is also depicted for Spring, and Ovid, describing Spring, says | is also depicted for spring, and Ovid, describing spring, says | прописная по RU |
+| r599 | robust appearance because Summer is called the youth | robust appearance because summer is called the youth | прописная по RU |
+| r599 | used to depict, for Summer, Ceres in the dress | used to depict, for summer, Ceres in the dress | прописная по RU |
+| r600 | because the season of Autumn is called the manhood | because the season of autumn is called the manhood | прописная по RU |
+| r600 | richly dressed because Autumn is richer than | richly dressed because autumn is richer than | прописная по RU |
+| r600 | various fruits signify that Autumn is most abundant | various fruits signify that autumn is most abundant | прописная по RU |
+| r600 | may also be represented for Autumn, with the tiger | may also be represented for autumn, with the tiger | прописная по RU |
+| r601 | and wrinkled because Winter is called the old age | and wrinkled because winter is called the old age | прописная по RU |
+| r601 | after the many labours of Summer and the riches | after the many labours of summer and the riches | прописная по RU |
+| r601 | Ovid too, depicting Winter, says thus | Ovid too, depicting winter, says thus | прописная по RU |
+| r601 | is also depicted for Winter, as also Aeolus | is also depicted for winter, as also Aeolus | прописная по RU |
+| r601 | which are more frequent in Winter than at other times | which are more frequent in winter than at other times | прописная по RU |
+| r603 | In one hand she has the Moon, because madmen | In one hand she has the moon, because madmen | прописная по RU |
+| r606 | at which time the Senators with their wives | at which time the senators with their wives | прописная по RU |
 | r614 | as St Augustine said to Volusian | as Saint Augustine said to Volusian | EN Saint, не St (решение прохода 1, словарь) |
 | r614 | addressee of St Augustine | addressee of Saint Augustine | EN Saint, не St (решение прохода 1, словарь) — в «Новых терминах» |
+| r609 | In [15] “lo tempo” | In paragraph 15 “lo tempo” | пояснение к °: без служебных ссылок (этап 3б, п. 3) |
+| r615 | used to give terror the face of this animal | used to give Terror the face of this animal | прописная по RU |
 
 ## Итальянский текст
 

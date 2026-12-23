@@ -132,11 +132,19 @@
 | r136 | call me back to weeping. (Filippo Alberti) | call me back to weeping. / (Filippo Alberti) | строка автора после стихов — «/ (Автор)» (И4.16; так во всём корпусе и во FR этого абзаца); в пилотных статьях пропущен « / » |
 | r184 | gathered and true. (Petrarch) | gathered and true. / (Petrarch) | строка автора после стихов — «/ (Автор)» (И4.16; так во всём корпусе и во FR этого абзаца); в пилотных статьях пропущен « / » |
 | r184 | usually changes everything. (Petrarch) | usually changes everything. / (Petrarch) | строка автора после стихов — «/ (Автор)» (И4.16; так во всём корпусе и во FR этого абзаца); в пилотных статьях пропущен « / » |
+| r49 | the first beauty being one thing with him. | the first beauty being one thing with Him. | местоимение о Боге |
+| r49 | through his benevolence, to his creatures, | through His benevolence, to His creatures, | местоимение о Боге |
+| r49 | as it were temples sacred to him, where profound | as it were temples sacred to Him, where profound | местоимение о Боге |
+| r49 | and of all that he expressed in imagining | and of all that He expressed in imagining | местоимение о Боге |
+| r136 | by the dawn that appears in the East. | by the dawn that appears in the east. | прописная по RU |
+| r136 | usually comes from the East before the Sun. | usually comes from the east before the Sun. | прописная по RU |
+| r184 | represents to us the heavens, | represents to us Heaven, | прописная по RU |
 | r188 | as of the true she is a tenacious messenger. | as of the true she is a tenacious messenger. / (Virgil) | нет строки автора в [3], а во FR есть «/ (Virgile)»; автор назван в [2] («Virgil described her»), как r180 [7], r181 [4] (решение прохода 2) |
 | r345 | See Pierio, Book 11. | See Pierio, book 11. | «book N» строчными (проходы 1, 4; 60+ мест корпуса); FR «livre» |
 | r345 | Statius, in Book 7 of | Statius, in book 7 of | «book N» строчными (проходы 1, 4; 60+ мест корпуса); FR «livre» |
 | r345 | Martial in Book 1 of | Martial in book 1 of | «book N» строчными (проходы 1, 4; 60+ мест корпуса); FR «livre» |
 | r345 | See Pierio Valeriano, Book 6. | See Pierio Valeriano, book 6. | «book N» строчными (проходы 1, 4; 60+ мест корпуса); FR «livre» |
+| r345 | most inclined to Wrath, | most inclined to wrath, | прописная по RU |
 
 ## Итальянский текст
 

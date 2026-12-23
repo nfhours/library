@@ -118,6 +118,11 @@
 | r655 | [5] telle que la représentaient les Romains. | [5] Telle que la représentaient les Romains. | то же, что r654 [24]; EN «As depicted by the Romans.» |
 | r654 | et de la gauche une palme | et dans la gauche une palme | *nella sinistra vna palma* — «dans la» (И3.10; проходы 1–4); «de la main droite» = *con la destra mano*, верно |
 | r655 | (« Par décret du Sénat ») | (« par décret du Sénat ») | перевод «S. C.» — со строчной, как r109, r184, r463, r515 и EN (решение прохода 4) |
+| r650 | jouir de Dieu et le connaître | jouir de Dieu et Le connaître | местоимение о Боге |
+| r662 | toute cette journée sa doctrine. | toute cette journée Sa doctrine. | местоимение о Боге |
+| r662 | parce que là où il nous frappe | parce que là où Il nous frappe | местоимение о Боге |
+| r662 | et là où il fait lumière | et là où Il fait lumière | местоимение о Боге |
+| r656 | l'une plus que l'autre, en acte de vouloir saisir | l'une plus que l'autre, dans l'attitude de vouloir saisir | in atto di — поза |
 
 ## Итальянский текст
 

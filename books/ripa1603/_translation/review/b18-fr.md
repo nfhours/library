@@ -294,9 +294,35 @@
 | r525 | les Anciens | les anciens | anciens строчными (проходы 1–3; EN ancients) |
 | r515 | vient de Dieu » . Et | vient de Dieu ». Et | лишний неразрывный пробел перед точкой |
 | r522 | pris racine . Et | pris racine. Et | лишний неразрывный пробел перед точкой |
+| r515 | Et s'il ne nous pourvoit pas | Et s'Il ne nous pourvoit pas | местоимение о Боге |
+| r519 | selon sa parole : « Soyez purs | selon Sa parole : « Soyez purs | местоимение о Боге |
+| r519 | de la droite elle est en train de saisir une tourterelle | de la droite elle est dans l'attitude de saisir une tourterelle | in atto di — поза |
+| r514 | semblable à celles de l'abondance décrites | semblable à celles de l'Abondance décrites | прописная по RU |
+| r519 | dans le Triomphe de la chasteté | dans le Triomphe de la Chasteté | прописная по RU |
 | r531 | la Secunda secundæ, q. 66, art. 8, | la Secunda secundæ, question 66, article 8, | question/article полностью, как EN и r460, r536 (проход 3 r378) |
 | r528 | les Anciens | les anciens | anciens строчными (проходы 1–3; EN ancients) |
+| r529 | comme en r289 et r306 ; | comme dans les articles « Guerre » et « Infamie » ; | пояснение к °: без служебных ссылок (этап 3б, п. 3) |
+| r528 | Car toute sa doctrine ne fut | Car toute Sa doctrine ne fut | местоимение о Боге |
+| r526 | préparée aux Bienheureux pour | préparée aux bienheureux pour | прописная по RU |
+| r526 | s'appelle communément Repos ; et | s'appelle communément repos ; et | прописная по RU |
+| r528 | doit toujours se conformer au Ciel et avoir | doit toujours se conformer au ciel et avoir | прописная по RU |
+| r528 | celle que nous appelons Raison, qui a son siège | celle que nous appelons raison, qui a son siège | прописная по RU |
+| r528 | de s'élever vers le Ciel et de se rendre | de s'élever vers le ciel et de se rendre | прописная по RU |
+| r535 | dépendent toute la Loi et les Prophètes | dépendent toute la loi et les prophètes | прописная по RU |
+| r535 | Pourquoi appuyée sur la Croix | Pourquoi appuyée sur la croix | прописная по RU |
+| r535 | La Croix est pour moi un repos | La croix est pour moi un repos | прописная по RU |
 | r536 | saint Thomas dans la IIa IIae, à la question | saint Thomas dans la seconde partie de la seconde partie, à la question | «nella 2. della 2. parte» — как EN («the second part of the second part»); форма «IIa IIae» в корпусе нигде больше не встречается |
+| r536 | quelque chose du Christ lui-même, est | quelque chose du Christ Lui-même, est | местоимение о Боге |
+| r536 | mais par lui-même, par sa propre chair et son propre sang | mais par Lui-même, par Sa propre chair et Son propre sang | местоимение о Боге |
+| r536 | principal angle de sa sainte Église | principal angle de Sa sainte Église | местоимение о Боге |
+| r537 | agenouillés en acte de l'adorer | agenouillés en train de l'adorer | in atto di — действие |
+| r543 | un cor, en acte de le sonner. | un cor, en train de le sonner. | in atto di — действие |
+| r536 | lorsque paraît la nouvelle lune, il va | lorsque paraît la nouvelle Lune, il va | прописная по RU |
+| r536 | qualités susdites de Religion, de Prudence, de Justice et de Douceur conviennent | qualités susdites de religion, de prudence, de justice et de douceur conviennent | прописная по RU |
+| r536 | pour ouvrir et fermer le ciel aux hommes | pour ouvrir et fermer le Ciel aux hommes | прописная по RU |
+| r536 | bâti par les saints docteurs sur les pierres | bâti par les saints Docteurs sur les pierres | прописная по RU |
+| r536 | par les quatre évangélistes, écrivains de la Loi | par les quatre Évangélistes, écrivains de la Loi | прописная по RU |
+| r537 | finissent par préparer l'Enfer dans l'autre vie | finissent par préparer l'enfer dans l'autre vie | прописная по RU |
 
 ## Итальянский текст
 

@@ -143,6 +143,10 @@
 | статья | было | стало | почему |
 |---|---|---|---|
 | r654 | for the benefit of the Fatherland. | for the benefit of the fatherland. | нарицательное — строчными (И2.8; «the fatherland» 6 мест корпуса; FR «patrie»), как Princes, Houses, World в проходах 3–4 |
+| r662 | and teaching his doctrine in it | and teaching His doctrine in it | местоимение о Боге |
+| r662 | because where he strikes us there is none | because where He strikes us there is none | местоимение о Боге |
+| r662 | and where he gives light there is none | and where He gives light there is none | местоимение о Боге |
+| r662 | to darken. In his name we must pray | to darken. In His name we must pray | местоимение о Боге |
 
 ## Итальянский текст
 

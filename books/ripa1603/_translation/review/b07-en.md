@@ -304,6 +304,10 @@
 | r219 | «trigesimo» | “trigesimo” | пометы EN: итальянские слова в “ ” (RULES, сквозная проверка 2) |
 | r220 | «lib.1o.» | “lib.1o.” | пометы EN: итальянские слова в “ ” (RULES, сквозная проверка 2) |
 | r223 | «taci» | “taci” | пометы EN: итальянские слова в “ ” (RULES, сквозная проверка 2) |
+| r214 | Virgil well shows in the Bucolics | Virgil well shows in the Eclogues | Вергилий — Eclogues (решение 7) |
+| r205 | the contemplation of him, | the contemplation of Him, | местоимение о Боге |
+| r213 | by the force of the sun without | by the force of the Sun without | прописная: светило (правило 8; в RU строчная) |
+| r213 | while the sun begins to decline | while the Sun begins to decline | прописная: светило (правило 8; в RU строчная) |
 | r229 | \n- [?1] «di mente catto»: unclear; “catto” is probably “cattivo” (wicked) or a misprint; rendered “of wicked mind”. |  | помета снята по проверке: «di mente catto» = mentecatto |
 | r245 | §Fraud, from Ariosto | §Fraud, after Ariosto | остаток заголовка с автором: after, как r190, r311 |
 | r233 | as St Thomas teaches | as Saint Thomas teaches | Saint, не St (сквозная 1, словарь) |
@@ -317,6 +321,15 @@
 | r238 | «sternio» | “sternio” | пометы EN: итальянские слова в “ ” (RULES, сквозная проверка 2) |
 | r240 | «demostrat … vti est» | “demostrat … vti est” | пометы EN: итальянские слова в “ ” (RULES, сквозная проверка 2) |
 | r243 | «ageuolmente bello» | “ageuolmente bello” | пометы EN: итальянские слова в “ ” (RULES, сквозная проверка 2) |
+| r243 | by Virgil in the Bucolics, | by Virgil in the Eclogues, | Вергилий — Eclogues |
+| r229 | equivalent to the life he gave him | equivalent to the life He gave him | местоимение о Боге |
+| r229 | Samson and David the King | Samson and David the king | прописная по RU |
+| r233 | according to what he has ordained | according to what He has ordained | местоимение о Боге |
+| r233 | so fortune is always moving | so Fortune is always moving | прописная по RU |
+| r237 | this prince's Empire | this prince's empire | прописная по RU |
+| r238 | This is that golden Fortune | This is that Golden Fortune | прописная по RU |
+| r238 | and ruled the Empire, | and ruled the empire, | прописная по RU |
+| r245 | For Fraud, or deceit, | For fraud, or deceit, | прописная по RU |
 
 ## Итальянский текст
 

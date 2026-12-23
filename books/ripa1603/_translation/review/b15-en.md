@@ -387,14 +387,33 @@
 |---|---|---|---|
 | r417 | farther down, toward the middle | farther down, towards the middle | towards |
 | r423 | a light wind toward the said swans | a light wind towards the said swans | towards |
+| r412 | in civil life Religion, the Fatherland, fame | in civil life religion, the fatherland, fame | прописная по RU |
+| r423 | devourer of all the Elements | devourer of all the elements | прописная по RU |
 | r430 | book 3 of the Praises of Stilicho | book 3 of In Praise of Stilicho | Клавдиан = In Praise of Stilicho (словарь, r16, r42; решение прохода 1) |
 | r430 | Laudi di Stilicone = Praises of Stilicho | Laudi di Stilicone = In Praise of Stilicho | то же в «Новых терминах» |
+| r424 | Fear Venus, Nymphs, | Fear Venus, nymphs, | прописная по RU |
+| r424 | a winged little Cupid with a torch | a winged little cupid with a torch | прописная по RU |
+| r428 | that the Nymphs of the meadows and of flowers are called Hymnids | that the nymphs of the meadows and of flowers are called hymnids | прописная по RU |
+| r428 | says that such Nymphs are called Napaeae | says that such nymphs are called napaeae | прописная по RU |
+| r429 | The Dryads and Hamadryads are Nymphs of the woods | The dryads and hamadryads are nymphs of the woods | прописная по RU |
+| r429 | they are named Dryads because | they are named dryads because | прописная по RU |
+| r429 | they are called Hamadryads because | they are called hamadryads because | прописная по RU |
+| r429 | as the Commentator on Apollonius | as the commentator on Apollonius | прописная по RU |
+| r429 | when the Nymphs in general were discussed | when the nymphs in general were discussed | прописная по RU |
+| r430 | All the Nymphs of Diana | All the nymphs of Diana | прописная по RU |
+| r430 | there is one of these Nymphs | there is one of these nymphs | прописная по RU |
 | r444 | antiquity of Houses, | antiquity of houses, | строчная (FR «maisons») |
 | r442 | [4] §Necessity. | [4] §Necessity | § без точки в конце |
 | r444 | [5] §Nobility. | [5] §Nobility | § без точки в конце |
 | r444 | [9] §Nobility. | [9] §Nobility | § без точки в конце |
 | r444 | [13] §Nobility. | [13] §Nobility | § без точки в конце |
 | r445 | §The Four Parts of the Night. | §The Four Parts of the Night | § без точки в конце |
+| r437 | a clear and very beautiful Sun, at the foot | a clear and very beautiful sun, at the foot | строчная: солнце как предмет на изображении, как в RU |
+| r437 | and the shining Sun also show | and the shining sun also show | строчная: солнце как предмет на изображении, как в RU |
+| r440 | The full Moon denotes | The full moon denotes | прописная по RU |
+| r441 | because the Comet is in itself frightening | because the comet is in itself frightening | прописная по RU |
+| r441 | because the Comet, as Aristotle writes | because the comet, as Aristotle writes | прописная по RU |
+| r444 | and that Nobility is born of the virtue | and that nobility is born of the virtue | прописная по RU |
 
 ## Итальянский текст
 

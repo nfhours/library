@@ -318,10 +318,29 @@
 | r619 | she holds a drawn sword, like one | she holds a bare sword, like one | то же, [7] |
 | r623 | a drawn dagger stained with blood | a bare dagger stained with blood | *pugnale ignudo* — «bare dagger», как r125, r147, r336 и «bare sword» (проход 2); FR «poignard nu» |
 | r630 | holds a drawn dagger in her right hand | holds a bare dagger in her right hand | то же, *pugnale ignudo* |
+| r622 | are certain women in Hell, appointed | are certain women in hell, appointed | прописная по RU |
+| r623 | that are the subject of Tragedy; and although | that are the subject of tragedy; and although | прописная по RU |
+| r624 | attend to lawsuits in the Forum. | attend to lawsuits in the forum. | прописная по RU |
+| r630 | companion of Juba, King of the Moors, while | companion of Juba, king of the Moors, while | прописная по RU |
 | r632 | the poets call him King of the Winds, | the poets call him king of the winds, | в тексте — строчные, как [8] той же статьи «he was king of the winds» и FR «roi des vents» в обоих местах; прописные только в названии |
 | r634 | Boccaccio’s work; printed | Boccaccio's work; printed | апостроф — прямой ' (И2; проходы 1–4) |
 | r636 | Boccaccio’s work, as in | Boccaccio's work, as in | апостроф — прямой ' (И2; проходы 1–4) |
 | r635 | like serpents’ tails | like serpents' tails | апостроф — прямой ' (И2; проходы 1–4) |
+| r637 | at its sweet breath I recognise, etc. | at its sweet breath I recognise, etc. / (Petrarch) | строка автора (решение 11) |
+| r638 | mentioned in [11], so | mentioned in paragraph 11, so | пояснение к °: без служебных ссылок (этап 3б, п. 3) |
+| r638 | the meaning is conjectural (glossary: “clock balance”); in [22] it is called simply “time”. | the meaning is conjectural (probably “clock balance”); in paragraph 22 it is called simply “time”. | пояснение к °: без служебных ссылок (этап 3б, п. 3) |
+| r631 | took the kingdom towards the Dawn, | took the kingdom towards Aurora, | Aurora |
+| r638 | indeed he is truth itself | indeed He is truth itself | местоимение о Боге |
+| r638 | alluded when he said, “what I tell you | alluded when He said, “what I tell you | местоимение о Боге |
+| r638 | And so he too is called both light | And so He too is called both light | местоимение о Боге |
+| r632 | filled / with angry Austers; there | filled / with angry austers; there | прописная по RU |
+| r632 | a place teeming with raging Austers, / to Aeolia | a place teeming with raging austers, / to Aeolia | прописная по RU |
+| r633 | This wind blows from the parts of the East. | This wind blows from the parts of the east. | прописная по RU |
+| r633 | the Ethiopians, who are in the East, from where | the Ethiopians, who are in the east, from where | прописная по RU |
+| r633 | because if the sun, when it sets, is red | because if the Sun, when it sets, is red | прописная по RU |
+| r633 | writing of the signs that the sun gives of the seasons | writing of the signs that the Sun gives of the seasons | прописная по RU |
+| r637 | And in Sonnet 162: | And in sonnet 162: | прописная по RU |
+| r638 | “I am the Way, the Truth, and the Life.” | “I am the way, the truth, and the life.” | прописная по RU |
 | r646 | Christ Our Lord is called | Christ our Lord is called | «Christ our Lord» — норма корпуса (проходы 3–4: r349, r568); в r622, r638 той же партии — our |
 | r646 | in book 13 of the Punica that | in book 13 of the Punic War that | сочинение Силия Италика — «the Punic War», как r350 ×3 и FR «la Guerre punique» везде; строка словаря «Guerra Cartaginese = Punica» ссылается на r350, где Punic War (см. вопрос 3) |
 | r645 | with a lion’s skin wrapped around his arm | with a lion's skin wrapped around his arm | апостроф — прямой ' (И2; проходы 1–4) |
@@ -330,6 +349,8 @@
 | r645 | dressed in the lion’s spoil | dressed in the lion's spoil | апостроф — прямой ' (И2; проходы 1–4) |
 | r645 | with the lion’s skin we must | with the lion's skin we must | апостроф — прямой ' (И2; проходы 1–4) |
 | r646 | borne on Pegasus’s wings | borne on Pegasus's wings | апостроф — прямой ' (И2; проходы 1–4) |
+| r646 | whoever carries him in the heart | whoever carries Him in the heart | местоимение о Боге |
+| r645 | excellence and draws near to the Angels. | excellence and draws near to the angels. | прописная по RU |
 
 ## Итальянский текст
 

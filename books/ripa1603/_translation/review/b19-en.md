@@ -285,11 +285,26 @@
 | r548 | by the Ancients in such | by the ancients in such | ancients строчными (корпус: ancients 110, Ancients 0 в r1–r447) |
 | r549 | opinion that the Ancients | opinion that the ancients | ancients строчными (корпус: ancients 110, Ancients 0 в r1–r447) |
 | r551 | And the Ancients who | And the ancients who | ancients строчными (корпус: ancients 110, Ancients 0 в r1–r447) |
+| r551 | who breathes where he pleases | who breathes where He pleases | местоимение о Боге |
+| r551 | according to his just judgements | according to His just judgements | местоимение о Боге |
+| r552 | the muffled voice of our Parents, | the muffled voice of our parents, | прописная по RU |
+| r553 | The mirror shows what the Philosophers say | The mirror shows what the philosophers say | прописная по RU |
+| r553 | ¶Caesar painted Science as a woman | ¶Caesar painted science as a woman | прописная по RU |
+| r553 | This is the image of Science. But if you look | This is the image of science. But if you look | прописная по RU |
+| r553 | you would call Caesar the image of Science. | you would call Caesar the image of science. | прописная по RU |
+| r553 | with only the voice of the Master, it is hard | with only the voice of the master, it is hard | прописная по RU |
 | r568 | as Our Lord Jesus Christ says | as our Lord Jesus Christ says | our строчная (Christ our Lord — 16 мест в r448–r616; проход 3 r349) |
 | r558 | [3] The Ancients used | [3] The ancients used | ancients строчными (корпус: ancients 110, Ancients 0 в r1–r447) |
 | r564 | by the Ancients for | by the ancients for | ancients строчными (корпус: ancients 110, Ancients 0 в r1–r447) |
 | r575 | custom of the Ancients | custom of the ancients | ancients строчными (корпус: ancients 110, Ancients 0 в r1–r447) |
+| r570 | “The Eight Beatitudes”, the fourth Beatitude. | “The Eight Beatitudes”, the fourth beatitude. | прописная по RU |
+| r574 | (“Security of the Roman People”) | (“Security of the Roman people”) | прописная по RU |
+| r575 | leaving the East for the West because | leaving the east for the west because | прописная по RU |
 | r577 | by the changing colour of the dress | by the shot colour of the dress | cangiante = shot colour (корпус 20 мест, в т. ч. r577 [2]) |
+| r578 | there is no entry of this name in the table of titles; | the book has no article of this name; | пояснение к °: без служебных ссылок (этап 3б, п. 3) |
+| r576 | And for this reason he himself called the children | And for this reason He Himself called the children | местоимение о Боге |
+| r582 | and Petrarch in Sonnet 28: | and Petrarch in sonnet 28: | прописная по RU |
+| r582 | Hence Petrarch in Sonnet 222 says | Hence Petrarch in sonnet 222 says | прописная по RU |
 
 ## Итальянский текст
 

@@ -202,6 +202,9 @@
 | r383 | nother’s glo | nother's glo | апостроф ' (проход 3) |
 | r383 | to one’s own | to one's own | апостроф ' (проход 3) |
 | r380 | tient of others’ benefits | tient of others' benefits | апостроф ' (проход 3) |
+| r377 | holds an estoc in her right hand | holds a rapier in her right hand | stocco = rapier |
+| r377 | the estoc is a sign | the rapier is a sign | stocco = rapier |
+| r383 | the property of Slander to prick | the property of slander to prick | прописная по RU |
 | r390 | See St Matthew, 19. | See Saint Matthew, 19. | EN Saint, не St |
 | r398 | according to St Thomas | according to Saint Thomas | EN Saint, не St |
 | r398 | And so St Paul says | And so Saint Paul says | EN Saint, не St |
@@ -217,6 +220,10 @@
 | r391 | esta s’apre  | esta s'apre  | апостроф ' (проход 3) |
 | r397 | figure’s gar | figure's gar | апостроф ' (проход 3) |
 | r397 |  Plato’s Pha |  Plato's Pha | апостроф ' (проход 3) |
+| r390 | The yoke shows that marriage tames | The yoke shows that Marriage tames | прописная по RU |
+| r390 | it is shown that marriage is a very heavy burden | it is shown that Marriage is a very heavy burden | прописная по RU |
+| r395 | signifies the difficulty of medicine, | signifies the difficulty of Medicine, | прописная по RU |
+| r395 | by the heat of that sun, | by the heat of that Sun, | прописная по RU (Солнце-светило) |
 
 ## Итальянский текст
 

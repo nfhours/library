@@ -246,15 +246,33 @@
 | r460 | as John Goropius relates | as Johannes Goropius Becanus relates | словарь: Gio. Goropio = Johannes Goropius Becanus |
 | r456 | figure of the Ancients | figure of the ancients | ancients строчными (корпус: ancients 110, Ancients 0 в r1–r447) |
 | r459 | So the Ancients kept | So the ancients kept | ancients строчными (корпус: ancients 110, Ancients 0 в r1–r447) |
+| r449 | accustomed to call Dawn with a clear voice | accustomed to call Aurora with a clear voice | Aurora |
+| r450 | meaning the obedience that his followers had to owe to all his lawful Vicars | meaning the obedience that His followers had to owe to all His lawful Vicars | местоимение о Боге |
+| r460 | willingly lets himself be placated | willingly lets Himself be placated | местоимение о Боге |
+| r460 | into the presence of our Lord himself | into the presence of our Lord Himself | местоимение о Боге |
+| r460 | disclosing to him the secrets | disclosing to Him the secrets | местоимение о Боге |
+| r460 | when they asked him to teach them to pray | when they asked Him to teach them to pray | местоимение о Боге |
+| r450 | for the love of Religion; | for the love of religion; | прописная по RU |
 | r462 | For this reason St Gregory | For this reason Saint Gregory | EN Saint, не St (решение прохода 1, словарь) |
 | r463 | in Virgil, in Book 1 | in Virgil, in book 1 | book N строчными (корпус: book N 371, Book N — только здесь; проход 1) |
 | r463 | Hence Virgil in Book 1 | Hence Virgil in book 1 | book N строчными (корпус: book N 371, Book N — только здесь; проход 1) |
 | r465 | Homer in Book 10 | Homer in book 10 | book N строчными (корпус: book N 371, Book N — только здесь; проход 1) |
 | r465 | in Book 14 of | in book 14 of | book N строчными (корпус: book N 371, Book N — только здесь; проход 1) |
 | r465 | And Virgil in Book 7 | And Virgil in book 7 | book N строчными (корпус: book N 371, Book N — только здесь; проход 1) |
+| r466 | said that his yoke was sweet | said that His yoke was sweet | местоимение о Боге |
+| r466 | the observance of his holy commandments | the observance of His holy commandments | местоимение о Боге |
+| r466 | And we know that he is accustomed to punish | And we know that He is accustomed to punish | местоимение о Боге |
+| r466 | in this life those whom he loves | in this life those whom He loves | местоимение о Боге |
+| r465 | Circe is taken for the passion of Love | Circe is taken for the passion of love | прописная по RU |
+| r465 | to signify by her the passion of Love. | to signify by her the passion of love. | прописная по RU |
+| r466 | at the setting of the sun, for the fair | at the setting of the Sun, for the fair | прописная по RU (Солнце-светило) |
+| r466 | helped by some favour of heaven | helped by some favour of Heaven | прописная по RU (Небо = Провидение) |
+| r466 | under the government of the Tyrant | under the government of the tyrant | прописная по RU |
 | r472 | on this subject St Ambrose | on this subject Saint Ambrose | EN Saint, не St (решение прохода 1, словарь) |
 | r472 | in book 2 of The Art of Love: | in book 2 of the Art of Love: | «book N of the Art of Love» — r46, r71, r103, r170, r193, r424 |
 | r467 | contempt of the World | contempt of the world | строчная (проход 3: «princes of the world») |
+| r469 | the uncertainty of Death, which draws him into Hell | the uncertainty of death, which draws him into hell | прописная по RU |
+| r471 | who depicted Pilgrimage in this way | who depicted pilgrimage in this way | прописная по RU |
 
 ## Итальянский текст
 

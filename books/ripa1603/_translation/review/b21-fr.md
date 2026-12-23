@@ -305,6 +305,16 @@
 
 | статья | было | стало | почему |
 |---|---|---|---|
+| r620 | d'aspect âgé, en acte de porter sur les épaules | d'aspect âgé, en train de porter sur les épaules | in atto di — действие |
+| r621 | par un vautour, en acte de montrer de ses mains | par un vautour, dans l'attitude de montrer de ses mains | in atto di — поза |
+| r622 | qui est en acte d'embrasser un autre homme | qui est en train d'embrasser un autre homme | in atto di — действие |
+| r624a | un loup affamé, en acte de vouloir la dévorer | un loup affamé, dans l'attitude de vouloir la dévorer | in atto di — поза |
+| r629 | aux épaules, en acte de courir, tient | aux épaules, en train de courir, tient | in atto di — действие |
+| r630 | et le lion est en attitude effrayante | et le lion est dans une attitude effrayante | in atto — поза («en attitude» заменено) |
+| r630 | tient le poignard en acte de vouloir frapper | tient le poignard dans l'attitude de vouloir frapper | in atto di — поза |
+| r622 | des femmes destinées dans les Enfers aux tourments | des femmes destinées dans les enfers aux tourments | прописная по RU |
+| r623 | le sujet de la Tragédie n'est pas simplement | le sujet de la tragédie n'est pas simplement | прописная по RU |
+| r624 | de s'occuper des procès au Forum. | de s'occuper des procès au forum. | прописная по RU |
 | r638 | [1] §Vérité | [1] §Verité | [1] § по таблице названий (Verité без акцента — вопрос владельцу) |
 | r634 | au livre premier des Tableaux, | au livre premier des Images, | словарь: Imagine (Filostrato) = Images |
 | r634 | Imagine (Filostrato) = Tableaux = | Imagine (Filostrato) = Images = | словарь |
@@ -312,8 +322,29 @@
 | r638 | [18] §Vérité | [18] §Verité | повторный § = название статьи по таблице («Verité», как [1]; решение проходов 3–4 для r370, r494) |
 | r638 | [20] §Vérité | [20] §Verité | повторный § = название статьи по таблице («Verité», как [1]; решение проходов 3–4 для r370, r494) |
 | r638 | [23] §Vérité | [23] §Verité | повторный § = название статьи по таблице («Verité», как [1]; решение проходов 3–4 для r370, r494) |
+| r637 | à son souffle suave je reconnais, etc. | à son souffle suave je reconnais, etc. / (Pétrarque) | строка автора (решение 11) |
+| r638 | Darius ([11]) | Darius (paragraphe 11) | пояснение к °: без служебных ссылок (этап 3б, п. 3) |
+| r638 | sens supposé (« balancier d'horloge », d'après le glossaire) ; dans [22] il est dit simplement | sens supposé (sans doute « balancier d'horloge ») ; au paragraphe 22, il est dit simplement | пояснение к °: без служебных ссылок (этап 3б, п. 3) |
+| r638 | bien plus, il est la vérité même | bien plus, Il est la vérité même | местоимение о Боге |
+| r638 | Notre-Seigneur lorsqu'il dit : « ce que je vous dis | Notre-Seigneur lorsqu'Il dit : « ce que Je vous dis | местоимение о Боге |
+| r638 | C'est pourquoi lui aussi est appelé | C'est pourquoi Lui aussi est appelé | местоимение о Боге |
+| r631 | l'horrible Borée, dans le Septentrion. | l'horrible Borée, dans le septentrion. | прописная по RU |
+| r632 | remplis / d'Austers irrités ; là | remplis / d'austers irrités ; là | прописная по RU |
+| r632 | lieu fécond en Austers furieux, / vint | lieu fécond en austers furieux, / vint | прописная по RU |
+| r633 | Ce vent souffle des parties de l'Orient. | Ce vent souffle des parties de l'orient. | прописная по RU |
+| r633 | les Éthiopiens, qui sont au Levant, d'où | les Éthiopiens, qui sont au levant, d'où | прописная по RU |
+| r637 | Là vers l'aurore, où si doucement la brise / | Là vers l'aurore, où si doucement la Brise / | прописная по RU |
+| r638 | main droite le Soleil, qu'elle regarde, | main droite le soleil, qu'elle regarde, | прописная по RU |
+| r638 | « Je suis la Voie, la Vérité et la Vie ». | « Je suis la voie, la vérité et la vie ». | прописная по RU |
+| r638 | elle tient dans la main droite le Soleil, et dans la gauche | elle tient dans la main droite le soleil, et dans la gauche | прописная по RU |
+| r638 | On lui met le Soleil en main pour | On lui met le soleil en main pour | прописная по RU |
 | r646 | tient de la main droite une lance et de la gauche une couronne | tient dans la main droite une lance et de la gauche une couronne | *nella destra mano tenghi* — «dans la» (И3.10; проходы 1–4); «de la gauche» = *con la sinistra*, верно |
 | r645 | du signe du lion. | du signe du Lion. | знак зодиака — с прописной: EN той же фразы «the sign of the Lion», FR r399 «le signe du Lion», и все знаки во FR корпуса (Bélier, Verseau, Capricorne…) |
+| r646 | celui qui le porte dans le cœur | celui qui Le porte dans le cœur | местоимение о Боге |
+| r643 | fut consacrée à Vénus céleste, alors | fut consacrée à Vénus Céleste, alors | прописная по RU |
+| r645 | humaine et s'approche des Anges. | humaine et s'approche des anges. | прописная по RU |
+| r645 | là où il parle du signe du Lion. | là où il parle du signe du lion. | прописная по RU |
+| r646 | put vaincre la chimère / et terrasser | put vaincre la Chimère / et terrasser | прописная: Химера (имя чудовища); в RU строчная — ошибка RU, см. журнал |
 
 ## Итальянский текст
 

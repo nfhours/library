@@ -284,15 +284,39 @@
 | r106 | [?1] «passero vcello solitario»: | [?1] “passero vcello solitario”: | EN-кавычки “ ” в помете |
 | r109 | [?1] «mulachia»: | [?1] “mulachia”: | EN-кавычки “ ” в помете |
 | r100 | Ripa prints "Poetica" | Ripa prints “Poetica” | прямые кавычки → “ ” |
+| r106 | translated as blue rock thrush, following the glossary. | translated as blue rock thrush. | пояснение к °: без служебных ссылок (этап 3б, п. 3) |
+| r100 | She is called Old Comedy to distinguish her | She is called old comedy to distinguish her | прописная по RU |
+| r100 | the poets in the schools of Old Comedy delighted | the poets in the schools of old comedy delighted | прописная по RU |
+| r100 | New Comedy then reformed this licence | new comedy then reformed this licence | прописная по RU |
+| r100 | even the arrangement of New Comedy have become | even the arrangement of new comedy have become | прописная по RU |
+| r100 | to be in the above-mentioned Old Comedy, | to be in the above-mentioned old comedy, | прописная по RU |
+| r100 | Since, then, the office of Old Comedy was | Since, then, the office of old comedy was | прописная по RU |
+| r100 | take part in it, as they do in Tragedy, nor | take part in it, as they do in tragedy, nor | прописная по RU |
+| r100 | this kind of poetry, says of Old Comedy as follows | this kind of poetry, says of old comedy as follows | прописная по RU |
+| r100 | ¶After these came Old Comedy, and not | ¶After these came old comedy, and not | прописная по RU |
+| r100 | spoke thus of the writers of Old Comedy: | spoke thus of the writers of old comedy: | прописная по RU |
+| r101 | God, the supreme good, and of having lost his grace. | God, the supreme good, and of having lost His grace. | местоимение о Боге |
+| r112 | It is said that Geryon was King of Spain, | It is said that Geryon was king of Spain, | прописная по RU |
 | r119 | as St Ambrose says | as Saint Ambrose says | Saint вместо St (словарь S. Ambrogio = Saint Ambrose) |
 | r126 | as St Thomas says | as Saint Thomas says | Saint вместо St (словарь) |
 | r116 | [?1] «οἰ κεῖα»: | [?1] “οἰ κεῖα”: | EN-кавычки “ ” в помете |
 | r130 | dressed in grey verging on black | dressed in grey close to black | «berrettino vicino al nero» = grey close to black, как в r6, r7 |
+| r125 | translated “apron”, as in the glossary. | translated “apron”, as elsewhere in the book. | пояснение к °: без служебных ссылок (этап 3б, п. 3) |
+| r114 | God, just as he confused the language of the builders | God, just as He confused the language of the builders | местоимение о Боге |
+| r114 | that enterprise against his omnipotence. | that enterprise against His omnipotence. | местоимение о Боге |
+| r122 | the good words of the Poet must be taken | the good words of the poet must be taken | прописная по RU |
+| r126 | or, as the Theologians define it, a sorrow | or, as the theologians define it, a sorrow | прописная по RU |
+| r126 | a means of placating him in his wrath, as David | a means of placating Him in His wrath, as David | местоимение о Боге |
+| r126 | clothing ourselves anew in Christ himself and in his grace, | clothing ourselves anew in Christ Himself and in His grace, | местоимение о Боге |
+| r128 | represented in the Funeral Procession of the Duke of Parma, | represented in the funeral procession of the duke of Parma, | прописная по RU |
+| r131 | among the ancient Latin Kings and Roman Emperors. | among the ancient Latin kings and Roman emperors. | прописная по RU |
 | r134 | [?1] «macina da guato»: | [?1] “macina da guato”: | EN-кавычки “ ” в помете |
 | r133 | will toward judging unjustly | will towards judging unjustly | towards — единообразие |
 | r137 | flying downward toward the West | flying downward towards the West | towards — единообразие |
 | r137 | The downward flight toward the West | The downward flight towards the West | towards — единообразие |
 | r133 | pass sentence in judgment | pass sentence in judgement | judgement (5) вместо judgment (1) — единообразие |
+| r137 | It appears at the setting of the sun, and | It appears at the setting of the Sun, and | прописная по RU |
+| r137 | drawn up high by the power of the sun. As the sun moves away | drawn up high by the power of the Sun. As the Sun moves away | прописная по RU |
 
 ## Итальянский текст
 

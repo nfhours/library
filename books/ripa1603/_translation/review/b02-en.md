@@ -233,7 +233,34 @@
 | r45 | [?1] «l'Alc.»: | [?1] “l'Alc.”: | EN-кавычки “ ” в помете |
 | r45 | [?2] «religiones direxit»: | [?2] “religiones direxit”: | EN-кавычки “ ” в помете |
 | r42 | in the second book of Stilicho says | in the second book of In Praise of Stilicho says | название сочинения по словарю (Stilicon. laudem = In Praise of Stilicho), как в r16 |
+| r36 | the true subject of Arithmetic. | the true subject of arithmetic. | прописная по RU |
+| r42 | Monsignor Barberini, Clerk of the Chamber, a mirror | Monsignor Barberini, clerk of the Chamber, a mirror | прописная по RU |
+| r46 | and because the dawn is a great friend of poets | and because Aurora is a great friend of poets | Aurora |
 | r48 | luctus. lætitiam | luctus, lætitiam | печать: запятая (скан 0063) |
+| r47 | in the glossary “Pol.” is Aristotle's Politics | “Pol.” usually stands for Aristotle's Politics | пояснение к °: без служебных ссылок (этап 3б, п. 3) |
+| r47 | the keys of the kingdom of heaven, and whatever | the keys of the Kingdom of Heaven, and whatever | прописная по RU |
+| r47 | subject to that of the supreme Pontiff, Vicar of Christ on earth | subject to that of the supreme pontiff, vicar of Christ on earth | прописная по RU |
+| r47 | according to the Apostle Saint Paul, to the Romans | according to the apostle Saint Paul, to the Romans | прописная по RU |
+| r47 | when, by means of them, he gave that supreme authority | when, by means of them, He gave that supreme authority | местоимение о Боге |
+| r48 | (“The kingdom of heaven is for sale | (“The Kingdom of Heaven is for sale | прописная по RU |
+| r48 | thoughts fit to govern the Republic. | thoughts fit to govern the republic. | прописная по RU |
+| r48 | express the concept of this Beatitude in words | express the concept of this beatitude in words | прописная по RU |
+| r48 | of God, chosen for eternal Beatitude. | of God, chosen for eternal beatitude. | прописная по RU |
+| r48 | justice, for theirs is the kingdom of heaven. | justice, for theirs is the Kingdom of Heaven. | прописная по RU |
+| r48 | the woman who holds the Cross in her hand | the woman who holds the cross in her hand | прописная по RU |
+| r48 | said that he was a lamb, who with his own sacrificed blood | said that He was a lamb, who with His own sacrificed blood | местоимение о Боге |
+| r48 | it is shown by the tears that he cannot mean exterior purity | it is shown by the tears that He cannot mean exterior purity | местоимение о Боге |
+| r48 | God is called merciful because he overlooks the sins | God is called merciful because He overlooks the sins | местоимение о Боге |
+| r48 | who was an unbeliever, and he gave him heaven; | who was an unbeliever, and He gave him heaven; | местоимение о Боге |
+| r48 | immersed in lasciviousness, and he made her chaste; | immersed in lasciviousness, and He made her chaste; | местоимение о Боге |
+| r48 | who was an adulteress, and he gave her back her honour; | who was an adulteress, and He gave her back her honour; | местоимение о Боге |
+| r48 | who was a sinner, and he made her a saint; | who was a sinner, and He made her a saint; | местоимение о Боге |
+| r48 | whose sin of having denied him he forgave, | whose sin of having denied Him He forgave, | местоимение о Боге |
+| r48 | either through our own fault or by his will. | either through our own fault or by His will. | местоимение о Боге |
+| r48 | that which is occupied in rendering to him the due honours | that which is occupied in rendering to Him the due honours | местоимение о Боге |
+| r51 | in order to imitate God himself, who is equally | in order to imitate God Himself, who is equally | местоимение о Боге |
+| r52 | praises of his Creator, blaming his will, which | praises of his Creator, blaming His will, which | местоимение о Боге |
+| r53 | in the impresa of the Cardinal of Augsburg, shows | in the impresa of the cardinal of Augsburg, shows | прописная по RU |
 
 ## Итальянский текст
 

@@ -268,9 +268,26 @@
 | статья | было | стало | почему |
 |---|---|---|---|
 | r515 | (“By decree of the Senate”) | (“by decree of the Senate”) | строчная, как r109, r463 |
+| r515 | And if he does not provide us | And if He does not provide us | местоимение о Боге |
+| r519 | according to his saying: “Be clean | according to His saying: “Be clean | местоимение о Боге |
+| r514 | similar to those of abundance described | similar to those of Abundance described | прописная по RU |
 | r531 | according to St Thomas, Secunda secundæ, q. 66, art. 8, | according to Saint Thomas, Secunda Secundae, question 66, article 8, | Saint; Secunda Secundae (r293, r473); question/article полностью (корпус, проход 3 r378) |
 | r531 | - S. Tomaso = St Thomas = | - S. Tomaso = Saint Thomas = | Saint — в «Новых терминах» |
 | r528 | among the Ancients outer | among the ancients outer | ancients строчными (корпус: ancients 110, Ancients 0 в r1–r447) |
+| r528 | because all his teaching was directed | because all His teaching was directed | местоимение о Боге |
+| r526 | the other life prepared for the Blessed, | the other life prepared for the blessed, | прописная по RU |
+| r526 | is commonly called Quiet, and it is only | is commonly called quiet, and it is only | прописная по RU |
+| r528 | must always conform to Heaven and have splendour | must always conform to heaven and have splendour | прописная по RU |
+| r528 | painted all over with notes of Arithmetic | painted all over with notes of arithmetic | прописная по RU |
+| r528 | because she is the Queen who gives | because she is the queen who gives | прописная по RU |
+| r528 | this which we call Reason, which has its seat | this which we call reason, which has its seat | прописная по RU |
+| r528 | The notes of Arithmetic are placed there | The notes of arithmetic are placed there | прописная по RU |
+| r528 | that reason is the Queen who commands | that reason is the queen who commands | прописная по RU |
+| r528 | to raise itself towards Heaven and to make itself | to raise itself towards heaven and to make itself | прописная по RU |
+| r529 | that this Reason of State belongs to one | that this reason of state belongs to one | прописная по RU |
+| r529 | for the preservation of one's State. | for the preservation of one's state. | прописная по RU |
+| r535 | hangs the whole law, and the Prophets”) | hangs the whole law, and the prophets”) | прописная по RU |
+| r535 | “Why do you lean on the Cross?” “The Cross is for me | “Why do you lean on the cross?” “The cross is for me | прописная по RU |
 | r536 | the definition of St Thomas | the definition of Saint Thomas | EN Saint, не St (решение прохода 1, словарь) |
 | r536 | as St Paul says, “through | as Saint Paul says, “through | EN Saint, не St (решение прохода 1, словарь) |
 | r536 | foundation, as St Paul said. | foundation, as Saint Paul said. | EN Saint, не St (решение прохода 1, словарь) |
@@ -278,6 +295,17 @@
 | r544 | taken from St Paul in chapter | taken from Saint Paul in chapter | EN Saint, не St (решение прохода 1, словарь) |
 | r536 | recognizing through it | recognising through it | британская орфография -ise (-ize в корпусе 0) |
 | r544 | = Lucan’s Pharsalia | = Lucan's Pharsalia | апостроф ' (не ’) — в «Новых терминах» |
+| r536 | something of Christ himself, is the | something of Christ Himself, is the | местоимение о Боге |
+| r536 | but with himself, with his own flesh and his own blood | but with Himself, with His own flesh and His own blood | местоимение о Боге |
+| r536 | principal corner of his holy Church | principal corner of His holy Church | местоимение о Боге |
+| r536 | recounts that it holds the sun and the stars | recounts that it holds the Sun and the stars | прописная по RU |
+| r536 | and when the new moon appears | and when the new Moon appears | прописная по RU |
+| r536 | qualities of Religion, Prudence, Justice and Gentleness singularly | qualities of religion, prudence, justice and gentleness singularly | прописная по RU |
+| r536 | in the most holy Sacrament of the Eucharist | in the most holy sacrament of the Eucharist | прописная по RU |
+| r536 | the keys of the Ecclesiastical Power, to open and to shut heaven to men | the keys of the ecclesiastical power, to open and to shut Heaven to men | прописная по RU |
+| r537 | in the end they prepare Hell in the other life | in the end they prepare hell in the other life | прописная по RU |
+| r544 | those ordinances of Superiors by which | those ordinances of superiors by which | прописная по RU |
+| r544 | recalled to the said Superiors so that | recalled to the said superiors so that | прописная по RU |
 
 ## Итальянский текст
 

@@ -270,6 +270,11 @@
 | r152 | Elle tient de la main droite un briquet | Elle tient dans la main droite un briquet | nella destra mano → dans la main droite (RULES И3.10); «de la» — для con la destra |
 | r152 | et de la gauche une liasse | et dans la gauche une liasse | nella sinistra → dans la gauche |
 | r153 | qui tient de la main gauche un rameau | qui tient dans la main gauche un rameau | nella sinistra mano → dans la main gauche |
+| r144 | qui se tient la tête haute, en posture de ricaner, montrant les dents. | qui se tient la tête haute, en train de ricaner, montrant les dents. | in atto di — поза/действие |
+| r147 | de la main droite, un poignard nu en posture d'offenser. | de la main droite, un poignard nu dans l'attitude d'offenser. | in atto di — поза/действие |
+| r147 | nu de la main droite en posture d'offenser signifie | nu de la main droite dans l'attitude d'offenser signifie | in atto di — поза/действие |
+| r149 | Clitomaque comparait la dialectique à la lune, à cause | Clitomaque comparait la dialectique à la Lune, à cause | прописная по RU |
+| r152 | les mains dans l'attitude de se mouvoir continuellement, avec | les mains en train de se mouvoir continuellement, avec | in atto di — поза/действие |
 | r157 | le Christ Notre Seigneur, se transfigurant | le Christ Notre-Seigneur, se transfigurant | Notre-Seigneur через дефис |
 | r165 | saint Matthieu, chap. 6 | saint Matthieu, chapitre 6 | chapitre полностью |
 | r167 | jardin du monde, chap. 51) | jardin du monde, chapitre 51) | chapitre полностью |
@@ -278,8 +283,15 @@
 | r164 | la mesure. C'est pour cela qu'on la peint matrone, comme | la mesure. C'est pour cela qu'on la représente matrone, comme | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
 | r163 | [4] On le peint jeune, parce q | [4] On le représente jeune, parce q | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
 | r163 |  nouvelles, et c'est pourquoi on le peint avec le pied g |  nouvelles, et c'est pourquoi on le représente avec le pied g | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r162 | c'est avec raison que la Doctrine est assimilée | c'est avec raison que la doctrine est assimilée | прописная по RU |
+| r162 | qui est l'ornement de la Doctrine. | qui est l'ornement de la doctrine. | прописная по RU |
+| r165 | au contraire, il lui promet, et lui donne réellement | au contraire, Il lui promet, et lui donne réellement | местоимение о Боге |
+| r167 | brille un Soleil resplendissant. | brille un soleil resplendissant. | солнце на изображении — строчными (правило 8) |
 | r169 | Les Anciens faisaient de Neptune | Les anciens faisaient de Neptune | anciens строчными |
 | r170 | [5] On la peint avec le globe, | [5] On la représente avec le globe, | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r169 | Doris, Galatée, les Naïades et d'autres noms | Doris, Galatée, les naïades et d'autres noms | прописная по RU |
+| r169 | elle se tient les pieds sur une ancre, en posture de marcher vers le bas. | elle se tient les pieds sur une ancre, dans l'attitude de marcher vers le bas. | in atto di — поза/действие |
+| r170 | les pierres, dans le corps de la Terre, | les pierres, dans le corps de la terre, | прописная по RU |
 
 ## Итальянский текст
 

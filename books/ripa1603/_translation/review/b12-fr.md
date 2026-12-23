@@ -210,8 +210,14 @@
 | r365 | §Lassitude ou langueur estivale | §Lassitude, ou langueur estivale | «ò» в заголовке через запятую, как r352, r373 и EN |
 | r360 | Virgile « mère Bérécynthienne » | Virgile « mère Bérécynthienne » | NBSP внутри « » |
 | r361 | des « tempes » des monts | des « tempes » des monts | NBSP внутри « » |
+| r364 | de la droite elle fait le geste de s'embellir le visage | de la droite elle est en train de s'embellir le visage | in atto di — действие |
+| r362 | à cause de l'ardeur du soleil | à cause de l'ardeur du Soleil | прописная по RU (Солнце-светило) |
+| r363 | l'Hélicon de la muse syracusaine | l'Hélicon de la Muse syracusaine | прописная по RU |
+| r363 | ¶Salut, terre très chère | ¶Salut, Terre très chère | прописная по RU |
 | r370 | [8] §Libéralité | [8] §Liberalité | повторный § = название статьи по таблице (188 из 188 в корпусе), как [1] |
 | r370 | [11] §Libéralité | [11] §Liberalité | то же |
+| r366 | et elle est sur le point de le jeter contre | et elle est dans l'attitude de le jeter contre | in atto di — поза |
+| r370 | ainsi la Libéralité est sans espérance | ainsi la libéralité est sans espérance | прописная по RU |
 
 ## Итальянский текст
 

@@ -306,11 +306,27 @@
 | r213 | [3] On le peint de cette manière | [3] On le représente de cette manière | RULES И3.11 и сквозная 1: формула si dipinge = «on la (le) représente», не peindre/dépeindre |
 | r213 | On pourra aussi peindre ce fleuve vieux | On pourra aussi représenter ce fleuve vieux | RULES И3.11 и сквозная 1: формула si dipinge = «on la (le) représente», не peindre/dépeindre |
 | r213 | on y peint aussi cet oiseau | on y représente aussi cet oiseau | RULES И3.11 и сквозная 1: формула si dipinge = «on la (le) représente», не peindre/dépeindre |
+| r205 | la contemplation de lui, | la contemplation de Lui, | местоимение о Боге |
+| r212 | des vallées, vers l'Occident. | des vallées, vers l'occident. | прописная по RU |
+| r213 | par la force du soleil, | par la force du Soleil, | прописная: светило (правило 8; в RU строчная) |
+| r213 | quand le soleil commence à décliner | quand le Soleil commence à décliner | прописная: светило (правило 8; в RU строчная) |
 | r233 | Elle est dépeinte aveugle | Elle est représentée aveugle | RULES И3.11 и сквозная 1: формула si dipinge = «on la (le) représente», не peindre/dépeindre |
 | r246 | [5] Elle est dépeinte ailée | [5] Elle est représentée ailée | RULES И3.11 и сквозная 1: формула si dipinge = «on la (le) représente», не peindre/dépeindre |
 | r243 | tient de la main droite un rameau de tilleul | tient dans la main droite un rameau de tilleul | nella destra/sinistra = «dans la (main)…»; «de la» только для con la (RULES И3.10, сквозная 1: r152, r153) |
 | r233 | les Gentils, chap. 92 | les Gentils, chapitre 92 | «chapitre N», не «chap. N» (сквозная 1; EN chapter) |
 | r245 | §Fraude, de l'Arioste | §Fraude, d'après l'Arioste | остаток заголовка с автором: d'après, как r311, r343 |
+| r227 | Une jeune femme, belle, en posture d'avoir de grandes pensées | Une jeune femme, belle, dans l'attitude d'avoir de grandes pensées | in atto di — поза |
+| r227 | les yeux tournés vers le Ciel | les yeux tournés vers le ciel | прописная по RU |
+| r246 | dans les bras ; elle est en posture de fuir. | dans les bras ; elle est en train de fuir. | in atto di — действие |
+| r246 | ailée, en posture de fuir, les tresses | ailée, en train de fuir, les tresses | in atto di — действие |
+| r229 | la vie qu'il lui a donnée | la vie qu'Il lui a donnée | местоимение о Боге |
+| r233 | selon ce qu'il a ordonné | selon ce qu'Il a ordonné | местоимение о Боге |
+| r233 | ainsi la fortune se meut | ainsi la Fortune se meut | прописная по RU |
+| r237 | sa fortune prospère et bienveillante | sa Fortune prospère et bienveillante | прописная по RU |
+| r237 | de l'Empire de ce prince | de l'empire de ce prince | прописная по RU |
+| r238 | et gouvernaient l'Empire, | et gouvernaient l'empire, | прописная по RU |
+| r240 | la main gauche levée vers le Ciel | la main gauche levée vers le ciel | прописная по RU |
+| r245 | car la Fraude, ou tromperie, | car la fraude, ou tromperie, | прописная по RU |
 
 ## Итальянский текст
 

@@ -217,7 +217,21 @@
 | r378 | sur le même chap. 5 | sur le même chapitre 5 | то же |
 | r380 | Physiognomonie, chap. 9. | Physiognomonie, chapitre 9. | то же |
 | r382 | au chap. 34, | au chapitre 34, | то же |
+| r380 | parce que la Magnanimité, dans le fait de donner | parce que la magnanimité, dans le fait de donner | прописная по RU |
+| r383 | propre à la Médisance de piquer | propre à la médisance de piquer | прописная по RU |
 | r398 | Comme peint dans la salle | Comme il est peint dans la salle | формула «Come dipinto in…» = «Comme elle (il) est peinte (peint)», как r33, r34, r39, r174 (проход 2) |
+| r397 | l'Églogue 6 | l'églogue 6 | эклога — строчными |
+| r386 | Aurelia n'est pas dans le dictionnaire ; | le nom d'Aurelia n'est pas attesté ailleurs ; | пояснение к °: без служебных ссылок (этап 3б, п. 3) |
+| r391 | Elle est en acte de tracer le cercle. | Elle est en train de tracer le cercle. | in atto di — действие |
+| r392 | en acte de se tenir pensive | dans l'attitude de se tenir pensive | in atto di — поза |
+| r395 | Une femme qui est en acte de descendre une marche | Une femme qui est en train de descendre une marche | in atto di — действие |
+| r390 | Le joug montre que le mariage dompte | Le joug montre que le Mariage dompte | прописная по RU |
+| r390 | on montre que le mariage est un fardeau | on montre que le Mariage est un fardeau | прописная по RU |
+| r392 | La méditation étant une considération ferme | La Méditation étant une considération ferme | прописная по RU |
+| r395 | signifie la difficulté de la médecine, | signifie la difficulté de la Médecine, | прописная по RU |
+| r395 | par la chaleur de ce soleil, | par la chaleur de ce Soleil, | прописная по RU (Солнце-светило) |
+| r397 | On représente la mémoire d'âge moyen | On représente la Mémoire d'âge moyen | прописная по RU |
+| r398 | Le mérite ayant relation à quelque chose | Le Mérite ayant relation à quelque chose | прописная по RU |
 
 ## Итальянский текст
 

@@ -288,13 +288,34 @@
 | статья | было | стало | почему |
 |---|---|---|---|
 | r473 | Psalm 37, Homily 1, | Psalm 37, homily 1, | строчная, как book/chapter (r200 «homily 26»); Psalm — с прописной во всём корпусе, не трогаю |
+| r475 | On him the sinner sits | On Him the sinner sits | местоимение о Боге |
+| r475 | the grace that springs from him, as he said to the Samaritan woman | the grace that springs from Him, as He said to the Samaritan woman | местоимение о Боге |
+| r475 | out of his mere benignity | out of His mere benignity | местоимение о Боге |
+| r475 | with Christ himself, and through contempt for the world, in accordance with his words | with Christ Himself, and through contempt for the world, in accordance with His words | местоимение о Боге |
+| r479 | receiving nothing from his creatures | receiving nothing from His creatures | местоимение о Боге |
 | r489 | suits Youth and pleasure | suits youth and pleasure | строчная, как pleasure в той же фразе и FR «la jeunesse» |
+| r487 | pray to God that he not let us | pray to God that He not let us | местоимение о Боге |
+| r495 | an epithet of Winter, this figure | an epithet of winter, this figure | прописная по RU |
+| r496 | bringing the Author no praise | bringing the author no praise | прописная по RU |
+| r496 | that poetry is silent in painting and painting speaks in poetry | that Poetry is silent in Painting and Painting speaks in Poetry | прописная по RU |
+| r496 | which are the foundation of painting, | which are the foundation of Painting, | прописная по RU |
 | r502 | [13] §Poverty, by Doni | [13] §Poverty, after Doni | «del Doni» в заголовке — after X (решение прохода 2: r160, r190, r245, r343) |
 | r498 | (“I embrace each thing in a brief song”). | (“I embrace each thing in a brief song”).\n\n## Сомнительные места\n\nнет\n\n## Новые термины\n\nнет | нет служебных разделов «Сомнительные места» / «Новые термины» (во всех прочих файлах корпуса они есть; FR той же статьи — «нет») |
 | r499 | (“I sing only of great things”). | (“I sing only of great things”).\n\n## Сомнительные места\n\nнет\n\n## Новые термины\n\nнет | нет служебных разделов «Сомнительные места» / «Новые термины» (во всех прочих файлах корпуса они есть; FR той же статьи — «нет») |
 | r500 | (“I play the songs of shepherds”). | (“I play the songs of shepherds”).\n\n## Сомнительные места\n\nнет\n\n## Новые термины\n\nнет | нет служебных разделов «Сомнительные места» / «Новые термины» (во всех прочих файлах корпуса они есть; FR той же статьи — «нет») |
 | r501 | (“Laughing, I pierce with the point”). | (“Laughing, I pierce with the point”).\n\n## Сомнительные места\n\nнет\n\n## Новые термины\n\nнет | нет служебных разделов «Сомнительные места» / «Новые термины» (во всех прочих файлах корпуса они есть; FR той же статьи — «нет») |
 | r510 | sound judgement and discreet thought. | sound judgement and discreet thought.\n\n## Сомнительные места\n\nнет\n\n## Новые термины\n\nнет | нет служебных разделов «Сомнительные места» / «Новые термины» (во всех прочих файлах корпуса они есть; FR той же статьи — «нет») |
+| r497 | because Poetry makes men immortal | because poetry makes men immortal | прописная по RU |
+| r497 | which are the soul of Poetry. | which are the soul of poetry. | прописная по RU |
+| r497 | could be said about Poetry without | could be said about poetry without | прописная по RU |
+| r497 | that is Pastoral, Lyric and Heroic, | that is pastoral, lyric and heroic, | прописная по RU |
+| r497 | the Academies and Schools of Italy | the academies and schools of Italy | прописная по RU |
+| r502 | all the dangers of the Republic, all the troubles of the Kingdom, | all the dangers of the republic, all the troubles of the kingdom, | прописная по RU |
+| r502 | all the burdens of the City, with very great danger | all the burdens of the city, with very great danger | прописная по RU |
+| r507 | of the colour of the Sky, | of the colour of the sky, | прописная по RU |
+| r510 | is set down for Foresight by Pliny | is set down for foresight by Pliny | прописная по RU |
+| r510 | the sun's rays | the Sun's rays | прописная: Солнце-светило (правило 8) |
+| r510 | since Foreseeing and Providing are the proper effects of Prudence | since foreseeing and providing are the proper effects of prudence | прописная по RU |
 
 ## Итальянский текст
 

@@ -173,11 +173,30 @@
 | статья | было | стало | почему |
 |---|---|---|---|
 | r399 | into Hours, Days, Months and Years, we | into hours, days, months and years, we | строчные: в той же фразе «the hours … the day»; FR строчные |
+| r399 | holds in his right hand the capricorn | holds in his right hand the Capricorn | прописная по RU (знак зодиака) |
+| r399 | By the capricorn, a heavenly sign | By the Capricorn, a heavenly sign | прописная по RU (знак зодиака) |
 | r400 | as is seen in all the sacred writings | as is seen throughout Holy Scripture | scritture sacre = Holy Scripture (решение прохода 2, r251); FR «toute l'Écriture sainte» |
 | r407 | of the Hieroglyphica of Pierio Valeriano.\n | of the Hieroglyphica of Pierio Valeriano\n | §-заголовок без точки в конце (правило 8; FR без точки) |
+| r400 | accused before the People | accused before the people | прописная по RU |
+| r401 | through the twelve Signs of the Zodiac | through the twelve signs of the Zodiac | прописная по RU |
+| r407 | they understood the stars of the World | they understood the stars of the world | прописная по RU |
+| r407 | time makes a change in the World | time makes a change in the world | прописная по RU |
+| r407 | governed in the World by divine providence | governed in the world by divine providence | прописная по RU |
 | r411 | the Ancient Writers cannot | the ancient writers cannot | строчные: ancients, writers (FR «les anciens écrivains») |
 | r411 | best modern Historians have | best modern historians have | строчные (FR «historiens modernes») |
 | r408 | powerful Princes of the World, | powerful princes of the world, | строчные (FR «princes») |
+| r408 | One of the principal parts of the World. | One of the principal parts of the world. | прописная по RU |
+| r408 | first and principal part of the World | first and principal part of the world | прописная по RU |
+| r408 | than the other part of the World. | than the other part of the world. | прописная по RU |
+| r408 | and the Queen of, the whole World. | and the queen of, the whole world. | прописная по RU |
+| r409 | Asia is half of the World | Asia is half of the world | прописная по RU |
+| r409 | the division of Cosmography it is only a third part of that World. | the division of cosmography it is only a third part of that world. | прописная по RU |
+| r409 | that various Provinces of Asia produce | that various provinces of Asia produce | прописная по RU |
+| r410 | one of the four parts of the World, is called | one of the four parts of the world, is called | прописная по RU |
+| r410 | ‘fond of the Sun’ | ‘fond of the sun’ | прописная по RU |
+| r411 | He is a most expert Gentleman, who has recently published, | He is a most expert gentleman, who has recently published, | прописная по RU |
+| r411 | in History and Cosmography, the Tables of all four parts of the World, | in history and cosmography, the Tables of all four parts of the world, | прописная по RU |
+| r411 | continually in many Provinces. | continually in many provinces. | прописная по RU |
 
 ## Итальянский текст
 

@@ -57,7 +57,7 @@ const ok = (n, c, x) => { if (!c) bad++; console.log((c ? 'ok   ' : 'FAIL ') + n
     ok('cover: title, kicker (it)', cov.h1 === 'Иконология' && cov.kick === 'Iconologia' && cov.kl === 'it', cov);
     ok('cover: tiles Статьи 664 · Гравюры 152, no Motifs', cov.tiles.length === 2 && /list .*664/.test(cov.tiles[0]) && /plates .*152/.test(cov.tiles[1]), cov.tiles);
     ok('cover: title page image from local data', cov.hero > 0 && new RegExp('^' + reEsc(DATA) + 'cover\\.webp$').test(cov.heroSrc), cov.heroSrc);
-    ok('cover: «О книге» — 3 paragraphs, no draft mark', !cov.draft && cov.about.length === 3 && /^Чезаре Рипа, «Иконология», Рим, 1603, у Лепидо Фачи\. /.test(cov.about[0]) && /^Сканы: .*Heidelberg|^Сканы: экземпляр Библиотеки Гейдельбергского/.test(cov.about[1]) && /Internet Archive\.$/.test(cov.about[1]) && cov.about[2] === 'Итальянский текст расшифрован по сканам. Перевод на русский готов, английский и французский готовятся.', cov.about);
+    ok('cover: «О книге» — 3 paragraphs, no draft mark', !cov.draft && cov.about.length === 3 && /^Чезаре Рипа, «Иконология», Рим, 1603, у Лепидо Фачи\. /.test(cov.about[0]) && /^Сканы: .*Heidelberg|^Сканы: экземпляр Библиотеки Гейдельбергского/.test(cov.about[1]) && /Internet Archive\.$/.test(cov.about[1]) && cov.about[2] === 'Итальянский текст расшифрован по сканам. Переводы на русский, английский и французский сделаны с итальянского и сверены с ним.', cov.about);
 
     // список
     await open('#/ripa1603/list');
@@ -158,13 +158,23 @@ const ok = (n, c, x) => { if (!c) bad++; console.log((c ? 'ok   ' : 'FAIL ') + n
     ok('loupe hit → article with highlighted word', (await p.evaluate(() => location.hash)) === '#/ripa1603/r1' && await p.evaluate(() => !!document.querySelector('mark.ic-ch-mark')));
 
     // EN / FR: итальянский оригинал с пояснением
-    for (const [lang, head, title, start] of [['en', 'Translation', 'Eternity', /^A woman with three heads/], ['fr', 'Traduction', 'Eternité', /^Une femme à trois têtes/]]) {
+    for (const [lang, head, title, start] of [['en', 'Translation', 'Eternity', /^A woman with three heads/], ['fr', 'Traduction', 'Éternité', /^Une femme à trois têtes/]]) {
       await open('#/ripa1603/r184', lang);
       const e = await p.evaluate(() => ({ ru: (document.querySelector('.ic-head .ic-h-ru') || {}).textContent, h3: (document.querySelector('.ic-sec h3') || {}).textContent,
         note: (document.querySelector('.ic-tr-pending') || {}).textContent, lang: (document.querySelector('.ic-sec .ic-text') || {}).lang,
         t: ((document.querySelector('.ic-sec .ic-text') || {}).textContent || '').slice(0, 60), toggle: !!document.querySelector('.ic-orig-toggle'), cyr: /[а-яё]/i.test((document.querySelector('.ic-sec .ic-text') || {}).textContent || '') }));
       ok(lang + ': title ' + title + ', section «' + head + '», translated text, no pending note, no Cyrillic', e.ru === title && e.h3 === head && !e.note && e.lang !== 'it' && start.test(e.t) && !e.cyr, e);
       ok(lang + ': Original panel has the Italian text toggle', e.toggle);
+      // r406 на языке интерфейса: ° с пояснением из qm_<lang> и ссылка «See / Voir …» из links_<lang>
+      await open('#/ripa1603/r406', lang);
+      const qmL = byId.r406['qm_' + lang] || {}, lkL = (byId.r406['links_' + lang] || [])[0] || [];
+      const qq = await p.evaluate(() => [...document.querySelectorAll('.ic-sec .ic-text .ic-qm')].map(b => b.dataset.qm));
+      ok(lang + ': r406 ° count = [?N] in text_' + lang + ', notes from qm_' + lang + ', no Cyrillic', qq.length === Object.keys(qmL).length && qq.length > 0 && qq.every((x, k) => x === qmL[String(k + 1)] && !/[а-яё]/i.test(x)), qq);
+      await p.evaluate(() => document.querySelector('.ic-sec .ic-text .ic-qm').click()); await W(400);
+      const pop2 = await T('.ic-qm-pop');
+      ok(lang + ': r406 tap ° → note popup in ' + lang, pop2 && pop2 === qq[0].replace(/\*/g, ''), pop2);
+      const see2 = await p.evaluate(() => [...document.querySelectorAll('.ic-sec .ic-text a.ic-see')].map(a => [a.textContent, a.getAttribute('href')]));
+      ok(lang + ': r406 «' + (lkL[0] || '').trim() + lkL[1] + '» is a link to ' + lkL[2], see2.length === 1 && see2[0][0] === lkL[1] && see2[0][1] === '#/ripa1603/' + lkL[2], see2);
       await open('#/ripa1603/r406', lang);
       await p.evaluate(() => document.querySelector('[data-rb="scan"]').click()); await W(1200);
       await p.evaluate(() => (document.querySelector('.ic-ov-b[data-view="text"]') || { click() {} }).click()); await W(500);

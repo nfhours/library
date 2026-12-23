@@ -4254,10 +4254,11 @@
   }
   // Рипа 1603: в тексте статьи отсылки «Смотри «…»» / «Vedi …» — ссылки на статью (entries.json links_ru/links_it:
   // [до, слово, id] — ссылкой становится «слово», найденное после «до»), пометы [?N]/[?] — значок «°» с пояснением,
-  // как у Картари (openQm): по-русски — из «Сомнительных мест» перевода (qm_ru), в итальянском — t("qmIt").
+  // как у Картари (openQm): в переводе — из «Сомнительных мест» перевода своего языка (qm_ru / qm_en / qm_fr),
+  // ссылки — links_ru / links_en / links_fr; в итальянском — links_it и t("qmIt").
   function r3Decorate(book, it, box, lang){
     if(!box) return;
-    var links = (lang === "it" ? it.links_it : it.links_ru) || [];
+    var links = it["links_"+lang] || [];
     function textNodes(){ var w = document.createTreeWalker(box, NodeFilter.SHOW_TEXT, null), n, a = []; while((n = w.nextNode())){ if(!n.parentNode.closest("a,.ic-qm")) a.push(n); } return a; }
     links.forEach(function(l){
       if(!book.byId[l[2]]) return;
@@ -4274,7 +4275,7 @@
       while((m = rx.exec(s))){
         frag = frag || document.createDocumentFragment();
         if(m.index > last) frag.appendChild(document.createTextNode(s.slice(last, m.index)));
-        var note = lang === "it" ? t("qmIt") : ((it.qm_ru || {})[m[1]] || "");
+        var note = lang === "it" ? t("qmIt") : ((it["qm_"+lang] || {})[m[1]] || "");
         var b = document.createElement("button"); b.type = "button"; b.className = "ic-qm"; b.textContent = "°";
         b.setAttribute("aria-label", t("qmLabel")); b.setAttribute("aria-expanded", "false"); b.setAttribute("data-qm", note);
         frag.appendChild(b); last = rx.lastIndex;
@@ -4605,7 +4606,7 @@
       if(alc){ openImgFull((book.alc.pages[it.id]||[]).map(function(pg){ return alcHeavy(book)+"pages/"+pg[0]+"_full.webp"; }), titleOf(it), {at:+f.getAttribute("data-k"), cls:"ic-svx-alc"}); return; }
       if(rp) openImgFull(f.getAttribute("data-src"), titleOf(it)); else lightbox(f.getAttribute("data-src")); }); });
     if(showOrig && (hasScans||hasFr)) bindOriginal(it, pagesBase, null, book);
-    if(isR3(book)) r3Decorate(book, it, root.querySelector(".ic-rp .ic-sec .ic-text"), pend ? "it" : "ru");
+    if(isR3(book)) r3Decorate(book, it, root.querySelector(".ic-rp .ic-sec .ic-text"), pend ? "it" : state.lang);
     if(rp){
       var gen = renderGen;
       // «Скан» в строке раздела: раскрывает/сворачивает панель оригинала (скан/текст) и показывает её

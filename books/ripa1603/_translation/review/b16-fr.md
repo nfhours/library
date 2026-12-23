@@ -251,6 +251,19 @@
 | r460 | ce même Notre Seigneur. | ce même Notre-Seigneur. | Notre-Seigneur с дефисом (проходы 1–2) |
 | r456 | des Anciens | des anciens | anciens строчными (проходы 1–3; EN ancients) |
 | r459 | les Anciens | les anciens | anciens строчными (проходы 1–3; EN ancients) |
+| r460 | L'index en acte de montrer le cœur | L'index dans l'attitude de montrer le cœur | in atto di — поза |
+| r450 | l'obéissance que ses disciples devaient avoir envers tous ses légitimes vicaires | l'obéissance que Ses disciples devaient avoir envers tous Ses légitimes vicaires | местоимение о Боге |
+| r460 | lui dévoilant les secrets | Lui dévoilant les secrets | местоимение о Боге |
+| r460 | quand ils lui demandèrent de leur enseigner | quand ils Lui demandèrent de leur enseigner | местоимение о Боге |
+| r450 | les yeux tournés vers le Ciel, d'où sort | les yeux tournés vers le ciel, d'où sort | прописная по RU |
+| r450 | par amour de la Religion, | par amour de la religion, | прописная по RU |
+| r453 | qui y sculpta aussi celle de la pénitence | qui y sculpta aussi celle de la Pénitence | прописная по RU |
+| r460 | à genoux, les yeux tournés vers le Ciel, une flamme | à genoux, les yeux tournés vers le ciel, une flamme | прописная по RU |
+| r460 | On la représente les yeux tournés vers le Ciel, | On la représente les yeux tournés vers le ciel, | прописная по RU |
+| r460 | doivent appartenir au Ciel, qui est notre patrie | doivent appartenir au ciel, qui est notre patrie | прописная по RU |
+| r460 | en train d'encenser, les yeux tournés vers le Ciel | en train d'encenser, les yeux tournés vers le ciel | прописная по RU |
+| r460 | On le représente à genoux, les yeux tournés vers le Ciel, | On le représente à genoux, les yeux tournés vers le ciel, | прописная по RU |
+| r460 | par l'ange Gabriel, par sainte Élisabeth et par la sainte Église | par l'Ange Gabriel, par sainte Élisabeth et par la Sainte Église | прописная по RU (устойчивое религиозное) |
 | r462 | [9] §Oisiveté. | [9] §Oisiveté | § без точки в конце (правило 8; EN без точки) |
 | r462 | [12] §Oisiveté. | [12] §Oisiveté | § без точки в конце (правило 8; EN без точки) |
 | r462 | [14] §Oisiveté. | [14] §Oisiveté | § без точки в конце (правило 8; EN без точки) |
@@ -271,9 +284,22 @@
 | r466 | [12] §Patience. | [12] §Patience | § без точки в конце (EN без точки) |
 | r463 | les Anciens | les anciens | anciens строчными (проходы 1–3; EN ancients) |
 | r465 | les Anciens | les anciens | anciens строчными (проходы 1–3; EN ancients) |
+| r466 | a dit que son joug était doux | a dit que Son joug était doux | местоимение о Боге |
+| r466 | l'observance de ses saints commandements | l'observance de Ses saints commandements | местоимение о Боге |
+| r466 | incorruptibles, lorsqu'il dit | incorruptibles, lorsqu'Il dit | местоимение о Боге |
+| r466 | Et il est coutumier de châtier et de corriger en cette vie ceux qu'il aime | Et Il est coutumier de châtier et de corriger en cette vie ceux qu'Il aime | местоимение о Боге |
+| r465 | On prend pour la passion d'Amour Circé | On prend pour la passion d'amour Circé | прописная по RU |
+| r465 | signifier par elle la passion d'Amour. | signifier par elle la passion d'amour. | прописная по RU |
+| r465 | une expression de la passion d'Amour, laquelle | une expression de la passion d'amour, laquelle | прописная по RU |
+| r466 | au coucher du soleil, que la belle | au coucher du Soleil, que la belle | прописная по RU (Солнце-светило) |
 | r472 | livre 2 de L'Art d'aimer | livre 2 de l'Art d'aimer | название сочинения внутри фразы — со строчным артиклем (l'Art d'aimer — корпус 9 мест) |
 | r471 | les Anciens | les anciens | anciens строчными (проходы 1–3; EN ancients) |
 | r467 | mépris du Monde | mépris du monde | строчная (проход 3: «princes du monde») |
+| r467 | dit la droite ; voir [?1]. Traduit | dit la droite ; voir la première note. Traduit | пояснение к °: без служебных ссылок (этап 3б, п. 3) |
+| r468 | Elle est en posture de fuir avec effroi | Elle est en train de fuir avec effroi | in atto di — действие |
+| r467 | on ne lit pas qu'il ait jamais ri | on ne lit pas qu'Il ait jamais ri | местоимение о Боге |
+| r469 | l'incertitude de la Mort, qui l'entraîne en Enfer | l'incertitude de la mort, qui l'entraîne en enfer | прописная по RU |
+| r469 | une seigneurie du diable notre ennemi | une seigneurie du Diable notre ennemi | прописная по RU |
 
 ## Итальянский текст
 

@@ -281,12 +281,30 @@
 | r173 | - Ignatio = Ignace = Ignace de Pérouse, évêque d'Alatri | - Ignatio = Ignazio = Ignazio Danti, de Pérouse, évêque d'Alatri | одно лицо — Ignazio (Egnazio) Danti, епископ Алатри; словарь «Ignatio Danti = Ignazio Danti», FR r9 «frère Ignazio Danti» (строку словаря «Ignatio = Ignace» см. вопрос владельцу) |
 | r178 | frère Ignace de Pérouse | frère Ignazio de Pérouse | одно лицо — Ignazio (Egnazio) Danti, епископ Алатри; словарь «Ignatio Danti = Ignazio Danti», FR r9 «frère Ignazio Danti» |
 | r174 | [2] Comme peinte dans la Bibliothèque Vaticane. | [2] Comme elle est peinte dans la Bibliothèque Vaticane. | формула «Come dipinta in…» о росписи: «Comme elle est peinte…», как r34, r39 (r33) |
+| r172 | Elle est en posture de courir, les pieds ailés | Elle est en train de courir, les pieds ailés | in atto di — действие |
+| r177 | avec un bâton, en posture de chercher son chemin | avec un bâton, en train de chercher son chemin | in atto di — действие |
+| r177 | quand il apparut à ses disciples | quand Il apparut à Ses disciples | местоимение о Боге |
+| r177 | le montre l'Ignorance, que l'on | le montre l'ignorance, que l'on | прописная по RU |
+| r175 | et aussi que, par lui, dans le premier degré | et aussi que, par Lui, dans le premier degré | местоимение о Боге |
+| r175 | quand le soleil entre dans le signe du Bélier | quand le Soleil entre dans le signe du Bélier | прописная: светило (правило 8; в RU строчная) |
+| r175 | le soleil entrant dans ce signe | le Soleil entrant dans ce signe | прописная: светило (правило 8; в RU строчная) |
+| r175 | Ainsi le soleil l'hiver | Ainsi le Soleil l'hiver | прописная: светило (правило 8; в RU строчная) |
 | r193 | [4] On la dépeint jeune | [4] On la représente jeune | RULES И3.11 и сквозная 1: формула si dipinge = «on la (le) représente», не peindre/dépeindre |
 | r194 | [3] On la dépeint jeune et robuste | [3] On la représente jeune et robuste | RULES И3.11 и сквозная 1: формула si dipinge = «on la (le) représente», не peindre/dépeindre |
 | r195 | c'est pourquoi on dépeint au-dessus de la tête | c'est pourquoi on représente au-dessus de la tête | RULES И3.11 и сквозная 1: формула si dipinge = «on la (le) représente», не peindre/dépeindre |
 | r189 | en figure de Christ Notre Seigneur | en figure du Christ Notre-Seigneur | «le Christ Notre-Seigneur» с артиклем и дефисом (сквозная 1: r89, r145, r157) |
 | r180 | les ruisseaux. / (Ovide) | les ruisseaux. / (Ovide, dans la traduction d'Anguillara) | тот же перевод Ангвиллары, что в [5] той же статьи; EN [7] «(Ovid, translated by Anguillara)» |
 | r190 | §Mauvaise renommée de Claudien | §Mauvaise renommée, d'après Claudien | остаток печатного заголовка «di Claudiano»: d'après, как r311, r343 (EN after Claudian) |
+| r182 | une lance à la main, en attitude de fierté. | une lance à la main, dans l'attitude de la fierté. | in atto di — поза |
+| r183 | une épée nue en attitude de combattre et | une épée nue dans l'attitude de combattre et | in atto di — поза |
+| r183 | leurs ailes vers le Ciel ; | leurs ailes vers le ciel ; | прописная по RU |
+| r183 | allèrent resplendir au Ciel parmi | allèrent resplendir au ciel parmi | прописная по RU |
+| r183 | est peinte la fraude, c | est peinte la Fraude, c | прописная по RU |
+| r193 | un livre ouvert, en attitude de le lire, | un livre ouvert, en train de le lire, | in atto di — действие |
+| r180 | un éternel Printemps. | un éternel printemps. | прописная по RU |
+| r181 | fut privé du Royaume par | fut privé du royaume par | прописная по RU |
+| r185 | que le soleil et la lune sont les parents | que le Soleil et la Lune sont les parents | прописная: светило (правило 8; в RU строчная) |
+| r195 | enfantement de la lune, | enfantement de la Lune, | прописная: светило (правило 8; в RU строчная) |
 | r199 | nt de l'autel, c'est pourquoi on la peint avec la croix  | nt de l'autel, c'est pourquoi on la représente avec la croix  | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
 | r199 | livre 1, chap. 2, tome 4 | livre 1, chapitre 2, tome 4 | «chapitre N», не «chap. N» (сквозная 1; EN chapter) |
 | r199 | aux Hébreux, chap. 11. | aux Hébreux, chapitre 11. | «chapitre N», не «chap. N» (сквозная 1; EN chapter) |
@@ -297,6 +315,13 @@
 | r199 | aux Hébreux, chap. 4. | aux Hébreux, chapitre 4. | «chapitre N», не «chap. N» (сквозная 1; EN chapter) |
 | r200 | l'Apocalypse, chap. 2 | l'Apocalypse, chapitre 2 | «chapitre N», не «chap. N» (сквозная 1; EN chapter) |
 | r200 | livre 1, chap. 10. | livre 1, chapitre 10. | «chapitre N», не «chap. N» (сквозная 1; EN chapter) |
+| r199 | (comme il l'est véritablement) | (comme Il l'est véritablement) | местоимение о Боге |
+| r200 | et dans sa providence et sa puissance | et dans Sa providence et Sa puissance | местоимение о Боге |
+| r200 | par conformité à sa parole | par conformité à Sa parole | местоимение о Боге |
+| r200 | avec ceux de l'ancienne loi, | avec ceux de l'Ancienne Loi, | прописная по RU (Ветхого закона; как в [9]) |
+| r200 | dans le sacrifice de la messe | dans le sacrifice de la Messe | прописная по RU |
+| r196 | dans les Histoires sacrées | dans les histoires sacrées | прописная по RU |
+| r201 | de conserver la Foi pendant | de conserver la foi pendant | прописная по RU |
 
 ## Итальянский текст
 

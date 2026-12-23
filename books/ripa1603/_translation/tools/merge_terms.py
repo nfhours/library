@@ -20,7 +20,7 @@ def terms(path):
     out = []
     for ln in t.split("\n"):
         m = RX.match(ln.strip())
-        if m: out.append((m[1].strip().strip("«»\"“”"), m[2].strip(), (m[3] or "").strip()))
+        if m: out.append((m[1].strip().strip("«»\"“”").strip(), m[2].strip(), (m[3] or "").strip()))   # NBSP внутри «…» тоже
     return out
 
 

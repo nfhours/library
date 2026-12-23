@@ -6,7 +6,7 @@
 
 1. apply_review.py --lang en / fr: правки журналов pK/review_<lang>.md (+ decide_/extra_<lang>.txt) -> pK/out_<lang>/,
    журналы партии review/bNN-en.md, review/bNN-fr.md (с разделом italian_<lang>.md, если он есть);
-2. normalize_tr.py; проверка build_tr.py --dir по каждой порции (при ошибках - стоп);
+2. normalize_tr.py, owner3b.py (решения владельца, этап 3б); проверка build_tr.py --dir по каждой порции (при ошибках - стоп);
 3. копирование в _translation/en/, fr/;
 4. ru-fixes.tsv всех порций -> review/bNN-ru-fixes.tsv, правки apply_fix.py в ru/<id>.md (только новые строки),
    build_ru.py по исправленным статьям;
@@ -37,6 +37,8 @@ def main():
         if "'НЕ ВНЕСЕНО': 0" not in stat[lg]: sys.exit(f"{lg}: есть НЕ ВНЕСЕНО - решить в decide_{lg}.txt: {stat[lg]}")
     files = glob.glob(os.path.join(W, "p*", "out_*", "*.md"))
     run(os.path.join(TOOLS, "normalize_tr.py"), *files, quiet=True)
+    o = run(os.path.join(TOOLS, "owner3b.py"), repo, *files, quiet=True)   # решения владельца, этап 3б
+    if "расхождений [1] § 0" not in o: print(o); sys.exit("owner3b: [1] § не совпадает с таблицей")
     for p in sorted(glob.glob(os.path.join(W, "p*"))):
         pid = open(os.path.join(p, "ids.txt")).read().split()
         for lg in ("en", "fr"):

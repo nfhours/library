@@ -271,17 +271,28 @@
 | r9 | r un autre, et c'est pourquoi on peint les ailes tend | r un autre, et c'est pourquoi on représente les ailes tend | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
 | r2 | [4] On la peint vieille parce  | [4] On la représente vieille parce  | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
 | r6 |  plus intense que les autres, on y peint l'absinthe, en |  plus intense que les autres, on y représente l'absinthe, en | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r2 | parce que la paresse, n'accomplissant rien | parce que la Paresse, n'accomplissant rien | прописная по RU |
+| r2 | signifie que la paresse rend l'homme | signifie que la Paresse rend l'homme | прописная по RU |
+| r2 | tient dans la main droite signifie la paresse. | tient dans la main droite signifie la Paresse. | прописная по RU |
+| r4 | quand ils voulaient montrer l'adolescence dans leurs peintures | quand ils voulaient montrer l'Adolescence dans leurs peintures | прописная по RU |
+| r5 | Sphinx, Caméléon et monstrueuse Circé | Sphinx, caméléon et monstrueuse Circé | прописная по RU |
 | r21 | le que toute autre chose ; et on le peint avec la guirla | le que toute autre chose ; et on le représente avec la guirla | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
 | r18 | [6] On la peint de même pieds  | [6] On la représente de même pieds  | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
 | r18 | es hommes. Sous le pied droit on peint la tête de mor | es hommes. Sous le pied droit on représente la tête de mor | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
 | r16 |  d'honneur, et c'est pourquoi on la peint gravissant la  |  d'honneur, et c'est pourquoi on la représente gravissant la  | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
 | r16 | [9] On la peint jeune, vêtue d | [9] On la représente jeune, vêtue d | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
 | r16 | [12] On la peint les yeux bandé | [12] On la représente les yeux bandé | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r12 | la 4e Églogue | la 4e églogue | эклога — строчными, как livre |
+| r16 | Cristoforo Landino met le lion pour l'Ambition, parce | Cristoforo Landino met le lion pour l'ambition, parce | прописная по RU |
+| r16 | ne ressentent pas de douleur, l'Enfer n'est rien | ne ressentent pas de douleur, l'enfer n'est rien | прописная по RU |
+| r16 | est l'Ambition, qui veille aux vestibules | est l'ambition, qui veille aux vestibules | прописная по RU |
 | r30 | plus grande que la mienne. Et on la peint d'âge mûr pour | plus grande que la mienne. Et on la représente d'âge mûr pour | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
 | r29 | [5] On la peint nue parce qu'e | [5] On la représente nue parce qu'e | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
 | r28 | [4] On la peint demoiselle trè | [4] On la représente demoiselle trè | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
 | r27 | [3] On le peint ailé en s'appu | [3] On le représente ailé en s'appu | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
 | r27 |  des parties de l'année et qu'on peint chargées de fr |  des parties de l'année et qu'on représente chargées de fr | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r28 | faite à sa ressemblance par le Créateur | faite à Sa ressemblance par le Créateur | местоимение о Боге |
+| r29 | quand il fait aller Énée dans l'Enfer et reconnaître | quand il fait aller Énée dans l'enfer et reconnaître | прописная по RU |
 
 ## Итальянский текст
 

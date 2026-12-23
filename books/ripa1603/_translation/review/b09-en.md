@@ -189,12 +189,35 @@
 |---|---|---|---|
 | r296 | §Honor on the Medal of Antoninus Pius | §Honor on the medal of Antoninus Pius | «on the medal of» строчными, как r170, r171, r197, r198, r270 |
 | r296 | §Honor on the Medal of Vitellius | §Honor on the medal of Vitellius | то же |
+| r291 | from God himself, all worldly | from God Himself, all worldly | местоимение о Боге |
+| r292 | and Pharisees for their hypocrisy, he said | and Pharisees for their hypocrisy, He said | местоимение о Боге |
+| r292 | chapter 40 of Ezekiel the Prophet | chapter 40 of Ezekiel the prophet | прописная по RU |
+| r292 | a symbol of Hypocrisy | a symbol of hypocrisy | прописная по RU |
+| r294 | Among the other commandments he has given us, he forbids us | Among the other commandments He has given us, He forbids us | местоимение о Боге |
+| r294 | so hateful to him that | so hateful to Him that | местоимение о Боге |
+| r294 | he commands that the murderer not be allowed to approach his altar | He commands that the murderer not be allowed to approach His altar | местоимение о Боге |
+| r289 | one of the Consuls went to it | one of the consuls went to it | прописная по RU |
+| r289 | opened the Temple of Janus | opened the temple of Janus | прописная по RU |
+| r296 | alluding to the Temples of Marcellus | alluding to the temples of Marcellus | прописная по RU |
+| r296 | Silvius, King of Alba | Silvius, king of Alba | прописная по RU |
 | r297 | the gates of Heaven being opened | the gates of heaven being opened | heaven строчными (RULES И2.8); с прописной только христианский Heaven |
 | r297 | preside over the gates of Heaven | preside over the gates of heaven | heaven строчными (RULES И2.8); с прописной только христианский Heaven |
 | r297 | charge of the gates of Heaven together | charge of the gates of heaven together | heaven строчными (RULES И2.8); с прописной только христианский Heaven |
 | r297 | in the middle of Heaven, | in the middle of heaven, | heaven строчными (RULES И2.8); с прописной только христианский Heaven |
 | r297 | the middle of the Heaven, | the middle of the heaven, | heaven строчными (RULES И2.8); с прописной только христианский Heaven |
 | r297 | other side of the Heaven | other side of the heaven | heaven строчными (RULES И2.8); с прописной только христианский Heaven |
+| r297 | says that the hours are daughters | says that the Hours are daughters | прописная по RU (Оры) |
+| r297 | This is because the hours are formed | This is because the Hours are formed | прописная по RU (Оры) |
+| r297 | opened to him by the hours of the day | opened to him by the Hours of the day | прописная по RU (Оры) |
+| r297 | this office of the hours | this office of the Hours | прописная по RU (Оры) |
+| r297 | Ovid says that the hours have charge | Ovid says that the Hours have charge | прописная по RU (Оры) |
+| r297 | the swiftness of the hours, | the swiftness of the Hours, | прописная по RU (Оры) |
+| r297 | in imitation of the hours, | in imitation of the Hours, | прописная по RU (Оры) |
+| r297 | the Sun make in the East | the Sun make in the east | прописная по RU |
+| r297 | Sun rises from the East, | Sun rises from the east, | прописная по RU |
+| r297 | the signs of the Planets | the signs of the planets | прописная по RU |
+| r297 | looks at the departing sun | looks at the departing Sun | прописная: светило (правило 8; в RU строчная) |
+| r297 | towards the rising of the sun | towards the rising of the Sun | прописная: светило (правило 8; в RU строчная) |
 | r305 | or because indulgence softens rigour. | or because indulgence softens rigour.\n\n## Сомнительные места\n\nнет\n\n## Новые термины\n\nнет | в выдаче не было служебных разделов (проверка) |
 | r298 | §First hour | §The First Hour | те же итальянские § «HORA PRIMA…» в r297: «§The First Hour» |
 | r298 | §Second hour | §The Second Hour | те же итальянские § «HORA PRIMA…» в r297: «§The First Hour» |
@@ -208,6 +231,17 @@
 | r298 | §Tenth hour | §The Tenth Hour | те же итальянские § «HORA PRIMA…» в r297: «§The First Hour» |
 | r298 | §Eleventh hour | §The Eleventh Hour | те же итальянские § «HORA PRIMA…» в r297: «§The First Hour» |
 | r298 | §Twelfth hour | §The Twelfth Hour | те же итальянские § «HORA PRIMA…» в r297: «§The First Hour» |
+| r298 | printed so here and in [40]; | printed so here and in paragraph 40; | пояснение к °: без служебных ссылок (этап 3б, п. 3) |
+| r301 | from [11] (“Il spargere | from paragraph 11 (“Il spargere | пояснение к °: без служебных ссылок (этап 3б, п. 3) |
+| r302 | “for posterity”, [5]) | “for posterity”, paragraph 5) | пояснение к °: без служебных ссылок (этап 3б, п. 3) |
+| r299 | who gives his grace to the humble | who gives His grace to the humble | местоимение о Боге |
+| r299 | her face is turned towards heaven | her face is turned towards Heaven | прописная по RU |
+| r304 | most powerful in himself, and to him alone | most powerful in Himself, and to Him alone | местоимение о Боге |
+| r304 | may their prayers rise towards him | may their prayers rise towards Him | местоимение о Боге |
+| r298 | Meanwhile the sun sinks | Meanwhile the Sun sinks | прописная: светило (правило 8; в RU строчная) |
+| r303 | the daughter, of pride, | the daughter, of Pride, | прописная по RU |
+| r303 | so boastfulness does with its own praises | so Boastfulness does with its own praises | прописная по RU |
+| r305 | the rigour of justice, | the rigour of Justice, | прописная по RU |
 
 ## Итальянский текст
 

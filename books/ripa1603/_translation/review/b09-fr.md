@@ -171,6 +171,14 @@
 |---|---|---|---|
 | r289 | \n- non le dieu Picus |  | продолжение пояснения перенесено в строку Pico (проверка) |
 | r290 | et de la gauche un crabe de mer | et dans la gauche un crabe de mer | nella destra/sinistra = «dans la (main)…»; «de la» только для con la (RULES И3.10, сквозная 1: r152, r153) |
+| r289 | elle tient une lance, en acte de la lancer, et | elle tient une lance, dans l'attitude de la lancer, et | in atto di — поза |
+| r289 | la lance, en acte de la lancer près de la colonne | la lance, dans l'attitude de la lancer près de la colonne | in atto di — поза |
+| r289 | à la main, en acte de marcher. | à la main, en train de marcher. | in atto di — действие |
+| r291 | de Dieu lui-même, on peut | de Dieu Lui-même, on peut | местоимение о Боге |
+| r292 | leur hypocrisie, il dit | leur hypocrisie, Il dit | местоимение о Боге |
+| r294 | qu'il nous a donnés, il nous interdit | qu'Il nous a donnés, Il nous interdit | местоимение о Боге |
+| r294 | si odieuse à lui que | si odieuse à Lui que | местоимение о Боге |
+| r294 | il commande de ne pas laisser approcher de son autel | Il commande de ne pas laisser approcher de Son autel | местоимение о Боге |
 | r297 | livre 2, chap. 41 | livre 2, chapitre 41 | «chapitre N», не «chap. N» (сквозная 1; EN chapter) |
 | r297 | livre 13, chap. 17 et 18 | livre 13, chapitre 17 et 18 | «chapitre N», не «chap. N» (сквозная 1; EN chapter) |
 | r297 | livre 18, chap. 14 | livre 18, chapitre 14 | «chapitre N», не «chap. N» (сквозная 1; EN chapter) |
@@ -186,7 +194,34 @@
 | r297 | §Heure dixième | §Dixième heure | те же § «HORA PRIMA…» в r298: «§Première heure» (естественный порядок слов) |
 | r297 | §Heure onzième | §Onzième heure | те же § «HORA PRIMA…» в r298: «§Première heure» (естественный порядок слов) |
 | r297 | §Heure douzième | §Douzième heure | те же § «HORA PRIMA…» в r298: «§Première heure» (естественный порядок слов) |
+| r297 | et se tient dans une attitude gracieuse et belle de vol. | et se tient, gracieuse et belle, dans l'attitude de voler. | in atto di — поза |
+| r297 | aux épaules, en attitude de voler, signifient | aux épaules, dans l'attitude de voler, signifient | in atto di — поза |
+| r297 | les ailes ouvertes en attitude de voler, | les ailes ouvertes dans l'attitude de voler, | in atto di — поза |
+| r297 | comme les autres, en attitude gracieuse de voler, avec | comme les autres, gracieusement dans l'attitude de voler, avec | in atto di — поза |
+| r297 | Une fillette ailée en attitude de voler | Une fillette ailée dans l'attitude de voler | in atto di — поза |
+| r297 | de représenter les Heures. | de représenter les heures. | прописная по RU (часы) |
+| r297 | que les Heures sont les ministres | que les heures sont les ministres | прописная по RU (часы) |
+| r297 | signifient que les Heures commencent | signifient que les heures commencent | прописная по RU (часы) |
+| r297 | qui distingue les Heures | qui distingue les heures | прописная по RU (часы) |
+| r297 | pour les autres Heures | pour les autres heures | прописная по RU (часы) |
+| r297 | plus les Heures avancent | plus les heures avancent | прописная по RU (часы) |
+| r297 | aux Heures suivantes | aux heures suivantes | прописная по RU (часы) |
+| r297 | du Soleil à l'Orient | du Soleil à l'orient | прописная по RU |
+| r297 | le Soleil s'élève de l'Orient | le Soleil s'élève de l'orient | прописная по RU |
+| r297 | le soleil qui s'éloigne | le Soleil qui s'éloigne | прописная: светило (правило 8; в RU строчная) |
+| r297 | regardent le lever du soleil | regardent le lever du Soleil | прописная: светило (правило 8; в RU строчная) |
 | r299 | pour cette raison Christ Notre-Seigneur | pour cette raison le Christ Notre-Seigneur | «le Christ» с артиклем (сквозная 1: r89) |
+| r298 | imprimé ainsi ici et en [40] ; | imprimé ainsi ici et au paragraphe 40 ; | пояснение к °: без служебных ссылок (этап 3б, п. 3) |
+| r301 | d'après [11] (« Il spargere | d'après le paragraphe 11 (« Il spargere | пояснение к °: без служебных ссылок (этап 3б, п. 3) |
+| r302 | cf. [5] « nata per | cf. le paragraphe 5, « nata per | пояснение к °: без служебных ссылок (этап 3б, п. 3) |
+| r299 | qui donne sa grâce aux humbles | qui donne Sa grâce aux humbles | местоимение о Боге |
+| r299 | son visage est tourné vers le ciel | son visage est tourné vers le Ciel | прописная по RU |
+| r304 | en lui-même, et à lui seul | en Lui-même, et à Lui seul | местоимение о Боге |
+| r304 | vers lui leurs prières | vers Lui leurs prières | местоимение о Боге |
+| r301 | lumière de la foi et de la vérité | lumière de la Foi et de la vérité | прописная по RU |
+| r302 | montre que l'histoire est la mémoire | montre que l'Histoire est la mémoire | прописная по RU |
+| r302 | parce que l'histoire doit toujours | parce que l'Histoire doit toujours | прописная по RU |
+| r303 | fille de l'orgueil, | fille de l'Orgueil, | прописная по RU |
 
 ## Итальянский текст
 

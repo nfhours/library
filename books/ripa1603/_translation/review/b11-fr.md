@@ -136,6 +136,9 @@
 | r351 | livre des Argonautes. | livre des Argonautiques. | сочинение Аполлония — Argonautiques (EN Argonautica; помета r420) |
 | r351 | auteur des Argonautes | auteur des Argonautiques | то же в «Новых терминах» |
 | r350 | / (Francesco Mauro de Spello) | / (Francesco Mauro) | строка автора — как в [19] той же статьи и в EN |
+| r352 | qui se tiennent en posture de lutte | qui sont en train de lutter | in atto di — действие |
+| r350 | D'un côté se trouvent ensuite les Gémeaux, qui tiennent | D'un côté se trouvent ensuite des jumeaux, qui tiennent | прописная по RU (gemelli — близнецы, не знак) |
+| r350 | soit soutenue par les Gémeaux | soit soutenue par les jumeaux | прописная по RU (gemelli — близнецы, не знак) |
 
 ## Итальянский текст
 

@@ -336,12 +336,32 @@
 | r310 | reçut des Anciens | reçut des anciens | «les anciens» строчными, как в r1–r170 (сквозная 1); EN ancients |
 | r320 | une flûte, les Anciens figurèrent | une flûte, les anciens figurèrent | «les anciens» строчными, как в r1–r170 (сквозная 1); EN ancients |
 | r321 | Hiéroglyphiques que les Anciens signifiaient | Hiéroglyphiques que les anciens signifiaient | «les anciens» строчными, как в r1–r170 (сквозная 1); EN ancients |
+| r306 | les cheveux épars, en acte de sonner d'un cor | les cheveux épars, en train de sonner d'un cor | in atto di — действие |
+| r307 | elle tend ce bras en geste de pitoyable compassion | elle tend ce bras dans l'attitude d'une pitoyable compassion | in atto di — поза |
+| r308 | debout, attentif, en acte de tirer. | debout, attentif, dans l'attitude de tirer. | in atto di — поза |
+| r308 | L'arc et la flèche en acte de tirer montrent | L'arc et la flèche dans l'attitude de tirer montrent | in atto di — поза |
+| r308 | hiéroglyphe de l'esprit et | hiéroglyphe de l'Esprit et | прописная по RU |
+| r320 | l'Industrie doit se régir | l'industrie doit se régir | прописная по RU |
+| r315 | des quatre Éléments | des quatre éléments | прописная по RU |
 | r327 | Horapollon que les Anciens employaient | Horapollon que les anciens employaient | «les anciens» строчными, как в r1–r170 (сквозная 1); EN ancients |
 | r327 | Les Anciens représentèrent | Les anciens représentèrent | «les anciens» строчными, как в r1–r170 (сквозная 1); EN ancients |
 | r334 | C'est pourquoi les Anciens, lorsqu'ils | C'est pourquoi les anciens, lorsqu'ils | «les anciens» строчными, как в r1–r170 (сквозная 1); EN ancients |
 | r334 | employées par les Anciens dans | employées par les anciens dans | «les anciens» строчными, как в r1–r170 (сквозная 1); EN ancients |
 | r336 | Les Anciens tinrent | Les anciens tinrent | «les anciens» строчными, как в r1–r170 (сквозная 1); EN ancients |
+| r331 | (cf. [3] : l'horloge | (cf. le paragraphe 3 : l'horloge | пояснение к °: без служебных ссылок (этап 3б, п. 3) |
+| r328 | de la main droite en geste de menace ; | de la main droite dans l'attitude de menacer ; | in atto di — поза |
+| r332 | un corbeau dans chaque main, en geste de chanter. | un corbeau dans chaque main, en train de chanter. | in atto di — действие |
+| r332 | un dans chaque main, en geste de chanter, et | un dans chaque main, en train de chanter, et | in atto di — действие |
+| r334 | qui est en geste de se laver les deux mains | qui est en train de se laver les deux mains | in atto di — действие |
+| r334 | le Christ appelle sa plèbe et nomme son peuple | le Christ appelle Sa plèbe et nomme Son peuple | местоимение о Боге |
+| r325 | à la manière des Barbares | à la manière des barbares | прописная по RU |
+| r325 | parce que l'Injustice, d'où | parce que l'injustice, d'où | прописная по RU |
 | r346 | [7] §Intérêt\n | [7] §Intérêt propre\n | повторный § той же статьи = название [1] «Intérêt propre» (EN оба раза Self-Interest) |
+| r340 | se tient en posture d'attendre et de soutenir | se tient dans l'attitude d'attendre et de soutenir | in atto di — поза |
+| r343 | et l'envie est froide | et l'Envie est froide | прописная по RU |
+| r343 | de même l'envie : | de même l'Envie : | прописная по RU |
+| r343 | on représente l'envie. | on représente l'Envie. | прописная по RU |
+| r346 | parce que l'intérêt a la même | parce que l'Intérêt a la même | прописная по RU |
 
 ## Итальянский текст
 

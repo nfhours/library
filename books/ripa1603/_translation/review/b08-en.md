@@ -322,6 +322,43 @@
 | r264 | and that judgment results | and that judgement results | то же |
 | r260 | guided by Aurora, | guided by Dawn, | олицетворение в прозе — Dawn, как в r76, r78 и в названии r76 «Chariot of Dawn»; Aurora — только в стихах (r46, r297) |
 | r260 | and Aurora is said to guide | and Dawn is said to guide | олицетворение в прозе — Dawn, как в r76, r78 и в названии r76 «Chariot of Dawn»; Aurora — только в стихах (r46, r297) |
+| r261 | as Horace shows in the Poetics: | as Horace shows in the Art of Poetry: | Гораций — Art of Poetry (решение 7) |
+| r260 | drawn by two red horses and guided by Dawn, | drawn by two red horses and guided by Aurora, | Aurora |
+| r260 | and Dawn is said to guide the day | and Aurora is said to guide the day | Aurora |
+| r254 | who wrote on Agriculture | who wrote on agriculture | прописная по RU |
+| r258 | the general subject of Geometry consists | the general subject of geometry consists | прописная по RU |
+| r264 | in works of Geometry. | in works of geometry. | прописная по RU |
+| r266 | the justice of the holy laws | the justice of the holy Laws | прописная по RU |
+| r267 | ruling and executing Justice, | ruling and executing justice, | прописная по RU |
+| r267 | men expert in that Justice | men expert in that justice | прописная по RU |
+| r267 | laid down by Princes or Republics | laid down by princes or republics | прописная по RU |
+| r267 | the dominion that the Judge has | the dominion that the judge has | прописная по RU |
+| r267 | the true and perfect Judge must | the true and perfect judge must | прописная по RU |
+| r271 | the same essence with him (as | the same essence with Him (as | местоимение о Боге |
+| r271 | that divine Justice gives rule | that divine justice gives rule | прописная по RU |
+| r271 | through which Spirit divine Justice is communicated | through which Spirit divine justice is communicated | прописная по RU |
+| r271 | without offence to divine Justice; | without offence to divine justice; | прописная по RU |
+| r271 | taken away by divine Justice, | taken away by divine justice, | прописная по RU |
+| r282 | as he is ordinarily depicted | as He is ordinarily depicted | местоимение о Боге |
+| r282 | we must turn to him, and ask him with all | we must turn to Him, and ask Him with all | местоимение о Боге |
+| r282 | so he said: | so He said: | местоимение о Боге |
+| r282 | is rightly attributed to him by | is rightly attributed to Him by | местоимение о Боге |
+| r282 | the sweetness of his love | the sweetness of His love | местоимение о Боге |
+| r270 | before the Consuls and the Tribune of the Plebs | before the consuls and the tribune of the plebs | прописная по RU |
+| r272 | in the fourth Beatitude | in the fourth beatitude | прописная по RU |
+| r274 | a magnificent Chapel dedicated | a magnificent chapel dedicated | прописная по RU |
+| r274 | in the Church of San Gregorio | in the church of San Gregorio | прописная по RU |
+| r274 | in the said Church. | in the said church. | прописная по RU |
+| r274 | in his Castle of Giuliano in Latium | in his castle of Giuliano in Latium | прописная по RU |
+| r274 | in his Castle of Giuliano some | in his castle of Giuliano some | прописная по RU |
+| r274 | the Church of Santa Maria in Aquiro | the church of Santa Maria in Aquiro | прописная по RU |
+| r274 | spirit of this Cardinal. | spirit of this cardinal. | прописная по RU |
+| r274 | finish the said Church | finish the said church | прописная по RU |
+| r274 | so generous a Cardinal | so generous a cardinal | прописная по RU |
+| r274 | divine glory alone abides in Heaven. | divine glory alone abides in heaven. | прописная по RU |
+| r274 | who touches Heaven with her crown | who touches heaven with her crown | прописная по RU |
+| r278 | shows that the Republic must | shows that the republic must | прописная по RU |
+| r278 | goods of the Republic: | goods of the republic: | прописная по RU |
 
 ## Итальянский текст
 

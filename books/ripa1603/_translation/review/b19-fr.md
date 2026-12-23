@@ -284,6 +284,11 @@
 | r548 | les Anciens | les anciens | anciens строчными (проходы 1–3; EN ancients) |
 | r549 | les Anciens | les anciens | anciens строчными (проходы 1–3; EN ancients) |
 | r551 | les Anciens | les anciens | anciens строчными (проходы 1–3; EN ancients) |
+| r547 | tout bien, et il est montré par l'autel | tout bien, et Il est montré par l'autel | местоимение о Боге |
+| r551 | qui souffle où il lui plaît | qui souffle où il Lui plaît | местоимение о Боге |
+| r551 | selon ses justes jugements | selon Ses justes jugements | местоимение о Боге |
+| r552 | la voix étouffée des Parents, | la voix étouffée des parents, | прописная по RU |
+| r553 | avec la seule voix du Maître, on peut | avec la seule voix du maître, on peut | прописная по RU |
 | r564 | et de la gauche une pêche | et dans la gauche une pêche | «nella sinistra» — dans la |
 | r568 | dans Le Soldat fanfaron | dans le Soldat fanfaron | артикль названия внутри фразы строчный (l'Énéide, les Troyennes) |
 | r568 | dans Les Troyennes | dans les Troyennes | как r16, r103 («les Troyennes») |
@@ -291,8 +296,12 @@
 | r564 | les Anciens | les anciens | anciens строчными (проходы 1–3; EN ancients) |
 | r575 | les Anciens jugèrent | les anciens jugèrent | anciens строчными (проходы 1–3; EN ancients) |
 | r575 | des Anciens, qui | des anciens, qui | anciens строчными (проходы 1–3; EN ancients) |
+| r572 | en posture d'être prêt à tous les besoins | dans l'attitude d'être prêt à tous les besoins | in atto di — поза |
+| r575 | du soleil de l'Orient vers l'Occident, et | du soleil de l'orient vers l'occident, et | прописная по RU |
 | r579 | [5] §Sincérité | [5] §Sincerité | повторный § = название по таблице («Sincerité», как [1]) |
 | r576 | le Christ, notre Seigneur, l'a donnée | le Christ Notre-Seigneur l'a donnée | то же |
+| r578 | le titre de l'article renvoyé n'est pas dans la liste des titres ; gardé tel qu'imprimé, comme dans le glossaire. | le livre n'a pas d'article de ce nom ; gardé tel qu'imprimé. | пояснение к °: без служебных ссылок (этап 3б, п. 3) |
+| r576 | il appelait lui-même les enfants | Il appelait Lui-même les enfants | местоимение о Боге |
 
 ## Итальянский текст
 

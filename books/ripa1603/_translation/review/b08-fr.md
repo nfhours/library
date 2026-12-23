@@ -323,6 +323,56 @@
 | 2 | 3 | типографика | L'habito di Matrona | L'habit de Matrone montre | L'habit de matrone montre | Словарь: matrone со строчной. | принято |
 | 3 | 4 | стиль | ne' corpi pesanti,& è quel decoro | des corps pesants, et c'est cette dignité | des corps pesants. C'est cette dignité | Фраза около 80 слов (И2.7); так разбито и в RU. | принято |
 
+## Правки при внесении
+
+| статья | было | стало | почему |
+|---|---|---|---|
+| r261 | Horace dans la Poétique | Horace dans l'Art poétique | Гораций — l'Art poétique |
+| r252 | en posture d'écrire, mais le visage | en train d'écrire, mais le visage | in atto di — действие |
+| r261 | il est en posture de répandre de l'argent | il est en train de répandre de l'argent | in atto di — действие |
+| r254 | qui a écrit sur l'Agriculture | qui a écrit sur l'agriculture | прописная по RU |
+| r257 | Les Génies sont nombreux | Les génies sont nombreux | прописная по RU |
+| r258 | le sujet général de la Géométrie. | le sujet général de la géométrie. | прописная по RU |
+| r264 | dans les œuvres de Géométrie | dans les œuvres de géométrie | прописная по RU |
+| r267 | régir et exécuter la Justice, | régir et exécuter la justice, | прописная по RU |
+| r267 | experts en cette Justice | experts en cette justice | прописная по RU |
+| r267 | par les Princes ou les Républiques | par les princes ou les républiques | прописная по RU |
+| r267 | l'autorité que le Juge a sur | l'autorité que le juge a sur | прописная по RU |
+| r267 | vrai et parfait Juge doit | vrai et parfait juge doit | прописная по RU |
+| r281 | dans les mains, en acte de jeter gracieusement, des roses de nombreuses couleurs, sans épines | dans les mains des roses de nombreuses couleurs, sans épines, qu'elle est en train de jeter gracieusement | in atto di — действие |
+| r271 | la même essence que lui (comme | la même essence que Lui (comme | местоимение о Боге |
+| r271 | lui qui est toute perfection | Lui qui est toute perfection | местоимение о Боге |
+| r271 | que la Justice divine donne | que la justice divine donne | прописная по RU |
+| r271 | le Fils, esprit par lequel la Justice divine se communique | le Fils, Esprit par lequel la justice divine se communique | прописная по RU |
+| r271 | sans offense de la Justice divine, | sans offense de la justice divine, | прописная по RU |
+| r271 | ôtés par la Justice divine, | ôtés par la justice divine, | прописная по RU |
+| r282 | comme on le représente ordinairement | comme on Le représente ordinairement | местоимение о Боге |
+| r282 | qu'il est au Ciel | qu'Il est au Ciel | местоимение о Боге |
+| r282 | nous convertir à lui et lui demander | nous convertir à Lui et Lui demander | местоимение о Боге |
+| r282 | c'est pourquoi il a dit | c'est pourquoi Il a dit | местоимение о Боге |
+| r282 | les saints théologiens lui attribuent | les saints théologiens Lui attribuent | местоимение о Боге |
+| r282 | des douceurs de son amour | des douceurs de Son amour | местоимение о Боге |
+| r270 | est l'injustice, que les justes juges | est l'Injustice, que les justes juges | прописная по RU |
+| r270 | devant les Consuls et le Tribun de la plèbe | devant les consuls et le tribun de la plèbe | прописная по RU |
+| r272 | dans la quatrième Béatitude | dans la quatrième béatitude | прописная по RU |
+| r274 | l'esprit des Princes, | l'esprit des princes, | прописная по RU |
+| r274 | haute des Princes qui | haute des princes qui | прописная по RU |
+| r274 | jeunes Orphelins de beau talent | jeunes orphelins de beau talent | прописная по RU |
+| r274 | une magnifique Chapelle dédiée | une magnifique chapelle dédiée | прописная по RU |
+| r274 | dans l'Église de San Gregorio | dans l'église de San Gregorio | прописная по RU |
+| r274 | les degrés du Temple | les degrés du temple | прописная по RU |
+| r274 | dans son Château de Giuliano dans le Latium | dans son château de Giuliano dans le Latium | прописная по RU |
+| r274 | la magnificence de ce Prince | la magnificence de ce prince | прописная по RU |
+| r274 | dans son Château de Giuliano soient | dans son château de Giuliano soient | прописная по RU |
+| r274 | cette Église, montrant | cette église, montrant | прописная по RU |
+| r274 | si généreux Cardinal | si généreux cardinal | прописная по RU |
+| r274 | demeure dans le Ciel. | demeure dans le ciel. | прописная по RU |
+| r274 | touchant le Ciel, | touchant le ciel, | прописная по RU |
+| r274 | que te plaise le Temple surgissant | que te plaise le temple surgissant | прописная по RU |
+| r278 | montre que la République doit | montre que la république doit | прописная по RU |
+| r278 | des biens de la République, | des biens de la république, | прописная по RU |
+| r279 | nouveaux au Monde, | nouveaux au monde, | прописная по RU |
+
 ## Итальянский текст
 
 Сверено по снимку H (сканы 0081, 0196, 0197, 0199, 0200, 0205, 0207–0209, 0212–0215, 0492).

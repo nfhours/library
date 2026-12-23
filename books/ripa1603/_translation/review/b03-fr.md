@@ -320,6 +320,13 @@
 | r63 | [7] On le peint avec le serpen | [7] On le représente avec le serpen | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
 | r63 | r Pyroïs, qui est le premier, se peint rouge, parce q | r Pyroïs, qui est le premier, se représente rouge, parce q | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
 | r67 | [4] On la peint armée parce qu | [4] On la représente armée parce qu | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r65 | l'Églogue 2 | l'églogue 2 | эклога — строчными |
+| r63 | au [2], les trois Grâces | au paragraphe 2, les trois Grâces | пояснение к °: без служебных ссылок (этап 3б, п. 3) |
+| r63 | (arrêté au tiers du Ciel) | (arrêté au tiers du ciel) | прописная по RU |
+| r65 | s'il le tenait de la main droite dans le geste de le lancer. | s'il le tenait de la main droite dans l'attitude de le lancer. | in atto di — поза/действие |
+| r68 | qui vont au Royaume de Pluton, c'est-à-dire | qui vont au royaume de Pluton, c'est-à-dire | прописная по RU |
+| r68 | défendant la porte du grand Royaume. | défendant la porte du grand royaume. | прописная по RU |
+| r70 | qu'il fut précipité du Ciel par son père | qu'il fut précipité du ciel par son père | прописная по RU |
 | r89 | Isidro Ruberti | Isidoro Ruberti | тот же Isidoro, что ниже в абзаце; как в RU (решение b03 №17) |
 | r77 | Du très révérend Danti | Du révérendissime Danti | словарь: Reuerendissimo = Révérendissime (как r9) |
 | r77 | - Reuerendissimo = très révérend = titre de l'évêque Danti\n |  | термин уже в словаре |
@@ -332,7 +339,19 @@
 | r88 | [3] On peint la Disette mai | [3] On représente la Disette mai | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
 | r88 | [5] On peint en outre la va | [5] On représente en outre la va | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
 | r81 | [3] On le peint vieux et d'asp | [3] On le représente vieux et d'asp | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r77 | qui lui aussi court devant le soleil. | qui lui aussi court devant le Soleil. | прописная по RU |
+| r80 | quand les rayons du soleil brûlent le plus | quand les rayons du Soleil brûlent le plus | прописная по RU |
+| r89 | qui nous incline à l'aimer comme notre dernière fin | qui nous incline à L'aimer comme notre dernière fin | местоимение о Боге |
+| r89 | leur cœur brûlait pendant qu'il parlait, | leur cœur brûlait pendant qu'Il parlait, | местоимение о Боге |
 | r99 | difficiles, et c'est pourquoi on la peint en habit de bo | difficiles, et c'est pourquoi on la représente en habit de bo | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r95 | « Auguste » pour AVG. d'après le glossaire ; | « Auguste » pour AVG. ; | пояснение к °: без служебных ссылок (этап 3б, п. 3) |
+| r90 | grand événement qui arriva à la Vestale. | grand événement qui arriva à la vestale. | прописная по RU |
+| r90 | d'une longue robe, comme une Vestale, et | d'une longue robe, comme une vestale, et | прописная по RU |
+| r90 | vêtue de blanc, dans l'attitude de marcher, tient de la main droite | vêtue de blanc, en train de marcher, tient de la main droite | in atto di — поза/действие |
+| r90 | L'attitude de marcher montre qu'il ne faut pas | Le fait d'être en train de marcher montre qu'il ne faut pas | in atto di — поза/действие |
+| r95 | est un signe de Clémence, puisqu'on | est un signe de clémence, puisqu'on | прописная по RU |
+| r95 | pour montrer que la Clémence n'est autre chose | pour montrer que la clémence n'est autre chose | прописная по RU |
+| r95 | c'est pourquoi l'on dit que la Clémence est proprement | c'est pourquoi l'on dit que la clémence est proprement | прописная по RU |
 
 ## Итальянский текст
 

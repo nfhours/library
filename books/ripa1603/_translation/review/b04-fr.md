@@ -354,10 +354,26 @@
 | r103 | [6] On le peint au regard fier | [6] On le représente au regard fier | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
 | r103 | [9] On le peint jeune, presque | [9] On le représente jeune, presque | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
 | r113 | rait son être. C'est pourquoi on la peint avec le navire | rait son être. C'est pourquoi on la représente avec le navire | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r100 | Horace, dans la Poétique | Horace, dans l'Art poétique | Гораций — l'Art poétique (решение 7) |
+| r106 | traduit « merle bleu » selon le glossaire. | traduit « merle bleu ». | пояснение к °: без служебных ссылок (этап 3б, п. 3) |
+| r100 | On parle de la Comédie ancienne par opposition | On parle de la comédie ancienne par opposition | прописная по RU |
+| r101 | souverain bien, et d'avoir perdu sa grâce. | souverain bien, et d'avoir perdu Sa grâce. | местоимение о Боге |
 | r116 | [?]) ; l'auteur | [?]) ; l'auteur | NBSP перед ; |
 | r116 | « propre ») ; le second | « propre ») ; le second | NBSP перед ; |
 | r114 |  de représenter la confusion, on y peint le Chaos, de l |  de représenter la confusion, on y représente le Chaos, de l | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r125 | traduit par « tablier » d'après le glossaire ; sens supposé. | traduit par « tablier », comme ailleurs dans le livre ; sens supposé. | пояснение к °: без служебных ссылок (этап 3б, п. 3) |
+| r114 | Dieu, de même qu'il confondit le langage | Dieu, de même qu'Il confondit le langage | местоимение о Боге |
+| r114 | cette entreprise contre sa toute-puissance. | cette entreprise contre Sa toute-puissance. | местоимение о Боге |
+| r119 | parce que cette couleur signifie la charité, par laquelle | parce que cette couleur signifie la Charité, par laquelle | прописная по RU |
+| r122 | Un vieillard, dans l'attitude de marcher, à la barbe blanche | Un vieillard, en train de marcher, à la barbe blanche | in atto di — поза/действие |
+| r126 | un moyen de l'apaiser dans sa colère, comme | un moyen de L'apaiser dans Sa colère, comme | местоимение о Боге |
+| r126 | en nous revêtant du Christ lui-même et de sa grâce, | en nous revêtant du Christ Lui-même et de Sa grâce, | местоимение о Боге |
+| r126 | Elle est dans l'attitude de se dépouiller de ses vêtements déchirés | Elle est en train de se dépouiller de ses vêtements déchirés | in atto di — поза/действие |
 | r134 | que les Anciens ont posée | que les anciens ont posée | anciens строчными |
+| r137 | Elle apparaît au coucher du soleil, et | Elle apparaît au coucher du Soleil, et | прописная по RU |
+| r137 | par la puissance du soleil. Comme le soleil s'éloigne | par la puissance du Soleil. Comme le Soleil s'éloigne | прописная по RU |
+| r137 | il tient une flèche, en train de la lancer, et l'on voit | il tient une flèche, dans l'attitude de la lancer, et l'on voit | in atto di — поза/действие |
+| r138 | parce que la crapule ne laisse guère | parce que la Crapule ne laisse guère | прописная по RU |
 
 ## Итальянский текст
 

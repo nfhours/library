@@ -336,6 +336,16 @@
 | r483 | §Perseverance, comme peinte au Palais | §Perseverance, comme elle est peinte au Palais | «Come depinta» — «comme elle est peinte» (r33, r34, r39; проход 2 r174, проход 3 r398) |
 | r473 | Secunda secundæ, q. 63, art. 4, | Secunda secundæ, question 63, article 4, | question/article полностью, как EN той же фразы |
 | r477 | du Christ notre Seigneur, | du Christ Notre-Seigneur, | «le Christ Notre-Seigneur» — 11 мест в r448–r616, проходы 1–2 |
+| r474 | la bouche ouverte comme pour crier, | la bouche ouverte, en train de crier, | in atto di — действие |
+| r474 | laide d'aspect, en acte de crier, | laide d'aspect, en train de crier, | in atto di — действие |
+| r475 | beaucoup de larmes, en acte de se dévêtir. | beaucoup de larmes, en train de se dévêtir. | in atto di — действие |
+| r477 | en acte de vouloir labourer la terre | dans l'attitude de vouloir labourer la terre | in atto di — поза |
+| r482 | un arc, en acte de vouloir frapper | un arc, dans l'attitude de vouloir frapper | in atto di — поза |
+| r475 | la grâce jaillissant de lui, comme il le dit à la Samaritaine | la grâce jaillissant de Lui, comme Il le dit à la Samaritaine | местоимение о Боге |
+| r475 | que nous tenons de sa pure bonté | que nous tenons de Sa pure bonté | местоимение о Боге |
+| r475 | avec le Christ lui-même et par le mépris du monde, conformément à ses paroles | avec le Christ Lui-même et par le mépris du monde, conformément à Ses paroles | местоимение о Боге |
+| r479 | sans rien recevoir de ses créatures | sans rien recevoir de Ses créatures | местоимение о Боге |
+| r475 | que nous a donnée le saint baptême | que nous a donnée le saint Baptême | прописная по RU (устойчивое религиозное) |
 | r494 | [9] §Piété | [9] §Pieté | повторный § = название статьи по таблице («Pieté», как [1]; 188 из 188 в корпусе, решение прохода 3 для r370) |
 | r494 | [15] §Piété | [15] §Pieté | повторный § = название статьи по таблице («Pieté», как [1]; 188 из 188 в корпусе, решение прохода 3 для r370) |
 | r494 | [18] §Piété | [18] §Pieté | повторный § = название статьи по таблице («Pieté», как [1]; 188 из 188 в корпусе, решение прохода 3 для r370) |
@@ -350,8 +360,21 @@
 | r490 | par les Anciens par | par les anciens par | anciens строчными (проходы 1–3; EN ancients) |
 | r493 | les Anciens | les anciens | anciens строчными (проходы 1–3; EN ancients) |
 | r496 | [11] Les Anciens | [11] Les anciens | anciens строчными (проходы 1–3; EN ancients) |
+| r488 | de la main droite, fait le geste de faire tourner un globe | de la main droite, est en train de faire tourner un globe | in atto di — действие |
+| r487 | prier Dieu qu'il ne nous en fasse | prier Dieu qu'Il ne nous en fasse | местоимение о Боге |
+| r494 | compagne et sœur de la charité | compagne et sœur de la Charité | прописная по RU |
+| r495 | cette figure de l'indolence, sa fille | cette figure de l'Indolence, sa fille | прописная по RU |
+| r496 | que la poésie se tait dans la peinture et la peinture parle dans la poésie | que la Poésie se tait dans la Peinture et la Peinture parle dans la Poésie | прописная по RU |
+| r496 | La peinture a donc besoin | La Peinture a donc besoin | прописная по RU |
+| r496 | le fondement de la peinture | le fondement de la Peinture | прописная по RU |
 | r502 | [13] §Pauvreté de Doni | [13] §Pauvreté, d'après Doni | то же: d'après X (r160, r190, r245, r343) |
 | r504 | Voir « Les huit Béatitudes » | Voir « Les huit Beatitudes » | отсылка = название по таблице r48 («Les huit Beatitudes», как r406, r464, r493, r570) |
+| r502 | le cou tordu, en acte de demander l'aumône | le cou tordu, en train de demander l'aumône | in atto di — действие |
+| r502 | tous les dangers de la République, à toutes les peines du Royaume, | tous les dangers de la république, à toutes les peines du royaume, | прописная по RU |
+| r502 | à toutes les charges de la Ville, avec de très grands | à toutes les charges de la ville, avec de très grands | прописная по RU |
+| r507 | de la couleur du Ciel, | de la couleur du ciel, | прописная по RU |
+| r510 | pour la Prévoyance, car il dit | pour la prévoyance, car il dit | прописная по RU |
+| r510 | le Prévoir et le Pourvoir étant des effets propres de la Prudence | le prévoir et le pourvoir étant des effets propres de la prudence | прописная по RU |
 
 ## Итальянский текст
 

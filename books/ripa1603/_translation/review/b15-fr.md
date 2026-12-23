@@ -317,6 +317,15 @@
 | r423 | cet Eunome une | cet Eunomos une | то же |
 | r423 | Eunomio = Eunome = | Eunomio = Eunomos = | то же в «Новых терминах» |
 | r420 | / (L'Arioste) | / (l'Arioste) | строка автора: «(l'Arioste)» — 6 мест корпуса |
+| r412 | à la main, en attitude menaçante, et dans | à la main, dans une attitude menaçante, et dans | in atto minaccievole — поза |
+| r415 | Elle est en posture de faire saillir hors de l'antre | Elle est en train de faire saillir hors de l'antre | in atto di — действие |
+| r415 | le gouvernail en attitude menaçante et nuisible | le gouvernail dans une attitude menaçante et nuisible | in atto minaccievole — поза |
+| r423 | Il représente Zéphyr en acte de gonfler les joues | Il représente Zéphyr en train de gonfler les joues | in atto di — действие |
+| r412 | la Religion, la Patrie, la renommée | la religion, la patrie, la renommée | прописная по RU |
+| r423 | sur l'harmonie des Cieux connue | sur l'harmonie des cieux connue | прописная по RU |
+| r423 | cette partie plus pure du Ciel incorruptible | cette partie plus pure du ciel incorruptible | прописная по RU |
+| r423 | dévoreur de tous les Éléments | dévoreur de tous les éléments | прописная по RU |
+| r423 | et se soutient sur le Ciel. | et se soutient sur le ciel. | прописная по RU |
 | r433 | Une femme au teint brun a | Une femme de carnation sombre a | carnagione fosca = carnation sombre (r353, r411, r438) |
 | r424 | avec une torche à la main | avec un flambeau à la main | facella = flambeau (словарь; 18+2 места корпуса) |
 | r424 | une torche allumée et porte | un flambeau allumé et porte | то же |
@@ -336,6 +345,30 @@
 | r427 | «latæ»: | « latæ » : | NBSP внутри « » и перед : в помете |
 | r430 | «pharetra tarum»: | « pharetra tarum » : | NBSP внутри « » и перед : в помете |
 | r433 | «consparente»: | « consparente » : | NBSP внутри « » и перед : в помете |
+| r424 | Horace, dans la Poétique | Horace, dans l'Art poétique | Гораций — l'Art poétique |
+| r424 | Elle se tient en posture d'orateur, tenant levé | Elle se tient dans l'attitude de discourir, tenant levé | in atto di — поза |
+| r424 | Le fait de se tenir en posture d'orateur | Le fait de se tenir dans l'attitude de discourir | in atto di — поза |
+| r424 | et elle est en posture gracieuse de danse. | et elle est dans l'attitude de danser avec grâce. | in atto di — поза |
+| r426 | et qui est en posture de regarder avec attention | et qui est en train de regarder avec attention | in atto di — действие |
+| r424 | un petit Amour ailé avec un flambeau | un petit amour ailé avec un flambeau | прописная по RU |
+| r426 | l'hiéroglyphe de la navigation | l'hiéroglyphe de la Navigation | прописная по RU |
+| r427 | par l'allégorie des nymphes | par l'allégorie des Nymphes | прописная по RU |
+| r427 | Ces nymphes signifient | Ces Nymphes signifient | прописная по RU |
+| r427 | on dit que les nymphes sont filles | on dit que les Nymphes sont filles | прописная по RU |
+| r427 | dans l'un de ses hymnes lesdites nymphes | dans l'un de ses hymnes lesdites Nymphes | прописная по RU |
+| r427 | dites ici en commun des nymphes | dites ici en commun des Nymphes | прописная по RU |
+| r428 | des prés et des fleurs s'appellent Hymnides | des prés et des fleurs s'appellent hymnides | прописная по RU |
+| r428 | dit que ces nymphes s'appellent Napées | dit que ces nymphes s'appellent napées | прописная по RU |
+| r429 | Les Dryades et Hamadryades sont des nymphes | Les dryades et hamadryades sont des nymphes | прописная по RU |
+| r429 | elles sont nommées Dryades parce | elles sont nommées dryades parce | прописная по RU |
+| r429 | elles sont dites Hamadryades parce | elles sont dites hamadryades parce | прописная по RU |
+| r437 | au paragraphe [3] la couleur | au paragraphe 3 la couleur | пояснение к °: без служебных ссылок (этап 3б, п. 3) |
+| r445 | (en [3] c'est le garçon-mort | (au paragraphe 3, c'est le garçon-mort | пояснение к °: без служебных ссылок (этап 3б, п. 3) |
+| r445 | en [2] les deux garçons dorment | au paragraphe 2, les deux garçons dorment | пояснение к °: без служебных ссылок (этап 3б, п. 3) |
+| r446 | (en [9] le briquet | (au paragraphe 9, le briquet | пояснение к °: без служебных ссылок (этап 3б, п. 3) |
+| r436 | quand le soleil a jeté ses rayons | quand le Soleil a jeté ses rayons | прописная по RU |
+| r440 | la chaleur de la lune | la chaleur de la Lune | прописная по RU |
+| r444 | et que la Noblesse naît de la vertu | et que la noblesse naît de la vertu | прописная по RU |
 
 ## Итальянский текст
 

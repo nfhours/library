@@ -248,13 +248,40 @@
 | r35 | les Anciens représentaient aussi | les anciens représentaient aussi | «les anciens» строчными (31 место; EN тоже ancients); прописная только в названии r111 |
 | r42 | Les Anciens représentent Tantale | Les anciens représentent Tantale | anciens строчными (единообразие) |
 | r42 | au second livre de Stilicon, dit | au second livre de l'Éloge de Stilicon, dit | название сочинения по словарю (Éloge de Stilicon), как в r16 |
+| r39 | traduit « balancier d'horloge », selon le dictionnaire. | traduit « balancier d'horloge », sens probable. | пояснение к °: без служебных ссылок (этап 3б, п. 3) |
+| r36 | le véritable sujet de l'Arithmétique. | le véritable sujet de l'arithmétique. | прописная по RU |
+| r37 | on représente l'Art avec la manivelle | on représente l'art avec la manivelle | прописная по RU |
+| r42 | auxquelles elle a la main gauche, en posture de les tenir serrées. | auxquelles elle a la main gauche, dans l'attitude de les tenir serrées. | in atto di — поза/действие |
+| r42 | sur une harpie, qui est en posture de s'élancer. | sur une harpie, qui est dans l'attitude de s'élancer. | in atto di — поза/действие |
+| r43 | a le front troublé, en posture de jeter à terre une grande colonne | a le front troublé, en train de jeter à terre une grande colonne | in atto di — поза/действие |
 | r48 | luctus. lætitiam | luctus, lætitiam | печать: запятая (скан 0063) |
+| r50 | l'Églogue 2 | l'églogue 2 | эклога — строчными |
+| r47 | le glossaire donne « Pol. » comme la Politique d'Aristote | « Pol. » désigne d'ordinaire la Politique d'Aristote | пояснение к °: без служебных ссылок (этап 3б, п. 3) |
+| r47 | les clefs du royaume des cieux, et tout | les clefs du royaume des Cieux, et tout | прописная по RU |
+| r47 | celui du souverain pontife, Vicaire du Christ sur terre | celui du souverain pontife, vicaire du Christ sur terre | прописная по RU |
+| r47 | quand c'est par leur moyen qu'il donna cette suprême autorité | quand c'est par leur moyen qu'Il donna cette suprême autorité | местоимение о Боге |
+| r48 | (« Le royaume des cieux s'achète | (« Le royaume des Cieux s'achète | прописная по RU |
+| r48 | pour la justice, car le royaume des cieux est à eux. | pour la justice, car le royaume des Cieux est à eux. | прописная по RU |
+| r48 | dit qu'il était un agneau qui a apaisé pour nous, par son propre sang | dit qu'Il était un agneau qui a apaisé pour nous, par Son propre sang | местоимение о Боге |
+| r48 | On dit Dieu miséricordieux parce qu'il dissimule | On dit Dieu miséricordieux parce qu'Il dissimule | местоимение о Боге |
+| r48 | qui était infidèle, et à qui il donna le ciel ; | qui était infidèle, et à qui Il donna le ciel ; | местоимение о Боге |
+| r48 | plongée dans la lascivité, et qu'il rendit chaste ; | plongée dans la lascivité, et qu'Il rendit chaste ; | местоимение о Боге |
+| r48 | qui était adultère, et à qui il rendit l'honneur ; | qui était adultère, et à qui Il rendit l'honneur ; | местоимение о Боге |
+| r48 | qui était pécheresse, et dont il fit une sainte ; | qui était pécheresse, et dont Il fit une sainte ; | местоимение о Боге |
+| r48 | dont il remit le péché de l'avoir renié, et à qui il donna encore | dont Il remit le péché de L'avoir renié, et à qui Il donna encore | местоимение о Боге |
+| r48 | ou par notre propre faute ou par sa volonté. | ou par notre propre faute ou par Sa volonté. | местоимение о Боге |
+| r48 | celle qui s'occupe de lui rendre les honneurs dus | celle qui s'occupe de Lui rendre les honneurs dus | местоимение о Боге |
+| r48 | qui tient entre ses bras, en geste de caresser, un petit agneau | qui tient entre ses bras, en train de caresser, un petit agneau | in atto di — поза/действие |
+| r48 | et un diable, en geste de vouloir les prendre, est là | et un diable, dans l'attitude de vouloir les prendre, est là | in atto di — поза/действие |
+| r51 | pour imiter Dieu lui-même, qui est également | pour imiter Dieu Lui-même, qui est également | местоимение о Боге |
+| r52 | de son Créateur, en blâmant sa volonté, qui | de son Créateur, en blâmant Sa volonté, qui | местоимение о Боге |
 | r60 | Les Anciens la peignaient portant | Les anciens la peignaient portant | anciens строчными |
 | r60 | Les Anciens la peignaient, comme | Les anciens la peignaient, comme | anciens строчными |
 | r56 | [10] On la peint triste, parce  | [10] On la représente triste, parce  | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
 | r57 | [3] On la peint avec un visage | [3] On la représente avec un visage | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
 | r53 | [4] On la peint belle, parce q | [4] On la représente belle, parce q | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
 | r53 | lonté de Dieu, c'est pourquoi on la peint de cette maniè | lonté de Dieu, c'est pourquoi on la représente de cette maniè | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r56 | elle tient les mains en geste de demander l'aumône. | elle tient les mains dans l'attitude de demander l'aumône. | in atto di — поза/действие |
 
 ## Итальянский текст
 

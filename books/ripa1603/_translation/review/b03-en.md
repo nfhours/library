@@ -319,6 +319,10 @@
 
 | статья | было | стало | почему |
 |---|---|---|---|
+| r63 | in [2] the three Graces | in paragraph 2 the three Graces | пояснение к °: без служебных ссылок (этап 3б, п. 3) |
+| r61 | letter of the alphabet to be the Ibis, as | letter of the alphabet to be the ibis, as | прописная по RU |
+| r68 | who go into the Kingdom of Pluto, that | who go into the kingdom of Pluto, that | прописная по RU |
+| r68 | the gate together with the great Kingdom; | the gate together with the great kingdom; | прописная по RU |
 | r89 | Isidro Ruberti | Isidoro Ruberti | тот же Isidoro, что ниже в абзаце; как в RU (решение b03 №17) |
 | r71 | Juno’s bird | Juno's bird | прямой апостроф, как в остальном EN-корпусе (58 : 4) |
 | r75 | men’s brains | men's brains | прямой апостроф (единообразие) |
@@ -326,6 +330,27 @@
 | r89 | Ludovico and Marc’Antonio Ruberti | Ludovico and Marc'Antonio Ruberti | прямой апостроф (единообразие) |
 | r76 | [?1] «trinci»: | [?1] “trinci”: | EN-кавычки “ ” в помете |
 | r89 | , Marc’Anton | , Marc'Anton | апостроф ' (проход 3) |
+| r76 | since Dawn is a friend of the poets | since Aurora is a friend of the poets | Aurora |
+| r76 | when Dawn is born from the Sun, | when Aurora is born from the Sun, | Aurora |
+| r76 | through the coming of the Sun the Dawn departs, so that | through the coming of the Sun Aurora departs, so that | Aurora |
+| r76 | and the departure of the Dawn, the sky turns red | and the departure of Aurora, the sky turns red | Aurora |
+| r78 | and he is guided by Dawn. | and he is guided by Aurora. | Aurora |
+| r81 | sea oxen and in many troops of Nymphs, both | sea oxen and in many troops of nymphs, both | прописная по RU |
+| r84 | such as Popes, Emperors, Kings, Cardinals and other Princes and Lords, | such as popes, emperors, kings, cardinals and other princes and lords, | прописная по RU |
+| r84 | ¶Pale Death knocks with impartial foot | ¶Pale death knocks with impartial foot | прописная по RU |
+| r87 | in a chariot drawn by the four Evangelists. | in a chariot drawn by the four evangelists. | прописная по RU |
+| r89 | For this reason the two Disciples of Christ | For this reason the two disciples of Christ | прописная по RU |
+| r89 | He is Auditor to Cardinal Salviati, a gentleman | He is auditor to Cardinal Salviati, a gentleman | прописная по RU |
+| r89 | Matteo Ruberti, who was Secretary to Paul IV | Matteo Ruberti, who was secretary to Paul IV | прописная по RU |
+| r89 | Francesco Ruberti, who was Secretary to Sixtus V, while they were Cardinals; | Francesco Ruberti, who was secretary to Sixtus V, while they were cardinals; | прописная по RU |
+| r89 | which inclines us to love him as our last end | which inclines us to love Him as our last end | местоимение о Боге |
+| r89 | burned within them while he was speaking, | burned within them while He was speaking, | местоимение о Боге |
+| r95 | is rendered “Augustus” after the glossary; | is rendered “Augustus”; | пояснение к °: без служебных ссылок (этап 3б, п. 3) |
+| r90 | great event that befell the Vestal Virgin. | great event that befell the Vestal virgin. | прописная по RU |
+| r90 | in a long garment, like a Vestal Virgin, and | in a long garment, like a Vestal virgin, and | прописная по RU |
+| r94 | four endowments of the Blessed in Heaven, and | four endowments of the blessed in heaven, and | прописная по RU |
+| r95 | what has been said above of clemency, saying thus | what has been said above of Clemency, saying thus | прописная по RU |
+| r96 | alluding to the present Pontificate, one may | alluding to the present pontificate, one may | прописная по RU |
 
 ## Итальянский текст
 
