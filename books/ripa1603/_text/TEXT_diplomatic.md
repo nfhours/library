@@ -1712,7 +1712,7 @@ Il vestimento rotto, & stracciato ne dimostra , che tanto ne gli animi auari pos
 
 d'ogni mendico, perciò Oratio nel primo libro dell'Epistole dice :
 *Semper auarus eget.*
-L'esser magra , & pallida altro non dinotà che la continua , & insatiabil fame, per la quale gl'infelici inclinati all'auaritia continuamente sono tormentati.
+L'esser magra , & pallida altro non dinota che la continua , & insatiabil fame, per la quale gl'infelici inclinati all'auaritia continuamente sono tormentati.
 La tenaglia , che tiene con la destra mano,mostra,che,si come detto istromento stringe , & tira sempre à se , così è la peruersa natura dell'empio auaro , il quale non lascia mai occasione , che non facci il medesimo effetto , non guardando nè stato, nè conditione di qualsiuoglia persona.
 Gli si dipinge à canto l'arpia , essendo il vero simbolo dell'auaritia , percioche arpia in greco volgarmente suona rapire .
 Il ferro , & la catena alla gamba nella guisa , che dicemmo,denota l'auaritia esser schiaua non solo della robba , ma ancora de i demonij , come testifica S.Paolo ad Ephes.cap.5 & ad Coloss. cap.3. dicendo : *Auaritia est idolorum seruitus.*
@@ -1819,7 +1819,7 @@ Et il motto dichiara, che il premio di questa virtù sarà d'hereditare la terra
 [ЗАГОЛОВОК: BEATITVDINE TERZA.]
 E il Pianto.
 *Beati qui lugent, quoniam ipsi consolabuntur.* Importa piangere i peccati proprij, & quelli del prossimo, con le nostre, & loro miserie.
-[ИНИЦИАЛ: F]Anciulla inginocchioni, con le mani giunte, & che largamente pianga, il motto dice così: *Præsens luctus. lætitiam generat sempiternam*, & è tolto da S. Agostino.
+[ИНИЦИАЛ: F]Anciulla inginocchioni, con le mani giunte, & che largamente pianga, il motto dice così: *Præsens luctus, lætitiam generat sempiternam*, & è tolto da S. Agostino.
 Il pianto, come qui si piglia, è il dispiacere, che per carità si può pigliar da ciascuno si delle sue, come dell'altrui colpe, & danni ancora. Et essendo lo stato d'vna fanciulla, quasi il meno colpeuole, che possa essere, non è dubbio, che facilmente sarà couosciuta per segno di quelche sarebbe necessario a dire a chi con parole, volesse esprimere il concetto di questa Beatitudine, nella quale co'l motto si manifesta, che il premio di questa sorte di pianto, sarà vna perpetua allegrezza dell'altra vita.
 Lo stare inginocchione, & con le mani giunte, mostra, che questo pianto, & questo dolore vuol essere mosso da cagione pia, & religiosa, acciòche si possa dire atto di vera virtù, non come il pianto di Democrito, il quale nacque dall'ambitione, & dal desiderio di parer il più sapiente, & il più meriteuole di tutti gl'altri.
 [ЗАГОЛОВОК: QVARTA BEATITVDINE]
