@@ -32,3 +32,5 @@
 Сквозная проверка 1 (после b05; журнал review/sweep-enfr-1.md): 65 правок (EN 39, FR 26) + 56 FR «on la peint» → «on la représente»; внесены через extra_<lang>.txt партий b01–b06; ripa-1603 04011b5, library cc9a6c3a.
 
 Сквозная проверка 2 (после b10; журнал review/sweep-enfr-2.md): 99 правок (EN 36, FR 63) + 18 EN-помет «» → “ ”; внесены через extra_<lang>.txt партий b06–b11; строка словаря «Ignatio = Ignace» удалена (Ignazio Danti). library 6d6d961d; ripa-1603 a194ee3.
+
+Сквозная проверка 3 (после b15, статьи r347–r447; журнал review/sweep-enfr-3.md): 83 правки (EN 36, FR 47) + 28 EN-апострофов ’ → ' (r89, r347–r447); внесены через extra_<lang>.txt партий b03, b11–b15; коммиты см. git log. Не внесено (на решение владельца, см. журнал): точка в конце `[1] §` (EN 14, FR 6 файлов), строка `#` FR r386/r411.
