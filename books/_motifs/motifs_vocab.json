@@ -5920,15 +5920,6 @@
    }
   },
   {
-   "id": "privet",
-   "ru": "бирючина",
-   "en": "privet",
-   "fr": "troène",
-   "category": "растение",
-   "parent": null,
-   "children": []
-  },
-  {
    "id": "mule",
    "ru": "мул",
    "en": "mule",
@@ -6027,7 +6018,12 @@
    "fr": "couronne de troène",
    "category": "предмет",
    "parent": "wreath",
-   "children": []
+   "children": [],
+   "syn": {
+    "ru": [
+     "бирючина"
+    ]
+   }
   },
   {
    "id": "woodpecker",
@@ -7618,6 +7614,142 @@
    "category": "предмет",
    "parent": null,
    "children": []
+  },
+  {
+   "id": "shepherd-pipe",
+   "ru": "пастушья свирель",
+   "en": "shepherd's pipe",
+   "fr": "flûte de berger",
+   "category": "предмет",
+   "parent": "musical-instrument",
+   "children": [],
+   "syn": {
+    "ru": [
+     "свирель",
+     "сампонья"
+    ]
+   }
+  },
+  {
+   "id": "vat",
+   "ru": "чан",
+   "en": "vat",
+   "fr": "cuve",
+   "category": "предмет",
+   "parent": "vessel",
+   "children": [],
+   "syn": {
+    "ru": [
+     "чан для винограда",
+     "давильный чан"
+    ]
+   }
+  },
+  {
+   "id": "millet-wreath",
+   "ru": "венок из проса",
+   "en": "millet wreath",
+   "fr": "couronne de millet",
+   "category": "предмет",
+   "parent": "wreath",
+   "children": [],
+   "syn": {
+    "ru": [
+     "венок из проса и чумизы"
+    ]
+   }
+  },
+  {
+   "id": "calf",
+   "ru": "телёнок",
+   "en": "calf",
+   "fr": "veau",
+   "category": "животное",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "barrel",
+   "ru": "бочка",
+   "en": "barrel",
+   "fr": "tonneau",
+   "category": "предмет",
+   "parent": "vessel",
+   "children": [],
+   "syn": {
+    "ru": [
+     "бочонок"
+    ]
+   }
+  },
+  {
+   "id": "moonwort",
+   "ru": "лунария",
+   "en": "moonwort",
+   "fr": "lunaire",
+   "category": "растение",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "citron-branch",
+   "ru": "ветвь цитрона",
+   "en": "branch of citron",
+   "fr": "rameau de cédratier",
+   "category": "растение",
+   "parent": "branch",
+   "children": [],
+   "syn": {
+    "ru": [
+     "ветка цитрона"
+    ]
+   }
+  },
+  {
+   "id": "jackdaw",
+   "ru": "галка",
+   "en": "jackdaw",
+   "fr": "choucas",
+   "category": "животное",
+   "parent": "bird",
+   "children": [],
+   "syn": {
+    "ru": [
+     "птица пола"
+    ]
+   }
+  },
+  {
+   "id": "palette",
+   "ru": "дощечка живописца (палитра)",
+   "en": "painter's palette",
+   "fr": "palette de peintre",
+   "category": "предмет",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "палитра",
+     "дощечка с красками"
+    ]
+   }
+  },
+  {
+   "id": "spice-branch",
+   "ru": "ветвь пряных растений",
+   "en": "spice branch",
+   "fr": "rameau d'aromates",
+   "category": "растение",
+   "parent": "branch",
+   "children": [],
+   "syn": {
+    "ru": [
+     "ветви кассии, перца и гвоздики",
+     "ветвь перца",
+     "ветвь гвоздики",
+     "ветвь кассии"
+    ]
+   }
   }
  ]
 }

@@ -70,3 +70,11 @@
 | b13 | r378 | fr [3] | d'assez éloigné | de fort éloigné | assai ben discosta — «весьма отдалённого», как в RU | внесено |
 | b13 | r390 | en [10] | every thought that would harm the companion to whom one is joined in marriage must be trampled as a vile thing | every thought that would harm the companionship of one who is joined in marriage must be trampled as a vile thing | [10] con danno della compagnia, à chi è congiunto in matrimonio — вред супружескому союзу, а не «спутнику»; RU и FR верны | внесено |
 | b13 | r396 | fr [2] | extrêmes de fierté | extrêmes de férocité | [2] fierezza (льва) — свирепость, а не гордость; RU и EN верны | внесено |
+| cross2 | r275 | ru [9] | ветвей | листвы | frondi: EN leaves, FR feuillages | внесено |
+| cross2 | r343 | ru [21] | колючие стрелы | колючие дротики | dardi: EN darts, FR dards; ниже согласовано | внесено |
+| cross2 | r171 | fr [2] | une foudre | un foudre | folgore — un foudre, как в других статьях (словарь) | внесено |
+| cross2 | r171 | fr [7] | une foudre | un foudre | то же | внесено |
+| b14 | r399 | en [64] | by the course of the Sun, which is called Aquarius because | by the course of the Sun; and the sign is called Aquarius because | Водолеем назван знак, а не Солнце (как в RU) | внесено |
+| b14 | r399 | fr [64] | par le cours du Soleil, qui est dit Verseau parce que | par le cours du Soleil ; et le signe est dit Verseau parce que | то же | внесено |
+| b14 | r407 | ru [7] | а свои воздействия посылают женской природе | и посылают свои воздействия женской природы | «mandano le loro impressioni di natura feminile» (скан 351 проверен): «женской природы» относится к воздействиям, как в EN и FR | внесено |
+| b14 | r409 | fr [5] | fille de Thétis et | fille de Téthys et | мать Азии, жена Океана — Тефида (Téthys), а не нереида Фетида; RU и EN верны; в GLOSSARY исправить строку «Thetis» fr | внесено |

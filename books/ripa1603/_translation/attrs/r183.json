@@ -39,7 +39,7 @@
   "sickle",
   "rake",
   "vulture",
-  "snake-tail"
+  "snake"
  ],
  "proposals": [
   "drum"

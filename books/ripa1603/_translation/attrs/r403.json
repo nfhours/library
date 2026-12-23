@@ -1,0 +1,27 @@
+{
+ "id": "r403",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "what": "Женщина с открытым ртом, с головным убором, который изображает страшное чудовище, одетая в серое, расшитое красным и чёрным, с мечом в одной руке и палкой в другой, в угрожающей позе",
+   "meaning": "Открытый рот — потому что порыв угроз производит голос, который увеличивает страх; ужасный головной убор и очертания лица пугают неприятным видом; серая одежда подобна ночи, которая страшна не тогда, когда совсем тёмная, а когда в ней лишь столько света, чтобы видеть страшные образы; вышивка красным и чёрным — угроза простирается либо к крови, либо к смерти; палка и меч дают понять, какого рода угрозы надо применять с доблестными врагами, а какие со слугами и простонародьем",
+   "what_en": "A woman with her mouth open, with a headdress that represents a frightening monster, dressed in grey embroidered with red and black, with a sword in one hand and a staff in the other, in a threatening attitude",
+   "meaning_en": "The open mouth, because the force of threats makes the voice, which adds fear; the horrible headdress and the features of the face frighten by their unpleasant sight; the grey dress resembles the night, which is frightening not when it is darkest but when it has only so much light as serves to see the frightening forms; the embroidery of red and black, because the threat extends either to blood or to death; the staff and the sword make known what sort of threats are to be used with valiant enemies, and what sort with servants and common people",
+   "what_frtrans": "Une femme à la bouche ouverte, avec une coiffure qui représente un monstre épouvantable, vêtue de gris brodé de rouge et de noir, avec une épée dans une main et un bâton dans l'autre, dans une attitude menaçante",
+   "meaning_frtrans": "La bouche ouverte, parce que l'élan des menaces produit la voix, qui accroît l'épouvante ; l'horrible coiffure et les linéaments du visage épouvantent par la vue désagréable ; le vêtement gris ressemble à la nuit, qui est épouvantable non quand elle est la plus obscure, mais quand elle a seulement assez de lumière pour faire voir les formes épouvantables ; la broderie de rouge et de noir, parce que la menace s'étend soit jusqu'au sang, soit jusqu'à la mort ; le bâton et l'épée font connaître quelle sorte de menaces on doit employer avec des ennemis valeureux, et laquelle avec des serviteurs et des gens plébéiens"
+  }
+ ],
+ "motifs": [
+  "monster",
+  "sword",
+  "staff"
+ ],
+ "proposals": [],
+ "notes": "Рот открытый — не мотив mouth (правила); цитата Вергилия не включена."
+}

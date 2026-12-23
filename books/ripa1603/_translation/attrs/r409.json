@@ -1,0 +1,38 @@
+{
+ "id": "r409",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "what": "Женщина, увенчанная прекраснейшим венком из прелестных цветов и разных плодов, сплетённым вместе, одетая в богатейшее платье, всё расшитое золотом, жемчугом и другими драгоценными камнями большой цены, с ветвями с листьями и плодами кассии, перца и гвоздики в правой руке и с прекраснейшей и искусно сделанной курильницей, из которой поднимается много дыма, в левой; рядом с ней верблюд, лежащий, подогнув колени, или иначе, как лучше покажется живописцу",
+   "meaning": "Венок из цветов и плодов — что в Азии (как сообщает Иоганн Боэмус) небо весьма умеренное и благосклонное, потому она производит не только всё, что нужно для человеческой жизни, но и всякого рода наслаждения; одежда, богато сотканная из золота и драгоценных камней, — великое обилие их в этой счастливейшей части света и обычай народов той страны, где не только мужчины, но и женщины носят драгоценные украшения, ожерелья, браслеты, подвески; ветви разных пряных растений — что Азия так богата ими, что щедро раздаёт их всем остальным странам; дымящаяся курильница — сладостные и душистые соки, смолы и пряности, которые производят разные провинции Азии, и в частности ладан, которого там хватает с избытком для жертвоприношений всему миру; верблюд — животное весьма свойственное Азии, которым пользуются больше, чем всяким другим",
+   "what_en": "A woman crowned with a most beautiful wreath woven of lovely flowers and various fruits, dressed in a most rich garment, all embroidered with gold, pearls and other precious jewels, with small branches with leaves and fruits of cassia, pepper and cloves in her right hand and a most beautiful and skilfully made censer, from which a great deal of smoke is seen to rise, in her left; beside her a camel lying on its knees, or in some other way, as shall seem best to the painter",
+   "meaning_en": "The wreath of flowers and fruits, that Asia has (as Johannes Boemus reports) a very temperate and benign climate, hence it produces not only all that is needed for human life but also every kind of delight; the garment rich with gold and jewels, the great abundance that this most fortunate part of the world has of them and the custom of the peoples of that country, where not only the men but the women too wear precious ornaments, necklaces, bracelets, pendants; the branches of various aromatics, that Asia is so fertile in them that she freely distributes them to all the other regions; the smoking censer, the sweet and fragrant liquors, gums and spices that various provinces of Asia produce, and of incense in particular there is such a quantity that it amply suffices for the sacrifices of the whole world; the camel, an animal very characteristic of Asia, which they use more than any other animal",
+   "what_frtrans": "Une femme couronnée d'une très belle guirlande de gracieuses fleurs et de divers fruits entrelacés, vêtue d'un habit très riche, tout brodé d'or, de perles et d'autres pierreries de prix, avec des rameaux avec des feuilles et des fruits de casse, de poivre et de girofle dans la main droite et un très bel encensoir, artistement fait, d'où l'on voit s'exhaler beaucoup de fumée, dans la gauche ; auprès d'elle un chameau couché sur les genoux, ou d'une autre manière, selon ce qui paraîtra le mieux au peintre",
+   "meaning_frtrans": "La guirlande de fleurs et de fruits, que l'Asie a (comme le rapporte Johann Boemus) un ciel très tempéré et bénin, c'est pourquoi elle produit non seulement tout ce qui est nécessaire à la vie humaine, mais encore toute sorte de délices ; l'habit riche, tissé d'or et de pierreries, la grande abondance qu'en a cette très heureuse partie du monde et la coutume des gens de ce pays, où non seulement les hommes, mais aussi les femmes portent de précieux ornements, colliers, bracelets, pendants ; les rameaux de divers aromates, que l'Asie en est si féconde qu'elle les distribue libéralement à toutes les autres régions ; l'encensoir fumant, les suaves et odorantes liqueurs, gommes et épices que produisent diverses provinces de l'Asie, et en particulier il y a de l'encens en si grande quantité qu'il suffit amplement aux sacrifices du monde entier ; le chameau, un animal très propre à l'Asie, dont on se sert plus que de tout autre animal"
+  }
+ ],
+ "motifs": [
+  "flower-wreath",
+  "fruit",
+  "pearl",
+  "jewel",
+  "leaf",
+  "censer",
+  "smoke",
+  "camel",
+  "spice-branch"
+ ],
+ "proposals": [
+  "spice-branch"
+ ],
+ "notes": "Кассия, перец, гвоздика отдельными мотивами не отмечены (ветви = branch). Ладан (incense) назван только в толковании."
+}

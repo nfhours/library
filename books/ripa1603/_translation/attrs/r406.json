@@ -1,0 +1,33 @@
+{
+ "id": "r406",
+ "attrs": [
+  {
+   "src_par": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "what": "Женщина с белой кожей, с полными глазами и слегка орлиным носом, с оливковым венком на голове, стоящая с раскинутыми руками, с ветвью цитрона с плодом в правой руке; рядом птица галка, или ворона",
+   "meaning": "Белая кожа, полные глаза и орлиный нос, по Аристотелю, означают склонность к Милосердию; оливковый венок — истинный символ Милосердия в Священном Писании, и ветвь цитрона означает то же, по Пьерио Валериано; раскинутые руки — Милосердие подобно Иисусу Христу, нашему Искупителю, который всегда ждёт с раскинутыми руками, чтобы обнять всех и прийти на помощь в наших бедах; галка — у египтян она означала милосердие, по Гораполлону",
+   "what_en": "A woman of white complexion, with full eyes and a somewhat aquiline nose, with an olive wreath on her head, standing with her arms open, with a branch of citron with its fruit in her right hand; beside her a jackdaw, or else a crow",
+   "meaning_en": "The white complexion, the full eyes and the aquiline nose signify, according to Aristotle, an inclination to Mercy; the olive wreath is the true symbol of Mercy in Holy Scripture, and the branch of citron signifies the same, according to Pierio Valeriano; the open arms, because Mercy is after the manner of Jesus Christ our Redeemer, who always waits with open arms to embrace everyone and to succour us in our miseries; the jackdaw, because among the Egyptians it signified mercy, according to Horapollo",
+   "what_frtrans": "Une femme à la carnation blanche, avec les yeux gros et le nez quelque peu aquilin, avec une guirlande d'olivier sur la tête, se tenant les bras ouverts, avec un rameau de cédratier avec son fruit dans la main droite ; à côté d'elle l'oiseau choucas, ou bien la corneille",
+   "meaning_frtrans": "La carnation blanche, les yeux gros et le nez aquilin signifient, selon Aristote, l'inclination à la Miséricorde ; la guirlande d'olivier est le vrai symbole de la Miséricorde dans l'Écriture sainte, et le rameau de cédratier signifie la même chose, selon Pierio Valeriano ; les bras ouverts, parce que la Miséricorde est à la manière de Jésus-Christ notre Rédempteur, qui attend toujours les bras ouverts, pour embrasser tous et secourir nos misères ; le choucas, parce que chez les Égyptiens il signifiait la miséricorde, selon Horapollon"
+  }
+ ],
+ "motifs": [
+  "olive-crown",
+  "open-arms",
+  "citron-branch",
+  "jackdaw",
+  "crow"
+ ],
+ "proposals": [
+  "citron-branch",
+  "jackdaw"
+ ],
+ "notes": "Ссылка «Vedi alle Beatitudini» в п.2 — не вариант. Гравюра с пальмой — не учтена (по тексту цитрон)."
+}

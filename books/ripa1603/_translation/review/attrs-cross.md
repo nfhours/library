@@ -38,3 +38,40 @@
 |---|---|---|---|---|
 | r147 | 1 what_frtrans | dans l'attitude d'offenser | dans l'attitude de frapper | offendere здесь — ранить; offenser по-французски «оскорбить» (RU ранить, EN wounding) |
 | r148 | 1 what_frtrans | une lumière allumée | une lampe allumée | как в исправленном переводе |
+
+# Сквозная проверка 2
+
+| статья | вариант, поле | было | стало | почему |
+|---|---|---|---|---|
+| r171 | 1 what_frtrans | dans la gauche une foudre | dans la gauche un foudre | folgore = un foudre (словарь, мужской род), как в r17, r65, r228, r305 |
+| r171 | 2 what_frtrans | une foudre dans la main droite | un foudre dans la main droite | folgore = un foudre (словарь, мужской род), как в r17, r65, r228, r305 |
+| r171 | мотивы | — | pointing-hand | вытянутый указательный палец, как в r35, r101, r199; летающие птицы названы (вариант 5) |
+| r183 | мотивы | snake-tail | snake | у Обмана всё тело змеиное, а не хвост; как в r245 |
+| r196 | мотивы | — | wind | ветер, дующий в корму, изображён, как в r167 |
+| r206 | мотивы | vessel | basin | таз = basin, как в r270, r334, r358, r370 |
+| r208 | 1 what_frtrans | d'après Pierio | selon Pierio | формула «по …», как в r250 и других |
+| r211 | мотивы | — | milk | мальчики берут ртом молоко, как в r51 |
+| r213 | мотивы | — | po | фигура статьи — По, как в r358 (ср. tiber в r211, nile в r215) |
+| r240 | 2 what_en | According to the same author | In the same author | RU «у», FR chez; пара In … / Chez … |
+| r270 | 1 what | : Женщина | : женщина | строчная после двоеточия, как во всех статьях |
+| r270 | 1 what_en | : A woman | : a woman | строчная после двоеточия, как во всех статьях |
+| r270 | 1 what_frtrans | : Une femme | : une femme | строчная после двоеточия, как во всех статьях |
+| r270 | 3 what | : Женщина | : женщина | строчная после двоеточия, как во всех статьях |
+| r270 | 3 what_en | : A woman | : a woman | строчная после двоеточия, как во всех статьях |
+| r270 | 3 what_frtrans | : Une femme | : une femme | строчная после двоеточия, как во всех статьях |
+| r270 | 5 what | : Женщина | : женщина | строчная после двоеточия, как во всех статьях |
+| r270 | 5 what_en | : A woman | : a woman | строчная после двоеточия, как во всех статьях |
+| r270 | 5 what_frtrans | : Une femme | : une femme | строчная после двоеточия, как во всех статьях |
+| r274 | 1 what | : Прекраснейшая | : прекраснейшая | строчная после двоеточия, как во всех статьях |
+| r274 | 1 what_en | : A most | : a most | строчная после двоеточия, как во всех статьях |
+| r274 | 1 what_frtrans | : Une très | : une très | строчная после двоеточия, как во всех статьях |
+| r275 | 3 what | полным ветвей | полным листвы | frondi: EN leaves, FR feuillages; листва, как в r215, r296 |
+| r306 | мотивы | — | heron | перья цапли названы; павлиньи перья привязаны к peacock в r303, r335 |
+| r310 | мотивы | child | — | мальчик — сама фигура, а не ребёнок при ней; как в r242, r256, r268 |
+| r343 | 5 what | колючие стрелы | колючие дротики | dardi: EN darts, FR dards; дротик по словарю |
+| r343 | 5 what_en | After Alciato | According to Alciato | формула «по …», как в r250 и других |
+| r343 | 5 what_frtrans | D'après Alciat | Selon Alciat | формула «по …», как в r250 и других |
+| r343 | мотивы | arrow | javelin | dardi = дротики (словарь), как в r278, r336, r348 |
+| r346 | 2 what_en | After Girolamo | According to Girolamo | формула «по …», как в r250 и других |
+| r346 | 2 what_frtrans | D'après Girolamo | Selon Girolamo | формула «по …», как в r250 и других |
+| r346 | мотивы | — | fishing-rod | удилище с крючком, как в r245 |

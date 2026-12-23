@@ -1,0 +1,42 @@
+{
+ "id": "r401",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "what": "Юноша, одетый в белое, с двумя белыми рожками, обращёнными к земле, с рукой на однорогом телёнке, увенчанный пальмой",
+   "meaning": "Месяц Орфей называет «Однорогим телёнком», потому что таково определение Месяца — бега Луны по двенадцати знакам Зодиака; убывание показывается усечённым рогом, а возрастание — возрастом телёнка; два рога на голове показывают облик Луны в конце месяца; Евстафий называет месяц быком, как причину рождения; пальма с каждой новой Луной выпускает новую ветвь, а когда Луне двадцать восемь дней, крайние части её смотрят вниз; для лекарств больше ценятся её плоды, более сходные с Луной",
+   "what_en": "A young man dressed in white, with two small white horns turned towards the earth, with his hand upon a one-horned calf, crowned with palm",
+   "meaning_en": "The month is called by Orpheus the Calf of Only One Horn, because such is the definition of the Month, the course of the Moon through the twelve signs of the Zodiac; the waning is shown by the cut horn, and the growing by the age of the calf; the two horns of the head show the appearance of the Moon at the end of the month; Eustathius calls the month an ox, as the cause of generation; the palm puts out a new branch with every new Moon, and when the Moon is twenty-eight days old its extremities look downwards; for medicines its fruits of a form more like the Moon are the most esteemed",
+   "what_frtrans": "Un jeune homme vêtu de blanc, avec deux petites cornes blanches tournées vers la terre, avec la main sur un veau n'ayant qu'une seule corne, couronné de palme",
+   "meaning_frtrans": "Le mois est appelé par Orphée « Veau à une seule corne », parce que telle est la définition du Mois, la course de la Lune à travers les douze signes du Zodiaque ; le décroissement est indiqué par la corne coupée, et la croissance par l'âge du veau ; les deux cornes de la tête montrent l'apparence de la Lune à la fin du mois ; Eustathe appelle le mois bœuf, comme cause de la génération ; le palmier pousse un nouveau rameau à chaque nouvelle Lune, et quand la Lune a vingt-huit jours, ses extrémités regardent vers le bas ; pour les remèdes ses fruits de forme plus semblable à la Lune sont les plus estimés"
+  },
+  {
+   "src_par": [
+    8
+   ],
+   "what": "Он же с травой, называемой лунарией",
+   "meaning": "Лунария каждый день теряет по листу, пока Луна убывает, затем, когда Луна растёт, каждый день вырастает ещё один лист, так что в один месяц она теряет все листья и вновь обретает",
+   "what_en": "The same with the herb called moonwort",
+   "meaning_en": "Moonwort loses a leaf every day as long as the Moon wanes, then as the Moon waxes another leaf grows each day, so that in a single month it loses them all and regains them",
+   "what_frtrans": "Le même avec l'herbe appelée lunaire",
+   "meaning_frtrans": "La lunaire perd chaque jour une feuille tant que la Lune décroît, puis, à mesure que la Lune croît, il lui pousse chaque jour une autre feuille, de sorte qu'en un seul mois elle les perd toutes et les retrouve"
+  }
+ ],
+ "motifs": [
+  "horns",
+  "palm-crown",
+  "calf",
+  "moonwort"
+ ],
+ "proposals": [
+  "moonwort"
+ ],
+ "notes": "Телёнок — рука на нём; пальмовый венец = coronato di palma."
+}

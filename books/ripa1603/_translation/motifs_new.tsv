@@ -32,7 +32,6 @@ pincers|клещи|pincers|tenaille|предмет||щипцы|||r42
 building|здание|building|édifice|место и постройка||постройка|||r43
 weasel|ласка|weasel|belette|животное|||||r45
 lituus|литуус|lituus|lituus|предмет|staff|авгурский жезл;авгурский посох|||r45
-privet|бирючина|privet|troène|растение|||||r50
 mule|мул|mule|mulet|животное||мулы|||r60
 rostrum|ростр корабля|ship's rostrum|rostre|предмет||ростр|||r108
 patera|патера|patera|patère|предмет|||||r109
@@ -175,3 +174,13 @@ vervain-branch|ветвь вербены|vervain branch|rameau de verveine|ра�
 sulphur|сера|sulphur|soufre|предмет|||||r441
 tinder|трут|tinder|amadou|предмет|||||r446
 candlestick|подсвечник|candlestick|chandelier|предмет|||||r446
+shepherd-pipe|пастушья свирель|shepherd's pipe|flûte de berger|предмет|musical-instrument|свирель;сампонья|||r399
+vat|чан|vat|cuve|предмет|vessel|чан для винограда;давильный чан|||r399
+millet-wreath|венок из проса|millet wreath|couronne de millet|предмет|wreath|венок из проса и чумизы|||r399
+calf|телёнок|calf|veau|животное|||||r400
+barrel|бочка|barrel|tonneau|предмет|vessel|бочонок|||r400
+moonwort|лунария|moonwort|lunaire|растение|||||r401
+citron-branch|ветвь цитрона|branch of citron|rameau de cédratier|растение|branch|ветка цитрона|||r406
+jackdaw|галка|jackdaw|choucas|животное|bird|птица пола|||r406
+palette|дощечка живописца (палитра)|painter's palette|palette de peintre|предмет||палитра;дощечка с красками|||r408
+spice-branch|ветвь пряных растений|spice branch|rameau d'aromates|растение|branch|ветви кассии, перца и гвоздики;ветвь перца;ветвь гвоздики;ветвь кассии|||r409

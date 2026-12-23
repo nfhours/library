@@ -1,0 +1,38 @@
+{
+ "id": "r402",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Женщина с шаром и часами под ногами, с завязанными глазами и венцом на голове, правой рукой делающая жест, подающий знак созерцания, со скипетром в левой руке",
+   "meaning": "Она царица всех других наук, приобретённых естественным светом; презирая вещи, подверженные изменению и времени, она рассматривает высшие вещи одной лишь силой разума, не заботясь о чувствах",
+   "what_en": "A woman with a globe and a clock under her feet, her eyes blindfolded and a crown on her head, making with her right hand a gesture that gives a sign of contemplation, with a sceptre in her left",
+   "meaning_en": "She is queen of all the other sciences acquired by natural light; scorning things subject to change and to time, she considers the higher things by the sole power of the intellect, not caring for the senses",
+   "what_frtrans": "Une femme avec un globe et une horloge sous les pieds, les yeux bandés et une couronne sur la tête, faisant de la main droite un geste qui donne signe de contemplation, avec un sceptre dans la gauche",
+   "meaning_frtrans": "Elle est la reine de toutes les autres sciences acquises par la lumière naturelle ; méprisant les choses soumises au changement et au temps, elle considère les choses supérieures par la seule force de l'entendement, sans se soucier des sens"
+  },
+  {
+   "src_par": [
+    4,
+    5
+   ],
+   "what": "Женщина с шаром под левой ногой, с правой рукой, опирающейся о щёку, задумчивая, левой рукой подающая знак",
+   "meaning": "Под шаром понимается весь мир и тленные вещи, которые как низкие подчиняются этой науке, которая одна возносится к небесным и божественным вещам",
+   "what_en": "A woman with a globe under her left foot, her right hand resting on her cheek, pensive, with her left hand in the act of making a sign",
+   "meaning_en": "By the ball the whole world is understood, and the corruptible things that are subject, as base things, to this science, which alone rises to things celestial and divine",
+   "what_frtrans": "Une femme avec un globe sous le pied gauche, la main droite appuyée sur la joue, pensive, de la main gauche en train de faire un signe",
+   "meaning_frtrans": "Par la boule on entend le monde entier et les choses corruptibles qui, comme viles, sont soumises à cette science, laquelle s'élève seule aux choses célestes et divines"
+  }
+ ],
+ "motifs": [
+  "globe",
+  "clock",
+  "blindfold",
+  "crown",
+  "sceptre",
+  "hand-on-cheek"
+ ],
+ "proposals": [],
+ "notes": "Во втором варианте «palla» в тексте, «globo» в описании; привязан globe (мир)."
+}
