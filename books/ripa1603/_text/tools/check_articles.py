@@ -19,10 +19,10 @@ ADDED = {"r624a", "r624b"}
 # привязка гравюр (шаг 2) меняет эти поля намеренно
 BIND = {"img", "bind_method", "bind_conf"}
 # названия (шаг 3, titles.py): title_printed правится у 80 статей, остальные поля новые; text_ru - шаг 4
-NAMES = {"fr", "name_fr", "ru", "en", "title_printed", "text_ru"}
+NAMES = {"fr", "name_fr", "ru", "en", "title_printed", "text_ru", "text_en", "text_fr"}   # text_en/text_fr - этап 3
 NEW = {"text_it", "text_it_dipl", "text_src", "head_src", "note_split", "plate_titles"}
 # поля для сайта (tools/build_ripa1603.py site) — пересобираются из text_ru и прочего, в сверку «старые поля» не входят
-SITE = {"part", "num", "flag", "group", "group_fr", "group_page", "scans", "caption", "qm_ru", "links_ru", "links_it", "page_site"}
+SITE = {"part", "num", "flag", "group", "group_fr", "group_page", "scans", "caption", "qm_ru", "links_ru", "links_it", "page_site", "qm_en", "qm_fr", "links_en", "links_fr"}
 
 
 def book(name):

@@ -13,6 +13,8 @@
 Правки всегда накладываются на pK/orig/<id>.md (копия перевода до сверки), повторный запуск безопасен.
 pK/extra.txt - свои правки основной сессии: «<id> было => стало || почему» (после правок сверки).
 <папка партии>/italian.md - раздел журнала об ошибках итальянского текста (сверка по снимкам).
+Этап 3 (EN/FR): --lang en|fr - журнал pK/review_<lang>.md, решения pK/decide_<lang>.txt, свои правки
+pK/extra_<lang>.txt, переводы pK/out_<lang>/, копии pK/orig_<lang>/; журнал партии - review/<bNN>-<lang>.md.
 Журнал партии пишется в _translation/review/<bNN>.md (статьи по порядку, колонка «решение»).
 """
 import os, re, sys
@@ -60,21 +62,23 @@ def renumber(text):
 def main():
     bdir = os.path.abspath(sys.argv[1]); dry = "--dry" in sys.argv
     batch = os.path.basename(bdir)
-    out_lines = [f"# Партия {batch}: сверка перевода (Opus) и решения", ""]
+    lg = sys.argv[sys.argv.index("--lang") + 1] if "--lang" in sys.argv else ""
+    sf = "_" + lg if lg else ""          # суффикс файлов порции
+    out_lines = [f"# Партия {batch}{(' ' + lg.upper()) if lg else ''}: сверка перевода (Opus) и решения", ""]
     extras = []
     stat = {"принято": 0, "иначе": 0, "отклонено": 0, "итальянский": 0, "НЕ ВНЕСЕНО": 0}
     for p in sorted(d for d in os.listdir(bdir) if re.fullmatch(r"p\d+", d)):
         pd = os.path.join(bdir, p)
-        if not os.path.exists(os.path.join(pd, "review.md")):
+        if not os.path.exists(os.path.join(pd, "review" + sf + ".md")):
             print("нет журнала:", p); continue
         dec, texts = {}, {}
-        if os.path.exists(os.path.join(pd, "decide.txt")):
-            for ln in open(os.path.join(pd, "decide.txt"), encoding="utf-8"):
+        if os.path.exists(os.path.join(pd, "decide" + sf + ".txt")):
+            for ln in open(os.path.join(pd, "decide" + sf + ".txt"), encoding="utf-8"):
                 m = re.match(r"^(r\d+[ab]?) (\d+) (отклонено|иначе|иначе было): ?(.*)$", ln.rstrip("\n"))
                 if m: dec[(m[1], m[2])] = (m[3], m[4])
-        for a in parse_review(os.path.join(pd, "review.md")):
-            f = os.path.join(pd, "out", a["id"] + ".md")
-            orig = os.path.join(pd, "orig", a["id"] + ".md")
+        for a in parse_review(os.path.join(pd, "review" + sf + ".md")):
+            f = os.path.join(pd, "out" + sf, a["id"] + ".md")
+            orig = os.path.join(pd, "orig" + sf, a["id"] + ".md")
             if not os.path.exists(orig):
                 os.makedirs(os.path.dirname(orig), exist_ok=True)
                 open(orig, "w", encoding="utf-8").write(open(f, encoding="utf-8").read())
@@ -105,14 +109,14 @@ def main():
                 out_lines.append("| " + " | ".join([n, par, typ, it, old, new, why, res]) + " |")
             out_lines.append("")
             texts[a["id"]] = (f, text)
-        extra = os.path.join(pd, "extra.txt")
+        extra = os.path.join(pd, "extra" + sf + ".txt")
         if os.path.exists(extra):
             for ln in open(extra, encoding="utf-8"):
                 m = re.match(r"^(r\d+[ab]?) (.+?) =>(?: (.*?))?(?: ?\|\| (.*))?$", ln.rstrip("\n"))
                 if not m: continue
-                f, text = texts.get(m[1]) or (os.path.join(pd, "out", m[1] + ".md"), None)
+                f, text = texts.get(m[1]) or (os.path.join(pd, "out" + sf, m[1] + ".md"), None)
                 if text is None:
-                    o = os.path.join(pd, "orig", m[1] + ".md")
+                    o = os.path.join(pd, "orig" + sf, m[1] + ".md")
                     text = open(o if os.path.exists(o) else f, encoding="utf-8").read()
                 o_, n_ = m[2].replace("\\n", "\n"), (m[3] or "").replace("\\n", "\n")
                 if text.count(o_) == 1:
@@ -128,10 +132,11 @@ def main():
     if extras:
         out_lines += ["## Правки при внесении", "", "| статья | было | стало | почему |", "|---|---|---|---|"] + extras + [""]
     itf = os.path.join(bdir, "italian.md")
+    if lg: itf = os.path.join(bdir, "italian" + sf + ".md")
     if os.path.exists(itf):
         out_lines += ["## Итальянский текст", "", open(itf, encoding="utf-8").read().strip(), ""]
     if not dry:
-        open(os.path.join(ROOT, "review", batch + ".md"), "w", encoding="utf-8").write("\n".join(out_lines) + "\n")
+        open(os.path.join(ROOT, "review", batch + ("-" + lg if lg else "") + ".md"), "w", encoding="utf-8").write("\n".join(out_lines) + "\n")
     print(batch, stat)
 if __name__ == "__main__":
     main()

@@ -58,7 +58,8 @@ def main():
 
 # --- поля для сайта (код сайта — app.js, ветка isR3; образец — books/iconologie) ---------------------------------
 RU = LIB + "/books/ripa1603/_translation/ru/"
-SITE_FIELDS = ("part", "num", "flag", "group", "group_fr", "group_page", "scans", "caption", "qm_ru", "links_ru", "links_it", "page_site")
+SITE_FIELDS = ("part", "num", "flag", "group", "group_fr", "group_page", "scans", "caption", "qm_ru", "links_ru", "links_it", "page_site",
+               "qm_en", "qm_fr", "links_en", "links_fr")
 
 BOOK = {
     "idPrefix": "r",
@@ -110,8 +111,8 @@ def _groups(items):
     return out
 
 
-def _qm(idx):
-    f = RU + idx + ".md"
+def _qm(idx, lang="ru"):
+    f = RU.replace("/ru/", "/" + lang + "/") + idx + ".md"
     if not os.path.exists(f): return {}
     m = re.search(r"## Сомнительные места\n(.*?)(\n## |\Z)", open(f, encoding="utf-8").read(), re.S)
     res = {}
@@ -126,6 +127,9 @@ def _qm(idx):
 
 
 SEE_RU = re.compile(r"([Сс]мотри «)([^»]+)»")
+# этап 3: «See “Fury”» / « Voir « Fureur » » (неразрывные пробелы внутри « »)
+SEE_TR = {"en": re.compile(r"(\bSee “)([^”]+)”"), "fr": re.compile(r"(\bVoir «\u00a0)([^»]+?)\u00a0»")}
+TITLE_TR = {"en": "en", "fr": "name_fr"}
 SEE_IT = re.compile(r"\b(?:[Vv]edi|VEDI)\b[^.]*?(?=\s*\.|$)")
 NOT_ART = re.compile(r"Pier|Erizzo|Apolline|Mattheo")
 
@@ -139,7 +143,10 @@ def site():
     groups = _groups(items)
     have = set(os.listdir(OUT + "scans"))
     pm = {r["scan"]: r for r in json.load(open(OUT + "pagemap.json"))}
-    st = dict(links=0, links_it=0, qm=0, scans=0, caption=0)
+    st = dict(links=0, links_it=0, qm=0, scans=0, caption=0, tr_en=0, tr_fr=0, qm_en=0, qm_fr=0, links_en=0, links_fr=0)
+    by_tr = {lg: {} for lg in TITLE_TR}
+    for e in items:
+        for lg, k in TITLE_TR.items(): by_tr[lg].setdefault(e[k], []).append(e["id"])
     for e, g in zip(items, groups):
         if e.pop("page_site", None): e["page"] = None   # страница, проставленная прошлым запуском, — заново
         for k in SITE_FIELDS: e.pop(k, None)
@@ -168,13 +175,31 @@ def site():
                 for m, t in zip(here, iv): li.append(["", t, by_ru[m.group(2)][0]])
         if lr: e["links_ru"] = lr; st["links"] += len(lr)
         if li: e["links_it"] = li; st["links_it"] += len(li)
+        for lg in ("en", "fr"):
+            if not e.get("text_" + lg): continue
+            st["tr_" + lg] += 1
+            q = _qm(e["id"], lg)
+            if q: e["qm_" + lg] = q; st["qm_" + lg] += len(q)
+            lt = []
+            for p in e["text_" + lg]:
+                for m in SEE_TR[lg].finditer(p):
+                    hit = by_tr[lg].get(m.group(2), [])
+                    if len(hit) == 1: lt.append([m.group(1), m.group(2), hit[0]])
+            if lt: e["links_" + lg] = lt; st["links_" + lg] += len(lt)
     tail = raw[len(raw.rstrip("\n")):]
     open(path, "w", encoding="utf-8").write(json.dumps(data, ensure_ascii=False, indent=1) + tail)
     bp = OUT + "book.json"; braw = open(bp, encoding="utf-8").read(); b = json.loads(braw)
     b.update(BOOK); b.pop("subtitleDraft", None)  # пометка «черновик» снята (шаг 6)
+    # этап 3: французский перевод лежит в text_fr (app.js показывает его при frIsTranslation);
+    # строка «перевод готовится» убирается для языка, на который переведены все статьи
+    if st["tr_fr"]: b["frIsTranslation"] = True
+    b["trPending"] = {lg: v for lg, v in BOOK["trPending"].items() if st["tr_" + lg] < len(items)}
+    if not b["trPending"]: b.pop("trPending")
     open(bp, "w", encoding="utf-8").write(json.dumps(b, ensure_ascii=False, indent=1) + braw[len(braw.rstrip("\n")):])
     print("статей", len(items), "| букв", len(set(groups)), "| сканов в статьях", st["scans"], "| подписей", st["caption"],
-          "| ссылок ru", st["links"], "it", st["links_it"], "| пояснений к °", st["qm"])
+          "| ссылок ru", st["links"], "it", st["links_it"], "| пояснений к °", st["qm"],
+          "| EN статей", st["tr_en"], "пояснений", st["qm_en"], "ссылок", st["links_en"],
+          "| FR статей", st["tr_fr"], "пояснений", st["qm_fr"], "ссылок", st["links_fr"])
 
 
 if __name__ == "__main__":

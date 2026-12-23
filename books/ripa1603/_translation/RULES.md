@@ -81,3 +81,127 @@
 2. Opus (отдельный агент, перевода не делал) сверяет каждую фразу с `text_it` и пишет журнал `review/<id>.md`. Сам перевод не правит.
 3. Правки вносятся по журналу, решение по каждому замечанию записывается там же: «принято», «принято иначе» или «отклонено» с причиной.
 4. `build_ru.py --check`, затем сборка в `entries.json`. Новые термины переносятся в `GLOSSARY.tsv`.
+
+## И. Английский и французский перевод (этап 3)
+
+Всё сказанное выше о полноте, фигуре, заголовках, цитатах, пометах и абзацах действует и для EN/FR. Ниже — что отличается. Опыт Картари: `books/cartari/_translation/en/RULES.md`, `fr/RULES.md`, их сверки (`*.review.md`, `*.ru-errors.tsv`, `FROM_EN_CHECK.md`, `FROM_FR_CHECK.md`).
+
+### И1. Источник и роль русского
+
+1. **Перевод только с итальянского** (`text_it`). Фраза рождается из итальянской, русский не пересказывается.
+2. **Русский** (`ru/<id>.md`) нужен для двух вещей:
+   - сверка терминов и имён;
+   - взгляд «со стороны» на трудные места.
+
+   Если русский расходится с итальянским, прав итальянский. Ошибку русского в EN/FR не повторять; о ней сообщает проверяющий (И6).
+3. **Абзацы 1 к 1 с `text_it`**, как в русском: номер в скобках, один абзац — одна строка.
+
+### И2. Язык
+
+4. **Английский** — ясный современный литературный язык, без архаизации. Запрещены *thou, thee, thy, hath, doth, whereof, wherein, whence, albeit, hither, thither, ere, unto, wherefore*. Орфография британская, единообразно: *colour, honour, centre, grey*. Кавычки “ ”, внутри ‘ ’.
+5. **Французский** — современный нейтральный письменный язык, без архаизмов (*icelui, ledit, moult*). Орфография традиционная: *œuvre, nœud, connaître*.
+   - Типографика: неразрывный пробел U+00A0 перед `: ; ! ?` и внутри кавычек « … »; вложенные кавычки “ ”.
+   - Апостроф обычный `'`.
+   - Заглавные с акцентами: *À, É*.
+6. **Тире** в обоих языках — «—» с пробелами (у французского перед тире тоже обычный пробел), как у Картари.
+7. **Фразы длиннее 40–50 слов** разбиваются точкой, без новых связок (*therefore, thus / donc, ainsi*). Оговорки сохраняются, как в правиле 18:
+   - *quasi* — *as if, almost / comme, presque*;
+   - *forse* — *perhaps / peut-être*;
+   - *pare* — *it seems / il semble*;
+   - *benche* — *although / bien que*;
+   - *però* — *so, for this reason / c'est pourquoi* («потому», не «однако»).
+8. **Прописные:**
+   - **EN:** *gods, goddess, animals, heaven* — строчными; *God* (христианский) и олицетворение статьи — с прописной («Anger is depicted young»); «anger often changes the body» — строчными.
+   - **FR:** *dieu, déesse* — строчными, *Dieu* — с прописной; олицетворение — как в EN. Этнонимы-существительные с прописной (*les Égyptiens*), прилагательные и языки строчными (*égyptien, le latin*).
+   - Местоимения о Боге и Христе в EN и FR — строчными (*he, him / il, lui*): это норма современных языков, в отличие от русского правила шага 5.
+
+### И3. Устойчивые формулы
+
+9. **Кто изображён:**
+
+   | Италия | EN | FR | RU |
+   |---|---|---|---|
+   | *Donna* | A woman | Une femme | Женщина |
+   | *Donna giouane* | A young woman | Une jeune femme | Молодая женщина |
+   | *Donzella* | A maiden | Une demoiselle | Девица |
+   | *Vergine* | A virgin | Une vierge | Дева |
+   | *Matrona* | A matron | Une matrone | Матрона |
+   | *Huomo* | A man | Un homme | Мужчина |
+   | *Giouane* | A young man | Un jeune homme | Юноша |
+   | *Giouane* (о женщине) | A girl | Une jeune fille | Девушка |
+   | *Giouinetto* | A youth | Un adolescent | Отрок |
+   | *Fanciullo* | A boy | Un jeune garçon | Мальчик |
+   | *Fanciulla* | A girl | Une fillette | Девочка |
+   | *Putto* | An infant | Un petit enfant | Младенец |
+   | *Vecchio / Vecchia* | An old man / An old woman | Un vieillard / Une vieille femme | Старик / Старуха |
+
+   Описание начинается с этого слова, без «This is» / «Voici».
+10. **Одежда и руки:**
+    - *Donna vestita di bianco* — «A woman dressed in white» / « Une femme vêtue de blanc ».
+    - *nella destra mano / nella man destra* — «in her (his) right hand» / « dans la main droite ».
+    - *destra/dritta* — right / droite; *sinistra/manca* — left / gauche. Каждую руку проверять отдельно.
+11. **Изображение:**
+    - *si dipinge / si fa / si rappresenta* — «is depicted / is represented» / « on la (le) représente », « est représentée ».
+    - *Dipingerassi dunque* — «she should therefore be depicted» / « on la représentera donc ».
+    - Описание фигуры — в настоящем времени: «holds in her right hand» / « tient dans la main droite ». Без *will hold / tiendra* и без «let her».
+12. **Термины** (дополняют словарь):
+
+    | Италия | EN | FR |
+    |---|---|---|
+    | *ghirlanda* | wreath | guirlande |
+    | *corona* | crown | couronne |
+    | *corona di fiori* | wreath of flowers | couronne de fleurs |
+    | *hasta* | spear | lance |
+    | *cimiero* | crest | cimier |
+    | *motto* при фигуре | motto | devise |
+    | *motto* (надпись) | inscription | inscription |
+    | *habito* (одежда) | dress, garment | vêtement, habit |
+    | *habito* (схоластическое) | habit | habitus |
+    | *acconciatura* | headdress | coiffure |
+    | *spada / stocco* | sword / rapier | épée / estoc |
+    | *gemme / gioie* | gems / jewels | gemmes / joyaux |
+
+    Цвета:
+    - *azurro* — azure / azur;
+    - *turchino* — blue / bleu;
+    - *berrettino* — grey / gris;
+    - *celeste* — sky-blue / bleu céleste.
+13. **Глаголы:**
+    - *vuole / vogliono* («утверждает») — *holds, maintains / soutient, affirme*;
+    - *fare* + инфинитив — прямым глаголом («in Virgil she says» / « chez Virgile, elle dit »);
+    - *fare* об образе — *depict / représenter*.
+14. **Отсылка** «Vedi à Furore» — «See “Fury”.» / « Voir « Fureur ». ». Название — по `titles_1603.tsv` (колонки en/fr; на сайте `en` и `name_fr`). Если статьи нет, название переводится с пометой, как в правиле 11.
+
+### И4. Заголовки, цитаты, надписи
+
+15. **Первый абзац** — `§` и название из `titles_1603.tsv` (EN — `en`, FR — `name_fr`), затем остаток печатного заголовка по правилу 8. Точки в конце нет.
+16. **Цитаты после `¶`** — только переводом, строка в строку, по правилу 12.
+    - Автор — последней строкой в скобках, в форме языка: (Virgil) / (Virgile).
+    - Строка внутри фразы — со строчной буквы.
+    - Перед цитатой двоеточие; во французском перед ним неразрывный пробел.
+17. **Латынь внутри фразы** — только перевод, в кавычках языка. Исключение — девизы и надписи на фигуре и медали: оригинал в кавычках, перевод в скобках. Пример: “LONGE, ET PROPE” (“Far and near”) / « LONGE, ET PROPE » (« Loin et près »).
+    - Надписи медалей — прописными, как напечатано, со словом inscription / inscription.
+    - Сокращения в оригинале не раскрываются; в переводе раскрываются только бесспорные, иначе ставится помета.
+18. **Названия сочинений** — по словарю, в общепринятой форме языка (*Aeneid, Metamorphoses, Natural History / l'Énéide, les Métamorphoses, l'Histoire naturelle*). Пишутся без кавычек и без курсива: разметки в тексте нет, название отличает прописная буква. Номера книг и глав сохраняются.
+19. **Толкование имени**, держащееся на итальянском или латинском слове: слово в скобках сразу после перевода, без курсива. Пример: “from the word cupro, which means ‘doubtful’” / « du mot cupro, qui signifie “douteux” ».
+
+### И5. Имена и словарь
+
+20. **Имена и термины** — колонки `english` и `french` в `GLOSSARY.tsv`. Формы традиционные для языка:
+    - *Jupiter, Juno, Virgil, Pliny, Pierio Valeriano* / *Jupiter, Junon, Virgile, Pline, Pierio Valeriano*;
+    - города — *Rome, Florence, Naples / Rome, Florence, Naples*.
+
+    Нового слова в словаре нет — переводчик выбирает форму и пишет её в «Новые термины» своего файла: `- italiano = english = пояснение` или `- italiano = français = пояснение`. Общий словарь переводчик не правит; новые термины переносит основная сессия.
+21. **Рипа 1677** (`books/iconologie/entries.json`, `text_fr` — французский текст Бодуэна, 1644/1677) можно смотреть для французских терминов. Текст не копировать: язык XVII века и сокращения.
+
+### И6. Пометы, проверка, ошибки русского
+
+22. **Пометы `[?N]`** — своя сплошная нумерация в каждом файле. Каждый `[?]` из `text_it` даёт `[?N]`. Неясности русского файла (те же места) переносятся с пояснением на языке перевода. Новая помета ставится только при настоящей неясности оригинала. Пояснения пишутся на языке перевода: сайт показывает их по значку «°».
+23. **Формат файлов** `en/<id>.md` и `fr/<id>.md` — как в разделе Ж:
+    - первая строка `# <id> <итальянское название> – <название на языке>`;
+    - абзацы `[N] …`;
+    - служебные заголовки `## Сомнительные места` и `## Новые термины` остаются по-русски (их читают инструменты), содержание — на языке перевода, пустой раздел — «нет».
+24. **Проверка и сборка:** `python3 tools/build_tr.py ~/Projects/ripa-1603 --lang en|fr [--check] [id …]` (поля `text_en`, `text_fr`).
+25. **Проверяющий (Opus)** сверяет EN и FR с итальянским фраза за фразой и с русским. Расхождение трёх языков разбирается по итальянскому:
+    - ошибся EN или FR — замечание в журнал языка;
+    - ошибся RU — строка в `review/<партия>-ru-fixes.tsv`, основная сессия правит `ru/<id>.md` и пересобирает `text_ru`.

@@ -287,7 +287,7 @@ cangiante	переливчатый	shot, changing	changeant		одежда и ц�
 vermiglio	алый	vermilion	vermeil		одежда и цвета	ripa1603
 rosso	красный	red	rouge		одежда и цвета	ripa1603
 incarnato	телесно-розовый	flesh-pink	incarnat		одежда и цвета	ripa1603
-berettino, berrettino	серый	ash grey	gris cendré	цвет	одежда и цвета	ripa1603
+berettino, berrettino	серый	grey	gris	цвет	одежда и цвета	ripa1603
 tanè	рыжевато-коричневый	tawny	tanné		одежда и цвета	ripa1603
 pauonazzo	фиолетовый	violet	violet		одежда и цвета	ripa1603
 bigio	серый	grey	gris		одежда и цвета	ripa1603
@@ -1372,15 +1372,15 @@ Iana di Nigidio	Яна Нигидия	Iana of Nigidius	Iana de Nigidius	женс
 Annio Proclamo	Анний Проклам	Annius Plocamus	Annius Plocamus	откупщик Красного моря (Solino); в тексте «Proclamo», в род. п. «Анния Проклама»	герой	cartari
 Vvitfliet	Витфлит	Wytfliet	Wytfliet	Корнелий Витфлит из Лувена; формы Vvytflier/Vvitfliet — одна	автор	cartari
 Girolamo Aleandro	Джироламо Алеандро	Girolamo Aleandro	Girolamo Aleandro	одна запись. Почти везде — Джироламо Алеандро Младший (1574–1629), учёный современник и друг Иньории: каталог авторов («Heliaca» — «Гелиака», его толкование солнечной мраморной доски), Аджунта (толкование повязки, письмо о руке Торнакса), индийская часть (поставлял Иньории японских идолов; латинский комментарий о диадеме). Один раз в индийской части — «il grande GIROLAMO ALEANDRO Cardinale», кардинал Джироламо Алеандро (1480–1542), чьим внучатым племянником был младший: та же форма + «Кардинал». Форма «il giouane» — см. отдельную строку	автор	cartari
-Problemi	«Задачи»	Problems		сочинение Александра Афродисийского	сочинение	cartari
-Problemi di Plutarco	«Вопросы» Плутарха	Plutarch's Questions		Cartari: ne i suoi problemi; rendered Questions (Roman Questions)	сочинение	cartari
-Atlantico	«Атлантик»	Atlantic		work cited by Cartari ("nel suo Atlantico"); title in italics, left as Atlantic	сочинение	cartari
-Retorica (di Cicerone)	«Риторика» Цицерона	Cicero's Rhetoric		books of the Rhetoric in which the verses of Pacuvius are read (scan 0433)	сочинение	cartari
-tauola (di Cebete)	«Таблица» Кебета	tablet (of Cebes)		lower-case 'tablet'; the same word is used for the painting of Apelles, rendered 'panel'	сочинение	cartari
-Morali	«Нравственные сочинения» (Аристотеля)	Moral Writings		Aristotle, "nelle Morali" (scan 0498); work not identified	сочинение	cartari
-Conuiuio (di Platone)	«Пир» (Платона)	Symposium		Cartari: “nel suo conuiuio”	сочинение	cartari
-Achilleide	«Ахиллеида»	Achilleid		Statius	сочинение	cartari
-Apoforeti	«Апофореты»	Apophoreta		Martial	сочинение	cartari
+Problemi	«Задачи»	Problems	Problèmes	сочинение Александра Афродисийского	сочинение	cartari
+Problemi di Plutarco	«Вопросы» Плутарха	Plutarch's Questions	Questions de Plutarque	Cartari: ne i suoi problemi; rendered Questions (Roman Questions)	сочинение	cartari
+Atlantico	«Атлантик»	Atlantic	Atlantique	work cited by Cartari ("nel suo Atlantico"); title in italics, left as Atlantic	сочинение	cartari
+Retorica (di Cicerone)	«Риторика» Цицерона	Cicero's Rhetoric	Rhétorique de Cicéron	books of the Rhetoric in which the verses of Pacuvius are read (scan 0433)	сочинение	cartari
+tauola (di Cebete)	«Таблица» Кебета	tablet (of Cebes)	tableau (de Cébès)	lower-case 'tablet'; the same word is used for the painting of Apelles, rendered 'panel'	сочинение	cartari
+Morali	«Нравственные сочинения» (Аристотеля)	Moral Writings	Écrits moraux	Aristotle, "nelle Morali" (scan 0498); work not identified	сочинение	cartari
+Conuiuio (di Platone)	«Пир» (Платона)	Symposium	Banquet	Cartari: “nel suo conuiuio”	сочинение	cartari
+Achilleide	«Ахиллеида»	Achilleid	Achilléide	Statius	сочинение	cartari
+Apoforeti	«Апофореты»	Apophoreta	Apophoreta	Martial	сочинение	cartari
 panico	чумиза	foxtail millet	panic	злак Setaria italica (r1)	животные и растения	ripa1603
 Torpedine	электрический скат	electric ray	torpille	рыба; не «торпедо» (r2)	животные и растения	ripa1603
 ilice	каменный дуб	holm oak	yeuse	Quercus ilex; не «падуб» (r26)	животные и растения	ripa1603
@@ -2029,3 +2029,25 @@ antenna	рея	yard	vergue	(r656)	предметы	ripa1603
 boccale	кувшин	jug	cruche	(r660)	предметы	ripa1603
 Austro	Австр	Auster	Auster	южный ветер (r636; так в r631, r632, r635); строка Картари «Аустр» для Рипы не действует	бог	ripa1603
 bruno (цвет)	тёмный	dark	sombre	r136, r575, r621; о коже – «смуглый» (r136, r137, r552)	цвета	ripa1603
+Meteologie		Mythology		en: Ripa's printed form for Conti's Mythologiae; translated by sense with a note	термин	ripa1603-enfr
+Abondanza Maritima	Морское изобилие		Abondance maritime	fr: titre d'une variante de la figure	термин	ripa1603-enfr
+spino	терновник		épine	fr: plante épineuse	термин	ripa1603-enfr
+Terentio, Eunuco	Теренций, «Евнух»		Térence, l'Eunuque	fr: auteur et comédie	термин	ripa1603-enfr
+Api (abeilles)			abeilles	fr: dans le dictionnaire « Api » désigne le dieu Apis (Cartari) ; ici des abeilles	термин	ripa1603-enfr
+roncetto, roncio	садовый нож		serpe	fr: outil de jardinier	термин	ripa1603-enfr
+rubicondo	красный (густо-красный)		d'un rouge vif	fr: couleur du vin	термин	ripa1603-enfr
+cauolo	капуста		chou	fr: chou pommé, sur lequel la figure pose le pied	термин	ripa1603-enfr
+fauo di mele	медовая сота		rayon de miel	fr: favo, alvéoles de cire pleines de miel	термин	ripa1603-enfr
+Tisifon		Tisiphone		en: одна из Эриний	термин	ripa1603-enfr
+Claudiano, in Stilicon laudem			Claudien, Éloge de Stilicon	fr: œuvre de Claudien	термин	ripa1603-enfr
+Ouidio de Arte amandi		The Art of Love		en: Ovid, Ars amatoria (в словаре есть)	термин	ripa1603-enfr
+scapigliata	растрёпана		échevelée	fr: cheveux dénoués	термин	ripa1603-enfr
+pomi granati (fiori di)			fleurs de grenadier	fr: fleurs du grenadier	термин	ripa1603-enfr
+dado	игральная кость		dé	fr: dé à jouer	термин	ripa1603-enfr
+ritratto (Alciato)			infirme	fr: au sens de « contrefait, impotent » ; le sens est fixé par le contexte	термин	ripa1603-enfr
+canzone “Italia mia		“My Italy”		en: канцона Петрарки, название переведено	термин	ripa1603-enfr
+canzone Italia mia			chanson « Mon Italie »	fr: Pétrarque	термин	ripa1603-enfr
+Trionfo della morte			Triomphe de la Mort	fr: Pétrarque	термин	ripa1603-enfr
+Daniel	Даниэле		Daniel	fr: commentateur de Vitruve (Daniele Barbaro) ; nommé par Ripa d'un seul nom, « Daniel »	термин	ripa1603-enfr
+sig. Caualiero	синьор кавалер		monsieur le chevalier	fr: titre devant le nom	термин	ripa1603-enfr
+attezza			aptitude	fr: forme ancienne	термин	ripa1603-enfr
