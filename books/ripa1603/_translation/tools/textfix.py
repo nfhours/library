@@ -12,6 +12,18 @@ E = {e["id"]: e for e in json.load(open(repo + "/entries.json", encoding="utf-8"
 pl = lambda s: s.replace(" ", " ")
 nb = lambda s: re.sub(r" ([;:!?»])", " \\1", pl(s)).replace("« ", "« ")
 ru, tr, J, bad = [], [], [], 0
+MK = re.compile(r"\s?\[\?\d+\]")
+def span(P, o):
+    """Место o (без помет) в абзаце с пометами: (начало, конец, пометы внутри) или None, если не ровно одно."""
+    q = r"(?:\s?\[\?\d+\])?".join(re.escape(c) for c in o); m = list(re.finditer(q, pl(P)))
+    return (m[0].start(), m[0].end()) if len(m) == 1 else None
+def keep(old, new):
+    """Пометы, попавшие внутрь правки, ставятся после тех же слов в новом тексте."""
+    for m in MK.finditer(old):
+        w = MK.sub("", old[:m.start()])[-10:].split(" ")[-1] or MK.sub("", old[:m.start()])[-10:]
+        if pl(new).count(w) != 1: sys.exit(f"помета внутри правки, слово «{w}»: {old} -> {new}")
+        k = pl(new).index(w) + len(w); new = new[:k] + m[0] + new[k:]
+    return new
 for n, f in enumerate(F, 1):
     l, i = f["lang"], f["id"]; st = "внесено"
     if n in no: st = "отклонено: " + f.get("reject", "не ошибка")
@@ -19,12 +31,13 @@ for n, f in enumerate(F, 1):
     else:
         t = open(f"{T}/{l}/{i}.md", encoding="utf-8").read(); head = t.partition("\n## Сомнительные места")[0]
         m = re.search(r"^\[%s\] .*$" % f["par"], head, re.M); P = m[0] if m else ""; o = re.sub(r"\[\?\d+\]", "", pl(f["old"]))
-        if pl(P).count(o) != 1 and re.sub(r"\[\?\d+\]", "", pl(f["new"])) in re.sub(r"\[\?\d+\]", "", pl(P)):   # уже внесено прошлым запуском
+        sp = span(P, o)
+        if not sp and re.sub(r"\[\?\d+\]", "", pl(f["new"])) in re.sub(r"\[\?\d+\]", "", pl(P)):   # уже внесено прошлым запуском
             J.append(f"| {b} | {i} | {l} [{f['par']}] | {f['old']} | {f['new']} | {f['why']} | внесено |".replace("\n", " ")); continue
-        if pl(P).count(o) != 1:
+        if not sp:
             c = pl(head).count(o); print(f"НЕ НАЙДЕНО {n} {l} {i} [{f['par']}] в абзаце {pl(P).count(o)}, в статье {c}: {o[:90]}"); bad += 1; continue
-        k = pl(P).index(o); old = P[k:k + len(o)]; new = nb(f["new"]) if l == "fr" else f["new"]
-        P2 = P[:k] + new + P[k + len(o):]
+        k, z = sp; old = P[k:z]; new = keep(old, nb(f["new"]) if l == "fr" else f["new"])
+        P2 = P[:k] + new + P[z:]
         # в правке — весь абзац: строка однозначна
         (ru if l == "ru" else tr).append(("" if l == "ru" else l + " ") + f"{i} {P} => {P2} || {b}: {f['why']}".replace("\n", " "))
         for g in F[n:]:

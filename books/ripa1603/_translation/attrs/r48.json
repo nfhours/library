@@ -1,0 +1,133 @@
+{
+ "id": "r48",
+ "attrs": [
+  {
+   "src_par": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "what": "Первое блаженство (нищета духа): девочка в короткой рваной одежде, с несколько склонённым лицом, смотрящая на небо; девиз «Regnum Cælorum paupertate venale»",
+   "meaning": "Девочка — как принадлежащая к полу, более преданному религии и более чуждому надменности духа; короткая одежда показывает малую притязательность в делах мира: нищие духом мало считаются с почестями и мирским величием; рваная одежда и склонённое лицо показывают смирение, то есть собственно нищету духа; взгляд на небо — награды за эту добродетель ждут не среди людей, а только от Бога; тот же смысл у жеста и девиза",
+   "what_en": "The first Beatitude (poverty of spirit): a girl in a short, ragged garment, her face somewhat bowed, gazing up at heaven; motto “Regnum Cælorum paupertate venale”",
+   "meaning_en": "A girl, as belonging to the sex more given to religion and more free from pride of spirit; the short garment shows little pretension in the things of the world: the poor in spirit take little account of worldly honours and grandeurs; the ragged garment and the bowed face show humility, which is properly poverty of spirit; she looks up at heaven to show that the reward of this virtue is not to be expected among men, but only from God; the gesture and the motto signify the same thing",
+   "what_frtrans": "Première béatitude (pauvreté d'esprit) : une fillette vêtue d'un vêtement court et déchiré, le visage quelque peu courbé, regardant le ciel ; devise « Regnum Cælorum paupertate venale »",
+   "meaning_frtrans": "Une fillette, comme appartenant à un sexe plus enclin à la religion et plus éloigné de l'orgueil de l'âme ; le vêtement court montre la faible prétention aux choses du monde : les pauvres d'esprit tiennent peu de compte des honneurs et des grandeurs mondaines ; le vêtement déchiré et le visage courbé montrent l'humilité, qui est proprement la pauvreté d'esprit ; elle regarde le ciel pour montrer que la récompense de cette vertu ne s'attend pas parmi les hommes, mais seulement de Dieu ; le geste et la devise signifient la même chose"
+  },
+  {
+   "src_par": [
+    13,
+    14,
+    15,
+    16
+   ],
+   "what": "Второе блаженство (кротость): девочка, держащая в объятиях, словно лаская, маленького кроткого ягнёнка; девиз «Mansueti hereditabunt terram»",
+   "meaning": "Девочка — по той же причине; ягнёнок означает чистоту, простоту и кротость; девиз объясняет, что наградой этой добродетели будет наследовать землю — не эту, которую мы имеем с трудами и заботами, а землю обетованную, где будет вечный покой",
+   "what_en": "The second Beatitude (meekness): a girl holding in her arms, in the act of caressing it, a small and meek lamb; motto “Mansueti hereditabunt terram”",
+   "meaning_en": "A girl, for the same reason; the lamb signifies purity, simplicity and meekness; the motto declares that the reward of this virtue will be to inherit the earth, not this one, which we have with toils and troubles, but the promised land, where there will be perpetual quiet",
+   "what_frtrans": "Deuxième béatitude (douceur) : une fillette tenant entre ses bras, en train de le caresser, un petit agneau doux ; devise « Mansueti hereditabunt terram »",
+   "meaning_frtrans": "Une fillette, pour la même raison ; l'agneau signifie la pureté, la simplicité et la douceur ; la devise déclare que la récompense de cette vertu sera d'hériter la terre, non pas celle que nous avons avec peines et tracas, mais la terre promise, où il y aura un repos perpétuel"
+  },
+  {
+   "src_par": [
+    20,
+    21,
+    22
+   ],
+   "what": "Третье блаженство (плач): девочка на коленях, со сложенными руками, обильно плачущая; девиз «Præsens luctus, lætitiam generat sempiternam»",
+   "meaning": "Плач — огорчение, которое из любви к ближнему каждый может испытывать о своих и чужих проступках; состояние девочки — едва ли не наименее виновное; стояние на коленях со сложенными руками показывает, что плач должен быть вызван благочестивой и религиозной причиной, а не честолюбием, как плач Демокрита; девиз — наградой будет вечная радость в другой жизни",
+   "what_en": "The third Beatitude (weeping): a girl kneeling, with her hands joined, weeping copiously; motto “Præsens luctus, lætitiam generat sempiternam”",
+   "meaning_en": "Weeping is the sorrow that out of charity anyone can take over his own faults and those of others; the state of a girl is almost the least culpable that there can be; kneeling with hands joined shows that this weeping must be moved by a pious and religious cause, not by ambition like the weeping of Democritus; the motto — the reward will be perpetual joy in the other life",
+   "what_frtrans": "Troisième béatitude (pleurs) : une fillette à genoux, les mains jointes, pleurant abondamment ; devise « Præsens luctus, lætitiam generat sempiternam »",
+   "meaning_frtrans": "Les pleurs sont le déplaisir que par charité chacun peut prendre de ses propres fautes et de celles d'autrui ; l'état d'une fillette est presque le moins coupable qui puisse être ; être à genoux, les mains jointes, montre que ces pleurs doivent être mus par une cause pieuse et religieuse, et non par l'ambition comme les pleurs de Démocrite ; la devise — la récompense sera une joie perpétuelle de l'autre vie"
+  },
+  {
+   "src_par": [
+    26,
+    27,
+    28,
+    29,
+    30
+   ],
+   "what": "Четвёртое блаженство (голод и жажда справедливости): девица, держащая пару весов, взвешивающая ровно и мечом в другой руке прогоняющая дьявола, который хочет их схватить; девиз «Esurientes impleuit bonis»",
+   "meaning": "Весы сами по себе метафорически обозначают справедливость: как они выравнивают вещи тяжёлые и материальные, так справедливость выравнивает блага души и ставит правило поступкам человека; девица — качества справедливости, которой следует алкать и жаждать; она юная, чтобы показать, что не следует медлить; дьявол — порок, который непрестанно побуждает нас сворачивать с пути справедливости, но его легко прогоняют острым мечом Ревности о Боге; награда — быть насыщенными яствами, гораздо лучшими, чем яства этой жизни",
+   "what_en": "The fourth Beatitude (hunger and thirst for justice): a maiden holding a pair of scales, weighing evenly, and with a sword in her other hand driving off a devil who is in the act of wanting to seize them; motto “Esurientes impleuit bonis”",
+   "meaning_en": "The scales in themselves denote justice metaphorically: as they set right things heavy and material, so justice sets right the goods of the soul and puts a rule on the actions of man; the maiden — the qualities of the justice for which one must hunger and thirst; she is young, to show that one must not delay; the devil is the vice that continually goads us to swerve from the path of justice, but he is easily driven off with the sharp sword of Zeal for God; the reward is to be sated with foods much better than the viands of this life",
+   "what_frtrans": "Quatrième béatitude (faim et soif de la justice) : une demoiselle tenant une paire de balances et pesant avec égalité, et chassant avec une épée, dans l'autre main, un diable dans l'attitude de vouloir les prendre ; devise « Esurientes impleuit bonis »",
+   "meaning_frtrans": "Les balances désignent d'elles-mêmes, métaphoriquement, la justice : comme elles ajustent les choses lourdes et matérielles, ainsi la justice ajuste les biens de l'âme et met une règle aux actions de l'homme ; la demoiselle — les qualités de la justice dont on doit avoir faim et soif ; elle est jeune, pour montrer qu'on ne doit guère tarder ; le diable est le vice qui nous stimule continuellement afin de nous faire dévier de la voie de la justice, mais on le chasse facilement avec l'épée tranchante du Zèle de Dieu ; la récompense est d'être rassasiés d'aliments bien meilleurs que les mets de cette vie"
+  },
+  {
+   "src_par": [
+    33,
+    34
+   ],
+   "what": "Пятое блаженство (чистота сердца): женщина, проливающая слёзы плача на сердце, которое держит в руке",
+   "meaning": "Чистота сердца взята Христом как невинность, чистота души: она в сердце, когда оно не занято дурными мыслями или влечениями, противными добродетели; слезами показывается, что нельзя понимать внешнюю чистоту, — слёзы истинное лекарство язв души; наградой будет видеть Бога, невидимого для телесных глаз",
+   "what_en": "The fifth Beatitude (purity of heart): a woman shedding tears of weeping over a heart that she holds in her hand",
+   "meaning_en": "Purity of heart was taken by Christ to mean innocence, purity of the soul: it is in the heart when this is not occupied by evil thoughts or by feelings contrary to virtue; the tears show that exterior purity cannot be meant, for tears are the true medicine of the ulcers of the soul; the reward will be to see God, invisible to bodily eyes",
+   "what_frtrans": "Cinquième béatitude (pureté du cœur) : une femme répandant des larmes de pleurs sur un cœur qu'elle tient à la main",
+   "meaning_frtrans": "La pureté du cœur fut prise par le Christ pour l'innocence, pureté de l'âme : elle est dans le cœur quand celui-ci n'est pas occupé par de mauvaises pensées ou par des affections contraires à la vertu ; les larmes montrent qu'il ne peut s'agir de la pureté extérieure, car elles sont le vrai remède des ulcères de l'âme ; la récompense sera de voir Dieu, invisible aux yeux corporels"
+  },
+  {
+   "src_par": [
+    38,
+    39,
+    41
+   ],
+   "what": "Шестое блаженство (милосердие): женщина, которая, преломляя хлеб, подаёт по куску двум или трём младенцам, стоящим вокруг неё; девиз «Impossibile est hominem misericordem iram non placare diuinam»",
+   "meaning": "Милосердие — добродетель, благодаря которой мы скорбим о бедствиях других и по возможности помогаем в их нуждах; главное из четырнадцати дел милосердия — помогать жизни другого едой и питьём, поэтому женщина держит хлеб и раздаёт его детям, сами по себе неспособным добыть его иным путём; как говорит девиз, этим способом легче всего умилостивляется гнев Божий",
+   "what_en": "The sixth Beatitude (mercy): a woman who, breaking a loaf of bread, offers a piece of it to each of two or three little children who stand around her; motto “Impossibile est hominem misericordem iram non placare diuinam”",
+   "meaning_en": "Mercy is a virtue by which we feel sorrow for the miseries of others and help their needs as far as possible; the chief of the fourteen works of mercy is to relieve the life of others with food and drink, so the woman holds the bread and gives a share of it to the children, who by themselves are unable to obtain it by any other means; as the motto says, by this means the wrath of God is most easily appeased",
+   "what_frtrans": "Sixième béatitude (miséricorde) : une femme qui, en rompant un pain, en tend une part à chacun de deux ou trois petits enfants qui se tiennent autour d'elle ; devise « Impossibile est hominem misericordem iram non placare diuinam »",
+   "meaning_frtrans": "La miséricorde est une vertu par laquelle nous ressentons de la douleur pour les misères d'autrui et secourons, autant qu'il est possible, leurs nécessités ; la principale des quatorze œuvres de miséricorde est de secourir la vie d'autrui par le manger et le boire, c'est pourquoi la femme tient le pain et en fait part aux enfants, par eux-mêmes impuissants à se le procurer par un autre moyen ; selon ce que dit la devise, c'est par ce moyen très facilement que s'apaise la colère de Dieu"
+  },
+  {
+   "src_par": [
+    44,
+    45,
+    46,
+    47
+   ],
+   "what": "Седьмое блаженство (миротворчество): женщина, у которой под ногами несколько мечей, шлемов, щитов и другого сломанного оружия, с оливковой ветвью в одной руке; девиз «Confregit arcum, scutum, gladium, & bellum»",
+   "meaning": "Мир изображают с оружием под ногами, чтобы показать, что он должен быть приобретён и сохранён собственной добродетелью, чтобы быть тем более заслуженным и похвальным; олива даётся в знак мира по единому свидетельству древних и новых, как Эней вышел с оливковой ветвью к сыну Евандра; награда — быть в числе сынов Божьих",
+   "what_en": "The seventh Beatitude (peacemaking): a woman who keeps under her feet some swords, helmets, shields and other broken arms, with an olive branch in one hand; motto “Confregit arcum, scutum, gladium, & bellum”",
+   "meaning_en": "Peace is depicted with arms under her feet, to show that it must be acquired and maintained by one's own virtue, so as to be all the more meritorious and commendable; the olive is given as a sign of peace, by the united testimony of ancients and moderns, as Aeneas came forward with an olive branch to the son of Evander; the reward is to be of the number of the sons of God",
+   "what_frtrans": "Septième béatitude (être pacifique) : une femme qui tient sous ses pieds quelques épées, heaumes, boucliers et autres armes brisées, avec un rameau d'olivier dans une main ; devise « Confregit arcum, scutum, gladium, & bellum »",
+   "meaning_frtrans": "On représente la paix avec les armes sous les pieds, pour montrer qu'elle doit être acquise et maintenue par sa propre vertu, afin d'être d'autant plus méritoire et louable ; l'olivier se donne en signe de paix, par le témoignage unanime des anciens et des modernes, comme Énée se présenta avec un rameau d'olivier au fils d'Évandre ; la récompense est d'être du nombre des fils de Dieu"
+  },
+  {
+   "src_par": [
+    50,
+    51
+   ],
+   "what": "Восьмое блаженство (гонение за справедливость): женщина, смотрящая на жестокое истязание трёх малых детей, лежащих перед ней у её ног, по-разному жестоко убитых, с крестом в одной руке; девиз «Sicut socij passionum estis, sic eritis & consolationis»",
+   "meaning": "Крест, который она держит в руке, обозначает гонения из ревности о религии — благороднейшую часть справедливости, воздающей Богу должные почести хвалы и жертв, даже с явной опасностью и гибелью самого себя; одна изображена женщиной, а остальные детьми, как более чуждые вредным мыслям, из-за которых перенесённые мучения могли бы показаться заслуженными собственной виной",
+   "what_en": "The eighth Beatitude (persecution for justice): a woman gazing at the cruel slaughter of three small sons who lie before her feet, killed cruelly in various ways, with a cross in one hand; motto “Sicut socij passionum estis, sic eritis & consolationis”",
+   "meaning_en": "The cross she holds in her hand denotes the persecutions suffered for zeal for religion, the noblest part of justice, which renders to God the due honours of praise and of sacrifice, even with manifest danger and ruin of oneself; the one is depicted as a woman and the others as children, as being more remote from harmful thoughts, through which the torments endured might appear to be due to their own error",
+   "what_frtrans": "Huitième béatitude (persécution pour la justice) : une femme regardant le cruel supplice de trois petits enfants qui gisent devant ses pieds, tués cruellement de diverses manières, avec une croix dans une main ; devise « Sicut socij passionum estis, sic eritis & consolationis »",
+   "meaning_frtrans": "La croix qu'elle tient à la main désigne les persécutions pour le zèle de la religion, la plus noble partie de la justice, qui rend à Dieu les honneurs dus de louanges et de sacrifices, même au péril manifeste et à la ruine de soi-même ; l'une est représentée en femme et les autres en enfants, comme plus éloignés des pensées nuisibles, à cause desquelles les supplices supportés pourraient paraître mérités par leur propre faute"
+  }
+ ],
+ "motifs": [
+  "raised-eyes",
+  "bowed-head",
+  "lamb",
+  "kneeling",
+  "joined-hands",
+  "tears",
+  "scales",
+  "devil",
+  "heart",
+  "bread",
+  "child",
+  "broken-sword",
+  "helmet",
+  "shield",
+  "olive-branch",
+  "cross"
+ ],
+ "proposals": [],
+ "notes": "восемь блаженств — восемь вариантов; слёзы (3 и 5), arms 7 = broken-sword+helmet+shield+weapon"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "r39",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "В зале швейцарцев во дворце Его Святейшества: старуха с балансиром часов в обеих руках, рядом с ней скала, обвитая плющовой ветвью",
+   "meaning": "В тексте не толкуется",
+   "what_en": "In the Swiss Hall in the palace of His Holiness: an old woman with a clock balance in both hands, and beside her a rock encircled by a branch of ivy",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Dans la salle des Suisses, au palais de Sa Sainteté : une vieille femme avec un balancier d'horloge dans les deux mains, et à côté d'elle un rocher entouré d'un rameau de lierre",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "clock",
+  "rock",
+  "ivy"
+ ],
+ "proposals": [],
+ "notes": ""
+}

@@ -1,0 +1,24 @@
+{
+ "id": "r44",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "По мнению язычников: отрок со звездой на макушке, с лебедем на руках, одетый в зелёный цвет",
+   "meaning": "Зелёный цвет означает предзнаменование, потому что травы, когда зеленеют, обещают обилие плодов; звезда — всегда знак благополучия и счастливого исхода (Пьерио Валериано); лебедь — о нём в связи с гаданием говорит Вергилий в «Энеиде»",
+   "what_en": "According to the Gentiles: a youth with a star on the top of his head, with a swan in his arms, dressed in green",
+   "meaning_en": "Green signifies augury, because the grass, when it grows green, promises a good abundance of fruits; the star — always a sign of prosperity and of happy outcome (Pierio Valeriano); the swan — Virgil speaks of it in connection with augury in the Aeneid",
+   "what_frtrans": "Selon les Gentils : un adolescent avec une étoile au sommet de la tête, avec un cygne dans les bras, vêtu de vert",
+   "meaning_frtrans": "Le vert signifie l'augure, parce que les herbes, quand elles verdoient, promettent une bonne abondance de fruits ; l'étoile — toujours signe de prospérité et d'heureuse issue (Pierio Valeriano) ; le cygne — Virgile en parle à propos des augures dans l'Énéide"
+  }
+ ],
+ "motifs": [
+  "star",
+  "swan"
+ ],
+ "proposals": [],
+ "notes": "лебедь: толкования у Рипы нет, только ссылка на Вергилия; сомнительно, что это толкование"
+}

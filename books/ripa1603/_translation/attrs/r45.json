@@ -1,0 +1,56 @@
+{
+ "id": "r45",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "what": "По тому же мнению: старик, одетый в цвет, какой имеют листья, когда дерево подаёт признак засыхания, с ласкою в руке, с вороной в воздухе с левой стороны",
+   "meaning": "Цвет одежды — дурное предзнаменование считается приходящим от близости какого-нибудь нависающего зла, как листья деревьев, которые теряют цвет, когда ствол теряет силы; ласка — дурной зверь, несущий знаки злого жребия (Альциато); ворона — то же значит (Вергилий, «Буколики»)",
+   "what_en": "According to the same opinion: an old man, dressed in the colour that leaves have when the tree gives signs of withering, with a weasel in his hand, with a crow in the air on the left side",
+   "meaning_en": "The colour of the dress — an ill omen is thought to come from the nearness of some impending evil, like the leaves of trees, which lose their colour when the trunk loses its strength; the weasel — a vile beast that bears signs of an evil lot (Alciato); the crow — signifies the same (Virgil, Eclogues)",
+   "what_frtrans": "Selon la même opinion : un vieillard, vêtu de la couleur qu'ont les feuilles quand l'arbre donne signe de se dessécher, avec une belette à la main, avec une corneille dans l'air, du côté gauche",
+   "meaning_frtrans": "La couleur du vêtement — le mauvais augure est estimé venir de la proximité de quelque mal imminent, comme les feuilles des arbres, qui perdent leur couleur quand le tronc perd ses forces ; la belette — une bête perverse qui porte les signes d'un mauvais sort (Alciat) ; la corneille — signifie la même chose (Virgile, Bucoliques)"
+  },
+  {
+   "src_par": [
+    7
+   ],
+   "what": "То же, но вместо вороны — сипуха",
+   "meaning": "Сипуха — по Овидию, птица, всюду приносящая самое мрачное предзнаменование",
+   "what_en": "The same, but with a barn owl in place of the crow",
+   "meaning_en": "The barn owl — according to Ovid, a bird that brings the gloomiest omen everywhere",
+   "what_frtrans": "La même figure, mais avec une effraie à la place de la corneille",
+   "meaning_frtrans": "L'effraie — selon Ovide, un oiseau porteur en tout lieu d'un très triste augure"
+  },
+  {
+   "src_par": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "what": "На медали Адриана, по мнению язычников: мужчина, стоящий и смотрящий на птицу, летящую по воздуху, с авгурским литуусом в одной руке, изогнутой палкой",
+   "meaning": "Литуус — короткая изогнутая палка, которой пользуются авгуры (Геллий); им авгуры, сидя, обозначали птицам храмы, и Ромул им направлял священные обряды (Цицерон); птица, летящая по воздуху — авгуры и должность авгурата получили у римлян названия от повадок птиц: по их пению и полёту те, кто был назначен на это священство, гадали для тех, кто готовился к общественному делу, к отъезду из Города или к исполнению должности",
+   "what_en": "On the medal of Hadrian, according to the Gentiles: a man standing and looking at a bird that flies through the air, with the augural lituus in one hand, a curved staff",
+   "meaning_en": "The lituus — a short curved staff which the augurs use (Gellius); with it the augurs, seated, marked out the temples for the birds, and Romulus directed the sacred rites with it (Cicero); the bird that flies through the air — the augurs and the office of the augurate received their names among the Romans from the movements of birds: from their song and flight those appointed to the priesthood divined for those who were preparing for a public undertaking, for leaving the City, or for exercising a magistracy",
+   "what_frtrans": "Sur la médaille d'Hadrien, selon les Gentils : un homme debout, regardant un oiseau qui vole dans les airs, avec le lituus augural dans une main, un bâton courbe",
+   "meaning_frtrans": "Le lituus — un court bâton courbe dont se servent les augures (Aulu-Gelle) ; avec lui les augures assis désignaient les temples aux oiseaux, et Romulus dirigea les cultes avec lui (Cicéron) ; l'oiseau qui vole dans les airs — les augures et la charge de l'augurat chez les Romains reçurent leurs noms des gestes des oiseaux : par leur chant et leur vol, ceux qui étaient députés à ce sacerdoce devinaient pour ceux qui se préparaient à quelque chose de public, à sortir de la Ville ou à exercer une magistrature"
+  }
+ ],
+ "motifs": [
+  "weasel",
+  "crow",
+  "owl",
+  "lituus"
+ ],
+ "proposals": [
+  "weasel",
+  "lituus"
+ ],
+ "notes": "owl: сипуха (barbagianni) -> owl, в словаре отдельного мотива нет; вариант 2 — замена детали, не новая фигура; r45 содержит две статьи: «Augurio cattiuo» (var 1-2) и «Augurio» (var 3, медаль Адриана), все в одной записи"
+}

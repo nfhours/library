@@ -7,6 +7,7 @@ cd $T
 python3 tools/apply_attrs.py $b --dry > /dev/null
 python3 tools/add_motifs.py --accept $b ${=2}
 python3 tools/apply_attrs.py $b | tee ../_work/attrs/$b/apply.log | head -1
+python3 tools/prep_attrs.py $R   # обновить vocab.txt для следующих партий
 python3 tools/textfix.py $R $b ${=3}
 ids=($(python3 -c "import json;print(*[i for x in json.load(open('batches.json')) if x['batch']=='$b' for i in x['ids']])"))
 python3 tools/build_attrs.py $R $ids | tail -1

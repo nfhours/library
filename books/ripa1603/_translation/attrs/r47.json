@@ -1,0 +1,34 @@
+{
+ "id": "r47",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "what": "Матрона, сидящая на благородном кресле, в богатом и пышном одеянии, всё украшенном разными очень ценными драгоценными камнями, с двумя поднятыми вверх ключами в поднятой правой руке и скипетром в левой; с одной стороны от неё книги, с другой — оружие",
+   "meaning": "Матрона — потому что зрелый возраст сам по себе обладает авторитетом; сидение свойственно государям и должностным лицам и показывает авторитет, покой и безмятежность духа; пышное одеяние и драгоценные камни показывают авторитет и честь того, кто их носит; ключи обозначают духовный авторитет и власть; они в правой руке, потому что духовная власть главная и благороднее всех остальных; правая рука поднята, а ключи подняты к небу, чтобы показать, что всякая власть — от Бога; скипетр в левой руке показывает авторитет и власть мирскую; книги означают авторитет писаний и учёных, оружие — авторитет оружия, и оно слева по слову Цицерона: «Пусть оружие уступит тоге»",
+   "what_en": "A matron seated in a noble chair, in a rich and sumptuous garment decorated all over with various jewels of great value, with two keys lifted up in her raised right hand and a sceptre in her left; on one side books, and on the other arms",
+   "meaning_en": "A matron, because mature age has authority in itself; sitting is proper to princes and magistrates and shows authority, calm and tranquillity of spirit; the pompous garment and the precious stones show authority and honour in the one who wears them; the keys denote spiritual authority and power; they are in the right hand because spiritual power is the chief one and nobler than all the others; the right hand is raised, with the keys lifted up towards heaven, to show that all power is from God; the sceptre in the left hand shows temporal authority and power; the books signify the authority of writings and of doctors, the arms that of arms, and they are placed on the left because of the saying of Cicero: “Let arms yield to the toga”",
+   "what_frtrans": "Une matrone assise sur un noble siège, vêtue d'un vêtement riche et somptueux, orné tout entier de divers joyaux de grand prix, avec deux clefs dressées dans la main droite levée et un sceptre dans la gauche ; d'un côté des livres, et de l'autre des armes",
+   "meaning_frtrans": "Une matrone, parce que l'âge mûr a en soi de l'autorité ; être assis est le propre des princes et des magistrats et montre l'autorité, le calme et la tranquillité de l'âme ; le vêtement pompeux et les pierres précieuses montrent l'autorité et l'honneur chez celui qui les porte ; les clefs désignent l'autorité et le pouvoir spirituels ; elles sont dans la main droite parce que le pouvoir spirituel est le principal et plus noble que tous les autres ; la main droite est levée, avec les clefs élevées vers le ciel, pour montrer que tout pouvoir vient de Dieu ; le sceptre dans la main gauche montre l'autorité et le pouvoir temporels ; les livres signifient l'autorité des écrits et des docteurs, les armes celle des armes, et elles sont placées à gauche à cause de la parole de Cicéron : « Que les armes cèdent à la toge »"
+  }
+ ],
+ "motifs": [
+  "chair",
+  "jewel",
+  "key",
+  "sceptre",
+  "book",
+  "weapon",
+  "raised-hand"
+ ],
+ "proposals": [],
+ "notes": "raised-hand: поднятая правая рука; сомнительно, но жест назван"
+}

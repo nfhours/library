@@ -1,0 +1,44 @@
+{
+ "id": "r54",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Женщина, закутанная и укрытая в свою одежду, насколько возможно, одежда с одной стороны белая, а с другой чёрная, с сорокой на голове и каракатицей в руке",
+   "meaning": "Белая часть одежды — лжецы сперва говорят какую-нибудь правду, чтобы скрыть под ней ложь, подражая дьяволу; чёрная часть сзади — у лжи чёрный хвост, по изречению Трифона; сорока пёстрого цвета и каракатица, выпускающая чёрную жидкость, в которой прячется, — лжец затемняет себя вымыслом лжи и никогда не приходит к свету доброй славы",
+   "what_en": "A woman wrapped and covered in her dress as much as possible, the garment white on one side and black on the other, with a magpie on her head and a cuttlefish in her hand",
+   "meaning_en": "The white part of the garment — liars first say some truth in order to hide the lie beneath it, imitating the devil; the black part at the back — lies have a black tail, after the saying of Tryphon; the magpie of variegated colour and the cuttlefish, which sends out a black humour in which it hides — the liar darkens himself with the feigning of lies and never comes to the light of good repute",
+   "what_frtrans": "Une femme enveloppée et couverte autant que possible dans son vêtement, le vêtement blanc d'un côté et noir de l'autre, avec une pie sur la tête et une seiche à la main",
+   "meaning_frtrans": "La partie blanche du vêtement — les menteurs commencent par dire quelque vérité pour y cacher le mensonge, imitant le diable ; la partie noire derrière — les mensonges ont la queue noire, selon la sentence de Tryphon ; la pie de couleur variée et la seiche, qui rejette une humeur noire dans laquelle elle se cache — le menteur s'obscurcit lui-même par la fiction des mensonges et ne vient jamais à la lumière d'une bonne renommée"
+  },
+  {
+   "src_par": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "what": "Молодая женщина, безобразная, но искусно одетая в переливчатую одежду, сплошь расписанную масками разных видов и многими языками, хромая, с одной деревянной ногой, с пучком зажжённой соломы в левой руке",
+   "meaning": "Молодая и безобразная — ложь есть рабский порок, которого в беседах знатных людей сторонятся более всего; искусная одежда — своим искусством она старается внушить, будто бывает то, чего нет; переливчатая одежда с масками и языками — непостоянство лжеца; пучок зажжённой соломы — как огонь быстро загорается и быстро гаснет, так ложь быстро рождается и быстро умирает; хромота — у лжи короткие ноги",
+   "what_en": "A young woman, ugly, but artfully dressed in a shot colour, painted all over with masks of several kinds and with many tongues, lame, with one leg of wood, with a little bundle of burning straw in her left hand",
+   "meaning_en": "Young and ugly — falsehood is a servile vice and is shunned above all in the conversation of noble people; the artful dress — by her art she contrives to make people believe things that are not so; the garment of shot colour with masks and tongues — the inconstancy of the liar; the little bundle of burning straw — as that fire quickly catches and quickly goes out, so falsehood is quickly born and quickly dies; the lameness — lies have short legs",
+   "what_frtrans": "Une jeune femme laide, mais artificieusement vêtue d'une étoffe changeante, peinte tout entière de masques de plusieurs sortes et de beaucoup de langues, boiteuse, avec une jambe de bois, avec un petit fagot de paille allumée dans la main gauche",
+   "meaning_frtrans": "Jeune et laide — le mensonge est un vice servile et fui au plus haut point dans la conversation des nobles ; vêtement artificieux — par son art elle s'ingénie à faire croire des choses qui ne sont pas ; étoffe changeante avec masques et langues — l'inconstance du menteur ; petit fagot de paille allumée — de même que ce feu prend vite et s'éteint vite, ainsi le mensonge naît vite et meurt vite ; claudication — le mensonge a les jambes courtes"
+  }
+ ],
+ "motifs": [
+  "magpie",
+  "cuttlefish",
+  "mask",
+  "tongue",
+  "wooden-leg",
+  "burning-straw"
+ ],
+ "proposals": [],
+ "notes": ""
+}

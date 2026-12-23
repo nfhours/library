@@ -1,0 +1,41 @@
+{
+ "id": "r46",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Крылатая девочка телесно-розового цвета, с жёлтой мантией на плечах, с зажжённым светильником, сделанным на античный лад, в руке, сидящая на крылатом коне Пегасе",
+   "meaning": "Жёлтая мантия — Гомер называет её κροκόπεπλος, что значит «закутанная в жёлтое» (Евстафий); телесно-розовый цвет — Овидий отмечает его, называя её розовой богиней; Пегас — она едет на нём из-за быстроты и потому, что Аврора — большая подруга поэтов и пробуждает умы к изобретательным и приятным затеям (Евстафий)",
+   "what_en": "A winged girl, flesh-pink in colour, with a yellow mantle on her back, with a lit lamp made in the ancient fashion in her hand, sitting on Pegasus, the winged horse",
+   "meaning_en": "The yellow mantle — Homer calls her κροκόπεπλος, which means “veiled in yellow” (Eustathius); the flesh-pink colour — Ovid notes it, calling her the rosy goddess; Pegasus — she rides on him for the swiftness, and because Aurora is a great friend of poets and wakes the spirits to ingenious and pleasing fancies (Eustathius)",
+   "what_frtrans": "Une fillette ailée, de couleur incarnat, avec un manteau jaune sur le dos, avec une lampe faite à l'antique, allumée, en main, assise sur le cheval ailé Pégase",
+   "meaning_frtrans": "Le manteau jaune — chez Homère elle est appelée κροκόπεπλος, ce qui veut dire « voilée de jaune » (Eustathe) ; la couleur incarnat — Ovide la note, en l'appelant la déesse rose ; Pégase — elle va sur lui à cause de la vitesse, et parce que l'Aurore est très amie des poètes et éveille les esprits à des fantaisies ingénieuses et agréables (Eustathe)"
+  },
+  {
+   "src_par": [
+    6
+   ],
+   "what": "Крылатая девушка телесно-розового цвета, с жёлтой мантией, с корзинкой, полной разных цветов, на левой руке и зажжённым факелом в той же руке, рассыпающая цветы правой рукой",
+   "meaning": "Крылья — из-за быстроты её движения, ведь она вскоре исчезает",
+   "what_en": "A winged young girl, flesh-pink in colour, with a yellow mantle, with a small basket full of various flowers on her left arm and a lit torch in the same hand, scattering flowers with her right",
+   "meaning_en": "The wings — for the swiftness of her motion, since she soon vanishes",
+   "what_frtrans": "Une jeune fille ailée, de couleur incarnat, avec un manteau jaune, avec une petite corbeille pleine de fleurs variées sur le bras gauche et un flambeau allumé dans la même main, répandant des fleurs de la droite",
+   "meaning_frtrans": "Les ailes — à cause de la vitesse de son mouvement, car elle disparaît bientôt"
+  }
+ ],
+ "motifs": [
+  "wing",
+  "lamp",
+  "pegasus",
+  "mantle",
+  "basket",
+  "flower",
+  "torch",
+  "aurora"
+ ],
+ "proposals": [],
+ "notes": ""
+}

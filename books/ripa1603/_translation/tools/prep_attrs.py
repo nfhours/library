@@ -33,6 +33,8 @@ for b in json.load(open(T + "/batches.json")):
             e = E[i]; o.append(f"\n===== {i} | {e['title']} | {e['ru']} | {e['en']} | {e['name_fr']}" + (f" | скан {e['scan']}" if e.get("scan") else ""))
             for n in range(len(e["text_it"])):
                 o.append(f"[{n+1}] IT {e['text_it'][n]}\n    RU {clean(e['text_ru'][n])}\n    EN {clean(e['text_en'][n])}\n    FR {clean(e['text_fr'][n])}")
+            q = [f"[{n+1}] {e['qm_ru'][m]}" for n, t in enumerate(e["text_ru"]) for m in re.findall(r"\[\?(\d+)\]", t)]
+            if q: o.append("УЖЕ ОТМЕЧЕНО КАК СОМНИТЕЛЬНОЕ (пояснения у текста, в textfix не повторять):\n" + "\n".join(q))
             p = P.get(i)
             if p in R: c.append(f"===== {i} -> 1677 {p}: мотивы {', '.join(B.get(p, [])) or '—'}\n" + "\n".join(f"- {a['what']} => {a['meaning']}" for a in R[p].get("attrs") or []))
         open(f"{D}/p{k}.md", "w", encoding="utf-8").write("\n".join(o) + "\n"); open(f"{D}/p{k}_1677.md", "w", encoding="utf-8").write("\n".join(c) + "\n")

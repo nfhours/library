@@ -1,0 +1,24 @@
+{
+ "id": "r55",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Отрок-мавр, одетый в лазурное, усыпанное золотыми звёздами, с филином на голове, с чёрным покрывалом в правой руке, с щитом золотого цвета в левой, в середине которого нарисована табличка с девизом «AVDENDI»",
+   "meaning": "В тексте не толкуется",
+   "what_en": "A Moorish youth, dressed in azure spangled with gold stars, with an owl on his head, with a black veil in his right hand, with a shield of the colour of gold in his left, in the middle of which a tablet is painted with the motto “AVDENDI”",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Un adolescent maure, vêtu d'azur étoilé d'or, avec un hibou sur la tête, avec un voile noir dans la main droite, avec un bouclier de couleur d'or dans la gauche, au milieu duquel est peinte une tablette portant la devise « AVDENDI »",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "owl",
+  "veil",
+  "shield",
+  "tablet"
+ ],
+ "proposals": [],
+ "notes": "Звёзды на одежде (stellato d'oro) — узор ткани, не мотив."
+}

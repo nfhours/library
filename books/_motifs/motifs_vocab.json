@@ -5809,6 +5809,141 @@
      "neige et glace"
     ]
    }
+  },
+  {
+   "id": "lever",
+   "ru": "рычаг",
+   "en": "lever",
+   "fr": "levier",
+   "category": "предмет",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "crank",
+   "ru": "рукоять",
+   "en": "crank",
+   "fr": "manivelle",
+   "category": "предмет",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "рукоятка"
+    ]
+   }
+  },
+  {
+   "id": "quadrant",
+   "ru": "квадрант",
+   "en": "quadrant",
+   "fr": "quart de cercle",
+   "category": "предмет",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "четверть круга"
+    ]
+   }
+  },
+  {
+   "id": "river",
+   "ru": "река",
+   "en": "river",
+   "fr": "fleuve",
+   "category": "место и постройка",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "поток"
+    ]
+   }
+  },
+  {
+   "id": "tantalus",
+   "ru": "Тантал",
+   "en": "Tantalus",
+   "fr": "Tantale",
+   "category": "персонаж",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "pincers",
+   "ru": "клещи",
+   "en": "pincers",
+   "fr": "tenaille",
+   "category": "предмет",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "щипцы"
+    ]
+   }
+  },
+  {
+   "id": "building",
+   "ru": "здание",
+   "en": "building",
+   "fr": "édifice",
+   "category": "место и постройка",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "постройка"
+    ]
+   }
+  },
+  {
+   "id": "weasel",
+   "ru": "ласка",
+   "en": "weasel",
+   "fr": "belette",
+   "category": "животное",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "lituus",
+   "ru": "литуус",
+   "en": "lituus",
+   "fr": "lituus",
+   "category": "предмет",
+   "parent": "staff",
+   "children": [],
+   "syn": {
+    "ru": [
+     "авгурский жезл",
+     "авгурский посох"
+    ]
+   }
+  },
+  {
+   "id": "privet",
+   "ru": "бирючина",
+   "en": "privet",
+   "fr": "troène",
+   "category": "растение",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "mule",
+   "ru": "мул",
+   "en": "mule",
+   "fr": "mulet",
+   "category": "животное",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "мулы"
+    ]
+   }
   }
  ]
 }

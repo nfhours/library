@@ -1,0 +1,37 @@
+{
+ "id": "r36",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "what": "Женщина прекрасного вида, с железным крюком в правой руке, с побелённой доской в левой, с надписью «PAR» и «IMPAR» на краю одежды",
+   "meaning": "Красота — знак совершенства чисел, из которых, как полагали некоторые философы, составлены все вещи, и Бог всё сотворил числом, весом и мерой; железный крюк и побелённая доска — этими орудиями узнают причину в разных родах бытия, а также вещи, составленные числом, весом и мерой стихий; девиз «Par» и «Impar» — объясняет, что даёт всё разнообразие свойств этому искусству и все его доказательства",
+   "what_en": "A woman of fair appearance, with an iron hook in her right hand, with a whitened tablet in her left, and with “PAR, & IMPAR” written on the hem of her garment",
+   "meaning_en": "Her beauty — a sign of the perfection of numbers, of which some philosophers believed that all things are composed, and God made everything in number, in weight and in measure; the iron hook and the whitened tablet — with these instruments one knows the cause in the various kinds of being, and the things composed by the number, weight and measure of the Elements; the motto “Par, & Impar” — declares what it is that gives all the diversity of accidents to this art, and all its demonstrations",
+   "what_frtrans": "Une femme de bel aspect, avec un crochet de fer dans la main droite, avec une tablette blanchie dans la gauche, et avec « PAR, & IMPAR » écrit à l'extrémité du vêtement",
+   "meaning_frtrans": "La beauté — l'indice de la perfection des nombres, dont certains philosophes croyaient que toutes choses étaient composées, et Dieu fit tout en nombre, en poids et en mesure ; le crochet de fer et la tablette blanchie — avec ces instruments on connaît la cause dans divers genres d'être, ainsi que les choses composées par le nombre, le poids et la mesure des Éléments ; la devise « Par, & Impar » — déclare ce qu'est la chose qui donne à cet art toute la diversité des accidents et toutes les démonstrations"
+  },
+  {
+   "src_par": [
+    7
+   ],
+   "what": "Женщина с доской для чисел в обеих руках и с другой доской рядом с ногами на земле",
+   "meaning": "В тексте не толкуется",
+   "what_en": "A woman with a tablet of numbers in both hands, and another near her feet on the ground",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Une femme avec une tablette à nombres dans les deux mains et une autre près de ses pieds, à terre",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "hook",
+  "tablet",
+  "numbers"
+ ],
+ "proposals": [],
+ "notes": ""
+}

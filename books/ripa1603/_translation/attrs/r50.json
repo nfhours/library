@@ -1,0 +1,35 @@
+{
+ "id": "r50",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "what": "Нагая женщина с венком из лилий и бирючины на голове, с дротиком в одной руке и зеркалом в другой, которое она протягивает от себя, не глядясь в него, сидящая на очень свирепом драконе",
+   "meaning": "Лилии — древний иероглиф красоты: они, как мрамор в статуе, белые, мягкие и плотные; дротик — рана поначалу почти неощутима, потом растёт, и проникший глубоко дротик трудно извлечь: кто начинает любить красоту женщин, чувствует наконец, что рана не заживает; зеркало — женская красота и сама есть зеркало, в котором каждый видит себя в лучшем совершенстве и побуждается любить себя в нём, затем желать себя и наслаждаться собой; дракон — там, где красота, доверять не следует, потому что там яд страсти и ревности; нага, потому что не желает быть прикрытой притираниями, а красота хрупка и недолговечна, и потому в венок кладут бирючину, по слову Вергилия",
+   "what_en": "A naked woman with a wreath of lilies and privet on her head, with a dart in one hand and a mirror in the other, which she holds out away from herself, without looking at herself in it, sitting upon a very fierce dragon",
+   "meaning_en": "The lilies are the ancient hieroglyph of beauty: like marble in a statue, they are white, soft and firm; the dart — the wound is at first almost imperceptible, then grows, and the dart, having penetrated very deep, is difficult to extract: when someone begins to love the beauty of women, he feels at last that the wound does not heal; the mirror — feminine beauty is itself a mirror, in which each person, seeing himself in better perfection, is incited to love himself in that thing, then to desire himself and to enjoy himself; the dragon — one must not trust where there is beauty, because there is the poison of passion and of jealousy; she is naked because she does not wish to be covered with cosmetics, and beauty is frail and perishable, and for this reason privet is placed in her wreath, in keeping with the saying of Virgil",
+   "what_frtrans": "Une femme nue, avec une guirlande de lis et de troènes sur la tête, tenant un dard dans une main et un miroir dans l'autre, qu'elle tend vers l'extérieur sans s'y mirer, assise sur un dragon très féroce",
+   "meaning_frtrans": "Les lis sont l'ancien hiéroglyphe de la beauté : comme le marbre d'une statue, ils sont blancs, tendres et fermes ; le dard — la plaie est presque insensible au commencement, puis elle croît, et le dard, ayant pénétré très profondément, est difficile à retirer : quand quelqu'un commence à aimer la beauté des femmes, il sent à la fin que la plaie ne guérit pas ; le miroir — la beauté féminine est elle-même un miroir, dans lequel chacun, se voyant en meilleure perfection, est incité à s'aimer dans cette chose, puis à se désirer et à jouir de soi ; le dragon — il ne faut pas se fier là où est la beauté, parce qu'il s'y trouve le venin de la passion et de la jalousie ; elle est nue parce qu'elle ne veut pas être couverte de fard, et que la beauté est fragile et caduque, c'est pourquoi on lui met des troènes dans la guirlande, conformément à la parole de Virgile"
+  }
+ ],
+ "motifs": [
+  "lily",
+  "javelin",
+  "mirror",
+  "dragon",
+  "nudity",
+  "privet",
+  "flower-wreath"
+ ],
+ "proposals": [
+  "privet"
+ ],
+ "notes": "dardo=дротик -> javelin; венок из лилий и бирючины -> wreath"
+}

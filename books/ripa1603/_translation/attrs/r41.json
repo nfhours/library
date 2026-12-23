@@ -1,0 +1,24 @@
+{
+ "id": "r41",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Женщина, одетая в лисью шкуру, с очень красным цветом кожи, с обезьяной под мышкой",
+   "meaning": "Лисья шкура — это животное весьма хитро и как таковое известно Эзопу в его баснях; обезьяна — весьма хитра (Аристотель, «История животных»); красный цвет кожи — означает хитрость (Аристотель, «Физиогномика»), потому что кипение крови всегда порождает новых чудовищ в душе, ведь кровь делает в человеке то же, что огонь в мире",
+   "what_en": "A woman dressed in a fox's skin, with a very red complexion, with a monkey under her arm",
+   "meaning_en": "The fox's skin — this animal is extremely cunning and is recognised as such by Aesop in his fables; the monkey — extremely cunning (Aristotle, History of Animals); the red complexion — signifies cunning (Aristotle, Physiognomy), because the boiling of the blood always generates new monsters in the soul, blood doing in man what fire does in the world",
+   "what_frtrans": "Une femme vêtue d'une peau de renard, au teint très rouge, avec un singe sous le bras",
+   "meaning_frtrans": "La peau de renard — cet animal est très rusé et reconnu pour tel par Ésope dans ses fables ; le singe — très rusé (Aristote, Histoire des animaux) ; le teint rouge — signifie la ruse (Aristote, Physiognomonie), parce que l'ébullition du sang engendre toujours de nouveaux monstres dans l'âme, le sang faisant dans l'homme ce que fait le feu dans le monde"
+  }
+ ],
+ "motifs": [
+  "fox",
+  "monkey"
+ ],
+ "proposals": [],
+ "notes": ""
+}

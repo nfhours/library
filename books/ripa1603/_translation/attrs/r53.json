@@ -1,0 +1,32 @@
+{
+ "id": "r53",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    8
+   ],
+   "what": "Прекрасная женщина, одетая в золото, с венком из руты на голове, с глазами, обращёнными к небу, с пеликаном с птенцами на руках, рядом с зелёным деревцем на берегу реки",
+   "meaning": "Красота — доброту узнают по красоте; золотая одежда — доброта, потому что золото превосходит добротой все металлы, а Гораций называет золотой середину, от которой происходит доброта во всех вещах; дерево на берегу реки — человек, следующий закону Бога, подобен дереву, посаженному на берегу ручья, а доброта есть согласие с волей Бога; пеликан — для помощи птенцам в нужде вскрывает себе жилы клювом и питает их собственной кровью; глаза к небу — устремлённость к божественному созерцанию и изгнание дурных мыслей; венок из руты — от неё бегут злые духи и она уменьшает любовное влечение, ибо истинная доброта оставляет все корыстные интересы и любовь к себе",
+   "what_en": "A beautiful woman, dressed in gold, with a wreath of rue on her head, with her eyes turned towards heaven, with a pelican with its young in her arms, beside a green sapling on the bank of a river",
+   "meaning_en": "Beauty — goodness is known by beauty; the garment of gold — goodness, because gold is supremely good among all the metals, and Horace calls the mean golden, from which goodness derives in all things; the tree on the river bank — the man who follows the law of God is like a tree planted on the bank of a stream, and goodness is conforming oneself to the will of God; the pelican — to help its young in need it opens its own veins with its beak and feeds them with its own blood; the eyes turned towards heaven — intentness on divine contemplation and driving away evil thoughts; the wreath of rue — malign spirits shun it and it lessens venereal love, since true goodness puts aside all private interests and self-love",
+   "what_frtrans": "Une belle femme, vêtue d'or, avec une guirlande de rue sur la tête, les yeux tournés vers le ciel, avec un pélican avec ses petits dans les bras, près d'un petit arbre vert au bord d'un fleuve",
+   "meaning_frtrans": "Beauté — la bonté se connaît par la beauté ; vêtement d'or — la bonté, parce que l'or est souverainement bon entre tous les métaux, et Horace appelle d'or le juste milieu, dont dérive la bonté en toutes choses ; arbre au bord du fleuve — l'homme qui suit la loi de Dieu est semblable à un arbre planté au bord d'un ruisseau, et la bonté est se conformer à la volonté de Dieu ; pélican — pour secourir ses petits dans le besoin, il s'ouvre les veines avec le bec et les nourrit de son propre sang ; yeux tournés vers le ciel — attention à la contemplation divine et chasse des mauvaises pensées ; guirlande de rue — les esprits malins la fuient et elle diminue l'amour vénérien, car la vraie bonté laisse de côté tous les intérêts et l'amour de soi"
+  }
+ ],
+ "motifs": [
+  "rue-wreath",
+  "raised-eyes",
+  "pelican",
+  "sapling",
+  "river"
+ ],
+ "proposals": [
+  "river"
+ ],
+ "notes": "fiume = река; в словаре нет, ближайший stream (ручей) — Рипа ссылается на ruscello Псалма, но фигура стоит у fiume; предложен river. Золото одежды (oro) — не мотив."
+}

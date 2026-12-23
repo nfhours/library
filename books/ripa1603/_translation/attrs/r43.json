@@ -1,0 +1,26 @@
+{
+ "id": "r43",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Женщина, одетая в красное и зелёное, с хмурым лбом, в позе, словно собирается повалить на землю большую мраморную колонну, на которой покоится здание",
+   "meaning": "Дерзость — порок тех, кто мало учитывает трудность великих дел и, слишком полагаясь на свои силы, мнит, что легко доведёт их до конца; потому она пытается собственными силами повалить крепко основанную колонну; красная и зелёная одежда и хмурый лоб — означают дерзость (Аристотель, «Физиогномика»)",
+   "what_en": "A woman dressed in red and green, with a troubled brow, in the act of throwing to the ground a great column of marble, on which a building rests",
+   "meaning_en": "Audacity — the vice of those who give little thought to the difficulty of great actions and, presuming too much on their own strength, think they will easily bring them to an end; so she attempts with her strength to bring down a well-founded column; the red and green dress and the troubled brow — signify audacity (Aristotle, Physiognomy)",
+   "what_frtrans": "Une femme vêtue de rouge et de vert, avec le front troublé, en train de jeter à terre une grande colonne de marbre sur laquelle repose un édifice",
+   "meaning_frtrans": "L'audace — le vice de ceux qui considèrent peu la difficulté de grandes actions et qui, présumant trop de leurs forces, s'imaginent les mener aisément à terme ; c'est pourquoi elle tente, de ses forces, de jeter à terre une colonne bien fondée ; le vêtement rouge et vert et le front troublé — signifient l'audace (Aristote, Physiognomonie)"
+  }
+ ],
+ "motifs": [
+  "column",
+  "building"
+ ],
+ "proposals": [
+  "building"
+ ],
+ "notes": ""
+}

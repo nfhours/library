@@ -1,0 +1,59 @@
+{
+ "id": "r40",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "what": "Женщина, одетая в небесный цвет, с венцом из звёзд на голове, с крыльями за плечами, со скипетром в правой руке, со сферой в левой, с орлом рядом",
+   "meaning": "Небесный цвет — звёзды неподвижно закреплены на небе и оттуда действуют своей силой; крылья — трудность постижения из-за такой дальности, но и их часто не хватает; орёл — по той же причине; скипетр — звёзды некоторым образом имеют своего рода власть над подлунными телами, и в этом отношении они рассматриваются астрологом",
+   "what_en": "A woman dressed in sky-blue, with a crown of stars on her head, with wings on her shoulders, with a sceptre in her right hand, with a sphere in her left, and with an eagle beside her",
+   "meaning_en": "Sky-blue — the stars are fixed in the heavens and from up there exercise their force; the wings — the difficulty of apprehending them because of the great distance, though the wings often are still not enough; the eagle — for the same reason; the sceptre — the stars in a certain way have a kind of dominion over sublunary bodies, and in this respect they are considered by the astrologer",
+   "what_frtrans": "Une femme vêtue de bleu céleste, avec une couronne d'étoiles sur la tête, avec des ailes aux épaules, avec un sceptre dans la main droite, avec une sphère dans la gauche, et avec un aigle à côté d'elle",
+   "meaning_frtrans": "Le bleu céleste — les étoiles sont fixées dans le ciel et de là-haut elles exercent leur force ; les ailes — la difficulté de les saisir, en raison de la si grande distance, et souvent elles ne suffisent même pas ; l'aigle — pour cette même raison ; le sceptre — les étoiles ont d'une certaine manière une sorte de domination sur les corps sublunaires, et c'est sous ce rapport que l'astrologue les considère"
+  },
+  {
+   "src_par": [
+    7
+   ],
+   "what": "Женщина, одетая в лазурный цвет, с астролябией, с книгой, полной звёзд и астрономических фигур, с квадрантом и другими орудиями, относящимися к астрологии, с крыльями на плечах",
+   "meaning": "Крылья — чтобы показать, что она всегда держит мысль устремлённой ввысь, чтобы знать и понимать небесные вещи",
+   "what_en": "A woman dressed in cerulean, with the astrolabe, with a book full of stars and astronomical figures, with a quadrant and other instruments belonging to astrology, with wings at her shoulders",
+   "meaning_en": "The wings — to show that she always keeps her thought raised on high in order to know and understand heavenly things",
+   "what_frtrans": "Une femme vêtue de couleur céruléenne, avec l'astrolabe, avec un livre plein d'étoiles et de figures astronomiques, avec un quart de cercle et d'autres instruments appartenant à l'astrologie, avec des ailes aux épaules",
+   "meaning_frtrans": "Les ailes — pour montrer qu'elle a toujours la pensée élevée en haut pour savoir et comprendre les choses célestes"
+  },
+  {
+   "src_par": [
+    9,
+    10,
+    11
+   ],
+   "what": "Женщина, одетая в лазурный цвет, с крыльями на плечах, с циркулем в правой руке и небесным глобусом в левой",
+   "meaning": "Лазурный цвет — эта наука занята созерцанием небесных тел; небесный глобус с циркулем — ей свойственно измерять небеса и рассматривать меры их движений; крылья на плечах — по уже сказанной причине",
+   "what_en": "A woman dressed in cerulean, with wings at her shoulders, with a pair of compasses in her right hand and a celestial globe in her left",
+   "meaning_en": "Cerulean — this science is set in the contemplation of the heavenly bodies; the celestial globe with the compasses — it is proper to her to measure the heavens and to consider the measures of their movements; the wings at the shoulders — for the reason already given",
+   "what_frtrans": "Une femme vêtue de couleur céruléenne, avec des ailes aux épaules, avec un compas dans la main droite et un globe céleste dans la gauche",
+   "meaning_frtrans": "La couleur céruléenne — cette science repose dans la contemplation des corps célestes ; le globe céleste avec le compas — mesurer les cieux et considérer les mesures de leurs mouvements lui est propre ; les ailes aux épaules — pour la raison déjà dite"
+  }
+ ],
+ "motifs": [
+  "star-crown",
+  "wing",
+  "sceptre",
+  "sphere",
+  "eagle",
+  "astrolabe",
+  "book",
+  "quadrant",
+  "compass",
+  "celestial-sphere"
+ ],
+ "proposals": [
+  "quadrant"
+ ],
+ "notes": "sfera (par.2) -> sphere, globo celeste (par.9) -> celestial-sphere; в тексте par.2 не сказано, что сфера небесная"
+}

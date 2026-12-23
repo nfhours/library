@@ -1,0 +1,44 @@
+{
+ "id": "r37",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Матрона с рукоятью и рычагом в правой руке и с языком пламени в левой",
+   "meaning": "Рукоять и рычаг — все искусства, пользующиеся орудиями и машинами, сводят силу своих доказательств к доказательству круга; у рукояти и рычага сила от весов, а у весов от круга (по Аристотелю, «Механика»); пламя огня — главное орудие искусственных вещей, потому что, уплотняя или размягчая материалы, оно делает их пригодными к употреблению человеком во многих искусных занятиях",
+   "what_en": "A matron with a crank and a lever in her right hand, and with a flame of fire in her left",
+   "meaning_en": "The crank and the lever — all the arts that use instruments and machines trace the force of their proofs back to the demonstration of the circle; the crank and the lever have their force from the balance, and the balance from the circle (Aristotle, Mechanics); the flame of fire — the principal instrument of artificial things, because by hardening or softening materials it makes them fit to be used by man in many skilled occupations",
+   "what_frtrans": "Une matrone avec une manivelle et un levier dans la main droite et avec une flamme de feu dans la gauche",
+   "meaning_frtrans": "La manivelle et le levier — tous les arts qui se servent d'instruments et de machines ramènent la force de leurs preuves à la démonstration du cercle ; la manivelle et le levier tirent leur force de la balance, et celle-ci du cercle (Aristote, Mécaniques) ; la flamme de feu — l'instrument principal des choses artificielles, parce que, en consolidant ou en amollissant les matières, elle les rend aptes à être employées par l'homme dans de nombreux exercices industrieux"
+  },
+  {
+   "src_par": [
+    6,
+    7
+   ],
+   "what": "Женщина, одетая в зелёное, с кистью и резцом в правой руке, с колом, вбитым в землю, в левой, к которому привязано ещё молодое и нежное растение",
+   "meaning": "Кисть и резец — подражание природе, которое особенно ясно выражено в живописи и ваянии; кол, вбитый в землю — некоторые другие искусства не подражают природе, а восполняют её недостатки, как в земледелии; своей прямизной он делает так, что силой искусства растёт кривое и нежное деревце",
+   "what_en": "A woman dressed in green, with a brush and a chisel in her right hand, with a stake fixed in the ground in her left, to which is tied a plant that is still young and tender",
+   "meaning_en": "The brush and the chisel — the imitation of nature, which is seen expressed in particular in painting and in sculpting; the stake fixed in the ground — in some other arts one does not imitate nature but makes good its defects, as in agriculture; with its straightness it makes the crooked and tender sapling grow by the power of art",
+   "what_frtrans": "Une femme vêtue de vert, avec un pinceau et un ciseau dans la main droite, avec un pieu planté en terre dans la gauche, auquel est attachée une plante encore nouvelle et tendre",
+   "meaning_frtrans": "Le pinceau et le ciseau — l'imitation de la nature, que l'on voit exprimée en particulier dans la peinture et dans la sculpture ; le pieu planté en terre — dans certains autres arts on n'imite pas la nature mais on supplée à ses défauts, comme dans l'agriculture ; par sa rectitude il fait que, par la vertu de l'art, l'arbrisseau tordu et tendre grandisse"
+  }
+ ],
+ "motifs": [
+  "flame",
+  "brush",
+  "chisel",
+  "stake",
+  "sapling",
+  "lever",
+  "crank"
+ ],
+ "proposals": [
+  "lever",
+  "crank"
+ ],
+ "notes": ""
+}

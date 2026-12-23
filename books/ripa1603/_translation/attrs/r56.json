@@ -1,0 +1,53 @@
+{
+ "id": "r56",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "what": "Печальная женщина, одетая в чёрное, в жалком виде, показывающая слабость, опирающаяся на тростник, с пучком сломанных и разбитых колосьев пшеницы, как побитых бурей, в руке",
+   "meaning": "Чёрная одежда — меланхолия, вечная спутница беды; тростник — нет большей беды, чем у того, кто в опасности рухнуть, а тростник, пустой и мало плотный, легко ломается, как легко рушатся надежды этого мира; отсюда название calamità, от calami, тростников; пучок колосьев — потеря и гибель посевов, начало нашей беды",
+   "what_en": "A sorrowful woman, dressed in black and in poor array, showing herself weak, leaning on a reed, with a bundle of broken and shattered ears of wheat, like those beaten down by the storm, in her hand",
+   "meaning_en": "The black garment — melancholy, the perpetual companion of calamity; the reed — no greater calamity is found than that of one in danger of falling to ruin, and the reed, being hollow and not very dense, easily breaks, just as the hopes of this world easily fail; hence the name calamity, from the calami of the reeds; the bundle of ears of wheat — the loss and ruin of the crops, the beginning of our calamity",
+   "what_frtrans": "Une femme triste, vêtue de noir et en mauvais équipage, se montrant faible, s'appuyant sur un roseau, avec une botte d'épis de blé rompus et brisés, comme ceux qu'abat la tempête, à la main",
+   "meaning_frtrans": "Le vêtement noir — la mélancolie, compagne perpétuelle de la calamité ; le roseau — on ne trouve pas de calamité plus grande que celle de l'homme en danger de s'effondrer, et le roseau, creux et peu dense, se brise facilement, comme les espérances de ce monde manquent facilement ; d'où le nom de calamité, des calami (roseaux) ; la botte d'épis — la perte et la ruine des récoltes, commencement de notre calamité"
+  },
+  {
+   "src_par": [
+    7
+   ],
+   "what": "Женщина иссохшая, вся покрытая проказой, с очень небольшим числом лохмотьев, которые прикрывают срамные части, с несколькими собачками, которые лижут ей язвы на ногах, с руками в позе просящей милостыню",
+   "meaning": "В тексте не толкуется",
+   "what_en": "A lean woman, covered all over with leprosy, with very few clothes, which cover her shameful parts, with some little dogs licking the sores on her legs, with her hands in the act of begging for alms",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Une femme desséchée, toute couverte de lèpre, avec très peu de vêtements qui lui couvrent les parties honteuses, avec quelques petits chiens qui lui lèchent les plaies des jambes, les mains dans l'attitude de demander l'aumône",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "what": "Печальная нагая женщина, сидящая на связке тростников, поломанных и разбитых на множество кусков, посреди тростниковой заросли",
+   "meaning": "Печаль — нищета делает человека печальным, и даже если судьба к нему благосклонна, он никогда не радуется; сидение — её надежды рухнули наземь, а она вместе с ними, ведь, по святому Августину, нищета есть изобилие скорби; разбитые тростники — издавна знак беды, откуда римляне взяли название calamità, называя тростники calami",
+   "what_en": "A sorrowful woman, naked, seated on a bundle of reeds broken and split into many pieces, in the midst of a reed bed",
+   "meaning_en": "Sorrow — misery makes a man sorrowful, and even though fortune shows herself kind to him, he never rejoices; sitting — her hopes have gone to the ground, and she together with them, for, according to Saint Augustine, misery is an abundance of tribulation; shattered reeds — a sign of calamity in antiquity, from which the Romans took the name of calamity, calling reeds calami",
+   "what_frtrans": "Une femme triste, nue, assise sur un fagot de roseaux rompus et brisés en plusieurs morceaux, au milieu d'une roselière",
+   "meaning_frtrans": "Tristesse — la misère rend l'homme triste, et même si la fortune se montre bienveillante envers lui, il ne se réjouit jamais ; position assise — ses espérances sont tombées à terre, et elle avec elles, car, selon saint Augustin, la misère est abondance de tribulation ; roseaux brisés — depuis l'Antiquité signe de la calamité, d'où les Romains prirent le nom de calamité, en appelant calami les roseaux"
+  }
+ ],
+ "motifs": [
+  "reed",
+  "ears-of-grain",
+  "dog",
+  "alms",
+  "nudity"
+ ],
+ "proposals": [],
+ "notes": "alms — фигура просит милостыню, а не подаёт её"
+}
