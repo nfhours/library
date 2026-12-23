@@ -240,3 +240,17 @@
    - **EN** (Chicago): *the angel Gabriel, the archangel Michael; Holy Church / the Church; Holy Scripture, the Scriptures; Saint Paul; baptism; the apostle, the prophet, the pope, king, duke, archbishop* строчными без имени и в приложении (*Robert, king of Naples*; титул перед именем — с прописной: *Pope Gregory XIII*) — кроме антономасии (*the Apostle* = Павел, *the Prophet* = Давид или Исаия) и почётного *His Holiness*; жанры и периоды — *Old Comedy, New Comedy*;
    - **RU** — по своим правилам (правило 21), не меняется вслед за EN/FR.
 
+
+### И9. Решения владельца, этап 4а (23.12.2026)
+
+Правки: RU — `apply_fix.py` (`_work/enfr/align4a_ru.txt`), EN/FR — `post_<lang>.txt` партий (`_work/enfr/align4a_enfr.txt`, `distribute_extra.py --post`). Решение по неоднозначному месту — одно во всех трёх языках, с пометой °, где итальянский допускает два чтения.
+
+1. **targa** (r55, нарисована посреди щита и несёт девиз) — *табличка / tablet / tablette*, с пометой; как предмет-щит (r356) — *щит / targe / targe*.
+2. **liguro** (r411, «vna lucertola, ouero vn liguro») — *ящер / saurian / saurien*, с пометой: вероятно, исп. *lagarto* (кайман); на гравюре ящерица, похожая на крокодила.
+3. **«in grembo dalla sinistra mano»** (r388) — *с левой стороны / on the left side / du côté gauche*, с пометой: можно понять и «левой рукой».
+4. **tavola живописца** (r496) — доска для живописи: *доска / panel / panneau*, не палитра.
+5. **mazza** — *палица / club / massue* во всех местах книги (r229, r230, r371 — «как у Геркулеса»; r574); *claua* — *дубина / club / massue*.
+6. **Бог в речи язычников** (r195 «con l'istesso Dio») — строчными во всех языках: *богом / the god / au dieu*.
+7. **Солнце, луна как предмет в руке фигуры** (r94, r651; r638 уже так) — строчными во всех языках; светило, не олицетворённое, — тоже строчными.
+8. **EN-титулы:** прозвания-антономасии с прописной (*the Prince of the Apostles, the Seraphic Father, the Apostle, the Prophet*); должность без имени и в приложении — строчными (*king of France, Henry II, king of France; the cardinal of Ferrara; general of the fleet; the supreme Roman pontiff*); титул перед именем — с прописной (*the Emperor Charles V, Pope Gregory XIII*).
+9. **Олицетворения, где все три языка согласны на строчной** в цитатах и рассуждениях (r654 у Клавдиана, r641, r649) — оставлены как есть.
