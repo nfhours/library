@@ -1,0 +1,37 @@
+{
+ "id": "r540",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "what": "Красивая женщина, богато одетая, с благородным головным убором, весёлая и приятная на вид, со скипетром в правой руке и с книгой в левой, с написанными по краю одежды словами «Ornatus persuasiq;» («Украшение и убеждение»), с румяным цветом лица",
+   "meaning": "Её изображают красивой, благородной и приятной, потому что нет человека столь грубого, чтобы он не ощущал сладость искусного рассуждения в устах красноречивого; книга показывает, что это искусство изучается усердием, поскольку никто не получает его в совершенстве как дар природы; слова «Ornatus» и «persuasio» учат обязанности ритора — наставлять других говорить подобающим образом, чтобы убеждать; скипетр — знак того, что Риторика — царица душ: она подстёгивает, сдерживает и склоняет их так, как ей больше нравится",
+   "what_en": "A beautiful woman, richly dressed, with a noble headdress, cheerful and pleasant in appearance, with a sceptre in her right hand and a book in her left, with the words “Ornatus persuasiq;” (“Ornament and persuasion”) written on the hem of her dress, with a ruddy colour of the face",
+   "meaning_en": "She is depicted beautiful, noble and pleasant because there is no man so rustic that he does not feel the sweetness of an artful speech in the mouth of an eloquent person; the book shows that this art is learned by study, since no one has it in perfection as a gift of nature; the words “Ornatus” and “persuasio” teach the office of the rhetorician, which is to instruct others to speak fittingly in order to persuade; the sceptre is a sign that Rhetoric is queen of souls, and spurs them on, reins them in and bends them in the way that pleases her most",
+   "what_frtrans": "Une belle femme, richement vêtue, avec une noble coiffure, joyeuse et aimable d'aspect, avec un sceptre dans la main droite et un livre dans la gauche, avec ces paroles écrites sur le bord de son vêtement : « Ornatus persuasiq ; » (« L'ornement et la persuasion »), avec la couleur du visage rubiconde",
+   "meaning_frtrans": "On la représente belle, noble et aimable parce qu'il n'est pas d'homme si rustique qu'il ne sente la douceur d'un discours artificieux dans la bouche d'une personne éloquente ; le livre montre que cet art s'apprend par l'étude, car nul ne l'a en perfection par un don de la nature ; les paroles « Ornatus » et « persuasio » enseignent la charge du rhéteur, qui est d'instruire autrui à parler convenablement pour persuader ; le sceptre est le signe que la Rhétorique est la reine des âmes, et qu'elle les éperonne, les retient et les plie de la manière qui lui plaît le plus"
+  },
+  {
+   "src_par": [
+    8
+   ],
+   "what": "Женщина с правой рукой открытой и вытянутой, а с левой сжатой и собранной",
+   "meaning": "Намёк на изречение философа Зенона, рассказанное в другом месте",
+   "what_en": "A woman with her right hand open and outstretched, and her left closed and drawn in",
+   "meaning_en": "An allusion to the saying of the philosopher Zeno, recounted elsewhere",
+   "what_frtrans": "Une femme avec la main droite ouverte et étendue, et la gauche fermée et repliée",
+   "meaning_frtrans": "Allusion à la sentence du philosophe Zénon rapportée en un autre lieu"
+  }
+ ],
+ "motifs": [
+  "sceptre",
+  "book"
+ ],
+ "proposals": [],
+ "notes": "Сомнительно: «persuasiq;» прочитано как persuasio-que (отмечено в комплекте)."
+}

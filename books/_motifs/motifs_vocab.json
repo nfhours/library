@@ -7993,6 +7993,34 @@
    "category": "животное",
    "parent": null,
    "children": []
+  },
+  {
+   "id": "chest",
+   "ru": "сундук",
+   "en": "chest",
+   "fr": "coffre",
+   "category": "предмет",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "ларь"
+    ]
+   }
+  },
+  {
+   "id": "shears",
+   "ru": "ножницы",
+   "en": "shears",
+   "fr": "ciseaux",
+   "category": "предмет",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "пара ножниц"
+    ]
+   }
   }
  ]
 }

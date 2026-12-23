@@ -81,3 +81,5 @@
 | b16 | r454 | en [8] | because of these two animals, as soon as | because, of these two animals, as soon as | perche di questi due animali subito che l'uno vede l'altro: «потому что из этих двух животных…»; без запятой читается «из-за этих двух животных», фраза распадается | внесено |
 | b16 | r467 | en [2] | sits on horseback upon a reed | sits astride a reed | «à cavallo sopra una canna» — верхом на тростнике; on horseback означает «на лошади» | внесено |
 | b17 | r485 | fr [5] | Bien qu'il s'enracine, le lierre ne perd pas la vigueur, et bien qu'on fasse diligence, fait pourtant | S'il s'enracine bien, il ne perd pas la vigueur, et bien qu'on fasse diligence, il fait pourtant | «se bene si radica, non perde il vigore»: «если хорошо укореняется», как в RU и EN; уступка лишает фразу смысла; у «fait» нет подлежащего | внесено |
+| b18 | r516 | ru [8] | с золотым шлемом | с позолоченным шлемом | elmo dorato — позолоченный (EN gilded, FR doré; в r338 так же) | внесено |
+| b18 | r516 | ru [11] | Золотой шлем | Позолоченный шлем | то же | внесено |

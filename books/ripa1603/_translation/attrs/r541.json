@@ -1,0 +1,40 @@
+{
+ "id": "r541",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Старуха, слепая, одетая в золотую ткань",
+   "meaning": "Слепой Богатство изображает Аристофан, потому что оно по большей части идёт в дома малодостойных людей, а также потому, что оно делает людей слепыми к познанию добра ложным лучом, не давая увидеть истинный свет добродетели; старой — потому что оно старит одних мыслью о его приобретении, других страхом потерять его; одежда из золота показывает, что богатства — внешние блага и не служат внутреннему покою и отдыху человека",
+   "what_en": "An old woman, blind, and dressed in cloth of gold",
+   "meaning_en": "Aristophanes depicts Wealth as blind because for the most part she goes to the houses of men of little merit, and also because she makes men blind to the knowledge of the good with a false ray, without letting them see the true light of virtue; she is depicted old because she makes some grow old with the thought of acquiring her, and others with the fear of losing her; the garment of gold shows that riches are external goods and do not contribute to the inner quiet and the repose of man",
+   "what_frtrans": "Une vieille femme, aveugle et vêtue de drap d'or",
+   "meaning_frtrans": "Aristophane représente aveugle la Richesse parce que le plus souvent elle va chez des hommes peu méritants, et aussi parce qu'elle rend les hommes aveugles à la connaissance du bien par un faux rayon, sans leur laisser voir la vraie lumière de la vertu ; on la représente vieille parce qu'elle fait vieillir certains par la pensée de l'acquérir, d'autres par la crainte de la perdre ; le vêtement d'or montre que les richesses sont des biens extérieurs et qu'elles ne servent pas à la quiétude intérieure ni au repos de l'homme"
+  },
+  {
+   "src_par": [
+    6,
+    7,
+    8
+   ],
+   "what": "Женщина в царском одеянии, расшитом разными очень дорогими драгоценными камнями, с императорским венцом в правой руке и со скипетром в левой, с золотым сосудом у ног",
+   "meaning": "Венец в руке, скипетр и сосуд у ног показывают, что первое и главное богатство — владеть волей людей, как делают короли; второе — деньги",
+   "what_en": "A woman in royal dress embroidered with various jewels of great value, with an imperial crown in her right hand and a sceptre in her left, with a golden vase at her feet",
+   "meaning_en": "The crown in her hand, the sceptre and the vase at her feet show that the first and principal wealth is to possess the will of men, as kings do; the second is money",
+   "what_frtrans": "Une femme en habit royal brodé de diverses pierreries de grand prix, avec une couronne impériale dans la main droite et un sceptre dans la gauche, avec un vase d'or à ses pieds",
+   "meaning_frtrans": "La couronne dans la main, le sceptre et le vase aux pieds montrent que la première et principale richesse est de posséder la volonté des hommes, comme le font les rois ; la seconde est l'argent"
+  }
+ ],
+ "motifs": [
+  "blind",
+  "jewel",
+  "crown",
+  "sceptre",
+  "vessel"
+ ],
+ "proposals": [],
+ "notes": "Золото как ткань — не мотив."
+}

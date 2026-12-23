@@ -1,0 +1,53 @@
+{
+ "id": "r519",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Женщина, одетая в белое, с горностаем в правой руке и с лицом, закрытым покрывалом",
+   "meaning": "Белая одежда и горностай — потому что всякий грех — пятно на душе, но собственно запятнанными и нечистыми люди называются, кажется, только от любовных дел; горностай настолько чистоплотен, что, будучи заперт в нечистом месте, откуда не может выйти не запачкавшись, предпочитает умереть, чем потерять хоть в чём-либо свою белизну; закрытое покрывалом лицо означает скромность и целомудрие, и обычай покрывать голову ради целомудрия начался с памяти о Пенелопе",
+   "what_en": "A woman dressed in white, with an ermine in her right hand and her face veiled",
+   "meaning_en": "The white dress and the ermine, because every sin is a stain of the soul, but properly it seems that men are said to be stained and unclean only by venereal things; the ermine is an animal so clean that, if shut in some place of filth such that it cannot leave without soiling itself, it chooses rather to die than to lose its whiteness in any part; the veiled face signifies modesty and chastity, and the custom of veiling the head for chastity began from the memory of Penelope",
+   "what_frtrans": "Une femme vêtue de blanc, avec une hermine dans la main droite et le visage voilé",
+   "meaning_frtrans": "Le vêtement blanc et l'hermine, parce que tout péché est une tache de l'âme, mais que, semble-t-il, les hommes ne sont proprement dits tachés et impurs que par les choses vénériennes ; l'hermine est un animal si net que, enfermé en quelque lieu d'immondices, de sorte qu'il ne puisse en sortir sans se salir, il choisit plutôt de mourir que de perdre en aucune partie sa blancheur ; le visage voilé signifie la modestie et la pudicité, et l'usage de voiler la tête à la pudicité commença du souvenir de Pénélope"
+  },
+  {
+   "src_par": [
+    6,
+    7
+   ],
+   "what": "Девочка, одетая в зелёное, с горностаем в руке, у которого на шее ошейник из золота и топазов",
+   "meaning": "Зелёная одежда означает, что целомудрие имеет целью надежду на вещи, обещанные ему в награду Христом, Господом нашим",
+   "what_en": "A girl dressed in green, with an ermine in her hand, which has round its neck a gold collar and topazes",
+   "meaning_en": "The green dress signifies that chastity has as its end the hope of the things promised to it in reward by Christ our Lord",
+   "what_frtrans": "Une fillette vêtue de vert, avec une hermine à la main, qui a au cou un collier d'or et de topazes",
+   "meaning_frtrans": "Le vêtement vert signifie que la pudicité a pour fin l'espérance des choses qui lui sont promises en récompense par le Christ Notre-Seigneur"
+  },
+  {
+   "src_par": [
+    9,
+    10,
+    11
+   ],
+   "what": "Женщина с прозрачным покрывалом, которое закрывает ей лицо, в длинной и строгой одежде; держащая левой рукой край мантии, а правой готовая взять горлицу, которая небольшим движением показывает, что летит к ней; под правой ногой черепаха",
+   "meaning": "Черепаха обозначает, что женщины целомудренные и чистые должны как можно больше оставаться в своих домах и редко ходить в места общественные и людные; горлица, потеряв подругу, как пишут, всё оставшееся ей время живёт целомудреннейшей, и потому она ставится как знак целомудрия; покрывалом дают понять, насколько женщина целомудренная и чистая должна пренебрегать украшением своей особы",
+   "what_en": "A woman with a transparent veil that covers her face, in a long and grave dress; holding a corner of her mantle with her left hand, and with her right in the act of taking a turtle dove, which seems to fly towards her with a slight movement; under her right foot a tortoise",
+   "meaning_en": "The tortoise denotes that chaste and modest women should stay as much as they can in their own houses and rarely go to public and frequented places; the turtle dove, having lost her mate, according to what they write, remains most chaste for all the time that is left to her to live, and so she is placed as a sign of chastity; by the veil it is given to understand how much the chaste and modest woman should despise the adornment of her person",
+   "what_frtrans": "Une femme avec un voile transparent qui lui couvre le visage, avec un vêtement long et grave ; tenant de la main gauche un pan du manteau, et de la droite dans l'attitude de saisir une tourterelle, qui, par un léger mouvement, semble voler vers elle ; sous le pied droit une tortue",
+   "meaning_frtrans": "La tortue signifie que les femmes pudiques et chastes doivent rester autant qu'elles peuvent dans leurs maisons, et aller rarement dans les lieux publics et fréquentés ; la tourterelle, ayant perdu sa compagne, selon ce qu'on écrit, reste très chaste tout le temps qui lui reste à vivre, c'est pourquoi on la met pour signe de pudicité ; par le voile on donne à entendre combien la femme chaste et pudique doit mépriser la parure de sa personne"
+  }
+ ],
+ "motifs": [
+  "ermine",
+  "veil",
+  "jewel",
+  "mantle",
+  "turtledove",
+  "tortoise"
+ ],
+ "proposals": [],
+ "notes": "jewel: топазы только на ошейнике горностая [6]"
+}

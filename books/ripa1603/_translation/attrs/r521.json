@@ -1,0 +1,40 @@
+{
+ "id": "r521",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Сияющая женщина, стоящая на колесе, с рулём рядом; в правой руке мерный локоть, в левой узда",
+   "meaning": "В тексте не толкуется",
+   "what_en": "A radiant woman standing upright on a wheel, with a rudder beside her; in her right hand a measuring ell, in her left a bridle",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Une femme resplendissante, debout sur une roue, avec un gouvernail à côté ; dans la main droite une aune, dans la gauche un frein",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "what": "Женщина, одетая в белое, крылатая; в правой руке мерный шаг, или мерная палка, в левой узда",
+   "meaning": "Эта фигура представляет богиню Немесиду, потому о ней говорят, что она дочь Справедливости, и одета она в белое по сказанной причине; крылья показывают быстроту и скорость, с какой следует наказывать злодеев и награждать достойных; узда и мерный шаг означают, что она сдерживает языки и злые дела, соразмеряя так, чтобы ни наказание, ни вина не превышали чрезмерно, но чтобы вместе сохраняли подобающую меру и соразмерность, как в древнем законе: око за око, нога за ногу и жизнь за жизнь",
+   "what_en": "A woman dressed in white and winged; in her right hand a pace, or measuring rod, and in her left a bridle",
+   "meaning_en": "This figure is represented as the goddess Nemesis, and so she is said to be the daughter of Justice, and she is dressed in white for the reason stated; the wings show the speed and promptness that must be employed in punishing the wicked and in rewarding the deserving; the bridle and the measuring pace signify that she curbs tongues and evil deeds, measuring the manner so that neither the penalty nor the fault exceeds the other excessively, but they keep together a fitting measure and proportion, as in the old law: an eye for an eye, a foot for a foot, and a life for a life",
+   "what_frtrans": "Une femme vêtue de blanc et ailée ; dans la main droite un pas, ou bâton à mesurer, et dans la gauche un frein",
+   "meaning_frtrans": "On représente cette figure comme la déesse Némésis, d'où l'on dit qu'elle est fille de la Justice, et on la vêt de blanc pour la raison dite ; les ailes montrent la vitesse et la promptitude qu'on doit employer à punir les méchants et à récompenser les méritants ; le frein et le pas à mesurer signifient qu'elle retient les langues et les mauvaises œuvres, en mesurant de manière que ni la peine ni la faute ne dépassent excessivement la mesure, mais qu'elles gardent ensemble une mesure et une proportion convenables, comme dans l'ancienne loi : œil pour œil, pied pour pied et vie pour vie"
+  }
+ ],
+ "motifs": [
+  "wheel",
+  "rudder",
+  "ruler",
+  "bridle",
+  "wing",
+  "nemesis"
+ ],
+ "proposals": [],
+ "notes": "var.1 «в правой мерный локоть, в левой узда»: по итальянскому в тексте помечено сомнительное (destra дважды), в переводе принято «в левой» — переведено так; ruler = мерный локоть/шаг (мера длины)."
+}

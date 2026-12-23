@@ -1,0 +1,41 @@
+{
+ "id": "r526",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Женщина, стоящая на основании кубической формы, с отвесом в правой руке",
+   "meaning": "Кубическая фигура означает землю, которая с трудом приходит в движение, так как находится на своём собственном месте; куб означает покой и отдых, потому что одинаково устойчиво стоит при любом положении; отвес показывает, что покой и отдых всех вещей — их цель и совершенство: человек обретает покой, когда движения его мысли и поступков упорядочены и направлены к иной жизни, как отвес, который висит прямо, чтобы достичь места своего покоя",
+   "what_en": "A woman standing upon a base of cubic shape, with a plumb line in her right hand",
+   "meaning_en": "The cubic figure signifies the earth, which moves with difficulty because it is in its own proper place; the cube signifies quiet and rest, being equally settled in every position; the plumb line shows that the quiet and rest of all things is their end and perfection: man is quiet when the movements of his thought and of his actions are regulated and directed to the other life, like the plumb line, which hangs straight in order to reach the place of its quiet",
+   "what_frtrans": "Une femme debout sur une base de forme cubique, avec un fil à plomb dans la main droite",
+   "meaning_frtrans": "Le cube signifie la terre, qui se meut difficilement parce qu'elle est dans son lieu propre ; le cube signifie repos et quiétude, puisqu'il est posé également de toutes les façons ; le fil à plomb montre que le repos et la quiétude de toutes choses sont leur fin et leur perfection : l'homme se repose lorsque les mouvements de sa pensée et de ses actions sont réglés et dirigés vers l'autre vie, comme le fil à plomb, qui pend droit pour arriver au lieu de son repos"
+  },
+  {
+   "src_par": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "what": "Женщина строгого и почтенного вида, одетая в чёрное, с каким-нибудь знаком религии при себе; на головном уборе у неё гнездо, в котором аист, совсем облезлый от старости, отдыхающий в гнезде и питаемый заботой детей",
+   "meaning": "Религиозное одеяние — потому что только ради религии стоит оставить всякий другой интерес; строгий и почтенный вид — потому что такому образу жизни нужны здравый рассудок и твёрдое намерение, заметные в выражении лица и в складе тела; чёрная одежда показывает твёрдость мыслей и покой ума, а ещё — что человек, заботящийся о собственном покое, остаётся неизвестным миру; аист учит, что в старости прежде всего следует добиваться того малого покоя, какой можно найти, когда, утомлённые земным и бренным, мы стремимся к небесному и вечному",
+   "what_en": "A woman of grave and venerable aspect, dressed in black, with some sign of religion about her; upon her headdress a nest, in which a stork, completely bare of feathers through old age, resting in the nest and fed by the piety of its children",
+   "meaning_en": "The religious dress, because religion alone deserves that every other interest be set aside; the grave and venerable aspect, because such a kind of life needs sound judgement and firm purpose, noted in the look of the face and in the composition of the body; the black garment shows firmness of thoughts and quiet of the mind, and also that the man who attends to his own quiet is obscure in the eyes of the world; the stork teaches that in old age above all we should seek that little quiet which can be found, when, weary of earthly and perishable things, we aspire to heavenly and everlasting ones",
+   "what_frtrans": "Une femme d'aspect grave et vénérable, vêtue de noir, avec quelque signe de religion sur elle ; sur sa coiffure un nid, dans lequel une cigogne toute déplumée par la vieillesse, qui se repose dans le nid et est nourrie par la piété de ses enfants",
+   "meaning_frtrans": "L'habit religieux, parce que la religion seule mérite qu'on laisse de côté tout autre intérêt ; l'aspect grave et vénérable, parce que cette sorte de vie a besoin d'un jugement entier et d'une intention ferme, remarquée dans l'aspect du visage et dans la composition du corps ; le vêtement noir montre la fermeté des pensées et le repos de l'esprit, et encore que l'homme qui s'applique à son propre repos est obscur aux yeux du monde ; la cigogne apprend que c'est surtout dans la vieillesse qu'on doit rechercher ce peu de repos qu'on peut trouver, quand, las des choses terrestres et caduques, nous aspirons aux choses célestes et perpétuelles"
+  }
+ ],
+ "motifs": [
+  "plumb-line",
+  "cube",
+  "nest",
+  "stork"
+ ],
+ "proposals": [],
+ "notes": "Религиозный знак не назван предметом, мотив не ставился."
+}

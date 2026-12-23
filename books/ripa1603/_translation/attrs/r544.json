@@ -1,0 +1,43 @@
+{
+ "id": "r544",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "what": "Старуха, одетая в простое, короткое одеяние без всякого украшения, с садовым ножом или парой ножниц в правой руке и с раскрытой книгой в левой, в которой написаны слова: «Pereunt discrimine nullo. Ammissæ leges» («Гибнут без всякого различия / утраченные законы»)",
+   "meaning": "Её изображают старой, потому что этому возрасту больше подобает исправлять других и править ими; простое и короткое одеяние — потому что богато украшенные одеяния знак излишества, а порой и распущенных нравов; садовый нож — ясный знак исправления: как им срезают разросшиеся ветви деревьев, так исправление устраняет злоупотребления людей, зашедших дальше, чем допускают законы; то же — ножницы, которые срезают излишнее; книга означает законы и установления, по которым следует жить и исправлять нарушителей; слова Лукана — что законы, утраченные для тех, кто их не соблюдает, всё же не погибают; посредством книги оставленные законы возвращаются к древнему употреблению",
+   "what_en": "An old woman, dressed in a simple, short dress without any ornament, with a pruning-knife or a pair of shears in her right hand and an open book in her left, in which the words are written: “Pereunt discrimine nullo. Ammissæ leges” (“They perish without any distinction / the laws that are lost”)",
+   "meaning_en": "She is depicted old because this age is more fitting to reform and to govern others; the simple and short dress, because richly trimmed dresses are a mark of superfluity and sometimes also of licentious habits; the pruning-knife is a clear signification of reformation: as trees whose branches have grown superfluously are cut with it, so reformation removes the abuses of men who have run further than the laws allow; the same can be said of the shears, which cut away superfluities; the book denotes the laws and constitutions according to which one must live and reform transgressors; the words of Lucan show that the laws, though lost for those who do not observe them, do not perish; through the book the neglected laws are brought back to ancient use",
+   "what_frtrans": "Une vieille femme, vêtue d'un habit simple, court et sans aucun ornement, avec une serpette ou une paire de ciseaux dans la main droite et un livre ouvert dans la gauche, où sont écrites les paroles : « Pereunt discrimine nullo. Ammissæ leges » (« Elles périssent sans aucune distinction, / les lois perdues »)",
+   "meaning_frtrans": "On la représente vieille parce que cet âge convient davantage à réformer autrui et à le diriger ; l'habit simple et court, parce que les habits richement garnis sont une marque de superfluité et parfois aussi de mœurs licencieuses ; la serpette est un signe clair de réforme : de même qu'on réforme avec elle les arbres dont les branches ont crû avec excès, de même la réforme ôte les abus des hommes qui sont allés plus loin que les lois ne le permettent ; il en va de même des ciseaux, qui coupent les superfluités ; le livre désigne les lois et les constitutions selon lesquelles on doit vivre et réformer les transgresseurs ; les paroles de Lucain montrent que les lois, bien que perdues pour ceux qui ne les observent pas, ne périssent pourtant pas ; par le livre on ramène à l'usage ancien les lois laissées de côté"
+  },
+  {
+   "src_par": [
+    11,
+    12
+   ],
+   "what": "Старая матрона, одетая в строгое, но простое одеяние без всякого украшения, с плетью в правой руке и с раскрытой книгой в левой, с девизом «Argue» («Обличай») на одной странице и «Obsecra» («Умоляй») на другой",
+   "meaning": "Исправление достигается двумя главными средствами: увещеванием, показанным раскрытой книгой, и порицанием и наказанием, показанным плетью; оба лучше выражены двумя словами девиза, взятыми у святого Павла; если увещевания не хватает, можно прибегнуть к плети, смягчая строгость кротостью; изображена в возрасте матроны, потому что всё делается со зрелым размышлением",
+   "what_en": "An old matron, dressed in a grave but simple dress without any ornament, with a whip in her right hand and an open book in her left, with the motto “Argue” (“Rebuke”) on one page and “Obsecra” (“Entreat”) on the other",
+   "meaning_en": "Reformation is brought about by two principal means: exhorting, shown by the open book, and reproving and chastising, shown by the whip; both are better signified by the two words of the motto, taken from Saint Paul; if exhortation is not enough, one may come to the whip, tempering rigour with gentleness; she is depicted at the age of a matron because everything is done with mature counsel",
+   "what_frtrans": "Une vieille matrone, vêtue d'un habit grave, mais simple et sans aucun ornement, avec un fouet dans la main droite et un livre ouvert dans la gauche, avec la devise « Argue » (« Reprends ») sur une page et « Obsecra » (« Supplie ») sur l'autre",
+   "meaning_frtrans": "La réforme se fait par deux moyens principaux : l'exhortation, montrée par le livre ouvert, et la réprimande et le châtiment, montrés par le fouet ; les deux sont mieux signifiés par les deux mots de la devise tirés de saint Paul ; si l'exhortation ne suffit pas, on pourra en venir au fouet, en tempérant la rigueur par la douceur ; on la représente à l'âge de matrone parce que le tout se fait avec un conseil mûr"
+  }
+ ],
+ "motifs": [
+  "pruning-hook",
+  "shears",
+  "book",
+  "scourge"
+ ],
+ "proposals": [
+  "shears"
+ ],
+ "notes": "Эпиграмма [9] и Лукан — не варианты; roncietto = pruning-hook (садовый нож)."
+}

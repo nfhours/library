@@ -1,0 +1,21 @@
+{
+ "id": "r525",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Женщина, одетая в рыжевато-коричневое, с одиноким воробьём на голове",
+   "meaning": "Рыжевато-коричневое — потому что древние на похоронах и в своих несчастьях одевались в этот цвет; воробей — птица с меланхоличным и печальным пением",
+   "what_en": "A woman dressed in tawny, with a solitary sparrow on her head",
+   "meaning_en": "Tawny, because the ancients in funerals and in their adversities dressed in that colour; the sparrow, a bird with a melancholy and sad song",
+   "what_frtrans": "Une femme vêtue de tanné, avec un passereau solitaire sur la tête",
+   "meaning_frtrans": "Le tanné, parce que les anciens, dans les deuils et dans leurs adversités, se vêtaient de cette couleur ; le passereau, oiseau qui a un chant mélancolique et triste"
+  }
+ ],
+ "motifs": [
+  "sparrow"
+ ],
+ "proposals": [],
+ "notes": "«Passaro solitario» — в переводе «воробей» (сомнительное чтение отмечено в тексте); привязан sparrow."
+}

@@ -1,0 +1,105 @@
+{
+ "id": "r515",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "what": "Женщина с двумя головами наподобие Януса: одна голова увенчана венком из колосьев пшеницы, другая — венком из лозы с плодами; в одной руке два ключа, в другой руль",
+   "meaning": "Две головы — потому что никто не может быть предусмотрительным без знания прошлого и будущего времени; ключи показывают, что недостаточно предусматривать вещи, но нужно ещё действовать, чтобы быть совершенным в добродетельных поступках, и обозначают все вещи, которые служат орудиями действий, относящихся к земле, и открывают нам лабиринты, возведённые на трудностях человеческой жизни; руль показывает, что на море провидение применяется во многих случаях, чтобы приобрести богатство и славу, а нередко и только чтобы спасти жизнь, и что провидение правит рулём нас самих и даёт надежду нашей жизни, которая, словно корабль в открытом море, поднимается и сотрясается со всех сторон ветрами судьбы",
+   "what_en": "A woman with two heads like Janus, one head wreathed with ears of wheat and the other with vine with its fruit; in one hand two keys and in the other a rudder",
+   "meaning_en": "Two heads, since no man can be provident without knowledge of the time past and of the future; the keys show that it is not enough to provide for things, but one must also act in order to be perfect in virtuous deeds, and denote all the things that are instruments of the actions belonging to the earth, and open for us the labyrinths built upon the difficulty of human living; the rudder shows that at sea providence is employed on many occasions, to acquire riches and fame, and very often only to save one's life, and that providence steers the rudder of ourselves and gives hope to our life, which, as if it were a ship on the high sea, is lifted and shaken from every side by the winds of fortune",
+   "what_frtrans": "Une femme à deux têtes, à la ressemblance de Janus, une tête ceinte d'une guirlande d'épis de blé et l'autre de vigne avec son fruit ; dans une main deux clefs, dans l'autre un gouvernail",
+   "meaning_frtrans": "Deux têtes, car aucun homme ne peut être prévoyant sans la connaissance du temps passé et du futur ; les clefs montrent qu'il ne suffit pas de pourvoir aux choses, mais qu'il faut encore agir pour être parfait dans les actes vertueux, et désignent toutes les choses qui sont des instruments des actions appartenant à la terre, et nous ouvrent les labyrinthes bâtis sur la difficulté de la vie humaine ; le gouvernail montre qu'on emploie la providence sur mer en bien des occasions, pour acquérir richesses et renommée, et très souvent seulement pour sauver sa vie, et que la providence tient le gouvernail de nous-mêmes et donne espoir à notre vie, qui, comme un navire en haute mer, est soulevée et secouée de toutes parts par les vents de la fortune"
+  },
+  {
+   "src_par": [
+    7,
+    8
+   ],
+   "what": "На медали Проба: женщина, одетая в столу, со скипетром в правой руке и рогом изобилия в левой, с шаром у ног",
+   "meaning": "Провидение особенно присуще магистратам",
+   "what_en": "On the medal of Probus: a woman wearing a stola, with a sceptre in her right hand and a cornucopia in her left, with a globe at her feet",
+   "meaning_en": "Providence belongs particularly to magistrates",
+   "what_frtrans": "Sur la médaille de Probus : une femme vêtue d'une stola, avec un sceptre dans la main droite et une corne d'abondance dans la gauche, avec un globe à ses pieds",
+   "meaning_frtrans": "La providence appartient particulièrement aux magistrats"
+  },
+  {
+   "src_par": [
+    10,
+    11
+   ],
+   "what": "На медали Максимина: женщина с пучком колосьев пшеницы в правой руке и копьём в левой",
+   "meaning": "Разными предметами показывает то же, что сказано о другой: провидение особенно присуще магистратам",
+   "what_en": "On the medal of Maximinus: a woman with a bunch of ears of wheat in her right hand and a spear in her left",
+   "meaning_en": "With different things she shows the same as has been said of the other: providence belongs particularly to magistrates",
+   "what_frtrans": "Sur la médaille de Maximin : une femme avec une botte d'épis de blé dans la droite et une lance dans la gauche",
+   "meaning_frtrans": "Par diverses choses, elle montre la même chose que ce qui a été dit de l'autre : la providence appartient particulièrement aux magistrats"
+  },
+  {
+   "src_par": [
+    13
+   ],
+   "what": "На медали Тита: женщина с рулём и с шаром",
+   "meaning": "В тексте не толкуется",
+   "what_en": "On the medal of Titus: a woman with a rudder and a globe",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Sur la médaille de Titus : une femme avec un gouvernail et un globe",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    13
+   ],
+   "what": "На медали Флориана: женщина с шаром и с копьём",
+   "meaning": "В тексте не толкуется",
+   "what_en": "On a medal of Florianus: a woman with a globe and a spear",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Sur une médaille de Florien : une femme avec un globe et une lance",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    15
+   ],
+   "what": "На медали Элия Пертинакса: женщина, поднимающая обе руки к небу и словно со сложенными руками обращающаяся к звезде, с надписью «Prouidentia Deorum» («Провидение богов»)",
+   "meaning": "Провидение — непосредственно от Бога, который есть податель всех благ и знаток всех вещей; если Он не обеспечивает нас необходимым, наше провидение мало или вовсе ничего не стоит",
+   "what_en": "On the medal of Helvius Pertinax: a woman raising both arms towards heaven and turning, as if with joined hands, towards a star, with the inscription “Prouidentia Deorum” (“The providence of the gods”)",
+   "meaning_en": "Providence is immediately from God, who is the giver of all goods and the knower of all things; if He does not provide us with the things necessary, our providence is worth little or nothing",
+   "what_frtrans": "Sur la médaille de Pertinax : une femme levant les deux bras vers le ciel et se tournant, presque les mains jointes, vers une étoile, avec l'inscription « Prouidentia Deorum » (« La providence des dieux »)",
+   "meaning_frtrans": "La providence vient immédiatement de Dieu, qui est le dispensateur de tous les biens et le connaisseur de toutes choses ; s'Il ne nous pourvoit pas des choses nécessaires, notre providence ne vaut que peu ou rien"
+  },
+  {
+   "src_par": [
+    18
+   ],
+   "what": "На медали Бальбина: женщина с рогом изобилия в левой руке и дубиной в правой, с миром у ног, с надписями «Prouidentia Deorum» («Провидение богов») и «S. C.» («по постановлению Сената»)",
+   "meaning": "В тексте не толкуется",
+   "what_en": "On the medal of Balbinus: a woman with a cornucopia in her left hand and a club in her right, with the world at her feet, with the inscriptions “Prouidentia Deorum” (“The providence of the gods”) and “S. C.” (“by decree of the Senate”)",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Sur la médaille de Balbin : une femme avec une corne d'abondance dans la main gauche et une massue dans la droite, avec le monde à ses pieds, avec les inscriptions « Prouidentia Deorum » (« La providence des dieux ») et « S. C. » (« par décret du Sénat »)",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "two-heads",
+  "wheat-wreath",
+  "vine-wreath",
+  "key",
+  "rudder",
+  "sceptre",
+  "cornucopia",
+  "globe",
+  "ears-of-grain",
+  "spear",
+  "raised-hand",
+  "joined-hands",
+  "star",
+  "club"
+ ],
+ "proposals": [],
+ "notes": "raised-hand: подняты обе руки к небу [15]; толкование [16] отнесено к медали Пертинакса по положению в тексте, фраза оборвана"
+}

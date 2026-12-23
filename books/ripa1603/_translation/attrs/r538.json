@@ -1,0 +1,27 @@
+{
+ "id": "r538",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Женщина, которая считает деньги правой рукой на своей левой, а рядом с ней сундук и мешочек с деньгами",
+   "meaning": "Пересчитывание денег из одной руки в другую показывает, что тот, кто возмещает не своё добро, ничего не теряет, а умножает в себе самом достаток, располагая так заимодавца к щедрости; или же показывает, что возмещение должно быть добровольным и каждый должен делать его сам, без посредничества; сундук и мешочек — знак, что и малое, и многое следует возвращать их собственным хозяевам",
+   "what_en": "A woman who counts money with her right hand upon her left, and beside her a chest and a small bag of money",
+   "meaning_en": "Counting the money from one hand into the other shows that a person who makes restitution of goods not his own deprives himself of nothing but multiplies his own means, thus disposing the creditor to be generous towards him; or it shows that restitution must be free, and that everyone must make it of his own accord, without any other intermediary; the chest and the small bag are a sign that both little and much must be restored to the rightful owners",
+   "what_frtrans": "Une femme qui compte de l'argent avec la main droite sur sa gauche, et à côté d'elle un coffre et un petit sac d'argent",
+   "meaning_frtrans": "Compter l'argent d'une main dans l'autre montre que celui qui restitue le bien qui n'est pas à lui ne se prive de rien, mais multiplie plutôt en lui-même ses ressources, disposant ainsi le créancier à être libéral envers lui ; ou bien cela montre que la restitution doit être libre, et que chacun doit la faire de lui-même, sans autre intermédiaire ; le coffre et le petit sac indiquent que le peu comme le beaucoup doit être restitué à ses propres maîtres"
+  }
+ ],
+ "motifs": [
+  "coin",
+  "chest",
+  "purse"
+ ],
+ "proposals": [
+  "chest"
+ ],
+ "notes": "cassa — новый chest; в паре 1677 тот же предмет назван шкатулкой (casket)"
+}

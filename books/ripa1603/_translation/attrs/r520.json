@@ -1,0 +1,23 @@
+{
+ "id": "r520",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Младенец, одетый в разные цвета, верхом на тростнике",
+   "meaning": "Разнообразие цветов подходит детству, и тростник тоже, потому что и тот и другие показывают разнообразие и лёгкость",
+   "what_en": "An infant dressed in various colours, astride a reed",
+   "meaning_en": "The variety of colours suits childhood, and the reed too, because both show variety and lightness",
+   "what_frtrans": "Un petit enfant vêtu de diverses couleurs, à cheval sur un roseau",
+   "meaning_frtrans": "La variété des couleurs convient à l'enfance, et aussi le roseau, car celui-ci et celles-là montrent variété et légèreté"
+  }
+ ],
+ "motifs": [
+  "reed"
+ ],
+ "proposals": [],
+ "notes": ""
+}

@@ -1,0 +1,38 @@
+{
+ "id": "r511",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "Женщина с завешенными глазами, с улыбающимся лицом, с рогом изобилия в обеих руках, которым рассыпает золото и другие очень дорогие вещи",
+   "meaning": "Глаза завязаны, потому что она раздаёт блага без рассуждения тому, кто их не заслуживает, и оставляет без дара более достойных",
+   "what_en": "A woman with veiled eyes and a laughing face, with a cornucopia in both hands, with which she scatters gold and other things of great price",
+   "meaning_en": "The eyes are bandaged because she dispenses goods without judgement to those who do not deserve them, and neglects to give to the more worthy",
+   "what_frtrans": "Une femme aux yeux voilés, au visage rieur, avec une corne d'abondance dans les deux mains, avec laquelle elle répand de l'or et d'autres choses de grand prix",
+   "meaning_frtrans": "Les yeux sont bandés parce qu'elle distribue ses richesses sans jugement à qui ne les mérite pas, et omet de donner à de plus dignes"
+  },
+  {
+   "src_par": [
+    5
+   ],
+   "what": "Женщина распутная, богато одетая, с красивым головным убором, полным драгоценных камней, с мягкими волосами; у бока два больших кошеля с деньгами, из которых бросает прочь большую часть; рядом две гарпии, тайком крадущие у неё деньги",
+   "meaning": "Гарпии: те, кто находится возле расточительного человека, пока он занят выбрасыванием собственного достояния, встречают его приветливо и оказывают почтение, на что указывает женское лицо гарпии; но в намерении презирают его как человека, который унижает самого себя, и их намерение уподобляется остальному телу этого чудовища, которое уродливо и зловонно",
+   "what_en": "A lascivious woman, richly dressed, with a fine headdress full of jewels and with soft hair; beside her two large purses of money, of which she throws away a great part; two harpies, who secretly steal her money",
+   "meaning_en": "The harpies: those who stay close to the prodigal man, while he is busy throwing away his own means, put on a good face for him and pay him reverence, which the female face of the harpy denotes; but in their intention they despise him, as a man who debases himself, their intention being likened to the rest of the body of this monster, which is foul and stinking",
+   "what_frtrans": "Une femme lascive, richement vêtue, avec une belle coiffure ornée de pierreries, les cheveux mous ; à ses côtés deux grandes bourses d'argent, dont elle jette au loin une grande partie ; deux harpies, qui lui dérobent l'argent en cachette",
+   "meaning_frtrans": "Les harpies : ceux qui se tiennent auprès de l'homme prodigue, tandis qu'il s'occupe à jeter au loin ses propres biens, lui font bon visage et lui rendent hommage (ce que note le visage féminin de la harpie), mais le méprisent dans leur intention, comme un homme qui s'avilit lui-même ; leur intention est semblable au reste du corps de ce monstre, qui est laid et puant"
+  }
+ ],
+ "motifs": [
+  "blindfold",
+  "cornucopia",
+  "jewel",
+  "purse",
+  "coin",
+  "harpy"
+ ],
+ "proposals": [],
+ "notes": "var.1: «occhi velati» поставлен blindfold (дальше «bendato gl'occhi»); gold/деньги: coin сомнительно (деньги в кошелях, рассыпаемое золото не мотив); jewel — сомнительно (камни в головном уборе)."
+}

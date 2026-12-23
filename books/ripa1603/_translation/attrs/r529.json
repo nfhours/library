@@ -1,0 +1,35 @@
+{
+ "id": "r529",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "what": "Женщина, вооружённая панцирем, шлемом и кривой саблей, с передником синего цвета под доспехами, сплошь вышитым глазами и ушами, с прутом в правой руке, которым она словно наносит удар наотмашь справа по нескольким макам, самые большие из которых сломаны, а головки брошены на землю, и остаётся целым только стебель, с левой рукой, опёртой на голову льва, у ног которого лежит в стороне книга с надписью «IVS»",
+   "meaning": "Вооружённая — потому что человек, пользующийся таким интересом, желает, будь у него силы, всем овладеть оружием или иным средством; синяя одежда, затканная глазами и ушами, означает ревность, с которой хранят своё владычество: желание повсюду иметь глаза и уши соглядатаев; прут — знак, что этот интерес свойствен тому, кто имеет власть и господство; сломанные маки — тот, кто им пользуется, никогда не позволяет подняться человеку, который мог бы ему досаждать; лев подобен тем, кто ради государственного интереса стремится быть выше всех, и означает бдительную охрану, которую следует нести с мужеством; книга, отложенная в сторону, — что порой гражданское право откладывают ради общественной пользы",
+   "what_en": "A woman armed with a cuirass, helmet and scimitar, with an apron of blue colour under the armour, embroidered all over with eyes and ears, with a rod in her right hand with which she appears to deal a backhand blow on the right side to some poppies, the largest of which are broken, with their heads thrown to the ground, only the stem remaining whole, with her left hand resting upon the head of a lion, at whose feet a book is set aside, with the inscription “IVS”",
+   "meaning_en": "She is armed to show that the man who makes use of such reason wishes, if the forces were there, to dominate everything with arms or by other means; the blue garment woven with eyes and ears signifies the jealousy that he has for his dominion, wishing to have everywhere the eyes and ears of spies; the rod shows that this reason of state belongs to one who has dominion and lordship; the broken poppies signify that he who makes use of reason of state never lets anyone rise who could trouble him; the lion is like those who, for reasons of state, seek to be continually superior to all others, and denotes the vigilant guard kept with fortitude; the book set aside shows that sometimes civil law is set aside for public benefit",
+   "what_frtrans": "Une femme armée d'une cuirasse, d'un heaume et d'un cimeterre, avec un tablier de couleur bleue sous l'armure, tout brodé d'yeux et d'oreilles, avec une baguette dans la main droite, avec laquelle elle semble donner un revers du côté droit à quelques pavots, dont les plus grands sont rompus, leurs têtes jetées à terre, la tige seule restant entière, avec la main gauche appuyée sur la tête d'un lion, aux pieds duquel est un livre mis de côté, avec l'inscription « IVS »",
+   "meaning_frtrans": "Elle est armée pour montrer que l'homme qui se sert de cette raison veut, si ses forces le permettaient, tout dominer par les armes ou par quelque autre moyen ; le vêtement bleu tissé d'yeux et d'oreilles signifie la jalousie qu'elle a de sa domination : vouloir avoir partout des yeux et des oreilles d'espions ; la baguette montre que cette raison d'État est propre à celui qui a domination et seigneurie ; les pavots rompus signifient que celui qui se sert de la raison d'État ne laisse jamais s'élever personne qui puisse le molester ; le lion est semblable à ceux qui, par raison d'État, cherchent à être continuellement supérieurs à tous les autres, et marque la garde vigilante qu'on doit exercer avec force ; le livre mis de côté montre que parfois on met de côté le droit civil pour l'utilité publique"
+  }
+ ],
+ "motifs": [
+  "cuirass",
+  "helmet",
+  "scimitar",
+  "eye",
+  "ear",
+  "stick",
+  "poppy",
+  "lion",
+  "book"
+ ],
+ "proposals": [],
+ "notes": "bacchetta — stick (в паре 1677 — wand)"
+}
