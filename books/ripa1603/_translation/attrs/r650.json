@@ -1,0 +1,52 @@
+{
+ "id": "r650",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    4,
+    5,
+    6
+   ],
+   "what": "Женщина с лицом, обращённым к небу, с великим смирением и с лучом света, который, спускаясь, озаряет её, с поднятой и протянутой правой рукой, с опущенной и сжатой левой, с двумя маленькими крылышками на голове",
+   "meaning": "Крылья на голове означают возвышение разума, которое не позволяет мыслям опускаться к вещам тленным; смотрит на небо, откуда исходит озаряющий свет, потому что иметь душу, способную к созерцанию, — особый дар Божий; стоит со смирением, потому что Бог противится гордым, а смиренным даёт благодать; одна рука протянутая и поднятая, другая сжатая и опущенная показывают отрешённость ума в высоких помыслах о Небе и скупость в отношении низких земных желаний",
+   "what_en": "A woman with her face turned towards heaven, with great humility, and with a ray of splendour that descends and illuminates her, with her right hand raised and outstretched, her left lowered and closed, with two small wings on her head",
+   "meaning_en": "The wings on her head signify the elevation of the intellect, which does not let thoughts sink to corruptible things; she gazes at heaven, from where the splendour that illuminates her comes, because to have a soul suited to contemplation is a particular gift of God; she stands with humility, because God resists the proud and gives grace to the humble; the one hand outstretched and raised, and the other closed and lowered, show the release of the mind in the high thoughts of Heaven, and sparingness regarding low earthly desires",
+   "what_frtrans": "Une femme, le visage tourné vers le ciel, avec beaucoup d'humilité, et avec un rayon de splendeur qui, en descendant, l'illumine, avec la main droite haute et étendue, la gauche basse et fermée, avec deux petites ailes sur la tête",
+   "meaning_frtrans": "Les ailes sur la tête signifient l'élévation de l'entendement, qui ne laisse pas abaisser les pensées vers les choses corruptibles ; elle regarde le ciel, d'où sort la splendeur qui l'illumine, car avoir l'âme apte à la contemplation est un don particulier de Dieu ; elle se tient avec humilité, parce que Dieu résiste aux orgueilleux et fait grâce aux humbles ; la main étendue et haute et l'autre fermée et basse montrent le relâchement de l'esprit dans les hautes pensées du Ciel et la parcimonie à l'égard des basses envies terrestres"
+  },
+  {
+   "src_par": [
+    8
+   ],
+   "what": "Нагая женщина, которая протягивает одну руку, раскрытую, к Небу, а другой держит книгу, в которой написан девиз из псалма «Mihi adhærere Deo bonum est»",
+   "meaning": "В тексте не толкуется",
+   "what_en": "A naked woman who stretches out one open hand towards Heaven and with the other holds a book, in which is written the motto from the psalm “Mihi adhærere Deo bonum est”",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Une femme nue, qui tend une main ouverte vers le Ciel et tient de l'autre un livre, dans lequel est écrite la devise du psaume « Mihi adhærere Deo bonum est »",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    9
+   ],
+   "what": "Михеланджело: статуя Рахили, сестры Лии и дочери Лавана, со сложенными руками и одним согнутым коленом, лицом, кажется, вознесённая духом",
+   "meaning": "Статуя для созерцательной жизни",
+   "what_en": "Michelangelo: a statue of Rachel, the sister of Leah and daughter of Laban, with her hands joined and one knee bent, who with her face seems to be raised in spirit",
+   "meaning_en": "A statue for the contemplative life",
+   "what_frtrans": "Michel-Ange : une statue de Rachel, sœur de Léa et fille de Laban, avec les mains jointes et un genou plié, qui semble, au visage, élevée en esprit",
+   "meaning_frtrans": "Une statue pour la vie contemplative"
+  }
+ ],
+ "motifs": [
+  "raised-eyes",
+  "rays",
+  "raised-hand",
+  "wing",
+  "nudity",
+  "book",
+  "joined-hands"
+ ],
+ "proposals": [],
+ "notes": "raised-hand во 2-м варианте (рука к Небу) — сомнительно; колено согнуто — не kneeling"
+}

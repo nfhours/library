@@ -1,0 +1,25 @@
+{
+ "id": "r661",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Женщина, одетая в золотую одежду, с дубовой ветвью с желудями и листьями в одной руке, с другой рукой, лежащей на голове овцы, с венком из колосьев пшеницы на голове",
+   "meaning": "Золото обращается во все виды употребления и во всякого рода пользу, потому это показано в одежде; овца больше всего одевает и питает своим мясом и молоком; пшеница — самая полезная вещь, какую Бог создал для человека, потому женщина увенчана колосьями; дубовая ветвь с плодами означает то же, потому что, по мнению поэтов, в первые времена она спасала людей от голода",
+   "what_en": "A woman dressed in a golden garment, with an oak branch with acorns and leaves in one hand, with her other hand resting upon the head of a sheep, with a wreath of ears of wheat on her head",
+   "meaning_en": "Gold is changed into every use and every kind of utility, so it is made manifest in the garment; the sheep most clothes and nourishes us with its own flesh and milk; wheat is the most useful thing that God created for man, so she is crowned with its ears; the oak branch with its fruits denotes this same thing, for having saved men from hunger in the first times, according to the opinion of the poets",
+   "what_frtrans": "Une femme vêtue d'un vêtement d'or, avec un rameau de chêne avec les glands et avec les feuillages dans une main, avec l'autre main posée sur la tête d'une brebis, avec une guirlande d'épis de blé sur la tête",
+   "meaning_frtrans": "L'or se change pour tous les usages et pour toute sorte d'utilité, c'est pourquoi il se manifeste dans le vêtement ; la brebis nous revêt et nous nourrit le plus de sa chair et de son lait propre ; le blé est la chose la plus utile que Dieu ait créée pour l'homme, c'est pourquoi elle est couronnée de ses épis ; le rameau de chêne avec ses fruits dénote cette même chose, pour avoir sauvé de la faim les hommes aux premiers temps, selon l'opinion des poètes"
+  }
+ ],
+ "motifs": [
+  "oak-branch",
+  "sheep",
+  "wheat-wreath"
+ ],
+ "proposals": [],
+ "notes": "желуди — не отдельный мотив (fruit не ставлен); «овца» в meaning подставлена по фигуре (в тексте пропуск)"
+}

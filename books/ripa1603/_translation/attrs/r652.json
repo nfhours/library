@@ -1,0 +1,29 @@
+{
+ "id": "r652",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "what": "Сизиф, который никогда не перестаёт катить тяжёлый камень к вершине большой горы, откуда камень снова скатывается",
+   "meaning": "Фигура Сизифа означает, что жизнь смертных подчинена вечному беспокойству; гора — символ нашей жизни; вершина — покой и спокойствие, к которым стремится каждый; камень — усердие и труд, которые каждый берёт на себя, чтобы до неё добраться; по Ринальди, Сизиф — знак души, которая, пока она здесь, внизу, всегда стремится к какому-нибудь покою, и едва исполнит одно, как желает другого",
+   "what_en": "Sisyphus, who never ceases to roll a heavy stone towards the top of a great mountain, from which it falls back again",
+   "meaning_en": "The figure of Sisyphus signifies that the life of mortals is subject to a perpetual restlessness; the mountain is a symbol of our life; its summit denotes the rest and tranquillity to which everyone aspires; the stone is the effort and labour that each one undertakes in order to reach it; according to Rinaldi, Sisyphus is the signifier of the soul, which, while it is down here, always aspires to some rest, and no sooner has it accomplished one thing than it desires another",
+   "what_frtrans": "Sisyphe, qui ne cesse jamais de rouler vers le sommet d'une grande montagne une lourde pierre, laquelle retombe d'en haut",
+   "meaning_frtrans": "La figure de Sisyphe signifie que la vie des mortels est soumise à une perpétuelle inquiétude ; la montagne est le symbole de notre vie ; son sommet dénote le repos et la tranquillité auxquels chacun aspire ; la pierre est l'application et la peine que chacun prend pour pouvoir y parvenir ; selon Rinaldi, Sisyphe signifie l'âme, laquelle, tant qu'elle est ici-bas, aspire toujours à quelque repos, et à peine a-t-elle accompli une chose qu'elle en désire aussitôt une autre"
+  }
+ ],
+ "motifs": [
+  "sisyphus",
+  "stone",
+  "mountain"
+ ],
+ "proposals": [
+  "sisyphus"
+ ],
+ "notes": ""
+}

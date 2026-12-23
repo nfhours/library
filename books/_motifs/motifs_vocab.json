@@ -8141,6 +8141,61 @@
      "руины"
     ]
    }
+  },
+  {
+   "id": "holm-oak",
+   "ru": "каменный дуб",
+   "en": "holm oak",
+   "fr": "yeuse",
+   "category": "растение",
+   "parent": "oak",
+   "children": []
+  },
+  {
+   "id": "houseleek",
+   "ru": "вечноживущая трава",
+   "en": "houseleek",
+   "fr": "joubarbe",
+   "category": "растение",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "молодило"
+    ]
+   }
+  },
+  {
+   "id": "houseleek-wreath",
+   "ru": "венок из вечноживущей травы",
+   "en": "houseleek wreath",
+   "fr": "guirlande de joubarbe",
+   "category": "предмет",
+   "parent": "wreath",
+   "children": []
+  },
+  {
+   "id": "sisyphus",
+   "ru": "Сизиф",
+   "en": "Sisyphus",
+   "fr": "Sisyphe",
+   "category": "персонаж",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "palm-tree",
+   "ru": "пальма",
+   "en": "palm tree",
+   "fr": "palmier",
+   "category": "растение",
+   "parent": "tree",
+   "children": [],
+   "syn": {
+    "ru": [
+     "пальмовое дерево"
+    ]
+   }
   }
  ]
 }

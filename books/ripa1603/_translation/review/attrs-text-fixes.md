@@ -91,3 +91,7 @@
 | b20 | r597 | ru [3] | один старше другого | один больше другого | «vn maggior dell'altro»: в EN и FR — bigger, plus grand; RU расходился с ними | внесено |
 | b20 | r612 | en [2] | and in hastening the work | and of hastening the work | potente ad hauerne assai, & ad accelerar: capable of having … and of hastening; фраза не согласована | внесено |
 | b20 | r615 | ru [4] | Есть также три причины, которые устрашают людей, а именно: | Это также и те три причины, которые устрашают людей, а именно: | Sono ancora queste le tre cagioni: названное и есть три причины; EN и FR верны | внесено |
+| b22 | r652 | fr [5] | La pierre est l'étude et la peine | La pierre est l'application et la peine | studio здесь — усердие (RU «усердие», EN «effort»), а не учение | внесено |
+| b22 | r654 | fr [34] | placé près d'une palme | placé près d'un palmier | appresso ad vna palma: щит стоит у дерева; palme — ветвь | внесено |
+| b22 | r656 | en [6] | if she is weak and ignoble, or behind reason, if she is strong and of worth | if it is weak and ignoble, or behind reason, if it is strong and of worth | принятое чтение (RU, FR, помета): слабо чувство, силён разум, а не воля | внесено |
+| b22 | r660 | ru [2] | выплаченным за малую цену | оплаченным малой ценой | pagati con poco prezzo: серебро куплено дёшево, а не выплачено | внесено |

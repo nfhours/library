@@ -1,0 +1,25 @@
+{
+ "id": "r651",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "Женщина, стоящая ногами посередине колеса о шести спицах, которое находится на круглой плоскости, на пьедестале, устроенном так, что он не наклоняется ни на правую, ни на левую сторону, с солнцем в одной руке и луной в другой",
+   "meaning": "Жизнь неверна и переменчива; в луне и солнце показаны причины высшие, необходимые, а в колесе — низшие, случайные, то есть события, имеющие причину низшую и случайную, то есть судьбу, которую древние изображали с колесом как ту, что по своему желанию вращает положения и величия",
+   "what_en": "A woman standing with her feet in the middle of a wheel of six spokes, which lies on a round plane, upon a pedestal so formed that it leans neither to the right nor to the left, with the sun in one hand and the moon in the other",
+   "meaning_en": "Life is uncertain and changeable; the higher, necessary causes are shown in the moon and the sun, and the lower, accidental ones in the wheel, that is, the events that have a lower and accidental cause, that is, of fortune, who was depicted with the wheel by the ancients as one who turns states and greatnesses at her pleasure",
+   "what_frtrans": "Une femme qui se tient, les pieds au milieu d'une roue à six rayons, laquelle repose sur un plan rond, sur un piédestal formé de telle manière qu'il ne penche ni du côté droit ni du côté gauche, avec le soleil dans une main et la lune dans l'autre",
+   "meaning_frtrans": "La vie est incertaine et changeante ; on montre dans la lune et dans le soleil les causes supérieures nécessaires, et dans la roue les causes inférieures accidentelles, c'est-à-dire les événements qui ont une cause inférieure et accidentelle, c'est-à-dire de fortune, laquelle les anciens représentaient avec la roue, comme celle qui retournerait à son gré les états et les grandeurs"
+  }
+ ],
+ "motifs": [
+  "wheel",
+  "pedestal",
+  "sun",
+  "moon"
+ ],
+ "proposals": [],
+ "notes": "wheel: колесо фигуры, не колесницы"
+}

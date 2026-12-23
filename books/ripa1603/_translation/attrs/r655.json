@@ -1,0 +1,54 @@
+{
+ "id": "r655",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "На медали Веспасиана: крылатая женщина, стоящая на ростре корабля, с венцом в правой руке и пальмой в левой, с надписями «Victoria naualis» и «S. C.»",
+   "meaning": "В тексте не толкуется",
+   "what_en": "On the medal of Vespasian: a winged woman, standing upon a ship's rostrum, with a crown in her right hand and a palm in her left, with the inscriptions “Victoria naualis” and “S. C.”",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Sur la médaille de Vespasien : une femme ailée, debout sur un rostre de navire, avec une couronne dans la main droite et une palme dans la gauche, avec les inscriptions « Victoria naualis » et « S. C. »",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    5,
+    6
+   ],
+   "what": "Как изображена римлянами: победа на носу вражеского корабля или рядом с трофеем, где корабельные принадлежности, такие как рули, якоря, вёсла",
+   "meaning": "Так её называют морской победой; римляне, победив жителей Анция на Тибре, отрубили носы их кораблей и устроили на римском форуме помост, который назвали Ростры; изображать морскую победу хорошо и тем и другим способом",
+   "what_en": "As depicted by the Romans: victory upon an enemy prow, or standing beside a trophy where there are naval implements, such as rudders, anchors and oars",
+   "meaning_en": "She is then called naval victory; the Romans, having won a victory over the people of Antium on the Tiber, cut off the prows of their ships and made a platform in the Roman forum, which they called Rostra; it is well to depict naval victory in either manner",
+   "what_frtrans": "Telle que la représentaient les Romains : la victoire sur une proue de l'ennemi, ou à côté d'un trophée où se trouvent des instruments navals, comme des gouvernails, des ancres, des rames",
+   "meaning_frtrans": "On l'appelle alors victoire navale ; les Romains, ayant remporté la victoire sur ceux d'Antium sur le Tibre, coupèrent les proues de leurs navires et firent une tribune dans le Forum romain, qu'ils appelèrent Rostres ; de l'une et l'autre manière, il est bien de représenter la victoire navale"
+  },
+  {
+   "src_par": [
+    6
+   ],
+   "what": "На медалях Веспасиана: ростральная колонна",
+   "meaning": "Для морской победы",
+   "what_en": "On the medals of Vespasian: a rostral column",
+   "meaning_en": "For naval victory",
+   "what_frtrans": "Sur les médailles de Vespasien : une colonne rostrale",
+   "meaning_frtrans": "Pour la victoire navale"
+  }
+ ],
+ "motifs": [
+  "victoria",
+  "wing",
+  "rostrum",
+  "crown",
+  "palm-branch",
+  "trophy",
+  "rudder",
+  "anchor",
+  "oar",
+  "column"
+ ],
+ "proposals": [],
+ "notes": "колонна ростральная — column; сомнительно: «вражеский нос» = rostrum"
+}

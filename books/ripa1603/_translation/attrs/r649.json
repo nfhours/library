@@ -1,0 +1,49 @@
+{
+ "id": "r649",
+ "attrs": [
+  {
+   "src_par": [
+    3
+   ],
+   "what": "Деятельная жизнь с большой шляпой на голове и мотыгой на плече, с левой рукой, опирающейся на рукоять плуга, и рядом с несколькими орудиями земледелия",
+   "meaning": "Земледелие — самое необходимое из дел для сохранения человека, оно упражняет члены тела и отвлекает ум, и обычно держится среди сельских людей с омрачённым умом; потому одни эти орудия могут показать всё, что относится к неясному познанию тех вещей, к которым труд, подстёгнутый необходимостью, проложил путь столькими способами, сколькими различаются ремёсла и ручные занятия",
+   "what_en": "The active life with a large hat on her head and a hoe on her shoulder, with her left hand resting on the handle of a plough, and beside her some instruments of agriculture",
+   "meaning_en": "Agriculture is the most necessary activity for the preservation of man, through the exercise of the limbs and the distraction of the mind, and is ordinarily carried on among country people of dulled wits; these instruments alone can therefore show everything that belongs to an undefined knowledge of those things for which industry, spurred by necessity, has opened the way in as many ways as the arts and manual occupations are distinguished",
+   "what_frtrans": "La vie active avec un grand chapeau sur la tête et une houe sur l'épaule, la main gauche appuyée sur le manche d'une charrue, et avec, auprès d'elle, quelques instruments d'agriculture",
+   "meaning_frtrans": "L'agriculture est l'action la plus nécessaire pour la conservation de l'homme, par l'exercice des membres et la distraction de l'esprit, et elle se pratique d'ordinaire chez les gens de la campagne avec l'esprit obscurci ; ces seuls instruments pourront donc montrer tout ce qui appartient à une connaissance indistincte de ces choses auxquelles l'industrie, stimulée par la nécessité, a ouvert la voie de tant de manières, autant qu'on distingue d'arts et d'exercices manuels"
+  },
+  {
+   "src_par": [
+    4
+   ],
+   "what": "Михеланджело: Лия, дочь Лавана, на гробнице Юлия Второго, статуя с зеркалом в одной руке и венком из цветов в другой",
+   "meaning": "Зеркало — размышление, какое следует иметь о наших действиях; венок из цветов — добродетели, которые украшают нашу жизнь при жизни и делают её славной после смерти",
+   "what_en": "Michelangelo: Leah, the daughter of Laban, at the tomb of Julius II, a statue with a mirror in one hand and a wreath of flowers in the other",
+   "meaning_en": "The mirror is the consideration we ought to give to our actions; the wreath of flowers is the virtues that adorn our life in life and after death make it glorious",
+   "what_frtrans": "Michel-Ange : Léa, fille de Laban, au tombeau de Jules II, une statue avec un miroir dans une main et une guirlande de fleurs dans l'autre",
+   "meaning_frtrans": "Le miroir est la considération que nous devons avoir de nos actions ; la guirlande de fleurs, les vertus qui ornent notre vie pendant qu'elle dure et, après la mort, la rendent glorieuse"
+  },
+  {
+   "src_par": [
+    6
+   ],
+   "what": "Женщина с тазом и рукомойным кувшином, в позе человека, который наливает воду, с девизом из псалма «Fiducialiter agam, & non timebo»",
+   "meaning": "Действия следует совершать с умытыми руками, то есть без корысти, которая часто пятнает добрую славу, и с упованием на добрый исход по божественной благости; Бог так делает успешными исходы наших действий",
+   "what_en": "A woman with a basin and a ewer, in the act of pouring water, with the motto from the Psalm “Fiducialiter agam, & non timebo”",
+   "meaning_en": "Actions should be done with washed hands, that is, without self-interest, which often stains reputation, and with confidence of a good outcome through divine goodness; God thus prospers the outcomes of our actions",
+   "what_frtrans": "Une femme avec un bassin et une aiguière, en train de mettre de l'eau, avec la devise du Psaume « Fiducialiter agam, & non timebo »",
+   "meaning_frtrans": "On doit accomplir les actions les mains lavées, c'est-à-dire sans intérêt, lequel souille bien souvent la renommée, et avec confiance en une issue favorable par la bonté divine ; Dieu fait ainsi prospérer l'issue de nos actions"
+  }
+ ],
+ "motifs": [
+  "hat",
+  "hoe",
+  "plough",
+  "mirror",
+  "flower-wreath",
+  "basin",
+  "water"
+ ],
+ "proposals": [],
+ "notes": "в тексте 'mani leuate' — опечатка, принято 'умытыми' (как в переводе)"
+}

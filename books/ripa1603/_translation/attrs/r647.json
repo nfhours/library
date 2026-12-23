@@ -1,0 +1,42 @@
+{
+ "id": "r647",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Женщина, облачённая в прекрасные доспехи, с копьём в правой руке, со щитом на левой руке, на котором изображён каменный дуб, с навершием из лаврового растения, которому угрожает молния, но не поражает его, с девизом «Nec sorte, nec fato»",
+   "meaning": "Добродетель как воительницу, непрестанно сражающуюся с пороком, изображают вооружённой и с молнией, которая, по Плинию, при всей своей силе не может повредить лавру, так же как добродетель не может быть поражена никаким беспорядочным случаем; каменный дуб на щите — добродетель твёрдая и постоянная, потому что чем больше его обрубают, тем больше он даёт побегов и набирает силы, а чем больше его трясут, тем больше он растёт; так и добродетель проявляется прежде всего в скорбях и в трудах",
+   "what_en": "A woman covered in fine armour, with a spear in her right hand, with a shield on her left arm, on which is depicted a holm oak, with a crest of a laurel plant threatened but not struck by lightning, with the motto “Nec sorte, nec fato”",
+   "meaning_en": "Virtue, as a warrior who continually fights with vice, is depicted armed and with the lightning, which, according to Pliny, cannot with all its violence harm the laurel, just as virtue cannot be harmed by any disorderly accident; the holm oak on the shield is firm and constant virtue, because the more it is cut back, the more it sprouts and takes on vigour, and the more it is shaken, the more it grows; so virtue shows itself above all in tribulations and troubles",
+   "what_frtrans": "Une femme couverte d'une belle armure, avec la lance dans la main droite, avec le bouclier au bras gauche, à l'intérieur duquel est peinte une yeuse, avec pour cimier une plante de laurier menacée, mais non frappée par la foudre, avec la devise « Nec sorte, nec fato »",
+   "meaning_frtrans": "La vertu, comme guerrière qui combat continuellement le vice, est représentée armée et avec la foudre, laquelle, selon Pline, ne peut, avec toute sa violence, atteindre le laurier, de même que la vertu ne peut être atteinte par aucun accident désordonné ; l'yeuse sur le bouclier est une vertu ferme et constante, car plus on la taille, plus elle bourgeonne et prend de vigueur, et plus on la secoue, plus elle croît ; ainsi la vertu se découvre principalement dans les tribulations et dans les peines"
+  },
+  {
+   "src_par": [
+    5
+   ],
+   "what": "Рядом с ней дикобраз",
+   "meaning": "Дикобраз для защиты своей жизни не делает иных приготовлений, кроме того, что удаляется в самого себя и защищается самим собой, как добродетель сама собой защищается и на себя самое полагается, чтобы легко одолеть любое столкновение с несчастным случаем и с силами; на это намекал Гораций, говоря о том, чтобы укрыться в собственной добродетели",
+   "what_en": "Beside her, a porcupine",
+   "meaning_en": "The porcupine makes no other preparation to defend its life than to withdraw into itself and defend itself with itself, as virtue defends itself by itself and trusts in itself, in order to overcome easily every encounter with ill fortune and violence; Horace alluded to this when he spoke of hiding oneself in one's own virtue",
+   "what_frtrans": "À côté d'elle, un porc-épic",
+   "meaning_frtrans": "Le porc-épic ne fait pas d'autre préparatif pour défendre sa vie que de se retirer en lui-même et de se défendre par lui-même, comme la vertu se défend d'elle-même et se fie à elle-même pour surmonter aisément toute rencontre d'accident funeste et de forces ; Horace y faisait allusion en disant qu'il se cache dans sa propre vertu"
+  }
+ ],
+ "motifs": [
+  "armor",
+  "spear",
+  "shield",
+  "holm-oak",
+  "lightning",
+  "porcupine",
+  "laurel-tree"
+ ],
+ "proposals": [
+  "holm-oak"
+ ],
+ "notes": "cimier=навершие/crest, не мотив; armor по 'armata'"
+}

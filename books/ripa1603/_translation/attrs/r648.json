@@ -1,0 +1,32 @@
+{
+ "id": "r648",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "what": "Женщина, одетая в зелёное, с венком на голове из вечноживущей травы, с пучком той же травы в правой руке, на котором феникс, с чашей в левой руке, дающая пить мальчику",
+   "meaning": "Вечноживущая трава и зелёная одежда показывают зелень, то есть жизнь, которая поддерживает и умножает тепло, движение и всё прекрасное и доброе, и то, что в человеке нет блага, которое следовало бы ставить выше добродетели; феникс — долгая жизнь и вечность, потому что он обновляет сам себя; пьющий мальчик означает, что жизнь поддерживается пищей и состоянием тела",
+   "what_en": "A woman dressed in green, with a wreath of houseleek on her head, with a bunch of the same herb in her right hand, on which is a phoenix, with a cup in her left hand, giving a boy something to drink",
+   "meaning_en": "The ever-living herb and the green dress show greenness, that is, life, which maintains and increases the warmth, the movement, and all that is beautiful and good, and that in man there is no good that ought to be set before virtue; the phoenix is long life and eternity, since it renews itself; the boy who drinks signifies that life is maintained by nourishment and by disposition",
+   "what_frtrans": "Une femme vêtue de vert, avec sur la tête une guirlande de joubarbe, avec dans la main droite un bouquet de la même herbe sur lequel se trouve un phénix, avec une coupe dans la main gauche, donnant à boire à un jeune garçon",
+   "meaning_frtrans": "L'herbe toujours vivante et le vêtement vert montrent la verdeur, c'est-à-dire la vie, qui maintient et accroît la chaleur, le mouvement et tout ce qu'il y a de beau et de bon, et qu'il n'y a chez l'homme aucun bien qu'il faille préférer à la vertu ; le phénix est la longue vie et l'éternité, parce qu'il se renouvelle lui-même ; le jeune garçon qui boit signifie que la vie se maintient par les aliments et par la disposition"
+  }
+ ],
+ "motifs": [
+  "houseleek-wreath",
+  "houseleek",
+  "phoenix",
+  "cup",
+  "child"
+ ],
+ "proposals": [
+  "houseleek",
+  "houseleek-wreath"
+ ],
+ "notes": "child: мальчик — вторая фигура, которому дают пить; сомнительно"
+}
