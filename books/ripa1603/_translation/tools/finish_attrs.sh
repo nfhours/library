@@ -6,7 +6,7 @@ T=${0:A:h:h}; L=$T/../../..; R=~/Projects/ripa-1603; b=$1
 cd $T
 python3 tools/apply_attrs.py $b --dry > /dev/null
 python3 tools/add_motifs.py --accept $b ${=2}
-python3 tools/apply_attrs.py $b | tee ../_work/attrs/$b/apply.log | head -1
+python3 tools/apply_attrs.py $b | tee ../_work/attrs/$b/apply.log | grep "^b\|ВНИМ"
 python3 tools/prep_attrs.py $R   # обновить vocab.txt для следующих партий
 python3 tools/textfix.py $R $b ${=3}
 ids=($(python3 -c "import json;print(*[i for x in json.load(open('batches.json')) if x['batch']=='$b' for i in x['ids']])"))
@@ -15,7 +15,7 @@ python3 tools/build_attrs.py $R $ids | tail -1
 python3 tools/check_qm.py $R
 python3 - $b ../_work/attrs/$b/apply.log <<'P'
 import re,sys
-b,l=sys.argv[1],open(sys.argv[2],encoding='utf-8').readline(); d=eval(re.search(r'\{.*?\}',l)[0])
+b,l=sys.argv[1],open(sys.argv[2],encoding='utf-8').read(); d=eval(re.search(r"\{'ст'.*?\}",l)[0])
 p='PROGRESS_ATTRS.md'; s=[x for x in open(p,encoding='utf-8').read().rstrip('\n').split('\n') if not x.startswith(f'| {b} |')]
 s.append(f"| {b} | {d['ст']} | {d['вар']} | {d['none']} | {d['прав']} | готово |"); open(p,'w',encoding='utf-8').write('\n'.join(s)+'\n'); print(s[-1])
 P

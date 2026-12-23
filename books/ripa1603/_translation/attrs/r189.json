@@ -1,0 +1,29 @@
+{
+ "id": "r189",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "what": "Женщина с трубой в правой руке и с оливковой ветвью в левой, с золотой цепью на шее, к которой подвешено сердце, с белыми крыльями на плечах",
+   "meaning": "Труба — всеобщая молва, разносимая по ушам людей; оливковая ветвь — доброта молвы и искренность человека, прославленного знаменитыми делами; сердце, подвешенное на шее, — молва о достойном человеке (по Гораполлону); крылья белого цвета — чистота и быстрота доброй молвы",
+   "what_en": "A woman with a trumpet in her right hand and an olive branch in her left, with a gold chain round her neck, from which a heart hangs as a pendant, with white wings at her shoulders",
+   "meaning_en": "The trumpet — the universal cry spread through the ears of men; the olive branch — the goodness of fame and the sincerity of the man famous for illustrious deeds; the heart hanging at the neck — the fame of a good man (after Horapollo); the wings of white colour — the whiteness and the swiftness of good fame",
+   "what_frtrans": "Une femme avec une trompette dans la main droite et un rameau d'olivier dans la gauche, avec un collier d'or au cou auquel est suspendu un cœur, avec des ailes blanches aux épaules",
+   "meaning_frtrans": "La trompette — le cri universel répandu dans les oreilles des hommes ; le rameau d'olivier — la bonté de la renommée et la sincérité de l'homme célèbre par des œuvres illustres ; le cœur pendu au cou — la renommée d'un homme de bien (d'après Horapollon) ; les ailes de couleur blanche — la candeur et la rapidité de la bonne renommée"
+  }
+ ],
+ "motifs": [
+  "trumpet",
+  "olive-branch",
+  "chain",
+  "heart",
+  "wing"
+ ],
+ "proposals": [],
+ "notes": "collana d'oro = «золотая цепь» по переводу."
+}

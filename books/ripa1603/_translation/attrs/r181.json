@@ -1,0 +1,42 @@
+{
+ "id": "r181",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Девушка, не столь красивая, как та из золотого века, стоящая возле хижины, в серебряной одежде, украшенной красивой вышивкой, с головой, искусно убранной красивыми витками жемчуга, опирающаяся правой рукой на плуг, с пучком колосьев пшеницы в левой руке, в серебряных сапожках",
+   "meaning": "Меньшая красота, одежда и убор головы — отличие этого века от первого, золотого; плуг, колосья пшеницы и хижина — земледелие, начавшееся в серебряном веке, и жилище, которым в те времена начали пользоваться",
+   "what_en": "A girl, not as beautiful as the one of the golden age, standing beside a hut, in a silver dress adorned with some fine embroidery, with her head artfully arranged with beautiful coils of pearls, leaning with her right hand on a plough, with a bunch of ears of grain in her left hand, in silver buskins",
+   "meaning_en": "Her lesser beauty, the dress and the arrangement of the head — the difference of this age from the first, the golden age; the plough, the ears of grain and the hut — the cultivation that began in the silver age, and the dwelling that they began to use in those times",
+   "what_frtrans": "Une jeune fille, pas aussi belle que celle de l'âge d'or, se tenant près d'une cabane, vêtue d'argent, le vêtement orné de quelque belle broderie, la tête savamment coiffée de beaux rangs de perles, s'appuyant de la main droite sur une charrue, avec un bouquet d'épis de blé dans la main gauche, en brodequins d'argent",
+   "meaning_frtrans": "Sa moindre beauté, le vêtement et la coiffure de la tête — la différence de cet âge avec le premier, l'âge d'or ; la charrue, les épis de blé et la cabane — la culture, qui commença dans l'âge d'argent, et l'habitation, que l'on commença en ces temps à utiliser"
+  },
+  {
+   "src_par": [
+    6
+   ],
+   "what": "Женщина, одетая в серебро, с прекраснейшими украшениями из жемчуга и серебряными покрывалами, с головой, убранной с великой изысканностью, в серебряных сапожках, с парой хлебов в одной из рук",
+   "meaning": "В тексте не толкуется",
+   "what_en": "A woman dressed in silver, with very beautiful ornaments of pearls and silver veils, her head adorned with great charm, in silver buskins, with a pair of loaves of bread in one of her hands",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Une femme vêtue d'argent, avec de très beaux ornements de perles et des voiles d'argent, la tête ornée avec grande grâce, en brodequins d'argent, avec une paire de pains dans l'une des mains",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "plough",
+  "ears-of-grain",
+  "pearl",
+  "boots",
+  "hut",
+  "veil",
+  "bread"
+ ],
+ "proposals": [
+  "hut"
+ ],
+ "notes": ""
+}

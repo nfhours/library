@@ -1,0 +1,52 @@
+{
+ "id": "r173",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "На медали Гордиана: женщина, одетая в белое, с весами в правой руке и рогом изобилия в левой",
+   "meaning": "Одета в белое, потому что с чистотой души, не давая себя подкупить выгодами, судит заслуги и проступки других, награждает и осуждает, но с мягкостью и снисходительностью, что показано весами и рогом изобилия",
+   "what_en": "On the medal of Gordian: a woman dressed in white, with the scales in her right hand and a cornucopia in her left",
+   "meaning_en": "She is dressed in white because with candour of spirit, without letting herself be corrupted by self-interest, she judges the merits and demerits of others and rewards and condemns them, but with gentleness and leniency, this being signified by the scales and by the cornucopia",
+   "what_frtrans": "Sur la médaille de Gordien : une femme vêtue de blanc, avec la balance dans la main droite et une corne d'abondance dans la gauche",
+   "meaning_frtrans": "Elle est vêtue de blanc parce que, avec une candeur d'âme, sans se laisser corrompre par les intérêts, elle juge les mérites et les démérites d'autrui et les récompense et les condamne, mais avec douceur et indulgence, ce qui est signifié par la balance et par la corne d'abondance"
+  },
+  {
+   "src_par": [
+    5,
+    6
+   ],
+   "what": "На многих медалях: распоясанная девица, стоящая, с парой ровных весов в одной руке и мерной линейкой в другой",
+   "meaning": "В тексте не толкуется",
+   "what_en": "On many medals: a maiden ungirdled, standing, with a pair of level scales in one hand and a measuring rod in the other",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Sur plusieurs médailles : une demoiselle sans ceinture, debout, avec une paire de balances égales dans une main et une règle à mesurer dans l'autre",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  },
+  {
+   "src_par": [
+    7,
+    8
+   ],
+   "what": "У преподобнейшего отца брата Игнацио: женщина с лесбосским свинцовым правилом в руке",
+   "meaning": "Лесбосцы строили из камней с бугристой поверхностью и выравнивали их только сверху и снизу; свинцовое правило гнётся по неровности камней, но никогда не выходит из прямой; так и справедливость склоняется к человеческому несовершенству, но никогда не выходит из прямоты правосудия",
+   "what_en": "In the work of the Most Reverend Father Friar Ignazio: a woman with a Lesbian rule of lead in her hand",
+   "meaning_en": "The Lesbians built with bossed stones and smoothed them only on top and underneath; the rule of lead bends according to the unevenness of the stones, but never departs from the straight line; so equity inclines to human imperfection, but never departs from the straight line of justice",
+   "what_frtrans": "Chez le Révérendissime Père frère Ignazio : une femme tenant à la main une règle lesbienne de plomb",
+   "meaning_frtrans": "Les Lesbiens bâtissaient en pierres à bossages et ne les aplanissaient que dessus et dessous ; la règle de plomb se plie selon les parties basses des pierres, mais ne sort jamais du droit ; ainsi l'équité s'incline devant l'imperfection humaine, mais ne sort jamais du droit de la justice"
+  }
+ ],
+ "motifs": [
+  "scales",
+  "cornucopia",
+  "ruler",
+  "lesbian-rule"
+ ],
+ "proposals": [
+  "lesbian-rule"
+ ],
+ "notes": "вариант 2 — толкования нет, пометка «не толкуется»"
+}

@@ -1,0 +1,45 @@
+{
+ "id": "r200",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    6,
+    7
+   ],
+   "what": "Женщина, одетая в белое, красивая лицом, с правой рукой на груди и с чашей, на которую внимательно смотрит, в левой",
+   "meaning": "Белая одежда и красивое лицо: белый цвет показывает подобие света, вещи существующей и совершенной, а чёрный — тьму, лишение света; у кого вера совершенная, оформленная милосердием, тот имеет бытие и живёт, а лишённый её близок к вечной смерти; белизна показывает и что вера приобретается не введением наук в душу, а очищением, и что легко отступить от этой добродетели, как легко запятнать белейшее одеяние; рука на груди — внутри, в сердце, покоится истинная и живая вера; чаша — символ Веры, в которой поддерживаются все наши надежды и цель желаний",
+   "what_en": "A woman dressed in white, beautiful of face, with her right hand on her breast and in her left a chalice, at which she looks attentively",
+   "meaning_en": "The white garment and the beautiful face: the colour white shows the likeness of light, something existing and perfect, and black shows the darkness, the privation of light; whoever has perfect faith, formed with charity, has being and lives, and whoever is deprived of it is close to eternal death; the whiteness also shows that faith is acquired not by introducing the sciences into the soul but by purifying, and that it is easy to stray from this virtue, as it is easy to stain a most white garment; the hand on the breast shows that true and living faith rests within the heart; the chalice is the symbol of Faith, in which all our hopes are sustained, and the end of our desires",
+   "what_frtrans": "Une femme vêtue de blanc, belle de visage, avec la main droite sur la poitrine et dans la gauche un calice, qu'elle regarde attentivement",
+   "meaning_frtrans": "Le vêtement blanc et le beau visage : la couleur blanche montre la ressemblance avec la lumière, chose existante et parfaite, et la noire montre les ténèbres, privation de la lumière ; celui qui a une foi parfaite, formée par la charité, a l'être et vit, et celui qui en est privé est proche de la mort éternelle ; la blancheur montre aussi que la foi ne s'acquiert pas en introduisant des sciences dans l'âme mais en purifiant, et qu'il est facile de dévier de cette vertu, comme il est facile de tacher un vêtement très blanc ; la main sur la poitrine montre que la vraie et vive foi repose au dedans du cœur ; le calice est le symbole de la Foi, où se soutiennent toutes nos espérances et la fin de nos désirs"
+  },
+  {
+   "src_par": [
+    9,
+    10,
+    11,
+    12
+   ],
+   "what": "Женщина, одетая в белое, со шлемом на голове, с зажжённой свечой на сердце в правой руке и со скрижалью Ветхого закона вместе с раскрытой книгой в левой",
+   "meaning": "Шлем — чтобы ум был надёжен от ударов вражеского оружия, то есть естественных рассуждений философов и софистических рассуждений еретиков и дурных христиан, и твёрдо держался учения Евангелия и божественных заповедей; книга со скрижалями Моисея — Новый и Ветхий завет вместе, главная сумма того, во что должно веровать; сердце в руке с зажжённой свечой — просвещение ума, рождённое Верой, которая прогоняет тьму неверия и невежества",
+   "what_en": "A woman dressed in white, with a helmet on her head, with a lit candle on a heart in her right hand and the tablet of the Old Law together with an open book in her left",
+   "meaning_en": "The helmet, so that the intellect be kept secure from the blows of enemy arms, which are the natural reasonings of the philosophers and the sophistical reasonings of heretics and bad Christians, holding firm to the Gospel teaching and to the divine commandments; the book with the tablets of Moses are the New and Old Testament together, the principal sum of what must be believed; the heart in the hand with the lit candle shows the illumination of the mind born of Faith, which drives away the darkness of unbelief and ignorance",
+   "what_frtrans": "Une femme vêtue de blanc, avec le heaume sur la tête, avec une chandelle allumée sur un cœur dans la main droite et la table de l'Ancienne Loi avec un livre ouvert dans la gauche",
+   "meaning_frtrans": "Le heaume, pour garder l'esprit à l'abri des coups des armes ennemies, qui sont les raisons naturelles des philosophes et les raisons sophistiques des hérétiques et des mauvais chrétiens, en tenant ferme l'esprit à la doctrine évangélique et aux commandements divins ; le livre avec les tables de Moïse, ce sont le Nouveau et l'Ancien Testament ensemble, somme principale de ce qu'on doit croire ; le cœur dans la main avec la chandelle allumée montre l'illumination de l'esprit née de la Foi, qui chasse les ténèbres de l'infidélité et de l'ignorance"
+  }
+ ],
+ "motifs": [
+  "hand-on-chest",
+  "cup",
+  "helmet",
+  "candle",
+  "heart",
+  "tablet",
+  "book"
+ ],
+ "proposals": [],
+ "notes": "chalice = cup; 'белый покров' в стихах Ариосто — цитата, не вариант"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "r178",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "what": "Как нарисовано преподобным братом Игнацио из Перуджи, епископом Алатри: мужчина в одежде паломника, с паломническим посохом в правой руке и соколом на кулаке в левой, с ремешками на ногах сокола",
+   "meaning": "Одежда паломника и посох означают частное изгнание, когда человек добровольно или по какому-то случаю выбирает жить и умереть вне отечества, не будучи изгнан; сокол с ремешками на ногах означает публичное изгнание, когда человек за вину или по подозрению изгнан государем или республикой",
+   "what_en": "As depicted by the Reverend Friar Ignazio of Perugia, bishop of Alatri: a man in the dress of a pilgrim, with a pilgrim's staff in his right hand and a falcon on his fist in his left, the falcon with jesses at its feet",
+   "meaning_en": "The pilgrim's dress and the staff signify private exile, when a man voluntarily, or by some accident, chooses to live and die outside his country, without being driven out of it; the falcon with the jesses at its feet denotes public exile, when a man, for a fault or on suspicion, is banished by the prince or by the republic",
+   "what_frtrans": "Comme peint par le révérend frère Ignazio de Pérouse, évêque d'Alatri : un homme en habit de pèlerin, avec un bourdon dans la main droite et un faucon au poing dans la gauche, le faucon avec des jets aux pieds",
+   "meaning_frtrans": "L'habit de pèlerin et le bourdon signifient l'exil privé, quand l'homme, volontairement ou par quelque accident, choisit de vivre et de mourir hors de sa patrie, sans en être chassé ; le faucon avec les jets aux pieds dénote l'exil public, quand l'homme, pour faute ou pour soupçon, est banni par le prince ou par la république"
+  }
+ ],
+ "motifs": [
+  "staff",
+  "falcon"
+ ],
+ "proposals": [],
+ "notes": ""
+}

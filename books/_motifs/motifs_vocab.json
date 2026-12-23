@@ -6475,6 +6475,167 @@
      "cadavre"
     ]
    }
+  },
+  {
+   "id": "parrot",
+   "ru": "попугай",
+   "en": "parrot",
+   "fr": "perroquet",
+   "category": "животное",
+   "parent": "bird",
+   "children": []
+  },
+  {
+   "id": "cage",
+   "ru": "клетка",
+   "en": "cage",
+   "fr": "cage",
+   "category": "предмет",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "bear",
+   "ru": "медведь",
+   "en": "bear",
+   "fr": "ours",
+   "category": "животное",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "orpheus",
+   "ru": "Орфей",
+   "en": "Orpheus",
+   "fr": "Orphée",
+   "category": "персонаж",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "amphion",
+   "ru": "Амфион",
+   "en": "Amphion",
+   "fr": "Amphion",
+   "category": "персонаж",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "cithara",
+   "ru": "кифара",
+   "en": "cithara",
+   "fr": "cithare",
+   "category": "предмет",
+   "parent": "musical-instrument",
+   "children": []
+  },
+  {
+   "id": "persian-tiara",
+   "ru": "персидская тиара",
+   "en": "Persian tiara",
+   "fr": "tiare persane",
+   "category": "предмет",
+   "parent": "hat",
+   "children": []
+  },
+  {
+   "id": "lesbian-rule",
+   "ru": "лесбосское правило",
+   "en": "Lesbian rule",
+   "fr": "règle lesbienne",
+   "category": "предмет",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "hut",
+   "ru": "хижина",
+   "en": "hut",
+   "fr": "cabane",
+   "category": "место и постройка",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "лачуга"
+    ]
+   }
+  },
+  {
+   "id": "drum",
+   "ru": "барабан",
+   "en": "drum",
+   "fr": "tambour",
+   "category": "предмет",
+   "parent": "musical-instrument",
+   "children": []
+  },
+  {
+   "id": "flail",
+   "ru": "цеп",
+   "en": "flail",
+   "fr": "fléau",
+   "category": "предмет",
+   "parent": "farming-tool",
+   "children": [],
+   "syn": {
+    "ru": [
+     "цеп для обмолота"
+    ]
+   }
+  },
+  {
+   "id": "spindle",
+   "ru": "веретено",
+   "en": "spindle",
+   "fr": "fuseau",
+   "category": "предмет",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "mustard-wreath",
+   "ru": "венок из горчицы",
+   "en": "mustard wreath",
+   "fr": "couronne de moutarde",
+   "category": "предмет",
+   "parent": "wreath",
+   "children": [],
+   "syn": {
+    "ru": [
+     "горчичный венец"
+    ]
+   }
+  },
+  {
+   "id": "egg",
+   "ru": "яйцо",
+   "en": "egg",
+   "fr": "œuf",
+   "category": "предмет",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "яйца"
+    ]
+   }
+  },
+  {
+   "id": "bed",
+   "ru": "ложе",
+   "en": "bed",
+   "fr": "lit",
+   "category": "предмет",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "брачное ложе",
+     "постель"
+    ]
+   }
   }
  ]
 }

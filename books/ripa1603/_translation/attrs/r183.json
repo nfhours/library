@@ -1,0 +1,48 @@
+{
+ "id": "r183",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "Женщина грозного вида, вооружённая, в одежде цвета железа, на голове шлем с волчьей головой, с обнажённым мечом в правой руке в позе сражающейся, со щитом в левой, посреди которого нарисован Обман — с лицом справедливого человека и остальным телом змеи, с разными пятнами и цветами (или вместо этого чудовища — сирена); рядом с ней разное оружие и знамёна, барабаны, трубы и тому подобное",
+   "meaning": "Чудовище или сирена — и то и другое символ обмана",
+   "what_en": "A woman of terrible aspect, armed, in a dress the colour of iron, on her head a helmet with a wolf's head, with a bare sword in her right hand in the act of fighting, and a shield in her left, in the middle of which Fraud is painted, with the face of a just man and the rest of the body that of a serpent, with various spots and colours (or, in place of this monster, a siren); beside her various arms and ensigns, drums, trumpets and the like",
+   "meaning_en": "The monster or the siren — each of the two is the symbol of fraud",
+   "what_frtrans": "Une femme d'aspect terrible, armée, vêtue de la couleur du fer, sur la tête un heaume avec une tête de loup, une épée nue dans la main droite dans l'attitude de combattre et un bouclier dans la gauche, au milieu duquel est peinte la Fraude, avec le visage d'un homme juste et le reste du corps de serpent, avec diverses taches et couleurs (ou, à la place de ce monstre, une sirène) ; à côté d'elle diverses armes et enseignes, tambours, trompettes et choses semblables",
+   "meaning_frtrans": "Le monstre ou la sirène — l'un et l'autre symbole de la fraude"
+  },
+  {
+   "src_par": [
+    5
+   ],
+   "what": "Женщина вооружённая и одетая в цвет железа, на голове шлем с волчьей головой с раскрытой пастью, с копьём с серпом на конце в правой руке, с граблями в другой, с ногами как у грифа",
+   "meaning": "В тексте не толкуется",
+   "what_en": "A woman armed and dressed in the colour of iron, on her head a helmet with a wolf's head, its mouth open, with a spear with a sickle at the top of it in her right hand, with a rake in the other, with the feet of a vulture",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Une femme armée et vêtue de la couleur du fer, sur la tête un casque avec une tête de loup, à la gueule ouverte, avec une lance portant une faucille à son sommet dans la main droite, avec un râteau dans l'autre, avec des pieds de vautour",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "helmet",
+  "wolf",
+  "sword",
+  "shield",
+  "monster",
+  "siren",
+  "banner",
+  "drum",
+  "trumpet",
+  "spear",
+  "sickle",
+  "rake",
+  "vulture",
+  "snake-tail"
+ ],
+ "proposals": [
+  "drum"
+ ],
+ "notes": "snake-tail, monster и siren — изображения на щите; vulture — только ноги грифа"
+}

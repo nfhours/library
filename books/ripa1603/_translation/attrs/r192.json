@@ -1,0 +1,22 @@
+{
+ "id": "r192",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "По описанию Овидия: фигура с больными глазами, погребёнными в скрытой и пещероподобной впадине, с редкими, неухоженными, жёсткими и растрёпанными волосами, с жилами, обнажёнными и пустыми от крови, с бледным, морщинистым, худым и тёмным лицом, с костями, одетыми лишь кожей, так что проступают их разные очертания, с выступающими узлами колен, кажущимися вздутыми на иссохших бёдрах, с висящей на рёбрах грудью, подобной надувному мячу без воздуха, без живота, от которого осталось лишь место, похожая на скелет, у которого есть душа",
+   "meaning": "В тексте не толкуется",
+   "what_en": "As described by Ovid: a figure with sickly eyes buried in a hidden and cavernous pit, with unkempt, sparse, rough and loose hair, with veins bare of blood and drained, with a pale, wrinkled, thin and dark face, with bones clothed only with skin, so that their various shapes show through, with the knots of the knees standing out and seeming swollen on the dry thighs, with a breast hanging attached to the rib, like a ball of wind without breath, with no belly, only the place where it seems to have been, resembling a skeleton that has a soul",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "D'après la description d'Ovide : une figure aux yeux malades ensevelis dans une fosse cachée et caverneuse, aux cheveux incultes, rares, rudes et dénoués, aux veines dépouillées et vidées de sang, au visage pâle, ridé, maigre et sombre, aux os vêtus de la seule peau, de sorte que leurs diverses formes transparaissent, aux nœuds des genoux faisant saillie et paraissant gonflés sur les cuisses sèches, avec un sein qui pend, attaché à la côte, semblable à un ballon sans souffle, sans ventre, dont il ne reste que la place, ressemblant à un squelette qui aurait une âme",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "loose-hair",
+  "breast"
+ ],
+ "proposals": [],
+ "notes": "loose-hair, breast — черты облика из стихов Овидия"
+}

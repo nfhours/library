@@ -28,3 +28,10 @@
 | b03 | r72 | ru [4] | разгневанным | взволнованным | turbato — о море, противопоставлено tranquillo, & quieto; EN troubled, FR agité | внесено |
 | b03 | r81 | ru [2] | водорослей и ракушек | водорослей и маленьких улиток | chiocciolette — маленькие улитки; EN little snails, FR petits escargots | внесено |
 | b03 | r91 | ru [5] | никогда не оскорблять честь и верность брака | никогда не осквернять честь и верность брака | contaminare — осквернять, пятнать; EN stain и FR souiller верны | внесено |
+| b06 | r175 | en [8] | represents the circle that makes the said equinox, which girds | represents the circle that the said equinox makes, which girds | «il circolo, che fa detto Equinotio»: круг образует равноденствие, как в RU и FR | внесено |
+| b06 | r180 | fr [7] | en tournant dans la sphère suprême | en faisant tourner la sphère suprême | girando la suprema sfera: Феб вращает сферу, а не кружится в ней; RU и EN верны | внесено |
+| b06 | r182 | fr [2] | dans l'attitude de la fierté | dans une attitude farouche | in atto di fierezza при aspetto fiero — свирепость; fierté читается как гордость; RU и EN верны | внесено |
+| b06 | r192 | ru [2] | и сквозь кости, соединённые разными узлами, | и костей, соединённых разными узлами, | dell'ossa congiunte… traspaion varie forme: проступают очертания самих костей, а не что-то сквозь кости | внесено |
+| b06 | r192 | en [2] | and through the bones joined in various knots | and of the bones, joined in various knots, | то же | внесено |
+| b06 | r192 | fr [2] | et à travers les os joints en divers nœuds | et des os, joints en divers nœuds, | то же | внесено |
+| b06 | r196 | fr [3] | C'est pourquoi on dit cela selon le vulgaire, car | Toutefois, cela se dit selon le vulgaire, car | però здесь противительное: оговорка к сказанному о власти судьбы; RU «Однако», EN «however» верны | внесено |

@@ -1,0 +1,44 @@
+{
+ "id": "r180",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    5,
+    6,
+    7
+   ],
+   "what": "Прекрасная юная девушка в тени бука или оливы, посреди которого рой пчёл, устроивших соты, из которых сочится много мёда, с белокурыми, как золото, волосами, рассыпанными по плечам без всякого искусства, но с видимой естественной прелестью, одетая в золото без другого украшения, с рогом изобилия в правой руке, полным разных цветов, кизила, земляники, каштанов, ежевики и желудей",
+   "meaning": "Юность и золотая одежда — чистота тех времён; простое золотое одеяние и волосы без искусства — в золотом веке истина была открыта и явна всем; тень бука — в те счастливые времена о другом жилище не заботились, довольствуясь тем, чтобы находиться под деревьями; рог изобилия с плодами и соты с мёдом — по Овидию: земля свободно давала плоды, а мёд сочился из каменных дубов и олив",
+   "what_en": "A beautiful young girl in the shade of a beech or olive tree, in the middle of which is a swarm of bees that have built their comb, from which abundant honey drips, with hair as blonde as gold, spread down over her shoulders without any artifice, but showing its natural loveliness, dressed in gold without any other ornament, with a cornucopia in her right hand full of various flowers, cornel cherries, strawberries, chestnuts, blackberries and acorns",
+   "meaning_en": "Youth and the golden dress — the purity of those times; the simple dress of gold and the hair without artifice — in the golden age truth was open and manifest to all; the shade of the beech — in those happy times they cared for no other dwelling, but were content to stay beneath the trees; the cornucopia with fruits and the honeycomb — after Ovid: the earth gave fruit freely, and honey dripped from the holm oaks and the olive trees",
+   "what_frtrans": "Une belle jeune fille à l'ombre d'un hêtre ou d'un olivier, au milieu duquel se trouve un essaim d'abeilles qui ont bâti leur ouvrage, d'où s'égoutte du miel en abondance, avec des cheveux blonds comme l'or, répandus sur les épaules sans aucun artifice, mais laissant voir leur grâce naturelle, vêtue d'or sans autre ornement, avec une corne d'abondance dans la main droite, pleine de fleurs variées, de cornouilles, de fraises, de châtaignes, de mûres et de glands",
+   "meaning_frtrans": "Jeunesse et vêtement d'or — la pureté de ces temps ; le simple vêtement d'or et les cheveux sans artifice — dans l'âge d'or, la vérité était ouverte et manifeste à tous ; l'ombre du hêtre — en ces temps heureux on ne se souciait d'aucune autre habitation, mais on se contentait de rester sous les arbres ; la corne d'abondance avec les fruits et le rayon de miel — d'après Ovide : la terre donnait librement ses fruits, et le miel coulait goutte à goutte des yeuses et des oliviers"
+  },
+  {
+   "src_par": [
+    10
+   ],
+   "what": "В комедии, представленной в Париже перед Генрихом II: прекраснейшая юная девушка, одетая в золото, в сапогах из того же золота, с сотами с мёдом в одной руке и дубовой ветвью с желудями в другой",
+   "meaning": "В тексте не толкуется",
+   "what_en": "In a comedy represented in Paris before Henry II: a most beautiful young girl, dressed in gold, in boots of the same, with a honeycomb in one hand and an oak branch with acorns in the other",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Dans une comédie représentée à Paris devant Henri II : une très belle jeune fille, vêtue d'or et chaussée de bottes du même, avec un rayon de miel dans une main et une branche de chêne avec des glands dans l'autre",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "bee",
+  "honeycomb",
+  "cornucopia",
+  "flower",
+  "fruit",
+  "boots",
+  "oak-branch",
+  "olive-tree",
+  "loose-hair"
+ ],
+ "proposals": [],
+ "notes": ""
+}

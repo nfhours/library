@@ -1,0 +1,43 @@
+{
+ "id": "r199",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "what": "Женщина, стоящая на основании, одетая в белое, с крестом в левой руке и чашей в правой",
+   "meaning": "Основание — потому что Вера есть основание, царица всех прочих добродетелей, ведь без неё невозможно угодить Богу (святой Амвросий; святой Павел); стоящая, а не сидящая, с чашей в правой руке — чтобы обозначить действия, соответствующие Вере (вера без дел мертва); крест и чаша — потому что два главных предмета Веры: веровать во Христа Распятого и в Таинство Алтаря",
+   "what_en": "A woman standing on a base, dressed in white, with a cross in her left hand and a chalice in her right",
+   "meaning_en": "The base, because Faith is the base, the queen of all the other virtues, since without her it is impossible to please God (Saint Ambrose; Saint Paul); standing and not seated, with a chalice in her right hand, to signify the works that correspond to her (faith without works is dead); the cross and the chalice, because the two principal heads of Faith are to believe in Christ crucified and in the Sacrament of the Altar",
+   "what_frtrans": "Une femme debout sur une base, vêtue de blanc, avec une croix dans la main gauche et un calice dans la droite",
+   "meaning_frtrans": "La base, parce que la Foi est la base reine de toutes les autres vertus, puisque sans elle il est impossible de plaire à Dieu (saint Ambroise ; saint Paul) ; debout et non assise, avec un calice dans la droite, pour signifier les œuvres qui lui correspondent (la foi sans les œuvres est morte) ; la croix et le calice, parce que deux chefs principaux de la Foi sont de croire au Christ crucifié et au sacrement de l'autel"
+  },
+  {
+   "src_par": [
+    8,
+    9
+   ],
+   "what": "Дева в белейшем одеянии, на квадратном камне, с поднятым крестом в правой руке и вместе с ним с раскрытой книгой, на которую она пристально смотрит, с указательным пальцем левой руки, указывающим на ухо и почти касающимся его",
+   "meaning": "Палец у уха и раскрытая книга — два средства усвоить святую Веру: слух (главное: «Вера от слышания») и чтение канонических книг (менее могущественное); камень означает, что на Веру, как на основание, опираются все прочие добродетели, и может показывать, что этот камень основания — Христос («А камень был Христос»)",
+   "what_en": "A virgin in a most white garment, on a squared stone, with a cross raised in her right hand and with it an open book, at which she gazes fixedly, with the index finger of her left hand pointing at her ear, almost touching it",
+   "meaning_en": "The finger at the ear and the open book are the two means of learning holy Faith: hearing (the principal one: “Faith comes from hearing”) and the reading of the canonical books (less powerful); the stone signifies that all the other virtues rest on Faith as on a foundation, and it can also show that this foundation stone is Christ (“And the rock was Christ”)",
+   "what_frtrans": "Une vierge, vêtue d'un habit très blanc, sur une pierre carrée, avec une croix élevée dans la main droite et avec elle un livre ouvert, qu'elle regarde fixement, avec le doigt index de la gauche indiquant son oreille, qu'il touche presque",
+   "meaning_frtrans": "Le doigt à l'oreille et le livre ouvert sont les deux moyens d'apprendre la sainte Foi : l'ouïe (le principal : « La foi vient de ce qu'on entend ») et la lecture des livres canoniques (moins puissante) ; la pierre signifie que toutes les autres vertus s'appuient sur la Foi comme sur un fondement, et elle peut aussi montrer que cette pierre fondamentale est le Christ (« Or la pierre était le Christ »)"
+  }
+ ],
+ "motifs": [
+  "pedestal",
+  "cross",
+  "cup",
+  "stone",
+  "book",
+  "hand-at-ear",
+  "pointing-hand"
+ ],
+ "proposals": [],
+ "notes": "chalice = cup (синонима chalice в словаре нет); 'base' = pedestal; камень квадратный = stone"
+}

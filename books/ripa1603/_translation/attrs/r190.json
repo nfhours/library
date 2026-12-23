@@ -1,0 +1,25 @@
+{
+ "id": "r190",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Женщина в одежде, расписанной небольшими чёрными изображениями, как младенцы с чёрными крыльями, с трубой в руке",
+   "meaning": "Небольшие изображения — те страхи, которые растут по мере роста дурной молвы; чёрные крылья — мрак поступков и низость",
+   "what_en": "A woman in a dress painted with some small black figures, like infants with black wings, with a trumpet in her hand",
+   "meaning_en": "The small figures — those fears that increase as ill fame grows; the black wings — the obscurity of actions, and their sordidness",
+   "what_frtrans": "Une femme dans un vêtement peint de quelques petites images noires, comme des enfants aux ailes noires, avec une trompette à la main",
+   "meaning_frtrans": "Les petites images — ces craintes qui grandissent à mesure que grandit la mauvaise renommée ; les ailes noires — l'obscurité des actions et la sordidité"
+  }
+ ],
+ "motifs": [
+  "trumpet",
+  "wing",
+  "child"
+ ],
+ "proposals": [],
+ "notes": "child и wing — фигурки, нарисованные на одежде, а не при фигуре"
+}

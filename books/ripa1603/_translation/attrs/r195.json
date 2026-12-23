@@ -1,0 +1,45 @@
+{
+ "id": "r195",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "Мужчина, одетый в очень просторное одеяние из льняного полотна, смотрящий в небо на звезду, сияющую посреди многого света, ограниченного со всех сторон облаками, из которых кругом до самой земли спускается золотая цепь",
+   "meaning": "Золотая цепь — соединение и связь дел человеческих с божественными и узы человеческого рода с его высшим творцом, который, когда ему угодно, притягивает к себе и возносит наши умы к самому высокому небу (по Макробию и Лукиану); по Платону — сила божественного духа и его небесного жара, которым души великой доблести влекутся к славным деяниям; лён — древние египетские жрецы принимали лён за рок: как лён — плод и порождение Луны, так смертные подвластны переменам неба",
+   "what_en": "A man dressed in a very ample garment of linen cloth, gazing at a star in the sky which shines in the midst of much light, bounded on all sides by clouds, from which a golden chain falls in a circle down to the earth",
+   "meaning_en": "The golden chain — the conjunction and bond of human things with divine, and a link of the human race with its supreme maker, who, when it pleases him, draws our minds to himself and raises them to the highest heaven (after Macrobius and Lucian); after Plato, the force of the divine spirit and of its celestial ardour, by which souls of great valour are carried away to notable enterprises; the linen — the ancient Egyptian priests took linen for fate: as linen is the fruit and offspring of the Moon, so mortals are subject to the changes of the heavens",
+   "what_frtrans": "Un homme vêtu d'un très ample vêtement de toile de lin, regardant dans le ciel une étoile qui resplendit au milieu de beaucoup de lumière, bornée de nuages de tous côtés, d'où tombe en cercle jusqu'à terre une chaîne d'or",
+   "meaning_frtrans": "La chaîne d'or — la conjonction et le lien des choses humaines avec les divines, et un lien de la génération humaine avec son souverain créateur, qui, lorsqu'il lui plaît, tire à soi nos esprits et les fait élever jusqu'au plus haut ciel (d'après Macrobe et Lucien) ; d'après Platon, la force de l'esprit divin et de son ardeur céleste, par laquelle les âmes de grande valeur sont ravies vers des entreprises signalées ; le lin — les anciens prêtres égyptiens prenaient le lin pour la fatalité : de même que le lin est fruit et enfantement de la Lune, ainsi les mortels sont soumis aux changements du ciel"
+  },
+  {
+   "src_par": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "what": "Мужчина, одетый в льняное полотно, со звездой на голове, с кадуцеем Меркурия в правой руке, с прялкой с веретеном в левой, с нитью, оборванной посередине",
+   "meaning": "Лён — по названной выше причине: как лён — порождение Луны, так смертные подвластны переменам неба; звезда над головой, как владычица — рок состоит в расположении звёзд, и все человеческие дела идут, следуя его движению; кадуцей — власть рока или некий божественный дух или движение, которым движется и управляется всё созданное, и узы, которыми мы связаны с самим богом; прялка с веретеном — слабейшая нить наших дней, прикреплённая к силам неба",
+   "what_en": "A man dressed in linen cloth, with a star on his head, with the caduceus of Mercury in his right hand, with a distaff with a spindle in his left, the thread being broken in the middle",
+   "meaning_en": "The linen — for the reason given above: as linen is the offspring of the Moon, so mortals are subject to the changes of the heavens; the star above the head, as its mistress — fate consists in the disposition of the stars, and all human affairs pass in accordance with its motion; the caduceus — the power of fate, or a certain divine spirit or motion, by which all created things are moved and governed, and a bond by which we are bound to the god himself; the distaff and the spindle — the very feeble thread of our days, attached to the powers of heaven",
+   "what_frtrans": "Un homme vêtu de toile de lin, avec une étoile sur la tête, avec le caducée de Mercure dans la main droite, avec une quenouille avec le fuseau dans la gauche, le fil étant rompu au milieu",
+   "meaning_frtrans": "Le lin — pour la raison susdite : de même que le lin est enfantement de la Lune, ainsi les mortels sont soumis aux changements du ciel ; l'étoile au-dessus de la tête, comme dominatrice — la fatalité consiste dans la disposition des étoiles, et toutes les affaires humaines passent en suivant son mouvement ; le caducée — la puissance de la fatalité, ou un certain esprit ou mouvement divin, par lequel toutes les choses créées sont mues et gouvernées, et un lien par lequel nous sommes unis au dieu lui-même ; la quenouille et le fuseau — le très faible fil de nos jours, attaché aux puissances du ciel"
+  }
+ ],
+ "motifs": [
+  "star",
+  "cloud",
+  "chain",
+  "raised-eyes",
+  "caduceus",
+  "distaff",
+  "spindle",
+  "thread"
+ ],
+ "proposals": [
+  "spindle"
+ ],
+ "notes": "Меркурий при кадуцее не мотив (атрибут назван, не фигура)."
+}

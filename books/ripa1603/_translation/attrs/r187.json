@@ -1,0 +1,24 @@
+{
+ "id": "r187",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Женщина, роскошно одетая, держащая руками сирену, которая смотрит в зеркало",
+   "meaning": "Сирена — лживый любовник, который под нежностью изящной наружности и сладостью притворных слов скрывает, чтобы обмануть, самые безобразные части своих злых мыслей, понимаемых под ногами и оконечностью; зеркало — истинный символ лжи: оно лишь подобие, не имеющее действительности, и то, что слева, приходит на правую руку, а что справа — налево",
+   "what_en": "A woman sumptuously dressed, holding in her hands a siren that looks into a mirror",
+   "meaning_en": "The siren — the false lover, who, beneath the delicacy of a graceful appearance and the sweetness of feigned words, keeps hidden, in order to deceive, the most deformed parts of his wicked thoughts, which are understood by the feet and the extremities; the mirror — a true symbol of falsity: it is only a likeness, which has no reality, and what is on the left comes to the right hand, and what is on the right to the left",
+   "what_frtrans": "Une femme somptueusement vêtue, tenant de ses mains une sirène qui se regarde dans un miroir",
+   "meaning_frtrans": "La sirène — le faux amant, qui, sous la délicatesse d'une gracieuse apparence et sous la douceur de paroles feintes, tient cachées, pour tromper, les parties les plus difformes de ses pensées mauvaises, que l'on entend par les pieds et par les extrémités ; le miroir — un véritable symbole de fausseté : ce n'est qu'une ressemblance, qui n'a pas de réalité, et ce qui est à gauche vient à la main droite, et ce qui est à droite vient à la gauche"
+  }
+ ],
+ "motifs": [
+  "siren",
+  "mirror"
+ ],
+ "proposals": [],
+ "notes": ""
+}

@@ -1,0 +1,34 @@
+{
+ "id": "r182",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Женщина свирепого вида, вооружённая, в подобранной одежде, сплошь расшитой разными узорами, со шлемом на голове, навершием которого служит голова льва, с копьём в руке, в позе свирепости",
+   "meaning": "Такой её рисует Овидий в первой книге «Метаморфоз»",
+   "what_en": "A woman of fierce aspect, armed, in a girt-up dress embroidered all over in various ways, with a helmet on her head that has a lion's head for a crest, with a spear in her hand, in an attitude of fierceness",
+   "meaning_en": "So Ovid depicts her in the first book of the Metamorphoses",
+   "what_frtrans": "Une femme d'aspect farouche, armée, le vêtement retroussé et tout brodé de diverses façons, avec un heaume sur la tête dont le cimier est une tête de lion, une lance à la main, dans une attitude farouche",
+   "meaning_frtrans": "Ainsi la dépeint Ovide au livre premier des Métamorphoses"
+  },
+  {
+   "src_par": [
+    4
+   ],
+   "what": "Женщина вооружённая, со шлемом на голове, навершием которого служит голова льва, в подобранной одежде; доспехи и одежда цвета бронзы; с копьём в одной руке, в гордой и высокомерной позе",
+   "meaning": "В тексте не толкуется",
+   "what_en": "A woman armed, with a helmet on her head that has a lion's head for a crest, in a girt-up dress; the armour and the dress are the colour of bronze; with a spear in one hand, in a proud and haughty attitude",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Une femme armée, avec un heaume sur la tête dont le cimier est une tête de lion, le vêtement retroussé ; les armures comme le vêtement sont de la couleur du bronze ; avec une lance dans une main, dans une attitude orgueilleuse et altière",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "helmet",
+  "lion",
+  "spear"
+ ],
+ "proposals": [],
+ "notes": "Овидиевы стихи толкуют название века, а не атрибуты."
+}

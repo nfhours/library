@@ -1,0 +1,39 @@
+{
+ "id": "r193",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "what": "Молодая женщина, плохо одетая, в зелёное, с раскрытой книгой в руке, в позе читающей её, рядом с ней телёнок или молодой бык",
+   "meaning": "Труд — некое действие большого напряжения духа или тела; зелёная одежда — надежда покрывает и поддерживает труд; молодость — юность способнее к труду, чем всякий другой возраст человека; книга — труд ума, усваиваемый главным образом посредством глаз, как более лёгкий путь познания; молодой бык — труд тела",
+   "what_en": "A young woman, poorly dressed, in green, with an open book in her hand, in the act of reading it, beside her a calf or young ox",
+   "meaning_en": "Toil — a certain operation of great exertion of the mind or of the body; the green dress — hope covers toil and sustains it; youth — youth is fitter for toil than any other age of man; the book — the toil of the mind, which is acquired chiefly by means of the eyes, as the easiest road of knowledge to the intellect; the young ox — the toil of the body",
+   "what_frtrans": "Une jeune femme, mal vêtue, en vert, avec un livre ouvert à la main, en train de le lire, à côté d'elle un veau ou un jeune bœuf",
+   "meaning_frtrans": "Le labeur — une certaine opération de grande activité de l'âme ou du corps ; le vêtement vert — l'espérance couvre le labeur et le maintient ; la jeunesse — la jeunesse est plus apte au labeur que tout autre âge de l'homme ; le livre — le labeur de l'esprit, qui s'apprend principalement par le moyen des yeux, comme la voie la plus facile de connaissance pour l'entendement ; le jeune bœuf — le labeur du corps"
+  },
+  {
+   "src_par": [
+    7
+   ],
+   "what": "Женщина крепкая, одетая в ослиную шкуру так, что голова осла служит убором для волос, с двумя журавлиными крыльями, добавленными к убору, с ногами журавля в руке",
+   "meaning": "Осёл — животное, рождённое для труда и для ношения тяжестей; журавлиные крылья и ноги — память о труде, так как по древнему мнению жилы крыльев и ног журавля, носимые на теле, позволяют переносить любой труд легко и без неудовольствия (по Пьерио Валериано)",
+   "what_en": "A robust woman, dressed in an ass's skin in such a way that the ass's head forms the headdress for her hair, with two wings of a crane added to the headdress, with the feet of a crane in her hand",
+   "meaning_en": "The ass — an animal born for toil and for carrying burdens; the wings and feet of the crane — a memorial of toil, since by an ancient belief the sinews of the wings and feet of the crane, worn on the person, make one bear every toil easily and without displeasure (after Pierio Valeriano)",
+   "what_frtrans": "Une femme robuste, vêtue d'une peau d'âne de telle manière que la tête de l'âne fait la coiffure des cheveux, avec deux ailes de grue ajoutées à la coiffure, avec les pieds de grue à la main",
+   "meaning_frtrans": "L'âne — un animal né pour le labeur et pour porter des fardeaux ; les ailes et les pieds de la grue — la mémoire du labeur, car selon une opinion ancienne les nerfs des ailes et des pieds de la grue, portés sur soi, font supporter tout labeur aisément et sans déplaisir (d'après Pierio Valeriano)"
+  }
+ ],
+ "motifs": [
+  "book",
+  "bull",
+  "donkey",
+  "crane",
+  "wing"
+ ],
+ "proposals": [],
+ "notes": ""
+}

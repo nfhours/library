@@ -1,0 +1,74 @@
+{
+ "id": "r197",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    6
+   ],
+   "what": "Женщина с весёлым и радостным лицом, с важностью матроны, увенчанная горчицей, с курицей на коленях и её цыплятами, едва вылупившимися, по два из яйца; на земле — заяц с его только что рождёнными детёнышами",
+   "meaning": "Горчица: мельчайшее семя этой травы без большого искусства земледельца становится среди всех трав такой величины, что способно выдерживать птиц; курица с цыплятами по два из яйца показывает плодовитость этой домашней птицы (Пьерио видел таких в Падуе; у Альберта 22 яйца дали 44 цыплёнка); заяц (как и овца с ягнятами) служил для этого по древнему обычаю, потому что это по природе самые плодовитые животные: заяц так плодовит, что рожает, пока ещё даёт молоко, и между родами оставляет очень малый промежуток",
+   "what_en": "A woman with a cheerful and joyful face, with the gravity of a matron, crowned with mustard, with a hen in her lap and her chicks just hatched, two from each egg; on the ground a hare with her young just brought forth",
+   "meaning_en": "Mustard: the tiny seed of this plant, without much industry on the part of the cultivator, grows among all plants to such a size that it is fit to support birds; the hen with chicks, two from each egg, shows the fecundity of this domestic bird (Pierio saw such hens in Padua; in Albert 22 eggs gave 44 chicks); the hare (like the sheep with her lambs) has served for this purpose by ancient custom, because these are by their own nature the most fecund of animals: the hare is so fecund that it gives birth while it is still giving milk, and puts very little interval between one birth and the next",
+   "what_frtrans": "Une femme au visage gai et joyeux, avec la gravité d'une matrone, couronnée de moutarde, avec une poule dans son giron et ses poussins à peine nés, deux par œuf ; à terre, un lièvre avec ses petits mis bas depuis peu",
+   "meaning_frtrans": "Moutarde : la très menue graine de cette herbe, sans beaucoup d'industrie du cultivateur, devient parmi toutes les herbes d'une telle grandeur qu'elle est apte à soutenir les oiseaux ; la poule avec ses poussins, deux par œuf, montre la fécondité de cet oiseau domestique (Pierio en a vu de tels à Padoue ; chez Albert, 22 œufs donnèrent 44 poussins) ; le lièvre (comme la brebis avec les agneaux) a servi à ce propos par usage ancien, parce que ce sont, de leur propre nature, des animaux très féconds : le lièvre est si fécond que, tandis qu'il allaite, il met bas, et qu'il place entre une portée et l'autre un très court intervalle"
+  },
+  {
+   "src_par": [
+    5
+   ],
+   "what": "Овца с двумя ягнятами, связанными вместе",
+   "meaning": "Древние матроны, родив двоих детей за одни роды, обычно приносили в жертву овцу с двумя ягнятами Юноне, покровительнице богатства и царств и помощнице женщин в родах",
+   "what_en": "A sheep with two lambs tied together",
+   "meaning_en": "The matrons of old, when they had given birth to two children at one birth, used to sacrifice a sheep with two lambs to Juno, patroness of opulence and of kingdoms and helper of women in childbirth",
+   "what_frtrans": "Une brebis avec deux agneaux liés ensemble",
+   "meaning_frtrans": "Les anciennes matrones, lorsqu'elles avaient mis au monde deux enfants d'une seule couche, avaient coutume de sacrifier une brebis avec deux agneaux à Junon, qui préside à l'opulence et aux royaumes et qui aide les femmes dans les accouchements"
+  },
+  {
+   "src_par": [
+    7,
+    8,
+    9
+   ],
+   "what": "На медали Юлии Маммеи: женщина с рогом изобилия в левой руке, ведущая правой рукой за руку мальчика",
+   "meaning": "Рог изобилия — потому что слово «плодородие» употребляют ещё и метафорически о земле, о деревьях, об умах и о всякой другой доброй вещи",
+   "what_en": "On the medal of Julia Mamaea: a woman with a cornucopia in her left hand, leading a boy by the hand with her right",
+   "meaning_en": "The cornucopia, because the word “fecundity” is also used metaphorically of the land, of trees, of wits, and of every other good thing",
+   "what_frtrans": "Sur la médaille de Julia Mammaea : une femme avec une corne d'abondance dans la main gauche, menant de la droite un jeune garçon par la main",
+   "meaning_frtrans": "La corne d'abondance, parce qu'on emploie aussi ce mot de fécondité, métaphoriquement, pour la terre, les arbres, les esprits et toute autre bonne chose"
+  },
+  {
+   "src_par": [
+    10,
+    11
+   ],
+   "what": "На медали Фаустины: женщина на брачном ложе, вокруг неё резвятся двое мальчиков",
+   "meaning": "В тексте не толкуется",
+   "what_en": "On the medal of Faustina: a woman on a marriage bed, with two boys playing around her",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Sur la médaille de Faustine : une femme sur un lit nuptial, deux jeunes garçons jouant autour d'elle",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "mustard-wreath",
+  "hen",
+  "chick",
+  "egg",
+  "hare",
+  "sheep",
+  "lamb",
+  "cornucopia",
+  "child",
+  "bed"
+ ],
+ "proposals": [
+  "mustard-wreath",
+  "egg",
+  "sheep",
+  "bed"
+ ],
+ "notes": "egg — яйца названы при курице в [2] и [4] («con l'oua»), но, возможно, только как пояснение «по два из яйца»"
+}

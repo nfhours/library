@@ -1,0 +1,29 @@
+{
+ "id": "r194",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "what": "Крепкая девушка, одетая в подобранное и лёгкое платье, с обнажёнными руками, с серпом для жатвы хлеба в правой руке и с цепом, орудием для обмолота пшеницы, в левой, рядом с ней бык",
+   "meaning": "Молодость и крепость — в этом возрасте телесные силы бодрее, чем в любом другом, и он более способен к трудам; подобранная лёгкая одежда и обнажённые руки — расположенность и готовность, которых требует работа, когда убраны все помехи; серп и цеп — орудия очень тяжёлых работ, выполняемых в самое жаркое время лета; бык — символ труда, делает фигуру более узнаваемой",
+   "what_en": "A robust girl, dressed in a girt-up and light dress with bare arms, with a sickle for reaping grain in her right hand and a flail, an instrument for threshing wheat, in her left, near her an ox",
+   "meaning_en": "Youth and robustness — in this age the forces of the body are more vigorous than in any other, and it is more fit for toils; the girt-up and light dress and the bare arms — the readiness and promptness that the work requires, all impediments being removed; the sickle and the flail — instruments of works of great toil, done in the burning season of summer; the ox — a symbol of toil, it makes the figure better known",
+   "what_frtrans": "Une jeune fille robuste, vêtue d'un habit retroussé et léger, les bras nus, avec une faucille à moissonner le blé dans la main droite et un fléau, instrument à battre le froment, dans la gauche, près d'elle un bœuf",
+   "meaning_frtrans": "La jeunesse et la robustesse — en cet âge les forces du corps sont plus vigoureuses qu'en tout autre et il est plus apte aux labeurs ; l'habit retroussé et léger et les bras nus — la disposition et la promptitude que requiert l'ouvrage, tous les empêchements étant écartés ; la faucille et le fléau — instruments d'ouvrages de beaucoup de labeur, accomplis dans la saison la plus ardente de l'été ; le bœuf — symbole du labeur, il rend la figure plus reconnaissable"
+  }
+ ],
+ "motifs": [
+  "sickle",
+  "flail",
+  "bull"
+ ],
+ "proposals": [
+  "flail"
+ ],
+ "notes": ""
+}
