@@ -3762,7 +3762,7 @@ La delicatura delle parole s'insegna ancora nelle braccia ignude , le quali esco
 
 ## Скан 0148 · с. 127
 
-spronar l'animo al moto delle passioni,o per raffrenarlo,sono necessarij i varij,& artifitiosi giri di parole dell' oratore , fra'quali egli sappia celare il suo artifitio,& così potrà muouere,& incitare l'altiero; ouero sueglian-do l'animo addormentato dell'huomo basso , & pigro,& con la verga della piu bassa , & commune maniera di parlare , o con la spada della mezzana,& piu capace d'ornamenti, o finalmente col folgore della sublime , che hà forza d'atterrire,& di spauentare ciascuno .
+spronar l'animo al moto delle passioni,o per raffrenarlo,sono necessarij i varij,& artifitiosi giri di parole dell' oratore , fra'quali egli sappia celare il suo artifitio,& così potrà muouere,& incitare l'altiero; ouero suegliando l'animo addormentato dell'huomo basso , & pigro,& con la verga della piu bassa , & commune maniera di parlare , o con la spada della mezzana,& piu capace d'ornamenti, o finalmente col folgore della sublime , che hà forza d'atterrire,& di spauentare ciascuno .
 La veste di porpora con la corona d'oro in capo, dà chiaro segno,come ella risplende nelle menti di chi l'ascolta, & tiene il dominio degl' animi humani,essendo,che,come dice Platone in Pol. *Oratoria dignitas cum regia dignitate coniuncta est, dum quod iustum est, persuadet, & cum illa Respublicas gubernat.*
 [ЗАГОЛОВОК: Eloquenza.]
 [ИНИЦИАЛ: D]Onna vestita di rosso,con ghirlanda in capo d'herba chiamata iride, nella mano destra tiene vn folgore,& nella sinistra vn libro aperto.
@@ -3802,7 +3802,7 @@ Rende mansuete,& benigne le fiere,per le quali s'intendono gl'huomini crudeli , 
 
 ## Скан 0150 · с. 129
 
-[ИНИЦИАЛ: P]Er la figura dell'Eloquenza dipingeremo Anfione, il quale cõō il suono della Citara,& con il canto,si veda,che tiri à se molti sassi, che saranno sparsi in diuersi luoghi.
+[ИНИЦИАЛ: P]Er la figura dell'Eloquenza dipingeremo Anfione, il quale cõ il suono della Citara,& con il canto,si veda,che tiri à se molti sassi, che saranno sparsi in diuersi luoghi.
 Ciò significa, che la dolce armonia del parlare dell'Eloquenza persuade,& tira à se gl'ignoranti,rozzi,& duri huomini, che quà è là sparsi dimorino,& che insieme conuengono,& ciuilmente viuino .
 [ЗАГОЛОВОК: EMVLATIONE.]
 [ИНИЦИАЛ: D]ONNA giouane,bella con braccie ignude,& capelli biondi,& ricciuti, che riuolti in gratiosi giri, facciano vna vaga acconciatura al capo, l'habito sarà succinto, e di colore verde . Starà in atto di correre, hauendo i piedi alati, & con la destra mano tenghi con bella gratia vno sperone,ouero vn mazzo di spine.
@@ -3832,7 +3832,7 @@ Come dipinta nella Libraria Vaticana .
 [ИНИЦИАЛ: D]ONNA , che tiene in ciascuna mano vna torcia , accendendo l'vna con l'altra.
 [ЗАГОЛОВОК: EQVINOTTIO DELLA PRIMAVERA.]
 [ИНИЦИАЛ: G]IOVANE di giusta statura,vestito dalla parte destra da alto,& a basso di color bianco,& dall'altro lato di color negro,cinto in mezzo con vna cintura alquanto larga, di color turchino,seguita senza nodi con alcune stelle, à vso di circolo, terrà sotto il braccio destro con bella gratia vn'ariete,& con la sinistra mano vn mazzo di varij fiori,& alli piedi hauera due alette del color del vestimento, cioè dal lato bianco bianche,& dal lato negro nere .
-Equinottio è quel tempo, nel quale il giorno è eguale con la notte, & questo auuiene due volte l'anno, vna di Marzo alli 21. entrando il sole nel segno dell'Ariete , portando à noi la Primauera , & di Settembre alli 13. portando l'Autunno con la maturità de'frutti.
+Equinottio è quel tempo, nel quale il giorno è eguale con la notte, & questo auuiene due volte l'anno, vna di Marzo alli 21. entrando il sole nel segno dell'Ariete , portando à noi la Primauera , & di Settembre alli 23. portando l'Autunno con la maturità de'frutti.
 Si dice Equinottio,cioè eguale,& equinottiale , cioè equidiale,& anco equatore, cioè eguagliatore del giorno con la notte, & per quello, che ne mostra il Sacrobosco nella sua sfera : equinottiale è vn circolo , che diuide la sfera per mezzo,cingendo il primo mobile, lo diuide in due parti,& similmente i poli del mondo.
 Si dipinge giouane, perche venendo l'equinottio nel principio della Primauera,nel mese di Marzo,gli antichi faceuano,che in detto mese fosse principio dell'anno.Dicesi anco,che fosse la creatione del mondo,& anco l'anno della Redentione,& della Passione di N. S. & anco da quello nel primo grado dell'Ariete essere stato creato il Sole, auttore del detto Equinotio; onde non fuor di proposito gl' antichi fecero , che in questo mese fosse principio dell'anno,essendo che egli sia priuilegiato piu degl' altri, non solo per le ragioni dette di sopra , ma perche da questo si pigliano l'Epatte,le lettere Dominicali, & altri computi celesti.
 Si rappresenta di giusta statura, per essere eguagliatore,che vuol dire eguale, cioè pari.
