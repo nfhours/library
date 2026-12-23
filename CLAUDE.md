@@ -2,6 +2,33 @@
 
 ## Метки отката
 
+### backup-before-ripa1603-enfr-2026-12-23
+
+Состояние `main` обоих репозиториев перед выкладкой EN/FR Рипы 1603 (этап 3б). Метки есть локально и в `origin`.
+
+- `nfhours/library`: метка `backup-before-ripa1603-enfr-2026-12-23` = `a550f363` (app.js v281).
+- `nfhours/ripa-1603`: метка `backup-before-ripa1603-enfr-2026-12-23` = `30fa6b0d` (EN/FR ещё не переведены, «О книге» — прежний третий абзац).
+
+Откат — так же, как для метки ниже, новым коммитом, с подстановкой имени этой метки:
+
+```sh
+# библиотека (в клоне nfhours/library на ветке main)
+git fetch origin --tags
+git diff --stat backup-before-ripa1603-enfr-2026-12-23 HEAD
+git restore --source=backup-before-ripa1603-enfr-2026-12-23 --staged --worktree -- .
+git commit -m "Откат библиотеки к backup-before-ripa1603-enfr-2026-12-23"
+git push origin main
+# только код сайта: git checkout backup-before-ripa1603-enfr-2026-12-23 -- app.js app.css index.html
+
+# данные Рипы 1603 (в клоне nfhours/ripa-1603 на ветке main)
+git fetch origin --tags
+git restore --source=backup-before-ripa1603-enfr-2026-12-23 --staged --worktree -- .
+git commit -m "Откат данных к backup-before-ripa1603-enfr-2026-12-23"
+git push origin main
+```
+
+Проверка: `curl -s https://library.94hours.com/index.html | grep -o 'app.js?v=[0-9]*'` (в метке `v=281`, после выкладки `v=282`); `curl -s https://nfhours.github.io/ripa-1603/entries.json | grep -c '"text_en"'` (в метке `0`).
+
 ### backup-before-ripa1603-2026-12-22
 
 Состояние `main` обоих репозиториев перед выкладкой Рипы 1603 (этап 2, шаг 6). Метки есть локально и в `origin`.
