@@ -6770,7 +6770,7 @@ Siede sopra il Globo ( come dicemmo ) per dimostrare, come l'Italia è Signora, 
 ne, & dal sinistro vno scudo con due, ouero tre dardi.
 Liguria secondo il Biondo è prima Regione dell'Italia dall'Apennino sino al mar Tosco, & Catone, Sempronio, & Beuzo, dicono, che la Liguria pigliasse tal nome da Ligusto figliuolo di Fetonte Egittio, che venne in questo luoco ad habitare insieme con suo padre, auanti che venissero i Greci d'Attica, & Enotrio d'Arcadia.
 Fù poi questo luoco chiamato Genouesato da Genona Città principale, & nobilissima di questa Prouincia.
-Magra, & sopra vn sasso si dipinge, per essere la maggior parte di questa Prouincia sterile, ( secondo che scriue il Biondo ) dicendo; che li Romani erano soliti di mandare spesso Colonie in tante parti d'Italia, nonne mandarono pure vna à Genoua, nè in altro luoco di essa Prouincia, temendo, che i soldati per detta cagione non vi potessero habitare. Onde Strabone nel libro quinto, scriue il Genouesato esser posto frà i monti Apennini, & che conuiene à paesani per raccorre qualche cosa da viuere zappare i loro sassosi, & aspri luoghi, anzi spezzare li sassi per accrescere la coltiuatione. Il medesimo accenna Cicerone in vn'oratione contra Nullo, dicendo.
+Magra, & sopra vn sasso si dipinge, per essere la maggior parte di questa Prouincia sterile, ( secondo che scriue il Biondo ) dicendo; che li Romani erano soliti di mandare spesso Colonie in tante parti d'Italia, non ne mandarono pure vna à Genoua, nè in altro luoco di essa Prouincia, temendo, che i soldati per detta cagione non vi potessero habitare. Onde Strabone nel libro quinto, scriue il Genouesato esser posto frà i monti Apennini, & che conuiene à paesani per raccorre qualche cosa da viuere zappare i loro sassosi, & aspri luoghi, anzi spezzare li sassi per accrescere la coltiuatione. Il medesimo accenna Cicerone in vn'oratione contra Nullo, dicendo.
 Ligures montani, duri, & agrestes.
 La veste con il recamo d'oro dinota la copia grande de'danari, oro, argento, & altre ricchezze infinite, di che abondano questi Popoli, li quali con industria, & valore hanno in diuersi tempi acquistate, & tutta via l'augumentano in infinito, come Giouan Maria Cataneo nella sua Genoua ampiamente ne scriue.
 Tiene con la sinistra mano il ramo di palma, per dimostrare, che non poco honore riceue ogn'anno da questa pianta, questa Prouincia, poiche de i suoi candidi rami il Sommo Pontefice nella Quadragesima benedisca & distribuisca con molta veneratione à tanti Illustrissimi Signori Cardinali, à Prelati, & ad altri principali.
@@ -6840,7 +6840,7 @@ Del presente Pontefice CLEMENTE VIII. ognun vede chiaro la mirabil pietà, & l'o
 santissima mente di Sua Beatitudine, & per l'orationi sparse di lagrime che molto frequentemente fà, & per quelle che di continuo fà fare al santissimo Sacramento dal suo Popolo oltre infinite altre attioni di singolar Carità, e di raro essempio della Santità sua, ogni impresa gli sia sotto il suo felicissimo Pontificato successa prosperamente, & fauorito da Dio à tranquillità, & pace vniuersale del popolo Christiano ad augumento del culto diuino, & dello stato Ecclesiastico; onde restaranno di tanto Pontefice ( che piaccia al Signore Iddio di conseruarlo lunghissimo tempo ) memorie gloriosissime.
 [ЗАГОЛОВОК: VMBRIA.]
 [ГРАВЮРА: без подписи]
-[ИНИЦИАЛ: V]NA vecchia vestita à l'antica, cõ elmo in testa, starà in mezo à le radici de più monti altisimi, che adombrino parte del suo corpo, con la destra mano eleuata sosterrà vn Tempio fuor dell'ombra, con alquanti
+[ИНИЦИАЛ: V]NA vecchia vestita à l'antica, cõ elmo in testa, starà in mezo à le radici de più monti altissimi, che adombrino parte del suo corpo, con la destra mano eleuata sosterrà vn Tempio fuor dell'ombra, con alquanti
 
 Колонтитул: DI CESARE RIPA. 255
 Кустод: raggi
@@ -7032,7 +7032,7 @@ Sotto il braccio destro tenghi vn fascio di spighe di grano, & con la sinistra m
 fecondissima del suo frutto, & à canto ve sia vna spelonca dalla quale esca,
 & fumo, & acqua.
 Fù da Plinio nel 3. lib. nominata questa Prouintia Campagna felice
-dalla felice produttione de frutti, i quali d'essa abondeuolmēte si cauano..
+dalla felice produttione de frutti, i quali d'essa abondeuolmēte si cauano.
 
 Колонтитул: ICONOLOGIA 262 / CAMPAGNA FELICE, OVERO TERRA DI LAVORO.
 Кустод: Al fine
@@ -7251,7 +7251,7 @@ talia gli mossero guerra solo li Marchegiani, de'quali i Fermani restorno
 in fede, & combatterrono in lor seruigio; onde questa Prouincia, & que-
 sta Città ne acquistò lode di fedele, & per loro gloria ne i luoghi publici
 si vede scritto. *Firmum firma fides Romanorum Colonia;* onde ragioneuolmen-
-te se gli è messo à canto il cane, per dimostrare la fedeltà loro
+te se gli è messo à canto il cane, per dimostrare la fedeltà loro;
 Oltre di ciò per dimostrare, che in questa Prouincia vi sono cani di gran
 stima, e bontà, & di essi ne vanno per tutta l'Italia, & ritornando al valore, &
 fedeltà di questi soldati, si dimostra da Velleio Paterculo quando dice,
