@@ -255,6 +255,14 @@
 |---|---|---|---|
 | r175 | once on the 13th [?1] of September | once on the 23rd of September | итальянский исправлен по скану 0151: «alli 23.» |
 | r175 | \n- [?1] «13.»: printed 13 September; in r176 the same equinox is dated the 23rd of September. The two articles disagree; translated as printed. |  | помета снята: дата исправлена в итальянском |
+| r173 | Father Fr. Ignazio | Father Friar Ignazio | italian «P. Fr.» — как в r9 «Father Friar Ignazio Danti» |
+| r178 | Reverend Fra Ignazio of Perugia | Reverend Friar Ignazio of Perugia | «R.F.» — Friar, как в r9, r173 |
+| r175 | «similmente i poli del mondo» | “similmente i poli del mondo” | пометы EN: итальянские слова в “ ” (RULES, сквозная проверка 2) |
+| r176 | «23.» | “23.” | пометы EN: итальянские слова в “ ” (RULES, сквозная проверка 2) |
+| r181 | winds and rain.\n | winds and rain. / (Anguillara)\n | строка автора, как во FR и как в [3] той же статьи и r180 [7] («la sopradetta autorità») |
+| r199 | Ambrose’s work | Ambrose's work | апостроф прямой ' (сквозная 1) |
+| r199 | Sacramento dell’Altare | Sacramento dell'Altare | апостроф прямой ' (сквозная 1) |
+| r200 | l’anima con | l'anima con | апостроф прямой ' (сквозная 1) |
 
 ## Итальянский текст
 

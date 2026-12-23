@@ -298,7 +298,25 @@
 
 | статья | было | стало | почему |
 |---|---|---|---|
+| r206 | «al quale» | “al quale” | пометы EN: итальянские слова в “ ” (RULES, сквозная проверка 2) |
+| r208 | «senza piedi» | “senza piedi” | пометы EN: итальянские слова в “ ” (RULES, сквозная проверка 2) |
+| r217 | «perit … in ore» | “perit … in ore” | пометы EN: итальянские слова в “ ” (RULES, сквозная проверка 2) |
+| r219 | «trigesimo» | “trigesimo” | пометы EN: итальянские слова в “ ” (RULES, сквозная проверка 2) |
+| r220 | «lib.1o.» | “lib.1o.” | пометы EN: итальянские слова в “ ” (RULES, сквозная проверка 2) |
+| r223 | «taci» | “taci” | пометы EN: итальянские слова в “ ” (RULES, сквозная проверка 2) |
 | r229 | \n- [?1] «di mente catto»: unclear; “catto” is probably “cattivo” (wicked) or a misprint; rendered “of wicked mind”. |  | помета снята по проверке: «di mente catto» = mentecatto |
+| r245 | §Fraud, from Ariosto | §Fraud, after Ariosto | остаток заголовка с автором: after, как r190, r311 |
+| r233 | as St Thomas teaches | as Saint Thomas teaches | Saint, не St (сквозная 1, словарь) |
+| r231 | a drawn sword, around which | a bare sword, around which | spada ignuda = bare sword (в корпусе bare 13 : drawn 2; FR épée nue) |
+| r239 | holds a drawn sword in her right hand | holds a bare sword in her right hand | то же |
+| r227 | «cognitione» | “cognitione” | пометы EN: итальянские слова в “ ” (RULES, сквозная проверка 2) |
+| r228 | «accendandosi» | “accendandosi” | пометы EN: итальянские слова в “ ” (RULES, сквозная проверка 2) |
+| r229 | «non si cura del male imminente, per sfuggire quello…» | “non si cura del male imminente, per sfuggire quello…” | пометы EN: итальянские слова в “ ” (RULES, сквозная проверка 2) |
+| r233 | «sopra vn'albero» | “sopra vn'albero” | пометы EN: итальянские слова в “ ” (RULES, сквозная проверка 2) |
+| r237 | «ord.» | “ord.” | пометы EN: итальянские слова в “ ” (RULES, сквозная проверка 2) |
+| r238 | «sternio» | “sternio” | пометы EN: итальянские слова в “ ” (RULES, сквозная проверка 2) |
+| r240 | «demostrat … vti est» | “demostrat … vti est” | пометы EN: итальянские слова в “ ” (RULES, сквозная проверка 2) |
+| r243 | «ageuolmente bello» | “ageuolmente bello” | пометы EN: итальянские слова в “ ” (RULES, сквозная проверка 2) |
 
 ## Итальянский текст
 

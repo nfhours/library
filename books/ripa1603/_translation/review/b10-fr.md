@@ -329,6 +329,20 @@
 | 3 | 5 | смысл | l'interesse tiene altrui in gelosia del proprio commodo | l'intérêt tient autrui en jalousie de son propre avantage | l'intérêt tient l'homme jaloux de son propre avantage | altrui здесь – «человека», в современном французском «autrui» = другие; выходит, что корысть держит в ревности других (EN a man, RU человека). | принято |
 | 4 | 8 | имя/термин | huomo di bello ingegno | homme de bel esprit | homme de beau talent | Словарь: ingegno = talent; «bel esprit» по-французски с оттенком иронии. | принято |
 
+## Правки при внесении
+
+| статья | было | стало | почему |
+|---|---|---|---|
+| r310 | reçut des Anciens | reçut des anciens | «les anciens» строчными, как в r1–r170 (сквозная 1); EN ancients |
+| r320 | une flûte, les Anciens figurèrent | une flûte, les anciens figurèrent | «les anciens» строчными, как в r1–r170 (сквозная 1); EN ancients |
+| r321 | Hiéroglyphiques que les Anciens signifiaient | Hiéroglyphiques que les anciens signifiaient | «les anciens» строчными, как в r1–r170 (сквозная 1); EN ancients |
+| r327 | Horapollon que les Anciens employaient | Horapollon que les anciens employaient | «les anciens» строчными, как в r1–r170 (сквозная 1); EN ancients |
+| r327 | Les Anciens représentèrent | Les anciens représentèrent | «les anciens» строчными, как в r1–r170 (сквозная 1); EN ancients |
+| r334 | C'est pourquoi les Anciens, lorsqu'ils | C'est pourquoi les anciens, lorsqu'ils | «les anciens» строчными, как в r1–r170 (сквозная 1); EN ancients |
+| r334 | employées par les Anciens dans | employées par les anciens dans | «les anciens» строчными, как в r1–r170 (сквозная 1); EN ancients |
+| r336 | Les Anciens tinrent | Les anciens tinrent | «les anciens» строчными, как в r1–r170 (сквозная 1); EN ancients |
+| r346 | [7] §Intérêt\n | [7] §Intérêt propre\n | повторный § той же статьи = название [1] «Intérêt propre» (EN оба раза Self-Interest) |
+
 ## Итальянский текст
 
 Сверено по снимку H (сканы 0241, 0244, 0245, 0257, 0258, 0263).

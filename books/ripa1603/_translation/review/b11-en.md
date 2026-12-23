@@ -148,6 +148,13 @@
 | 3 | 5 | стиль | Firmum firma fides Romanorum Colonia | “Firmum firma fides Romanorum Colonia” (“Firmum, firm loyalty, colony of the Romans”) | “Firmum, firm loyalty, colony of the Romans” | И4.17: надпись не на фигуре и не на медали — только перевод (так в RU). | принято |
 | 4 | 5 | итальянский | per dimostrare la fedeltà loro Oltre di ciò | – | – | Между «loro» и «Oltre» нет точки; ожидается «loro. Oltre». Перевод уже по смыслу. Сверить по снимку. | итальянский: см. раздел «Итальянский текст» |
 
+## Правки при внесении
+
+| статья | было | стало | почему |
+|---|---|---|---|
+| r355 | «come ella à tutto il paese» | “come ella à tutto il paese” | пометы EN: итальянские слова в “ ” (RULES, сквозная проверка 2) |
+| r356 | «aut vt Straboni placet» | “aut vt Straboni placet” | пометы EN: итальянские слова в “ ” (RULES, сквозная проверка 2) |
+
 ## Итальянский текст
 
 Сверено по снимку H (сканы 0270–0272, 0274–0279, 0281, 0283, 0284, 0286, 0291).

@@ -170,6 +170,23 @@
 | статья | было | стало | почему |
 |---|---|---|---|
 | r289 | \n- non le dieu Picus |  | продолжение пояснения перенесено в строку Pico (проверка) |
+| r290 | et de la gauche un crabe de mer | et dans la gauche un crabe de mer | nella destra/sinistra = «dans la (main)…»; «de la» только для con la (RULES И3.10, сквозная 1: r152, r153) |
+| r297 | livre 2, chap. 41 | livre 2, chapitre 41 | «chapitre N», не «chap. N» (сквозная 1; EN chapter) |
+| r297 | livre 13, chap. 17 et 18 | livre 13, chapitre 17 et 18 | «chapitre N», не «chap. N» (сквозная 1; EN chapter) |
+| r297 | livre 18, chap. 14 | livre 18, chapitre 14 | «chapitre N», не «chap. N» (сквозная 1; EN chapter) |
+| r297 | §Heure première | §Première heure | те же § «HORA PRIMA…» в r298: «§Première heure» (естественный порядок слов) |
+| r297 | §Heure deuxième | §Deuxième heure | те же § «HORA PRIMA…» в r298: «§Première heure» (естественный порядок слов) |
+| r297 | §Heure troisième | §Troisième heure | те же § «HORA PRIMA…» в r298: «§Première heure» (естественный порядок слов) |
+| r297 | §Heure quatrième | §Quatrième heure | те же § «HORA PRIMA…» в r298: «§Première heure» (естественный порядок слов) |
+| r297 | §Heure cinquième | §Cinquième heure | те же § «HORA PRIMA…» в r298: «§Première heure» (естественный порядок слов) |
+| r297 | §Heure sixième | §Sixième heure | те же § «HORA PRIMA…» в r298: «§Première heure» (естественный порядок слов) |
+| r297 | §Heure septième | §Septième heure | те же § «HORA PRIMA…» в r298: «§Première heure» (естественный порядок слов) |
+| r297 | §Heure huitième | §Huitième heure | те же § «HORA PRIMA…» в r298: «§Première heure» (естественный порядок слов) |
+| r297 | §Heure neuvième | §Neuvième heure | те же § «HORA PRIMA…» в r298: «§Première heure» (естественный порядок слов) |
+| r297 | §Heure dixième | §Dixième heure | те же § «HORA PRIMA…» в r298: «§Première heure» (естественный порядок слов) |
+| r297 | §Heure onzième | §Onzième heure | те же § «HORA PRIMA…» в r298: «§Première heure» (естественный порядок слов) |
+| r297 | §Heure douzième | §Douzième heure | те же § «HORA PRIMA…» в r298: «§Première heure» (естественный порядок слов) |
+| r299 | pour cette raison Christ Notre-Seigneur | pour cette raison le Christ Notre-Seigneur | «le Christ» с артиклем (сквозная 1: r89) |
 
 ## Итальянский текст
 

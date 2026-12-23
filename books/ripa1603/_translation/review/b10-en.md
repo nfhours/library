@@ -302,6 +302,12 @@
 |---|---|---|---|---|---|---|---|
 | 1 | 3 | стиль | perche cō la canna i pescatori pongono il cibo al pesce | than itself, because with the rod fishermen | than itself. For with the rod fishermen | Фраза около 60 слов (И2.7); в RU разбита там же. | принято |
 
+## Правки при внесении
+
+| статья | было | стало | почему |
+|---|---|---|---|
+| r343 | §Envy, by Alciato | §Envy, after Alciato | остаток заголовка с автором: after, как r190, r311 |
+
 ## Итальянский текст
 
 Сверено по снимку H (сканы 0241, 0244, 0245, 0257, 0258, 0263).

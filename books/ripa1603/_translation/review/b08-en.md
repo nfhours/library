@@ -313,6 +313,16 @@
 | 2 | 3 | типографика | L'habito di Matrona | The dress of a Matron shows | The dress of a matron shows | Таблица И3.9 и словарь: matron со строчной. | принято |
 | 3 | 4 | стиль | ne' corpi pesanti,& è quel decoro | the gravity in heavy bodies, and it is that decorum | the gravity in heavy bodies. It is that decorum | Фраза около 80 слов (И2.7); так разбито и в RU. | принято |
 
+## Правки при внесении
+
+| статья | было | стало | почему |
+|---|---|---|---|
+| r251 | is held by the sacred writings to be | is held by Holy Scripture to be | sacre lettere = Holy Scripture (словарь; r88, r159, r229, r290, r333) |
+| r264 | must learn judgment from | must learn judgement from | британская орфография judgement (сквозная 1; r270, r271, r325, r346) |
+| r264 | and that judgment results | and that judgement results | то же |
+| r260 | guided by Aurora, | guided by Dawn, | олицетворение в прозе — Dawn, как в r76, r78 и в названии r76 «Chariot of Dawn»; Aurora — только в стихах (r46, r297) |
+| r260 | and Aurora is said to guide | and Dawn is said to guide | олицетворение в прозе — Dawn, как в r76, r78 и в названии r76 «Chariot of Dawn»; Aurora — только в стихах (r46, r297) |
+
 ## Итальянский текст
 
 Сверено по снимку H (сканы 0081, 0196, 0197, 0199, 0200, 0205, 0207–0209, 0212–0215, 0492).

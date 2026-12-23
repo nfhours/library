@@ -296,6 +296,22 @@
 |---|---|---|---|---|---|---|---|
 | 1 | 2 | фигура | & con vn fanciullo in braccio , & che stia in atto di fuggire | et un jeune garçon dans les bras, qui est en posture de fuir. | et un jeune garçon dans les bras ; elle est en posture de fuir. | «che stia» относится к женщине, не к мальчику. | принято |
 
+## Правки при внесении
+
+| статья | было | стало | почему |
+|---|---|---|---|
+| r205 | [3] On la peint jeune | [3] On la représente jeune | RULES И3.11 и сквозная 1: формула si dipinge = «on la (le) représente», не peindre/dépeindre |
+| r211 | [4] On peint les fleuves couchés | [4] On représente les fleuves couchés | RULES И3.11 и сквозная 1: формула si dipinge = «on la (le) représente», не peindre/dépeindre |
+| r212 | On peut aussi peindre cette figure | On peut aussi représenter cette figure | RULES И3.11 и сквозная 1: формула si dipinge = «on la (le) représente», не peindre/dépeindre (si può dipingere) |
+| r213 | [3] On le peint de cette manière | [3] On le représente de cette manière | RULES И3.11 и сквозная 1: формула si dipinge = «on la (le) représente», не peindre/dépeindre |
+| r213 | On pourra aussi peindre ce fleuve vieux | On pourra aussi représenter ce fleuve vieux | RULES И3.11 и сквозная 1: формула si dipinge = «on la (le) représente», не peindre/dépeindre |
+| r213 | on y peint aussi cet oiseau | on y représente aussi cet oiseau | RULES И3.11 и сквозная 1: формула si dipinge = «on la (le) représente», не peindre/dépeindre |
+| r233 | Elle est dépeinte aveugle | Elle est représentée aveugle | RULES И3.11 и сквозная 1: формула si dipinge = «on la (le) représente», не peindre/dépeindre |
+| r246 | [5] Elle est dépeinte ailée | [5] Elle est représentée ailée | RULES И3.11 и сквозная 1: формула si dipinge = «on la (le) représente», не peindre/dépeindre |
+| r243 | tient de la main droite un rameau de tilleul | tient dans la main droite un rameau de tilleul | nella destra/sinistra = «dans la (main)…»; «de la» только для con la (RULES И3.10, сквозная 1: r152, r153) |
+| r233 | les Gentils, chap. 92 | les Gentils, chapitre 92 | «chapitre N», не «chap. N» (сквозная 1; EN chapter) |
+| r245 | §Fraude, de l'Arioste | §Fraude, d'après l'Arioste | остаток заголовка с автором: d'après, как r311, r343 |
+
 ## Итальянский текст
 
 Сверено по снимку H (сканы 0173, 0174, 0177, 0181–0183, 0187–0189, 0191–0194).

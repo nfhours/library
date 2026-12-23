@@ -270,7 +270,33 @@
 | статья | было | стало | почему |
 |---|---|---|---|
 | r175 | en septembre, le 13, | en septembre, le 23, | итальянский исправлен по скану 0151: «alli 23.» |
+| r171 | nous peindrons Amphion | nous représenterons Amphion | RULES И3.11 и сквозная 1: формула si dipinge = «on la (le) représente», не peindre/dépeindre (dipingeremo — фигура Рипы) |
+| r171 | C'est pourquoi aussi les Anciens ont représenté | C'est pourquoi aussi les anciens ont représenté | «les anciens» строчными, как в r1–r170 (сквозная 1); EN ancients |
+| r171 | aussi appelé par les Anciens l'arc-en-ciel | aussi appelé par les anciens l'arc-en-ciel | «les anciens» строчными, как в r1–r170 (сквозная 1); EN ancients |
+| r171 | [21] Les Anciens représentaient | [21] Les anciens représentaient | «les anciens» строчными, как в r1–r170 (сквозная 1); EN ancients |
+| r175 | au mois de mars, les Anciens faisaient | au mois de mars, les anciens faisaient | «les anciens» строчными, как в r1–r170 (сквозная 1); EN ancients |
+| r175 | non sans raison, les Anciens firent | non sans raison, les anciens firent | «les anciens» строчными, как в r1–r170 (сквозная 1); EN ancients |
+| r173 | Père Fr. Ignace | Père frère Ignazio | одно лицо — Ignazio (Egnazio) Danti, епископ Алатри; словарь «Ignatio Danti = Ignazio Danti», FR r9 «frère Ignazio Danti»; «Fr.» = frère, как в r9 |
+| r173 | Révérendissime Père Ignace, | Révérendissime Père Ignazio, | одно лицо — Ignazio (Egnazio) Danti, епископ Алатри; словарь «Ignatio Danti = Ignazio Danti», FR r9 «frère Ignazio Danti» |
+| r173 | - Ignatio = Ignace = Ignace de Pérouse, évêque d'Alatri | - Ignatio = Ignazio = Ignazio Danti, de Pérouse, évêque d'Alatri | одно лицо — Ignazio (Egnazio) Danti, епископ Алатри; словарь «Ignatio Danti = Ignazio Danti», FR r9 «frère Ignazio Danti» (строку словаря «Ignatio = Ignace» см. вопрос владельцу) |
+| r178 | frère Ignace de Pérouse | frère Ignazio de Pérouse | одно лицо — Ignazio (Egnazio) Danti, епископ Алатри; словарь «Ignatio Danti = Ignazio Danti», FR r9 «frère Ignazio Danti» |
+| r174 | [2] Comme peinte dans la Bibliothèque Vaticane. | [2] Comme elle est peinte dans la Bibliothèque Vaticane. | формула «Come dipinta in…» о росписи: «Comme elle est peinte…», как r34, r39 (r33) |
+| r193 | [4] On la dépeint jeune | [4] On la représente jeune | RULES И3.11 и сквозная 1: формула si dipinge = «on la (le) représente», не peindre/dépeindre |
+| r194 | [3] On la dépeint jeune et robuste | [3] On la représente jeune et robuste | RULES И3.11 и сквозная 1: формула si dipinge = «on la (le) représente», не peindre/dépeindre |
+| r195 | c'est pourquoi on dépeint au-dessus de la tête | c'est pourquoi on représente au-dessus de la tête | RULES И3.11 и сквозная 1: формула si dipinge = «on la (le) représente», не peindre/dépeindre |
+| r189 | en figure de Christ Notre Seigneur | en figure du Christ Notre-Seigneur | «le Christ Notre-Seigneur» с артиклем и дефисом (сквозная 1: r89, r145, r157) |
+| r180 | les ruisseaux. / (Ovide) | les ruisseaux. / (Ovide, dans la traduction d'Anguillara) | тот же перевод Ангвиллары, что в [5] той же статьи; EN [7] «(Ovid, translated by Anguillara)» |
+| r190 | §Mauvaise renommée de Claudien | §Mauvaise renommée, d'après Claudien | остаток печатного заголовка «di Claudiano»: d'après, как r311, r343 (EN after Claudian) |
 | r199 | nt de l'autel, c'est pourquoi on la peint avec la croix  | nt de l'autel, c'est pourquoi on la représente avec la croix  | sweep-enfr-1: формула «si dipinge» = «on la représente» (RULES И3.11) |
+| r199 | livre 1, chap. 2, tome 4 | livre 1, chapitre 2, tome 4 | «chapitre N», не «chap. N» (сквозная 1; EN chapter) |
+| r199 | aux Hébreux, chap. 11. | aux Hébreux, chapitre 11. | «chapitre N», не «chap. N» (сквозная 1; EN chapter) |
+| r199 | les œuvres, chap. 15, tome 4 | les œuvres, chapitre 15, tome 4 | «chapitre N», не «chap. N» (сквозная 1; EN chapter) |
+| r199 | saint Jacques, chap. 2, | saint Jacques, chapitre 2, | «chapitre N», не «chap. N» (сквозная 1; EN chapter) |
+| r199 | au chap. 11 : | au chapitre 11 : | «chapitre N», не «chap. N» (сквозная 1; EN chapter) |
+| r199 | aux Romains, chap. 10 | aux Romains, chapitre 10 | «chapitre N», не «chap. N» (сквозная 1; EN chapter) |
+| r199 | aux Hébreux, chap. 4. | aux Hébreux, chapitre 4. | «chapitre N», не «chap. N» (сквозная 1; EN chapter) |
+| r200 | l'Apocalypse, chap. 2 | l'Apocalypse, chapitre 2 | «chapitre N», не «chap. N» (сквозная 1; EN chapter) |
+| r200 | livre 1, chap. 10. | livre 1, chapitre 10. | «chapitre N», не «chap. N» (сквозная 1; EN chapter) |
 
 ## Итальянский текст
 

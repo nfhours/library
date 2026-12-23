@@ -187,7 +187,27 @@
 
 | статья | было | стало | почему |
 |---|---|---|---|
+| r296 | §Honor on the Medal of Antoninus Pius | §Honor on the medal of Antoninus Pius | «on the medal of» строчными, как r170, r171, r197, r198, r270 |
+| r296 | §Honor on the Medal of Vitellius | §Honor on the medal of Vitellius | то же |
+| r297 | the gates of Heaven being opened | the gates of heaven being opened | heaven строчными (RULES И2.8); с прописной только христианский Heaven |
+| r297 | preside over the gates of Heaven | preside over the gates of heaven | heaven строчными (RULES И2.8); с прописной только христианский Heaven |
+| r297 | charge of the gates of Heaven together | charge of the gates of heaven together | heaven строчными (RULES И2.8); с прописной только христианский Heaven |
+| r297 | in the middle of Heaven, | in the middle of heaven, | heaven строчными (RULES И2.8); с прописной только христианский Heaven |
+| r297 | the middle of the Heaven, | the middle of the heaven, | heaven строчными (RULES И2.8); с прописной только христианский Heaven |
+| r297 | other side of the Heaven | other side of the heaven | heaven строчными (RULES И2.8); с прописной только христианский Heaven |
 | r305 | or because indulgence softens rigour. | or because indulgence softens rigour.\n\n## Сомнительные места\n\nнет\n\n## Новые термины\n\nнет | в выдаче не было служебных разделов (проверка) |
+| r298 | §First hour | §The First Hour | те же итальянские § «HORA PRIMA…» в r297: «§The First Hour» |
+| r298 | §Second hour | §The Second Hour | те же итальянские § «HORA PRIMA…» в r297: «§The First Hour» |
+| r298 | §Third hour | §The Third Hour | те же итальянские § «HORA PRIMA…» в r297: «§The First Hour» |
+| r298 | §Fourth hour | §The Fourth Hour | те же итальянские § «HORA PRIMA…» в r297: «§The First Hour» |
+| r298 | §Fifth hour | §The Fifth Hour | те же итальянские § «HORA PRIMA…» в r297: «§The First Hour» |
+| r298 | §Sixth hour | §The Sixth Hour | те же итальянские § «HORA PRIMA…» в r297: «§The First Hour» |
+| r298 | §Seventh hour | §The Seventh Hour | те же итальянские § «HORA PRIMA…» в r297: «§The First Hour» |
+| r298 | §Eighth hour | §The Eighth Hour | те же итальянские § «HORA PRIMA…» в r297: «§The First Hour» |
+| r298 | §Ninth hour | §The Ninth Hour | те же итальянские § «HORA PRIMA…» в r297: «§The First Hour» |
+| r298 | §Tenth hour | §The Tenth Hour | те же итальянские § «HORA PRIMA…» в r297: «§The First Hour» |
+| r298 | §Eleventh hour | §The Eleventh Hour | те же итальянские § «HORA PRIMA…» в r297: «§The First Hour» |
+| r298 | §Twelfth hour | §The Twelfth Hour | те же итальянские § «HORA PRIMA…» в r297: «§The First Hour» |
 
 ## Итальянский текст
 
