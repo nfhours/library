@@ -6176,7 +6176,7 @@ Le Rane parimente, come animali, che si generano di putredine, sono da Oro Apoll
 [ИНИЦИАЛ: D]ONNA vestita del colore del verderame, sarà in vista crudele, terrà nel braccio sinistro l'ippopotamo, & con la destra mano vna facella accesa riuolta in giù, con la quale abbrugia vn Pellicano co' suoi figli: che saranno in terra.
 L'impietà, è vitio contrario alla pietà, non pure alla giustitia, & si esercita in danno di se stesso, della Patria di Padre, & di Madre, & si rappresenta vestita di colore di verderame, che è indicio di natura maligna, & nociua, la quale si ritroua in coloro, che drizzano le proprie operationi à danno de benefattori.
 Nel sinistro braccio tiene l'Ippopotamo; perche come esso, quando è cresciuto in età, per desiderio di congiungersi con la madre, vccide il proprio genitore, che gli fà resistenza, così l'empio per secondare i suoi sfrenati appetiti, condescende sceleratamente alla ruina de' suoi maggiori, & benefattori.
-Tiene nella destra mano vna facella accesa, abbrugiando il Pellicano; perche l'operationi dell'empio, non sono volte altroue, che al distruggimento della Carità, & Pietà, la quale assai bene per lo significato del Pellicano, si dichiara come racconta il Ruscello, nel secondo libro delle sue impre se, & noi diremo più diffusamente in altra occasione.
+Tiene nella destra mano vna facella accesa, abbrugiando il Pellicano; perche l'operationi dell'empio, non sono volte altroue, che al distruggimento della Carità, & Pietà, la quale assai bene per lo significato del Pellicano, si dichiara come racconta il Ruscello, nel secondo libro delle sue imprese, & noi diremo più diffusamente in altra occasione.
 
 Колонтитул: ICONOLOGIA 224
 Кустод: IM-
@@ -6423,7 +6423,7 @@ La Corona di palma da S. Ambrogio in quel luogo *Statura tva similis facta est p
 L'Inubidienza non è altro, che vna transgressione volontaria de precetti diuini, ò de gl'humani.
 Il vestito rosso,e la mano alta conuengono alla pertinacia,la quale è cagione d'inubidienza: il freno dimostra che l'amore delle proprie passioni conduce altrui à volontario dispregio delle leggi,& de comandamenti, a' quali siamo tenuti obedire per giustitia,& che però si dimandano metaforicamente, freno de Popoli.
 Hà il capo adorno di penne di pauone, perche l'inubidienza nasce dalla troppa presontione, & superbia.
-L'Aspide si pone per l'inubidienza, perche si attura gl'orecchi per non sentire,& vbidire l'incantatore,che per forza de' suoi incanti lo chiama, come testifica Dauid nel Salmo 57. dicendo *Furor illis secundum similitudinem serpentis, sicut Aspidis surdæ, & obturantis aures suas, qua non exaudit vocem incantantium, & venefici incantantis sapienter.*
+L'Aspide si pone per l'inubidienza, perche si attura gl'orecchi per non sentire,& vbidire l'incantatore,che per forza de' suoi incanti lo chiama, come testifica Dauid nel Salmo 57. dicendo *Furor illis secundum similitudinem serpentis, sicut Aspidis surdæ, & obturantis aures suas, quæ non exaudit vocem incantantium, & venefici incantantis sapienter.*
 
 Колонтитул: 236 ICONOLOGIA
 Кустод: INSI-
