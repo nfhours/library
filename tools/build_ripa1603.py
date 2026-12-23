@@ -9,18 +9,52 @@
 
 Читает books/ripa1603/_crops/crops.json (рамки в % исходного кадра ~/Projects/photos/ripa1603/<ключ>, ключи IA/NNNN.jpg — копия Internet Archive, Duke; прежние H/… — Heidelberg),
 режет оригиналы и пишет в репозиторий данных ~/Projects/ripa-1603/ (публикуется на GitHub Pages):
-  img/<скан>_<k>.webp        — гравюра (длинная сторона ≤ 1600)
-  thumb/<скан>_<k>_t.webp    — миниатюра (ширина 240)
+  img/<скан>_<k>.webp          — гравюра как в скане (длинная сторона ≤ 1600)
+  img/<скан>_<k>_display.webp  — она же в тоне библиотеки: бумага прозрачна, краска цвета Картари (make_display_ripa1603); её показывает сайт
+  thumb/<скан>_<k>_t.webp      — миниатюра (ширина 240) из _display, тоже с прозрачностью
   engravings.json            — список: file, scan, printed, k, статьи-кандидаты (по entries.json)
 Рамка с noPlate=true пропускается. Пересборка идемпотентна: файлы, которых больше нет в crops.json, удаляются.
 """
 import json, os, re, sys
+import cv2
+import numpy as np
 from PIL import Image
 
 LIB = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.expanduser("~/Projects/ripa-1603/")
 PH = os.path.expanduser("~/Projects/photos/ripa1603/")
 CROPS = LIB + "/books/ripa1603/_crops/crops.json"
+
+# Тон гравюр: общие параметры — значения по умолчанию make_display_ripa1603 (утверждены владельцем, 23.12.2026);
+# здесь — только исключения: бледные оттиски (штрих пропадал) и листы, где проступал текст с оборота.
+TONE_EXC = {
+    # бледный оттиск — порог ниже, чтобы не пропадал штрих
+    **{n: dict(floor=.30, pct=94) for n in ("0026_1", "0066_1", "0090_1", "0381_1", "0402_1", "0481_1", "0482_1", "0490_1",
+                                            "0502_1", "0536_1", "0543_1")},
+    "0122_1": dict(floor=.20, pct=90),   # ночная сцена: сплошной тёмный фон, при общих параметрах он рассыпался
+    # проступает текст с оборота — порог выше
+    **{n: dict(floor=.50) for n in ("0034_1", "0199_1", "0242_1", "0256_1", "0288_1")},
+    **{n: dict(floor=.55) for n in ("0036_1", "0178_1", "0290_1", "0292_1", "0312_1", "0412_1")},
+    "0306_1": dict(floor=.72, pct=92),           # оборот почти так же тёмен, как штрих: полностью порогом не убирается
+}
+
+
+def make_display_ripa1603(bgr, floor=.40, gamma=.85, pct=97, feather=.008):
+    """Прозрачная копия гравюры (бумага убрана, краска цвета Картари). Вход BGR, выход BGRA."""
+    g = cv2.cvtColor(bgr, cv2.COLOR_BGR2GRAY).astype(np.float32); h, w = g.shape
+    # бумага: местный светлый уровень, затем относительная темнота (тени скана не бледнят штрих)
+    s = cv2.resize(g, (w // 8, h // 8), interpolation=cv2.INTER_AREA)
+    p = cv2.dilate(cv2.GaussianBlur(s, (0, 0), 1), np.ones((9, 9)))
+    p = cv2.resize(cv2.GaussianBlur(p, (0, 0), 9), (w, h), interpolation=cv2.INTER_CUBIC)
+    d = np.clip(1 - g / np.maximum(p, 1), 0, 1)
+    a = np.clip(d / max(np.percentile(d, pct), .05), 0, 1)
+    a = np.clip((a - floor) / (1 - floor), 0, 1) ** gamma
+    fx = max(1, int(feather * w)); fy = max(1, int(feather * h))
+    a *= np.outer(np.clip(np.minimum(np.arange(h), h - 1 - np.arange(h)) / fy, 0, 1),
+                  np.clip(np.minimum(np.arange(w), w - 1 - np.arange(w)) / fx, 0, 1))
+    o = np.zeros((h, w, 4), np.uint8); o[..., :3] = (30, 36, 42)  # INK_COLOR Картари (42,36,30) в BGR
+    o[..., 3] = (a * 255).astype(np.uint8)
+    return o
 
 
 def main():
@@ -44,14 +78,20 @@ def main():
             c.thumbnail((1600, 1600), Image.LANCZOS)
             name = "%04d_%d" % (scan, k)
             c.save(OUT + "img/%s.webp" % name, quality=80, method=6)
-            t = c.copy(); t.thumbnail((240, 360), Image.LANCZOS); t.save(OUT + "thumb/%s_t.webp" % name, quality=55, method=6)
+            bgra = make_display_ripa1603(cv2.cvtColor(np.asarray(c), cv2.COLOR_RGB2BGR), **TONE_EXC.get(name, {}))
+            d = Image.fromarray(cv2.cvtColor(bgra, cv2.COLOR_BGRA2RGBA))
+            d.save(OUT + "img/%s_display.webp" % name, quality=90, alpha_quality=100, method=4)   # как _display Картари и Рипы 1677: 90, альфа без потерь (method=6 — в 75 раз дольше ради 4% размера)
+            t = d.copy(); t.thumbnail((240, 360), Image.LANCZOS); t.save(OUT + "thumb/%s_t.webp" % name, quality=55, method=6)
             keep.add(name)
             pr = (pm.get(scan) or {}).get("printed")
             eng.append({"file": name, "scan": scan, "k": k, "printed": pr, "label": b.get("label"),
                         "articles_on_page": by_page.get(str(pr), []), "size": list(c.size)})
     for d, suf in (("img", ""), ("thumb", "_t")):
         for f in os.listdir(OUT + d):
-            if f.endswith(".webp") and f[:-5 - len(suf)] not in keep: os.remove(OUT + d + "/" + f)
+            if not f.endswith(".webp"): continue
+            n = f[:-5]
+            n = n[:-8] if d == "img" and n.endswith("_display") else n[:len(n) - len(suf)]
+            if n not in keep: os.remove(OUT + d + "/" + f)
     json.dump(eng, open(OUT + "engravings.json", "w"), ensure_ascii=False, indent=0)
     print("гравюр:", len(eng))
 

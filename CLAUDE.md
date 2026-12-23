@@ -2,6 +2,31 @@
 
 ## Метки отката
 
+### backup-before-ripa1603-tone-2026-12-23
+
+Состояние `main` обоих репозиториев перед выкладкой гравюр Рипы 1603 в тоне библиотеки (`_display`, прозрачные миниатюры). Метки есть локально и в `origin`.
+
+- `nfhours/library`: метка `backup-before-ripa1603-tone-2026-12-23` = `a9127a64` (app.js v282).
+- `nfhours/ripa-1603`: метка `backup-before-ripa1603-tone-2026-12-23` = `41a5c0e` (миниатюры на бумаге скана, файлов `_display` нет).
+
+Откат новым коммитом. Сначала код сайта, затем данные: код v283 без файлов `_display` покажет пустые гравюры, а код v282 с новыми данными работает.
+
+```sh
+# код сайта (в клоне nfhours/library на ветке main)
+git fetch origin --tags
+git checkout backup-before-ripa1603-tone-2026-12-23 -- app.js app.css index.html
+git commit -m "Откат кода сайта к backup-before-ripa1603-tone-2026-12-23"
+git push origin main
+
+# данные Рипы 1603 (в клоне nfhours/ripa-1603 на ветке main), если нужны прежние миниатюры
+git fetch origin --tags
+git restore --source=backup-before-ripa1603-tone-2026-12-23 --staged --worktree -- img thumb
+git commit -m "Откат гравюр к backup-before-ripa1603-tone-2026-12-23"
+git push origin main
+```
+
+Проверка: `curl -s https://library.94hours.com/index.html | grep -o 'app.js?v=[0-9]*'` (в метке `v=282`, после выкладки `v=283`); `curl -sI https://nfhours.github.io/ripa-1603/img/0161_1_display.webp | head -1` (в метке `404`, после выкладки `200`).
+
 ### backup-before-ripa1603-align-2026-12-23
 
 Состояние `main` обоих репозиториев перед выкладкой этапа 3в Рипы 1603 (сверка RU/EN/FR, cedro = цитрон). Метки есть локально и в `origin`.
