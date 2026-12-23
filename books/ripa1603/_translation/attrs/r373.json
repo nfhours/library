@@ -1,0 +1,40 @@
+{
+ "id": "r373",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "У древних: Фавн с венцом из руколы и гроздью винограда в руке",
+   "meaning": "Фавн — сладострастный; рукола — чтобы побуждать и сильно подстёгивать дела Венеры; похотливы те, кто чрезмерен в ласках любви, вызванной вином, которое разгорячает",
+   "what_en": "Among the ancients: a Faunus with a crown of rocket and a bunch of grapes in his hand",
+   "meaning_en": "Faunus is lustful; the rocket is to invite and greatly spur on the acts of Venus; lecherous are those who are excessive in the caresses of love caused by wine, which heats",
+   "what_frtrans": "Chez les anciens : un Faune avec une couronne de roquette et une grappe de raisin à la main",
+   "meaning_frtrans": "Le Faune est libidineux ; la roquette sert à inciter et aiguillonner fortement les actes de Vénus ; sont paillards ceux qui sont excessifs dans les caresses de l'amour causé par le vin, qui échauffe"
+  },
+  {
+   "src_par": [
+    5
+   ],
+   "what": "У древних: Венера на баране",
+   "meaning": "Показывает подчинение разума чувству и недозволенным вожделениям",
+   "what_en": "Among the ancients: Venus upon a ram",
+   "meaning_en": "Shows the subjection of reason to sense and to unlawful concupiscence",
+   "what_frtrans": "Chez les anciens : Vénus sur un bélier",
+   "meaning_frtrans": "Montre la sujétion de la raison au sens et aux concupiscences illicites"
+  }
+ ],
+ "motifs": [
+  "faun",
+  "rocket-wreath",
+  "grapes",
+  "venus",
+  "ram"
+ ],
+ "proposals": [
+  "faun",
+  "rocket-wreath"
+ ],
+ "notes": "IT 'Fauno' = Фавн, не сатир"
+}

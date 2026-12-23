@@ -1,0 +1,75 @@
+{
+ "id": "r357",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    7,
+    8,
+    9
+   ],
+   "what": "Женщина с красивым венком на голове из льна с его листьями и цветами и из марены, с ветвью пинии с плодом в правой руке и с метёлками проса, чумизы, стручками бобов и фасоли в левой",
+   "meaning": "Венок изо льна — Плиний очень высоко ценит лён Фаэнцы, помещая его в третью степень по тонкости и плотности и во вторую по белизне; марена — Диоскорид весьма хвалит равеннскую марену как нечто замечательное; метёлки проса и чумизы — плодородие страны во всех родах хлебов и бобовых, и особенно проса, чумизы, бобов и фасоли; ветвь пинии с плодом — благороднейший сосновый лес вокруг Равенны и Червии, столь свойственный этой провинции, что ничто не отличает её от других так, как он; Сикст V в булле о сохранении этих сосновых рощ называет его украшением Италии",
+   "what_en": "A woman with a beautiful wreath on her head, of flax with its leaves and flowers and of madder, with a branch of pine with its fruit in her right hand and with ears of millet, of foxtail millet, pods of broad beans and kidney beans in her left",
+   "meaning_en": "The wreath of flax: Pliny holds the flax of Faenza in very high esteem, placing it in the third grade for fineness and density and in the second grade for whiteness; the madder: Dioscorides greatly praises the madder of Ravenna as something remarkable; the ears of millet and of foxtail millet denote the fertility of the country in all sorts of grain and pulses, and especially in millet, foxtail millet, broad beans and kidney beans; the branch of pine with its fruit shows the most noble forest of pines around Ravenna and Cervia, so proper to this province that nothing makes it so different from the others; Sixtus V, in a bull on the preservation of those pinewoods, calls it the glory of Italy",
+   "what_frtrans": "Une femme avec, sur la tête, une belle guirlande de lin avec ses feuilles et ses fleurs et de garance, avec une branche de pin avec son fruit dans la main droite et avec des panicules de millet, de panic, des cosses de fèves et de haricots dans la gauche",
+   "meaning_frtrans": "La guirlande de lin : Pline tient en très grande estime le lin de Faenza, qu'il place au troisième degré pour la finesse et la densité, et au second degré pour la blancheur ; la garance : Dioscoride loue beaucoup la garance de Ravenne comme chose remarquable ; les panicules de millet et de panic désignent la fertilité du pays pour toutes sortes de céréales et de légumes, et spécialement les millets, les panics, la fève et les haricots ; la branche de pin avec son fruit montre la très noble forêt de pins autour de Ravenne et de Cervia, si propre à cette province qu'aucune chose ne la rend autant différente des autres ; Sixte V, dans une bulle sur la conservation de ces pinèdes, l'appelle l'ornement de l'Italie"
+  },
+  {
+   "src_par": [
+    12,
+    13
+   ],
+   "what": "Тот же венок с несколькими виноградными листьями",
+   "meaning": "Плодородные виноградные лозы Фаэнцы, о которых упоминает Марк Варрон; превосходные, благородные вина Чезены, которые древние отнесли к благородным винам (Плиний) и которые очень ценил Меценат",
+   "what_en": "The same wreath with some vine leaves",
+   "meaning_en": "The fertile vines of Faenza, which Marcus Varro mentions; the excellent, generous wines of Cesena, which the ancients ranked among the generous wines (Pliny) and which Maecenas held in great esteem",
+   "what_frtrans": "La même guirlande avec quelques feuilles de vigne",
+   "meaning_frtrans": "Les vignes fertiles de Faenza, dont fait mention Marcus Varron ; les vins excellents et généreux de Césène, que les anciens ont rangés parmi les vins généreux (Pline) et dont Mécène faisait grand cas"
+  },
+  {
+   "src_par": [
+    14
+   ],
+   "what": "Соль, которую она держит в руке или где-нибудь ещё в сосуде, изображающем майолику",
+   "meaning": "Соль Платон в «Тимее» назвал дорогой и милой богу, Гомер в «Илиаде» назвал божественной, а Плиний записал о ней древнюю пословицу «Нет ничего полезнее соли»; её производят в Червии в таком изобилии, что она поступает и в другие провинции; майолика, которую с особой славой делают в Фаэнце",
+   "what_en": "Salt, which she holds in her hand or elsewhere in a vessel representing majolica",
+   "meaning_en": "Salt, which Plato in the Timaeus called dear and friendly to god, which Homer in the Iliad called divine, and of which Pliny wrote the ancient proverb “Nothing is more useful than salt”; it is produced at Cervia in such abundance that it is shared with other provinces; the majolica which is made with singular renown at Faenza",
+   "what_frtrans": "Du sel, qu'elle tient dans la main ou ailleurs dans un vase qui figurerait la majolique",
+   "meaning_frtrans": "Le sel, que Platon dans le Timée a dit cher et ami de dieu, qu'Homère dans l'Iliade a appelé divin, et dont Pline a écrit l'ancien proverbe « Rien n'est plus utile que le sel » ; on en fait à Cervia une telle quantité qu'il est partagé avec d'autres provinces ; la majolique, que l'on fabrique à Faenza avec une réputation singulière"
+  },
+  {
+   "src_par": [
+    15,
+    16
+   ],
+   "what": "Она же, представленная вооружённой",
+   "meaning": "Воинская доблесть, потому что она в прошлом и в настоящем дала храбрейших людей и знаменитых полководцев",
+   "what_en": "The same, represented armed",
+   "meaning_en": "Military valour, since she has produced in the past, and produces at present, very brave men and famous captains",
+   "what_frtrans": "La même, représentée armée",
+   "meaning_frtrans": "La vertu militaire, car elle a produit dans le passé, et produit à présent, des hommes très braves et de fameux capitaines"
+  }
+ ],
+ "motifs": [
+  "flax-wreath",
+  "madder",
+  "pine-branch",
+  "millet",
+  "foxtail-millet",
+  "bean-pod",
+  "vine-wreath",
+  "salt",
+  "vessel",
+  "armor",
+  "pine-cone"
+ ],
+ "proposals": [
+  "flax-wreath",
+  "madder",
+  "foxtail-millet",
+  "bean-pod",
+  "salt"
+ ],
+ "notes": "vine-wreath: виноградные листья лишь добавлены в льняной венок [13]"
+}

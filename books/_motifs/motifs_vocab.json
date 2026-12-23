@@ -7111,6 +7111,181 @@
    "category": "растение",
    "parent": null,
    "children": []
+  },
+  {
+   "id": "flax-wreath",
+   "ru": "венок из льна",
+   "en": "flax wreath",
+   "fr": "couronne de lin",
+   "category": "предмет",
+   "parent": "wreath",
+   "children": [],
+   "syn": {
+    "ru": [
+     "венок изо льна"
+    ]
+   }
+  },
+  {
+   "id": "madder",
+   "ru": "марена",
+   "en": "madder",
+   "fr": "garance",
+   "category": "растение",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "foxtail-millet",
+   "ru": "чумиза",
+   "en": "foxtail millet",
+   "fr": "panic",
+   "category": "растение",
+   "parent": "grain",
+   "children": [],
+   "syn": {
+    "ru": [
+     "щетинник итальянский"
+    ]
+   }
+  },
+  {
+   "id": "bean-pod",
+   "ru": "стручки бобов",
+   "en": "bean pods",
+   "fr": "cosses de fèves",
+   "category": "растение",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "стручки фасоли"
+    ]
+   }
+  },
+  {
+   "id": "salt",
+   "ru": "соль",
+   "en": "salt",
+   "fr": "sel",
+   "category": "предмет",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "po",
+   "ru": "По",
+   "en": "Po",
+   "fr": "Pô",
+   "category": "персонаж",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "река По"
+    ]
+   }
+  },
+  {
+   "id": "rush",
+   "ru": "камыш",
+   "en": "rush",
+   "fr": "jonc",
+   "category": "растение",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "камыши"
+    ],
+    "en": [
+     "rushes"
+    ],
+    "fr": [
+     "joncs"
+    ]
+   }
+  },
+  {
+   "id": "corsesca",
+   "ru": "корсека",
+   "en": "corsesca",
+   "fr": "corsèque",
+   "category": "оружие",
+   "parent": "weapon",
+   "children": []
+  },
+  {
+   "id": "mouflon",
+   "ru": "муфлон",
+   "en": "mouflon",
+   "fr": "mouflon",
+   "category": "животное",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "муфало"
+    ]
+   }
+  },
+  {
+   "id": "sardonia",
+   "ru": "сардония",
+   "en": "sardonia",
+   "fr": "sardonie",
+   "category": "растение",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "лютик",
+     "сардонская трава"
+    ]
+   }
+  },
+  {
+   "id": "leopard",
+   "ru": "леопард",
+   "en": "leopard",
+   "fr": "léopard",
+   "category": "животное",
+   "parent": null,
+   "children": [],
+   "syn": {
+    "ru": [
+     "шкура леопарда"
+    ],
+    "en": [
+     "leopard skin"
+    ],
+    "fr": [
+     "peau de léopard"
+    ]
+   }
+  },
+  {
+   "id": "faun",
+   "ru": "Фавн",
+   "en": "Faunus",
+   "fr": "Faune",
+   "category": "персонаж",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "rocket-wreath",
+   "ru": "венок из руколы",
+   "en": "rocket wreath",
+   "fr": "couronne de roquette",
+   "category": "предмет",
+   "parent": "wreath",
+   "children": [],
+   "syn": {
+    "ru": [
+     "венец из руколы"
+    ]
+   }
   }
  ]
 }

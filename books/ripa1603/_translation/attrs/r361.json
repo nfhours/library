@@ -1,0 +1,28 @@
+{
+ "id": "r361",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Женщина грубого вида на возвышающемся камне, окружённом водой, с венком из виноградных листьев на голове, вооружённая, с корсекой в правой руке; справа от неё корсиканская собака, большая и свирепая на вид",
+   "meaning": "Возвышающийся камень — остров очень плохо расположен для возделывания из-за камней и очень высоких мест; грубый вид — неотёсанные нравы жителей; венок из лозы — остров производит тонкие вина, которые очень ценятся в Риме и во многих других местах Италии; вооружённость и корсека в правой руке — это оружие очень употребительно у корсиканцев, которых считают хорошими и доблестными солдатами; собака — из всех собак Италии здесь самые большие и самые свирепые против животных, их очень ценят за добрые качества, свирепость и красоту",
+   "what_en": "A woman of rough appearance on a lofty rock surrounded by water, with a wreath of vine leaves on her head, armed, with a corsesca in her right hand; on her right side a Corsican dog, large and fierce in appearance",
+   "meaning_en": "The lofty rock, that the island is very ill suited to cultivation because of the rocks and the very high places; the rough appearance, the uncivil manners of the inhabitants; the wreath of vine, that the island produces delicate wines, held in great esteem in Rome and in many other places in Italy; being armed and the corsesca in her right hand, that these arms are very commonly used by the Corsicans, who are esteemed good and valiant soldiers; the dog, that those found there are the largest and fiercest in Italy against animals, much esteemed for their goodness, ferocity and beauty",
+   "what_frtrans": "Une femme d'aspect rude, sur un rocher élevé entouré d'eau, avec une guirlande de feuilles de vigne sur la tête, armée, une corsèque dans la main droite ; du côté droit un chien corse, grand et d'aspect féroce",
+   "meaning_frtrans": "Le rocher élevé, que l'île est très mal disposée à la culture, à cause des pierres et des lieux très hauts ; l'aspect rude, les mœurs peu civilisées des habitants ; la guirlande de vigne, que l'île produit de délicats vins, fort estimés à Rome et en beaucoup d'autres lieux d'Italie ; le fait d'être armée et la corsèque dans la main droite, que ces armes sont très employées par les Corses, qui sont estimés bons et vaillants soldats ; le chien, que ce sont ici les plus grands et les plus féroces de toute l'Italie contre les animaux, fort estimés pour leur bonté, leur férocité et leur beauté"
+  }
+ ],
+ "motifs": [
+  "rock",
+  "water",
+  "vine-wreath",
+  "armor",
+  "corsesca",
+  "dog"
+ ],
+ "proposals": [
+  "corsesca"
+ ],
+ "notes": "Корсека — разновидность древкового оружия; ближайшего id в словаре нет (spear/pike неточны)."
+}

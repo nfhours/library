@@ -1,0 +1,51 @@
+{
+ "id": "r366",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "Женщина, одетая в белое, с правой рукой на груди и с собачкой рядом",
+   "meaning": "Правая рука на груди означает цельность души; собачка по собственной склонности означает также верность и честность",
+   "what_en": "A woman dressed in white, with her right hand on her breast and a little dog beside her",
+   "meaning_en": "The right hand on the breast signifies integrity of spirit; the little dog, by its own natural inclination, likewise signifies fidelity and loyalty",
+   "what_frtrans": "Une femme vêtue de blanc, avec la main droite sur la poitrine et un petit chien auprès d'elle",
+   "meaning_frtrans": "La main droite sur la poitrine signifie l'intégrité de l'âme ; le petit chien, par son inclination propre, signifie de même la fidélité et la loyauté"
+  },
+  {
+   "src_par": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "what": "Женщина, одетая в тончайшее платье, с зажжённым фонарём в одной руке, в который она внимательно смотрит, и с маской, разбитой в нескольких местах, в другой, в позе того, кто бросает её о какую-нибудь стену или камень",
+   "meaning": "Тонкое платье показывает, что в словах честного человека должна открываться искренняя душа без препятствия, поскольку слова для мыслей нашей души — то же, что платье для нагого тела; фонарь означает душу и наше сердце, а свет, который проходит наружу сквозь стекло, — слова и внешние поступки; как фонарь посылает наружу тот самый свет, который рождается внутри него, так и честный человек должен быть внутри и снаружи одного и того же качества; маска, которую она бросает на землю и разбивает, показывает презрение к притворству и двоедушию",
+   "what_en": "A woman dressed in a very fine garment, with a lit lantern in one hand, into which she gazes attentively, and in the other a mask broken in several places, in the act of dashing it against some wall or stone",
+   "meaning_en": "The fine garment shows that in the words of a loyal man the sincere spirit must be revealed, without hindrance, since words are to the thoughts of our spirit what a garment is to a naked body; the lantern stands for the soul and for our heart, and the brightness that shines out through the glass is the words and outward actions; as the lantern sends out the very same light that is born within it, so the loyal man must be of the same quality within and without; the mask that she throws to the ground and breaks shows contempt for pretence and for duplicity of spirit",
+   "what_frtrans": "Une femme vêtue d'un vêtement très fin, avec une lanterne allumée dans une main, dans laquelle elle regarde avec attention, et dans l'autre un masque brisé en plusieurs endroits, dans l'attitude de le jeter contre quelque mur ou quelque pierre",
+   "meaning_frtrans": "Le vêtement fin montre que dans les paroles de l'homme loyal on doit découvrir l'âme sincère et sans obstacle, les paroles étant pour les pensées de notre âme comme le vêtement pour un corps nu ; la lanterne représente l'âme et notre cœur, et l'éclat qui perce à l'extérieur à travers le verre figure les paroles et les actions extérieures ; comme la lanterne envoie au dehors la même lumière qui naît en elle, ainsi l'homme loyal doit être au-dedans et au-dehors de la même qualité ; le masque qu'elle jette à terre et brise montre le mépris de la feinte et de la duplicité de l'âme"
+  },
+  {
+   "src_par": [
+    10
+   ],
+   "what": "Женщина, одетая в белое, раскрывающая грудь и показывающая собственное сердце",
+   "meaning": "Она есть соответствие души словам или делам, чтобы ей полностью верили",
+   "what_en": "A woman dressed in white, opening her breast and showing her own heart",
+   "meaning_en": "She is a correspondence of the spirit with words or with actions, so that complete faith may be placed in her",
+   "what_frtrans": "Une femme vêtue de blanc, s'ouvrant la poitrine et montrant son propre cœur",
+   "meaning_frtrans": "Elle est une correspondance de l'âme avec les paroles ou avec les actions, afin qu'on lui accorde pleinement foi"
+  }
+ ],
+ "motifs": [
+  "dog",
+  "hand-on-chest",
+  "lantern",
+  "mask",
+  "heart"
+ ],
+ "proposals": [],
+ "notes": "[10] heart: сердце показано, раскрывая грудь; бел. одежда не мотив"
+}

@@ -1,0 +1,23 @@
+{
+ "id": "r369",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "Во Флоренции, в прекраснейшем убранстве: женщина, одетая в скромное и благородное одеяние, с книгой в правой руке и с двумя флейтами в левой",
+   "meaning": "Книга и флейты обозначают мысли и слова: слова — как приятные, мысли — как почётные",
+   "what_en": "In Florence, in a most beautiful pageant display: a woman dressed in a modest and elegant garment, with a book in her right hand and two flutes in her left",
+   "meaning_en": "The book and the flutes signify thoughts and words: the words as delightful, the thoughts as honourable",
+   "what_frtrans": "À Florence, dans un très bel apparat : une femme vêtue d'un habit honnête et gracieux, avec un livre dans la main droite et deux flûtes dans la gauche",
+   "meaning_frtrans": "Le livre et les flûtes signifient les pensées et les paroles : les paroles comme plaisantes, les pensées comme honorables"
+  }
+ ],
+ "motifs": [
+  "book",
+  "flute"
+ ],
+ "proposals": [],
+ "notes": "Meaning: в IT «queste come dilettevoli, quelle come honorabili» — «queste»=parole (флейты), «quelle»=concetti (книга); в RU переводе «последние — приятные, первые — почётные» (последние=слова)."
+}

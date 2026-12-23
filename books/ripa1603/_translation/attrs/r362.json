@@ -1,0 +1,29 @@
+{
+ "id": "r362",
+ "attrs": [
+  {
+   "src_par": [
+    2
+   ],
+   "what": "Женщина крепкого сложения и желтоватого цвета на камне в форме ступни человеческой ноги, окружённом водой, с венком из оливы на голове, одетая в зелёное; рядом с ней животное муфало (муфлон), у которого кожа и ноги как у оленей, а рога подобны бараньим, но загнуты назад и закручены, величиной оно с некрупного оленя; в правой руке пучок колосьев пшеницы, в левой трава сардония, или лютик, похожая на дикий сельдерей",
+   "meaning": "Крепкое сложение и камень — сарды люди крепкого сложения, суровых и грубых нравов, расположенные к трудам; камень в форме ступни — остров сделан по подобию следа человеческой ноги (Сандалиотон, Ихнуса); вода — это остров; желтоватый цвет — солнечный жар и всегда плохой воздух, особенно летом; венок из оливы — сарды живут между собой очень мирно, не употребляют оружия и не воюют; зелёное одеяние — земля родит всё; колосья пшеницы — их там в изобилии; сардония — нечто примечательное: кто её съест, умирает словно в смехе, отсюда пословица о сардоническом смехе; муфало — нигде больше в Европе его нет, кроме Корсики и Сардинии; древние сарды употребляли его шкуры как доспехи, из них делают кордовскую кожу, а само животное очень хорошо для еды",
+   "what_en": "A woman of robust body and yellowish colour, on a rock in the shape of the sole of a human foot, surrounded by water, with a wreath of olive on her head, dressed in green; beside her an animal called a mouflon, which has skin and feet like those of deer, and horns like those of a ram but turned backwards and curved round, and is the size of a middling stag; in her right hand a bunch of ears of wheat, in her left some of the herb sardonia or buttercup, similar to wild celery",
+   "meaning_en": "The robust body and the rock, that the Sardinians are men of robust body and of hard and rustic ways, disposed to labour; the rock in the shape of a foot, that the island is made in the likeness of the footprint of the human foot (Sandaliotis, Ichnusa); the water, that this place is an island; the yellowish colour, the heat of the Sun and the always bad air, especially in summer; the wreath of olive, that they live among themselves very peacefully, use no arms and make no war; the green dress, that this place is fertile in all things; the ears of wheat, that there is an abundance of it there; the sardonia, a notable thing: whoever eats it dies as if laughing, whence the proverb of Sardonic laughter; the mouflon, that it is found in no other place in Europe except Corsica and this island, that the ancient Sardinians used its skins for their armour, that cordovan leather is made of them, and that the animals are very good to eat",
+   "what_frtrans": "Une femme de corps robuste et de couleur jaunâtre, sur un rocher en forme de plante d'un pied humain entouré d'eau, avec une guirlande d'olivier sur la tête, vêtue de vert ; à côté d'elle un animal appelé mouflon, qui a la peau et les pieds comme des cerfs, et les cornes semblables à celles du bélier, mais tournées en arrière et recourbées, et est de la grandeur d'un cerf moyen ; dans la main droite une botte d'épis de blé, dans la gauche de l'herbe sardonie ou renoncule, semblable à l'ache sauvage",
+   "meaning_frtrans": "Le corps robuste et le rocher, que les Sardes sont des hommes de corps robuste, de mœurs dures et rustiques, disposés aux fatigues ; le rocher en forme de pied, que l'île est faite à la ressemblance de l'empreinte du pied humain (Sandaliotis, Ichnusa) ; l'eau, que ce lieu est une île ; la couleur jaunâtre, l'ardeur du Soleil et le mauvais air qui y règne toujours, surtout en été ; la guirlande d'olivier, qu'ils vivent entre eux très pacifiquement, n'emploient pas d'armes et ne se font pas la guerre ; le vêtement vert, que ce lieu est fertile en toutes choses ; les épis de blé, qu'il y en a ici en abondance ; la sardonie, chose remarquable : celui qui la mange meurt comme en train de rire, d'où le proverbe du rire sardonique ; le mouflon, qu'on n'en trouve en nul autre lieu d'Europe, excepté en Corse et dans cette île, que les anciens Sardes se servaient de ses peaux pour armure, qu'on en fait des cuirs de Cordoue, et que ces animaux sont très bons à manger"
+  }
+ ],
+ "motifs": [
+  "rock",
+  "water",
+  "olive-crown",
+  "mouflon",
+  "ears-of-grain",
+  "sardonia"
+ ],
+ "proposals": [
+  "mouflon",
+  "sardonia"
+ ],
+ "notes": "Муфлон: ram/deer не подходят, предложен отдельный мотив. Сардония (лютик) — отдельный мотив: толкуется особо."
+}

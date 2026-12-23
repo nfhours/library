@@ -1,0 +1,52 @@
+{
+ "id": "r371",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "what": "Женщина, одетая в белое, со скипетром в правой руке, с колпаком в левой и с кошкой на земле",
+   "meaning": "Скипетр означает власть Свободы и владычество, которое она имеет сама над собой, потому что Свобода есть полное владение душой, телом и имуществом, которые разными путями движутся к благу: душа — с помощью благодати Божией, тело — с помощью добродетели, имущество — с помощью благоразумия; колпак — потому что римляне, давая свободу рабу, обривали ему волосы и давали ему носить колпак, в храме Феронии, покровительницы тех, кто приобретал свободу; кошка очень любит Свободу, и потому аланы, бургундцы и свевы носили её на эмблемах, показывая, что как это животное не терпит, когда его запирают чужой силой, так и они не терпели рабства",
+   "what_en": "A woman dressed in white, with a sceptre in her right hand and a cap in her left, and a cat on the ground",
+   "meaning_en": "The sceptre signifies the authority of Liberty and the dominion she holds over herself, Liberty being an absolute possession of spirit, of body and of goods, which by different means move towards the good: the spirit with the grace of God, the body with virtue, goods with prudence; the cap, because when the Romans wished to give liberty to a slave, after shaving his hair they had him wear the cap, in the temple of Feronia, protectress of those who acquired liberty; the cat loves Liberty greatly, and so the Alans, Burgundians and Suebi bore it on their ensigns, showing that, as this animal cannot bear to be shut up in another's power, so they were most impatient of servitude",
+   "what_frtrans": "Une femme vêtue de blanc, avec un sceptre dans la main droite et un bonnet dans la gauche, et un chat à terre",
+   "meaning_frtrans": "Le sceptre signifie l'autorité de la Liberté et l'empire qu'elle a sur elle-même, la Liberté étant une possession absolue d'âme, de corps et de biens, qui par divers moyens se meuvent vers le bien : l'âme par la grâce de Dieu, le corps par la vertu, les biens par la prudence ; le bonnet, parce que les Romains, quand ils voulaient donner la liberté à un esclave, après lui avoir rasé les cheveux, lui faisaient porter le bonnet, dans le temple de Féronia, protectrice de ceux qui acquéraient la liberté ; le chat aime beaucoup la Liberté, et c'est pourquoi les Alains, les Burgondes et les Suèves le portaient dans leurs enseignes, montrant que, comme cet animal ne peut supporter d'être enfermé dans la force d'autrui, eux aussi étaient très impatients de servitude"
+  },
+  {
+   "src_par": [
+    7,
+    8,
+    9
+   ],
+   "what": "На медали Антонина Элагабала: женщина с палицей, подобной палице Геркулеса, в левой руке и с колпаком в правой, с надписью LIBERTAS AVGVSTI ex S. C.",
+   "meaning": "Свобода, приобретённая собственной доблестью и добродетелью",
+   "what_en": "On the medal of Antoninus Elagabalus: a woman with a club, like that of Hercules, in her left hand and a cap in her right, with the inscription LIBERTAS AVGVSTI ex S. C.",
+   "meaning_en": "Liberty acquired through one's own valour and virtue",
+   "what_frtrans": "Sur la médaille d'Antonin Élagabal : une femme avec une massue, comme celle d'Hercule, dans la main gauche et un bonnet dans la droite, avec l'inscription LIBERTAS AVGVSTI ex S. C.",
+   "meaning_frtrans": "La liberté acquise par sa propre valeur et vertu"
+  },
+  {
+   "src_par": [
+    11
+   ],
+   "what": "Женщина с колпаком в правой руке и со сломанным ярмом на земле",
+   "meaning": "В тексте не толкуется",
+   "what_en": "A woman with a cap in her right hand, and a broken yoke on the ground",
+   "meaning_en": "Not explained in the text",
+   "what_frtrans": "Une femme avec un bonnet dans la main droite, et à terre un joug brisé",
+   "meaning_frtrans": "Non expliqué dans le texte"
+  }
+ ],
+ "motifs": [
+  "sceptre",
+  "cap",
+  "cat",
+  "club",
+  "yoke"
+ ],
+ "proposals": [],
+ "notes": "v2 medal: мотив medallion не ставлен (медаль — источник); сомнительно: hercules только сравнение"
+}

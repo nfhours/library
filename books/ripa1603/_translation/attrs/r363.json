@@ -1,0 +1,34 @@
+{
+ "id": "r363",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3
+   ],
+   "what": "Прекраснейшая женщина, одетая в пышное и богатое одеяние, сидящая на месте треугольной формы, окружённом водой, с головой, украшенной прекраснейшим головным убором из разных и богатых самоцветов; в правой руке кадуцей, в левой пучок разных цветов, среди которых смешаны несколько маков; рядом с ней два больших снопа пшеницы и один — чудесного тростника Эмдосия, ныне называемого сахарным тростником, а с одной стороны гора Этна, из которой выходят дым и языки пламени",
+   "meaning": "Красота и пышное, богатое одеяние — благородство и красота всего острова, богатые и благородные города, поселения, усадьбы, замки; головной убор из самоцветов — сицилийцы острого ума и благородны в изобретениях; кадуцей — красноречие сицилийцев, изобретателей искусства красноречия, буколических и пастушеских стихов; сноп сахарного тростника, маки с разными цветами — величайшее плодородие острова; треугольное место — название Триквестра по треугольной форме; два больших снопа пшеницы — зерна так много, что во многих местах оно умножается с огромным приростом (Цицерон назвал остров житницей римлян); гора Этна — примечательное на острове, достойное упоминания",
+   "what_en": "A very beautiful woman dressed in a sumptuous and rich garment, sitting upon a place of triangular shape surrounded by water, with her head adorned with a very beautiful headdress of various rich gems; in her right hand a caduceus, in her left a bunch of various flowers, among which some poppies are mixed; beside her two great sheaves of wheat and one of the marvellous reed Emdosia, today called sugar cane, and on one side Mount Etna, from which smoke and flames of fire come out",
+   "meaning_en": "Her beauty and the sumptuous and rich garment, the nobility and beauty of the whole island, with its rich and noble cities, towns, villages and castles; the headdress of gems, that the Sicilians are of keen intellect and noble in their inventions; the caduceus, the eloquence of the Sicilians, inventors of the art of oratory and of bucolic and pastoral verse; the bundle of sugar canes, and the poppies with the various flowers, the very great fertility of the island; the place of triangular shape, the name Triquetra from its triangular form; the two great sheaves of wheat, that there is so much of it that in many places it multiplies with very great increase (Cicero called the island the granary of the Romans); Mount Etna, a notable thing of this island, worthy of mention",
+   "what_frtrans": "Une très belle femme vêtue d'un vêtement somptueux et riche, assise sur un lieu de forme triangulaire entouré d'eau, la tête ornée d'une très belle coiffure de gemmes variées et riches ; dans la main droite un caducée, dans la gauche un bouquet de fleurs variées, et parmi elles quelques pavots mêlés ; à côté d'elle deux grandes gerbes de blé et un faisceau de l'admirable canne Emdosia, aujourd'hui appelée canne à sucre, et d'un côté le mont Etna, d'où sortent de la fumée et des flammes de feu",
+   "meaning_frtrans": "Sa beauté et le vêtement somptueux et riche, la noblesse et la beauté de toute l'île, avec ses villes riches et nobles, bourgs, villages et châteaux ; la coiffure de gemmes, que les Siciliens sont d'un talent aigu et nobles dans leurs inventions ; le caducée, l'éloquence des Siciliens, inventeurs de l'art oratoire et des vers bucoliques et pastoraux ; le faisceau de cannes à sucre, et les pavots avec les fleurs variées, la très grande fertilité de l'île ; le lieu de forme triangulaire, le nom de Triquètre d'après sa forme triangulaire ; les deux grandes gerbes de blé, qu'il y en a une telle abondance qu'en beaucoup de lieux il se multiplie à très grand intérêt (Cicéron appela cette île le grenier des Romains) ; le mont Etna, chose notable de cette île, digne d'être mentionnée"
+  }
+ ],
+ "motifs": [
+  "triangle",
+  "water",
+  "jewel",
+  "caduceus",
+  "bouquet",
+  "poppy",
+  "sheaf",
+  "mountain",
+  "smoke",
+  "flame",
+  "sugar-cane"
+ ],
+ "proposals": [
+  "sugar-cane"
+ ],
+ "notes": "triangle — форма места, на котором сидит фигура, а не отдельный предмет"
+}

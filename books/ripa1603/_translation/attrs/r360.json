@@ -1,0 +1,38 @@
+{
+ "id": "r360",
+ "attrs": [
+  {
+   "src_par": [
+    2,
+    3,
+    4
+   ],
+   "what": "Женщина, одетая в пышное и пёстрое одеяние, с увенчанной башнями крепостью на голове, как изображают Берекинтию; правая рука вооружена, с копьём в руке, и она же держит несколько грамот с висящими печатями; опирающаяся на большую и плодоносную виноградную лозу и сидящая на двух рогах изобилия — один с одной стороны полон всякого рода колосьев, зерна, риса, проса и подобного, другой с другой стороны полон всякого рода плодов деревьев; с книгой в левой руке, с котурнами на ногах, подобными котурнам Дианы, а возле них тростинки и камыши",
+   "meaning": "Пышное и пёстрое одеяние — разнообразие людей разного звания, населяющих эту область; венец из башен — многие крепости и поселения на горах и холмах края, а также город Удине с большой крепостью на крутом холме; вооружённая рука с копьём и грамоты — обязанность юрисдикций поставлять во время войны коней с вооружёнными людьми на службу государю, за что они имеют привилегии; лоза — обилие вин, главная опора богатств области; два рога изобилия — свойство земли производить все виды хлебов, бобовых, даже рис, и все виды плодов деревьев; книга — плодовитость области на прекрасные умы, знаменитые в прозе, стихах и во всех науках; котурны, как у Дианы, — пригодность края для охоты; тростинки и камыши — южная часть края, оканчивающаяся водами и болотами",
+   "what_en": "A woman dressed in a sumptuous and varied garment, with a turreted castle on her head, as Berecynthia is depicted; her right arm armed, with a spear in the hand, and at the same time holding some privileges with pendant seals; leaning on a large and fruitful vine and sitting upon two cornucopias, one on one side full of every kind of ears of corn, grains, rice, millet and the like, the other on the other side full of every kind of tree fruit; with a book in her left hand, buskins on her feet like those of Diana, and beside them small reeds and rushes",
+   "meaning_en": "The sumptuous and varied garment denotes the diversity of the qualities with which this province is inhabited; the crown of towers, the many castles and towns situated all around on the mountains and hills of the country, and also the city of Udine with its great castle upon a steep hill; the arm armed with the spear, and the privileges, the obligation of the jurisdictions to contribute in time of war horses with armed men for the service of the prince, for which they have privileges; the vine, the abundance of wines, the greatest sinew of its wealth; the two cornucopias, the common condition of this land to produce every sort of grain and pulse, even rice, and every kind of tree fruit; the book, that this province is fertile in fine minds, famous in prose, in verse and in all the faculties; the buskins like those of Diana, that she is suited to hunting; the small reeds and rushes, that in her southern part she ends in waters and marshes",
+   "what_frtrans": "Une femme vêtue d'un vêtement somptueux et varié, portant sur la tête un château à tours, comme on représente Bérécynthie ; le bras droit armé, une lance à la main, et tenant en même temps quelques privilèges aux sceaux pendants ; appuyée à une grande et féconde vigne et assise sur deux cornes d'abondance, l'une, d'un côté, pleine de toutes sortes d'épis, de grains, de riz, de millets et de choses semblables, l'autre, de l'autre côté, pleine de toutes sortes de fruits d'arbres ; avec un livre dans la main gauche, des cothurnes aux pieds semblables à ceux de Diane, et près d'eux des roseaux et des joncs",
+   "meaning_frtrans": "Le vêtement somptueux et varié indique la diversité des qualités dont cette province est peuplée ; la couronne de tours, les nombreux châteaux et bourgs situés tout autour sur les monts et les collines du pays, et aussi la ville d'Udine avec son grand château sur une colline escarpée ; le bras armé avec la lance, et les privilèges, l'obligation des juridictions de fournir en temps de guerre des chevaux avec des hommes armés pour le service du prince, ce pourquoi elles ont des privilèges ; la vigne, l'abondance des vins, le plus grand nerf de ses richesses ; les deux cornes d'abondance, la condition commune à cette terre de produire toutes sortes de blés, de légumes, jusqu'au riz, et toutes sortes de fruits d'arbres ; le livre, que cette province est féconde en beaux talents, célèbres en prose, en vers et dans toutes les disciplines ; les cothurnes, comme ceux de Diane, qu'elle est propice aux chasses ; les roseaux et les joncs, que dans sa partie australe elle se termine en eaux et en marais"
+  }
+ ],
+ "motifs": [
+  "mural-crown",
+  "armor",
+  "spear",
+  "seal",
+  "letter",
+  "vine",
+  "cornucopia",
+  "ears-of-grain",
+  "fruit",
+  "book",
+  "boots",
+  "reed",
+  "rush",
+  "millet"
+ ],
+ "proposals": [
+  "rush"
+ ],
+ "notes": "millet — только как часть наполнения рога изобилия"
+}
