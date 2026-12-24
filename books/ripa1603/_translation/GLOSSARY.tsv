@@ -1443,7 +1443,7 @@ Eoo	Эоо	Eous	Éoüs	конь Солнца (r63)	герой	ripa1603
 Etheone	Этеон	Aethon	Éthon	конь Солнца, как напечатано (r63)	герой	ripa1603
 Phegone, Phlegone	Флегон	Phlegon	Phlégon	конь Солнца; у Рипы напечатано «Phegone» (r63)	герой	ripa1603
 Metheo, Astro/Adastro, Nouio	Метей, Астр/Адастр, Новий	Metheus, Abastor, Nonius	Métheus, Abastor, Nonius	кони Плутона, как напечатано (r68)	герой	ripa1603
-Titone	Тифон	Tithonus	Tithon	муж Авроры (r76)	герой	ripa1603
+Titone	Титон	Tithonus	Tithon	муж Авроры (r76)	герой	ripa1603
 Eurilico	Эврилох	Eurylochus	Eurylokhos	(r80)	герой	ripa1603
 Futurio	Футурий	Futurius	Futurius	комический поэт, как напечатано (r62)	автор	ripa1603
 Vida	Вида	Vida	Vida	Марко Джироламо Вида, автор «Христиады» (r95)	автор	ripa1603
@@ -1580,7 +1580,7 @@ Fortuna Obsequens	Фортуна Обсеквенс («снисходитель�
 albero (корабля)	мачта	mast	mât		предметы	ripa1603
 tiglio	липа	lime tree	tilleul		растения	ripa1603
 Isole Baleari	Балеарские острова	Balearic Islands	îles Baléares		места	ripa1603
-ceruleo	лазурный	cerulean	céruléen	как azurro	одежда и цвета	ripa1603
+ceruleo	лазурный; цвета морской синевы	cerulean	céruléen	не то же, что azurro; рядом с azurro – «цвета морской синевы» (r379)	одежда и цвета	ripa1603
 Christo N. S., Christo Nostro Signore	Христос, Господь наш	Christ our Lord	le Christ Notre-Seigneur	ср. N.S. о папе – Его Святейшество	термины	ripa1603
 Donna vecchia	Старуха	Old woman	Vieille femme	правило 7	термины	ripa1603
 Donna d'età matura	Женщина зрелых лет	Mature woman	Femme d'âge mûr		термины	ripa1603
@@ -1605,7 +1605,7 @@ Incurabili (S. Giacomo de gl')	Сан-Джакомо дельи Инкураби
 Arco di Camigliano	Арка Камильяно	Arco di Camigliano	arc de Camigliano	площадь названа по арке	места	ripa1603
 luochi di monti non vacabili	непогашаемые паи монте	non-vacabili shares of the Monti	parts de monts non vacables	паи папских займов, не гасятся со смертью владельца	термины	ripa1603
 Zodiaco	Зодиак	Zodiac	Zodiaque		астрономия	ripa1603
-Filostene Ericinio	Филостен Эрициний	Philoxenus son of Eryxis	Philoxène fils d'Éryxis	форма Рипы; у Аристотеля – Филоксен	имена	ripa1603
+Filostene Ericinio	Филоксен, сын Эриксида	Philoxenus son of Eryxis	Philoxène fils d'Éryxis	напечатано Filostene Ericinio (r277)	имена	ripa1603
 Folica	лысуха	coot	foulque		животные	ripa1603
 morione	морион	morion	morion	шлем	предметы	ripa1603
 sferza	плеть	whip	fouet		предметы	ripa1603
@@ -1616,7 +1616,7 @@ Croni	Крони	Croni	Croni	мать Ор у Боккаччо, форма Ри�
 Zeone	Зеон	Zeon	Zéon	форма Рипы	авторы	ripa1603
 Clitia	Клития	Clytie	Clytie		мифология	ripa1603
 Giacinto	Гиацинт	Hyacinthus	Hyacinthe	цветок – «гиацинт»	мифология	ripa1603
-Natica	Натика	Nasica	Nasica	Сципион Назика, форма Рипы	имена	ripa1603
+Natica	Назика	Nasica	Nasica	Сципион Назика; напечатано Natica, опечатка (r297)	имена	ripa1603
 Ctesibio Alessandrino	Ктесибий Александрийский	Ctesibius of Alexandria	Ctésibios d'Alexandrie		имена	ripa1603
 Aethon, Etheone	Этеон	Aethon	Éthon	конь Солнца (r63)	мифология	ripa1603
 ranciato	оранжевый	orange	orangé	ср. Rancia – Оранжевая	одежда и цвета	ripa1603
@@ -2267,7 +2267,7 @@ Oenotrio		Oenotrius	Œnotrius	en: царь сабинян; fr: roi des Sabins	т
 Scio	Хиос	Chios		en: остров	термин	ripa1603-enfr
 Fetonte Egittio		Phaethon the Egyptian		en: как напечатано	термин	ripa1603-enfr
 Cataneo			Giovanni Maria Cataneo	fr: auteur d'un poème sur Gênes	термин	ripa1603-enfr
-Biagio Asareto, Iacomo / Giovan Giustiniano, Ansaldo di mare, Princisuale Fisco			noms laissés tels qu'imprimés	fr: amiraux génois	термин	ripa1603-enfr
+Biagio Asareto, Iacomo / Giovan Giustiniano, Ansaldo di mare			noms laissés tels qu'imprimés	fr: amiraux génois	термин	ripa1603-enfr
 Lino			Linus	fr: pape, successeur de saint Pierre	термин	ripa1603-enfr
 Tirreno		Tyrrhenus		en: сын Атия	термин	ripa1603-enfr
 Atio		Atys	Atys	en: отец Тиррена; fr: père de Tyrrhénus	термин	ripa1603-enfr
@@ -2477,3 +2477,4 @@ elce, elcio			yeuse	fr: arbre peint sur le bouclier (« Elcio » dans le texte
 Claudiano, in Stilicon laudem			Claudien, Éloge de Stilicon	fr: œuvre de Claudien	термин	ripa1603-enfr
 Claudiano, lib.2 In Stilicon.		Claudian, In Praise of Stilicho (book 2)		en: Claudian's In Stilichonem	термин	ripa1603-enfr
 targa con motto	табличка с девизом	tablet with a motto	tablette portant une devise	r55: targa нарисована на щите и несёт девиз; с пометой. Как предмет-щит — targa = щит / targe / targe. Решение владельца, этап 4а	атрибуты и предметы	ripa1603
+Princisuale Fisco	Принчивалле Фиески	Princivalle Fieschi	Princivalle Fieschi	генуэзский род Фиески (r348)	имена	ripa1603

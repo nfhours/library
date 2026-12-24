@@ -2,6 +2,28 @@
 
 ## Метки отката
 
+### backup-before-ripa1603-attrs-live
+
+Состояние `main` обоих репозиториев перед выкладкой описаний фигур (attrs), мотивов и правок текста Рипы 1603 (этапы 4а–4в). Метки есть локально и в `origin`. Код сайта не менялся (app.js v283).
+
+- `nfhours/library`: метка `backup-before-ripa1603-attrs-live` = `ba08910c`.
+- `nfhours/ripa-1603`: метка `backup-before-ripa1603-attrs-live` = `48a18e5` (attrs нет).
+
+```sh
+# данные (в клоне nfhours/ripa-1603 на ветке main) — этого достаточно, сайт показывает данные отсюда
+git fetch origin --tags
+git restore --source=backup-before-ripa1603-attrs-live --staged --worktree -- .
+git commit -m "Откат данных к backup-before-ripa1603-attrs-live"
+git push origin main
+# исходники и словарь мотивов (в клоне nfhours/library на ветке main), если нужно
+git fetch origin --tags
+git restore --source=backup-before-ripa1603-attrs-live --staged --worktree -- books/ripa1603 books/_motifs _docs
+git commit -m "Откат исходников Рипы 1603 к backup-before-ripa1603-attrs-live"
+git push origin main
+```
+
+Проверка: `curl -s https://nfhours.github.io/ripa-1603/entries.json | grep -c '"attrs"'` (в метке `0`, после выкладки `635`).
+
 ### backup-before-ripa1603-crops4
 
 Состояние `main` обоих репозиториев перед заменой четырёх гравюр Рипы 1603 (r362, r227, r350, r592: рамки, для r362 — кадр Heidelberg). Метки есть локально и в `origin`.

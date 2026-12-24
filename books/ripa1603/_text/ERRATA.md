@@ -18,6 +18,7 @@
 | 0039 | 14 | hic | hinc | пропущена буква |
 | 0040 | 15 | fol gore | folgore | лишняя буква |
 | 0045 | 20 | è | e | перепутанная буква |
+| 0045 | 20 | lauoro | lauro | лишняя буква |
 | 0045 | 20 | Il capo | Il petto | пропущена буква |
 | 0046 | 21 | nemus agricolis | nemus redit agricolis | прочее |
 | 0048 | 23 | circonscritti | circonscritta | перепутанная буква |
@@ -94,6 +95,7 @@
 | 0139 | 118 | ieresoluto | irresoluto | перепутанная буква |
 | 0139 | 118 | timore | timone | перепутанная буква |
 | 0141 | 120 | eris | æris | перепутанная буква |
+| 0144 | 123 | Cibale | Cibele | перепутанная буква |
 | 0145 | 124 | dell egioie | delle gioie | перестановка букв |
 | 0147 | 126 | Plorabat | Ploraret | перестановка/замена букв |
 | 0147 | 126 | incautẽ | incautam | пропущена буква |
@@ -169,6 +171,7 @@
 | 0229 | 208 | nubili | nubilo | перепутанная буква |
 | 0230 | 209 | Thætontias | Phàetontias | пропущена буква |
 | 0230 | 209 | ore | rore | пропущена буква |
+| 0230 | 209 | Natica | Nasica | перепутанная буква |
 | 0230 | 209 | aquam | æquam | перепутанная буква |
 | 0231 | 210 | exastus | exactus | перепутанная буква |
 | 0231 | 210 | sænarum | sæuarum | перепутанная буква |

@@ -433,7 +433,7 @@
 | r288 | Grauita dell'oratione | Степенность речи | Gravity of Speech | Gravité du discours | похожая | p1-60 Fermeté de langage / Твёрдость речи |
 | r289 | Guerra | Война | War | Guerre | нет |  |
 | r290 | Grassezza | Тучность | Corpulence | Embonpoint | нет |  |
-| r291 | Guida sicura de veri honori | Верный путь к истинным почестям | Sure Guide to True Honours | Guide sûr des vrais honneurs | нет |  |
+| r291 | Guida sicura de veri honori | Верный проводник к истинным почестям | Sure Guide to True Honours | Guide sûr des vrais honneurs | нет |  |
 | r292 | Hippocresia | Лицемерие | Hypocrisy | Hypocrisie | та же | p2-202 Hypocrisie / Лицемерие |
 | r293 | Hippocresia | Лицемерие | Hypocrisy | Hypocrisie | та же | p2-202 Hypocrisie / Лицемерие |
 | r294 | Homecidio | Убийство | Homicide | Homicide | та же | p2-203 Homicide / Убийство |

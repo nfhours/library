@@ -539,3 +539,9 @@ e9c36a9|2026-10-25|Fix cartb20 page: 417 -> 378
 ## Гроссон в общем каркасе (v263)
 
 `books/grosson` (viewer «plate») открывается в том же каркасе, что Рипа и Одран (`ripaShell`, прежняя логика шапки `installBookHide`, схема «уезжает нативно» не применяется). Код — блок «Гроссон» в `app.js` (`isGro`, `renderGroRoute`, `renderGroPlates`, `renderGroText`, `renderGroSearch`, `renderGroCard`). Разделы: «Таблицы» (`#/grosson/plates`, главный; `#/grosson`, `/home`, `/list` ведут сюда; сетка по частям I–V, шторка «Часть»), «Текст» (`#/grosson/text`, «Discours préliminaire» из `book.json` about.fr/ru/en, 39 абзацев; «Скан» — страницы `pages/about-NN.webp`), «Поиск» (`#/grosson/search`, записи + предисловие на текущем языке). Карточка таблицы — `#/grosson/plate/<n>` (и `#/grosson/<id>` с открытием предмета): прежнее содержимое + примечания `note_ru/en/fr` (`.ic-gro-note`), `[?]` в легендах — кружок (`groFieldHtml`). Язык по умолчанию общий для сайта (EN без сохранённого выбора). Статус в `library.json` — `wip` (до проверки владельцем). Проверка: `tools/playwright-check/check_grosson.js`.
+
+## Рипа 1603: решения владельца по описаниям фигур и мотивам (этап 4в)
+
+- Описания фигур (attrs) остаются полными: не сокращать и не пересказывать.
+- Редкие мотивы (на одну статью) в `books/_motifs/motifs_vocab.json` остаются.
+- Отложено до выхода книги из «в работе»: синоним «стул» в запись `chair` словаря; подключение книги к странице «Мотивы» (файл привязок `books/_motifs/motifs_ripa1603.json` и строка в `index.json`; привязки уже лежат в поле `motifs` статей).
