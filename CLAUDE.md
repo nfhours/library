@@ -2,6 +2,26 @@
 
 ## Метки отката
 
+### backup-before-ripa1603-4img
+
+Состояние `main` обоих репозиториев перед возвратом прежних кадров четырёх гравюр Рипы 1603 (r245, r524, r592, r363: файлы `0195_1`, `0443_1`, `0490_1`, `0308_1`). Метки есть локально и в `origin`. Код сайта не менялся (app.js v284).
+
+- `nfhours/library`: метка `backup-before-ripa1603-4img` = `bf0c4002`.
+- `nfhours/ripa-1603`: метка `backup-before-ripa1603-4img` = `6db66f9`.
+
+```sh
+# данные (в клоне nfhours/ripa-1603 на ветке main) — этого достаточно: вернутся кадры Heidelberg
+git fetch origin --tags
+git restore --source=backup-before-ripa1603-4img --staged --worktree -- img/{0195_1,0443_1,0490_1,0308_1}{,_display}.webp thumb/{0195_1,0443_1,0490_1,0308_1}_t.webp engravings.json
+git commit -m "Откат гравюр к backup-before-ripa1603-4img"
+git push origin main
+# рамки и сборщик (в клоне nfhours/library на ветке main), если нужно
+git fetch origin --tags
+git restore --source=backup-before-ripa1603-4img --staged --worktree -- books/ripa1603/_crops tools/build_ripa1603.py
+git commit -m "Откат рамок к backup-before-ripa1603-4img"
+git push origin main
+```
+
 ### backup-before-ripa1603-ready
 
 Состояние `main` обоих репозиториев перед выпуском Рипы 1603 (тёмный фон под страницей во всех книгах, кнопка «Буква», 29 гравюр, точные названия, «Мотивы», статус «готово»). Метки есть локально и в `origin`; конец выпуска — метка `ripa1603-ready`.
