@@ -2,6 +2,53 @@
 
 ## Метки отката
 
+### backup-before-ripa1603-ready
+
+Состояние `main` обоих репозиториев перед выпуском Рипы 1603 (тёмный фон под страницей во всех книгах, кнопка «Буква», 29 гравюр, точные названия, «Мотивы», статус «готово»). Метки есть локально и в `origin`; конец выпуска — метка `ripa1603-ready`.
+
+- `nfhours/library`: `backup-before-ripa1603-ready` = `66f2e014` (app.js v283). Общий код меню — отдельный коммит `ba6e1620`.
+- `nfhours/ripa-1603`: `backup-before-ripa1603-ready` = `eb88122`.
+
+**Откатить всё** (новые коммиты, история не переписывается; проверено во временной копии):
+
+```sh
+# в клоне nfhours/library на ветке main
+git fetch origin --tags
+git revert --no-commit backup-before-ripa1603-ready..ripa1603-ready
+git restore --source=HEAD --staged --worktree -- CLAUDE.md
+git commit -m "Откат к backup-before-ripa1603-ready"
+git push origin main
+# в клоне nfhours/ripa-1603 на ветке main
+git fetch origin --tags
+git revert --no-commit backup-before-ripa1603-ready..ripa1603-ready
+git commit -m "Откат данных к backup-before-ripa1603-ready"
+git push origin main
+```
+
+**Откатить только меню** (книга, «Буква», «Мотивы» и гравюры остаются):
+
+```sh
+# в клоне nfhours/library на ветке main
+git fetch origin --tags
+git revert --no-commit ba6e1620
+sed -i '' 's/app.js?v=[0-9]*/app.js?v=285/' index.html
+sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "285"/' app.js
+git add index.html app.js
+git commit -m "Откат меню: фон под страницей как до v284"
+git push origin main
+```
+
+**Вернуть одну гравюру** (пример — r357, файлы `0292_1`; имена и статьи — `books/ripa1603/_crops/crops_before_ready.json`):
+
+```sh
+# в клоне nfhours/ripa-1603 на ветке main
+git restore --source=backup-before-ripa1603-ready --staged --worktree -- img/0292_1.webp img/0292_1_display.webp thumb/0292_1_t.webp
+git commit -m "Гравюра 0292_1: прежний кадр"
+git push origin main
+```
+
+Проверка: `curl -s https://library.94hours.com/index.html | grep -o 'app.js?v=[0-9]*'` (в метке `v=283`, после выкладки `v=284`, после отката меню `v=285`).
+
 ### backup-before-ripa1603-attrs-live
 
 Состояние `main` обоих репозиториев перед выкладкой описаний фигур (attrs), мотивов и правок текста Рипы 1603 (этапы 4а–4в). Метки есть локально и в `origin`. Код сайта не менялся (app.js v283).

@@ -9,7 +9,10 @@ let bad=0; const ok=(n,c,x)=>{ if(!c){bad++;} console.log((c?'ok  ':'FAIL ')+n+(
 (async()=>{
  const br=await webkit.launch(); const errs=[];
  for(const vp of [{name:'390x844',w:390,h:844,dev:devices['iPhone 13']},{name:'1180x820',w:1180,h:820}]){
-  const ctx=await br.newContext(vp.dev?{...vp.dev,viewport:{width:vp.w,height:vp.h}}:{viewport:{width:vp.w,height:vp.h}}); const p=await ctx.newPage();
+  const ctx=await br.newContext(vp.dev?{...vp.dev,viewport:{width:vp.w,height:vp.h}}:{viewport:{width:vp.w,height:vp.h}}); 
+  // Механика поля книг описана ниже для двух книг (Рипа 1677 и Картари): третья книга реестра (ripa1603) здесь убирается; три книги — check_ripa1603_ready.js
+  await ctx.route('**/books/_motifs/index.json*',async r=>{ const j=await (await fetch(BASE.replace(/[^\/]*$/,'')+'books/_motifs/index.json')).json(); j.books=j.books.filter(b=>b.slug!=='ripa1603'); await r.fulfill({contentType:'application/json',body:JSON.stringify(j)}); });
+  const p=await ctx.newPage();
   p.on('pageerror',e=>errs.push(vp.name+' '+e.message)); p.on('console',m=>{ if(m.type()==='error'&&!/access control|Load failed|cancelled/i.test(m.text())) errs.push(vp.name+' '+m.text()); });
   const tap=async s=>{ if(!vp.dev || /ic-mot-bt|ic-mot-cap/.test(s)) await p.evaluate(s=>document.querySelector(s).click(),s); else if(vp.dev) await p.tap(s); else await p.click(s); };
   const hash=()=>p.evaluate(()=>location.hash);
@@ -19,7 +22,7 @@ let bad=0; const ok=(n,c,x)=>{ if(!c){bad++;} console.log((c?'ok  ':'FAIL ')+n+(
   await p.goto(BASE+'#/'); await setLang('ru'); await W(1500); await p.waitForSelector('.ic-lib-row',{timeout:30000});
   // главная библиотеки: переключатель вместо плитки
   ok(T+'плитки «Мотивы» под списком книг больше нет',(await p.$$('.ic-lib-mot')).length===0 && (await p.$$('.ic-lib-list .ic-home-tile')).length===0);
-  ok(T+'список книг не изменён',(await p.$$eval('.ic-lib-row',r=>r.map(x=>x.dataset.slug).join()))==='cartari,iconologie,audran,alciato,verrien,grosson,ripa1603');
+  ok(T+'список книг не изменён',(await p.$$eval('.ic-lib-row',r=>r.map(x=>x.dataset.slug).join()))==='cartari,iconologie,audran,ripa1603,alciato,verrien,grosson');
   let tg=await tog(); ok(T+'главная: переключатель «Книги | Мотивы», выбраны «Книги»',tg.length===2&&tg[0].t==='Книги'&&tg[1].t==='Мотивы'&&tg[0].on&&!tg[1].on,JSON.stringify(tg));
   const cap=await p.evaluate(()=>{ const c=document.querySelector('.ic-mot-cap'),r=c.getBoundingClientRect(),a=[...c.querySelectorAll('a')],ls=parseFloat(getComputedStyle(a[0]).letterSpacing)||0; const cen=a.map(x=>{ const h=x.getBoundingClientRect(); const rg=document.createRange(); rg.selectNodeContents(x.firstChild); const t=rg.getBoundingClientRect(); return (t.left+(t.width-ls)/2)-(h.left+h.width/2); }); const pl=document.querySelector('.ic-mot-pill i').getBoundingClientRect(), on=a.find(x=>x.classList.contains('on')).getBoundingClientRect(); return {w:Math.round(r.width),h:Math.round(r.height),half:a.map(x=>Math.round(x.getBoundingClientRect().width*10)/10),cen:cen.map(x=>Math.round(x*100)/100),pillIn:[Math.round(pl.left-on.left),Math.round(pl.top-r.top-1),Math.round(on.right-pl.right)],tt:getComputedStyle(a[0]).textTransform,ls}; });
   ok(T+'капсула ≈288×46, две равные половины, подписи по центру (≤1px), подложка с отступом 4',cap.w>=286&&cap.w<=290&&cap.h===46&&Math.abs(cap.half[0]-cap.half[1])<=0.6&&cap.cen.every(x=>Math.abs(x)<=1)&&cap.pillIn[0]===0&&cap.pillIn[2]===0&&cap.pillIn[1]===4&&cap.tt==='uppercase'&&cap.ls>0,JSON.stringify(cap));
