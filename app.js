@@ -3865,7 +3865,7 @@
     var oldTop = Math.round(oldP.getBoundingClientRect().top + window.scrollY), rootH = Math.max(Math.ceil(root.getBoundingClientRect().height), window.innerHeight);
     if(to) rw.classList.remove("ic-mot-rw-off");
     var H = Math.round(rw.getBoundingClientRect().height);
-    var newTop = hdr + (to ? H : 0);
+    var newTop = hdr + (to ? H + (parseFloat(getComputedStyle(rw).marginTop) || 0) : 0);   // строка разделов заходит на низ переключателя (app.css, «все промежутки по 9»)
     root.style.position = "relative"; root.style.minHeight = rootH+"px";
     msAbs(oldP, oldTop); oldP.style.pointerEvents = "none"; oldP.setAttribute("data-mot", "old");
     newP.classList.remove("ic-pane-off"); newP.setAttribute("aria-hidden", "false"); msAbs(newP, newTop); newP.style.opacity = "0"; newP.setAttribute("data-mot", "new");

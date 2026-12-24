@@ -67,6 +67,14 @@
     #back-bar-lang button{height:38px}
   }
   @media (hover:hover){#back-bar-lang button:hover{color:#f2eee6}}
+  /* Воздух в меню: все промежутки по 9 (HANDOFF, «Меню: все промежутки по 9»). Здесь — от RU / EN / FR до линии под строкой LIBRARY:
+     телефон 35 = 26 (низ кнопок) + 9; от 900px 60 = 13 + 38 + 9. Телефон горизонтально (компактное меню) — без изменений. */
+  @media (min-height:501px), (orientation:portrait){
+    .back-bar{height:35px}
+  }
+  @media (min-width:900px) and (min-height:501px), (min-width:900px) and (orientation:portrait){
+    .back-bar{height:60px;padding-top:4px}
+  }
 </style>
 </head>
 <body>

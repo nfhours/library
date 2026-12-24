@@ -2287,3 +2287,23 @@ button.ic-gro-nv:disabled{opacity:.35}
 .ic-rp .ic-tr-pending{margin:0 0 1em;font-style:italic;color:var(--soft)}
 /* отсылка «Смотри «…»» — ссылка на статью */
 .ic-rp .ic-text a.ic-see{color:var(--accent);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.15em;text-decoration-color:rgba(142,43,29,.45)}
+
+/* ---------- Меню: все промежутки по 9 (видимый край — видимый край; HANDOFF, «Меню: все промежутки по 9») ----------
+   Линия под LIBRARY — border-top .ic-booktabs; видимый край вкладок — рамка активной (36px), капсулы — .ic-rbar-row, линия внизу строки — border-bottom
+   .ic-rbar (1px входит в девятку). Низ строки LIBRARY — в index.html. Телефон горизонтально (компактное меню) этих правил не получает. */
+@media (min-height:501px), (orientation:portrait){
+  .ic .ic-booktabs{padding-top:9px;padding-bottom:9px;align-items:center}
+  /* кнопки 38px при вкладках 36px: по 1px наружу — высота строки меню 36, все на одной средней линии */
+  .ic .ic-booktabs button.ic-bt-back,.ic .ic-booktabs button.ic-bt-search{margin-top:-1px;margin-bottom:-1px}
+  /* под вкладками строка раздела: 9 — сумма, не 9 + 9 (весь промежуток даёт padding-top строки: он же — воздух над капсулой, когда верх спрятан) */
+  .ic:has(.ic-rbar) .ic-booktabs:not(.ic-mot-bt){padding-bottom:0}
+  .ic .ic-rbar{padding-top:9px;padding-bottom:8px}
+  /* «Мотивы» и главная: строка разделов выезжает из-под переключателя и заходит на его нижние 9px (msSwitch это учитывает) — поэтому padding
+     переключателя не меняется при переходе, а над вкладками прилипшей строки те же 9 */
+  .ic .ic-mot-rwrap{margin-top:-9px}
+  .ic .ic-mot-rwrap .ic-rbar{padding-top:9px;padding-bottom:8px}
+  .ic .ic-mot-rwrap .ic-mot-bar{height:36px;min-height:36px}
+  .ic .ic-mot-rwrap .ic-mot-tabs{height:36px}
+  .ic .ic-rbar .ic-mot-bar .ic-mot-loupe,.ic .ic-rbar .ic-mot-bar .ic-mot-back{margin-top:-1px;margin-bottom:-1px}
+  .ic .ic-rbar .ic-mot-bar .ic-mot-ttl{line-height:36px}
+}
