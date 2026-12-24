@@ -51,7 +51,7 @@ const QS = ['апо', 'вен', 'медуз', 'зевс', 'юпитер', 'zeus'
   r = await ask('zzzqqq'); ok('«Мотив не найден» + ссылка', r.nf && /Мотив не найден/.test(r.nfText) && /Искать «zzzqqq» в текстах книг/.test(r.nfText), r.nfText.replace(/\n+/g, ' | '));
   await p.screenshot({ path: path.join(OUT, 'motsearch-notfound.png') });
   const links = await p.$$eval('.ic-mot-nf a', a => a.map(x => [x.textContent, x.getAttribute('href')]));
-  ok('ссылки в поиск каждой книги из index.json', links.length === 2 && links[0][1] === '#/iconologie' && links[1][1] === '#/cartari', JSON.stringify(links));
+  ok('ссылки в поиск каждой книги из index.json', links.map(l => l[1]).join() === '#/iconologie,#/cartari,#/ripa1603', JSON.stringify(links));
   for (const [i, slug] of [[0, 'iconologie'], [1, 'cartari']]) {
     await p.goto(BASE + '#/motifs'); await W(1500); await setLang('ru'); await ask('zzzqqq');
     await p.evaluate(i => document.querySelectorAll('.ic-mot-nf a')[i].click(), i); await W(2500);
