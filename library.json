@@ -33,11 +33,11 @@
     {
       "slug": "ripa1603",
       "path": "https://nfhours.github.io/ripa-1603/",
-      "status": "wip",
+      "status": "ready",
       "thumb": "books/_lib/ripa1603.webp",
       "meta": {
         "title": {
-          "original": "Iconologia, overo Descrittione di diverse imagini cavate dall'antichità, & di propria inventione",
+          "original": "Iconologia",
           "ru": "Иконология, или Описание различных образов, взятых из древности и собственного изобретения (Рим, 1603)",
           "en": "Iconologia, or a Description of Various Images Drawn from Antiquity and of Its Own Invention (Rome, 1603)",
           "fr": "Iconologie, ou Description de diverses images tirées de l'Antiquité et de l'invention propre de l'auteur (Rome, 1603)"
@@ -55,6 +55,11 @@
           "ru": "Иконология (1603)",
           "en": "Iconologia (1603)",
           "fr": "Iconologia (1603)"
+        },
+        "libDesc": {
+          "ru": "Первое иллюстрированное издание: аллегории в виде фигур с атрибутами",
+          "en": "The first illustrated edition: allegories as figures with attributes",
+          "fr": "Première édition illustrée : allégories en figures avec leurs attributs"
         }
       }
     }
