@@ -31,6 +31,8 @@ LANG = {
 NB = " "
 
 
+HEAD_OWN = {"r48"}   # заголовок в тексте полнее названия (см. owner3b.py)
+
 def fr_typo(b):
     """Ошибки французской типографики в абзаце (помета [?N] и знаки внутри неё не считаются)."""
     s = re.sub(r"\[\?\d*\]", "", b)
@@ -52,7 +54,7 @@ def check(e, nums, tr, marks, stray, lang):
         err.append(f"строка вне абзаца: {stray[0][:60]}")
     if nums != list(range(1, len(it) + 1)):
         return err + [f"абзацев {len(nums)}, в text_it {len(it)} (номера {nums})"]
-    if not tr[0].startswith("§" + e[L["title"]]):
+    if not tr[0].startswith("§" + e[L["title"]]) and e["id"] not in HEAD_OWN:
         err.append(f"заголовок «{tr[0]}», нужно «§{e[L['title']]}»")
     for n, (a, b) in enumerate(zip(it, tr), 1):
         if a.startswith("§") != b.startswith("§"):

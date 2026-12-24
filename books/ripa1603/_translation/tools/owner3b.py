@@ -34,6 +34,9 @@ HEAD_FIX = {
     ("en", "r76"): ("Chariot of Dawn", "Chariot of Aurora"),   # решение 3б (Aurora — фигура), таблица исправлена в 3в
 }
 
+# заголовок в тексте полнее и построен иначе, чем название (r48: «Beatitudini insegnateci da Christo S. N.»)
+HEAD_OWN = {"r48"}
+
 
 def en_outside_quotes(s):
     parts = re.split(r"(“[^”]*”)", s)
@@ -53,7 +56,7 @@ def fix(text, lang, e):
             h = re.sub(r"(?<!\.)\.$", "", h)
             a, b = HEAD_FIX.get((lang, e["id"]), (None, None))
             if a and h == a: h = b
-            if not h.startswith(title): warn.append(f"{e['id']} {lang}: [1] §{h} ≠ {title}")
+            if not h.startswith(title) and e["id"] not in HEAD_OWN: warn.append(f"{e['id']} {lang}: [1] §{h} ≠ {title}")
             ln = "[1] §" + h
         else:
             m = re.match(r"(\[\d+\] )(§.*)$", ln)

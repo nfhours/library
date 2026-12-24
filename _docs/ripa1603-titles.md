@@ -2,28 +2,25 @@
 
 Всего 664: та же аллегория, что в 1677, – **292**, похожая – **81**, в 1677 нет – **291**.
 
-- «Та же» – русское, английское и французское названия взяты из книги 1677 дословно (кроме r188 и r546, где владелец выбрал короткие).
+- «Та же» – русское, английское и французское названия взяты из книги 1677 дословно (кроме r188 и r546, где владелец выбрал короткие, и названий, данных точно по итальянскому по решению владельца).
 - «Похожая» – название своё, рядом указана ближайшая статья 1677.
 - Итальянское название – по оглавлению книги (Tavola). Явные опечатки оглавления исправлены, между именем и пояснением поставлена запятая; список в конце.
 - Свои французские названия – современным французским, как у Картари; взятые у Бодуэна — в современной орфографии (решение владельца, этап 3б); EN — в британской.
 - id вида «раздел p2-1» – общий заголовок раздела 1677, в котором стоит эта статья.
 
-## Спорные решения среди «та же» (27)
+## Спорные решения среди «та же» (24)
 
 | id | итальянский | ru | 1677 | в чём вопрос |
 |---|---|---|---|---|
 | r2 | Accidia | Лень | p2-223 Paresse / Лень | Фигура и девиз TORPET INERS – именно эта статья (Accidia), а не r495 Pigritia; поэтому «Лень» здесь |
 | r21 | Amor di virtù | Любовь к добродетели | p2-98 Amour de vertu / Любовь к добродетели | У 1677 эта аллегория стоит дважды: p1-6 «Добродетельная любовь» и p2-98 «Любовь к добродетели»; взята p2-98, она точнее передаёт Amor di virtù |
 | r26 | Amor di fama | Любовь к славе | p2-99 Amour de la gloire / Любовь к славе | По фигуре (венки гражданский и осадный) это p2-99 «Любовь к славе»; по слову ближе p2-111 «Любовь к молве», но там фигура другая |
-| r28 | Anima ragioneuole, e beata | Блаженная душа | p1-11 Ame bien-heureuse / Блаженная душа | Рипа пишет «душа разумная и блаженная», у 1677 короче – «Блаженная душа» |
 | r51 | Benignità | Благосклонность | p1-22 Benignité / Благосклонность | Понятие то же, фигура другая (у Рипы женщина с молоком из сосцов, у 1677 – с сосновой ветвью и слоном) |
 | r140 | Cupidità | Алчность | p2-188 Cupidité / Алчность | У 1677 дважды: p2-105 «Алчность, или вожделение» и p2-188 «Алчность»; взято короткое, как у Рипы |
 | r159 | Dolore | Скорбь, боль | p1-46 Douleur / Скорбь, боль | Понятие то же, но фигура 1677 (угасший факел) взята из r160 |
 | r174 | Equalità | Равенство | p1-48 Egalité / Равенство | Понятие то же, фигура другая (у Рипы два факела, у 1677 весы и гнездо ласточки) |
 | r188 | Fama | Молва | p2-82 Renommée, comme on la peint ordinairement / Молва, как её обычно изображают | Решение владельца (2026-12-21): короткое название; у 1677 «Молва, как её обычно изображают», хвост добавил Бодуэн |
 | r207 | Fermezza | Твёрдость | p2-133 Fermeté / Твёрдость | Понятие то же, фигура другая (у Рипы башня в руках, у 1677 бык) |
-| r231 | Fortezza, e valore del corpo congiunto con la prudenza, & virtù dell'animo | Сила и благоразумие | p2-64 Force et Prudence / Сила и благоразумие | Фигура та же (меч, обвитый змеёй); у Рипы заголовок длиннее: «Сила и доблесть тела, соединённая с благоразумием и добродетелью души» |
-| r272 | Giustitia retta, che non si pieghi per amicitia, ne per odio | Нерушимое правосудие | p2-52 Iustice inviolable / Нерушимое правосудие | Фигура та же (пёс и змея); у Рипы буквально «прямое правосудие, что не гнётся ни ради дружбы, ни из ненависти» |
 | r292 | Hippocresia | Лицемерие | p2-202 Hypocrisie / Лицемерие | Две статьи «Hippocresia» подряд (r292 и r293) получают одно название, как в книге |
 | r309 | Ignoranza | Невежество | p2-207 Ignorance / Невежество | Понятие то же; фигура 1677 (ребёнок на осле) описана у Рипы в конце r310 |
 | r333 | Innocenza | Невинность | p2-143 Innocence / Невинность | Понятие то же, но фигура 1677 (мытьё рук, пальмовый венок) взята из r334 |
@@ -89,7 +86,7 @@
 | r400 | Mesi secondo l'agricoltura | Месяцы по земледельческим трудам | The Months according to Agriculture | Mois selon l'agriculture | раздел p2-21 Les douze mois de l'année / Двенадцать месяцев | другой оттенок или частный случай |
 | r401 | Mese in generale | Месяц вообще | The Month in General | Mois en général | раздел p2-21 Les douze mois de l'année / Двенадцать месяцев | другой оттенок или частный случай |
 | r407 | Mondo | Вселенная | The World | Monde | раздел p2-5 Les quatre parties du Monde / Четыре части света | У 1677 раздел «Четыре части света»; здесь Mondo – образ всего мира (Пан по Боккаччо). По-русски «Мир» совпал бы с r463 (Pace) |
-| r445 | Notte con le sue 4. parti | Ночь и четыре её части | Night with Its Four Parts | Nuit avec ses quatre parties | p2-242 La Nuit / Ночь | У 1677 ночь – Прозерпина, фигура другая |
+| r445 | Notte con le sue 4. parti | Ночь | Night | Nuit | p2-242 La Nuit / Ночь | У 1677 ночь – Прозерпина, фигура другая |
 | r451 | Obedienza verso Dio | Послушание Богу | Obedience to God | Obéissance envers Dieu | p1-109 Obeïssance / Послушание | другой оттенок или частный случай |
 | r485 | Pertinacia | Упорство | Pertinacity | Opiniâtreté | p2-220 Obstination / Упрямство | Бодуэн добавил плющ отсюда в своё «Упрямство» (r461) |
 | r490 | Piacere honesto | Честное удовольствие | Honest Pleasure | Plaisir honnête | p1-127 Plaisir, ou Volupté / Удовольствие, или сладострастие | другой оттенок или частный случай |
@@ -170,7 +167,7 @@
 | r25 | Amore | Любовь | Love | Amour | нет |  |
 | r26 | Amor di fama | Любовь к славе | Love of Glory | Amour de la gloire | та же | p2-99 Amour de la gloire / Любовь к славе |
 | r27 | Anno | Год | The Year | Année | нет |  |
-| r28 | Anima ragioneuole, e beata | Блаженная душа | Blessed Soul | Âme bienheureuse | та же | p1-11 Ame bien-heureuse / Блаженная душа |
+| r28 | Anima ragioneuole, e beata | Разумная и блаженная душа | Rational and Blessed Soul | Âme raisonnable et bienheureuse | та же | p1-11 Ame bien-heureuse / Блаженная душа |
 | r29 | Anima dannata | Осуждённая душа | Damned Soul | Âme damnée | нет |  |
 | r30 | Architettura | Архитектура | Architecture | Architecture | похожая | p2-251 Architecture Militaire / Военная архитектура |
 | r31 | Ardire magnanimo, e generoso | Великодушная и благородная отвага | Magnanimous and Generous Boldness | Hardiesse magnanime et généreuse | похожая | p2-129 Desir magnanime & genereux / Великодушное и благородное стремление |
@@ -190,7 +187,7 @@
 | r45 | Augurio cattiuo | Дурное предзнаменование | Ill Omen | Mauvais augure | похожая | p1-24 Bon-augure / Доброе предзнаменование |
 | r46 | Aurora | Заря | Dawn | Aurore | та же | p1-17 Aurore / Заря |
 | r47 | Autorità, ò potestà | Власть, авторитет | Authority | Autorité | та же | p1-16 Authorité / Власть, авторитет |
-| r48 | Beatitudini | Восемь блаженств | The Eight Beatitudes | Les huit Béatitudes | та же | p2-114 Les huit Beatitudes / Восемь блаженств |
+| r48 | Beatitudini | Блаженства, преподанные нам Христом | The Beatitudes Taught to Us by Christ | Les Béatitudes enseignées par le Christ | та же | p2-114 Les huit Beatitudes / Восемь блаженств |
 | r49 | Bellezza | Красота | Beauty | Beauté | похожая | p1-20 Beauté celeste / Небесная красота |
 | r50 | Bellezza feminile | Женская красота | Feminine Beauty | Beauté de femme | та же | p1-19 Beauté de femme / Женская красота |
 | r51 | Benignità | Благосклонность | Benignity | Bénignité | та же | p1-22 Benignité / Благосклонность |
@@ -244,7 +241,7 @@
 | r99 | Comedia | Комедия | Comedy | Comédie | та же | p2-186 Comedie / Комедия |
 | r100 | Comedia vecchia | Древняя комедия | Old Comedy | Comédie ancienne | похожая | p2-186 Comedie / Комедия |
 | r101 | Compuntione | Сокрушение сердца | Compunction | Componction | похожая | p2-168 Regret / Сожаление |
-| r102 | Complessioni | Четыре темперамента человека | The Four Temperaments of Man | Les 4. complexions de l'homme | та же | раздел p2-48 Les 4. complexions de l'homme / Четыре темперамента человека |
+| r102 | Complessioni | Темпераменты | The Temperaments | Les complexions | та же | раздел p2-48 Les 4. complexions de l'homme / Четыре темперамента человека |
 | r103 | Collerico | Холерик | The Choleric | Le Colérique | та же | p2-48 Le Colerique / Холерик |
 | r104 | Sanguigno | Сангвиник | The Sanguine | Le Sanguin | та же | p2-49 Le Sanguin / Сангвиник |
 | r105 | Flematico | Флегматик | The Phlegmatic | Le Flegmatique | та же | p2-50 Le Flegmatique / Флегматик |
@@ -308,7 +305,7 @@
 | r163 | Dubbio | Сомнение | Doubt | Doute | та же | p1-43 Doute / Сомнение |
 | r164 | Economia | Домоводство | Household Management | Économie | та же | p1-47 Economie / Домоводство |
 | r165 | Elemosina | Милостыня | Almsgiving | Aumône | та же | p2-108 Aumosne / Милостыня |
-| r166 | Elementi | Четыре стихии | The Four Elements | Des quatre Éléments | та же | раздел p2-1 Des quatre Elemens / Четыре стихии |
+| r166 | Elementi | Стихии | The Elements | Les Éléments | та же | раздел p2-1 Des quatre Elemens / Четыре стихии |
 | r167 | Fuoco | Огонь | Fire | Le Feu | та же | p2-4 Le Feu / Огонь |
 | r168 | Aria | Воздух | Air | L'Air | та же | p2-1 L'Air / Воздух |
 | r169 | Acqua | Вода | Water | L'Eau | та же | p2-2 L'Eau / Вода |
@@ -373,18 +370,18 @@
 | r228 | Flagello de Dio | Бич Божий | Scourge of God | Fléau de Dieu | нет |  |
 | r229 | Fortezza | Сила | Strength | Force | та же | p2-62a Force / Сила |
 | r230 | Fortezza d'animo, & di corpo | Сила духа и тела | Strength of Mind and Body | Force d'esprit & de corps | та же | p2-63 Force d'esprit & de corps / Сила духа и тела |
-| r231 | Fortezza, e valore del corpo congiunto con la prudenza, & virtù dell'animo | Сила и благоразумие | Strength and Prudence | Force et Prudence | та же | p2-64 Force et Prudence / Сила и благоразумие |
+| r231 | Fortezza, e valore del corpo congiunto con la prudenza, & virtù dell'animo | Сила и доблесть тела, соединённые с благоразумием и добродетелью души | Strength and Valour of the Body Joined with Prudence and Virtue of the Soul | Force et valeur du corps jointes à la prudence et à la vertu de l'âme | та же | p2-64 Force et Prudence / Сила и благоразумие |
 | r232 | Fortezza del corpo congiunta con la generosità dell'animo | Сила тела с благородством души | Strength of Body with Generosity of Soul | Force du corps jointe à la générosité de l'âme | похожая | p2-65 Force de courage / Сила мужества |
 | r233 | Fortuna | Фортуна | Fortune | Fortune | похожая | p2-59 Bonne Fortune / Добрая Фортуна |
 | r234 | Fortuna buona | Добрая Фортуна | Good Fortune | Bonne Fortune | та же | p2-59 Bonne Fortune / Добрая Фортуна |
 | r235 | Fortuna infelice | Злая Фортуна | Bad Fortune | Mauvaise Fortune | та же | p2-61 Mauvaise Fortune / Злая Фортуна |
-| r236 | Fortuna gioueuole ad amore | Фортуна любви | Fortune of Love | Fortune d'amour | та же | p2-60 Fortune d'amour / Фортуна любви |
+| r236 | Fortuna gioueuole ad amore | Фортуна, благоприятная любви | Fortune Favourable to Love | Fortune favorable à l'Amour | та же | p2-60 Fortune d'amour / Фортуна любви |
 | r237 | Fortuna pacifica, ouero clemente | Мирная, или милостивая Фортуна | Peaceful, or Clement Fortune | Fortune pacifique, ou clémente | похожая | p2-59 Bonne Fortune / Добрая Фортуна |
 | r238 | Fortuna aurea | Золотая Фортуна | Golden Fortune | Fortune d'or | та же | p2-62 Fortune d'or / Золотая Фортуна |
 | r239 | Forza | Мощь | Might | Force physique | похожая | p2-62a Force / Сила |
 | r240 | Forza d'amore | Сила любви | Strength of Love | Force d'amour | похожая | p1-66 Force d'Amour par mer & par terre / Сила любви на море и на суше |
 | r241 | Forza minore da maggior forza superata | Меньшая сила, побеждённая большей | Lesser Force Overcome by Greater | Moindre force vaincue par une plus grande | нет |  |
-| r242 | Forza d'amore, sì nell'acqua, come in terra | Сила любви на море и на суше | Strength of Love by Sea and Land | Force d'Amour par mer & par terre | та же | p1-66 Force d'Amour par mer & par terre / Сила любви на море и на суше |
+| r242 | Forza d'amore, sì nell'acqua, come in terra | Сила любви в воде и на земле | Strength of Love in Water and on Land | Force d'Amour dans l'eau et sur terre | та же | p1-66 Force d'Amour par mer & par terre / Сила любви на море и на суше |
 | r243 | Fragilità | Бренность, хрупкость | Frailty | Fragilité | та же | p2-134 Fragilité / Бренность, хрупкость |
 | r244 | Fragilità humana | Человеческая бренность | Human Frailty | Fragilité humaine | похожая | p2-134 Fragilité / Бренность, хрупкость |
 | r245 | Fraude | Обман, мошенничество | Fraud | Fraude | та же | p2-198 Fraude / Обман, мошенничество |
@@ -393,7 +390,7 @@
 | r248 | Furie | Фурии | The Furies | Furies | нет |  |
 | r249 | Furore | Неистовство | Fury | Fureur | та же | p2-65a Fureur / Неистовство |
 | r250 | Furore, & rabbia | Неистовство и ярость | Fury and Rage | Fureur et rage | похожая | p2-67 Fureur extreme / Крайнее неистовство |
-| r251 | Furore superbo, & indomito | Неукротимое неистовство | Indomitable Fury | Fureur indomptable | та же | p2-68 Fureur indomptable / Неукротимое неистовство |
+| r251 | Furore superbo, & indomito | Гордое и неукротимое неистовство | Proud and Indomitable Fury | Fureur orgueilleuse et indomptable | та же | p2-68 Fureur indomptable / Неукротимое неистовство |
 | r252 | Furor poetico | Поэтическое неистовство | Poetic Fury | Fureur Poétique | та же | p2-66 Fureur Poëtique / Поэтическое неистовство |
 | r253 | Furto | Кража | Theft | Larcin | нет |  |
 | r254 | Gagliardezza | Бодрость | Vigour | Vigueur | нет |  |
@@ -414,7 +411,7 @@
 | r269 | Giurisdittione | Юрисдикция | Jurisdiction | Juridiction | нет |  |
 | r270 | Giustitia | Правосудие | Justice | Justice | та же | p2-51a Iustice / Правосудие |
 | r271 | Giustitia diuina | Божественное правосудие | Divine Justice | Justice Divine | та же | p2-54 Iustice Divine / Божественное правосудие |
-| r272 | Giustitia retta, che non si pieghi per amicitia, ne per odio | Нерушимое правосудие | Inviolable Justice | Justice inviolable | та же | p2-52 Iustice inviolable / Нерушимое правосудие |
+| r272 | Giustitia retta, che non si pieghi per amicitia, ne per odio | Прямое правосудие | Upright Justice | Justice droite | та же | p2-52 Iustice inviolable / Нерушимое правосудие |
 | r273 | Giustitia rigorosa | Строгое правосудие | Rigorous Justice | Justice rigoureuse | та же | p2-53 Iustice rigoureuse / Строгое правосудие |
 | r274 | Gloria de Principi | Слава государей | Glory of Princes | Gloire des Princes | та же | p1-70 Gloire des Princes / Слава государей |
 | r275 | Gloria | Слава | Glory | Gloire | та же | p1-69 Gloire / Слава |
@@ -489,7 +486,7 @@
 | r344 | Inuocatione | Молитвенное призывание | Invocation | Invocation | та же | p2-146 Invocation / Молитвенное призывание |
 | r345 | Ira | Гнев | Wrath | Ire | та же | p2-213 Ire / Гнев |
 | r346 | Interesse proprio | Своекорыстие | Self-Interest | Intérêt propre | нет |  |
-| r347 | Italia con le sue Prouincie, & parti dell'Isole | Италия с её провинциями и островами | Italy with Its Provinces and Islands | Italie avec ses provinces et ses îles | нет |  |
+| r347 | Italia con le sue Prouincie, & parti dell'Isole | Италия с её провинциями и частями островов | Italy with Its Provinces and Parts of the Islands | Italie avec ses provinces et parties des îles | нет |  |
 | r348 | Liguria | Лигурия | Liguria | Ligurie | нет |  |
 | r349 | Toscana | Тоскана | Tuscany | Toscane | нет |  |
 | r350 | Vmbria | Умбрия | Umbria | Ombrie | нет |  |
@@ -541,7 +538,7 @@
 | r396 | Mediocrità | Золотая середина | The Golden Mean | Médiocrité | та же | p2-155 Mediocrité / Золотая середина |
 | r397 | Memoria | Память | Memory | Mémoire | та же | p1-96 Memoire / Память |
 | r398 | Merito | Заслуга | Merit | Mérite | та же | p1-98 Merite / Заслуга |
-| r399 | Mesi | Двенадцать месяцев | The Twelve Months of the Year | Les douze mois de l'année | та же | раздел p2-21 Les douze mois de l'année / Двенадцать месяцев |
+| r399 | Mesi | Месяцы | The Months | Les mois | та же | раздел p2-21 Les douze mois de l'année / Двенадцать месяцев |
 | r400 | Mesi secondo l'agricoltura | Месяцы по земледельческим трудам | The Months according to Agriculture | Mois selon l'agriculture | похожая | раздел p2-21 Les douze mois de l'année / Двенадцать месяцев |
 | r401 | Mese in generale | Месяц вообще | The Month in General | Mois en général | похожая | раздел p2-21 Les douze mois de l'année / Двенадцать месяцев |
 | r402 | Metafisica | Метафизика | Metaphysics | Métaphysique | та же | p1-100 Metaphysique / Метафизика |
@@ -566,7 +563,7 @@
 | r421 | Hidra | Гидра | Hydra | Hydre | нет |  |
 | r422 | Cerbero | Цербер | Cerberus | Cerbère | нет |  |
 | r423 | Musica | Музыка | Music | Musique | та же | p1-104 Musique / Музыка |
-| r424 | Muse | Девять муз | The Nine Muses | Les neuf Muses | та же | раздел p2-69 Les neuf Muses / Девять муз |
+| r424 | Muse | Музы | The Muses | Les Muses | та же | раздел p2-69 Les neuf Muses / Девять муз |
 | r425 | Natura | Природа | Nature | Nature | та же | p1-105 Nature / Природа |
 | r426 | Nauigatione | Мореплавание | Navigation | Navigation | нет |  |
 | r427 | Ninfe in commune | Нимфы вообще | Nymphs in General | Nymphes en général | нет |  |
@@ -587,7 +584,7 @@
 | r442 | Necessità | Необходимость | Necessity | Nécessité | та же | p1-106 Necessité / Необходимость |
 | r443 | Negligenza | Беспечность | Nonchalance | Nonchalance | та же | p1-108 Nonchalance / Беспечность |
 | r444 | Nobiltà | Знатность, благородство | Nobility | Noblesse | та же | p1-107 Noblesse / Знатность, благородство |
-| r445 | Notte con le sue 4. parti | Ночь и четыре её части | Night with Its Four Parts | Nuit avec ses quatre parties | похожая | p2-242 La Nuit / Ночь |
+| r445 | Notte con le sue 4. parti | Ночь | Night | Nuit | похожая | p2-242 La Nuit / Ночь |
 | r446 | Parte prima della notte | Первая часть ночи | First Part of the Night | Première partie de la nuit | нет |  |
 | r447 | Seconda parte della notte | Вторая часть ночи | Second Part of the Night | Deuxième partie de la nuit | нет |  |
 | r448 | Terza parte della notte | Третья часть ночи | Third Part of the Night | Troisième partie de la nuit | нет |  |
@@ -614,7 +611,7 @@
 | r469 | Peccato | Грех | Sin | Péché | та же | p1-120 Peché / Грех |
 | r470 | Pecunia | Деньги | Money | Argent | нет |  |
 | r471 | Peregrinaggio | Паломничество | Pilgrimage | Pèlerinage | нет |  |
-| r472 | Parsimonia | Бережливость, или экономия | Parsimony, or Thrift | Parsimonie, ou Épargne | та же | p1-116 Parsimonie, ou Epargne / Бережливость, или экономия |
+| r472 | Parsimonia | Бережливость | Parsimony | Parsimonie | та же | p1-116 Parsimonie, ou Epargne / Бережливость, или экономия |
 | r473 | Partialità | Пристрастность | Partiality | Partialité | нет |  |
 | r474 | Pena | Кара | Penalty | Peine | нет |  |
 | r475 | Penitenza | Покаяние | Penitence | Pénitence | та же | p1-121 Penitence / Покаяние |
@@ -631,7 +628,7 @@
 | r486 | Perturbatione | Смятение | Perturbation | Perturbation | нет |  |
 | r487 | Peste, ouero pestilenza | Чума, или мор | Plague, or Pestilence | Peste, ou pestilence | нет |  |
 | r488 | Phisica | Физика | Physics | Physique | нет |  |
-| r489 | Piacere | Удовольствие, или сладострастие | Pleasure, or Voluptuousness | Plaisir, ou Volupté | та же | p1-127 Plaisir, ou Volupté / Удовольствие, или сладострастие |
+| r489 | Piacere | Удовольствие | Pleasure | Plaisir | та же | p1-127 Plaisir, ou Volupté / Удовольствие, или сладострастие |
 | r490 | Piacere honesto | Честное удовольствие | Honest Pleasure | Plaisir honnête | похожая | p1-127 Plaisir, ou Volupté / Удовольствие, или сладострастие |
 | r491 | Piacer vano | Пустое удовольствие | Vain Pleasure | Plaisir vain | похожая | p1-127 Plaisir, ou Volupté / Удовольствие, или сладострастие |
 | r492 | Piaceuolezza | Приятность | Pleasantness | Agrément | нет |  |
@@ -702,7 +699,7 @@
 | r557 | Sdegno | Негодование | Indignation | Indignation | нет |  |
 | r558 | Secretezza | Скрытность | Secrecy | Secret | похожая | p1-152 Secret, ou Silence / Тайна, или молчание |
 | r559 | Secolo | Век | The Age | Siècle | нет |  |
-| r560 | Sentimenti | Пять чувств | The Five Senses of Nature | Les cinq sens de Nature | та же | раздел p2-42 Les cinq sens de Nature / Пять чувств |
+| r560 | Sentimenti | Чувства | The Senses | Les sens | та же | раздел p2-42 Les cinq sens de Nature / Пять чувств |
 | r561 | Viso | Зрение | Sight | La Vue | та же | p2-43 La Veuë / Зрение |
 | r562 | Vdito | Слух | Hearing | L'Ouïe | та же | p2-44 L'Ouye / Слух |
 | r563 | Odorato | Обоняние | Smell | L'Odorat | та же | p2-45 L'Odorat / Обоняние |
@@ -729,7 +726,7 @@
 | r584 | Solstitio estiuo | Летнее солнцестояние | The Summer Solstice | Le Solstice de l'Été | та же | p2-33 Le Solstice de l'Esté / Летнее солнцестояние |
 | r585 | Solstitio hiemale | Зимнее солнцестояние | Winter Solstice | Solstice d'Hiver | та же | p2-34 Solstice d'Hyver / Зимнее солнцестояние |
 | r586 | Sonno | Сон | Sleep | Sommeil | нет |  |
-| r587 | Sorte | Жребий, или судьба | Lot, or Destiny | Sort, ou Destin | та же | p1-157 Sort, ou Destin / Жребий, или судьба |
+| r587 | Sorte | Жребий | Lot | Sort | та же | p1-157 Sort, ou Destin / Жребий, или судьба |
 | r588 | Sospitione | Подозрение | Suspicion | Soupçon | нет |  |
 | r589 | Sostanza | Сущность | Substance | Substance | та же | p2-176 Substance / Сущность |
 | r590 | Sottilità | Тонкость | Subtlety | Subtilité | нет |  |
@@ -739,7 +736,7 @@
 | r594 | Speranza diuina, & certa | Надежда божественная и верная | Hope, Divine and Certain | Espérance divine et certaine | похожая | p1-52 Esperance / Надежда |
 | r595 | Speranza fallace | Обманчивая надежда | Deceptive Hope | Espérance trompeuse | похожая | p1-52 Esperance / Надежда |
 | r596 | Stabilità | Устойчивость | Stability | Stabilité | нет |  |
-| r597 | Stagioni dell'anno | Четыре времени года | The Four Seasons of the Year | Les quatre Saisons de l'année | та же | раздел p2-9 Les quatre Saisons de l'année / Четыре времени года |
+| r597 | Stagioni dell'anno | Времена года | The Seasons of the Year | Les saisons de l'année | та же | раздел p2-9 Les quatre Saisons de l'année / Четыре времени года |
 | r598 | Primauera | Весна | Spring | Le Printemps | та же | p2-9 Le Printemps / Весна |
 | r599 | Estate | Лето | Summer | L'Été | та же | p2-10 L'Esté / Лето |
 | r600 | Autunno | Осень | Autumn | L'Automne | та же | p2-11 L'Automne / Осень |
@@ -747,7 +744,7 @@
 | r602 | Sterilità | Бесплодие | Sterility | Stérilité | нет |  |
 | r603 | Stultitia | Глупость | Foolishness | Sottise | та же | p2-227 Sotise / Глупость |
 | r604 | Studio dell'agricoltura | Занятия земледелием | Study of Agriculture | Étude de l'agriculture | похожая | p1-8 Agriculture / Земледелие |
-| r605 | Studio | Учение, занятия | Study | Étude | та же | p1-51 Estude / Учение, занятия |
+| r605 | Studio | Учение | Study | Étude | та же | p1-51 Estude / Учение, занятия |
 | r606 | Supplicatione | Моление | Supplication | Supplication | нет |  |
 | r607 | Superbia | Надменность | Pride (Superbia) | Superbe | та же | p2-231 Superbe / Надменность |
 | r608 | Tardità | Медлительность | Tardiness | Tardiveté | та же | p2-233 Tardiveté / Медлительность |
@@ -770,12 +767,12 @@
 | r624a | Tribulatione | Горесть | Tribulation | Tribulation | нет |  |
 | r624b | Tristitia, ouero Rammarico del ben'altrui | Печаль, или досада на чужое благо | Sadness, or Grief at Another's Good | Tristesse, ou dépit du bien d'autrui | нет |  |
 | r625 | Valore | Доблесть | Valour | Valeur | та же | p1-163 Valeur / Доблесть |
-| r626 | Vanità | Тщеславие, суета | Vanity | Vanité | та же | p1-164 Vanité / Тщеславие, суета |
+| r626 | Vanità | Тщеславие | Vanity | Vanité | та же | p1-164 Vanité / Тщеславие, суета |
 | r627 | Vbriacchezza | Пьянство | Drunkenness | Ivresse | нет |  |
 | r628 | Vecchiezza | Старость | Old Age | Vieillesse | нет |  |
 | r629 | Velocità | Скорость | Velocity | Vélocité | похожая | p1-26 Celerité, ou Vitesse / Быстрота, или скорость |
 | r630 | Vendetta | Месть | Vengeance | Vengeance | та же | p2-237 Vengeance / Месть |
-| r631 | Venti | Четыре ветра | The Four Winds | Les quatre Vents | та же | раздел p2-17 Les quatre Vents / Четыре ветра |
+| r631 | Venti | Ветры | The Winds | Les vents | та же | раздел p2-17 Les quatre Vents / Четыре ветра |
 | r632 | Eolo Re de venti | Эол, царь ветров | Aeolus, King of the Winds | Éole, roi des vents | нет |  |
 | r633 | Euro | Эвр | Eurus | Eurus | похожая | p2-17 Le vent d'Orient / Восточный ветер |
 | r634 | Fauonio, ò Zefiro | Фавоний, или Зефир | Favonius, or Zephyr | Favonius, ou Zéphyr | похожая | p2-18 Le vent d'Occident / Западный ветер |

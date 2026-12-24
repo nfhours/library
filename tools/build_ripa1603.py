@@ -176,6 +176,8 @@ SEE_RU = re.compile(r"([Сс]мотри «)([^»]+)»")
 SEE_TR = {"en": re.compile(r"(\bSee “)([^”]+)”"), "fr": re.compile(r"(\bVoir «\u00a0)([^»]+?)\u00a0»")}
 TITLE_TR = {"en": "en", "fr": "name_fr"}
 SEE_IT = re.compile(r"\b(?:[Vv]edi|VEDI)\b[^.]*?(?=\s*\.|$)")
+# отсылка названа по итальянскому тексту полнее, чем название статьи (решение владельца)
+SEE_ALIAS = {"Твёрдость и степенность речи": "r208", "Firmness and Gravity of Speech": "r208", "Fermeté et gravité du discours": "r208"}
 NOT_ART = re.compile(r"Pier|Erizzo|Apolline|Mattheo")
 
 
@@ -185,6 +187,7 @@ def site():
     items = data["items"]
     by_ru = {}
     for e in items: by_ru.setdefault(e["ru"], []).append(e["id"])
+    for t, i in SEE_ALIAS.items(): by_ru.setdefault(t, [i])
     groups = _groups(items)
     have = set(os.listdir(OUT + "scans"))
     pm = {r["scan"]: r for r in json.load(open(OUT + "pagemap.json"))}
@@ -192,6 +195,8 @@ def site():
     by_tr = {lg: {} for lg in TITLE_TR}
     for e in items:
         for lg, k in TITLE_TR.items(): by_tr[lg].setdefault(e[k], []).append(e["id"])
+    for t, i in SEE_ALIAS.items():
+        for lg in by_tr: by_tr[lg].setdefault(t, [i])
     for e, g in zip(items, groups):
         if e.pop("page_site", None): e["page"] = None   # страница, проставленная прошлым запуском, — заново
         for k in SITE_FIELDS: e.pop(k, None)

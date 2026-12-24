@@ -1,6 +1,6 @@
 # Названия статей Рипы 1603 (этап 2, шаг 3). Поля через |
 # id|отношение к 1677|id 1677|ru|en|fr|примечание для владельца
-# отношение: = та же аллегория (ru/en/fr берутся из books/iconologie, здесь пусто, кроме строк этапа 3б: FR в современной орфографии, EN в британской); ~ похожая; - нет в 1677
+# отношение: = та же аллегория (ru/en/fr берутся из books/iconologie, здесь пусто, кроме строк этапа 3б: FR в современной орфографии, EN в британской, и названий, которые владелец велел дать точно по итальянскому); ~ похожая; - нет в 1677
 # id вида g:p2-1 – общий заголовок раздела 1677, в котором стоит p2-1
 r1|=|p1-1||||
 r2|=|p2-223||||Фигура и девиз TORPET INERS – именно эта статья (Accidia), а не r495 Pigritia; поэтому «Лень» здесь
@@ -29,7 +29,7 @@ r24|=|p2-103|Себялюбие|Self-Love|Amour de soi-même|
 r25|-||Любовь|Love|Amour|
 r26|=|p2-99||||По фигуре (венки гражданский и осадный) это p2-99 «Любовь к славе»; по слову ближе p2-111 «Любовь к молве», но там фигура другая
 r27|-||Год|The Year|Année|
-r28|=|p1-11|Блаженная душа|Blessed Soul|Âme bienheureuse|Рипа пишет «душа разумная и блаженная», у 1677 короче – «Блаженная душа»
+r28|=|p1-11|Разумная и блаженная душа|Rational and Blessed Soul|Âme raisonnable et bienheureuse|
 r29|-||Осуждённая душа|Damned Soul|Âme damnée|
 r30|~|p2-251|Архитектура|Architecture|Architecture|У 1677 только военная архитектура
 r31|~|p2-129|Великодушная и благородная отвага|Magnanimous and Generous Boldness|Hardiesse magnanime et généreuse|Фигура та же (Лисимах вырывает льву язык), но у Бодуэна «Desir», «стремление», а у Рипы ardire – «отвага»
@@ -49,7 +49,7 @@ r44|=|p1-24|Доброе предзнаменование|Good Omen|Bon augure|
 r45|~|p1-24|Дурное предзнаменование|Ill Omen|Mauvais augure|
 r46|=|p1-17||||
 r47|=|p1-16|Власть, авторитет|Authority|Autorité|
-r48|=|p2-114|Восемь блаженств|The Eight Beatitudes|Les huit Béatitudes|
+r48|=|p2-114|Блаженства, преподанные нам Христом|The Beatitudes Taught to Us by Christ|Les Béatitudes enseignées par le Christ|
 r49|~|p1-20|Красота|Beauty|Beauté|Фигура та же (голова скрыта в облаках), но у Рипы просто Bellezza; «небесной» её назвал Бодуэн
 r50|=|p1-19||||
 r51|=|p1-22|Благосклонность|Benignity|Bénignité|Понятие то же, фигура другая (у Рипы женщина с молоком из сосцов, у 1677 – с сосновой ветвью и слоном)
@@ -103,7 +103,7 @@ r98|~|p1-29|Познание вещей|Knowledge of Things|Connaissance des cho
 r99|=|p2-186|Комедия|Comedy|Comédie|
 r100|~|p2-186|Древняя комедия|Old Comedy|Comédie ancienne|
 r101|~|p2-168|Сокрушение сердца|Compunction|Componction|У 1677 «Сожаление» о грехах, близко по смыслу, фигура другая
-r102|=|g:p2-48||||
+r102|=|g:p2-48|Темпераменты|The Temperaments|Les complexions|
 r103|=|p2-48|Холерик|The Choleric|Le Colérique|
 r104|=|p2-49||||
 r105|=|p2-50||||
@@ -167,7 +167,7 @@ r162|=|p2-125||||
 r163|=|p1-43||||
 r164|=|p1-47|Домоводство|Household Management|Économie|
 r165|=|p2-108|Милостыня|Almsgiving|Aumône|
-r166|=|g:p2-1|Четыре стихии|The Four Elements|Des quatre Éléments|
+r166|=|g:p2-1|Стихии|The Elements|Les Éléments|
 r167|=|p2-4||||
 r168|=|p2-1||||
 r169|=|p2-2||||
@@ -232,18 +232,18 @@ r227|=|p1-131||||
 r228|-||Бич Божий|Scourge of God|Fléau de Dieu|
 r229|=|p2-62a||||
 r230|=|p2-63||||
-r231|=|p2-64||||Фигура та же (меч, обвитый змеёй); у Рипы заголовок длиннее: «Сила и доблесть тела, соединённая с благоразумием и добродетелью души»
+r231|=|p2-64|Сила и доблесть тела, соединённые с благоразумием и добродетелью души|Strength and Valour of the Body Joined with Prudence and Virtue of the Soul|Force et valeur du corps jointes à la prudence et à la vertu de l'âme|
 r232|~|p2-65|Сила тела с благородством души|Strength of Body with Generosity of Soul|Force du corps jointe à la générosité de l'âme|У 1677 «Сила мужества»: тоже палица и шлем, но добавлено золотое руно
 r233|~|p2-59|Фортуна|Fortune|Fortune|У 1677 общей «Фортуны» нет, только раздел «Разные Фортуны»
 r234|=|p2-59||||
 r235|=|p2-61||||
-r236|=|p2-60||||
+r236|=|p2-60|Фортуна, благоприятная любви|Fortune Favourable to Love|Fortune favorable à l'Amour|
 r237|~|p2-59|Мирная, или милостивая Фортуна|Peaceful, or Clement Fortune|Fortune pacifique, ou clémente|
 r238|=|p2-62||||
 r239|~|p2-62a|Мощь|Might|Force physique|Forza, а не Fortezza (r229 «Сила»); различено, потому что в книге это две статьи
 r240|~|p1-66|Сила любви|Strength of Love|Force d'amour|
 r241|-||Меньшая сила, побеждённая большей|Lesser Force Overcome by Greater|Moindre force vaincue par une plus grande|
-r242|=|p1-66||||
+r242|=|p1-66|Сила любви в воде и на земле|Strength of Love in Water and on Land|Force d'Amour dans l'eau et sur terre|
 r243|=|p2-134||||
 r244|~|p2-134|Человеческая бренность|Human Frailty|Fragilité humaine|
 r245|=|p2-198||||
@@ -252,7 +252,7 @@ r247|-||Бегство народа|Popular Flight|Fuite du peuple|
 r248|-||Фурии|The Furies|Furies|
 r249|=|p2-65a||||
 r250|~|p2-67|Неистовство и ярость|Fury and Rage|Fureur et rage|Фигура та же (щит со львом), но Бодуэн переименовал её в «Крайнее неистовство»
-r251|=|p2-68||||
+r251|=|p2-68|Гордое и неукротимое неистовство|Proud and Indomitable Fury|Fureur orgueilleuse et indomptable|
 r252|=|p2-66|Поэтическое неистовство|Poetic Fury|Fureur Poétique|
 r253|-||Кража|Theft|Larcin|
 r254|-||Бодрость|Vigour|Vigueur|
@@ -273,7 +273,7 @@ r268|-||Игра, с античного образца|Play, after the Antique|J
 r269|-||Юрисдикция|Jurisdiction|Juridiction|
 r270|=|p2-51a|Правосудие|Justice|Justice|
 r271|=|p2-54|Божественное правосудие|Divine Justice|Justice Divine|
-r272|=|p2-52|Нерушимое правосудие|Inviolable Justice|Justice inviolable|Фигура та же (пёс и змея); у Рипы буквально «прямое правосудие, что не гнётся ни ради дружбы, ни из ненависти»
+r272|=|p2-52|Прямое правосудие|Upright Justice|Justice droite|
 r273|=|p2-53|Строгое правосудие|Rigorous Justice|Justice rigoureuse|
 r274|=|p1-70||||
 r275|=|p1-69||||
@@ -348,7 +348,7 @@ r343|=|p2-194||||
 r344|=|p2-146||||
 r345|=|p2-213||||
 r346|-||Своекорыстие|Self-Interest|Intérêt propre|
-r347|-||Италия с её провинциями и островами|Italy with Its Provinces and Islands|Italie avec ses provinces et ses îles|
+r347|-||Италия с её провинциями и частями островов|Italy with Its Provinces and Parts of the Islands|Italie avec ses provinces et parties des îles|
 r348|-||Лигурия|Liguria|Ligurie|
 r349|-||Тоскана|Tuscany|Toscane|
 r350|-||Умбрия|Umbria|Ombrie|
@@ -400,7 +400,7 @@ r395|=|p1-95|Медицина|Medicine|Médecine|
 r396|=|p2-155|Золотая середина|The Golden Mean|Médiocrité|
 r397|=|p1-96|Память|Memory|Mémoire|
 r398|=|p1-98|Заслуга|Merit|Mérite|
-r399|=|g:p2-21||||
+r399|=|g:p2-21|Месяцы|The Months|Les mois|
 r400|~|g:p2-21|Месяцы по земледельческим трудам|The Months according to Agriculture|Mois selon l'agriculture|
 r401|~|g:p2-21|Месяц вообще|The Month in General|Mois en général|
 r402|=|p1-100|Метафизика|Metaphysics|Métaphysique|
@@ -425,7 +425,7 @@ r420|-||Гарпии|Harpies|Harpies|
 r421|-||Гидра|Hydra|Hydre|
 r422|-||Цербер|Cerberus|Cerbère|
 r423|=|p1-104||||
-r424|=|g:p2-69||||
+r424|=|g:p2-69|Музы|The Muses|Les Muses|
 r425|=|p1-105||||
 r426|-||Мореплавание|Navigation|Navigation|
 r427|-||Нимфы вообще|Nymphs in General|Nymphes en général|
@@ -446,7 +446,7 @@ r441|-||Комета, нимфа воздуха|Comet, Nymph of the Air|Comète,
 r442|=|p1-106|Необходимость|Necessity|Nécessité|
 r443|=|p1-108||||Фигура та же (лежит, растрёпана, часы опрокинуты); у Рипы Negligenza, у Бодуэна Nonchalance
 r444|=|p1-107||||
-r445|~|p2-242|Ночь и четыре её части|Night with Its Four Parts|Nuit avec ses quatre parties|У 1677 ночь – Прозерпина, фигура другая
+r445|~|p2-242|Ночь|Night|Nuit|У 1677 ночь – Прозерпина, фигура другая
 r446|-||Первая часть ночи|First Part of the Night|Première partie de la nuit|
 r447|-||Вторая часть ночи|Second Part of the Night|Deuxième partie de la nuit|
 r448|-||Третья часть ночи|Third Part of the Night|Troisième partie de la nuit|
@@ -473,7 +473,7 @@ r468|-||Страх|Fear|Peur|
 r469|=|p1-120|Грех|Sin|Péché|
 r470|-||Деньги|Money|Argent|
 r471|-||Паломничество|Pilgrimage|Pèlerinage|
-r472|=|p1-116|Бережливость, или экономия|Parsimony, or Thrift|Parsimonie, ou Épargne|
+r472|=|p1-116|Бережливость|Parsimony|Parsimonie|
 r473|-||Пристрастность|Partiality|Partialité|
 r474|-||Кара|Penalty|Peine|
 r475|=|p1-121|Покаяние|Penitence|Pénitence|
@@ -490,7 +490,7 @@ r485|~|p2-220|Упорство|Pertinacity|Opiniâtreté|Бодуэн добав
 r486|-||Смятение|Perturbation|Perturbation|
 r487|-||Чума, или мор|Plague, or Pestilence|Peste, ou pestilence|
 r488|-||Физика|Physics|Physique|
-r489|=|p1-127||||
+r489|=|p1-127|Удовольствие|Pleasure|Plaisir|
 r490|~|p1-127|Честное удовольствие|Honest Pleasure|Plaisir honnête|
 r491|~|p1-127|Пустое удовольствие|Vain Pleasure|Plaisir vain|
 r492|-||Приятность|Pleasantness|Agrément|
@@ -561,7 +561,7 @@ r556|-||Позор|Disgrace|Affront|
 r557|-||Негодование|Indignation|Indignation|
 r558|~|p1-152|Скрытность|Secrecy|Secret|У 1677 одна статья «Тайна, или молчание» с перстнем у рта; здесь две отдельные – r558 и r575
 r559|-||Век|The Age|Siècle|
-r560|=|g:p2-42||||
+r560|=|g:p2-42|Чувства|The Senses|Les sens|
 r561|=|p2-43|Зрение|Sight|La Vue|
 r562|=|p2-44|Слух|Hearing|L'Ouïe|
 r563|=|p2-45||||
@@ -588,7 +588,7 @@ r583|=|p1-156||||Понятие то же; фигура 1677 (крылья, пе
 r584|=|p2-33|Летнее солнцестояние|The Summer Solstice|Le Solstice de l'Été|
 r585|=|p2-34|Зимнее солнцестояние|Winter Solstice|Solstice d'Hiver|
 r586|-||Сон|Sleep|Sommeil|
-r587|=|p1-157||||
+r587|=|p1-157|Жребий|Lot|Sort|
 r588|-||Подозрение|Suspicion|Soupçon|
 r589|=|p2-176||||
 r590|-||Тонкость|Subtlety|Subtilité|
@@ -598,7 +598,7 @@ r593|~|p1-52|Надежда на плоды трудов|Hope in One's Labours|E
 r594|~|p1-52|Надежда божественная и верная|Hope, Divine and Certain|Espérance divine et certaine|
 r595|~|p1-52|Обманчивая надежда|Deceptive Hope|Espérance trompeuse|
 r596|-||Устойчивость|Stability|Stabilité|
-r597|=|g:p2-9||||
+r597|=|g:p2-9|Времена года|The Seasons of the Year|Les saisons de l'année|
 r598|=|p2-9||||
 r599|=|p2-10|Лето|Summer|L'Été|
 r600|=|p2-11||||
@@ -606,7 +606,7 @@ r601|=|p2-12|Зима|Winter|L'Hiver|
 r602|-||Бесплодие|Sterility|Stérilité|
 r603|=|p2-227|Глупость|Foolishness|Sottise|Понятие то же, фигура та же лишь отчасти (нагая без стыда; у Рипы овца, у 1677 свинья и луна)
 r604|~|p1-8|Занятия земледелием|Study of Agriculture|Étude de l'agriculture|
-r605|=|p1-51|Учение, занятия|Study|Étude|
+r605|=|p1-51|Учение|Study|Étude|
 r606|-||Моление|Supplication|Supplication|
 r607|=|p2-231||||
 r608|=|p2-233||||
@@ -629,12 +629,12 @@ r624|-||Спокойствие|Tranquillity|Tranquillité|
 r624a|-||Горесть|Tribulation|Tribulation|
 r624b|-||Печаль, или досада на чужое благо|Sadness, or Grief at Another's Good|Tristesse, ou dépit du bien d'autrui|
 r625|=|p1-163|Доблесть|Valour|Valeur|
-r626|=|p1-164||||
+r626|=|p1-164|Тщеславие|Vanity|Vanité|
 r627|-||Пьянство|Drunkenness|Ivresse|
 r628|-||Старость|Old Age|Vieillesse|
 r629|~|p1-26|Скорость|Velocity|Vélocité|Фигура 1677 «Быстрота, или скорость» взята из r93 (Celerità)
 r630|=|p2-237||||
-r631|=|g:p2-17||||
+r631|=|g:p2-17|Ветры|The Winds|Les vents|
 r632|-||Эол, царь ветров|Aeolus, King of the Winds|Éole, roi des vents|
 r633|~|p2-17|Эвр|Eurus|Eurus|Тот же восточный ветер, но у Рипы имя божества; так во всех четырёх ветрах (r633–r636)
 r634|~|p2-18|Фавоний, или Зефир|Favonius, or Zephyr|Favonius, ou Zéphyr|Западный ветер 1677, см. r633

@@ -39,11 +39,11 @@ def main():
     files = glob.glob(os.path.join(W, "p*", "out_*", "*.md"))
     run(os.path.join(TOOLS, "normalize_tr.py"), *files, quiet=True)
     o = run(os.path.join(TOOLS, "owner3b.py"), repo, *files, quiet=True)   # решения владельца, этап 3б
-    if "расхождений [1] § 0" not in o: print(o); sys.exit("owner3b: [1] § не совпадает с таблицей")
     o = run(os.path.join(TOOLS, "post_fix.py"), W, quiet=True)   # правки по итоговому тексту, этап 3в
     if "не внесено 0" not in o: print(o); sys.exit("post_fix: есть не внесённые правки")
     run(os.path.join(TOOLS, "normalize_tr.py"), *files, quiet=True)
-    run(os.path.join(TOOLS, "owner3b.py"), repo, *files, quiet=True)
+    o = run(os.path.join(TOOLS, "owner3b.py"), repo, *files, quiet=True)   # названия сверяются после post_: новые названия вносит он
+    if "расхождений [1] § 0" not in o: print(o); sys.exit("owner3b: [1] § не совпадает с таблицей")
     for p in sorted(glob.glob(os.path.join(W, "p*"))):
         pid = open(os.path.join(p, "ids.txt")).read().split()
         for lg in ("en", "fr"):
