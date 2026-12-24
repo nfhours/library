@@ -380,6 +380,7 @@
     rpArtSub:     {ru:"Все статьи в двух частях: {n}", en:"All articles in two parts: {n}", fr:"Tous les articles en deux parties : {n}"},
     r3ArtSub:     {ru:"Все статьи книги: {n}", en:"All the articles of the book: {n}", fr:"Tous les articles du livre : {n}"},
     rpPart:       {ru:"Часть", en:"Part", fr:"Partie"},
+    rpLetter:     {ru:"Буква", en:"Letter", fr:"Lettre"},
     rpOrder:      {ru:"Порядок", en:"Order", fr:"Ordre"},
     rpOrdBook:    {ru:"Книга", en:"Book", fr:"Livre"},
     rpOrdAlpha:   {ru:"А–Я", en:"A–Z", fr:"A–Z"},
@@ -2864,6 +2865,8 @@
       }
     }
     var multi = book.meta.parts && book.meta.parts.length > 1, rbSheets = [];
+    // Рипа 1603: книга в одной части, по алфавиту — на месте кнопки «Часть» стоит «Буква» (буквы — поле group, механизм кнопки «Раздел» Альчато)
+    var letters = isR3(book) ? book.items.map(function(x){ return x.group; }).filter(function(g, i, a){ return g && a.indexOf(g) === i; }) : [];
     var findCount = 0;
     var rbar = alc ?
       '<div class="ic-rbar-row">'+findCellHtml(t("alcFind"), state.q)+
@@ -2876,12 +2879,17 @@
       '<div class="ic-rbar-row">'+
         findCellHtml(t("fbArt"), state.q)+
         (multi ? '<button type="button" class="ic-rbar-sort ic-rbar-partb'+(state.filter!=="all" ? " ic-rbar-on" : "")+'" data-rb="part"><span class="ic-rbar-sort-label">'+esc(ripaPartLabel())+'</span></button>' : "")+
+        (letters.length ? '<button type="button" class="ic-rbar-sort ic-rbar-partb" data-rb="sec"><span class="ic-rbar-sort-label">'+esc(t("rpLetter"))+'</span></button>' : "")+
         '<button type="button" class="ic-rbar-sort'+(state.sort!=="book" ? " ic-rbar-on" : "")+'" data-rb="sort"><span class="ic-rbar-sort-label">'+esc(ripaOrdLabel())+'</span></button>'+
       '</div>'+
       langSwitch()+
       (multi ? rbSheetHtml("ic-ripa-part", "", "",
         '<div class="ic-tv-typelist" role="group" aria-label="'+esc(t("rpPart"))+'">'+
           [["all","rpPartAll"],["1","fPart1"],["2","fPart2"]].map(function(x){ return '<button type="button" class="ic-tv-typerow" data-f="'+x[0]+'" aria-pressed="'+(state.filter===x[0])+'"><span>'+esc(t(x[1]))+'</span></button>'; }).join("")+
+        '</div>') : "")+
+      (letters.length ? rbSheetHtml("ic-r3-letters", "", "",
+        '<div class="ic-tv-typelist" role="group" aria-label="'+esc(t("rpLetter"))+'">'+
+          letters.map(function(g){ return '<button type="button" class="ic-tv-typerow" data-sec="'+esc(g)+'" aria-pressed="false"><span>'+esc(g)+'</span></button>'; }).join("")+
         '</div>') : "")+
       rbSheetHtml("ic-ripa-sort", "", "",
         '<div class="ic-tv-typelist" role="group" aria-label="'+esc(t("rpOrder"))+'">'+
@@ -2957,7 +2965,7 @@
             if(open) html += "</ul></section>";
             if(multi && it.part !== part){ html += '<h2 class="ic-part ic-rp-part">'+esc(partLabel(book,it.part))+'</h2>'; part = it.part; }
             var g = groupOf(it);
-            html += '<section class="ic-rp-sec ic-tv-sec"><h2><span class="ic-gcap'+(g.length>2?" ic-gcap-w":"")+'">'+esc(g)+'</span>'+(it.group_fr?'<span class="ic-gfr">'+esc(it.group_fr)+'</span>':"")+(it.group_page?'<span class="ic-gpg">'+esc(t("pageAbbr"))+' '+esc(it.group_page)+'</span>':"")+'</h2><ul>';
+            html += '<section class="ic-rp-sec ic-tv-sec"'+(letters.length ? ' data-sec="'+esc(g)+'"' : "")+'><h2><span class="ic-gcap'+(g.length>2?" ic-gcap-w":"")+'">'+esc(g)+'</span>'+(it.group_fr?'<span class="ic-gfr">'+esc(it.group_fr)+'</span>':"")+(it.group_page?'<span class="ic-gpg">'+esc(t("pageAbbr"))+' '+esc(it.group_page)+'</span>':"")+'</h2><ul>';
             grp = gk; open = true;
           }
         } else if(!open){ html += '<section class="ic-rp-sec"><ul>'; open = true; }
@@ -2978,12 +2986,13 @@
     function toListTop(){ window.scrollTo(0, Math.min(window.scrollY, Math.max(0, list.getBoundingClientRect().top + window.scrollY - barH()))); }
     findIn.addEventListener("input", function(){ state.q = findIn.value; keep(book.slug); fill(); updateLabels(); toListTop(); });
     var sortApi = sortEl ? makeRbSheet(sortEl, sortBtn, {registry: rbSheets}) : null;
-    var secEl = root.querySelector("#ic-alc-secs"), secBtn = root.querySelector('[data-rb="sec"]');
+    var secEl = root.querySelector("#ic-alc-secs, #ic-r3-letters"), secBtn = root.querySelector('[data-rb="sec"]');
     var secApi = secEl ? makeRbSheet(secEl, secBtn, {registry: rbSheets}) : null;
     // «Раздел»: тап по разделу — шторка закрывается, список прокручивается к его заголовку (поиск в «Найти» сбрасывается)
     if(secEl) secEl.querySelector(".ic-tv-typelist").addEventListener("click", function(e){
       var b = e.target.closest("[data-sec]"); if(!b) return;
       secApi.close();
+      if(letters.length && state.sort!=="book"){ state.sort = "book"; keep(book.slug); if(!state.q) fill(); }   // «Буква»: другой порядок — вернуть «Как в книге»
       if(state.q){ state.q = ""; findIn.value = ""; fb.sync(); keep(book.slug); fill(); }
       var h = list.querySelector('.ic-rp-sec[data-sec="'+b.getAttribute("data-sec")+'"]'); if(!h) return;
       var ty = Math.max(0, window.scrollY + h.getBoundingClientRect().top - barH() + 4);
