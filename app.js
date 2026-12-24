@@ -2816,7 +2816,7 @@
       ? [homeTile(hrefFor(book,"plates"), t("audTables"), t("audTablesSub",{n:nPl}), false),
          homeTile(hrefFor(book,"preface"), t("audPreface"), t("audPrefaceSub"), false)]
       : [homeTile(hrefFor(book,"list"), t("rpTabArticles"), t(isR3(book) ? "r3ArtSub" : "rpArtSub",{n:book.items.length}), false),
-         homeTile(hrefFor(book,"plates"), t("hmGallery"), t("hmGallerySub",{n:nPl}), false)].concat(forcedBook || isR3(book) ? [] : [homeTile(motHref(book.slug), t("motTitle"), t("motSub"), false)]);
+         homeTile(hrefFor(book,"plates"), t("hmGallery"), t("hmGallerySub",{n:nPl}), false)].concat(forcedBook ? [] : [homeTile(motHref(book.slug), t("motTitle"), t("motSub"), false)]);
     var L = state.lang;
     root.innerHTML = ripaShell(book, null, "")+
       '<div class="ic-wrap ic-home ic-home-rp">'+
@@ -3530,7 +3530,7 @@
     if(MOT.cbs){ MOT.cbs.push(cb); return; }
     MOT.cbs = [cb];
     function done(){
-      MOT.books.forEach(function(b){ Object.keys(b.bind).forEach(function(id){ var m = MOT.vocab[id]; if(!m) return; b.bind[id].forEach(function(a){ (MOT.byArt[b.slug+"|"+a] = MOT.byArt[b.slug+"|"+a] || []).push(m); }); }); });
+      MOT.books.forEach(function(b){ [b.bind, b.text].forEach(function(bd){ Object.keys(bd).forEach(function(id){ var m = MOT.vocab[id]; if(!m) return; bd[id].forEach(function(a){ (MOT.byArt[b.slug+"|"+a] = MOT.byArt[b.slug+"|"+a] || []).push(m); }); }); }); });
       MOT.ready = true; var c = MOT.cbs; MOT.cbs = null; c.forEach(function(f){ f(); });
     }
     function getJ(u){ return fetch(BASE+"books/_motifs/"+u,{cache:"no-cache"}).then(function(r){ return r.ok ? r.json() : null; }).catch(function(){ return null; }); }
@@ -3542,7 +3542,7 @@
         var v = res[0];
         if(v && v.motifs){
           v.motifs.forEach(function(m){ MOT.vocab[m.id] = m; });
-          list.forEach(function(b, i){ var d = res[i+1]; if(d && d.bindings) got[b.slug] = {slug:b.slug, name:b.name||{}, bind:d.bindings}; });
+          list.forEach(function(b, i){ var d = res[i+1]; if(d && d.bindings) got[b.slug] = {slug:b.slug, name:b.name||{}, bind:d.bindings, text:d.textOnly || {}}; });   // textOnly — статьи без гравюры (Рипа 1603): только блок «Мотивы» в статье; числа и сетки «Мотивов» — по гравюрам
           MOT.books = list.map(function(x){ return got[x.slug]; }).filter(Boolean);
         }
         done();
@@ -4125,9 +4125,16 @@
     nudgeRepaint();
   }
   // Метки мотивов на карточке статьи (после «Что изображено»): разметка секции; если данные ещё не загружены — заполняется позже
+  // куда ведёт метка: гравюры с мотивом в этой же книге; если их нет (статья без гравюры) — во всех книгах; нет нигде — "" (метки нет)
+  function motTagBook(slug, id){
+    var bk = MOT.books.filter(function(b){ return b.slug === slug; })[0];
+    if(bk && bk.bind[id]) return slug;
+    function has(p){ var c = MOT.has = MOT.has || {}; var n = (c[p] = c[p] || motBuild(motSelect(p).sel)).nodes[id]; return !!(n && n.all.length); }
+    return has(slug) ? slug : has("all") ? "all" : "";
+  }
   function motTagsInner(slug, id, lim){
-    var ms = MOT.byArt[slug+"|"+id] || [];
-    return ms.map(function(m, i){ return '<a class="ic-mot-tag'+(lim && i >= lim ? " ic-mot-kx" : "")+'" href="'+esc(motHref(slug, m.id))+'">'+esc(motName(m))+'</a>'; }).join("")+
+    var ms = (MOT.byArt[slug+"|"+id] || []).filter(function(m){ return motTagBook(slug, m.id); });
+    return ms.map(function(m, i){ return '<a class="ic-mot-tag'+(lim && i >= lim ? " ic-mot-kx" : "")+'" href="'+esc(motHref(motTagBook(slug, m.id), m.id))+'">'+esc(motName(m))+'</a>'; }).join("")+
       (lim && ms.length > lim ? '<button type="button" class="ic-mot-more">'+esc(t("motMore",{n:ms.length-lim}))+'</button>' : "");
   }
   // метки мотивов на карточке гравюры (Картари): первые 10 и «ещё N»; данные мотивов могут прийти позже — секция заполняется тогда
@@ -4210,7 +4217,7 @@
     if(!MOT.ready) motLoad(function(){
       if(gen !== renderGen) return;
       var el = root.querySelector('.ic-mot-sec[data-mt]'); if(!el) return;
-      el.innerHTML = motCardInner(book, it); el.hidden = !(MOT.byArt[book.slug+"|"+it.id] || []).length;
+      el.innerHTML = motCardInner(book, it); el.hidden = !el.innerHTML;
     });
     return html;
   }
@@ -4590,7 +4597,7 @@
         (imgs?'<div class="ic-figs">'+imgs+'</div>'+captionLine+plateLink:"")+
         (fieldsHtml?'<section class="ic-sec"><h3>'+t("infoSec")+'</h3><ul class="ic-attrs">'+fieldsHtml+'</ul></section>':"")+
         (attrs?'<section class="ic-sec"><h3>'+t("whatSec")+'</h3><ul class="ic-attrs">'+attrs+'</ul></section>':"")+
-        (isRipa(book) ? motCardSection(book, it, renderGen) : "")+
+        (isRipa(book) || isR3(book) ? motCardSection(book, it, renderGen) : "")+
         (transl?'<section class="ic-sec"><h3>'+(pend ? esc(pend.head) : t("translSec"))+'</h3>'+(pend ? '<p class="ic-tr-pending">'+esc(pend.note)+'</p>' : "")+'<div class="ic-text"'+(pend ? ' lang="'+esc(book.meta.origLang || "it")+'"' : "")+'>'+transl+'</div>'+(chEx?chEx.more:"")+(groNoteOf(it)?'<p class="ic-gro-note"><b>'+esc(t("grNote"))+'.</b> '+esc(groNoteOf(it))+'</p>':"")+'</section>':"")+
         ((hasScans||hasFr)?renderOriginal(it,book):"")+
         (!imgs && !transl ? '<div class="ic-missing"><b>'+t("missing")+'</b><br>'+t("missingAt",{part:it.part,page:esc(it.page)})+'</div>':"")+

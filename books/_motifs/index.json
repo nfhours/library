@@ -19,6 +19,15 @@
     "en": "Images of the Gods",
     "fr": "Images des Dieux"
    }
+  },
+  {
+   "slug": "ripa1603",
+   "file": "motifs_ripa1603.json",
+   "name": {
+    "ru": "Иконология (1603)",
+    "en": "Iconologia (1603)",
+    "fr": "Iconologia (1603)"
+   }
   }
  ]
 }

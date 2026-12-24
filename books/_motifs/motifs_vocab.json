@@ -2713,7 +2713,12 @@
    "fr": "fauteuil",
    "category": "предмет",
    "parent": null,
-   "children": []
+   "children": [],
+   "syn": {
+    "ru": [
+     "стул"
+    ]
+   }
   },
   {
    "id": "chariot",
