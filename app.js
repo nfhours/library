@@ -27,9 +27,36 @@
     var bb = document.querySelector(".back-bar");
     var desc = Object.getOwnPropertyDescriptor(Element.prototype, "innerHTML");
     if(!bb || !desc || !desc.set || !root.parentNode) return;
+    // keepStack — на старой странице .back-bar уже в .ic-stack: стек остаётся тот же, а .back-bar не вынимается из документа ни на миг (Safari на iPhone после
+    // переноса узла мог на кадр не нарисовать строку LIBRARY — светлая полоса при возврате на главную). Всё остальное заменяется, атрибуты стека — новые.
+    function keepStack(v){
+      var old = root.querySelector(":scope > .ic-stack");
+      if(!old || bb.parentNode !== old) return false;
+      var tpl = document.createElement("template"); tpl.innerHTML = v;
+      var neu = [].filter.call(tpl.content.children, function(e){ return e.classList.contains("ic-stack"); })[0];
+      // страница без меню (экран загрузки первого входа в книгу, Веррьен): в том же стеке остаётся одна строка LIBRARY — прилипает так же, как в body
+      if(!neu){ neu = document.createElement("div"); neu.id = "ic-stack"; neu.className = "ic-stack"; tpl.content.insertBefore(neu, tpl.content.firstChild); }
+      while(root.firstChild !== old) root.removeChild(root.firstChild);
+      while(old.nextSibling) root.removeChild(old.nextSibling);
+      while(old.firstChild !== bb) old.removeChild(old.firstChild);
+      while(bb.nextSibling) old.removeChild(bb.nextSibling);
+      old.style.transition = "none";   // спрятанный прокруткой стек не должен «выезжать» на новой странице
+      [].slice.call(old.attributes).forEach(function(a){ if(a.name !== "style") old.removeAttribute(a.name); });
+      old.removeAttribute("style");
+      old.style.transition = "none";
+      [].forEach.call(neu.attributes, function(a){ old.setAttribute(a.name, a.value); });
+      while(neu.firstChild) old.appendChild(neu.firstChild);
+      while(tpl.content.firstChild !== neu) root.insertBefore(tpl.content.firstChild, old);
+      tpl.content.removeChild(neu);
+      root.appendChild(tpl.content);
+      void old.offsetHeight;
+      old.style.removeProperty("transition"); if(!old.getAttribute("style")) old.removeAttribute("style");
+      return true;
+    }
     Object.defineProperty(root, "innerHTML", {configurable:true,
       get:function(){ return desc.get.call(root); },
       set:function(v){
+        if(keepStack(v)) return;
         if(bb.parentNode !== root.parentNode) root.parentNode.insertBefore(bb, root);
         desc.set.call(root, v);
         var st = root.querySelector(":scope > .ic-stack");
@@ -575,13 +602,17 @@
     if(!backBarEl || forcedBook) return;
     var brand = backBarEl.querySelector(".back-bar-brand");
     if(!brand) return;
-    var wm = '<img src="'+BASE+'img/wordmark_library_light.png" alt="'+esc(t("toLibrary"))+'" width="1601" height="237">';
+    var img = brand.querySelector("img"), wrap;
+    if(!img){ img = document.createElement("img"); img.src = BASE+"img/wordmark_library_light.png"; img.width = 1601; img.height = 237; }
+    img.alt = t("toLibrary");
     if(backBarBrandIsHome){
-      brand.innerHTML = '<span class="brand">'+wm+'</span>';
+      wrap = document.createElement("span");
     } else {
-      brand.innerHTML = '<a class="brand" href="#/" aria-label="'+esc(t("toLibrary"))+'">'+wm+'</a>';
-      brand.querySelector("a").addEventListener("click", function(ev){ ev.preventDefault(); location.hash = ""; });
+      wrap = document.createElement("a"); wrap.href = "#/"; wrap.setAttribute("aria-label", t("toLibrary"));
+      wrap.addEventListener("click", function(ev){ ev.preventDefault(); location.hash = ""; });
     }
+    wrap.className = "brand"; wrap.appendChild(img);
+    brand.textContent = ""; brand.appendChild(wrap);
   }
   renderBackBarBrand(false);
 
@@ -3785,7 +3816,7 @@
   // сборка сессии: обе панели и шапка строятся один раз; потом переключаются, а не строятся заново
   function msBuild(which, p){
     var gen = renderGen;
-    root.innerHTML = loadingHtml("", {});
+    if(!(MOT.ready && library && libMetas && libMetas.length === library.length)) root.innerHTML = loadingHtml("", {});   // данные уже есть — страница строится сразу
     var dataLeft = 2, gotList = null, gotMetas = null;
     function build(){
       var list = gotList, metas = gotMetas;
@@ -3949,7 +3980,7 @@
   function motLoupe(){ return MOT_LOUPE.replace("%L%", esc(t("motFind"))); }
   function renderMotifs(p){
     var gen = renderGen;
-    root.innerHTML = loadingHtml("", {});
+    if(!MOT.ready) root.innerHTML = loadingHtml("", {});
     motLoad(function(){
       if(gen !== renderGen) return;
       var cur = motSelect(p.mb);

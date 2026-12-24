@@ -1598,6 +1598,10 @@ button.ic-tv-sheet-reset:active{transform:scale(.95)}
 .ic-stack{position:sticky;top:0;z-index:10;transition:transform .3s ease;will-change:transform}
 .ic-stack.ic-stack-hidden{transform:translateY(calc(env(safe-area-inset-top, 0px) - var(--ic-stack-hide, 0px)))}
 .ic-stack .back-bar{position:relative;top:auto;z-index:10;transition:height .2s ease}
+/* цвет меню и НАД стеком: когда при быстрой прокрутке вверх Safari на кадр рисует выезжающее меню ниже края экрана, над ним не видно бумаги.
+   В покое полоса за краем экрана. Едет вместе со стеком. */
+.ic-stack::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:120px;background:#16130f;pointer-events:none}
+.ic-stack.ic-stack-flow::before{content:none}
 .ic-stack .ic-booktabs{position:relative;top:auto;transition:none;will-change:auto}
 .ic-stack .ic-rbar{position:relative;top:auto;transition:none;will-change:auto}
 /* Страница эмблемы Альчато (.ic-stack-flow): «Библиотека» и меню книги — обычный поток (уезжают и возвращаются только нативной прокруткой);
