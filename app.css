@@ -25,6 +25,9 @@
   font-family:var(--serif); font-size:20px; line-height:1.6;
   -webkit-text-size-adjust:100%; text-align:left;
 }
+/* Фон html/body — цвет шапки на всех страницах (ic-flow-bg, index.html), поэтому бумага корня всегда доходит под нижнюю панель Safari: lvh — наибольшая
+   высота окна (то же решение, что у главной и «Мотивов»). Только корень страницы: просмотр и шторки (тоже .ic) остаются на dvh. */
+.ic:where(#iconologie){min-height:100lvh}
 .ic *,.ic *::before,.ic *::after{box-sizing:border-box}
 .ic p,.ic h1,.ic h2,.ic h3,.ic ul,.ic ol,.ic li,.ic figure{margin:0;padding:0}
 .ic button,.ic input,.ic select{font:inherit;color:inherit;letter-spacing:normal;text-transform:none}
@@ -1607,6 +1610,7 @@ button.ic-tv-sheet-reset:active{transform:scale(.95)}
 .ic-stack-flow .back-bar.ic-bb-hidden,.ic-stack-flow .ic-booktabs.ic-bb-hidden{transform:none!important}
 .ic-stack-flow .ic-rbar.ic-rbar-snap{top:env(safe-area-inset-top, 0px)}
 .ic-stack-flow .ic-rbar::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:120px;background:var(--bar);pointer-events:none}
+/* Тёмный фон html/body теперь на ВСЕХ страницах: класс ic-flow-bg на html (index.html). ic-flow-page — только схема шапки (ниже). */
 /* Страницы со схемой «шапка уезжает нативно» (ic-flow-page на html, ставит flowSync() в app.js на всё время страницы, кроме ≈400 мс при повороте экрана):
    html и body — цвет шапки (при отскоке и смене панелей Safari сверху виден только он). Бумагу с фактурой (foxing.png + paper.jpg, правило .ic{}
    в начале файла) постоянно несёт сам корневой контейнер #iconologie (min-height:100dvh) — одинаково с классом и без него и с остальными страницами,

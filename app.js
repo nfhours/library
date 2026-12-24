@@ -9,7 +9,7 @@
   // у iOS Safari он относится к записи истории, и новая запись снова «auto».
   function ensureManual(){ try{ if(history.scrollRestoration !== "manual") history.scrollRestoration = "manual"; }catch(e){} }
   ensureManual();
-  var APP_VER = "281";
+  var APP_VER = "284";
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*$/, "") : "./";
   var root = document.getElementById("iconologie");
@@ -478,6 +478,9 @@
   // flowPage — страница эмблемы Альчато: класс ic-flow-page на html (тёмные html/body, бумага на контейнере содержимого, см. app.css) и
   // <meta name="theme-color"> цвета шапки (#16130f); при уходе возвращается прежнее значение (тега не было — убирается).
   var flowTheme = null, flowActive = false, flowHold = false, flowW = window.innerWidth, flowTimer = 0, flowListen = false;
+  // Фон html/body цвета шапки стоит на ВСЕХ страницах библиотеки: класс ic-flow-bg на html задан в index.html и не зависит от страницы и переходов.
+  // Поведение шапки он не меняет (схема «уезжает нативно» — только ic-flow-page/ic-stack-flow). На чужой странице (встроенный блок) класса нет — фон не трогаем.
+  var flowBg = document.documentElement.classList.contains("ic-flow-bg");
   // Тёмный фон html/body (класс ic-flow-page) стоит ПОСТОЯННО, пока открыта страница с этой схемой: Safari 26 красит свою верхнюю панель в цвет
   // фона html, и переключение по прокрутке заставляло панель мигать; при отскоке с разгона класс, поставленный позже, давал светлые кадры.
   // Единственное исключение — поворот экрана (orientationchange, resize с изменением ширины; смена одной высоты не считается): на ≈400 мс
@@ -485,11 +488,12 @@
   function flowSync(){
     var want = flowActive && !flowHold, h = document.documentElement;
     if(h.classList.contains("ic-flow-page") !== want) h.classList.toggle("ic-flow-page", want);
+    if(flowBg && h.classList.contains("ic-flow-bg") === flowHold) h.classList.toggle("ic-flow-bg", !flowHold);
   }
   function flowListeners(){
     if(flowListen) return; flowListen = true;
     function rot(){
-      if(!flowActive){ flowW = window.innerWidth; return; }
+      if(!flowActive && !flowBg){ flowW = window.innerWidth; return; }
       flowHold = true; flowSync(); clearTimeout(flowTimer);
       flowTimer = setTimeout(function(){ flowHold = false; flowW = window.innerWidth; flowSync(); }, 400);
     }
@@ -499,7 +503,7 @@
   // flowPage(on) — страница со схемой «шапка уезжает нативно» открыта / закрыта; плюс <meta name="theme-color"> цвета шапки (#16130f),
   // при уходе возвращается прежнее значение (тега не было — убирается).
   function flowPage(on){
-    flowListeners(); flowActive = !!on; if(!on){ flowHold = false; clearTimeout(flowTimer); } flowSync();
+    flowListeners(); flowActive = !!on; if(!on && !flowBg){ flowHold = false; clearTimeout(flowTimer); } flowSync();
     var m = document.querySelector('meta[name="theme-color"]');
     if(on){
       if(!flowTheme){ flowTheme = {had: !!m, val: m ? m.getAttribute("content") : null}; }
@@ -1197,7 +1201,7 @@
     if(motSelPending){ motSelPending = false; return; }                         // адрес поменял выбор книг в поле: страница уже перерисована на месте
     ensureManual();
     renderGen++;
-    flowPage(false);   // тёмные html/body и theme-color шапки — только на странице эмблемы Альчато (renderCard → flowOn)
+    flowPage(false);   // схема «шапка уезжает нативно» снимается; фон html/body остаётся тёмным (ic-flow-bg)
     if(activeSheetClose){ activeSheetClose(); }
     if(sv) sv.close();
     var p = parseHash(), gen = renderGen;

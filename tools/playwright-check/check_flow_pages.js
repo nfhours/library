@@ -38,7 +38,7 @@ const geo=()=>({ f:`(()=>{ const r=s=>{const e=document.querySelector(s);if(!e)r
  // ---- тёмный фон html постоянный; при повороте/смене ширины на ~400 мс бумажный ----
  { const ctx=await br.newContext({viewport:{width:390,height:844},hasTouch:true,isMobile:true}), p=await ctx.newPage();
   const bg=()=>p.evaluate(()=>({cls:document.documentElement.classList.contains('ic-flow-page'),html:getComputedStyle(document.documentElement).backgroundColor,body:getComputedStyle(document.body).backgroundColor,y:Math.round(scrollY)}));
-  const DARK=o=>o.html==='rgb(22, 19, 15)'&&o.body==='rgb(22, 19, 15)', PAPER=o=>o.html==='rgb(236, 229, 212)'&&o.body==='rgb(236, 229, 212)';
+  const DARK=o=>o.html==='rgb(22, 19, 15)'&&o.body==='rgb(22, 19, 15)', PAPER=o=>o.html==='rgb(233, 230, 223)'&&o.body==='rgb(233, 230, 223)';
   for(const [nm,hash] of [['alc','#/alciato/alc15']]){
    await p.goto(BASE+hash); await W(2500); let o=await bg(); ok(nm+': у верха фон html и body тёмный',DARK(o)&&o.y===0,JSON.stringify(o));
    const seen=[]; await p.evaluate(()=>{ window.__bg=[]; window.addEventListener('scroll',()=>window.__bg.push(getComputedStyle(document.documentElement).backgroundColor),{passive:true}); });
@@ -59,7 +59,7 @@ const geo=()=>({ f:`(()=>{ const r=s=>{const e=document.querySelector(s);if(!e)r
   for(const [nm,hs] of [['alc','#/alciato/alc15']]){
    await p.goto(BASE+hs); await W(2600); const a=await shotOf(true), b=await shotOf(false), a2=await shotOf(true);
    ok(nm+': страница с классом и без него совпадает пиксель в пиксель (бумага и фактура не меняются)',hash(a)===hash(b)&&hash(a)===hash(a2),hash(a).slice(0,8)+' / '+hash(b).slice(0,8));
-   const bgi=await p.evaluate(()=>getComputedStyle(document.getElementById('iconologie')).backgroundImage); ok(nm+': корневой контейнер несёт фактуру (foxing + paper)',/foxing\.png/.test(bgi)&&/paper\.jpg/.test(bgi),bgi.slice(0,90));
+   const bgi=await p.evaluate(()=>getComputedStyle(document.getElementById('iconologie')).backgroundImage); ok(nm+': корневой контейнер несёт фактуру (foxing + paper)',/foxing_n\.png/.test(bgi)&&/paper_n\.jpg/.test(bgi),bgi.slice(0,90));
   }
   // фактура = как на странице со старой логикой (список Рипы): левое поле 0..90 × 200..700, там нет текста
   const strip=async(hs,on)=>{ await p.goto(BASE+hs); await W(2600); await p.evaluate(v=>document.documentElement.classList.toggle('ic-flow-page',v),on); await W(150); return hash(await p.screenshot({clip:{x:0,y:200,width:90,height:500}})); };

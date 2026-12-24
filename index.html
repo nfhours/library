@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="ic-flow-bg">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -17,6 +17,11 @@
 <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&display=swap" rel="stylesheet">
 <style>
   html,body{margin:0;background:#e9e6df}
+  /* Фон под страницей — цвет шапки на ВСЕХ страницах, с первого кадра: при отскоке у верха и смене панелей Safari виден только он (HANDOFF, раздел 10).
+     Класс снимает и возвращает только flowSync() в app.js (≈400 мс при повороте экрана). Бумагу несёт корень #iconologie; здесь — его фон до загрузки
+     app.css, :where() — без веса, чтобы правило .ic{} из app.css его заменило. */
+  html.ic-flow-bg,html.ic-flow-bg body{background:#16130f}
+  :where(#iconologie){min-height:100vh;min-height:100lvh;background:#e9e6df}
   /* Верхняя строка шапки — один в один как верхняя строка шапки 94hours.com (Header.astro, .r1): высота 37px на телефоне /
      61px от 900px, фон #16130f, поля 20px / 40px, слева вордмарк LIBRARY (16px / 18px высотой, как ANDREY STEPIN),
      справа RU / EN / FR (16px EB Garamond, разрядка .06em, кнопки 46×26 / 46×38, активная — плашка .12 с рамкой .3, радиус 8px).
@@ -67,6 +72,6 @@
 <body>
 <div class="back-bar"><span class="back-bar-brand" id="back-bar-brand"></span><span id="back-bar-lang"></span></div>
 <div id="iconologie" data-book="library" data-top="52px"></div>
-<script src="app.js?v=283"></script>
+<script src="app.js?v=284"></script>
 </body>
 </html>
