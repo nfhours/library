@@ -9,11 +9,62 @@
   // у iOS Safari он относится к записи истории, и новая запись снова «auto».
   function ensureManual(){ try{ if(history.scrollRestoration !== "manual") history.scrollRestoration = "manual"; }catch(e){} }
   ensureManual();
-  var APP_VER = "287";
+  var APP_VER = "288";
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*$/, "") : "./";
   var root = document.getElementById("iconologie");
   if(!root){ root = document.createElement("div"); root.id = "iconologie"; (me && me.parentNode ? me.parentNode : document.body).appendChild(root); }
+  // ---------- прокрутка страницы ----------
+  // Всё, что читает и двигает прокрутку, идёт через эти функции. Обычно прокручивается окно. При ?scroll=1 (data-scroll на html, index.html) окно стоит,
+  // а страница движется в #ic-scroller (как #scroller на 94hours.com): #ic-shell — неподвижное окно, меню позиционируется от него и лежит над прокруткой
+  // (HANDOFF, «Прокрутка внутри окна»). На чужой странице атрибута нет — всегда окно.
+  var SC = null, scHead = function(){};
+  function scX(){ return SC ? SC.scrollLeft : window.scrollX; }
+  function scY(){ return SC ? SC.scrollTop : window.scrollY; }
+  function scH(){ return (SC || document.documentElement).scrollHeight; }          // высота прокручиваемого
+  function scVH(){ return SC ? SC.clientHeight : window.innerHeight; }             // высота окна прокрутки
+  function scTo(x, y){
+    if(!SC){ if(typeof x === "object") window.scrollTo(x); else window.scrollTo(x, y); return; }
+    SC.scrollTop = typeof x === "object" ? x.top : y;
+  }
+  function scLock(on){ if(SC) SC.classList.toggle("ic-sc-lock", on); else document.documentElement.style.overflow = on ? "hidden" : ""; }   // под просмотром страница не движется
+  if(document.documentElement.hasAttribute("data-scroll") && root.getAttribute("data-book") === "library") (function(){
+    var shell = document.createElement("div"); shell.id = "ic-shell";
+    SC = document.createElement("div"); SC.id = "ic-scroller"; SC.tabIndex = -1;
+    var bb = document.querySelector(".back-bar");
+    root.parentNode.insertBefore(shell, root); shell.appendChild(SC); if(bb) SC.appendChild(bb); SC.appendChild(root);
+    // место под меню: его высота (на страницах «меню уезжает со страницей» оно стоит в потоке, app.css)
+    var ro = new ResizeObserver(headH), seen = null;
+    function headH(){
+      var st = root.querySelector(":scope > .ic-stack"); if(st !== seen){ if(seen) ro.unobserve(seen); seen = st; if(st) ro.observe(st); }
+      var h = (st ? st.offsetHeight : 0)+"px"; if(root.style.getPropertyValue("--ic-head-h") !== h) root.style.setProperty("--ic-head-h", h);
+    }
+    scHead = headH;
+    // окно всегда на месте: iOS сдвигает его при фокусе в поле
+    function home(){ if(window.scrollY || window.scrollX) window.scrollTo(0, 0); }
+    window.addEventListener("scroll", home, {passive:true}); document.addEventListener("focusout", home, true);
+    if(window.visualViewport){ window.visualViewport.addEventListener("resize", home); window.visualViewport.addEventListener("scroll", home); }
+    // клавиши прокручивают тот элемент, где фокус: пока он нигде — страницу
+    function focusPage(){ var a = document.activeElement; if(!a || a === document.body || a === document.documentElement) SC.focus({preventScroll:true}); }
+    window.addEventListener("keydown", focusPage, true); window.addEventListener("hashchange", function(){ setTimeout(focusPage, 0); });
+    // стрелки: Safari двигает ими только окно
+    window.addEventListener("keydown", function(e){
+      if((e.key !== "ArrowDown" && e.key !== "ArrowUp") || e.defaultPrevented || e.metaKey || e.ctrlKey || e.altKey || e.shiftKey || document.activeElement !== SC || SC.classList.contains("ic-sc-lock")) return;
+      e.preventDefault(); SC.scrollTop += e.key === "ArrowDown" ? 40 : -40;
+    });
+    // меню не ловит палец и колесо (кроме кнопок и шторок), чтобы над ним страница тоже двигалась; нажатие мимо кнопок не проваливается на страницу под ним
+    window.addEventListener("click", function(e){
+      var st = root.querySelector(":scope > .ic-stack"); if(!st || !SC.contains(e.target) || st.contains(e.target)) return;
+      var r = st.getBoundingClientRect(); if(e.detail && r.height && e.clientY < r.bottom){ e.preventDefault(); e.stopPropagation(); }
+    }, true);
+    // ленивые картинки: внутри своей прокрутки браузер не грузит их заранее — за два экрана до появления загрузка начинается здесь
+    if(window.IntersectionObserver){
+      var io = new IntersectionObserver(function(l){ l.forEach(function(x){ if(x.isIntersecting){ io.unobserve(x.target); x.target.loading = "eager"; } }); }, {root:SC, rootMargin:"200% 0px"});
+      var known = new WeakSet(), t = 0;
+      new MutationObserver(function(){ if(t) return; t = requestAnimationFrame(function(){ t = 0;
+        root.querySelectorAll('img[loading="lazy"]').forEach(function(im){ if(!known.has(im)){ known.add(im); io.observe(im); } }); }); }).observe(root, {childList:true, subtree:true});
+    }
+  })();
   // ---------- меню на время перехода ----------
   // Safari на iPhone после замены содержимого и прокрутки мог на 1–2 кадра не пересчитать position:sticky — меню пропадало целиком.
   // Поэтому на время перехода сам .ic-stack (не копия — двоиться нечему, нажатия идут в него же) становится position:fixed ДО замены
@@ -32,7 +83,7 @@
     if(!pinOn) return;
     var st = pinStack(); if(!st || !st.querySelector(":scope > .back-bar")) return;
     // главная и «Мотивы»: там меню — часть страницы; закрепляется только когда страница стоит в самом верху
-    if(st.classList.contains("ic-stack-flow") && window.scrollY > 1){ pinClear(); return; }
+    if(st.classList.contains("ic-stack-flow") && scY() > 1){ pinClear(); return; }
     if(!st.classList.contains("ic-stack-pin")){ st.classList.add("ic-stack-pin"); if(pinRO) pinRO.observe(st); }
     var h = st.offsetHeight+"px"; if(root.style.paddingTop !== h) root.style.paddingTop = h;
   }
@@ -41,7 +92,7 @@
     pinN++; pinOn = true;
     var st = pinStack(); if(!st || st.classList.contains("ic-stack-pin")) return;
     // спрятанное прокруткой меню не выскакивает рывком: старое не закрепляется, у нового плашка сразу непрозрачна, проявляются надписи (app.css, ic-menu-in)
-    if(st.classList.contains("ic-stack-hidden") || (st.classList.contains("ic-stack-flow") && window.scrollY > 1)){ if(!document.startViewTransition) document.documentElement.classList.add("ic-menu-in"); return; }
+    if(st.classList.contains("ic-stack-hidden") || (st.classList.contains("ic-stack-flow") && scY() > 1)){ if(!document.startViewTransition) document.documentElement.classList.add("ic-menu-in"); return; }
     pinApply();
   }
   function pinOff(){ pinOn = false; pinClear(); document.documentElement.classList.remove("ic-menu-in"); }
@@ -176,6 +227,7 @@
       while(old.nextSibling) root.removeChild(old.nextSibling);
       while(old.firstChild !== bb) old.removeChild(old.firstChild);
       while(bb.nextSibling) old.removeChild(bb.nextSibling);
+      if(SC) SC.classList.add("ic-sc-still");
       old.style.transition = "none";   // спрятанный прокруткой стек не должен «выезжать» на новой странице
       [].slice.call(old.attributes).forEach(function(a){ if(a.name !== "style") old.removeAttribute(a.name); });
       old.removeAttribute("style");
@@ -185,8 +237,9 @@
       while(tpl.content.firstChild !== neu) root.insertBefore(tpl.content.firstChild, old);
       tpl.content.removeChild(neu);
       root.appendChild(tpl.content);
-      imgsReady(); pinApply();   // закрепление — до первой раскладки новой страницы
+      scHead(); imgsReady(); pinApply();   // закрепление — до первой раскладки новой страницы
       void old.offsetHeight;
+      if(SC) SC.classList.remove("ic-sc-still");
       old.style.removeProperty("transition"); if(!old.getAttribute("style")) old.removeAttribute("style");
       return true;
     }
@@ -197,8 +250,9 @@
         if(bb.parentNode !== root.parentNode) root.parentNode.insertBefore(bb, root);
         desc.set.call(root, v);
         var st = root.querySelector(":scope > .ic-stack");
+        if(!st && SC){ st = document.createElement("div"); st.id = "ic-stack"; st.className = "ic-stack"; root.insertBefore(st, root.firstChild); }
         if(st) st.insertBefore(bb, st.firstChild);
-        imgsReady(); pinApply();
+        scHead(); imgsReady(); pinApply();
       }});
   })();
   root.className = "ic";
@@ -810,7 +864,7 @@
       var el = root.querySelector(keep.anchor ? '[data-anchor="'+keep.n+'"]' : '.ic-ch-body [data-n="'+keep.n+'"]');
       if(!el) return;
       var d = el.getBoundingClientRect().top - viewEdge() - keep.dy;
-      if(Math.abs(d) > 0.5) window.scrollTo(0, Math.max(0, window.scrollY + d));
+      if(Math.abs(d) > 0.5) scTo(0, Math.max(0, scY() + d));
     }
     apply(); requestAnimationFrame(apply);
     [150, 500, 1100, 2200].forEach(function(ms){ setTimeout(apply, ms); });
@@ -1489,7 +1543,7 @@
   window.addEventListener("hashchange", function(e){
     ensureManual();
     var oldHash = "#"+(e.oldURL.split("#")[1]||"");
-    namesUi.pos[oldHash] = window.scrollY;
+    namesUi.pos[oldHash] = scY();
     cameFromHash = oldHash;
     keepScreen();
     // Откуда пришли: «назад» (history.back, кнопка браузера, уголок) или новым
@@ -1599,7 +1653,7 @@
         // trying to type into. Keep it pinned open while the search field
         // (or anything else inside the bar) has focus.
         var focusedInBar = document.activeElement && bar.contains(document.activeElement);
-        target = focusedInBar ? 0 : Math.min(1, Math.max(0, (window.scrollY - START) / RANGE));
+        target = focusedInBar ? 0 : Math.min(1, Math.max(0, (scY() - START) / RANGE));
         current += (target - current) * EASE;
         if(Math.abs(target - current) < 0.001) current = target;
         var shift = naturalHeight * current;
@@ -1625,7 +1679,7 @@
     requestAnimationFrame(tick);
   })();
 
-  function go(book, id){ state.scroll = window.scrollY; location.hash = forcedBook ? "#/"+id : "#/"+book.slug+"/"+id; }
+  function go(book, id){ state.scroll = scY(); location.hash = forcedBook ? "#/"+id : "#/"+book.slug+"/"+id; }
   function goIndex(book){
     if(isGro(book)){ location.hash = hrefFor(book, "plates"); return; }
     if(book.meta.home && book.meta.chapters) location.hash = hrefFor(book, "search");
@@ -1780,6 +1834,7 @@
     return sheetApi;
   }
   function toTop(noImgSnap){
+    if(SC && navBack && namesUi.pos[location.hash] > 0){ restoreOrTop(renderGen); return; }   // ?scroll=1: «назад» — на прежнее место и на статьях с гравюрами
     // The standalone page's back-bar is sticky over the top of the viewport
     // (root.dataset.top, e.g. "52px"). Snapping root's top to 0 would land
     // the new article's first row — the "Back to index" button — right
@@ -1794,7 +1849,7 @@
     var gen = renderGen;
     function snap(){
       if(gen !== renderGen) return;
-      var r=root.getBoundingClientRect(); if(r.top<headerOffset) hardScrollTo(Math.max(0, window.scrollY+r.top-headerOffset));
+      var r=root.getBoundingClientRect(); if(r.top<headerOffset) hardScrollTo(Math.max(0, scY()+r.top-headerOffset));
     }
     // Новый переход: целью стоит верх страницы до конца отрисовки (см. holdAt)
     holdAt(gen, 0);
@@ -1837,7 +1892,7 @@
     var gen = renderGen;
     requestAnimationFrame(function(){
       if(hold && hold.gen === gen && gen === renderGen) hardScrollTo(hold.y);
-      else window.scrollTo(window.scrollX, window.scrollY);
+      else scTo(scX(), scY());
     });
   }
   // hardScrollTo — scrollTo, который iOS не игнорирует во время инерционной
@@ -1855,19 +1910,19 @@
     var de = document.documentElement;
     hsTarget = y;
     // поздняя подгонка места после перехода — меню снова закрепить на эти кадры
-    if(Math.abs(window.scrollY - y) > 1 && performance.now() - swapAt < 1200) pinBegin();
+    if(Math.abs(scY() - y) > 1 && performance.now() - swapAt < 1200) pinBegin();
     if(pinOn) pinSettle();
     if(!hsLocked){
       hsLocked = true;
       de.classList.add("ic-hs-lock");
       requestAnimationFrame(function(){
         hsUnlock();
-        if(Math.abs(window.scrollY - hsTarget) > 10) window.scrollTo(0, hsTarget);
+        if(Math.abs(scY() - hsTarget) > 10) scTo(0, hsTarget);
       });
       // страховка: если кадр не придёт (фоновая вкладка) — снять через 300 мс
       setTimeout(hsUnlock, 300);
     }
-    window.scrollTo(0, y);
+    scTo(0, y);
     void de.offsetHeight;
     pinApply();
   }
@@ -1885,7 +1940,7 @@
     ["touchstart","wheel","keydown"].forEach(function(n){ window.addEventListener(n, onT, {once:true, passive:true, capture:true}); });
     [60, 200, 500, 1000].forEach(function(ms){ setTimeout(function(){
       if(touched || gen !== renderGen) return;
-      if(Math.abs(window.scrollY - y) > 10) hardScrollTo(y);
+      if(Math.abs(scY() - y) > 10) hardScrollTo(y);
     }, ms); });
   }
 
@@ -1998,7 +2053,7 @@
   // Закрывается по «Готово»/Enter, Esc, касанию списка и прокрутке; фильтр остаётся.
   // «Найти…» — ячейка строки раздела, она же поле ввода (input уже в DOM, при касании ничего не перерисовывается).
   function findCellHtml(ph, val){
-    return '<div class="ic-rbar-findcell'+(String(val||"").trim() ? " ic-rbar-on" : "")+'"><input class="ic-rbar-findin" type="search" enterkeyhint="search" value="'+esc(val||"")+'" placeholder="'+esc(ph)+'" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="'+esc(ph)+'">'+
+    return '<div class="ic-rbar-findcell'+(String(val||"").trim() ? " ic-rbar-on" : "")+'"'+(SC ? ' data-ph="'+esc(ph)+'"' : "")+'><input class="ic-rbar-findin" type="search" enterkeyhint="search" value="'+esc(val||"")+'" placeholder="'+esc(ph)+'" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="'+esc(ph)+'">'+
       '<button type="button" class="ic-rbar-findx" aria-label="'+esc(t("clearSearch"))+'"'+(String(val||"") ? "" : " hidden")+'>&times;</button></div>';
   }
   // Enter/«Найти» на клавиатуре, тап по списку и начало прокрутки снимают фокус (клавиатура уходит), текст остаётся.
@@ -2070,7 +2125,7 @@
     var hideAt = opts.hideAt != null ? opts.hideAt : 26, showAt = opts.showAt != null ? opts.showAt : 10;
     var topGuard = opts.topGuard != null ? opts.topGuard : 36, bottomGuard = opts.bottomGuard != null ? opts.bottomGuard : 160;
     var minToggleGap = opts.minToggleGap != null ? opts.minToggleGap : 0;
-    var lastY = window.scrollY, down = 0, up = 0, hidden = false, curHidden = false, lastToggleAt = 0;
+    var lastY = scY(), down = 0, up = 0, hidden = false, curHidden = false, lastToggleAt = 0;
     function setHidden(v){
       curHidden = v;
       var bbar = document.querySelector(".back-bar");
@@ -2089,16 +2144,15 @@
     }
     function tick(){
       if(opts.isActive && !opts.isActive()){ if(curHidden) setHidden(false); return; }
-      var y = window.scrollY, dy = y - lastY; lastY = y;
-      var doc = document.documentElement;
-      var nearTop = y < topGuard, nearBottom = (doc.scrollHeight - (y + window.innerHeight)) < bottomGuard;
+      var y = scY(), dy = y - lastY; lastY = y;
+      var nearTop = y < topGuard, nearBottom = (scH() - (y + scVH())) < bottomGuard;
       // Резиновый отскок iOS (scrollY < 0 или дальше конца документа) —
       // этот раунд, задание пункт 1: Safari на границах страницы на кадр-два
       // отдаёт y вне [0, max], с рывком dy, который иначе читался бы как
       // настоящая прокрутка и мог бы переключить видимость на самом краю
       // жеста. Полностью игнорируем такой тик — не трогаем ни счётчики, ни
       // hidden, просто ждём кадра с нормальным y (как при suppress).
-      var overscroll = y < 0 || (y + window.innerHeight) > doc.scrollHeight + 0.5;
+      var overscroll = y < 0 || (y + scVH()) > scH() + 0.5;
       if(overscroll){ /* no-op этот тик */ }
       else if(opts.suppress && opts.suppress()){ hidden = false; down = 0; up = 0; }
       else if(nearTop || nearBottom){ hidden = false; down = 0; up = 0; }
@@ -2128,14 +2182,28 @@
   function installBookHide(opts){
     opts = opts || {};
     var HIDE_AT = 80, SHOW_AT = 40, GAP = 400, TOP_GUARD = 36, END_EPS = 2;
-    var lastY = window.scrollY, down = 0, up = 0, want = false, cur = false, lastToggleAt = -1e9;
+    if(SC){ HIDE_AT = 32; SHOW_AT = 20; GAP = 200; }   // ?scroll=1: пороги 94hours.com
+    var lastY = scY(), down = 0, up = 0, want = false, cur = false, lastToggleAt = -1e9;
+    // ?scroll=1, как на 94hours.com: пока палец на экране, направление и путь берутся из самого пальца; после отрыва (инерция), колесо, клавиши — из прокрутки
+    var touching = false, touchY = 0;
+    function onTouchStart(e){ touching = e.touches.length === 1 && SC.contains(e.target); if(touching) touchY = e.touches[0].clientY; }
+    function onTouchMove(e){
+      if(!touching || e.touches.length !== 1) return;
+      var ty = e.touches[0].clientY, d = ty - touchY; touchY = ty;
+      if((opts.suppress && opts.suppress()) || scY() < TOP_GUARD){ want = false; down = 0; up = 0; }
+      else if(d > 0.5){ up += d; down = 0; if(up >= SHOW_AT) want = false; }        // палец вниз = страница вверх
+      else if(d < -0.5){ down += -d; up = 0; if(down >= HIDE_AT) want = true; }
+    }
+    function onTouchEnd(e){ if(e.touches.length === 0){ touching = false; lastY = scY(); } }
+    function touch(f){ if(!SC) return; [["touchstart", onTouchStart], ["touchmove", onTouchMove], ["touchend", onTouchEnd], ["touchcancel", onTouchEnd]].forEach(function(x){ window[f](x[0], x[1], {passive:true}); }); }
+    touch("addEventListener");
     // Пока читатель сам не коснулся/не крутил страницу, любое смещение —
     // программное (прыжок к месту перехода, подгонка при догрузке картинок):
     // шапка остаётся показанной. Первый жест/колесо/клавиша снимает режим.
     var userMoved = false;
     function onUser(){
       if(userMoved) return;
-      userMoved = true; lastY = window.scrollY; down = 0; up = 0;
+      userMoved = true; lastY = scY(); down = 0; up = 0;
       ["touchstart","wheel","keydown","pointerdown"].forEach(function(n){ window.removeEventListener(n, onUser, true); });
     }
     ["touchstart","wheel","keydown","pointerdown"].forEach(function(n){ window.addEventListener(n, onUser, {capture:true, passive:true}); });
@@ -2152,13 +2220,15 @@
     function tick(){
       if(opts.isActive && !opts.isActive()){
         if(cur) setHidden(false);
+        touch("removeEventListener");
         ["touchstart","wheel","keydown","pointerdown"].forEach(function(n){ window.removeEventListener(n, onUser, true); });
         return;
       }
-      if(!userMoved){ lastY = window.scrollY; requestAnimationFrame(tick); return; }
-      var y = window.scrollY, doc = document.documentElement;
-      var maxY = Math.max(0, doc.scrollHeight - window.innerHeight);
-      if(y < 0 || y > maxY || (maxY - y) < END_EPS){ /* отскок/самый край — тик игнорируем */ }
+      if(!userMoved){ lastY = scY(); requestAnimationFrame(tick); return; }
+      var y = scY();
+      var maxY = Math.max(0, scH() - scVH());
+      if(touching){ lastY = y; if(y < TOP_GUARD){ want = false; down = 0; up = 0; } }   // решает палец (onTouchMove)
+      else if(y < 0 || y > maxY || (maxY - y) < END_EPS){ /* отскок/самый край — тик игнорируем */ }
       else {
         var dy = y - lastY; lastY = y;
         if(opts.suppress && opts.suppress()){ want = false; down = 0; up = 0; }
@@ -2680,7 +2750,8 @@
       var cgen = renderGen;
       loadChapters(book, function(){ if(cgen===renderGen && state.q.trim()) fill(book); });
     }
-    if(state.scroll){ var y=state.scroll, gen=renderGen; state.scroll=0; window.scrollTo(0,y); requestAnimationFrame(function(){ if(gen===renderGen) window.scrollTo(0,y); }); }
+    if(SC && navBack && namesUi.pos[location.hash] > 0) state.scroll = namesUi.pos[location.hash];
+    if(state.scroll){ var y=state.scroll, gen=renderGen; state.scroll=0; if(SC) holdAt(gen, y); scTo(0,y); requestAnimationFrame(function(){ if(gen===renderGen) scTo(0,y); }); }
     nudgeRepaint();
   }
   function chip(v,t_){ return '<button type="button" class="ic-chip" data-f="'+v+'" aria-pressed="'+(state.filter===v)+'">'+t_+'</button>'; }
@@ -2841,13 +2912,14 @@
       var r=e.target.closest(".ic-row-item"); if(r && (e.key==="Enter"||e.key===" ")){ e.preventDefault(); go(book, r.getAttribute("data-id")); }
     });
     root.querySelector(".ic-plate-ul").addEventListener("click",function(e){
-      var r=e.target.closest(".ic-plate-row"); if(r){ state.scroll=window.scrollY; location.hash = hrefFor(book,"plate/"+r.getAttribute("data-n")); }
+      var r=e.target.closest(".ic-plate-row"); if(r){ state.scroll=scY(); location.hash = hrefFor(book,"plate/"+r.getAttribute("data-n")); }
     });
     root.querySelector(".ic-plate-ul").addEventListener("keydown",function(e){
-      var r=e.target.closest(".ic-plate-row"); if(r && (e.key==="Enter"||e.key===" ")){ e.preventDefault(); state.scroll=window.scrollY; location.hash = hrefFor(book,"plate/"+r.getAttribute("data-n")); }
+      var r=e.target.closest(".ic-plate-row"); if(r && (e.key==="Enter"||e.key===" ")){ e.preventDefault(); state.scroll=scY(); location.hash = hrefFor(book,"plate/"+r.getAttribute("data-n")); }
     });
     refresh();
-    if(state.scroll){ var y=state.scroll, gen=renderGen; state.scroll=0; window.scrollTo(0,y); requestAnimationFrame(function(){ if(gen===renderGen) window.scrollTo(0,y); }); }
+    if(SC && navBack && namesUi.pos[location.hash] > 0) state.scroll = namesUi.pos[location.hash];
+    if(state.scroll){ var y=state.scroll, gen=renderGen; state.scroll=0; if(SC) holdAt(gen, y); scTo(0,y); requestAnimationFrame(function(){ if(gen===renderGen) scTo(0,y); }); }
     nudgeRepaint();
   }
 
@@ -2914,7 +2986,7 @@
     var h = hrefFor(book, id)+(from || "");
     chCtx = {hash: h, type:"ripa", label:""};
     ripaHl = q && q.trim() ? {id:id, q:q.trim()} : null;
-    namesUi.pos[location.hash] = window.scrollY;
+    namesUi.pos[location.hash] = scY();
     location.hash = h.replace(/^#/,"");
   }
   // Название статьи в строке раздела и вкладка «Статьи» из статьи: в список, прокрученный к этой статье,
@@ -2922,7 +2994,7 @@
   var ripaFocus = null;   // id статьи, к которой должен прокрутиться и которую подсветить список
   function ripaToList(book, id){
     ripaFocus = id;
-    namesUi.pos[location.hash] = window.scrollY;
+    namesUi.pos[location.hash] = scY();
     var h = hrefFor(book, isAud(book) ? "plates" : "list");
     if(location.hash === h){ route(); return; }
     location.hash = h.replace(/^#/,"");
@@ -3222,7 +3294,7 @@
       root.querySelectorAll("#ic-ripa-part [data-f]").forEach(function(b){ b.setAttribute("aria-pressed", b.getAttribute("data-f")===state.filter); });
       sortEl.querySelectorAll("[data-sort-opt]").forEach(function(b){ b.setAttribute("aria-pressed", b.getAttribute("data-sort-opt")===state.sort); });
     }
-    function toListTop(){ window.scrollTo(0, Math.min(window.scrollY, Math.max(0, list.getBoundingClientRect().top + window.scrollY - barH()))); }
+    function toListTop(){ scTo(0, Math.min(scY(), Math.max(0, list.getBoundingClientRect().top + scY() - barH()))); }
     findIn.addEventListener("input", function(){ state.q = findIn.value; keep(book.slug); fill(); updateLabels(); toListTop(); });
     var sortApi = sortEl ? makeRbSheet(sortEl, sortBtn, {registry: rbSheets}) : null;
     var secEl = root.querySelector("#ic-alc-secs, #ic-r3-letters"), secBtn = root.querySelector('[data-rb="sec"]');
@@ -3234,7 +3306,7 @@
       if(letters.length && state.sort!=="book"){ state.sort = "book"; keep(book.slug); if(!state.q) fill(); }   // «Буква»: другой порядок — вернуть «Как в книге»
       if(state.q){ state.q = ""; findIn.value = ""; fb.sync(); keep(book.slug); fill(); }
       var h = list.querySelector('.ic-rp-sec[data-sec="'+b.getAttribute("data-sec")+'"]'); if(!h) return;
-      var ty = Math.max(0, window.scrollY + h.getBoundingClientRect().top - barH() + 4);
+      var ty = Math.max(0, scY() + h.getBoundingClientRect().top - barH() + 4);
       holdAt(gen, ty); hardScrollTo(ty);
     });
     var partApi = partEl ? makeRbSheet(partEl, partBtn, {registry: rbSheets}) : null;
@@ -3257,7 +3329,7 @@
     fill();
     var focusRow = focusIt ? list.querySelector('.ic-row-item[data-id="'+focusIt.id+'"]') : null;
     if(focusRow){
-      var ty = Math.max(0, window.scrollY + focusRow.getBoundingClientRect().top - barH() - 6);
+      var ty = Math.max(0, scY() + focusRow.getBoundingClientRect().top - barH() - 6);
       holdAt(gen, ty); hardScrollTo(ty);
       hlFadeOut(hlMark(focusRow), [], gen);
     } else if(keepPos) restoreBlockPos(keepPos, gen); else restoreOrTop(gen);
@@ -3389,7 +3461,7 @@
     var h = hrefFor(book, "plate/"+n);
     chCtx = {hash: h, type:"ripa", label:""};
     ripaHl = (id || (q && q.trim())) ? {id:id || "", q:(q || "").trim()} : null;
-    namesUi.pos[location.hash] = window.scrollY;
+    namesUi.pos[location.hash] = scY();
     location.hash = h.replace(/^#/,"");
   }
   // Подсветка слова, с которым пришли из поиска, внутри контейнера: первое вхождение; возвращает <mark> или null
@@ -3409,7 +3481,7 @@
     return m;
   }
   function groScrollTo(el, gen){
-    var edge = viewEdge(), ty = Math.max(0, window.scrollY + el.getBoundingClientRect().top - edge - Math.round((window.innerHeight - edge) * 0.22));
+    var edge = viewEdge(), ty = Math.max(0, scY() + el.getBoundingClientRect().top - edge - Math.round((window.innerHeight - edge) * 0.22));
     holdAt(gen, ty); hardScrollTo(ty);
   }
 
@@ -3544,7 +3616,7 @@
       partEl.querySelectorAll("[data-f]").forEach(function(b){ b.setAttribute("aria-pressed", b.getAttribute("data-f")===groItemsPart); });
       clampSheetScroll();
     }
-    function toListTop(){ window.scrollTo(0, Math.min(window.scrollY, Math.max(0, list.getBoundingClientRect().top + window.scrollY - barH()))); }
+    function toListTop(){ scTo(0, Math.min(scY(), Math.max(0, list.getBoundingClientRect().top + scY() - barH()))); }
     findIn.addEventListener("input", function(){ state.q = findIn.value; keep(book.slug); fill(); toListTop(); });
     var partApi = makeRbSheet(partEl, partBtn, {registry: rbSheets});
     partEl.querySelector(".ic-tv-typelist").addEventListener("click", function(e){
@@ -3621,7 +3693,7 @@
       var kind = a.getAttribute("data-kind");
       if(kind==="p"){
         chCtx = {hash:hrefFor(book,"text"), type:"ripa", label:""};
-        ripaHl = {id:"", q:q.value.trim()}; namesUi.pos[location.hash] = window.scrollY;
+        ripaHl = {id:"", q:q.value.trim()}; namesUi.pos[location.hash] = scY();
         location.hash = hrefFor(book,"text").replace(/^#/,"");
       } else groOpen(book, a.getAttribute("data-plate"), a.getAttribute("data-id"), q.value);
     });
@@ -3639,7 +3711,7 @@
   var groObj = null;     // окно предмета текущей карточки: {open(i), body}
   var groFocus = null;   // номер таблицы, к которой должна прокрутиться сетка при возврате из карточки через вкладку «Таблицы»
   function groToList(book, n){
-    groFocus = n; namesUi.pos[location.hash] = window.scrollY;
+    groFocus = n; namesUi.pos[location.hash] = scY();
     var h = hrefFor(book, "plates");
     if(location.hash === h){ route(); return; }
     location.hash = h.replace(/^#/,"");
@@ -4088,20 +4160,20 @@
     var reduce = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
     var home = msPane("home"), mot = msPane("motifs"), rw = root.querySelector(":scope > .ic-stack .ic-mot-rwrap"), oldP = from ? mot : home, newP = to ? mot : home;
     var clip = rw.querySelector(".ic-mot-rclip"), bar = rw.querySelector(".ic-ch-outer-bar"), shd = rw.querySelector(".ic-mot-shd");
-    if(window.scrollY > 1) window.scrollTo(0, 0);   // нажато не вверху: сначала страница без анимации наверх, потом переход
+    if(scY() > 1) scTo(0, 0);   // нажато не вверху: сначала страница без анимации наверх, потом переход
     var n = motNav = {from:from, to:to, oldP:oldP, newP:newP, rw:rw, t0:performance.now(), hashPending:false, done:false};
     var sc = motScale(), target = href.replace(/^#/, "");
     n.timer = setTimeout(function(){ msFinish(n); }, 6000 + T_END*sc);
     if(reduce){   // мгновенно: панели переключаются, подложка переезжает
       motNav = null; clearTimeout(n.timer); n.hashPending = false;
-      msActivate(to); window.scrollTo(0, 0); location.hash = target;
+      msActivate(to); scTo(0, 0); location.hash = target;
       var jr = []; msPillJobs(nav, to, jr, sc); jr.forEach(function(j){ j[0].animate(j[1], j[2]); });
       return;
     }
     n.hashPending = true; location.hash = target;
     // 1. подготовка (только стили и измерения, страницы не строятся): положения в документе
-    var bt = document.getElementById("ic-booktabs"), hdr = Math.round(bt.getBoundingClientRect().bottom + window.scrollY);
-    var oldTop = Math.round(oldP.getBoundingClientRect().top + window.scrollY), rootH = Math.max(Math.ceil(root.getBoundingClientRect().height), window.innerHeight);
+    var bt = document.getElementById("ic-booktabs"), hdr = Math.round(bt.getBoundingClientRect().bottom + scY());
+    var oldTop = Math.round(oldP.getBoundingClientRect().top + scY()), rootH = Math.max(Math.ceil(root.getBoundingClientRect().height), window.innerHeight);
     if(to) rw.classList.remove("ic-mot-rw-off");
     var H = Math.round(rw.getBoundingClientRect().height);
     var newTop = hdr + (to ? H + (parseFloat(getComputedStyle(rw).marginTop) || 0) : 0);   // строка разделов заходит на низ переключателя (app.css, «все промежутки по 9»)
@@ -4276,10 +4348,10 @@
       else { findIn.blur(); }
     }
     bar.querySelector(".ic-mot-loupe").addEventListener("click", function(){ setFind(true); });
-    bar.querySelector(".ic-mot-findx").addEventListener("click", function(){ motUi.q = ""; findIn.value = ""; setFind(false); fill(); window.scrollTo(0,0); });
+    bar.querySelector(".ic-mot-findx").addEventListener("click", function(){ motUi.q = ""; findIn.value = ""; setFind(false); fill(); scTo(0,0); });
     findIn.addEventListener("input", function(){ motUi.q = findIn.value; fill(); });
     findIn.addEventListener("keydown", function(e){ if(e.key==="Enter" || e.key==="Escape"){ e.preventDefault(); findIn.blur(); } });
-    function pickCat(c){ motUi.cat = c; smooth = true; fill(); smooth = false; window.scrollTo(0,0); }
+    function pickCat(c){ motUi.cat = c; smooth = true; fill(); smooth = false; scTo(0,0); }
     tabsEl.addEventListener("scroll", maskSync, {passive:true});
     tabsEl.addEventListener("click", function(e){ var b = e.target.closest("[data-cat]"); if(b) pickCat(b.getAttribute("data-cat")); });
     body.addEventListener("click", function(e){
@@ -4287,7 +4359,7 @@
       var nf = e.target.closest("a[data-nfq]"); if(nf){ motBookQ = nf.getAttribute("data-nfq"); return; }   // поиск по книге получает тот же запрос
       // переход в мотив: место запоминается заранее (обычный переход по ссылке в WebKit сбрасывает прокрутку до события)
       var a = e.target.closest("a.ic-mot-tile");
-      if(a && !e.metaKey && !e.ctrlKey && !e.shiftKey && e.button===0){ e.preventDefault(); namesUi.pos[location.hash] = window.scrollY; location.hash = a.getAttribute("href").replace(/^#/,""); }
+      if(a && !e.metaKey && !e.ctrlKey && !e.shiftKey && e.button===0){ e.preventDefault(); namesUi.pos[location.hash] = scY(); location.hash = a.getAttribute("href").replace(/^#/,""); }
     });
     fill();
     return {setFind:setFind, tabs:tabsEl};
@@ -4434,7 +4506,7 @@
     var h = motHrefOf(x, fq);
     chCtx = {hash: h, type: x.plate ? "plates" : "ripa", label:""};
     ripaHl = null;
-    namesUi.pos[location.hash] = window.scrollY;
+    namesUi.pos[location.hash] = scY();
     location.hash = h.replace(/^#/,"");
   }
   function motStep(x, fq){
@@ -4482,7 +4554,7 @@
     var r = document.createRange(); r.setStart(found.node, found.ix); r.setEnd(found.node, found.ix+found.len);
     var m = document.createElement("mark"); m.className = "ic-ch-mark"; r.surroundContents(m);
     var edge = viewEdge();
-    var ty = Math.max(0, window.scrollY + m.getBoundingClientRect().top - edge - Math.round((window.innerHeight - edge) * 0.22));
+    var ty = Math.max(0, scY() + m.getBoundingClientRect().top - edge - Math.round((window.innerHeight - edge) * 0.22));
     holdAt(gen, ty); hardScrollTo(ty);
     hlFadeOut(null, [m], gen);
     return true;
@@ -4879,7 +4951,7 @@
         det.addEventListener("toggle", function(){ scanB.setAttribute("aria-pressed", det.open); });
         scanB.addEventListener("click", function(){
           det.open = !det.open;
-          if(det.open) hardScrollTo(Math.max(0, window.scrollY + det.getBoundingClientRect().top - viewEdge() - 12));
+          if(det.open) hardScrollTo(Math.max(0, scY() + det.getBoundingClientRect().top - viewEdge() - 12));
         });
       }
       function setVis(){ var st0 = document.getElementById("ic-stack"); if(!st0) return;
@@ -5299,7 +5371,7 @@
         if(act==="top"){
           var off = headerStackH() + (rbar ? rbar.getBoundingClientRect().height : 0) + 4;
           var r = root.querySelector(".ic-ch-wrap").getBoundingClientRect();
-          window.scrollTo(0, window.scrollY + r.top - off);
+          scTo(0, scY() + r.top - off);
           return;
         }
         if(act==="scan"){ var pi = curPgIdx(); if(pi >= 0) openSv(book, pmRows, pi); return; }
@@ -5503,7 +5575,7 @@
             // всё равно перехлёстывает нижнюю границу из-за округления при вычислении scrollTo.
             if(headerOffset + r.height <= vh - 2 && baseOff + r.height > vh) off = Math.max(headerOffset, vh - r.height - 2);
           }
-          window.scrollTo(0, window.scrollY + r.top - off);
+          scTo(0, scY() + r.top - off);
         };
         snap();
         if(hlLine || hlWords.length) hlFadeOut(hlLine, hlWords, gen);
@@ -5796,9 +5868,9 @@
       // отдельная заливка строки (.ic-ch-hl), резко пропадавшая через 2.2с;
       // теперь единая система на оба случая.
       function flash(el){ hlFadeOut(hlMark(el), [], gen); }
-      function scrollToEl(el){ window.scrollTo(0, window.scrollY + el.getBoundingClientRect().top - barH()); }
+      function scrollToEl(el){ scTo(0, scY() + el.getBoundingClientRect().top - barH()); }
       sheetInput.addEventListener("input",function(){ tavolaUi.q = sheetInput.value; fill(); toListTop(); });
-      function toListTop(){ window.scrollTo(0, Math.min(window.scrollY, Math.max(0, list.getBoundingClientRect().top + window.scrollY - barH()))); }
+      function toListTop(){ scTo(0, Math.min(scY(), Math.max(0, list.getBoundingClientRect().top + scY() - barH()))); }
       lnav.addEventListener("click",function(e){
         var b = e.target.closest("button"); if(!b) return;
         var el = document.getElementById("tv-L"+b.getAttribute("data-l")); if(el) scrollToEl(el);
@@ -5811,7 +5883,7 @@
         // behavior:"instant" (задание, пункт 2); WebKit его поддерживает,
         // не ломается и не игнорирует (проверено Playwright/WebKit, см.
         // отчёт).
-        onPick: function(l){ var el = document.getElementById("tv-L"+l); if(el) window.scrollTo({top: window.scrollY + el.getBoundingClientRect().top - barH(), left:0, behavior:"instant"}); },
+        onPick: function(l){ var el = document.getElementById("tv-L"+l); if(el) scTo({top: scY() + el.getBoundingClientRect().top - barH(), left:0, behavior:"instant"}); },
         onDragStart: function(){ azDragging = true; rail.classList.add("ic-az-rail-active"); },
         onDragEnd: function(){ azDragging = false; rail.classList.remove("ic-az-rail-active"); }
       });
@@ -5827,7 +5899,7 @@
         if(act==="sort"){
           tavolaUi.sort = tavolaUi.sort==="ru" ? "it" : "ru";
           sortLabelEl.textContent = tvSortLabel(); sortBtn.classList.toggle("ic-rbar-on", tavolaUi.sort==="it");
-          fill(); window.scrollTo(0, Math.min(window.scrollY, Math.max(0, list.getBoundingClientRect().top + window.scrollY - barH())));
+          fill(); scTo(0, Math.min(scY(), Math.max(0, list.getBoundingClientRect().top + scY() - barH())));
           return;
         }
       });
@@ -5841,7 +5913,7 @@
           if(!el){ sheetInput.value = tavolaUi.q = ""; updateSearchLabel(); fill(); el = document.getElementById("tv-"+id); }
           if(el){ scrollToEl(el); flash(el); }
         } else {
-          tavolaUi.scroll = window.scrollY; tavolaUi.via = a.getAttribute("href");
+          tavolaUi.scroll = scY(); tavolaUi.via = a.getAttribute("href");
           // ru/it — оба поля записи (не только ru), чтобы контекстная подпись
           // в читалке могла показать итальянский текст на EN/FR интерфейсе
           // (см. chCtxLabel() в renderChapter) вместо замороженного в момент
@@ -5856,7 +5928,7 @@
       fill();
       syncHeaderStack();
       showBarsAlways();
-      if(tavolaUi.scroll){ var y = tavolaUi.scroll; tavolaUi.scroll = 0; window.scrollTo(0,y); requestAnimationFrame(function(){ if(gen===renderGen) window.scrollTo(0,y); }); }
+      if(tavolaUi.scroll){ var y = tavolaUi.scroll; tavolaUi.scroll = 0; scTo(0,y); requestAnimationFrame(function(){ if(gen===renderGen) scTo(0,y); }); }
       else toTop(true);
       nudgeRepaint();
     });
@@ -6085,11 +6157,11 @@
       }
       function barH(){ return rbar.getBoundingClientRect().height + headerStackH() + 10; }
       sheetInput.addEventListener("input",function(){ namesUi.q = sheetInput.value; fill(); toListTop(); });
-      function toListTop(){ window.scrollTo(0, Math.min(window.scrollY, Math.max(0, list.getBoundingClientRect().top + window.scrollY - barH()))); }
+      function toListTop(){ scTo(0, Math.min(scY(), Math.max(0, list.getBoundingClientRect().top + scY() - barH()))); }
       lnav.addEventListener("click",function(e){
         var b = e.target.closest("button"); if(!b) return;
         var el = document.getElementById("nm-L"+b.getAttribute("data-l"));
-        if(el) window.scrollTo(0, window.scrollY + el.getBoundingClientRect().top - barH());
+        if(el) scTo(0, scY() + el.getBoundingClientRect().top - barH());
       });
       wireAzRail(rail, peek, {
         // См. тот же комментарий в renderTavola — ТОЛЬКО прыжок во время
@@ -6097,7 +6169,7 @@
         // behavior:"instant" (задание, пункт 2); остальные scrollTo в этом
         // файле (строка ниже у lnav, восстановление позиции и т.п.) не
         // трогаются.
-        onPick: function(dl){ var el = document.getElementById("nm-L"+dl); if(el) window.scrollTo({top: window.scrollY + el.getBoundingClientRect().top - barH(), left:0, behavior:"instant"}); },
+        onPick: function(dl){ var el = document.getElementById("nm-L"+dl); if(el) scTo({top: scY() + el.getBoundingClientRect().top - barH(), left:0, behavior:"instant"}); },
         onDragStart: function(){ azDragging = true; rail.classList.add("ic-az-rail-active"); },
         onDragEnd: function(){ azDragging = false; rail.classList.remove("ic-az-rail-active"); }
       });
@@ -6109,7 +6181,7 @@
         namesUi.ty = b.getAttribute("data-ty");
         typeSheetEl.querySelectorAll(".ic-tv-typerow").forEach(function(x){ x.setAttribute("aria-pressed", x===b); });
         updateTypeLabel(); fill(); typeSheetApi.close();
-        window.scrollTo(0, Math.min(window.scrollY, Math.max(0, list.getBoundingClientRect().top + window.scrollY - barH())));
+        scTo(0, Math.min(scY(), Math.max(0, list.getBoundingClientRect().top + scY() - barH())));
       });
       rbarRow.addEventListener("click", function(e){
         var b = e.target.closest("[data-rb]"); if(!b) return;
@@ -6121,7 +6193,7 @@
         fb.set(false);
         var a = e.target.closest("a.ic-nm-row");
         if(a){
-          namesUi.pos[location.hash] = window.scrollY; namesUi.via = a.getAttribute("href");
+          namesUi.pos[location.hash] = scY(); namesUi.via = a.getAttribute("href");
           // chCtx — этот раунд, задание пункт 2: карточка имени читает это
           // (type:"names") для строки «Назад: Имена» — тот же общий
           // контекст-механизм, что у чтения глав (renderChapter), просто
@@ -6133,7 +6205,7 @@
       syncHeaderStack();
       showBarsAlways();
       var y = namesUi.pos[location.hash];
-      if(y){ delete namesUi.pos[location.hash]; window.scrollTo(0,y); requestAnimationFrame(function(){ if(gen===renderGen) window.scrollTo(0,y); }); }
+      if(y){ delete namesUi.pos[location.hash]; scTo(0,y); requestAnimationFrame(function(){ if(gen===renderGen) scTo(0,y); }); }
       else toTop(true);
       nudgeRepaint();
     });
@@ -6217,7 +6289,7 @@
     root.addEventListener("click",function(ev){
       var a = ev.target.closest(".ic-nm-ms a");
       if(a){
-        namesUi.pos[location.hash] = window.scrollY; namesUi.chVia = a.getAttribute("href");
+        namesUi.pos[location.hash] = scY(); namesUi.chVia = a.getAttribute("href");
         // it — массив (names.json), склеивается тем же разделителем " · ",
         // что и везде в рендере имён выше (ic-tv-it/ic-nm-it, см. e.it.join).
         chCtx = {hash: a.getAttribute("href"), type:"name", ru: e.ru, it: (e.it||[]).join(" · ") || e.ru};
@@ -6230,12 +6302,12 @@
       // цель (гравюра вместо главы читает его точно так же).
       var g = ev.target.closest('[data-gal] a.ic-gal-item');
       if(g){
-        namesUi.pos[location.hash] = window.scrollY;
+        namesUi.pos[location.hash] = scY();
         chCtx = {hash: g.getAttribute("href"), type:"name", ru: e.ru, it: (e.it||[]).join(" · ") || e.ru};
       }
     });
     var y = namesUi.pos[location.hash];
-    if(y){ delete namesUi.pos[location.hash]; window.scrollTo(0,y); requestAnimationFrame(function(){ if(gen===renderGen) window.scrollTo(0,y); }); }
+    if(y){ delete namesUi.pos[location.hash]; scTo(0,y); requestAnimationFrame(function(){ if(gen===renderGen) scTo(0,y); }); }
     else toTop(true);
     syncHeaderStack();
     installBookHide({isActive:function(){ return gen===renderGen; }});
@@ -6328,12 +6400,14 @@
     var d = document.createElement("div");
     d.className = "ic ic-qm-pop"; d.setAttribute("role","note");
     d.innerHTML = '<p>'+(txt ? inl(txt) : esc(t("qmDefault")))+'</p>';
-    document.body.appendChild(d);
+    var host = SC && btn.closest(".ic-wrap");   // при ?scroll=1 — внутри страницы, чтобы двигалось вместе с ней
+    (host || document.body).appendChild(d);
     var r = btn.getBoundingClientRect(), vw = document.documentElement.clientWidth, w = Math.min(340, vw - 24);
     d.style.width = w+"px";
     var left = Math.min(Math.max(12, r.left + r.width/2 - w/2), vw - w - 12);
     var h = d.offsetHeight, below = r.bottom + 8, top = (below + h > window.innerHeight && r.top - h - 8 > 8) ? r.top - h - 8 : below;
-    d.style.left = (left + window.scrollX)+"px"; d.style.top = (top + window.scrollY)+"px";
+    var o = host ? host.getBoundingClientRect() : {left:-window.scrollX, top:-window.scrollY};
+    d.style.left = (left - o.left)+"px"; d.style.top = (top - o.top)+"px";
     btn.setAttribute("aria-expanded","true");
     qmPop = d; qmBtnOpen = btn;
   }
@@ -6607,12 +6681,12 @@
       if(b && b.classList.contains("ic-sr-more")){ searchUi.lim[b.getAttribute("data-g")] += SR_MORE; paint(); return; }
       if(b && b.getAttribute("data-jump")){
         var el = document.getElementById("ic-sr-"+b.getAttribute("data-jump"));
-        if(el) window.scrollTo(0, window.scrollY + el.getBoundingClientRect().top - headerStackH() - 12);
+        if(el) scTo(0, scY() + el.getBoundingClientRect().top - headerStackH() - 12);
         return;
       }
       if(a && a.getAttribute("href")){
         var h = a.getAttribute("href");
-        namesUi.pos[location.hash] = window.scrollY; namesUi.via = h; namesUi.chVia = h;
+        namesUi.pos[location.hash] = scY(); namesUi.via = h; namesUi.chVia = h;
         // chCtx — этот раунд, задание пункт 2: строка «Назад: Поиск» на
         // карточке имени/гравюры нужна от ТЕХ ЖЕ результатов поиска, что и
         // «К поиску» в читалке главы — расширил условие с /ch/ на /names/ и
@@ -6628,8 +6702,8 @@
       srLoad(book, chap, function(c){
         if(gen !== renderGen) return;
         ctx = c; paint();
-        if(restoreY) window.scrollTo(0, restoreY);
-        if(restoreY) requestAnimationFrame(function(){ if(gen === renderGen) window.scrollTo(0, restoreY); });
+        if(restoreY) scTo(0, restoreY);
+        if(restoreY) requestAnimationFrame(function(){ if(gen === renderGen) scTo(0, restoreY); });
       });
     });
   }
@@ -6774,7 +6848,7 @@
         var a = e.target.closest(".ic-gal-item");
         if(a && !e.metaKey && !e.ctrlKey && !e.shiftKey && e.button===0){
           e.preventDefault();
-          namesUi.pos[location.hash] = window.scrollY;
+          namesUi.pos[location.hash] = scY();
           chCtx = {hash: hrefFor(book, "plate/"+a.getAttribute("data-id")), type:"plates", label: a.getAttribute("data-chtitle")||""};
           go(book, "plate/"+a.getAttribute("data-id"));
         }
@@ -6838,7 +6912,7 @@
     var d = document.createElement("div"); d.className = "ic ic-lb ic-lb-zoom"; d.setAttribute("role","dialog"); d.setAttribute("aria-label",t("plZoomLabel"));
     d.innerHTML = '<div class="ic-lbz-sc"><img src="'+esc(src)+'" alt=""></div><button type="button" aria-label="'+esc(t("close"))+'">×</button>';
     var sc = d.firstChild, img = sc.firstChild, zoomed = false;
-    function close(){ d.remove(); document.removeEventListener("keydown",onKey); document.documentElement.style.overflow=""; }
+    function close(){ d.remove(); document.removeEventListener("keydown",onKey); scLock(false); }
     function onKey(e){ if(e.key==="Escape") close(); }
     img.addEventListener("click",function(e){
       e.stopPropagation();
@@ -6855,7 +6929,7 @@
     sc.addEventListener("click",close);
     d.querySelector("button").addEventListener("click",close);
     document.addEventListener("keydown",onKey);
-    document.documentElement.style.overflow = "hidden";
+    scLock(true);
     document.body.appendChild(d); d.querySelector("button").focus();
   }
   var plateKeyHandler = null;
@@ -7206,7 +7280,8 @@
   var activeSheetClose = null;
   function lockBodyScroll(){
     if(sheetScrollY!=null) return;
-    sheetScrollY = window.scrollY;
+    sheetScrollY = scY();
+    if(SC){ scLock(true); return; }
     document.body.style.position="fixed";
     document.body.style.top=(-sheetScrollY)+"px";
     document.body.style.left="0"; document.body.style.right="0";
@@ -7216,16 +7291,17 @@
   // (фильтр списка), липкая шапка остаётся в контейнере короче этого смещения и уезжает за экран.
   // Поэтому после любой смены высоты контента подтягиваем сохранённую позицию к новому максимуму.
   function clampSheetScroll(){
-    if(sheetScrollY==null) return;
+    if(sheetScrollY==null || SC) return;
     var maxY = Math.max(0, document.body.offsetHeight - window.innerHeight);
     if(sheetScrollY > maxY){ sheetScrollY = maxY; document.body.style.top = (-maxY)+"px"; }
   }
   function unlockBodyScroll(){
     if(sheetScrollY==null) return;
+    if(SC){ scLock(false); sheetScrollY = null; return; }
     document.body.style.position=""; document.body.style.top="";
     document.body.style.left=""; document.body.style.right="";
     document.documentElement.style.overflow="";
-    window.scrollTo(0, sheetScrollY);
+    scTo(0, sheetScrollY);
     sheetScrollY = null;
   }
   function openObjectSheet(book, objs, idx){
@@ -7388,10 +7464,10 @@
   function lightbox(src){
     var d=document.createElement("div"); d.className="ic ic-lb"; d.setAttribute("role","dialog"); d.setAttribute("aria-label",t("lbAlt"));
     d.innerHTML='<img src="'+esc(src)+'" alt=""><button type="button" aria-label="'+esc(t("close"))+'">×</button>';
-    function close(){ d.remove(); document.removeEventListener("keydown",onKey); document.documentElement.style.overflow=""; }
+    function close(){ d.remove(); document.removeEventListener("keydown",onKey); scLock(false); }
     function onKey(e){ if(e.key==="Escape") close(); }
     d.addEventListener("click",close); document.addEventListener("keydown",onKey);
-    document.documentElement.style.overflow="hidden";
+    scLock(true);
     document.body.appendChild(d); d.querySelector("button").focus();
   }
 
@@ -7435,7 +7511,7 @@
     var top0 = headerStackH() + 8, kids = root.querySelectorAll(".ic-ch-body > :not(.ic-pgm):not(.ic-hl-mark)"), a = null, y0 = 0, i;
     for(i = 0; i < kids.length; i++){ var r = kids[i].getBoundingClientRect(); if(r.bottom > top0){ a = kids[i]; y0 = r.top; break; } }
     change();
-    if(a){ var d = a.getBoundingClientRect().top - y0; if(d) window.scrollTo(0, window.scrollY + d); }
+    if(a){ var d = a.getBoundingClientRect().top - y0; if(d) scTo(0, scY() + d); }
   }
 
   /* ---------- Просмотр сканов на телефоне/узком экране (< 1400px): вертикальная лента ----------
@@ -7524,7 +7600,7 @@
       if(!blk){ var pb = root.querySelector('.ic-pgm-b[data-pi="'+st.idx+'"]'); blk = pb && pb.closest(".ic-pgm"); }
       d.remove(); mark(false);
       // текст главы — к странице 1626, на которой остановились
-      if(blk){ var top = blk.getBoundingClientRect().top + window.scrollY - headerStackH() - 16; window.scrollTo(0, Math.max(0, top)); }
+      if(blk){ var top = blk.getBoundingClientRect().top + scY() - headerStackH() - 16; scTo(0, Math.max(0, top)); }
     };
     function onKey(e){ if(e.key === "Escape") st.close(); }
     function onResize(){ if(window.innerWidth >= 1400) st.close(); }

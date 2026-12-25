@@ -2,9 +2,26 @@
 
 ## Метки отката
 
+### backup-before-inner-scroll
+
+Состояние `nfhours/library` `main` перед прокруткой внутри окна (`?scroll=1`) и удалением вариантов фона `?bg=` (app.js v287). Метка есть локально и в `origin` (= `2c2de12f`). Данные книг не менялись. Откат новым коммитом; версию поднять (в примере 289; если занята — следующую).
+
+```sh
+# в клоне nfhours/library на ветке main
+git fetch origin --tags
+git checkout backup-before-inner-scroll -- app.js app.css index.html
+sed -i '' 's/app.js?v=[0-9]*/app.js?v=289/' index.html
+sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "289"/' app.js
+git add app.js app.css index.html && git commit -m "Откат к backup-before-inner-scroll" && git push origin main
+```
+
+Проверка: `curl -s https://library.94hours.com/index.html | grep -o 'app.js?v=[0-9]*'` (в метке `v=287`, после выкладки `v=288`).
+
 ### backup-before-smooth2
 
 Состояние `main` перед доработкой переходов (место под картинки, картинки первого экрана, плашка меню, варианты фона `?bg=`; app.js v286). Метки есть локально и в `origin`: `nfhours/library` = `2efa0bc3`, `nfhours/ripa-1603` = `70c8e0d` (данные не менялись).
+
+Варианты фона `?bg=` с v288 убраны; откаты ниже проверены на v287 — после v288 сначала откат `backup-before-inner-scroll`.
 
 Каждый пункт — отдельный коммит, откатывается новым коммитом (проверено во временной копии: каждый по отдельности и все сразу). После отката версию поднять (в примере 288; если занята — следующую).
 
