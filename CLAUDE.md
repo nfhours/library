@@ -2,6 +2,31 @@
 
 ## Метки отката
 
+### backup-before-smooth
+
+Состояние `main` обоих репозиториев перед тремя правками: гравюра `0122_1` (r137), меню при переходах, мягкие переходы (app.js v285). Метки есть локально и в `origin`: `nfhours/library` = `97e90413`, `nfhours/ripa-1603` = `1e253ac`.
+
+Каждая правка откатывается сама, новым коммитом (проверено во временной копии). После отката кода версию поднять (в примере 287; если занята — следующую).
+
+```sh
+# ГРАВЮРА. Данные (в клоне nfhours/ripa-1603 на ветке main):
+git fetch origin --tags && git revert --no-edit 70c8e0d && git push origin main
+# рамка и сборщик (в клоне nfhours/library на ветке main):
+git fetch origin --tags && git revert --no-edit ebe237b3 && git push origin main
+
+# КОД (в клоне nfhours/library на ветке main). Выбрать одну строку:
+git fetch origin --tags
+sed -i '' 's/var SOFT_NAV = true;/var SOFT_NAV = false;/' app.js      # только переходы (страницы снова меняются мгновенно)
+# sed -i '' 's/var PIN_MENU = true;/var PIN_MENU = false;/' app.js    # только закрепление меню (переходы остаются)
+# git revert --no-commit c5e9426e                                      # убрать код переходов целиком (меню остаётся)
+# git revert --no-commit c5e9426e && git revert --no-commit dea0663f   # убрать и переходы, и меню (оба сразу, в этом порядке)
+sed -i '' 's/app.js?v=[0-9]*/app.js?v=287/' index.html
+sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "287"/' app.js
+git add index.html app.js && git commit -m "Откат: переходы/меню" && git push origin main
+```
+
+`git revert dea0663f` без отката переходов не применяется (переходы стоят поверх меню) — для этого случая выключатель `PIN_MENU`. Проверка: `curl -s https://library.94hours.com/index.html | grep -o 'app.js?v=[0-9]*'` (в метке `v=285`, после выкладки `v=286`).
+
 ### backup-before-menu-air
 
 Состояние `nfhours/library` `main` перед правкой меню «все промежутки по 9» и двух мельканий (app.js v284). Метка есть локально и в `origin` (= `7bb96d8b`). Данные книг не менялись.
