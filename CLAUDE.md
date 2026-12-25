@@ -16,6 +16,7 @@ git revert --no-commit 2e288bac                                      # толь�
 # git revert --no-commit c23a4612                                    # только ожидание картинок первого экрана
 # git revert --no-commit a249d550                                    # только место под картинки
 # git revert --no-commit 2e288bac cd07a259 c23a4612 a249d550         # всё сразу
+git checkout HEAD -- tools                                           # проверки остаются (конфликт «modified/deleted» в tools — это они)
 sed -i '' 's/app.js?v=[0-9]*/app.js?v=288/' index.html
 sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "288"/' app.js
 git add index.html app.js && git commit -m "Откат: доработка переходов" && git push origin main
