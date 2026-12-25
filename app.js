@@ -14,6 +14,40 @@
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*$/, "") : "./";
   var root = document.getElementById("iconologie");
   if(!root){ root = document.createElement("div"); root.id = "iconologie"; (me && me.parentNode ? me.parentNode : document.body).appendChild(root); }
+  // ---------- меню на время перехода ----------
+  // Safari на iPhone после замены содержимого и прокрутки мог на 1–2 кадра не пересчитать position:sticky — меню пропадало целиком.
+  // Поэтому на время перехода сам .ic-stack (не копия — двоиться нечему, нажатия идут в него же) становится position:fixed ДО замены
+  // и прокрутки, а обратно в sticky — через 4 кадра после последней программной прокрутки. Место в потоке держит padding-top корня.
+  var pinOn = false, pinN = 0, pinRO = window.ResizeObserver ? new ResizeObserver(function(){ pinApply(); }) : null;
+  var vtNow = null, navSeq = 0, swapAt = -1e9;
+  var PIN_MENU = true;   // выключатели для отката (CLAUDE.md, backup-before-smooth): меню на время перехода
+  function pinStack(){ return root.querySelector(":scope > .ic-stack"); }
+  function pinClear(){
+    var st = pinStack(); if(st) st.classList.remove("ic-stack-pin");
+    if(pinRO) pinRO.disconnect();
+    root.style.paddingTop = ""; if(!root.getAttribute("style")) root.removeAttribute("style");
+  }
+  function pinApply(){
+    if(!pinOn) return;
+    var st = pinStack(); if(!st || !st.querySelector(":scope > .back-bar")) return;
+    // главная и «Мотивы»: там меню — часть страницы; закрепляется только когда страница стоит в самом верху
+    if(st.classList.contains("ic-stack-flow") && window.scrollY > 1){ pinClear(); return; }
+    if(!st.classList.contains("ic-stack-pin")){ st.classList.add("ic-stack-pin"); if(pinRO) pinRO.observe(st); }
+    var h = st.offsetHeight+"px"; if(root.style.paddingTop !== h) root.style.paddingTop = h;
+  }
+  function pinBegin(){
+    if(!PIN_MENU) return;
+    pinN++; pinOn = true;
+    var st = pinStack(); if(!st || st.classList.contains("ic-stack-pin")) return;
+    // спрятанное прокруткой меню не выскакивает рывком: старое не закрепляется, новое проявляется (app.css, ic-menu-in)
+    if(st.classList.contains("ic-stack-hidden") || (st.classList.contains("ic-stack-flow") && window.scrollY > 1)){ if(!document.startViewTransition) document.documentElement.classList.add("ic-menu-in"); return; }
+    pinApply();
+  }
+  function pinOff(){ pinOn = false; pinClear(); document.documentElement.classList.remove("ic-menu-in"); }
+  function pinSettle(){
+    var k = ++pinN, f = 0;
+    (function step(){ if(k !== pinN || !pinOn) return; if(vtNow || ++f < 4) return requestAnimationFrame(step); pinOff(); })();
+  }
   // Единый sticky-контейнер шапки (.ic-stack): шапка сайта (.back-bar), меню
   // книги (.ic-booktabs) и, в главе, строка раздела (.ic-rbar) — ОДИН
   // sticky-элемент, прячется одним transform (installBookHide ниже). .back-bar
@@ -49,6 +83,7 @@
       while(tpl.content.firstChild !== neu) root.insertBefore(tpl.content.firstChild, old);
       tpl.content.removeChild(neu);
       root.appendChild(tpl.content);
+      pinApply();   // закрепление — до первой раскладки новой страницы
       void old.offsetHeight;
       old.style.removeProperty("transition"); if(!old.getAttribute("style")) old.removeAttribute("style");
       return true;
@@ -61,6 +96,7 @@
         desc.set.call(root, v);
         var st = root.querySelector(":scope > .ic-stack");
         if(st) st.insertBefore(bb, st.firstChild);
+        pinApply();
       }});
   })();
   root.className = "ic";
@@ -627,7 +663,9 @@
     root.setAttribute("data-lang", l);
     renderBackBarLang();
     langKeep = captureBlockPos();
+    pinBegin();
     route();
+    pinSettle();
     langKeep = null;
     syncHomeBtns();
   }
@@ -1336,7 +1374,10 @@
     if(idx != null) navBack = idx < histIdx;
     else { idx = nextHistIdx(); try{ history.replaceState({ic: idx}, ""); }catch(err){} navBack = false; }
     histIdx = idx;
+    if((motNav && motNav.hashPending) || motSelPending){ route(); navBack = false; return; }   // свой переход «Мотивов»: страницы уже на месте
+    pinBegin();
     route();
+    pinApply(); swapAt = performance.now(); pinSettle();
     navBack = false;
   });
   // «назад» Safari/жест при открытом просмотре скана: запись {sv:1} снимается,
@@ -1650,6 +1691,9 @@
   function hardScrollTo(y){
     var de = document.documentElement;
     hsTarget = y;
+    // поздняя подгонка места после перехода — меню снова закрепить на эти кадры
+    if(Math.abs(window.scrollY - y) > 1 && performance.now() - swapAt < 1200) pinBegin();
+    if(pinOn) pinSettle();
     if(!hsLocked){
       hsLocked = true;
       de.classList.add("ic-hs-lock");
@@ -1662,6 +1706,7 @@
     }
     window.scrollTo(0, y);
     void de.offsetHeight;
+    pinApply();
   }
   ["touchstart","wheel","keydown","pointerdown"].forEach(function(n){
     window.addEventListener(n, hsUnlock, {passive:true, capture:true});

@@ -2311,3 +2311,9 @@ button.ic-gro-nv:disabled{opacity:.35}
   .ic .ic-rbar .ic-mot-bar .ic-mot-loupe,.ic .ic-rbar .ic-mot-bar .ic-mot-back{margin-top:-1px;margin-bottom:-1px}
   .ic .ic-rbar .ic-mot-bar .ic-mot-ttl{line-height:36px}
 }
+
+/* ---------- меню на время перехода (app.js: pinApply) ---------- */
+/* position:fixed не зависит от того, успел ли Safari пересчитать sticky */
+.ic .ic-stack.ic-stack-pin{position:fixed;top:0;left:0;right:0}
+.ic .ic-stack.ic-stack-flow.ic-stack-pin{display:block;position:fixed;top:0;left:0;right:0;z-index:10}
+.ic .ic-stack.ic-stack-pin .ic-mot-rwrap{position:relative;top:auto}
