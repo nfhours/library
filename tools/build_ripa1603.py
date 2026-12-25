@@ -31,7 +31,6 @@ CROPS = LIB + "/books/ripa1603/_crops/crops.json"
 TONE_EXC = {
     # бледный оттиск — порог ниже, чтобы не пропадал штрих
     **{n: dict(floor=.30, pct=94) for n in ("0066_1", "0381_1", "0402_1", "0502_1", "0536_1", "0543_1")},
-    "0122_1": dict(floor=.20, pct=90),   # ночная сцена: сплошной тёмный фон, при общих параметрах он рассыпался
     # проступает текст с оборота — порог выше
     **{n: dict(floor=.50) for n in ("0034_1", "0199_1", "0242_1")},
     **{n: dict(floor=.55) for n in ("0036_1", "0290_1")},
@@ -65,6 +64,23 @@ def make_display_ripa1603(bgr, floor=.40, gamma=.85, pct=97, feather=.008):
     return o
 
 
+# Гравюры со сплошным тёмным фоном (r137 «Вечерние сумерки»): своя обработка вместо make_display_ripa1603.
+TONE_DARK = {"0122_1"}
+
+
+def make_display_dark(rgb, lo=.17, hi=.70, gamma=.9):
+    """Бумага оценивается по светлым боковым полям (плоскость), а не местно: местная оценка принимает просветы тёмного
+    фона за бумагу и выбеливает его. Вход PIL RGB (уже вырезан), выход PIL RGBA."""
+    a = np.asarray(rgb.convert("L")).astype(float); H, W = a.shape; r = []
+    for y in range(0, H - 60, 60):
+        for x in list(range(0, 200, 40)) + list(range(W - 230, W - 40, 40)):
+            r.append((1, x + 20, y + 30, np.percentile(a[y:y + 60, x:x + 40], 90)))
+    r = np.array(r); k, *_ = np.linalg.lstsq(r[:, :3], r[:, 3], rcond=None)
+    Y, X = np.mgrid[:H, :W]; d = 1 - a / (k[0] + k[1] * X + k[2] * Y)
+    o = np.zeros((H, W, 4), np.uint8); o[..., :3] = (42, 36, 30); o[..., 3] = np.clip((d - lo) / (hi - lo), 0, 1) ** gamma * 255
+    return Image.fromarray(o)
+
+
 def main(only=None):
     """only — имена гравюр (<скан>_<k>): пересобрать только их; список engravings.json обновляется целиком."""
     crops = json.load(open(CROPS))
@@ -94,8 +110,11 @@ def main(only=None):
             c = im.crop((max(0, x0), max(0, y0), min(W, x1), min(H, y1)))
             c.thumbnail((1600, 1600), Image.LANCZOS)
             c.save(OUT + "img/%s.webp" % name, quality=80, method=6)
-            bgra = make_display_ripa1603(cv2.cvtColor(np.asarray(c), cv2.COLOR_RGB2BGR), **TONE_EXC.get(name, {}))
-            d = Image.fromarray(cv2.cvtColor(bgra, cv2.COLOR_BGRA2RGBA))
+            if name in TONE_DARK:
+                d = make_display_dark(c)
+            else:
+                bgra = make_display_ripa1603(cv2.cvtColor(np.asarray(c), cv2.COLOR_RGB2BGR), **TONE_EXC.get(name, {}))
+                d = Image.fromarray(cv2.cvtColor(bgra, cv2.COLOR_BGRA2RGBA))
             d.save(OUT + "img/%s_display.webp" % name, quality=90, alpha_quality=100, method=4)   # как _display Картари и Рипы 1677: 90, альфа без потерь (method=6 — в 75 раз дольше ради 4% размера)
             t = d.copy(); t.thumbnail((240, 360), Image.LANCZOS); t.save(OUT + "thumb/%s_t.webp" % name, quality=55, method=6)
             eng.append(dict(rec_eng, size=list(c.size)))
