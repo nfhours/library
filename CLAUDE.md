@@ -2,6 +2,27 @@
 
 ## Метки отката
 
+### backup-before-smooth2
+
+Состояние `main` перед доработкой переходов (место под картинки, картинки первого экрана, плашка меню, варианты фона `?bg=`; app.js v286). Метки есть локально и в `origin`: `nfhours/library` = `2efa0bc3`, `nfhours/ripa-1603` = `70c8e0d` (данные не менялись).
+
+Каждый пункт — отдельный коммит, откатывается новым коммитом (проверено во временной копии: каждый по отдельности и все сразу). После отката версию поднять (в примере 288; если занята — следующую).
+
+```sh
+# в клоне nfhours/library на ветке main. Выбрать одну строку revert:
+git fetch origin --tags
+git revert --no-commit 2e288bac                                      # только варианты фона ?bg=1|2|3
+# git revert --no-commit cd07a259                                    # только плашка меню (снова проявляется из прозрачной)
+# git revert --no-commit c23a4612                                    # только ожидание картинок первого экрана
+# git revert --no-commit a249d550                                    # только место под картинки
+# git revert --no-commit 2e288bac cd07a259 c23a4612 a249d550         # всё сразу
+sed -i '' 's/app.js?v=[0-9]*/app.js?v=288/' index.html
+sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "288"/' app.js
+git add index.html app.js && git commit -m "Откат: доработка переходов" && git push origin main
+```
+
+Проверка: `curl -s https://library.94hours.com/index.html | grep -o 'app.js?v=[0-9]*'` (в метке `v=286`, после выкладки `v=287`).
+
 ### backup-before-smooth
 
 Состояние `main` обоих репозиториев перед тремя правками: гравюра `0122_1` (r137), меню при переходах, мягкие переходы (app.js v285). Метки есть локально и в `origin`: `nfhours/library` = `97e90413`, `nfhours/ripa-1603` = `1e253ac`.
