@@ -2317,3 +2317,19 @@ button.ic-gro-nv:disabled{opacity:.35}
 .ic .ic-stack.ic-stack-pin{position:fixed;top:0;left:0;right:0}
 .ic .ic-stack.ic-stack-flow.ic-stack-pin{display:block;position:fixed;top:0;left:0;right:0;z-index:10}
 .ic .ic-stack.ic-stack-pin .ic-mot-rwrap{position:relative;top:auto}
+
+/* ---------- мягкие переходы между страницами (app.js: present) ---------- */
+/* старая страница растворяется в новой; бумага и меню неподвижны, без сдвигов и масштаба */
+html.ic-vt:not(.ic-vt-flat) .ic-stack.ic-stack-pin{view-transition-name:ic-menu}
+html.ic-vt::view-transition{pointer-events:none}
+html.ic-vt::view-transition-group(*){animation:none}
+html.ic-vt::view-transition-old(*),html.ic-vt::view-transition-new(*){animation-duration:.25s;animation-timing-function:ease}
+.ic img.ic-fade-img.ic-img-now{transition:none}
+/* после первого перехода страницы не проявляются с пустого кадра; без View Transitions — проявление не с нуля */
+html.ic-navd .ic .ic-wrap{animation:none}
+@media (prefers-reduced-motion:no-preference){
+  @keyframes ic-soft-in{from{opacity:.35}to{opacity:1}}
+  @keyframes ic-menu-in{from{opacity:0}to{opacity:1}}
+  html.ic-navd.ic-navfade .ic .ic-wrap:not(.ic-lib):not(.ic-mot){animation:ic-soft-in .25s ease}
+  html.ic-menu-in:not(.ic-vt) .ic .ic-stack-pin{animation:ic-menu-in .25s ease}
+}
