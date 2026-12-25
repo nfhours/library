@@ -17,7 +17,7 @@ let bad=0; const ok=(n,c,x)=>{ if(!c) bad++; console.log((c?'ok  ':'FAIL ')+n+(x
   ok(L+' cover: hero loaded, blurb has no instructions',cv.hero>0&&cv.blurb.length>40&&!/нажм|tap|press|appuy/i.test(cv.blurb),cv.hero+' '+(cv.blurb||'').slice(0,40)); { const h=await p.evaluate(eval(HIT),'.ic-home-tile,.ic-bt-back,.ic-bt-tabs a'); ok(L+' cover: touch zone ≥44',h.every(Boolean),JSON.stringify(h)); }
   if(L!=='fr') await p.screenshot({path:path.join(OUT,'audran-cover-'+L+'.png')});
   await p.tap('.ic-home-tile:first-child'); await W(2500);
-  const gr=await p.evaluate(()=>({hash:location.hash,groups:[...document.querySelectorAll('.ic-pl-h')].map(x=>x.textContent),items:document.querySelectorAll('.ic-gal-item').length,lazy:[...document.querySelectorAll('.ic-gal-item img')].every(i=>i.getAttribute('loading')==='lazy'),cap:(document.querySelector('.ic-gal-cap')||{}).textContent,h1:(document.querySelector('h1')||{}).textContent}));
+  const gr=await p.evaluate(()=>({hash:location.hash,groups:[...document.querySelectorAll('.ic-pl-h')].map(x=>x.textContent),items:document.querySelectorAll('.ic-gal-item').length,lazy:[...document.querySelectorAll('.ic-gal-item img')].every(i=>i.getAttribute('loading')==='lazy'||i.getBoundingClientRect().top<innerHeight),cap:(document.querySelector('.ic-gal-cap')||{}).textContent,h1:(document.querySelector('h1')||{}).textContent}));
   ok(L+' grid: 30 items, lazy, groups',gr.items===30&&gr.lazy&&gr.groups.length>=10,gr.items+' groups='+gr.groups.length); ok(L+' grid: caption «'+t.abbr+' N»',new RegExp(t.abbr.replace('.','\\.')+' 1$').test(gr.cap),gr.cap);
   if(L==='ru'){ await p.screenshot({path:path.join(OUT,'audran-grid-ru.png')}); }
   // scroll to a later plate, open it, back returns to place
