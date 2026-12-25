@@ -653,11 +653,6 @@
   // фона html, и переключение по прокрутке заставляло панель мигать; при отскоке с разгона класс, поставленный позже, давал светлые кадры.
   // Единственное исключение — поворот экрана (orientationchange, resize с изменением ширины; смена одной высоты не считается): на ≈400 мс
   // фон снимается, чтобы при перерисовке Safari на iPad не было тёмных пятен, затем возвращается.
-  // ?bg=3 (index.html): фактура нижнего слоя продолжает страницу — нужна её высота
-  if(document.documentElement.getAttribute("data-bg") === "3" && window.ResizeObserver){
-    var bgT = 0, bgH = function(){ document.documentElement.style.setProperty("--bg-h", document.documentElement.scrollHeight+"px"); };
-    new ResizeObserver(function(){ bgH(); clearTimeout(bgT); bgT = setTimeout(bgH, 400); }).observe(root);   // второй раз — когда меню и шторки встали на место
-  }
   function flowSync(){
     var want = flowActive && !flowHold, h = document.documentElement;
     if(h.classList.contains("ic-flow-page") !== want) h.classList.toggle("ic-flow-page", want);
