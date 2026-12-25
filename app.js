@@ -51,14 +51,15 @@
   }
   // present — замена содержимого: меню закреплено, старая страница растворяется в новой (View Transitions; без них — мягкое проявление не с нуля).
   function present(update, animate){
-    var de = document.documentElement;
+    var de = document.documentElement, left = Math.max(0, 300 - (performance.now() - navAt));   // остаток от общих 300 мс ожидания
+    if(holdStop) holdStop();
     pinBegin();
     function run(){ update(); imgsReady(); pinApply(); swapAt = performance.now(); }
     var reduced = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
-    if(!SOFT_NAV || !animate || reduced || document.hidden){ run(); pinSettle(); return; }
+    if(!SOFT_NAV || !animate || reduced || document.hidden){ run(); firstMark(firstScreen()); pinSettle(); return; }
     de.classList.add("ic-navd");
     if(!document.startViewTransition){
-      de.classList.add("ic-navfade"); run(); pinSettle();
+      de.classList.add("ic-navfade"); run(); firstMark(firstScreen()); pinSettle();
       var seq0 = navSeq; setTimeout(function(){ if(seq0 === navSeq) de.classList.remove("ic-navfade"); }, 300);
       return;
     }
@@ -69,7 +70,7 @@
     var flat = !!(st && st.classList.contains("ic-stack-flow") && window.scrollY > 1) || ((to.motifs || !to.slug) && namesUi.pos[location.hash] > 1);
     de.classList.toggle("ic-vt-flat", !!flat);
     de.classList.add("ic-vt");
-    vt = vtNow = document.startViewTransition(function(){ if(seq === navSeq) run(); });
+    vt = vtNow = document.startViewTransition(function(){ if(seq !== navSeq) return; run(); return firstHold(left); });
     function end(){ if(vtNow !== vt) return; vtNow = null; de.classList.remove("ic-vt", "ic-vt-flat"); pinSettle(); }
     vt.finished.then(end, end);
     vt.ready.catch(function(){});
@@ -81,6 +82,7 @@
   window.addEventListener("pointerdown", function(e){
     if(!vtNow) return;
     if(e.target === document.documentElement) lostDown = performance.now();
+    if(holdStop) holdStop();
     vtNow.skipTransition();
   }, {capture:true, passive:true});
   window.addEventListener("click", function(e){
@@ -94,6 +96,49 @@
     }); }
     if(vtNow) vtNow.finished.then(again, again); else again();
   }, true);
+  // ---------- картинки первого экрана ----------
+  // Новая страница показывается, когда видимые на экране картинки загружены и декодированы: в переходе (View Transition) старая страница остаётся
+  // на экране, пока не готовы, но не дольше остатка от 300 мс. Не успела — место под неё есть (whAttr), она мягко проявляется.
+  // Без перехода (кнопки браузера, жест Safari) старую страницу держать нельзя — картинки из кэша рисуются в первом же кадре (decoding=sync, без lazy).
+  var navAt = -1e9, holdStop = null, imgKeep = [];
+  function onScreen(){
+    var l = root.querySelectorAll("img"), H = window.innerHeight, out = [], below = 0;
+    for(var i = 0; i < l.length && below < 30; i++){
+      var im = l[i], q; if(!im.getAttribute("src") || im.closest(".ic-pane-off")) continue;
+      q = im.getBoundingClientRect();
+      if(q.top >= H){ below++; continue; }
+      if(q.bottom < 0 || !im.getClientRects().length) continue;
+      out.push(im);
+    }
+    return out;
+  }
+  function firstScreen(){
+    var l = onScreen();
+    l.forEach(function(im){ im.decoding = "sync"; if(im.getAttribute("loading") === "lazy") im.loading = "eager"; });
+    return l;
+  }
+  function imgDone(im){ return im.complete && im.naturalWidth > 0; }
+  function firstMark(l){
+    l.forEach(function(im){ if(!imgDone(im) && !imgSeen[im.src] && !im.complete) im.classList.add("ic-fade-img"); });   // не успела — проявится
+    imgsReady();
+  }
+  function firstHold(ms){
+    var l = firstScreen();
+    if(!l.length || !l[0].decode) { firstMark(l); return; }
+    return new Promise(function(res){
+      var tm = setTimeout(fin, ms), over = false;
+      function fin(){ if(over) return; over = true; clearTimeout(tm); if(holdStop === fin) holdStop = null; firstMark(l); res(); }
+      holdStop = fin;
+      Promise.all(l.map(function(im){ return im.decode().catch(function(){}); })).then(fin);
+    });
+  }
+  // уходя со страницы, придержать в памяти картинки её экрана: возврат на неё рисует их сразу
+  function keepScreen(){
+    onScreen().forEach(function(im){
+      if(!imgDone(im) || imgKeep.some(function(k){ return k.src === im.src; })) return;
+      var k = new Image(); k.src = im.src; imgKeep.push(k); if(imgKeep.length > 80) imgKeep.shift();
+    });
+  }
   // уже загруженная гравюра не проявляется второй раз
   var imgSeen = {};
   document.addEventListener("load", function(e){ var el = e.target; if(el && el.tagName === "IMG") imgSeen[el.src] = 1; }, true);
@@ -1015,6 +1060,7 @@
       w.forEach(function(x){ if(x.silent) x.cb(book); });
       var last = w.filter(function(x){ return !x.silent && x.gen === renderGen && x.seq === navSeq; }).pop();   // брошенную страницу не строить
       if(!last) return;
+      navAt = performance.now();   // экран загрузки -> страница: свои 300 мс
       if(navSeq) present(function(){ last.cb(book); }, true); else last.cb(book);   // первая загрузка сайта — не переход между страницами
     }
 
@@ -1444,6 +1490,7 @@
     var oldHash = "#"+(e.oldURL.split("#")[1]||"");
     namesUi.pos[oldHash] = window.scrollY;
     cameFromHash = oldHash;
+    keepScreen();
     // Откуда пришли: «назад» (history.back, кнопка браузера, уголок) или новым
     // переходом по ссылке. Каждой записи истории при первом заходе ставим
     // возрастающий номер в history.state; переход к записи с меньшим номером —
@@ -1479,6 +1526,7 @@
   // старая страница остаётся, пока новая не готова, но не дольше 300 мс — дальше обычный экран загрузки
   function navigate(back, animate){
     var seq = ++navSeq, done = false, timer = 0;
+    navAt = performance.now();
     pinBegin();
     function go(){
       if(done || seq !== navSeq) return; done = true; clearTimeout(timer);
