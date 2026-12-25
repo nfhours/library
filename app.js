@@ -40,7 +40,7 @@
     if(!PIN_MENU) return;
     pinN++; pinOn = true;
     var st = pinStack(); if(!st || st.classList.contains("ic-stack-pin")) return;
-    // спрятанное прокруткой меню не выскакивает рывком: старое не закрепляется, новое проявляется (app.css, ic-menu-in)
+    // спрятанное прокруткой меню не выскакивает рывком: старое не закрепляется, у нового плашка сразу непрозрачна, проявляются надписи (app.css, ic-menu-in)
     if(st.classList.contains("ic-stack-hidden") || (st.classList.contains("ic-stack-flow") && window.scrollY > 1)){ if(!document.startViewTransition) document.documentElement.classList.add("ic-menu-in"); return; }
     pinApply();
   }
@@ -64,10 +64,11 @@
       return;
     }
     var seq = navSeq, vt;
-    // прокрученные главная и «Мотивы» (меню там уехало, наверху только строка разделов): меню не выделяется в отдельный слой, а растворяется
+    // переход НА прокрученные главную и «Мотивы» (меню там уехало, наверху только строка разделов): меню не выделяется в отдельный слой, а растворяется
     // вместе со страницей — тёмное переходит в тёмное. С отдельным слоем WebKit не рисует снимок прилипшей строки и на её месте видна бумага.
-    var st = pinStack(), to = parseHash();
-    var flat = !!(st && st.classList.contains("ic-stack-flow") && window.scrollY > 1) || ((to.motifs || !to.slug) && namesUi.pos[location.hash] > 1);
+    // Переход ОТТУДА — с отдельным слоем: у него с первого кадра непрозрачная плашка (app.css), под меню ничего не просвечивает.
+    var to = parseHash();
+    var flat = (to.motifs || !to.slug) && namesUi.pos[location.hash] > 1;
     de.classList.toggle("ic-vt-flat", !!flat);
     de.classList.add("ic-vt");
     vt = vtNow = document.startViewTransition(function(){ if(seq !== navSeq) return; run(); return firstHold(left); });

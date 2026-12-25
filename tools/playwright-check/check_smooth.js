@@ -7,6 +7,8 @@ let n=0,bad=0; const ok=(a,c,x)=>{ n++; if(!c){ bad++; console.log('FAIL '+a+' '
 // сценарии: [имя, начальный адрес, [[что, действие, ожидаемый адрес]]]; перед каждым шагом страница прокручивается вниз
 const R=[
  ['меню спрятано прокруткой — статья','#/ripa1603/list',[['в статью','@row',/ripa1603\/r\d+/,'hidden']]],
+ ['меню спрятано прокруткой — главная — книга','#/',[['в книгу','.ic-lib-row[data-slug="cartari"]',/cartari/,'hidden']]],
+ ['меню спрятано прокруткой — «Мотивы» — статья','#/motifs/all/wreath',[['в статью','@gal',/ripa1603\/r\d+|iconologie\/p|cartari\/plate/,'hidden']]],
  ['обложка — «Гравюры» — обложка','#/ripa1603',[['в «Гравюры»','.ic-bt-tabs a[href$="/plates"]',/ripa1603\/plates/],['на обложку','.ic-bt-back',/ripa1603\/?$/]]],
  ['список — статья — назад','#/ripa1603/list',[['в статью','@row',/ripa1603\/r\d+/],['назад','.ic-bt-back',/ripa1603\/list/]]],
  ['статья — следующая','#/ripa1603/r100',[['следующая','@next',/ripa1603\/r101/]]],
@@ -19,6 +21,7 @@ async function act(p,sel,before){
   const pt=await p.evaluate(sel=>{ const vis=e=>{ const r=e.getBoundingClientRect(); return r.width>0&&r.top>=(document.querySelector('.ic-stack')||document.querySelector('.back-bar')).getBoundingClientRect().bottom-1&&r.bottom<=innerHeight; };
     let el;
     if(sel==='@row') el=[...document.querySelectorAll('.ic-row-item')].find(vis);
+    else if(sel==='@gal') el=[...document.querySelectorAll('.ic-gal-item')].find(vis);
     else if(sel==='@next') el=document.querySelector('[data-nav="next"]');
     else el=document.querySelector(sel);
     if(!el) return null;
@@ -52,8 +55,8 @@ const meanRow=(f,fw,y,x0,x1)=>{ let s=0; for(let x=x0;x<x1;x++) s+=f[y*fw+x]; re
          await p.evaluate(()=>{ window.__m=document.createElement('div'); __m.style.cssText='position:fixed;left:0;bottom:0;width:100%;height:24px;background:#000;z-index:99'; document.body.appendChild(__m); }); await W(200);   // метка: с неё считать кадры перехода
          await p.evaluate(()=>__m.remove()); await W(100); }); ok(tag+' '+name+': '+what+' — элемент есть',hit,sel); await W(1500);
        const h2=await p.evaluate(()=>location.hash); ok(tag+' '+name+': '+what+' — адрес',hash.test(h2),h2); marks.push([what,y0]);
-       const left=await p.evaluate(()=>({pin:!!document.querySelector('.ic-stack-pin'),pad:document.getElementById('iconologie').style.paddingTop,cls:document.documentElement.className}));
-       ok(tag+' '+name+': '+what+' — после перехода ничего не осталось',!left.pin&&!left.pad&&!/ic-vt|ic-menu-in/.test(left.cls),left); }
+       const left=await p.evaluate(()=>({mh:Math.round((document.querySelector('.ic-stack:not(.ic-stack-flow)')||document.querySelector('.back-bar')).getBoundingClientRect().height),pin:!!document.querySelector('.ic-stack-pin'),pad:document.getElementById('iconologie').style.paddingTop,cls:document.documentElement.className}));
+       marks[marks.length-1].push(left.mh); ok(tag+' '+name+': '+what+' — после перехода ничего не осталось',!left.pin&&!left.pad&&!/ic-vt|ic-menu-in/.test(left.cls),left); }
      ok(tag+' '+name+': нет ошибок',!errs.length,errs.slice(0,2));
      const v=p.video(); await c.close(); const file=await v.path(); const {out,fw,fh}=frames(file,w,h);
      // переходы — от исчезновения метки (чёрная полоса внизу) и 1 с (25 кадров)
@@ -66,8 +69,11 @@ const meanRow=(f,fw,y,x0,x1)=>{ let s=0; for(let x=x0;x<x1;x++) s+=f[y*fw+x]; re
          const v=[2,barRows-3].map(y=>[meanRow(f,fw,y,0,5),meanRow(f,fw,y,fw-5,fw)].map(Math.round)); if(v.flat().some(x=>x>=70)) badMenu.push([i-s,v.flat().join('/')]);
          // содержимое ниже меню не пустое: есть тёмные пиксели
          let ink=0; for(let y=70;y<fh-20;y+=2) for(let x=4;x<fw-4;x+=2) if(f[y*fw+x]<150) ink++; if(ink<60) empty.push([i-s,ink]); }
-       if(name.startsWith('меню спрятано')){ // меню проявляется один раз и больше не гаснет
-         const first=badMenu.length?badMenu[badMenu.length-1][0]:-1; badMenu.splice(0,badMenu.length,...badMenu.filter(b=>b[0]>12)); }
+       if(name.startsWith('меню спрятано')){ 
+         // плашка появляется целиком за один кадр по всей высоте нового меню: полутонов (просвечивает) нет, после появления не гаснет
+         const mh=marks[k][2], sq=[]; for(let i=s;i<Math.min(out.length,s+32);i++) sq.push(Math.max(meanRow(out[i],fw,(mh-6)>>1,0,3),meanRow(out[i],fw,(mh-6)>>1,fw-3,fw))|0); const first=sq.findIndex(v=>v<34);
+         ok(tag+' '+name+': '+marks[k][0]+' — плашка меню непрозрачна с первого кадра',mh>60&&first>=0&&sq.slice(first).every(v=>v<34)&&sq.slice(0,first).every(v=>v>190||v<34),[mh,sq.slice(0,16)]);
+         badMenu.length=0; }
        ok(tag+' '+name+': '+marks[k][0]+' (с прокрутки '+Math.round(marks[k][1])+') — меню в каждом кадре',!badMenu.length,badMenu.slice(0,5));
        ok(tag+' '+name+': '+marks[k][0]+' — пустых кадров нет',!empty.length,empty.slice(0,5)); });
      if(KEEP){ fs.mkdirSync(KEEP,{recursive:true}); fs.copyFileSync(file,path.join(KEEP,tag+'-'+R.findIndex(r=>r[0]===name)+'.webm')); }

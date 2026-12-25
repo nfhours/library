@@ -2323,6 +2323,8 @@ button.ic-gro-nv:disabled{opacity:.35}
 html.ic-vt:not(.ic-vt-flat) .ic-stack.ic-stack-pin{view-transition-name:ic-menu}
 html.ic-vt::view-transition{pointer-events:none}
 html.ic-vt::view-transition-group(*){animation:none}
+/* плашка меню непрозрачна с первого кадра: если старого меню не было (спрятано прокруткой), проявляются только надписи */
+html.ic-vt::view-transition-group(ic-menu){background:#16130f}
 html.ic-vt::view-transition-old(*),html.ic-vt::view-transition-new(*){animation-duration:.25s;animation-timing-function:ease}
 .ic img.ic-fade-img.ic-img-now{transition:none}
 /* после первого перехода страницы не проявляются с пустого кадра; без View Transitions — проявление не с нуля */
@@ -2331,7 +2333,8 @@ html.ic-navd .ic .ic-wrap{animation:none}
   @keyframes ic-soft-in{from{opacity:.35}to{opacity:1}}
   @keyframes ic-menu-in{from{opacity:0}to{opacity:1}}
   html.ic-navd.ic-navfade .ic .ic-wrap:not(.ic-lib):not(.ic-mot){animation:ic-soft-in .25s ease}
-  html.ic-menu-in:not(.ic-vt) .ic .ic-stack-pin{animation:ic-menu-in .25s ease}
+  html.ic-menu-in:not(.ic-vt) .ic .ic-stack-pin{background:#16130f}
+  html.ic-menu-in:not(.ic-vt) .ic .ic-stack-pin>*{animation:ic-menu-in .25s ease}
 }
 
 /* ---------- место под картинки до загрузки (app.js: whAttr) ---------- */
