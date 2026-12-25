@@ -249,6 +249,8 @@
     document.addEventListener("load", function(e){
       var el = e.target;
       if(el && el.tagName==="IMG" && el.classList && el.classList.contains("ic-fade-img")) el.classList.add("ic-img-in");
+      // прямой заход на эмблему Альчато: подгонка текста шла без стилей — повторить, как только пришли стили и шрифты (раньше ждала fonts.ready, в Safari это вместе с гравюрой)
+      if(el && el.tagName==="LINK" && root.querySelector(".ic-alc-fld")) requestAnimationFrame(alcFitAll);
     }, true);
   }
 
@@ -901,10 +903,34 @@
 
   function loadLibrary(cb){
     if(library){ cb(library); return; }
-    fetch(BASE+"library.json",{cache:"no-cache"}).then(function(r){ if(!r.ok) throw 0; return r.json(); })
-      .then(function(d){ library = d.books || []; cb(library); })
-      .catch(function(){ library = []; cb(library); });
+    var sz = fetch(BASE+"books/_lib/img_sizes.json?v="+APP_VER).then(function(r){ return r.ok ? r.json() : {}; }).then(function(d){ imgSizes = d; }).catch(function(){});
+    // размеры нужны до первой отрисовки; не пришли за 1,5 с — страница строится без них
+    var szReady = Promise.race([sz, new Promise(function(f){ setTimeout(f, 1500); })]);
+    fetch(BASE+"library.json",{cache:"no-cache"}).then(function(r){ if(!r.ok) throw 0; return r.json(); }).catch(function(){ return {}; })
+      .then(function(d){ return szReady.then(function(){ library = d.books || []; cb(library); }); });
   }
+  // ---------- место под картинки ----------
+  // Размеры файлов всех книг — books/_lib/img_sizes.json (tools/build_img_sizes.py). whAttr(src) — атрибуты для <img>: до загрузки картинка занимает
+  // ровно то место, что и после (app.css, img[data-wh]); после загрузки пометка снимается, и страница в покое — та же, что без неё.
+  var imgSizes = {};
+  function whOf(src){
+    var slug = null, rel = "", m = /(?:^|\/)books\/([a-z0-9_-]+)\/(.*)$/.exec(src);
+    if(m){ slug = m[1]; rel = m[2]; }
+    else Object.keys(books).some(function(k){
+      var b = books[k]; if(!b || !b.meta) return false;
+      return [bookBase(b), b.meta.heavy].some(function(d){ if(!d || src.indexOf(d) !== 0) return false; slug = k; rel = src.slice(d.length).replace(/^\//, ""); return true; });
+    });
+    var i = rel.lastIndexOf("/")+1, d = slug && imgSizes[slug] && imgSizes[slug][rel.slice(0, i)];
+    return (d && d[rel.slice(i).replace(/\.[a-z]+$/i, "")]) || null;
+  }
+  function whAttr(src, size){
+    var z = size || whOf(src); if(!z) return "";
+    return ' width="'+z[0]+'" height="'+z[1]+'" data-wh style="--iw:'+z[0]+'px;--ir:'+(z[0]/z[1])+'"';
+  }
+  document.addEventListener("load", function(e){
+    var el = e.target; if(!el || el.tagName !== "IMG" || !el.hasAttribute("data-wh")) return;
+    el.removeAttribute("data-wh"); el.style.removeProperty("--iw"); el.style.removeProperty("--ir"); if(!el.getAttribute("style")) el.removeAttribute("style");
+  }, true);
 
   // Экран загрузки (до того, как книга дошла с сервера — book.json/
   // entries.json/ornaments.json/engravings.json, и до loadChapters() для
@@ -2520,7 +2546,7 @@
     var desc = !wip && m.libDesc ? (m.libDesc[L] || m.libDesc.ru) : "";
     return '<li class="ic-lib-row'+(wip ? " ic-lib-wip" : "")+'" data-slug="'+esc(b.slug)+'"'+
         (wip ? ' aria-disabled="true"' : ' tabindex="0" role="link"'+(m.home && m.chapters ? ' data-home="1"' : ""))+'>'+
-      '<div class="ic-lib-thumb"><img src="'+esc(thumb)+'" alt="" decoding="async"></div>'+
+      '<div class="ic-lib-thumb"><img src="'+esc(thumb)+'"'+whAttr(thumb)+' alt="" decoding="async"></div>'+
       '<div class="ic-lib-txt">'+
         (orig ? '<span class="ic-lib-orig">'+esc(orig)+'</span>' : "")+
         '<h2 class="ic-lib-title">'+esc(title)+'</h2>'+
@@ -2993,7 +3019,7 @@
             '<p class="ic-home-ed"><span>'+esc(RIPA_COVER.edition[L]||RIPA_COVER.edition.ru)+'</span></p>'+
           '</div>'+
           '<nav class="ic-home-tiles" aria-label="'+esc(t("hmNavLabel"))+'">'+secs.join("")+'</nav>'+
-          (hero ? '<figure class="ic-home-fig"><div class="ic-fig ic-fig-eng" data-src="'+esc(hero)+'"><img class="ic-eng-display" src="'+esc(hero)+'" alt="'+esc(t("engravingAlt",{title:bt(book.meta.title)}))+'"></div></figure>' : "")+
+          (hero ? '<figure class="ic-home-fig"><div class="ic-fig ic-fig-eng" data-src="'+esc(hero)+'"><img class="ic-eng-display" src="'+esc(hero)+'"'+whAttr(hero)+' alt="'+esc(t("engravingAlt",{title:bt(book.meta.title)}))+'"></div></figure>' : "")+
           (book.meta.subtitleMore || book.meta.subtitleDraft
             // Рипа 1603: «О книге» в несколько абзацев с пометкой «черновик» — одним блоком в той же области сетки
             ? '<div class="ic-home-blurb ic-home-about">'+(book.meta.subtitleDraft ? '<p class="ic-home-draft">'+esc(bt(book.meta.subtitleDraft))+'</p>' : "")+
@@ -3083,7 +3109,7 @@
       if(alc){
         var th = alcThumbSrc(book, it), tw = book.alc.thumbs[it.id];
         return '<li class="ic-row-item ic-alc-row" tabindex="0" role="link" data-id="'+it.id+'" data-anchor="'+it.id+'">'+
-          '<span class="ic-alc-th">'+(th ? '<img loading="lazy" decoding="async" src="'+esc(th)+'" width="'+tw[0]+'" height="'+tw[1]+'" alt="">' : "")+'</span>'+
+          '<span class="ic-alc-th">'+(th ? '<img loading="lazy" decoding="async" src="'+esc(th)+'"'+whAttr(th, tw)+' alt="">' : "")+'</span>'+
           '<span class="ic-rp-t"><span class="ic-tv-ru">'+(r ? hfMark(ttl, r.sp[0]) : esc(ttl))+'</span>'+
             (it.fr ? '<span class="ic-alc-rla" lang="la">'+(r ? hfMark(it.fr, r.sp[1]) : esc(it.fr))+'</span>' : "")+(r && r.cap >= 0 ? hfCaption(f[r.cap], r.sp[r.cap]) : "")+'</span>'+
           '<span class="ic-rp-pg">'+esc(alcPageLbl(it))+'</span></li>';
@@ -3603,7 +3629,7 @@
       '<div class="ic-ch-outer"><div class="ic-wrap ic-rp ic-rp-gro"><div class="ic-top-row">'+langSwitch()+'</div>'+
         '<header class="ic-head"><p class="ic-kicker">'+esc(partLabel(book, P.part))+'</p><h1 class="ic-h-fr">'+esc(title)+'</h1></header>'+
         introHtml+
-        '<div class="ic-plate-wrap"><img class="ic-fade-img" src="'+esc(src)+'" alt="">'+hotspots+'</div>'+
+        '<div class="ic-plate-wrap"><img class="ic-fade-img" src="'+esc(src)+'"'+whAttr(src)+' alt="">'+hotspots+'</div>'+
         (cap ? '<p class="ic-plate-caption">'+esc(cap)+'</p>' : "")+
         '<div class="ic-seg ic-gro-seg" role="group">'+
           '<button type="button" class="ic-chip" data-view="list" aria-pressed="true">'+t("viewList")+'</button>'+
@@ -4418,7 +4444,7 @@
   function ripaPlace(book, it, gen){
     var wrap = root.querySelector(".ic-rp"); if(!wrap){ ripaHl = null; return; }
     wrap.style.visibility = "hidden";
-    var imgs = Array.prototype.slice.call(wrap.querySelectorAll(".ic-fig img")), left = imgs.length, done = false;
+    var imgs = Array.prototype.slice.call(wrap.querySelectorAll(".ic-fig img")).filter(function(im){ return !im.hasAttribute("data-wh"); }), left = imgs.length, done = false;
     function go(){
       if(done) return; done = true;
       if(gen !== renderGen) return;
@@ -4630,6 +4656,7 @@
       window.addEventListener("resize", function(){ cancelAnimationFrame(tm); tm = requestAnimationFrame(function(){ if(root.querySelector(".ic-alc-fld")) alcFitAll(); }); });
     }
     if(document.fonts && document.fonts.ready) document.fonts.ready.then(function(){ if(root.querySelector(".ic-alc-fld")) alcFitAll(); });
+    if(document.fonts && document.fonts.load) Promise.all(["italic 600 16px 'EB Garamond'", "600 16px 'EB Garamond'"].map(function(f){ return document.fonts.load(f, "АБВабвABCabc"); })).then(function(){ if(root.querySelector(".ic-alc-fld")) alcFitAll(); }, function(){});
   }
   function alcCardHtml(book, it){
     var A = book.alc, H = alcHeavy(book), tt = alcTrOf(it), la = A.la[it.id] || {lines:[]};
@@ -4680,19 +4707,19 @@
     // against auto-cropping the plate further.
     var eng = it.textOnly || alc ? null : engravingFor(book, it);
     var imgs = eng
-      ? '<figure class="ic-fig ic-fig-eng" data-src="'+esc(eng.display)+'"><img class="ic-fade-img ic-eng-display" loading="lazy" src="'+esc(eng.display)+'" alt="'+esc(t("engravingAlt",{title:titleOf(it)}))+'"></figure>'
+      ? '<figure class="ic-fig ic-fig-eng" data-src="'+esc(eng.display)+'"><img class="ic-fade-img ic-eng-display" loading="lazy" src="'+esc(eng.display)+'"'+whAttr(eng.display)+' alt="'+esc(t("engravingAlt",{title:titleOf(it)}))+'"></figure>'
       : (it.textOnly ? [] : (it.img||[])).map(function(src,k){
           // Iconologie: рядом с каждой картинкой <имя>.webp лежит <имя>_display.webp (бумага прозрачна,
           // тушь почти чёрная, мягкий край запечён в файл, как у Картари); показываем его,
           // по клику открывается полная картинка (<имя>.webp). Рипа 1603: по клику — тоже _display, на светлом фоне (zoomLightbox, как гравюры Картари).
           if((book.slug==="iconologie" || isR3(book)) && /\.(jpe?g|webp)$/i.test(src)){
             var disp = imgBase+src.replace(/\.(jpe?g|webp)$/i,"_display.webp");
-            return '<figure class="ic-fig ic-fig-eng" data-src="'+esc(isR3(book) ? disp : imgBase+src)+'"><img class="ic-eng-display" loading="lazy" src="'+esc(disp)+'" alt="'+esc(t("engravingAlt",{title:titleOf(it)}))+'">'+
+            return '<figure class="ic-fig ic-fig-eng" data-src="'+esc(isR3(book) ? disp : imgBase+src)+'"><img class="ic-eng-display" loading="lazy" src="'+esc(disp)+'"'+whAttr(disp)+' alt="'+esc(t("engravingAlt",{title:titleOf(it)}))+'">'+
               (it.img.length>1?'<figcaption>'+t("figOf",{k:k+1,n:it.img.length})+'</figcaption>':"")+'</figure>';
           }
           var full = aud ? imgBase+src.replace(/\.(jpe?g|webp)$/i,"_full.webp") : imgBase+src;
           // Одран: без анимации появления (картинка сразу на месте); размеры из данных резервируют место
-          var wh = aud && it.img_wh ? ' width="'+it.img_wh[0]+'" height="'+it.img_wh[1]+'"' : "";
+          var wh = whAttr(imgBase+src) || (aud && it.img_wh ? ' width="'+it.img_wh[0]+'" height="'+it.img_wh[1]+'"' : "");
           return '<figure class="ic-fig" data-src="'+esc(full)+'"><img class="'+(aud ? "" : "ic-fade-img")+'" loading="lazy" src="'+esc(imgBase+src)+'"'+wh+' alt="'+esc(t("engravingAlt",{title:titleOf(it)}))+'">'+
             (it.img.length>1?'<figcaption>'+t("figOf",{k:k+1,n:it.img.length})+'</figcaption>':"")+'</figure>';
         }).join("");
@@ -6077,7 +6104,7 @@
       // текстом под названием, тот же platePageStr, что у карточки гравюры.
       var gPg = platePageStr(g.page);
       return '<li><a class="ic-gal-item" href="'+esc(hrefFor(book, "plate/"+g.id))+'">'+
-        '<span class="ic-gal-img"><img loading="lazy" src="'+esc(engBase+"thumb/"+g.file+"_t.webp")+'"'+(g.w && g.h ? ' width="'+g.w+'" height="'+g.h+'"' : "")+' alt=""></span>'+
+        '<span class="ic-gal-img"><img loading="lazy" src="'+esc(engBase+"thumb/"+g.file+"_t.webp")+'"'+(whAttr(engBase+"thumb/"+g.file+"_t.webp") || (g.w && g.h ? ' width="'+g.w+'" height="'+g.h+'"' : ""))+' alt=""></span>'+
         '<span class="ic-gal-cap">'+esc(plTitle(chap, g))+(gPg ? '<small class="ic-gal-pg">'+esc(gPg)+'</small>' : "")+'</span></a></li>';
     }).join("")+'</ul>' : "";
     // Пункт 15 этого раунда: главу "catalogo-autori" книга (не ошибка данных
@@ -6612,7 +6639,7 @@
               '<p class="ic-home-ed">'+(h.editionShort ? '<span class="ic-ed-long">' : '<span>')+esc(bt(h.edition))+(h.addition ? ' · '+esc(bt(h.addition)) : "")+'</span>'+(h.editionShort ? '<span class="ic-ed-short">'+esc(bt(h.editionShort))+'</span>' : "")+'</p>'+
             '</div>'+
             '<nav class="ic-home-tiles" aria-label="'+esc(t("hmNavLabel"))+'">'+secs.join("")+'</nav>'+
-            (hero ? '<figure class="ic-home-fig"><div class="ic-fig ic-fig-eng" data-src="'+esc(hero)+'"><img class="ic-fade-img ic-eng-display" src="'+esc(hero)+'" alt="'+esc(t("engravingAlt",{title:bt(book.meta.title)}))+'"></div></figure>' : "")+
+            (hero ? '<figure class="ic-home-fig"><div class="ic-fig ic-fig-eng" data-src="'+esc(hero)+'"><img class="ic-fade-img ic-eng-display" src="'+esc(hero)+'"'+whAttr(hero)+' alt="'+esc(t("engravingAlt",{title:bt(book.meta.title)}))+'"></div></figure>' : "")+
             '<p class="ic-home-blurb">'+esc(bt(h.blurb))+'</p>'+
           '</header>'+
           // Пункт 4 этого раунда: маленькая виньетка-разделитель (dv,
@@ -6680,7 +6707,7 @@
         return '<h2 class="ic-pl-h">'+esc(chapTitle(c))+'</h2><ul class="ic-gal ic-gal-grid">'+byCh[c.slug].map(function(g){
           var thumb = engBase+"thumb/"+g.file+"_t.webp", gPg = platePageStr(g.page);
           return '<li><a class="ic-gal-item" href="'+esc(hrefFor(book, "plate/"+g.id))+'" data-id="'+esc(g.id)+'" data-chtitle="'+esc(chapTitle(c))+'">'+
-            '<span class="ic-gal-img"><img loading="lazy" src="'+esc(thumb)+'"'+(g.w && g.h ? ' width="'+g.w+'" height="'+g.h+'"' : "")+' alt=""></span>'+
+            '<span class="ic-gal-img"><img loading="lazy" src="'+esc(thumb)+'"'+(whAttr(thumb) || (g.w && g.h ? ' width="'+g.w+'" height="'+g.h+'"' : ""))+' alt=""></span>'+
             '<span class="ic-gal-cap">'+esc(plTitle(chap, g))+(gPg ? '<small class="ic-gal-pg">'+esc(gPg)+'</small>' : "")+'</span></a></li>';
         }).join("")+'</ul>';
       }).join("");
@@ -6841,7 +6868,7 @@
           '<div class="ic-top-row">'+langSwitch()+'</div>'+
           '<article class="ic-pc" data-id="'+esc(p.id)+'">'+
             '<figure class="ic-pc-fig"><div class="ic-fig ic-fig-eng" data-src="'+esc(src)+'"><img class="ic-fade-img ic-eng-display" src="'+esc(src)+'"'+
-              (p.w && p.h ? ' width="'+p.w+'" height="'+p.h+'"' : "")+' alt="'+esc(t("engravingAlt",{title:plName(p)}))+'"></div></figure>'+
+              (whAttr(src) || (p.w && p.h ? ' width="'+p.w+'" height="'+p.h+'"' : ""))+' alt="'+esc(t("engravingAlt",{title:plName(p)}))+'"></div></figure>'+
             '<div class="ic-pc-body">'+
               '<p class="ic-pc-count">'+esc(mctx ? mctx.name+", "+(mctx.idx+1)+" "+t("motOf")+" "+mctx.total : t("plCount",{k:idx+1, n:gal.length}))+'</p>'+
               '<h1 class="ic-pc-title">'+esc(plName(p))+'</h1>'+
@@ -6936,7 +6963,7 @@
       var src = pagesBase+scans[page];
       return '<div class="ic-scan">'+
         '<div class="ic-scan-frame" data-src="'+esc(src)+'">'+
-          '<img class="ic-fade-img" src="'+esc(src)+'" alt="'+esc(t("engravingAlt",{title:titleOf(it)}))+'">'+
+          '<img class="ic-fade-img" src="'+esc(src)+'"'+whAttr(src)+' alt="'+esc(t("engravingAlt",{title:titleOf(it)}))+'">'+
           '<button type="button" class="ic-scan-zoom" aria-label="'+esc(t("openFull"))+'">⤢</button>'+
         '</div>'+
         (scans.length>1?'<div class="ic-scan-nav">'+
@@ -7003,7 +7030,7 @@
      (так адрес вида #/grosson/pl1-3 попадает в нужное место таблицы). */
   function objectDetailHtml(book, it){
     var imgSrc = BASE+"books/"+book.slug+"/img/"+((it.img&&it.img[0])||"");
-    var imgHtml = it.img && it.img[0] ? '<img class="ic-obj-img ic-fade-img" src="'+esc(imgSrc)+'" alt="">' : "";
+    var imgHtml = it.img && it.img[0] ? '<img class="ic-obj-img ic-fade-img" src="'+esc(imgSrc)+'"'+whAttr(imgSrc)+' alt="">' : "";
     var fieldsHtml = "";
     if(book.meta.fields){
       Object.keys(book.meta.fields).forEach(function(key){
@@ -7233,7 +7260,7 @@
         '</div>'+
         '<header class="ic-head"><h1 class="ic-h-fr">'+esc(title)+'</h1></header>'+
         introHtml+
-        '<div class="ic-plate-wrap"><img class="ic-fade-img" src="'+esc(src)+'" alt="">'+hotspots+'</div>'+
+        '<div class="ic-plate-wrap"><img class="ic-fade-img" src="'+esc(src)+'"'+whAttr(src)+' alt="">'+hotspots+'</div>'+
         captionHtml+
         '<div class="ic-view-toggle" role="group">'+
           '<button type="button" class="ic-ov-b" data-view="list" aria-pressed="true">'+t("viewList")+'</button>'+

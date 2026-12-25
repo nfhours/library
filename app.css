@@ -2333,3 +2333,19 @@ html.ic-navd .ic .ic-wrap{animation:none}
   html.ic-navd.ic-navfade .ic .ic-wrap:not(.ic-lib):not(.ic-mot){animation:ic-soft-in .25s ease}
   html.ic-menu-in:not(.ic-vt) .ic .ic-stack-pin{animation:ic-menu-in .25s ease}
 }
+
+/* ---------- место под картинки до загрузки (app.js: whAttr) ---------- */
+/* Ширина картинки «width:auto» до загрузки неизвестна браузеру: считается из размеров файла (--iw — ширина, --ir — ширина/высота) и того же предела высоты,
+   что у загруженной. Пометка data-wh снимается при загрузке. Меняется max-height в правилах выше — поменять и здесь. */
+.ic .ic-home-fig img[data-wh]{width:min(var(--iw),calc(40vh * var(--ir)))}
+.ic .ic-pc-fig img[data-wh]{width:min(var(--iw),calc(56vh * var(--ir)))}
+@media (min-width:761px){
+  .ic .ic-home-fig img[data-wh]{width:var(--iw)}
+  .ic .ic-pc-fig img[data-wh]{width:min(var(--iw),calc(76vh * var(--ir)))}
+}
+.ic .ic-home-rp .ic-home-fig img[data-wh]{width:min(var(--iw),calc(var(--ic-vh,100vh) * .4 * var(--ir)))}
+.ic .ic-rp .ic-fig img[data-wh]{width:min(var(--iw),calc((var(--ic-svh,100svh) - var(--ic-stack-full,160px)) * .55 * var(--ir)))}
+.ic .ic-rp-aud .ic-fig img[data-wh]{width:min(var(--iw),calc(var(--ic-svh,100svh) * .7 * var(--ir)))}
+.ic .ic-alc-th img[data-wh]{width:min(var(--iw),52px,calc(52px * var(--ir)))}
+.ic-obj-img{width:auto;height:auto}   /* атрибуты width/height не меняют размер */
+.ic-obj-img[data-wh]{box-sizing:content-box;width:min(var(--iw),calc(40vh * var(--ir)))}

@@ -11,6 +11,7 @@
                  http://<этот сервер>/_ripa1603/, а /_ripa1603/… отдаётся из PATH (локальная копия
                  репозитория ripa-1603, ветка stage2-texts). Сам library.json на диске не меняется;
                  без флага сервер ничего не подменяет.
+--cache          заголовок Cache-Control: max-age=600, как у GitHub Pages (для проверок с возвратом на страницу).
 --overlay DIR    файлы из DIR отдаются вместо одноимённых файлов репозитория (например, прежние
                  app.js/app.css/index.html для снимков «до» при сравнении эталонов).
 """
@@ -25,6 +26,7 @@ def main():
     ap.add_argument("--port", type=int, default=8975)
     ap.add_argument("--ripa1603", default="")
     ap.add_argument("--overlay", default="")
+    ap.add_argument("--cache", action="store_true")
     a = ap.parse_args()
     ripa = os.path.abspath(os.path.expanduser(a.ripa1603)) if a.ripa1603 else ""
     overlay = os.path.abspath(os.path.expanduser(a.overlay)) if a.overlay else ""
@@ -42,7 +44,7 @@ def main():
             return super().translate_path(path)
 
         def end_headers(self):
-            self.send_header("Cache-Control", "no-store")
+            self.send_header("Cache-Control", "max-age=600" if a.cache else "no-store")
             super().end_headers()
 
         def do_GET(self):
