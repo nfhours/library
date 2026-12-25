@@ -15,6 +15,12 @@
 <meta name="theme-color" content="#16130f">
 <title>Library</title>
 <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&display=swap" rel="stylesheet">
+<script>
+/* Временно, до выбора владельца: варианты фона под нижней панелью Safari, ?bg=1|2|3 (HANDOFF, «Фон под нижней панелью»). Держится до закрытия вкладки, ?bg=0 — снять. */
+(function(){ var m = /[?&]bg=([0-3])(?!\d)/.exec(location.search), v = m && m[1];
+  try{ if(m) sessionStorage.setItem("ic-bg", v); else v = sessionStorage.getItem("ic-bg"); }catch(e){}
+  if(v && v !== "0") document.documentElement.setAttribute("data-bg", v); })();
+</script>
 <style>
   html,body{margin:0;background:#e9e6df}
   /* Фон под страницей — цвет шапки на ВСЕХ страницах, с первого кадра: при отскоке у верха и смене панелей Safari виден только он (HANDOFF, раздел 10).
@@ -22,6 +28,20 @@
      app.css, :where() — без веса, чтобы правило .ic{} из app.css его заменило. */
   html.ic-flow-bg,html.ic-flow-bg body{background:#16130f}
   :where(#iconologie){min-height:100vh;min-height:100lvh;background:#e9e6df}
+  /* Варианты фона ?bg= : сверху при отскоке цвет меню, снизу бумага. Без параметра не действуют. #dcd9ce — средний цвет бумаги с фактурой; фактура — та же,
+     что у .ic (app.css), от начала документа, поэтому продолжает страницу без шва. */
+  html[data-bg]{--tex-f:url(img/foxing_n.png);--tex-p:url(img/paper_n.jpg)}
+  html[data-bg]:has(.ic-home){--tex-f:none}   /* обложки — бумага без пятен (app.css, .ic:has(.ic-home)) */
+  html[data-bg]::view-transition{inset:0 0 -300px 0;background:#dcd9ce}
+  html[data-bg][data-bg] body{background:transparent}
+  /* 1: плитка вдвое выше документа, сдвинута на половину: выше начала — цвет меню, ниже конца — бумага */
+  html[data-bg="1"][data-bg]{background:linear-gradient(#16130f 50%,transparent 50%) 50% 50%/100% 200% repeat,var(--tex-f) 220px 140px/1400px repeat,var(--tex-p) 0 0/1024px repeat,#16130f}
+  /* 2: html и body — бумага; цвет меню — неподвижный слой под страницей, выступает за верхний край экрана */
+  html[data-bg="2"][data-bg]{background:var(--tex-f) 220px 140px/1400px repeat,var(--tex-p) 0 0/1024px repeat,#dcd9ce}
+  html[data-bg="2"]::before{content:"";position:fixed;z-index:-1;left:0;right:0;top:-300px;height:calc(300px + 50vh);background:#16130f;pointer-events:none}
+  /* 3: html остаётся цвета меню, как сейчас; бумага — неподвижный слой под страницей, выступает за нижний край экрана (--bg-h — высота страницы, app.js) */
+  html[data-bg="3"]::after{content:"";position:fixed;z-index:-1;left:0;right:0;bottom:-300px;height:700px;pointer-events:none;
+    background:var(--tex-f) 220px calc(540px - var(--bg-h,0px))/1400px repeat,var(--tex-p) 0 calc(400px - var(--bg-h,0px))/1024px repeat,#dcd9ce}
   /* Верхняя строка шапки — один в один как верхняя строка шапки 94hours.com (Header.astro, .r1): высота 37px на телефоне /
      61px от 900px, фон #16130f, поля 20px / 40px, слева вордмарк LIBRARY (16px / 18px высотой, как ANDREY STEPIN),
      справа RU / EN / FR (16px EB Garamond, разрядка .06em, кнопки 46×26 / 46×38, активная — плашка .12 с рамкой .3, радиус 8px).
