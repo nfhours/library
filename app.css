@@ -1619,7 +1619,7 @@ button.ic-tv-sheet-reset:active{transform:scale(.95)}
    html и body — цвет шапки (при отскоке и смене панелей Safari сверху виден только он). Бумагу с фактурой (foxing.png + paper.jpg, правило .ic{}
    в начале файла) постоянно несёт сам корневой контейнер #iconologie (min-height:100dvh) — одинаково с классом и без него и с остальными страницами,
    поэтому переключение класса не меняет ни пикселя видимой страницы. Фон корня здесь НЕ переопределяется. Отскок внизу — тёмный. */
-html.ic-flow-page,html.ic-flow-page body{background:#16130f}
+html.ic-flow-page:not([data-menu]),html.ic-flow-page:not([data-menu]) body{background:#16130f}
 
 /* Шторка «Содержание» (.ic-rb-sheet-toc): панель — flex-колонка из двух РОДНЫХ
    блоков без наложения: заголовок («Содержание / Закрыть», flex:none, не
@@ -2355,7 +2355,8 @@ html.ic-navd .ic .ic-wrap{animation:none}
 
 /* ---------- ?menu=1: уход и возврат меню (html[data-menu]; app.js, stackHide; HANDOFF, «Уход меню ?menu=1») ---------- */
 /* Движение ведёт app.js. На картинке LIBRARY не ставить opacity, filter, mask, will-change: на iOS она от этого пропадала — гасит плёнка над строкой. */
-html[data-menu] .ic-stack:not(.ic-stack-flow){transition:none}
+html[data-menu] .ic-stack:not(.ic-stack-flow){position:fixed;top:0;left:0;right:0;transition:none}   /* закреплено всегда; место под ним — padding-top корня (app.js, headPad) */
+html[data-menu] .ic-has-sv > .ic-stack:not(.ic-stack-flow){right:var(--pw)}   /* скан рядом с текстом */
 .ic-mv{position:absolute;left:0;right:0;top:0;z-index:11;overflow:hidden;pointer-events:none}
 .ic-mv-f{position:absolute;left:0;right:0;background:#16130f;opacity:0}
 .ic-mv-s{position:absolute;left:0;right:0;top:0;height:22px;background:linear-gradient(#16130f,rgba(22,19,15,0));opacity:0}
@@ -2367,3 +2368,4 @@ html[data-menu] .ic .ic-stack:not(.ic-stack-flow) .ic-rbar-findcell[data-ph]::be
 @media (max-width:460px){html[data-menu] .ic .ic-stack:not(.ic-stack-flow) .ic-rbar-findcell[data-ph]::before{letter-spacing:.045em}}
 html[data-menu] .ic .ic-stack:not(.ic-stack-flow) .ic-rbar-findcell[data-ph]:is(:focus-within,:has(input:not(:placeholder-shown)))::before{content:none}
 html[data-menu] .ic .ic-stack:not(.ic-stack-flow) .ic-rbar-findcell[data-ph] input::placeholder{color:transparent}
+@media (max-height:500px) and (orientation:landscape){html[data-menu] .ic-stack:not(.ic-stack-flow):has(.ic-rbar)::before{bottom:16px}}   /* 14px под строкой раздела — отступ, не меню */

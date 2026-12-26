@@ -15,7 +15,7 @@ const freeze=(p,t)=>p.evaluate(t=>{const st=document.getElementById('ic-stack');
  for(const bk of BOOKS){ const p=await c.newPage();const errs=[];p.on('pageerror',e=>{if(!/insecure/.test(e.message))errs.push(e.message);});
   const s=bk==='alciato'?'/list':bk==='grosson'||bk==='audran'?'/plates':bk==='cartari'?'/ch/saturno':'/list';
   await p.goto(BASE+'?menu=1&lang=en#/'+bk+s);await W(2200);const T=bk+s+' ';if(bk==='verrien'){ok('verrien открыта, без ошибок',await p.evaluate(()=>!!document.querySelector('.back-bar img')&&!!document.querySelector('.ic-wrap')&&!document.querySelector('.ic-mv'))&&!errs.length,errs);await p.close();continue;}let v=await V(p);const r0=v;ok(T+'меню на месте',v.bb===0&&!v.mv,v);
-  await roll(p,400);v=await V(p);ok(T+'ушло, следов нет',v.hid&&v.bb<0&&!v.mv&&(v.rb===null?v.bot<=0:Math.abs(v.rb)<.5),v);
+  await roll(p,400);v=await V(p);ok(T+'ушло, следов нет',v.hid&&v.bb<0&&!v.mv&&(v.rb===null?v.bot>40&&v.bot<60:Math.abs(v.rb)<.5),v);
   await roll(p,-80);v=await V(p);ok(T+'вернулось',!v.hid&&v.bb===0&&v.rb===r0.rb&&!v.mv,v);
   const b=await p.$('.ic-bt-search');if(b){await roll(p,300);await p.evaluate(()=>document.querySelector('.ic-bt-search').click());await W(900);v=await V(p);ok(T+'шторка открыта, меню показано',await p.evaluate(()=>{const e=document.querySelector('.ic-rb-sheet-open .ic-rb-sheet-panel');return (!!e&&e.getBoundingClientRect().height>30)||/search/.test(location.hash);})&&v.bb===0&&!v.mv,v);await p.keyboard.press('Escape');await W(600);}
   const y0=(await V(p)).y,h0=await p.evaluate(()=>location.hash);await p.evaluate(b=>{location.hash='#/'+b;},bk);await W(1300);v=await V(p);ok(T+'переход',v.y===0&&v.bb===0&&!v.mv,v);

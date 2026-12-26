@@ -9,7 +9,7 @@
   // у iOS Safari он относится к записи истории, и новая запись снова «auto».
   function ensureManual(){ try{ if(history.scrollRestoration !== "manual") history.scrollRestoration = "manual"; }catch(e){} }
   ensureManual();
-  var APP_VER = "289";
+  var APP_VER = "290";
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*$/, "") : "./";
   var root = document.getElementById("iconologie");
@@ -28,8 +28,9 @@
   }
   function mvMake(st, H){   // H — путь меню, px
     var bb = st.querySelector(":scope > .back-bar"), bt = document.getElementById("ic-booktabs");
-    var h1 = bb ? bb.offsetHeight : 0, h2 = bt ? bt.offsetHeight : 0, box = document.createElement("div");
-    if(st.querySelector(".ic-rbar")) h2 += 2;   // рамка вкладки стоит на самом краю: на дробном пикселе плёнка её не докрывала. Ниже — тёмный отступ строки раздела
+    // нет строки раздела — уходит только LIBRARY, вкладки остаются и не темнеют
+    var two = !!st.querySelector(".ic-rbar"), h1 = bb ? bb.offsetHeight : 0, h2 = bt && two ? bt.offsetHeight : 0, box = document.createElement("div");
+    if(two) h2 += 2;   // рамка вкладки стоит на самом краю: на дробном пикселе плёнка её не докрывала. Ниже — тёмный отступ строки раздела
     box.className = "ic-mv"; box.setAttribute("aria-hidden", "true"); box.style.height = (h1+h2)+"px";
     box.innerHTML = '<i class="ic-mv-f" style="top:0;height:'+h1+'px"></i><i class="ic-mv-f" style="top:'+h1+'px;height:'+h2+'px"></i><i class="ic-mv-s"></i>';
     st.appendChild(box);
@@ -43,14 +44,21 @@
       c[1].animate(kf(function(p){ return {opacity:lim((p*92-20)/38)}; }), o),
       c[2].animate(kf(function(p){ return {opacity:lim(Math.min(p, 1-p)*92/8), transform:"translateY("+(p*H).toFixed(3)+"px)"}; }), o)]};
   }
+  // stackPath — сколько меню уходит вверх: нижняя строка остаётся всегда. Есть строка раздела — уходят LIBRARY и вкладки; нет — только LIBRARY
+  // (с линией под ней: воздух над вкладками тот же, что над строкой раздела). Нечему оставаться — меню не уходит.
+  function stackPath(st){
+    var bb = st.querySelector(":scope > .back-bar"), bt = document.getElementById("ic-booktabs"), h = bb ? bb.offsetHeight : 0;
+    if(st.querySelector(".ic-rbar")) return h + (bt ? bt.offsetHeight : 0);
+    return bt ? h + bt.clientTop : 0;
+  }
   // stackHide — единственное место, где меню прячут и показывают. Класс ic-stack-hidden сразу означает, куда меню идёт (его читают другие части кода).
-  function stackHide(st, v){
+  function stackHide(st, v, from){   // from — с какого места начать (0…MV_MS), если меню уже было в пути
     var was = st.classList.contains("ic-stack-hidden");
     if(!MENU || st.classList.contains("ic-stack-flow") || v === was){ st.classList.toggle("ic-stack-hidden", v); return; }
     var still = !st.animate || !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
     if(mv && (still || mv.st !== st)) mvStop();
     if(still){ st.classList.toggle("ic-stack-hidden", v); return; }
-    var at = v ? 0 : MV_MS;
+    var at = from != null ? from : v ? 0 : MV_MS;
     if(mv) at = Math.max(0, Math.min(MV_MS, +mv.list[0].currentTime || 0));
     else {
       st.classList.add("ic-stack-hidden");   // путь — из того же правила, где меню стоит спрятанным
@@ -64,6 +72,98 @@
     // play() пускает все четыре с ближайшего кадра: долгая работа в этом же кадре (открытие шторки) ход не съедает
     mv.list.forEach(function(a){ a.pause(); a.playbackRate = v ? 1 : -1; a.currentTime = at; a.play(); });
     mv.list[0].onfinish = function(){ if(mv === cur && cur.list[0].playState === "finished") mvStop(); };
+  }
+  // ---------- спокойные переходы, ?menu=1 (HANDOFF, «Спокойные переходы») ----------
+  // Меню закреплено постоянно (app.css), место под ним — отступ корня. Содержимое заменяется, прокрутка ставится и проявление начинается в одной задаче,
+  // то есть в одном кадре. Ни View Transitions, ни временного закрепления меню здесь нет.
+  var padSt = null, padRO = MENU && window.ResizeObserver ? new ResizeObserver(function(){ headPad(); }) : null;
+  function headPad(){
+    if(!MENU) return;
+    var st = pinStack(), h = st && !st.classList.contains("ic-stack-flow") ? st.offsetHeight+"px" : "";
+    if(padRO && st !== padSt){ padRO.disconnect(); padSt = st; if(st) padRO.observe(st); }
+    if(root.style.paddingTop !== h) root.style.paddingTop = h;
+  }
+  // разметка страницы -> общий вид: первым всегда .ic-stack, вкладки и строка раздела — в нём (указатель, имена и карточка гравюры Картари держали их отдельно)
+  function calmShell(box){
+    var st = [].filter.call(box.children, function(e){ return e.classList.contains("ic-stack"); })[0];
+    if(!st){ st = document.createElement("div"); st.id = "ic-stack"; st.className = "ic-stack"; box.insertBefore(st, box.firstChild); }
+    [].slice.call(box.children).forEach(function(e){ if(e.classList.contains("ic-booktabs")) st.appendChild(e); });
+    var rb = box.querySelector(":scope > .ic-ch-outer > .ic-rbar");
+    if(rb){ var w = document.createElement("div"); w.className = "ic-ch-outer ic-ch-outer-bar"; w.appendChild(rb); st.appendChild(w); }
+  }
+  // меню перед заменой содержимого: null — на месте; число — спрятано или в пути (место хода)
+  function calmWas(){
+    var st = MENU ? pinStack() : null; if(!st) return null;
+    if(st.classList.contains("ic-stack-flow")){ var bb = st.querySelector(":scope > .back-bar"); return bb && bb.getBoundingClientRect().bottom <= 0 ? MV_MS : null; }
+    if(mv && mv.st === st) return Math.max(0, Math.min(MV_MS, +mv.list[0].currentTime || 0));
+    return st.classList.contains("ic-stack-hidden") ? MV_MS : null;
+  }
+  // меню было спрятано — на новой странице оно выезжает обычным возвратом
+  function calmReturn(at){
+    var st = pinStack(); if(at == null || !st || st.classList.contains("ic-stack-flow")) return;
+    var h = stackPath(st); if(!(h > 0)) return;
+    st.style.setProperty("--ic-stack-hide", h+"px"); st.classList.add("ic-stack-hidden");
+    stackHide(st, false, at);
+  }
+  var FADE_MS = 150, fades = [];
+  function calmFade(){
+    fades.forEach(function(a){ a.cancel(); });
+    fades = [].filter.call(root.children, function(e){ return e.animate && !e.classList.contains("ic-stack") && e.id !== "ic-rb-dim"; })
+      .map(function(e){ return e.animate([{opacity:0},{opacity:1}], {duration:FADE_MS, easing:"ease"}); });
+  }
+  // страница ещё едет сама (инерция): последнее движение не нами и только что
+  var movedAt = -1e9, setAt = -1e9, coasting = false;
+  if(MENU) window.addEventListener("scroll", function(){ var n = performance.now(); if(n - setAt > 100) movedAt = n; }, {passive:true});
+  var touchAt = -1e9;
+  if(MENU) ["touchstart","wheel"].forEach(function(n){ window.addEventListener(n, function(){ touchAt = performance.now(); }, {passive:true, capture:true}); });
+  function calmPresent(update, animate){
+    var seq = navSeq, left = 300 - (performance.now() - navAt);
+    if(holdStop) holdStop();
+    var still = !animate || document.hidden || !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+    function run(){
+      if(seq !== navSeq) return;
+      document.documentElement.classList.add("ic-navd");
+      coasting = performance.now() - movedAt < 120;
+      var drift = coasting, gen0;
+      update(); swapAt = performance.now(); coasting = false; gen0 = renderGen;
+      // страница ехала: первые кадры, пока новое ещё прозрачно, держим место
+      if(drift && hold && hold.gen === gen0) (function keep(k){ requestAnimationFrame(function(){
+        if(k > 8 || gen0 !== renderGen || touchAt > swapAt) return;
+        if(Math.abs(window.scrollY - hold.y) > 1){ setAt = performance.now(); window.scrollTo(0, hold.y); }
+        keep(k+1); }); })(0);
+      firstMark(firstScreen());
+      if(!still) calmFade();
+    }
+    // картинки первого экрана новой страницы грузятся, пока старая стоит на месте, но не дольше остатка от 300 мс
+    var l = still || left <= 0 ? [] : navImgs(parseHash());
+    if(!l.length || !l[0].decode){ run(); return; }
+    var over = false, tm = setTimeout(fin, left);
+    function fin(){ if(over) return; over = true; clearTimeout(tm); if(holdStop === fin) holdStop = null; run(); }
+    holdStop = fin;
+    Promise.all(l.map(function(im){ return im.decode().catch(function(){}); })).then(fin);
+  }
+  // адреса картинок, которые будут на первом экране (возврат на страницу их уже держит в памяти — keepScreen)
+  function navImgs(p){
+    var u = [], b = p.slug && books[p.slug];
+    try{
+      if(p.motifs || namesUi.pos[location.hash] > 1) u = [];
+      else if(!p.slug) u = libMetas ? (library||[]).slice(0,5).map(function(x, i){ return x.thumb ? BASE+x.thumb : libMetas[i] ? bookDir(x)+(libMetas[i].libThumb || "lib-thumb.webp") : ""; }) : [];
+      else if(b && b.meta){
+        var it = p.id && b.byId[p.id], chap = b.chap, imgs = bookBase(b)+"img/";
+        if(it && isAlc(b)) u = ((b.alc && b.alc.pages[it.id]) || []).slice(0,1).map(function(g){ return alcHeavy(b)+(b.alc.fit && b.alc.fit[g[0]] ? "plates/" : "pages/")+g[0]+".webp"; });
+        else if(it){ var eng = it.textOnly ? null : engravingFor(b, it);
+          u = eng ? [eng.display] : it.textOnly ? [] : (it.img||[]).slice(0,1).map(function(x){ return imgs+(b.slug==="iconologie" || isR3(b) ? x.replace(/\.(jpe?g|webp)$/i,"_display.webp") : x); }); }
+        else if(p.view === "plate"){
+          if(chap && chap.pl){ var g = chap.pl.byId[p.plateNum]; u = g ? [engBaseOf(b)+(g.display || g.file+"_display.webp")] : []; }
+          else u = b.items.filter(function(x){ return String(x.plate) === String(p.plateNum); }).slice(0,1).map(function(x){ return BASE+"books/"+b.slug+"/img/"+x.plate_img; }); }
+        else if(p.view === "plates"){
+          if(chap && chap.pl) u = galleryEntries(chap).slice(0,4).map(function(x){ return engBaseOf(b)+"thumb/"+x.file+"_t.webp"; });
+          else if(isGro(b)) u = groPlates(b).list.slice(0,6).map(function(x){ var o = x.objs[0]; return o.img && o.img[0] ? BASE+"books/"+b.slug+"/img/"+o.img[0] : ""; });
+          else u = b.items.filter(function(x){ return isAlc(b) ? b.alc.thumbs[x.id] : !x.textOnly && x.img && x.img.length; }).slice(0,4).map(function(x){ return isAlc(b) ? alcThumbSrc(b,x) : ripaThumb(b,x,0); }); }
+        else if(!p.view && !p.id){ if(isRpLayout(b) || isGro(b)) u = [ripaHero(b)]; else if(b.meta.home && b.meta.home.hero) u = [engBaseOf(b)+b.meta.home.hero]; }
+      }
+    }catch(e){ u = []; }
+    return u.filter(Boolean).map(function(src){ var im = new Image(); im.src = src; imgKeep.push(im); if(imgKeep.length > 80) imgKeep.shift(); return im; });
   }
   // ---------- меню на время перехода ----------
   // Safari на iPhone после замены содержимого и прокрутки мог на 1–2 кадра не пересчитать position:sticky — меню пропадало целиком.
@@ -88,7 +188,7 @@
     var h = st.offsetHeight+"px"; if(root.style.paddingTop !== h) root.style.paddingTop = h;
   }
   function pinBegin(){
-    if(!PIN_MENU) return;
+    if(MENU || !PIN_MENU) return;
     pinN++; pinOn = true;
     var st = pinStack(); if(!st || st.classList.contains("ic-stack-pin")) return;
     // спрятанное прокруткой меню не выскакивает рывком: старое не закрепляется, у нового плашка сразу непрозрачна, проявляются надписи (app.css, ic-menu-in)
@@ -102,6 +202,7 @@
   }
   // present — замена содержимого: меню закреплено, старая страница растворяется в новой (View Transitions; без них — мягкое проявление не с нуля).
   function present(update, animate){
+    if(MENU){ calmPresent(update, animate); return; }
     var de = document.documentElement, left = Math.max(0, 300 - (performance.now() - navAt));   // остаток от общих 300 мс ожидания
     if(holdStop) holdStop();
     pinBegin();
@@ -219,8 +320,9 @@
     function keepStack(v){
       var old = root.querySelector(":scope > .ic-stack");
       if(!old || bb.parentNode !== old) return false;
+      var was = calmWas();
       mvStop();
-      var tpl = document.createElement("template"); tpl.innerHTML = v;
+      var tpl = document.createElement("template"); tpl.innerHTML = v; if(MENU) calmShell(tpl.content);
       var neu = [].filter.call(tpl.content.children, function(e){ return e.classList.contains("ic-stack"); })[0];
       // страница без меню (экран загрузки первого входа в книгу, Веррьен): в том же стеке остаётся одна строка LIBRARY — прилипает так же, как в body
       if(!neu){ neu = document.createElement("div"); neu.id = "ic-stack"; neu.className = "ic-stack"; tpl.content.insertBefore(neu, tpl.content.firstChild); }
@@ -240,6 +342,7 @@
       imgsReady(); pinApply();   // закрепление — до первой раскладки новой страницы
       void old.offsetHeight;
       old.style.removeProperty("transition"); if(!old.getAttribute("style")) old.removeAttribute("style");
+      if(MENU){ headPad(); calmReturn(was); }
       return true;
     }
     Object.defineProperty(root, "innerHTML", {configurable:true,
@@ -248,10 +351,11 @@
         if(keepStack(v)) return;
         mvStop();
         if(bb.parentNode !== root.parentNode) root.parentNode.insertBefore(bb, root);
-        desc.set.call(root, v);
+        if(MENU){ var tp = document.createElement("template"); tp.innerHTML = v; calmShell(tp.content); desc.set.call(root, ""); root.appendChild(tp.content); }
+        else desc.set.call(root, v);
         var st = root.querySelector(":scope > .ic-stack");
         if(st) st.insertBefore(bb, st.firstChild);
-        imgsReady(); pinApply();
+        imgsReady(); pinApply(); headPad();
       }});
   })();
   root.className = "ic";
@@ -714,7 +818,7 @@
   function flowListeners(){
     if(flowListen) return; flowListen = true;
     function rot(){
-      if(!flowActive && !flowBg){ flowW = window.innerWidth; return; }
+      if(MENU || (!flowActive && !flowBg)){ flowW = window.innerWidth; return; }
       flowHold = true; flowSync(); clearTimeout(flowTimer);
       flowTimer = setTimeout(function(){ flowHold = false; flowW = window.innerWidth; flowSync(); }, 400);
     }
@@ -744,7 +848,7 @@
     var bb = document.querySelector(".back-bar");
     if(bb){ bb.classList.remove("ic-bb-hidden"); ["transform","opacity","visibility"].forEach(function(k){ bb.style.removeProperty(k); }); }
   }
-  function flowOn(){ mvStop(); flowClean(); var st = document.getElementById("ic-stack"); if(st) st.classList.add("ic-stack-flow"); flowPage(true); }
+  function flowOn(){ mvStop(); flowClean(); var st = document.getElementById("ic-stack"); if(st) st.classList.add("ic-stack-flow"); headPad(); flowPage(true); }
 
   // язык: ?lang= в URL (приоритет и запоминается) > сохранённый выбор > data-lang на блоке > ru
   (function initLang(){
@@ -1907,6 +2011,8 @@
   function hardScrollTo(y){
     var de = document.documentElement;
     hsTarget = y;
+    // ?menu=1: замок только если в миг замены страница ещё ехала по инерции (iOS тогда прокрутку из скрипта не слушает); под ним — бумага html
+    if(MENU){ setAt = performance.now(); if(!coasting){ window.scrollTo(0, y); return; } coasting = false; }
     // поздняя подгонка места после перехода — меню снова закрепить на эти кадры
     if(Math.abs(window.scrollY - y) > 1 && performance.now() - swapAt < 1200) pinBegin();
     if(pinOn) pinSettle();
@@ -2198,7 +2304,9 @@
       if(!st) return;
       if(v){
         var bb = st.querySelector(".back-bar"), bt = document.getElementById("ic-booktabs");
-        st.style.setProperty("--ic-stack-hide", ((bb ? bb.offsetHeight : 0) + (bt ? bt.offsetHeight : 0))+"px");
+        var hide = MENU ? stackPath(st) : (bb ? bb.offsetHeight : 0) + (bt ? bt.offsetHeight : 0);
+        if(MENU && !(hide > 0)) return;
+        st.style.setProperty("--ic-stack-hide", hide+"px");
       }
       stackHide(st, v);
     }
@@ -3090,11 +3198,15 @@
       edition: {ru:"Лион, 1551", en:"Lyon, 1551", fr:"Lyon, 1551"}
     }
   };
+  function ripaHero(book){   // картинка обложки
+    var RIPA_COVER = RIPA_COVERS[book.slug] || RIPA_COVERS.iconologie, it = book.byId[RIPA_COVER.plate];
+    return RIPA_COVER.heavyHero ? alcHeavy(book)+RIPA_COVER.heavyHero : RIPA_COVER.heroPath ? bookBase(book)+RIPA_COVER.heroPath : RIPA_COVER.hero ? BASE+"books/"+book.slug+"/img/"+RIPA_COVER.hero : (it && it.img && it.img[0] ? BASE+"books/"+book.slug+"/img/"+it.img[0].replace(/\.(jpe?g|webp)$/i,"")+"_display.webp" : "");
+  }
   function renderRipaHome(book){
     var gen = renderGen, rbSheets = [];
     restoreState(book.slug);
     var RIPA_COVER = RIPA_COVERS[book.slug] || RIPA_COVERS.iconologie;
-    var it = book.byId[RIPA_COVER.plate], hero = RIPA_COVER.heavyHero ? alcHeavy(book)+RIPA_COVER.heavyHero : RIPA_COVER.heroPath ? bookBase(book)+RIPA_COVER.heroPath : RIPA_COVER.hero ? BASE+"books/"+book.slug+"/img/"+RIPA_COVER.hero : (it && it.img && it.img[0] ? BASE+"books/"+book.slug+"/img/"+it.img[0].replace(/\.(jpe?g|webp)$/i,"")+"_display.webp" : "");
+    var hero = ripaHero(book);
     var nPl = book.items.filter(function(x){ return !x.textOnly && x.img && x.img.length; }).length;
     if(isR3(book)) nPl = book.items.reduce(function(n, x){ return n+(x.img ? x.img.length : 0); }, 0);   // Рипа 1603: в сетке каждая гравюра отдельно
     var secs = isGro(book)
