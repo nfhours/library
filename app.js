@@ -9,7 +9,7 @@
   // у iOS Safari он относится к записи истории, и новая запись снова «auto».
   function ensureManual(){ try{ if(history.scrollRestoration !== "manual") history.scrollRestoration = "manual"; }catch(e){} }
   ensureManual();
-  var APP_VER = "291";
+  var APP_VER = "292";
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*$/, "") : "./";
   var root = document.getElementById("iconologie");
@@ -29,7 +29,7 @@
   function mvMake(st, H){   // H — путь меню, px
     var bb = st.querySelector(":scope > .back-bar"), bt = document.getElementById("ic-booktabs");
     // нет строки раздела — уходит только LIBRARY, вкладки остаются и не темнеют
-    var two = hasRbar(st), h1 = bb ? bb.offsetHeight : 0, h2 = bt && two ? bt.offsetHeight : 0, box = document.createElement("div");
+    var two = hasRbar(st), h1 = bb ? bb.offsetHeight : 0, h2 = bt && two ? stackPath(st) - h1 : 0, box = document.createElement("div");
     if(two) h2 += 2;   // рамка вкладки стоит на самом краю: на дробном пикселе плёнка её не докрывала. Ниже — тёмный отступ строки раздела
     box.className = "ic-mv"; box.setAttribute("aria-hidden", "true"); box.style.height = (h1+h2)+"px";
     box.innerHTML = '<i class="ic-mv-f" style="top:0;height:'+h1+'px"></i><i class="ic-mv-f" style="top:'+h1+'px;height:'+h2+'px"></i><i class="ic-mv-s"></i>';
@@ -49,6 +49,7 @@
   function hasRbar(st){ return !!st.querySelector(".ic-rbar") && !st.querySelector(".ic-mot-rw-off"); }   // на главной строка разделов «Мотивов» в разметке есть, но скрыта
   function stackPath(st){
     var bb = st.querySelector(":scope > .back-bar"), bt = document.getElementById("ic-booktabs"), h = bb ? bb.offsetHeight : 0;
+    var mw = hasRbar(st) && st.querySelector(".ic-mot-rwrap"); if(mw) return mw.offsetTop;   // «Мотивы»: строка разделов заходит на низ переключателя
     if(hasRbar(st)) return h + (bt ? bt.offsetHeight : 0);
     return bt ? h + bt.clientTop : 0;
   }
@@ -80,7 +81,7 @@
   var padSt = null, padRO = MENU && window.ResizeObserver ? new ResizeObserver(function(){ headPad(); }) : null;
   function headPad(){
     if(!MENU) return;
-    var st = pinStack(), h = st && !st.classList.contains("ic-stack-flow") ? st.offsetHeight+"px" : "";
+    var st = pinStack(), h = st && !st.classList.contains("ic-stack-flow") ? (sw ? sw.pad : st.offsetHeight)+"px" : "";
     if(padRO && st !== padSt){ padRO.disconnect(); padSt = st; if(st) padRO.observe(st); }
     if(root.style.paddingTop !== h) root.style.paddingTop = h;
   }
@@ -101,18 +102,19 @@
   }
   // меню было спрятано — на новой странице оно выезжает обычным возвратом
   var calmLate = null;
-  function calmReturn(at){
-    calmLate = at;   // главная закрепляет меню чуть позже (msMenu) и берёт место отсюда
-    var st = pinStack(); if(at == null || !st || st.classList.contains("ic-stack-flow")) return;
+  function calmReturn(at, now){
+    var st = pinStack(); calmLate = at;
+    if(!now && st && st.querySelector(".ic-mot-rw-off")) return;   // главная и каталог «Мотивов»: какие строки есть, решит msMenu
+    if(at == null || !st || st.classList.contains("ic-stack-flow")) return;
     var h = stackPath(st); if(!(h > 0)) return;
     st.style.setProperty("--ic-stack-hide", h+"px"); st.classList.add("ic-stack-hidden");
     stackHide(st, false, at);
   }
   var FADE_MS = 150, fades = [];
-  function calmFade(){
+  function calmFade(from){
     fades.forEach(function(a){ a.cancel(); });
     fades = [].filter.call(root.children, function(e){ return e.animate && !e.classList.contains("ic-stack") && e.id !== "ic-rb-dim"; })
-      .map(function(e){ return e.animate([{opacity:0},{opacity:1}], {duration:FADE_MS, easing:"ease"}); });
+      .map(function(e){ return e.animate([{opacity:from||0},{opacity:1}], {duration:FADE_MS, easing:"ease"}); });
   }
   // страница ещё едет сама (инерция): последнее движение не нами и только что
   var movedAt = -1e9, setAt = -1e9, coasting = false;
@@ -175,15 +177,13 @@
     })(root);
   }
   // ---------- верх тёмный, низ — бумага: цвет html ----------
-  // За краями страницы Safari показывает цвет фона html (картинки фона туда не попадают). Меняется он вдали от обоих краёв и по возможности в покое.
-  var lowOn = false, lowTm = 0;
+  // За краями страницы Safari показывает цвет фона html (картинки фона туда не попадают). Тёмный он только у самого верха — на случай, если страницу
+  // оттянут вниз; на всей остальной странице — бумага.
+  var lowOn = false, EDGE_TOP = 24;
   function edgeSync(now){
-    clearTimeout(lowTm);
     var de = document.documentElement, H = window.innerHeight, max = Math.max(0, de.scrollHeight - H), y = window.scrollY;
-    var want = max > 0 && y > max*(lowOn ? .45 : .55);
-    if(want === lowOn) return;
-    if(now || Math.min(y, max - y) < H*1.5){ lowOn = want; de.classList.toggle("ic-low", want); }
-    else lowTm = setTimeout(function(){ edgeSync(true); }, 150);
+    var want = max > 0 && y > EDGE_TOP;
+    if(want !== lowOn){ lowOn = want; de.classList.toggle("ic-low", want); }
   }
   if(MENU){ window.addEventListener("scroll", function(){ edgeSync(false); }, {passive:true}); window.addEventListener("resize", function(){ edgeSync(true); }); }
   function calmPresent(update, animate){
@@ -392,7 +392,7 @@
       var old = root.querySelector(":scope > .ic-stack");
       if(!old || bb.parentNode !== old) return false;
       var was = calmWas();
-      mvStop();
+      swStop(); mvStop();
       var tpl = document.createElement("template"); tpl.innerHTML = v; if(MENU) calmShell(tpl.content);
       var neu = [].filter.call(tpl.content.children, function(e){ return e.classList.contains("ic-stack"); })[0];
       // страница без меню (экран загрузки первого входа в книгу, Веррьен): в том же стеке остаётся одна строка LIBRARY — прилипает так же, как в body
@@ -420,7 +420,7 @@
       get:function(){ return desc.get.call(root); },
       set:function(v){
         if(keepStack(v)) return;
-        mvStop();
+        swStop(); mvStop();
         if(bb.parentNode !== root.parentNode) root.parentNode.insertBefore(bb, root);
         if(MENU){ var tp = document.createElement("template"); tp.innerHTML = v; calmShell(tp.content); desc.set.call(root, ""); root.appendChild(tp.content); }
         else desc.set.call(root, v);
@@ -919,7 +919,9 @@
     var bb = document.querySelector(".back-bar");
     if(bb){ bb.classList.remove("ic-bb-hidden"); ["transform","opacity","visibility"].forEach(function(k){ bb.style.removeProperty(k); }); }
   }
-  function flowOn(){ mvStop(); flowClean(); var st = document.getElementById("ic-stack"); if(st) st.classList.add("ic-stack-flow"); headPad(); flowPage(true); }
+  function flowOn(){
+    var ms = MENU && pinStack(); if(ms && ms.classList.contains("ic-mot-stack")){ flowPage(false); headPad(); return; }   // ?menu=1: у главной и «Мотивов» меню закреплено
+    mvStop(); flowClean(); var st = document.getElementById("ic-stack"); if(st) st.classList.add("ic-stack-flow"); headPad(); flowPage(true); }
 
   // язык: ?lang= в URL (приоритет и запоминается) > сохранённый выбор > data-lang на блоке > ru
   (function initLang(){
@@ -1626,6 +1628,7 @@
   }
 
   function route(){
+    if(msPend){ msPend--; return; }   // адрес поменял calmSwitch: страница уже на месте
     if(motNav && motNav.hashPending){ motNav.hashPending = false; return; }   // адрес поменял сам переход «Книги | Мотивы»: страницы уже на месте
     if(motSelPending){ motSelPending = false; return; }                         // адрес поменял выбор книг в поле: страница уже перерисована на месте
     ensureManual();
@@ -1723,8 +1726,8 @@
   window.addEventListener("hashchange", function(e){
     ensureManual();
     var oldHash = "#"+(e.oldURL.split("#")[1]||"");
-    namesUi.pos[oldHash] = window.scrollY;
-    if(MENU && calmHash(oldHash) === "#/") namesUi.pos[""] = namesUi.pos["#/"] = window.scrollY;
+    if(!msPend) namesUi.pos[oldHash] = window.scrollY;
+    if(MENU && !msPend && calmHash(oldHash) === "#/") namesUi.pos[""] = namesUi.pos["#/"] = window.scrollY;
     cameFromHash = oldHash;
     keepScreen();
     // Откуда пришли: «назад» (history.back, кнопка браузера, уголок) или новым
@@ -1738,7 +1741,7 @@
     var back = navBack; navBack = false;
     if(MENU && performance.now() - arrowAt < 700) back = true;   // стрелка в меню ведёт на раздел выше — это тоже «назад»
     arrowAt = -1e9;
-    if((motNav && motNav.hashPending) || motSelPending){ route(); return; }   // свой переход «Мотивов»: страницы уже на месте
+    if(msPend || (motNav && motNav.hashPending) || motSelPending){ route(); return; }   // свой переход «Мотивов»: страницы уже на месте
     // жест Safari от края (и кнопки браузера) уже показали свою анимацию — вторую поверх не делаем
     var animate = !(performance.now() - popped.at < 300 && !popped.own);
     navigate(back, animate);
@@ -3360,7 +3363,7 @@
     var multi = book.meta.parts && book.meta.parts.length > 1, rbSheets = [];
     // Рипа 1603: книга в одной части, по алфавиту — на месте кнопки «Часть» стоит «Буква» (буквы — поле group, механизм кнопки «Раздел» Альчато)
     var letters = isR3(book) ? book.items.map(function(x){ return x.group; }).filter(function(g, i, a){ return g && a.indexOf(g) === i; }) : [];
-    var az = MENU && isR3(book), azGroups = letters; if(az) letters = [];   // ?menu=1: вместо кнопки «Буква» — алфавит справа, как в указателе Картари
+    if(MENU) letters = [];   // ?menu=1: кнопки «Буква» нет — список как у Рипы 1677
     var findCount = 0;
     var rbar = alc ?
       '<div class="ic-rbar-row">'+findCellHtml(t("alcFind"), state.q)+
@@ -3370,7 +3373,7 @@
         '<div class="ic-tv-typelist" role="group" aria-label="'+esc(t("alcSec"))+'">'+
           book.alc.sections.map(function(sc){ return '<button type="button" class="ic-tv-typerow" data-sec="'+sc.i+'" aria-pressed="false"><span>'+esc(sc[state.lang] || sc.ru)+'</span></button>'; }).join("")+
         '</div>') :
-      '<div class="ic-rbar-row'+(az ? " ic-rbar-two" : "")+'">'+
+      '<div class="ic-rbar-row'+(MENU && isR3(book) ? " ic-rbar-two" : "")+'">'+
         findCellHtml(t("fbArt"), state.q)+
         (multi ? '<button type="button" class="ic-rbar-sort ic-rbar-partb'+(state.filter!=="all" ? " ic-rbar-on" : "")+'" data-rb="part"><span class="ic-rbar-sort-label">'+esc(ripaPartLabel())+'</span></button>' : "")+
         (letters.length ? '<button type="button" class="ic-rbar-sort ic-rbar-partb" data-rb="sec"><span class="ic-rbar-sort-label">'+esc(t("rpLetter"))+'</span></button>' : "")+
@@ -3392,10 +3395,8 @@
     root.innerHTML = ripaShell(book, "list", rbar)+
       '<div class="ic-ch-outer"><div class="ic-wrap ic-rp'+(alc ? " ic-rp-alc" : "")+'">'+
         '<header class="ic-head ic-rp-head"><h1 class="ic-h-fr ic-rp-h1">'+esc(t(alc ? "alcEmb" : "rpTabArticles"))+'</h1></header>'+
-        (az ? '<nav class="ic-tv-letters-lt" aria-label="'+esc(t("rpLetter"))+'"></nav>' : "")+
         '<p class="ic-count ic-rp-count"></p>'+
         '<div class="ic-list ic-rp-list"></div>'+
-        (az ? '<nav class="ic-az-rail" aria-label="'+esc(t("rpLetter"))+'"></nav><div class="ic-az-peek" aria-hidden="true"></div>' : "")+
       '</div></div>';
     var sheetApi = ripaBind(book, gen, rbSheets);
     var rbarEl = root.querySelector("#ic-rbar"), rbarRow = root.querySelector(".ic-rbar-row"), list = root.querySelector(".ic-rp-list");
@@ -3421,40 +3422,14 @@
           '<span class="ic-rp-pg">'+esc(alcPageLbl(it))+'</span></li>';
       }
       var fr = (state.lang!=="fr" || book.meta.origLang) && it.fr ? ' <span class="ic-tv-it ic-rp-fr" lang="'+(book.meta.origLang || "fr")+'">'+(r ? hfMark(it.fr, r.sp[1]) : esc(it.fr))+'</span>' : "";
-      return '<li class="ic-row-item" tabindex="0" role="link" data-id="'+it.id+'" data-anchor="'+it.id+'"'+(az ? ' data-az="'+esc(azOf(it))+'"' : "")+'>'+
+      return '<li class="ic-row-item" tabindex="0" role="link" data-id="'+it.id+'" data-anchor="'+it.id+'"'+'>'+
         '<span class="ic-rp-t"><span class="ic-tv-ru">'+(r ? hfMark(ttl, r.sp[0]) : esc(ttl))+ripaFlag(it)+'</span>'+fr+(r && r.cap >= 0 ? hfCaption(f[r.cap], r.sp[r.cap]) : "")+'</span>'+
         '<span class="ic-rp-pg">'+(showPart ? '<small>'+esc(t("partN",{n:it.part}))+'</small>' : "")+esc(it.page)+'</span></li>';
-    }
-    // Алфавит: «Как в книге» — итальянские буквы групп, «По алфавиту» — буквы языка интерфейса (как в указателе Картари), «По страницам» — скрыт.
-    var azDrag = false, azRail = root.querySelector(".ic-az-rail"), azNav = root.querySelector(".ic-tv-letters-lt");
-    function azOf(it){ return state.sort === "ru" ? nmLetterOf(titleOf(it), state.lang) : it.group || ""; }
-    function azFill(){
-      if(!az) return;
-      var have = {}, all = [], on = state.sort !== "page";
-      if(on) list.querySelectorAll("[data-az]").forEach(function(r){ var l = r.getAttribute("data-az"); if(l && !have[l]){ have[l] = 1; all.push(l); } });
-      on = all.length > 0;
-      root.querySelector(".ic-rp").classList.toggle("ic-rp-az", on); azRail.style.display = on ? "" : "none";
-      var full = state.sort === "ru" ? book.items.map(azOf).filter(function(l, i, a){ return a.indexOf(l) === i; }).sort(function(a, b){ return a.localeCompare(b, state.lang); }) : azGroups;
-      azNav.innerHTML = on ? full.map(function(l){ return '<button type="button" data-l="'+esc(l)+'"'+(have[l] ? "" : " disabled")+'>'+esc(l)+'</button>'; }).join("") : "";
-      syncAzRailBounds();
-      var built = buildAzRail(all, null, azRail.getBoundingClientRect().height);
-      azRail.innerHTML = built.html; azRail.classList.toggle("ic-az-tight", built.tight); azRail.classList.toggle("ic-az-paired", built.paired);
-    }
-    var azTm = 0; function azHold(){ clearTimeout(azTm); azTm = setTimeout(function(){ azDrag = false; }, 250); }   // прыжок к букве — не прокрутка читателя: меню от него не прячется
-    function azGo(l){
-      var r = list.querySelector('[data-az="'+l+'"]'); if(!r) return;
-      if(state.sort === "book" && !state.q.trim()) r = r.closest(".ic-rp-sec") || r;   // к заголовку буквы
-      hold = null; window.scrollTo({top: window.scrollY + r.getBoundingClientRect().top - barH(), left:0, behavior:"instant"});
-    }
-    if(az){
-      wireAzRail(azRail, root.querySelector(".ic-az-peek"), {onPick:azGo,
-        onDragStart:function(){ clearTimeout(azTm); azDrag = true; azRail.classList.add("ic-az-rail-active"); }, onDragEnd:function(){ azHold(); azRail.classList.remove("ic-az-rail-active"); }});
-      azNav.addEventListener("click", function(e){ var b = e.target.closest("button"); if(b){ azDrag = true; azGo(b.getAttribute("data-l")); azHold(); } });
     }
     // Защита: исключение при построении списка не должно убирать страницу. Шапка/меню/строка раздела
     // остаются, шторки и подложка закрываются, ошибка уходит в консоль.
     function fill(){
-      try{ fillRaw(); updateLabels(); azFill(); clampSheetScroll(); }
+      try{ fillRaw(); updateLabels(); clampSheetScroll(); }
       catch(err){
         if(window.console && console.error) console.error("ripa list render failed", err);
         try{ setFind(false); }catch(_){}
@@ -3544,7 +3519,7 @@
       holdAt(gen, ty); hardScrollTo(ty);
       hlFadeOut(hlMark(focusRow), [], gen);
     } else if(keepPos) restoreBlockPos(keepPos, gen); else restoreOrTop(gen);
-    installBookHide({isActive:function(){ return gen===renderGen; }, suppress:function(){ return azDrag || fb.isOpen() || rbSheets.some(function(s){ return s.isOpen() || s.isAnimating(); }); }});
+    installBookHide({isActive:function(){ return gen===renderGen; }, suppress:function(){ return fb.isOpen() || rbSheets.some(function(s){ return s.isOpen() || s.isAnimating(); }); }});
     nudgeRepaint();
   }
 
@@ -3612,7 +3587,7 @@
       return head+'<ul class="ic-gal ic-gal-grid'+(aud ? " ic-gal-aud" : "")+(alc ? " ic-gal-alc" : "")+'">'+byPart[pn].map(function(it){
         var gk = it.it ? it.k : 0; if(it.it) it = it.it;
         return '<li><a class="ic-gal-item" href="'+esc(hrefFor(book,it.id))+'" data-id="'+esc(it.id)+'" data-anchor="'+esc(it.id+(gk ? "-"+gk : ""))+'"><span class="ic-gal-img ic-rp-gimg"><img loading="lazy" decoding="async" src="'+esc(alc ? alcThumbSrc(book,it) : ripaThumb(book,it,gk))+'" alt=""></span>'+
-          '<span class="ic-gal-cap">'+esc(titleOf(it))+'<small class="ic-gal-pg">'+(aud ? esc(t("audTblAbbr"))+' '+esc(it.num) : esc(t("pageAbbr"))+' '+esc(alc ? alcPageLbl(it) : it.page))+'</small></span></a></li>';
+          '<span class="ic-gal-cap">'+esc(titleOf(it))+'<small class="ic-gal-pg">'+(aud ? esc(t("audTblAbbr"))+' '+esc(it.num) : esc(t("pageAbbr"))+' '+esc(alc ? alcPageLbl(it) : engPage(book, it, gk)))+'</small></span></a></li>';
       }).join("")+'</ul>';
     }).join("");
     root.innerHTML = ripaShell(book, "plates", "")+
@@ -4242,7 +4217,7 @@
   }
   function motShell(strip){
     // строка разделов: обрезающий контейнер (из него она выезжает вниз из-под переключателя), линия над ней и мягкая тень под ней
-    return '<div class="ic-stack ic-mot-stack ic-stack-flow" id="ic-stack">'+motTop("motifs")+(strip ? '<div class="ic-mot-rwrap"><div class="ic-mot-rclip">'+ripaBarWrap(strip)+'</div><i class="ic-mot-shd"></i></div>' : "")+'</div>';
+    return '<div class="ic-stack ic-mot-stack'+(MENU ? "" : " ic-stack-flow")+'" id="ic-stack">'+motTop("motifs")+(strip ? '<div class="ic-mot-rwrap"><div class="ic-mot-rclip">'+ripaBarWrap(strip)+'</div><i class="ic-mot-shd"></i></div>' : "")+'</div>';
   }
   /* ---------- сессия «Книги | Мотивы» и переход между ними (v258) ----------
      Главная библиотеки и каталог «Мотивов» — две панели, собранные ОДИН раз и живущие в DOM вместе (скрытая — `.ic-pane-off`: вне потока, нулевая высота, visibility:hidden,
@@ -4264,7 +4239,7 @@
   function msPane(w){ return root.querySelector(':scope > .ic-pane[data-pane="'+w+'"]'); }
   function msAlive(){ return !!(MS && msPane("home") && msPane("motifs")); }
   function msHtml(){
-    return '<div class="ic-stack ic-mot-stack ic-stack-flow" id="ic-stack">'+motTop("books")+
+    return '<div class="ic-stack ic-mot-stack'+(MENU ? "" : " ic-stack-flow")+'" id="ic-stack">'+motTop("books")+
         '<div class="ic-mot-rwrap ic-mot-rw-off"><div class="ic-mot-rclip">'+ripaBarWrap("")+'</div><i class="ic-mot-shd"></i></div></div>'+
       '<div class="ic-wrap ic-lib ic-pane" data-pane="home"></div>'+
       '<div class="ic-wrap ic-rp ic-mot ic-pane ic-pane-off" data-pane="motifs" aria-hidden="true"></div>'+
@@ -4294,16 +4269,74 @@
     });
   }
   // мгновенная активация панели (прямой заход, «назад/вперёд», смена языка и т. п.) — без анимации
-  // ?menu=1: на главной меню закреплено, как в книгах (уходит только LIBRARY); на «Мотивах» оно часть страницы. Вверху страницы оба вида совпадают
-  // пиксель в пиксель, поэтому переход «Книги | Мотивы» начинается и кончается без сдвига.
-  var msHideN = 0;
-  function msMenu(which){
-    var st = pinStack(); if(!MENU || !st) return;
+  // ?menu=1: меню главной и «Мотивов» закреплено, как в книгах. Нижняя строка остаётся: на главной — «Книги | Мотивы», в «Мотивах» — разделы.
+  var msHideN = 0, calmFit = null;
+  if(MENU){ window.addEventListener("resize", function(){ if(calmFit) calmFit(); }); if(document.fonts && document.fonts.ready) document.fonts.ready.then(function(){ if(calmFit) calmFit(); }); }
+  function motHide(){
     var k = ++msHideN, gen = renderGen;
-    if(which){ flowOn(); return; }
-    st.classList.remove("ic-stack-flow"); flowPage(false); headPad();
-    calmReturn(calmLate); calmLate = null;
-    installBookHide({isActive:function(){ return k === msHideN && gen === renderGen && msAlive(); }, suppress:function(){ return !!motNav; }});
+    installBookHide({isActive:function(){ return k === msHideN && gen === renderGen; }, suppress:function(){ var a = document.activeElement; return !!sw || !!(a && a.classList.contains("ic-mot-findin")); }});
+  }
+  function msMenu(){
+    var st = pinStack(); if(!MENU || !st) return;
+    flowPage(false);
+    if(!sw){
+      var at = calmLate != null ? calmLate : calmWas(); calmLate = null;
+      mvStop(); st.classList.remove("ic-stack-hidden"); headPad();
+      if(at != null) calmReturn(at, true);
+      calmLate = null;
+    }
+    motHide();
+  }
+  // ---------- «Книги | Мотивы», ?menu=1 (HANDOFF, «Мотивы: меню и переход») ----------
+  // Содержимое меняется сразу и проявляется на бумаге (calmFade). Подложка выбранной половины и нижний край тёмной плашки едут одним ходом; подписи разделов
+  // стоят на своём месте и проявляются, когда плашка их уже накрыла. Строка разделов на это время вынута из высоты меню (absolute): край едет встречными
+  // сдвигами обёртки и содержимого, без пересчёта раскладки. Нажатие посреди хода начинает новый ход с того же места.
+  var sw = null, swAt = -1e9, msPend = 0, SW_MS = 510;   // sw — {f, t: от и до (0 — «Книги», 1 — «Мотивы»), pad, list, rw}
+  function swBez(x){   // cubic-bezier(.45,0,.2,1), как C_HDR
+    var a = 0, b = 1, u = x; for(var i = 0; i < 22; i++){ u = (a+b)/2; var v = 3*u*(1-u)*(1-u)*.45 + 3*u*u*(1-u)*.2 + u*u*u; if(v < x) a = u; else b = u; }
+    return 3*u*u*(1-u) + u*u*u;
+  }
+  function swPos(){ var x = Math.max(0, Math.min(1, (+sw.list[0].currentTime || 0)/SW_MS)); return sw.f + (sw.t - sw.f)*swBez(x); }
+  function swStop(){
+    if(!sw) return;
+    var s = sw; sw = null;
+    s.list.forEach(function(a){ a.onfinish = null; a.cancel(); });
+    ["display","position","left","right","top","marginTop","zIndex"].forEach(function(k){ s.rw.style[k] = ""; }); if(!s.rw.getAttribute("style")) s.rw.removeAttribute("style");
+    headPad();
+  }
+  function calmSwitch(to, nav, href){
+    var st = pinStack(), rw = st.querySelector(".ic-mot-rwrap"), off = Math.max(0, -st.getBoundingClientRect().top), quick = performance.now() - swAt < 400, f = sw ? swPos() : 1 - to;
+    var still = !st.animate || !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+    swAt = performance.now();
+    var y0 = window.scrollY, h0 = calmHash(location.hash);
+    if(h0 !== calmHash(href)){ namesUi.pos[location.hash] = y0; if(h0 === "#/") namesUi.pos[""] = namesUi.pos["#/"] = y0; msPend++; location.hash = href.replace(/^#/, ""); }
+    calmForget();
+    swStop(); mvStop(); st.classList.remove("ic-stack-hidden");
+    if(!still){
+      var isOff = rw.classList.contains("ic-mot-rw-off");
+      rw.classList.remove("ic-mot-rw-off"); var top = rw.offsetTop, hOn = st.offsetHeight; rw.classList.add("ic-mot-rw-off"); var hOff = st.offsetHeight; rw.classList.toggle("ic-mot-rw-off", isOff);
+      sw = {f:f, t:to, pad: to ? hOn : hOff, list:[], rw:rw};
+      rw.style.display = "block"; rw.style.position = "absolute"; rw.style.left = rw.style.right = "0"; rw.style.top = top+"px"; rw.style.marginTop = "0"; rw.style.zIndex = "9";
+    }
+    msActivate(to);
+    hold = null; setAt = performance.now(); window.scrollTo(0, 0); edgeSync(true);
+    headPad();
+    if(still) return;
+    calmFade(quick ? .3 : 0);
+    var d = hOn - hOff, cap = nav.querySelector(".ic-mot-cap"), as = cap.querySelectorAll("a"), n = 34;
+    function run(el, fn){ var k = []; for(var i = 0; i <= n; i++) k.push(fn(f + (to - f)*swBez(i/n))); sw.list.push(el.animate(k, {duration:SW_MS, easing:"linear", fill:"both"})); }
+    function mix(p){ return "rgba(236,229,212,"+(.62 + .38*p).toFixed(3)+")"; }
+    run(cap.querySelector(".ic-mot-pill"), function(p){ return {transform:"translate3d("+(100*p).toFixed(3)+"%,0,0)"}; });
+    run(rw.querySelector(".ic-mot-rclip"), function(p){ return {transform:"translateY("+(-(1-p)*d).toFixed(3)+"px)"}; });
+    run(rw.querySelector(".ic-ch-outer-bar"), function(p){ return {transform:"translateY("+((1-p)*d).toFixed(3)+"px)"}; });
+    run(rw.querySelector(".ic-mot-bar"), function(p){ return {opacity:Math.max(0, (p-.65)/.35)}; });
+    run(rw.querySelector(".ic-mot-shd"), function(p){ return {opacity:Math.max(0, (p-.8)/.2)}; });
+    run(as[0], function(p){ return {color:mix(1-p)}; }); run(as[1], function(p){ return {color:mix(p)}; });
+    var me = sw; sw.list[0].onfinish = function(){ if(sw === me) swStop(); };
+    if(off > 1){   // меню было спрятано: возвращается обычным ходом с того же места
+      var H = stackPath(st), want = H > 0 ? Math.min(1, off/H) : 0, a = 0, b = 1; for(var i = 0; i < 22; i++){ var x = (a+b)/2; if(x*x*(3-2*x) < want) a = x; else b = x; }
+      if(want) calmReturn(a*MV_MS, true); calmLate = null;
+    }
   }
   function msActivate(which){
     var home = msPane("home"), mot = msPane("motifs"), rw = root.querySelector(":scope > .ic-stack .ic-mot-rwrap"), cap = root.querySelector(".ic-mot-cap");
@@ -4313,7 +4346,7 @@
     if(cap){ cap.setAttribute("data-pos", which); [].forEach.call(cap.querySelectorAll("a"), function(a, i){ a.classList.toggle("on", i === which); }); }
     renderBackBarBrand(which === 0);
     MS.active = which;
-    msMenu(which);
+    msMenu();
     var tb = root.querySelector(".ic-mot-tabs"); if(tb) tb.dispatchEvent(new Event("scroll"));   // затухание краёв вкладок пересчитывается, когда строка показана
   }
   // сборка сессии: обе панели и шапка строятся один раз; потом переключаются, а не строятся заново
@@ -4383,7 +4416,6 @@
     var reduce = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
     var home = msPane("home"), mot = msPane("motifs"), rw = root.querySelector(":scope > .ic-stack .ic-mot-rwrap"), oldP = from ? mot : home, newP = to ? mot : home;
     var clip = rw.querySelector(".ic-mot-rclip"), bar = rw.querySelector(".ic-ch-outer-bar"), shd = rw.querySelector(".ic-mot-shd");
-    if(MENU){ var st0 = pinStack(); mvStop(); st0.classList.remove("ic-stack-hidden"); }
     if(window.scrollY > 1) window.scrollTo(0, 0);   // нажато не вверху: сначала страница без анимации наверх, потом переход
     var n = motNav = {from:from, to:to, oldP:oldP, newP:newP, rw:rw, t0:performance.now(), hashPending:false, done:false};
     var sc = motScale(), target = href.replace(/^#/, "");
@@ -4395,7 +4427,6 @@
       return;
     }
     n.hashPending = true; location.hash = target;
-    if(MENU){ msHideN++; calmForget(); flowOn(); }
     // 1. подготовка (только стили и измерения, страницы не строятся): положения в документе
     var bt = document.getElementById("ic-booktabs"), hdr = Math.round(bt.getBoundingClientRect().bottom + window.scrollY);
     var oldTop = Math.round(oldP.getBoundingClientRect().top + window.scrollY), rootH = Math.max(Math.ceil(root.getBoundingClientRect().height), window.innerHeight);
@@ -4434,6 +4465,7 @@
     if(from === to) return;                      // та же половина: обычный переход по ссылке (например, со страницы мотива в каталог)
     if(!msAlive() || !nav.closest("#iconologie > .ic-stack.ic-mot-stack") || !root.querySelector(":scope > .ic-stack .ic-mot-rwrap.ic-mot-rw-off, :scope > .ic-pane")) return;   // не в сессии (страница мотива): обычный переход по ссылке
     e.preventDefault();
+    if(MENU){ calmSwitch(to, nav, a.getAttribute("href")); return; }
     if(motNav) return;                           // переход уже идёт
     msSwitch(from, to, nav, a.getAttribute("href"));
   });
@@ -4566,6 +4598,16 @@
       var kept = body.querySelector(".ic-mot-bk"); if(kept) kept.parentNode.removeChild(kept);   // поле выбора книг переживает перерисовку (остаётся раскрытым)
       body.innerHTML = html;
       var nb = body.querySelector(".ic-mot-bk"); if(kept && nb) nb.parentNode.replaceChild(kept, nb);
+      if(MENU) fit();
+    }
+    calmFit = MENU ? fit : null;
+    // слово, которое не помещается в плитку («Коленопреклонение»), не рвётся: у этой плитки шрифт чуть меньше, у остальных прежний
+    function fit(){
+      var l = [].slice.call(body.querySelectorAll(".ic-mot-tile .ic-mot-nm")), over = function(e){ return e.clientWidth && e.scrollWidth > e.clientWidth; };
+      l.forEach(function(e){ e.style.fontSize = ""; e.classList.add("ic-mot-w1"); e.classList.remove("ic-mot-w2"); });
+      l = l.filter(over); l.forEach(function(e){ e.classList.add("ic-mot-w2"); });   // сперва чуть теснее буквы и промежуток до числа, потом шрифт
+      l.map(function(e){ return over(e) ? e.clientWidth/e.scrollWidth : 1; }).forEach(function(k, n){ if(k < 1) l[n].style.fontSize = Math.floor(k*99)/100+"em"; });
+      l.forEach(function(e){ if(over(e)) e.classList.remove("ic-mot-w1"); });
     }
     function setFind(v){
       motUi.find = v; bar.classList.toggle("ic-mot-finding", v);
@@ -4588,6 +4630,11 @@
     });
     fill();
     return {setFind:setFind, tabs:tabsEl};
+  }
+  // Рипа 1603: у статьи с двумя гравюрами под каждой плиткой — страница, на которой напечатана эта гравюра (номер скана — в имени файла; страницы идут подряд)
+  function engPage(book, it, k){
+    var f = MENU && isR3(book) && it.img && it.img.length > 1 && /^(\d{4})_/.exec(it.img[k||0]);
+    return f && it.scan ? (+it.page) + (+f[1]) - (+it.scan) : it.page;
   }
   function motThumb(book, it){
     if(motIsPlObj(it)) return engBaseOf(book)+"thumb/"+it.file+"_t.webp";
@@ -4613,7 +4660,7 @@
           (kids.length > 10 ? '<button type="button" class="ic-mot-more">'+esc(t("motMore",{n:kids.length-10}))+'</button>' : "")+'</div>' : "",
         grid: pend ? '<p class="ic-mot-wait">'+esc(t("loading"))+'</p>' : items.length ? '<ul class="ic-gal ic-gal-grid ic-mot-grid">'+items.map(function(x, ix0){
           var th = motThumb(x.book, x.it);
-          var pgS = x.plate ? platePageStr(x.it.page) : (t("pageAbbr")+" "+x.it.page);
+          var pgS = x.plate ? platePageStr(x.it.page) : (t("pageAbbr")+" "+engPage(x.book, x.it, 0));
           return '<li><a class="ic-gal-item" href="'+esc(motHrefOf(x, fromQ))+'" data-slug="'+esc(x.book.slug)+'" data-id="'+esc(x.it.id)+'" data-anchor="'+esc(x.book.slug+"-"+x.it.id)+'"><span class="ic-gal-img ic-rp-gimg">'+(th ? (ix0 < 4 ? '<img fetchpriority="high" decoding="async" src="'+esc(th)+'" alt="">' : '<img loading="lazy" decoding="async" src="'+esc(th)+'" alt="">') : "")+'</span>'+
             '<span class="ic-gal-cap">'+esc(motTitleAny(x.it))+'<small class="ic-gal-pg">'+(many ? esc(names[x.book.slug]||x.book.slug)+(pgS ? ' · ' : "") : "")+esc(pgS)+'</small></span></a></li>';
         }).join("")+'</ul>' : '<p class="ic-empty">'+esc(t("motNone"))+'</p>'
@@ -4627,7 +4674,7 @@
         '<div class="ic-mot-kidsbox">'+d.kids+'</div>'+
         '<div class="ic-mot-bkhost">'+motBooksBtn(cur)+'</div><div class="ic-mot-gridbox">'+d.grid+'</div></div><div id="ic-rb-dim"></div>';
     ripaBind(MOT_BOOK, gen, rbSheets);
-    flowOn();
+    flowOn(); if(MENU) motHide();
     var kidsBox = root.querySelector(".ic-mot-kidsbox"), gridBox = root.querySelector(".ic-mot-gridbox");
     function paint(pend){
       var d2 = dyn(pend);

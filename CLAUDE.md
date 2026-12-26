@@ -2,6 +2,19 @@
 
 ## Метки отката
 
+### backup-before-menu-motifs
+
+Состояние `nfhours/library` `main` перед закреплённым меню «Мотивов» и правками по двум записям владельца при `?menu=1` (app.js v291, `= 51ba04f5`). Метка есть локально и в `origin`. Данные книг не менялись; без параметра сайт тот же. Откат новым коммитом; версию поднять (в примере 293; если занята — следующую).
+
+```sh
+# в клоне nfhours/library на ветке main
+git fetch origin --tags
+git checkout backup-before-menu-motifs -- app.js app.css index.html
+sed -i '' 's/app.js?v=[0-9]*/app.js?v=293/' index.html
+sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "293"/' app.js
+git add app.js app.css index.html && git commit -m "Откат к backup-before-menu-motifs" && git push origin main
+```
+
 ### backup-before-menu-owner
 
 Состояние `nfhours/library` `main` перед правками владельца при `?menu=1` (app.js v290, `= 04cc93a3`). Метка есть локально и в `origin`. Данные книг не менялись; без параметра сайт тот же. Откат новым коммитом; версию поднять (в примере 292; если занята — следующую).

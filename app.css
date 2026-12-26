@@ -2361,7 +2361,7 @@ html[data-menu] .ic-has-sv > .ic-stack:not(.ic-stack-flow){right:var(--pw)}   /*
 .ic-mv-f{position:absolute;left:0;right:0;background:#16130f;opacity:0}
 .ic-mv-s{position:absolute;left:0;right:0;top:0;height:22px;background:linear-gradient(#16130f,rgba(22,19,15,0));opacity:0}
 /* щель: строки меню и полоса над ними стояли встык, на дробных пикселях сквозь стык видна страница. Полоса продолжена вниз под все строки — одна подложка */
-html[data-menu] .ic-stack:not(.ic-stack-flow)::before{top:-120px;bottom:2px;height:auto}
+html[data-menu] .ic-stack:not(.ic-stack-flow)::before{top:-300px;bottom:2px;height:auto}
 /* «Найти…»: подсказку поля браузер ставит по своим правилам, соседние подписи — строка в кнопке. Здесь подпись — такая же строка по центру такой же ячейки. */
 html[data-menu] .ic .ic-stack:not(.ic-stack-flow) .ic-rbar-findcell[data-ph]::before{content:attr(data-ph);position:absolute;inset:0 8px;display:flex;align-items:center;justify-content:safe center;overflow:hidden;white-space:nowrap;pointer-events:none;
   font-size:10.5px;line-height:1.6;letter-spacing:.07em;text-transform:uppercase;color:rgba(var(--cream),.9)}
@@ -2383,11 +2383,18 @@ html[data-menu] #iconologie:has(> .ic-stack):has(.ic-home){background-image:line
 html[data-menu] #ic-rb-dim{height:calc(100vh + 300px);height:calc(100lvh + 300px)}
 html[data-menu] #ic-rb-dim > i{display:block;height:0}
 html[data-menu] .ic-rb-sheet-panel{overscroll-behavior:contain}
-/* алфавит справа в списке Рипы 1603 — как в указателе Картари */
-@media (max-width:620px){.ic .ic-wrap.ic-rp-az{padding-right:calc(32px + env(safe-area-inset-right))}}
 /* заголовок прямо над плитками (Рипа 1603, «Гравюры»): 18px от нижнего края букв; хвосты букв g, р, у выступают за строку на 4–5px */
 html[data-menu] .ic .ic-head + .ic-gal{margin-top:22px}
 @media (min-width:761px){html[data-menu] .ic .ic-head + .ic-gal{margin-top:23px}}
 /* обложка: от меню до первой строки столько же, сколько в «Гравюрах» (обложка Картари с орнаментом — без изменений) */
 @media (max-width:760px){html[data-menu] .ic-home-rp .ic-home-hero{margin-top:0}}
 html[data-menu] .ic .ic-rbar-row.ic-rbar-two > *{flex:0 0 50%;box-sizing:border-box}
+/* Щель над меню. WebKit обрезает слой закреплённого элемента по краям окна (RenderLayerBacking::updateCompositedBounds), и подложка выше меню (::before) не рисуется
+   вовсе; если Safari на кадр сдвинет меню ниже края, над ним видна страница. Слой с transform не обрезается — поэтому у меню он есть всегда, и в покое (нулевой). */
+html[data-menu] .ic .ic-stack:not(.ic-stack-flow):not(.ic-stack-hidden){transform:translateY(0)}
+/* «Мотивы»: строка разделов в закреплённом меню (без ic-stack-flow) */
+html[data-menu] .ic-mot-stack .ic-mot-rwrap{position:relative;z-index:9}
+html[data-menu] .ic-mot-stack .ic-ch-outer-bar{display:block;max-width:none;margin:0;padding:0}
+html[data-menu] .ic-mot-stack .ic-rbar::before{display:none}
+html[data-menu] .ic .ic-mot-tile .ic-mot-w1{overflow-wrap:normal}
+html[data-menu] .ic .ic-mot-tile .ic-mot-w2{letter-spacing:-.025em;margin-right:-5px}
