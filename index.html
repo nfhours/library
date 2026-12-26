@@ -16,10 +16,10 @@
 <title>Library</title>
 <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&display=swap" rel="stylesheet">
 <script>
-/* Временно, до решения владельца: прокрутка внутри окна и новый уход меню, ?scroll=1 (HANDOFF, «Прокрутка внутри окна»). Держится до закрытия вкладки, ?scroll=0 — снять. */
-(function(){ if(window.top !== window.self) return; var m = /[?&]scroll=([01])(?!\d)/.exec(location.search), v = m && m[1];
-  try{ if(m) sessionStorage.setItem("ic-scroll", v); else v = sessionStorage.getItem("ic-scroll"); }catch(e){}
-  if(v === "1") document.documentElement.setAttribute("data-scroll", ""); })();
+/* Временно, до решения владельца: новый уход и возврат меню, ?menu=1 (HANDOFF, «Уход меню ?menu=1»). Держится до закрытия вкладки, ?menu=0 — снять. */
+(function(){ if(window.top !== window.self) return; var m = /[?&]menu=([01])(?!\d)/.exec(location.search), v = m && m[1];
+  try{ if(m) sessionStorage.setItem("ic-menu", v); else v = sessionStorage.getItem("ic-menu"); }catch(e){}
+  if(v === "1") document.documentElement.setAttribute("data-menu", ""); })();
 </script>
 <style>
   html,body{margin:0;background:#e9e6df}
@@ -28,20 +28,6 @@
      app.css, :where() — без веса, чтобы правило .ic{} из app.css его заменило. */
   html.ic-flow-bg,html.ic-flow-bg body{background:#16130f}
   :where(#iconologie){min-height:100vh;min-height:100lvh;background:#e9e6df}
-  /* ?scroll=1: окно не прокручивается, страница движется в #ic-scroller (app.js, «прокрутка страницы»). У #ic-scroller и #iconologie position:static —
-     поэтому меню (position:absolute, app.css) отсчитывается от #ic-shell и лежит НАД прокруткой, хотя в разметке остаётся на своём месте. */
-  html[data-scroll],html[data-scroll] body{height:100%;overflow:hidden;overscroll-behavior:none}
-  /* фон: выше страницы — цвет меню, ниже — бумага (плитка вдвое выше окна, сдвинута на половину) */
-  html[data-scroll][data-scroll]{background:linear-gradient(#16130f 50%,#dcd9ce 50%) 50% 50%/100% 200% repeat #16130f}
-  html[data-scroll][data-scroll] body{background:none}
-  #ic-shell{position:fixed;top:0;right:0;bottom:0;left:0}
-  #ic-scroller{--ic-under:0px;height:calc(100% + var(--ic-under));overflow-x:hidden;overflow-y:auto;overscroll-behavior-y:none;scrollbar-gutter:stable;outline:0;background:#e9e6df}
-  /* телефон и планшет: прокрутка продолжается под нижнюю панель Safari — если под ней что-то видно, это та же бумага страницы, без шва.
-     Конец страницы от этого не сдвигается: столько же добавлено снизу к самой странице. */
-  @media (hover:none) and (pointer:coarse){#ic-scroller{--ic-under:120px}}
-  #ic-scroller.ic-sc-lock,html.ic-hs-lock #ic-scroller{overflow-y:hidden}
-  html[data-scroll]::view-transition{inset:0 0 -300px 0;background:#dcd9ce}
-
   /* Верхняя строка шапки — один в один как верхняя строка шапки 94hours.com (Header.astro, .r1): высота 37px на телефоне /
      61px от 900px, фон #16130f, поля 20px / 40px, слева вордмарк LIBRARY (16px / 18px высотой, как ANDREY STEPIN),
      справа RU / EN / FR (16px EB Garamond, разрядка .06em, кнопки 46×26 / 46×38, активная — плашка .12 с рамкой .3, радиус 8px).
@@ -100,6 +86,6 @@
 <body>
 <div class="back-bar"><span class="back-bar-brand" id="back-bar-brand"></span><span id="back-bar-lang"></span></div>
 <div id="iconologie" data-book="library" data-top="52px"></div>
-<script src="app.js?v=288"></script>
+<script src="app.js?v=289"></script>
 </body>
 </html>

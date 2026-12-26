@@ -2353,47 +2353,17 @@ html.ic-navd .ic .ic-wrap{animation:none}
 .ic-obj-img{width:auto;height:auto}   /* атрибуты width/height не меняют размер */
 .ic-obj-img[data-wh]{box-sizing:content-box;width:min(var(--iw),calc(40vh * var(--ir)))}
 
-/* ---------- ?scroll=1: прокрутка внутри окна (html[data-scroll]; index.html, app.js; HANDOFF, «Прокрутка внутри окна») ---------- */
-/* меню — над прокруткой, место под него — отступ страницы (--ic-head-h, app.js). Главная, «Мотивы» и эмблема Альчато (.ic-stack-flow): меню едет со страницей, как было. */
-html[data-scroll] #iconologie{min-height:100%;padding-bottom:var(--ic-under)}
-html[data-scroll] #iconologie:not(:has(> .ic-stack-flow)){padding-top:var(--ic-head-h,0px)}
-html[data-scroll].ic-flow-page #iconologie{padding-bottom:calc(var(--ic-under) + env(safe-area-inset-bottom,0px))}
-html[data-scroll].ic-flow-page #iconologie:has(.ic-mot-stack){min-height:calc(100% + var(--top2,111px))}
-:where(html[data-scroll] #iconologie > :not(.ic-stack)){position:relative}   /* позиционированное внутри страницы движется с ней, а не стоит вместе с меню */
-html[data-scroll] .ic .ic-stack:not(.ic-stack-flow){position:absolute;left:0;right:0;pointer-events:none}
-html[data-scroll] #iconologie.ic-has-sv > .ic-stack:not(.ic-stack-flow){right:var(--pw)}   /* скан рядом с текстом (широкий экран) */
-html[data-scroll] .ic .ic-stack:not(.ic-stack-flow) :is(a,button,input,label){pointer-events:auto}
-/* Уход и возврат — как .film и .shade шапки 94hours.com. Здесь уходят две строки (LIBRARY и вкладки книги), плёнка лежит на обеих (--ic-stack-hide — их
-   высота). Путь вдвое длиннее, поэтому край доходит до надписи раньше: сдвиг ждёт --ic-go, чтобы она успела погаснуть. На самой картинке LIBRARY нет ни
-   opacity, ни filter, ни mask, ни will-change — на iOS она от этого пропадала. */
-html[data-scroll] .ic-stack:not(.ic-stack-flow){--ic-go:.08s;transition:transform .3s cubic-bezier(.2,0,.2,1);will-change:auto}
-html[data-scroll] .ic-stack.ic-stack-hidden:not(.ic-stack-flow){transition:transform .35s cubic-bezier(.45,0,.55,1) var(--ic-go)}
-html[data-scroll] .ic-stack:not(.ic-stack-flow) .back-bar::before{content:"";position:absolute;left:0;right:0;top:0;height:var(--ic-stack-hide,0px);z-index:2;background:#16130f;pointer-events:none;
-  opacity:0;transition:opacity .25s cubic-bezier(0,0,.58,1) .08s}
-html[data-scroll] .ic-stack.ic-stack-hidden:not(.ic-stack-flow) .back-bar::before{opacity:1;transition:opacity .2s cubic-bezier(.2,0,.2,1)}
-html[data-scroll] .ic-stack:not(.ic-stack-flow) .back-bar::after{content:"";position:absolute;left:0;right:0;top:0;height:28px;z-index:3;pointer-events:none;transform:translateY(-100%);transition:transform .3s cubic-bezier(.2,0,.2,1);
-  background:linear-gradient(#16130f 0%,rgba(22,19,15,.95) 15%,rgba(22,19,15,.85) 30%,rgba(22,19,15,.68) 45%,rgba(22,19,15,.45) 62%,rgba(22,19,15,.24) 78%,rgba(22,19,15,.08) 91%,rgba(22,19,15,0) 100%)}
-@media (min-width:900px){html[data-scroll] .ic-stack:not(.ic-stack-flow) .back-bar::after{height:32px}}
-html[data-scroll] .ic-stack.ic-stack-hidden:not(.ic-stack-flow) .back-bar::after{transform:translateY(calc(var(--ic-stack-hide,0px) - env(safe-area-inset-top,0px)));transition:transform .35s cubic-bezier(.45,0,.55,1) var(--ic-go)}
-/* линия под LIBRARY и тень строки гаснут вместе с уходом */
-html[data-scroll] .ic-stack:not(.ic-stack-flow) .ic-booktabs::after{transition:opacity .3s cubic-bezier(.2,0,.2,1)}
-html[data-scroll] .ic-stack:not(.ic-stack-flow) .back-bar{transition:height .2s ease,box-shadow .3s cubic-bezier(.2,0,.2,1)}
-html[data-scroll] .ic-stack.ic-stack-hidden:not(.ic-stack-flow) .ic-booktabs::after{opacity:0;transition:opacity .35s cubic-bezier(.45,0,.55,1)}
-html[data-scroll] .ic-stack.ic-stack-hidden:not(.ic-stack-flow) .back-bar{box-shadow:0 8px 24px -14px rgba(0,0,0,0);transition:height .2s ease,box-shadow .35s cubic-bezier(.45,0,.55,1)}
-/* нижняя строка не темнеет: пока верх уходит и возвращается, она над тенью; под шторкой поиска — как обычно, ниже неё */
-html[data-scroll] .ic-stack:not(.ic-stack-flow) .ic-rbar{transition:z-index 0s linear .3s}
-html[data-scroll] .ic-stack.ic-stack-hidden:not(.ic-stack-flow) .ic-rbar{z-index:11;transition:none}
-html[data-scroll] .ic-stack:not(.ic-stack-flow):has(.ic-rb-sheet-open) .ic-rbar{z-index:5;transition:none}
-/* щель: строки меню и полоса над ними стояли встык, на дробных пикселях каждая сглаживает свой край, и сквозь стык видна страница. Полоса продолжена вниз
-   под все строки — одна сплошная подложка, стыков нет */
-html[data-scroll] .ic-stack:not(.ic-stack-flow)::before{bottom:2px;height:auto;top:-120px}
-html[data-scroll] .ic-stack-flow .ic-rbar::before{bottom:calc(100% - 4px)}
-/* смена страницы: спрятанное меню встаёт на место без анимации */
-html[data-scroll] .ic-sc-still :is(.back-bar,.ic-booktabs,.ic-rbar),html[data-scroll] .ic-sc-still :is(.back-bar,.ic-booktabs)::after,html[data-scroll] .ic-sc-still .back-bar::before{transition:none!important}
-/* «Найти…» в строке раздела. Подсказку поля браузер ставит по своим правилам (поле 16px высотой 44, подсказка 10,5px), соседние подписи — строка в кнопке
-   высотой 36; на iPhone они расходятся на 1px. Здесь подпись — такая же строка по центру такой же ячейки, что у соседей; подсказка поля прозрачна. */
-html[data-scroll] .ic .ic-rbar-findcell[data-ph]::before{content:attr(data-ph);position:absolute;inset:0 8px;display:flex;align-items:center;justify-content:safe center;overflow:hidden;white-space:nowrap;pointer-events:none;
+/* ---------- ?menu=1: уход и возврат меню (html[data-menu]; app.js, stackHide; HANDOFF, «Уход меню ?menu=1») ---------- */
+/* Движение ведёт app.js. На картинке LIBRARY не ставить opacity, filter, mask, will-change: на iOS она от этого пропадала — гасит плёнка над строкой. */
+html[data-menu] .ic-stack:not(.ic-stack-flow){transition:none}
+.ic-mv{position:absolute;left:0;right:0;top:0;z-index:11;overflow:hidden;pointer-events:none}
+.ic-mv-f{position:absolute;left:0;right:0;background:#16130f;opacity:0}
+.ic-mv-s{position:absolute;left:0;right:0;top:0;height:22px;background:linear-gradient(#16130f,rgba(22,19,15,0));opacity:0}
+/* щель: строки меню и полоса над ними стояли встык, на дробных пикселях сквозь стык видна страница. Полоса продолжена вниз под все строки — одна подложка */
+html[data-menu] .ic-stack:not(.ic-stack-flow)::before{top:-120px;bottom:2px;height:auto}
+/* «Найти…»: подсказку поля браузер ставит по своим правилам, соседние подписи — строка в кнопке. Здесь подпись — такая же строка по центру такой же ячейки. */
+html[data-menu] .ic .ic-stack:not(.ic-stack-flow) .ic-rbar-findcell[data-ph]::before{content:attr(data-ph);position:absolute;inset:0 8px;display:flex;align-items:center;justify-content:safe center;overflow:hidden;white-space:nowrap;pointer-events:none;
   font-size:10.5px;line-height:1.6;letter-spacing:.07em;text-transform:uppercase;color:rgba(var(--cream),.9)}
-@media (max-width:460px){html[data-scroll] .ic .ic-rbar-findcell[data-ph]::before{letter-spacing:.045em}}
-html[data-scroll] .ic .ic-rbar-findcell[data-ph]:is(:focus-within,:has(input:not(:placeholder-shown)))::before{content:none}
-html[data-scroll] .ic .ic-rbar-findcell[data-ph] input::placeholder{color:transparent}
+@media (max-width:460px){html[data-menu] .ic .ic-stack:not(.ic-stack-flow) .ic-rbar-findcell[data-ph]::before{letter-spacing:.045em}}
+html[data-menu] .ic .ic-stack:not(.ic-stack-flow) .ic-rbar-findcell[data-ph]:is(:focus-within,:has(input:not(:placeholder-shown)))::before{content:none}
+html[data-menu] .ic .ic-stack:not(.ic-stack-flow) .ic-rbar-findcell[data-ph] input::placeholder{color:transparent}

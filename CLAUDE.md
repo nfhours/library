@@ -2,6 +2,19 @@
 
 ## Метки отката
 
+### backup-before-menu-fade
+
+Состояние `nfhours/library` `main` перед `?menu=1` и удалением `?scroll=1` (app.js v288, `= c1d8f23e`). Метка есть локально и в `origin`. Данные книг не менялись. Откат новым коммитом; версию поднять (в примере 290; если занята — следующую). Вернётся и `?scroll=1`; чистый v287 — тот же порядок с `6cd78208` вместо метки.
+
+```sh
+# в клоне nfhours/library на ветке main
+git fetch origin --tags
+git checkout backup-before-menu-fade -- app.js app.css index.html
+sed -i '' 's/app.js?v=[0-9]*/app.js?v=290/' index.html
+sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "290"/' app.js
+git add app.js app.css index.html && git commit -m "Откат к backup-before-menu-fade" && git push origin main
+```
+
 ### backup-before-inner-scroll
 
 Состояние `nfhours/library` `main` перед прокруткой внутри окна (`?scroll=1`) и удалением вариантов фона `?bg=` (app.js v287). Метка есть локально и в `origin` (= `2c2de12f`). Данные книг не менялись. Откат новым коммитом; версию поднять (в примере 289; если занята — следующую).
