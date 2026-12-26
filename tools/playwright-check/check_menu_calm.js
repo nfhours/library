@@ -35,7 +35,7 @@ function frames(file,dir,from,dur){const raw=execFileSync('ffmpeg',['-loglevel',
    if(mode!=='coast'||dir==='назад')ok(N+'старая стоит до замены',l.filter(x=>x[2]===0).every(x=>Math.abs(x[1]-y0)<=1),l.slice(Math.max(0,i-4),i+1));
    ok(N+'без замка и временных классов',!l.some(x=>/ic-vt|ic-menu-in|ic-stack-pin|ic-flow-bg/.test(x[5]))&&(mode==='coast'||!l.some(x=>/ic-hs-lock/.test(x[5]))),[...new Set(l.map(x=>x[5]))]);
    if(dir==='туда')ok(N+'место сразу верное',l.slice(i).every(x=>x[1]===b1.y||(mode==='coast'&&x[0]-l[i][0]<100))&&(b1.y===0||/saturno/.test(to)),l.slice(i,i+5));else if(mode!=='coast'&&!/index|verrien/.test(a))/* указатель Картари и Веррьен открываются сверху — так и без ?menu=1 */ ok(N+'прежнее место',Math.abs(b1.y-(/r137|alc|aud|plate/.test(a)&&!/plates/.test(a)?b1.y:p.y0))<=2,[p.y0,b1.y]);
-   const vis=l.slice(i).findIndex(x=>x[3]>=.99);ok(N+'проявилось с нуля не дольше 260 мс',i<0||(l[i][3]<.6&&vis>=0&&l[i+vis][0]-l[i][0]<=260),l.slice(i,i+14).map(x=>[x[0],x[3]]));
+   const vis=l.slice(i).findIndex(x=>x[3]>=.99);ok(N+'проявилось с нуля',i<0||(l[i][3]<.1&&vis>=0&&l[i+vis][0]-l[i][0]<=900),l.slice(i,i+14).map(x=>[x[0],x[3]]));
    ok(N+'меню на месте',b1.flow||b1.top===0,b1);if(b0.hid&&!b1.flow)ok(N+'меню выезжает, а не выскакивает',i<0||(l[i][4]<-15&&l.slice(i).some(x=>x[4]<-2&&x[4]>l[i][4]+2)),l.slice(i,i+10).map(x=>x[4])); }
   const p=global.__p,c=global.__c;if(!p)continue;ok(nm+' без ошибок',!p.errs.length,p.errs);const v=p.video();await c.close();const f=await v.path();global.__p=null;
   for(const [dir,at,b0,b1] of p.marks){ const F=frames(f,tmp,Math.max(0,at-.35),2.1);let pk=0,pkMax=0,hole=0;F.forEach(b=>{let k=0;for(let q=0;q<b.length;q+=3)if(b[q]>190&&b[q+1]<90&&b[q+2]>140)k++;if(k>60){pk++;pkMax=Math.max(pkMax,k);}
