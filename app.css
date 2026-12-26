@@ -2369,3 +2369,25 @@ html[data-menu] .ic .ic-stack:not(.ic-stack-flow) .ic-rbar-findcell[data-ph]::be
 html[data-menu] .ic .ic-stack:not(.ic-stack-flow) .ic-rbar-findcell[data-ph]:is(:focus-within,:has(input:not(:placeholder-shown)))::before{content:none}
 html[data-menu] .ic .ic-stack:not(.ic-stack-flow) .ic-rbar-findcell[data-ph] input::placeholder{color:transparent}
 @media (max-height:500px) and (orientation:landscape){html[data-menu] .ic-stack:not(.ic-stack-flow):has(.ic-rbar)::before{bottom:16px}}   /* 14px под строкой раздела — отступ, не меню */
+/* Верхняя панель Safari берёт цвет у закреплённого или прилипающего элемента под ней (WebKit, fixedContainerEdges): у меню свой цвет фона; у «Мотивов» и эмблем
+   Альчато строки остаются частью страницы — sticky с недостижимым top ведёт себя как обычная строка, но цвет панели даёт. */
+html[data-menu] .ic-stack:not(.ic-stack-flow){background-color:#16130f}
+@media (max-height:500px) and (orientation:landscape){html[data-menu] .ic-stack:not(.ic-stack-flow):has(.ic-rbar){border-bottom:14px solid transparent;background-clip:padding-box}
+  html[data-menu] .ic-stack:not(.ic-stack-flow) .ic-rbar{margin-bottom:0}
+  html[data-menu] .ic-stack:not(.ic-stack-flow):has(.ic-rbar)::before{bottom:2px}}
+html[data-menu] .ic-stack-flow .back-bar,html[data-menu] .ic-stack-flow .ic-booktabs{position:sticky;top:-1000px}
+/* верх самой страницы под меню тоже тёмный: если Safari на кадр сдвинет меню ниже, над ним не видно бумаги */
+html[data-menu] #iconologie:has(> .ic-stack){background-image:linear-gradient(#16130f,#16130f),url(img/foxing_n.png),url(img/paper_n.jpg);background-position:0 0,220px 140px,0 0;background-size:100% 34px,1400px,1024px;background-repeat:no-repeat,repeat,repeat}
+html[data-menu] #iconologie:has(> .ic-stack):has(.ic-home){background-image:linear-gradient(#16130f,#16130f),url(img/paper_n.jpg);background-position:0 0,0 0;background-size:100% 34px,1024px;background-repeat:no-repeat,repeat}
+/* затемнение под шторкой — до низа экрана и под панелью Safari (app.js, syncSheetChrome) */
+html[data-menu] #ic-rb-dim{height:calc(100vh + 300px);height:calc(100lvh + 300px)}
+html[data-menu] #ic-rb-dim > i{display:block;height:0}
+html[data-menu] .ic-rb-sheet-panel{overscroll-behavior:contain}
+/* алфавит справа в списке Рипы 1603 — как в указателе Картари */
+@media (max-width:620px){.ic .ic-wrap.ic-rp-az{padding-right:calc(32px + env(safe-area-inset-right))}}
+/* заголовок прямо над плитками (Рипа 1603, «Гравюры»): 18px от нижнего края букв; хвосты букв g, р, у выступают за строку на 4–5px */
+html[data-menu] .ic .ic-head + .ic-gal{margin-top:22px}
+@media (min-width:761px){html[data-menu] .ic .ic-head + .ic-gal{margin-top:23px}}
+/* обложка: от меню до первой строки столько же, сколько в «Гравюрах» (обложка Картари с орнаментом — без изменений) */
+@media (max-width:760px){html[data-menu] .ic-home-rp .ic-home-hero{margin-top:0}}
+html[data-menu] .ic .ic-rbar-row.ic-rbar-two > *{flex:0 0 50%;box-sizing:border-box}

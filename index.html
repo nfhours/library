@@ -29,8 +29,11 @@
   html.ic-flow-bg,html.ic-flow-bg body{background:#16130f}
   /* ?menu=1: под страницей та же бумага, что на самой странице (плитка от того же угла) — конец страницы продолжается без шва */
   html[data-menu]{overscroll-behavior-y:none}
-  html[data-menu],html[data-menu] body{background:url(img/foxing_n.png) 220px 140px/1400px repeat,url(img/paper_n.jpg) 0 0/1024px repeat,#ddd8ce}
-  html[data-menu]:has(.ic-home),html[data-menu]:has(.ic-home) body{background:url(img/paper_n.jpg) 0 0/1024px repeat,#ddd8ce}
+  /* цвет html Safari показывает за краями страницы: вверху — цвет меню, у нижнего края — бумага (класс ic-low, app.js, edgeSync). Картинки — на самой странице */
+  html[data-menu]{background:url(img/foxing_n.png) 220px 140px/1400px repeat,url(img/paper_n.jpg) 0 0/1024px repeat,#16130f}
+  html[data-menu]:has(.ic-home){background:url(img/paper_n.jpg) 0 0/1024px repeat,#16130f}
+  html[data-menu].ic-low{background-color:#ddd8ce}
+  html[data-menu] body{background:none}
   :where(#iconologie){min-height:100vh;min-height:100lvh;background:#e9e6df}
   /* Верхняя строка шапки — один в один как верхняя строка шапки 94hours.com (Header.astro, .r1): высота 37px на телефоне /
      61px от 900px, фон #16130f, поля 20px / 40px, слева вордмарк LIBRARY (16px / 18px высотой, как ANDREY STEPIN),
@@ -90,6 +93,6 @@
 <body>
 <div class="back-bar"><span class="back-bar-brand" id="back-bar-brand"></span><span id="back-bar-lang"></span></div>
 <div id="iconologie" data-book="library" data-top="52px"></div>
-<script src="app.js?v=290"></script>
+<script src="app.js?v=291"></script>
 </body>
 </html>
