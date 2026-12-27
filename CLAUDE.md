@@ -2,6 +2,19 @@
 
 ## Метки отката
 
+### backup-before-menu-all
+
+Состояние `nfhours/library` `main` перед включением нового меню у всех (app.js v293, `= 6c8fe3ae`). Метка есть локально и в `origin`. Данные книг не менялись. После отката новое меню снова только по `?menu=1`, остальные видят прежнее. Откат новым коммитом; версию поднять (в примере 295; если занята — следующую). Пробные страницы `shchel.html` и `shchel2.html` при этом остаются.
+
+```sh
+# в клоне nfhours/library на ветке main
+git fetch origin --tags
+git checkout backup-before-menu-all -- app.js app.css index.html
+sed -i '' 's/app.js?v=[0-9]*/app.js?v=295/' index.html
+sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "295"/' app.js
+git add app.js app.css index.html && git commit -m "Откат к backup-before-menu-all" && git push origin main
+```
+
 ### backup-before-menu-soft
 
 Состояние `nfhours/library` `main` перед мягкими переходами при `?menu=1` (app.js v292, `= 0e0988d9`). Метка есть локально и в `origin`. Данные книг не менялись; без параметра сайт тот же. Откат новым коммитом; версию поднять (в примере 294; если занята — следующую). Пробная страница `shchel.html` при этом остаётся; убрать её — `git rm shchel.html`.
