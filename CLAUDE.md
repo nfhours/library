@@ -2,6 +2,24 @@
 
 ## Метки отката
 
+### backup-before-iconologie-tire
+
+Состояние `nfhours/library` `main` перед заменой длинных тире в описаниях Рипы 1677 и правкой размера гравюры в её статьях (app.js v302, `= 4cf02d7b`). Метка есть локально и в `origin`. Описания и код откатываются независимо, новым коммитом; версию кода поднять (в примере 304; если занята — следующую).
+
+```sh
+# ОПИСАНИЯ (в клоне nfhours/library на ветке main)
+git fetch origin --tags
+git restore --source=backup-before-iconologie-tire --staged --worktree -- books/iconologie/entries.json
+git commit -m "Откат описаний 1677 к backup-before-iconologie-tire" && git push origin main
+
+# КОД (там же)
+git fetch origin --tags
+git checkout backup-before-iconologie-tire -- app.js app.css index.html
+sed -i '' 's/app.js?v=[0-9]*/app.js?v=304/' index.html
+sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "304"/' app.js
+git add app.js app.css index.html && git commit -m "Откат кода к backup-before-iconologie-tire" && git push origin main
+```
+
 ### backup-before-attrs-tire
 
 Описания «Что изображено» Рипы 1603 до замены длинных тире. Метка в `nfhours/ripa-1603` (локально и в `origin`) = `7257cbb`. Код сайта не менялся (app.js v302), сайт берёт данные без номера версии.
