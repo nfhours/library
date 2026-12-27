@@ -9,7 +9,7 @@
   // у iOS Safari он относится к записи истории, и новая запись снова «auto».
   function ensureManual(){ try{ if(history.scrollRestoration !== "manual") history.scrollRestoration = "manual"; }catch(e){} }
   ensureManual();
-  var APP_VER = "298";
+  var APP_VER = "299";
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*$/, "") : "./";
   var root = document.getElementById("iconologie");
@@ -1492,7 +1492,7 @@
         var ornSlug = (ornCfg && ornCfg.enabled) ? (ornCfg.source || slug) : null;
         // Количество запросов этапа B известно здесь, синхронно, ДО того,
         // как они запущены ниже — этим и пользуется stageBReady выше.
-        stageBHeadersExpected = 1 + (ornSlug ? 3 : 0);
+        stageBHeadersExpected = 1 + (ornSlug ? 3 : 0) + (slug === "ripa1603" ? 1 : 0);
         return Promise.all([
           Promise.resolve(meta),
           trackedFetch(dataDir+"entries.json", "stageB"),
@@ -1501,7 +1501,8 @@
           ornSlug ? Promise.all([
               trackedFetch(BASE+"books/"+ornSlug+"/engravings.json", "stageB").catch(function(){ return []; }),
               trackedFetch(BASE+"books/"+ornSlug+"/engraving_map.json", "stageB").catch(function(){ return {}; })
-            ]) : Promise.resolve(null)
+            ]) : Promise.resolve(null),
+          slug === "ripa1603" ? trackedFetch(dataDir+"engravings.json", "stageB").catch(function(){ return []; }) : Promise.resolve(null)
         ]);
       }).then(function(res){
       var meta = res[0], data = res[1], ornList = res[2], engRes = res[3];
@@ -1521,6 +1522,7 @@
       var book = {slug:slug, meta:meta, items:items, byId:byId, dir:dataDir,
         ornaments:groupOrnaments(ornList, ornSlug),
         engravings:groupEngravings(engRes, ornSlug)};
+      if(res[4]){ book.engPg = {}; res[4].forEach(function(e){ book.engPg[e.file] = R3_MISPRINT[e.scan] || e.printed; }); }   // страница, на которой напечатана гравюра (engPage)
       books[slug] = book;
       finishProgress();
       settle(book);
@@ -4486,10 +4488,11 @@
     fill();
     return {setFind:setFind, tabs:tabsEl};
   }
-  // Рипа 1603: у статьи с двумя гравюрами под каждой плиткой — страница, на которой напечатана эта гравюра (номер скана — в имени файла; страницы идут подряд)
+  // Рипа 1603: под гравюрой — страница, на которой напечатана она сама (сетка «Гравюры» и плитки «Мотивов»); у других книг и без engravings.json — страница статьи.
+  // R3_MISPRINT — номер страницы в книге набран с ошибкой: скан -> верный номер (напечатано 102, 911, 462; HANDOFF, «Рипа 1603: список, «Мотивы», гравюры»)
+  var R3_MISPRINT = {135:"110", 138:"113", 283:"262"};
   function engPage(book, it, k){
-    var f = isR3(book) && it.img && it.img.length > 1 && /^(\d{4})_/.exec(it.img[k||0]);
-    return f && it.scan ? (+it.page) + (+f[1]) - (+it.scan) : it.page;
+    return (book.engPg && it.img && book.engPg[String(it.img[k||0]).replace(/\.\w+$/, "")]) || it.page;
   }
   function motThumb(book, it){
     if(motIsPlObj(it)) return engBaseOf(book)+"thumb/"+it.file+"_t.webp";
