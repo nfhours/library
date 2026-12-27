@@ -2,6 +2,19 @@
 
 ## Метки отката
 
+### backup-before-attrs-tire
+
+Описания «Что изображено» Рипы 1603 до замены длинных тире. Метка в `nfhours/ripa-1603` (локально и в `origin`) = `7257cbb`. Код сайта не менялся (app.js v302), сайт берёт данные без номера версии.
+
+```sh
+# в клоне nfhours/ripa-1603 на ветке main
+git fetch origin --tags
+git restore --source=backup-before-attrs-tire --staged --worktree -- entries.json
+git commit -m "Откат описаний к backup-before-attrs-tire" && git push origin main
+```
+
+Исходники описаний: в клоне `nfhours/library` откатить (`git revert`) коммит «Рипа 1603: исходники описаний без длинных тире».
+
 ### backup-before-r3-nomera
 
 Состояние `main` обоих репозиториев перед удалением пробы `?verh=1`, правкой номеров страниц 19 статей Рипы 1603 и размера гравюры в статье. Метки есть локально и в `origin`: `nfhours/library` = `ff48e686` (app.js v300, проба в нём ещё есть), `nfhours/ripa-1603` = `70c8e0d`. Код и данные откатываются независимо, новым коммитом; версию поднять (в примере 303; если занята — следующую).

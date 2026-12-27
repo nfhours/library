@@ -9,8 +9,8 @@
     6,
     7
    ],
-   "what": "Январь: мужчина мужественного вида, стоящий возле точильного круга для железных орудий, с садовым ножом в правой руке, показывающий указательным пальцем левой руки разные железные орудия, нужные для земледелия, которые лежат на земле с одной стороны; с другой стороны — петух",
-   "meaning": "Мужественный вид и садовый нож в правой руке — потому что в этом месяце можно пересмотреть все железные орудия для обработки виноградников; круг — потому что в этом месяце надо иметь оселки, камни и точильные круги, чтобы орудия хорошо резали; орудия, показываемые левой рукой, — потому что в этом месяце их надо привести в порядок для следующего месяца; петух — потому что он должен быть очень бдителен и дела не должны откладываться со дня на день",
+   "what": "Январь: мужчина мужественного вида, стоящий возле точильного круга для железных орудий, с садовым ножом в правой руке, показывающий указательным пальцем левой руки разные железные орудия, нужные для земледелия, которые лежат на земле с одной стороны; с другой стороны петух",
+   "meaning": "Мужественный вид и садовый нож в правой руке, потому что в этом месяце можно пересмотреть все железные орудия для обработки виноградников; круг, потому что в этом месяце надо иметь оселки, камни и точильные круги, чтобы орудия хорошо резали; орудия, показываемые левой рукой, потому что в этом месяце их надо привести в порядок для следующего месяца; петух, потому что он должен быть очень бдителен и дела не должны откладываться со дня на день",
    "what_en": "January: a man of virile appearance, standing beside a wheel for sharpening iron tools, with a pruning hook in his right hand, pointing with the index finger of his left to various iron tools necessary for agriculture, which lie on the ground on one side, and on the other a cock",
    "meaning_en": "The virile appearance and the pruning hook in the right hand, because in this month one can look over all the iron tools used in the cultivation of vines; the wheel, because in this month one must have whetstones, stones and wheels for sharpening the tools so that they cut well; the tools shown with the left hand, because in this month they must be put in order for the following month; the cock, because he must be very vigilant and business must not be put off from day to day",
    "what_frtrans": "Janvier : un homme d'aspect viril, se tenant à côté d'une roue à aiguiser les outils de fer, avec une serpe dans la main droite, montrant de l'index de la gauche divers outils de fer nécessaires à l'agriculture, posés à terre d'un côté ; de l'autre côté, un coq",
@@ -35,7 +35,7 @@
     15
    ],
    "what": "Март: юноша с лопатой в руке, показывающий, что окапывает лозы; с одной стороны конь",
-   "meaning": "Юным его изображают, потому что работа лопатой очень тяжела и потому что в этом месяце начинают окапывать лозы; конь рядом — потому что в этом месяце кони приходят в охоту в весеннее равноденствие",
+   "meaning": "Юным его изображают, потому что работа лопатой очень тяжела и потому что в этом месяце начинают окапывать лозы; конь рядом, потому что в этом месяце кони приходят в охоту в весеннее равноденствие",
    "what_en": "March: a young man with a spade in his hand, shown baring the roots of the vines; on one side a horse",
    "meaning_en": "He is depicted young because the work of the spade is of great labour and because in this month one begins to bare the vines; the horse is beside him because in this month horses come into heat at the spring equinox",
    "what_frtrans": "Mars : un jeune homme avec une bêche à la main, montrant qu'il déchausse les vignes ; d'un côté, un cheval",
@@ -46,7 +46,7 @@
     17
    ],
    "what": "Апрель: крестьянин с обнажёнными руками, ставящий тростники у лоз, то есть натягивающий их; неподалёку корова, которая пасётся, с телёнком, сосущим эту корову",
-   "meaning": "Таков совет многих писавших о земледелии; корова с телёнком — потому что телята обычно рождаются в этом месяце, а благодаря обилию пастбищ коровы выдерживают труды и кормление",
+   "meaning": "Таков совет многих писавших о земледелии; корова с телёнком, потому что телята обычно рождаются в этом месяце, а благодаря обилию пастбищ коровы выдерживают труды и кормление",
    "what_en": "April: a bare-armed peasant who puts canes to the vines, that is, trains them; not very far away a cow grazing, with a calf that suckles the cow",
    "meaning_en": "This is the advice given by many who treat of agriculture; the cow with the calf, because calves are accustomed to be born in this month, and because of the abundance of pastures the cows withstand the labours and the suckling",
    "what_frtrans": "Avril : un paysan bras nus, qui met les roseaux aux vignes, c'est-à-dire qui les tend ; non très loin de lui, une vache qui paît avec un veau qui tète cette vache",
@@ -57,7 +57,7 @@
     18,
     19
    ],
-   "what": "Апрель, иначе: вместо коровы — человек, который стрижёт овец",
+   "what": "Апрель, иначе: вместо коровы человек, который стрижёт овец",
    "meaning": "В этом месяце, по Палладию, стригут овец; в это время бывает первая и самая сильная случка баранов, и от них зимой появляются ягнята",
    "what_en": "April, otherwise: in place of the cow, a man who shears the sheep",
    "meaning_en": "In this month, according to Palladius, sheep are shorn; at this time comes the first and strongest mating of the rams, and from them in winter come the lambs",
@@ -95,8 +95,8 @@
     29,
     30
    ],
-   "what": "Июль: крепкий крестьянин на гумне, полуобнажённый, с цепом в обеих руках — орудием для молотьбы зерна, показывающий, стоя с красивой осанкой, что молотит зерно, разложенное на гумне; рядом с гумном лопата, грабли и другие орудия для такого занятия",
-   "meaning": "Самое примечательное действие этого месяца — уборка зерна",
+   "what": "Июль: крепкий крестьянин на гумне, полуобнажённый, с цепом в обеих руках, орудием для молотьбы зерна, показывающий, стоя с красивой осанкой, что молотит зерно, разложенное на гумне; рядом с гумном лопата, грабли и другие орудия для такого занятия",
+   "meaning": "Самым примечательным действием этого месяца считается уборка зерна",
    "what_en": "July: a robust peasant on a threshing floor, half naked, with a flail in both hands, an instrument for threshing grain, shown standing in a fine attitude threshing the grain spread on the threshing floor; beside it a shovel, a rake and other instruments for such an exercise",
    "meaning_en": "The most notable effect of this month is the harvest of the grains",
    "what_frtrans": "Juillet : un paysan robuste, dans une aire, à moitié nu, avec un fléau dans les deux mains, instrument pour battre le blé, montrant avec une belle attitude qu'il bat le blé étendu sur l'aire ; à côté de celle-ci une pelle, un râteau et d'autres instruments pour un tel exercice",
@@ -108,7 +108,7 @@
     33
    ],
    "what": "Август: мужчина в позе человека, который чинит бочки, чаны, лохани и бочонки, при нём все орудия, необходимые для такой работы; рядом можно изобразить также наседку с цыплятами",
-   "meaning": "Наседка с цыплятами — потому что цыплята, родившиеся в этом месяце, несут гораздо больше яиц, чем те, что родились в другие месяцы",
+   "meaning": "Наседка с цыплятами, потому что цыплята, родившиеся в этом месяце, несут гораздо больше яиц, чем те, что родились в другие месяцы",
    "what_en": "August: a man in the act of mending barrels, vats, tubs and casks, with all the instruments necessary for such a task beside him; a broody hen with chicks can also be depicted beside him",
    "meaning_en": "The broody hen with chicks, because the chickens that are born in this month lay many more eggs than the others, which are born in other months",
    "what_frtrans": "Août : un homme en train de réparer des tonneaux, des cuves, des seaux et des barils, avec près de lui tous les instruments nécessaires à un tel office ; on pourra aussi représenter à côté une poule couveuse avec ses poussins",
@@ -120,7 +120,7 @@
     36
    ],
    "what": "Сентябрь: мужчина с корзиной, полной винограда, с обнажёнными бёдрами и ногами, как те, кто занят добыванием сусла из винограда; рядом чан, полный винограда, показанный раздавленным, из которого выходит сусло и течёт в другой сосуд; рядом также два или три улья",
-   "meaning": "Обнажённые бёдра и ноги — как у тех, кто занят добыванием сусла из винограда; ульи — потому что в этом месяце делают мёд",
+   "meaning": "Обнажённые бёдра и ноги, как у тех, кто занят добыванием сусла из винограда; ульи, потому что в этом месяце делают мёд",
    "what_en": "September: a man with a basket full of grapes, with thighs and legs bare, like those who busy themselves in the work of drawing the must from the grapes; beside him a vat full of grapes, shown crushed, from which the must comes out into another vessel; also two or three small hives beside him",
    "meaning_en": "The bare thighs and legs, like those who busy themselves in drawing the must from the grapes; the hives, because honey is made in this month",
    "what_frtrans": "Septembre : un homme avec un panier plein de raisins, les cuisses et les jambes nues, comme ceux qui s'occupent des travaux d'extraction du moût des raisins ; à côté une cuve pleine de raisins, montrée foulée, de laquelle le moût sort et entre dans un autre récipient ; à côté aussi deux ou trois ruches",
