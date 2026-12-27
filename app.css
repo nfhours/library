@@ -2376,3 +2376,17 @@ html[data-menu] .ic-mot-tabs{position:relative}
 html[data-menu] .ic .ic-mot-tabs.ic-plt-on .ic-mot-tab[aria-pressed="true"]{background:transparent!important;box-shadow:none!important}
 /* раздел «Мотивов»: от выбора книги до подписи столько же, сколько от плиток до подписи на вкладке «Все» */
 html[data-menu] .ic h2.ic-mot-sh.ic-mot-sh1{margin-top:26px}
+
+/* ---------- подложка под меню (HANDOFF, «Подложка под меню») ---------- */
+/* Тёмная полоса — часть документа: от 300px над краем окна до 10px под ним, поверх страницы (z 9) и под меню (z 10). За прокруткой её ведёт браузер, без скрипта:
+   на 400000px прокрутки сдвиг 400000px, один к одному при любой высоте окна. Самая длинная страница — 98000px (Картари, «Annotationi», ширина 320).
+   Только сенсорный экран и только там, где меню закреплено (не ic-stack-flow, не рамка). Нет animation-timeline — нет полосы. */
+#ic-podl{display:none}
+@supports (animation-timeline:scroll(root)) and (animation-range:0px 400000px){
+  @keyframes ic-podl{from{transform:translateY(-300px)}to{transform:translateY(399700px)}}
+  @media screen and (pointer:coarse){
+    html[data-menu] #iconologie:has(> .ic-stack:not(.ic-stack-flow)) ~ #ic-podl{display:block;position:absolute;top:0;left:0;right:0;height:310px;z-index:9;
+      background:#16130f;pointer-events:none;will-change:transform;transform:translateY(-300px);animation:ic-podl linear both;animation-timeline:scroll(root);animation-range:0px 400000px}
+    html[data-menu] #iconologie.ic-has-sv:has(> .ic-stack:not(.ic-stack-flow)) ~ #ic-podl{right:min(560px,calc(100vw - 800px))}   /* скан рядом с текстом: ширина как у меню */
+  }
+}
