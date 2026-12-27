@@ -78,7 +78,7 @@
     mv.list.forEach(function(a){ a.pause(); a.playbackRate = v ? 1 : -1; a.currentTime = at; a.play(); });
     mv.list[0].onfinish = function(){ if(mv === cur && cur.list[0].playState === "finished") mvStop(); };
   }
-  // ---------- спокойные переходы, ?menu=1 (HANDOFF, «Спокойные переходы») ----------
+  // ---------- спокойные переходы (HANDOFF, «Спокойные переходы») ----------
   // Меню закреплено постоянно (app.css), место под ним — отступ корня. Содержимое заменяется, прокрутка ставится и проявление начинается в одной задаче,
   // то есть в одном кадре. Ни View Transitions, ни временного закрепления меню здесь нет.
   var padSt = null, padRO = MENU && window.ResizeObserver ? new ResizeObserver(function(){ headPad(); }) : null;
@@ -113,7 +113,7 @@
     st.style.setProperty("--ic-stack-hide", h+"px"); st.classList.add("ic-stack-hidden");
     stackHide(st, false, at);
   }
-  // ---------- мягкий переход, ?menu=1 (HANDOFF, «Мягкие переходы») ----------
+  // ---------- мягкий переход (HANDOFF, «Мягкие переходы») ----------
   // Порядок: старое содержимое гаснет (OUT_MS) — замена и прокрутка при нулевой видимости — картинки первого экрана готовы — новое проявляется (IN_MS).
   // Подсветка вкладки, высота плашки и подписи меню начинают в миг нажатия и идут через замену. Все ходы — x*x*(3-2x), с текущего места.
   var OUT_MS = 130, IN_MS = 250, MENU_MS = 300, ROW_OUT = 120, ROW_IN = 180, IMG_WAIT = 300;
@@ -1084,13 +1084,13 @@
   // скрытия на нём (или на меню/строке раздела) оставили бы пустое место над строкой раздела. Только для страницы эмблемы Альчато.
   function flowClean(){
     ["ic-stack","ic-booktabs","ic-rbar"].forEach(function(id){ var e = document.getElementById(id); if(!e) return;
-      e.classList.remove("ic-stack-hidden", "ic-bb-hidden", "ic-rbar-snap");
+      e.classList.remove("ic-stack-hidden");
       ["transform","opacity","visibility","transition"].forEach(function(k){ e.style.removeProperty(k); }); e.style.removeProperty("--ic-stack-hide"); });
     var bb = document.querySelector(".back-bar");
-    if(bb){ bb.classList.remove("ic-bb-hidden"); ["transform","opacity","visibility"].forEach(function(k){ bb.style.removeProperty(k); }); }
+    if(bb){ ["transform","opacity","visibility"].forEach(function(k){ bb.style.removeProperty(k); }); }
   }
   function flowOn(){
-    var ms = MENU && pinStack(); if(ms && ms.classList.contains("ic-mot-stack")){ flowPage(false); headPad(); return; }   // ?menu=1: у главной и «Мотивов» меню закреплено
+    var ms = MENU && pinStack(); if(ms && ms.classList.contains("ic-mot-stack")){ flowPage(false); headPad(); return; }   // MENU: у главной и «Мотивов» меню закреплено
     mvStop(); flowClean(); var st = document.getElementById("ic-stack"); if(st) st.classList.add("ic-stack-flow"); headPad(); flowPage(true); }
 
   // язык: ?lang= в URL (приоритет и запоминается) > сохранённый выбор > data-lang на блоке > ru
@@ -2083,7 +2083,7 @@
   // ctxTypes — см. ctxActiveFor/bindBookBack ниже); hide — true только на
   // обложке в режиме forcedBook (одна книга без самой библиотеки — вести
   // назад некуда).
-  // id="ic-booktabs" — общий якорь для installScrollHide (прячется вместе с
+  // id="ic-booktabs" — общий якорь для installBookHide (прячется вместе с
   // .back-bar, см. его комментарий) и для headerStackH()/syncHeaderStack()
   // выше (высота меню книги, которую строка раздела и столбик букв держат в
   // своих статичных отступах).
@@ -2174,7 +2174,7 @@
   // bindBookSearchSheet — лупа общего меню книги (round «nav-tabs»):
   // открывает/закрывает ту же тёмную шторку, что раньше была ячейкой
   // «Поиск» капсулы читалки (makeRbSheet — тот же общий хелпер, см. его
-  // определение у installScrollHide выше; wireBookSearch — тот же
+  // определение у installBookHide выше; wireBookSearch — тот же
   // контракт, что и на отдельной странице #/<slug>/search). rbSheets —
   // ОБЩИЙ на страницу регистр шторок (его же использует страница для
   // своих ячеек «Содержание»/«Тип» и т.п., см. вызовы в соответствующих
@@ -2277,7 +2277,7 @@
   function hardScrollTo(y){
     var de = document.documentElement;
     hsTarget = y;
-    // ?menu=1: замок только если в миг замены страница ещё ехала по инерции (iOS тогда прокрутку из скрипта не слушает); под ним — бумага html
+    // MENU: замок только если в миг замены страница ещё ехала по инерции (iOS тогда прокрутку из скрипта не слушает); под ним — бумага html
     if(MENU){ setAt = performance.now(); if(!coasting){ window.scrollTo(0, y); return; } coasting = false; }
     // поздняя подгонка места после перехода — меню снова закрепить на эти кадры
     if(Math.abs(window.scrollY - y) > 1 && performance.now() - swapAt < 1200) pinBegin();
@@ -2434,8 +2434,8 @@
     function blur(){ if(document.activeElement === inp) inp.blur(); }
     inp.addEventListener("focus", function(){
       at = Date.now();
-      var bt0 = document.getElementById("ic-booktabs"), stk0 = document.getElementById("ic-stack");
-      if(bt0) bt0.classList.remove("ic-bb-hidden"); if(stk0) stackHide(stk0, false);
+      var stk0 = document.getElementById("ic-stack");
+      if(stk0) stackHide(stk0, false);
       if(o.onFocus) o.onFocus();
     });
     inp.addEventListener("input", sync);
@@ -2461,82 +2461,6 @@
       q.dispatchEvent(new Event("input", {bubbles:true}));
       q.focus();
     });
-  }
-
-  // Общий механизм показа/скрытия шапки сайта (.back-bar) + меню книги
-  // (.ic-booktabs) по направлению прокрутки — единым движением, в один и тот
-  // же тик, тем же классом "ic-bb-hidden" на обоих элементах (они уже
-  // существовали отдельно: .back-bar — в index.html, .ic-booktabs — рендерит
-  // bookTabsHtml ниже; одинаковая transition в app.css даёт одно визуальное
-  // движение без рассинхрона). Round (этот раунд, задание пункт 5):
-  // двухуровневая схема — строка раздела (капсула .ic-rbar/.ic-rbar-tv),
-  // если она есть на странице, больше НЕ прячется вовсе (статична,
-  // position:sticky/fixed;top:var(--top2)) — поэтому функция больше не
-  // принимает panelEl/hiddenClass для какой-то третьей панели, только
-  // .back-bar+.ic-booktabs. Вызывается на КАЖДОЙ странице книги (не только
-  // там, где есть строка раздела) — на страницах без строки раздела (обложка,
-  // текст, гравюры, карточка гравюры, поиск) это и даёт «уезжает/
-  // возвращается всё целиком» (задание, пункт 5).
-  // opts.isActive — функция-страж (gen===renderGen у вызывающей стороны):
-  // как только она вернёт false, цикл останавливается и снимает класс
-  // скрытия, не оставляя шапку предыдущего рендера скрытой навсегда.
-  // opts.onTick — необязательная работа на каждый кадр ПОКА активно (paintPg
-  // у читалки). opts.suppress — необязательная функция: пока возвращает
-  // true, шапка+вкладки всегда показаны и накопители сбрасываются (когда
-  // открыта/анимируется шторка поиска/содержания/сортировки).
-  // opts.minToggleGap (этот раунд, задание пункт 1 — «не больше одного
-  // переключения за 400мс», сейчас используется только главой) — после
-  // ФАКТИЧЕСКОГО переключения (не каждого тика!) следующее игнорируется,
-  // пока не пройдёт этот интервал; счётчики down/up продолжают копиться как
-  // обычно, так что по истечении паузы применяется актуальное на тот момент
-  // направление, а не замороженное на момент последнего переключения.
-  function installScrollHide(opts){
-    opts = opts || {};
-    var hideAt = opts.hideAt != null ? opts.hideAt : 26, showAt = opts.showAt != null ? opts.showAt : 10;
-    var topGuard = opts.topGuard != null ? opts.topGuard : 36, bottomGuard = opts.bottomGuard != null ? opts.bottomGuard : 160;
-    var minToggleGap = opts.minToggleGap != null ? opts.minToggleGap : 0;
-    var lastY = window.scrollY, down = 0, up = 0, hidden = false, curHidden = false, lastToggleAt = 0;
-    function setHidden(v){
-      curHidden = v;
-      var bbar = document.querySelector(".back-bar");
-      if(bbar) bbar.classList.toggle("ic-bb-hidden", v);
-      var bt = document.getElementById("ic-booktabs");
-      if(bt) bt.classList.toggle("ic-bb-hidden", v);
-      // Строка раздела (.ic-rbar, читалка главы — указатель/«Имена» этим
-      // раундом сюда вообще не заходят, installScrollHide там не
-      // устанавливается, см. задание пункт 1/renderTavola/renderNames)
-      // прячется вслед за шапкой+меню книги — в тот же тик, тем же v —
-      // снапом к top:0 (+safe-area), а не статичным var(--top2), как раньше.
-      var rb = document.getElementById("ic-rbar");
-      if(rb) rb.classList.toggle("ic-rbar-snap", v);
-      var rail = document.querySelector(".ic-az-rail");
-      if(rail) rail.classList.toggle("ic-az-rail-snap", v);
-    }
-    function tick(){
-      if(opts.isActive && !opts.isActive()){ if(curHidden) setHidden(false); return; }
-      var y = window.scrollY, dy = y - lastY; lastY = y;
-      var doc = document.documentElement;
-      var nearTop = y < topGuard, nearBottom = (doc.scrollHeight - (y + window.innerHeight)) < bottomGuard;
-      // Резиновый отскок iOS (scrollY < 0 или дальше конца документа) —
-      // этот раунд, задание пункт 1: Safari на границах страницы на кадр-два
-      // отдаёт y вне [0, max], с рывком dy, который иначе читался бы как
-      // настоящая прокрутка и мог бы переключить видимость на самом краю
-      // жеста. Полностью игнорируем такой тик — не трогаем ни счётчики, ни
-      // hidden, просто ждём кадра с нормальным y (как при suppress).
-      var overscroll = y < 0 || (y + window.innerHeight) > doc.scrollHeight + 0.5;
-      if(overscroll){ /* no-op этот тик */ }
-      else if(opts.suppress && opts.suppress()){ hidden = false; down = 0; up = 0; }
-      else if(nearTop || nearBottom){ hidden = false; down = 0; up = 0; }
-      else if(dy > 0.5){ down += dy; up = 0; if(down > hideAt) hidden = true; }
-      else if(dy < -0.5){ up += -dy; down = 0; if(up > showAt) hidden = false; }
-      if(hidden !== curHidden){
-        var now = performance.now();
-        if(now - lastToggleAt >= minToggleGap){ lastToggleAt = now; setHidden(hidden); }
-      }
-      if(opts.onTick) opts.onTick();
-      requestAnimationFrame(tick);
-    }
-    requestAnimationFrame(tick);
   }
 
   // installBookHide — ОДНА общая функция прятания шапки для всех страниц
@@ -2601,21 +2525,6 @@
       requestAnimationFrame(tick);
     }
     requestAnimationFrame(tick);
-  }
-
-  // showBarsAlways — этот раунд (задание, пункт 1): указатель/«Имена»
-  // installScrollHide вообще не вызывают — шапка+меню книги+строка раздела
-  // там всегда на месте, единым неподвижным блоком (решение Андрея, см.
-  // задание). Но .back-bar живёт вне root (index.html) и переживает смену
-  // страниц — если читатель пришёл сюда СО страницы, где шапка была спрятана
-  // прокруткой (например, из главы), класс ic-bb-hidden иначе остался бы
-  // висеть на ней навсегда (тикать здесь некому, он снимается только внутри
-  // installScrollHide). .ic-booktabs/.ic-rbar/.ic-az-rail каждый раз
-  // пересобираются заново через root.innerHTML — свежая разметка и так без
-  // этих классов, сбрасывать нечего.
-  function showBarsAlways(){
-    var bbar = document.querySelector(".back-bar");
-    if(bbar) bbar.classList.remove("ic-bb-hidden");
   }
 
   // --ic-sheet-maxh — Round (баг «шторка выезжает под адресной строкой
@@ -2718,7 +2627,7 @@
   // 1. sheetAnimating — отдельный от isOpen флаг: выставляется true сразу на
   //    open()/close(), снимается по transitionend на transform панели (с
   //    запасным таймером — на случай prefers-reduced-motion, где transition
-  //    снят вовсе и transitionend не придёт). installScrollHide (caller)
+  //    снят вовсе и transitionend не придёт). installBookHide (caller)
   //    обязан проверять ОБА — isOpen() || isAnimating() — иначе scroll-hide
   //    может начать прятать бары СРЕДИ анимации закрытия (это и было
   //    дёрганьем — две анимации transform конкурировали).
@@ -2765,10 +2674,6 @@
     }
     function onKey(e){ if(e.key==="Escape") close(); }
     function showBarsForced(){
-      var bbar = document.querySelector(".back-bar");
-      if(bbar) bbar.classList.remove("ic-bb-hidden");
-      var bt = document.getElementById("ic-booktabs");
-      if(bt) bt.classList.remove("ic-bb-hidden");
       var stk = document.getElementById("ic-stack");
       if(stk) stackHide(stk, false);
     }
@@ -2860,7 +2765,7 @@
   // границы, см. .ic-az-rail в app.css) — геометрия физически не может
   // измениться посреди жеста, но кэш всё равно дешевле повторных запросов.
   // onDragStart/onDragEnd — сигнал вызывающей стороне (renderTavola/
-  // renderNames): замораживает installScrollHide (suppress), пока палец на
+  // renderNames): замораживает installBookHide (suppress), пока палец на
   // полосе (чтобы жест не прятал капсулу), и переключает класс активности
   // столбика (яркость кнопок в покое/при касании — см. задание).
   function wireAzRail(rail, peek, opts){
@@ -2930,17 +2835,9 @@
     rail.addEventListener("pointercancel", end);
   }
 
-  // Верхняя граница .ic-az-rail — ДВА заранее посчитанных положения (этот
-  // раунд, задание пункт 2), не одно статичное, как раньше: --az-top (шапка+
-  // меню книги видны — headerStackH() + реальная высота капсулы .ic-rbar-tv
-  // + отступ 14px) и --az-top-snap (шапка+меню книги спрятаны, капсула сама
-  // сидит у top:0 — только её высота + 14px, см. .ic-az-rail-snap в
-  // app.css). Между ними переключает installScrollHide/setHidden тем же
-  // классом и в тот же тик, что и саму капсулу (.ic-rbar-snap) — редкий
-  // порог (hideAt/showAt), не каждый кадр скролла, так что считать здесь
-  // оба значения один раз, без пересчёта на каждый тик, по-прежнему можно и
-  // нужно. rect.height капсулы не меняется от translateY/top (тот же факт,
-  // на который опирается updateSheetMaxH выше), поэтому измерение верно
+  // Верхняя граница .ic-az-rail — --az-top: headerStackH() + реальная высота
+  // капсулы .ic-rbar-tv + отступ 14px. rect.height капсулы не меняется от
+  // translateY/top (как и в updateSheetMaxH выше), поэтому измерение верно
   // независимо от того, спрятана ли капсула в этот момент. Не хардкод —
   // высота капсулы зависит от языка интерфейса (RU/EN/FR) и от компактного
   // ландшафтного режима на низком экране (см. медиа-правила .ic-rbar/
@@ -2954,7 +2851,6 @@
     if(!rail) return;
     var rbar = document.getElementById("ic-rbar"), rbarH = rbar ? rbar.getBoundingClientRect().height : 0;
     rail.style.setProperty("--az-top", Math.max(0, headerStackH() + rbarH + 14)+"px");
-    rail.style.setProperty("--az-top-snap", Math.max(0, rbarH + 14)+"px");
   }
   window.addEventListener("resize", syncAzRailBounds);
   window.addEventListener("orientationchange", syncAzRailBounds);
@@ -3542,7 +3438,7 @@
     var multi = book.meta.parts && book.meta.parts.length > 1, rbSheets = [];
     // Рипа 1603: книга в одной части, по алфавиту — на месте кнопки «Часть» стоит «Буква» (буквы — поле group, механизм кнопки «Раздел» Альчато)
     var letters = isR3(book) ? book.items.map(function(x){ return x.group; }).filter(function(g, i, a){ return g && a.indexOf(g) === i; }) : [];
-    if(MENU) letters = [];   // ?menu=1: кнопки «Буква» нет — список как у Рипы 1677
+    if(MENU) letters = [];   // MENU: кнопки «Буква» нет — список как у Рипы 1677
     var findCount = 0;
     var rbar = alc ?
       '<div class="ic-rbar-row">'+findCellHtml(t("alcFind"), state.q)+
@@ -4448,7 +4344,7 @@
     });
   }
   // мгновенная активация панели (прямой заход, «назад/вперёд», смена языка и т. п.) — без анимации
-  // ?menu=1: меню главной и «Мотивов» закреплено, как в книгах. Нижняя строка остаётся: на главной — «Книги | Мотивы», в «Мотивах» — разделы.
+  // MENU: меню главной и «Мотивов» закреплено, как в книгах. Нижняя строка остаётся: на главной — «Книги | Мотивы», в «Мотивах» — разделы.
   var msHideN = 0, calmFit = null;
   if(MENU){ window.addEventListener("resize", function(){ if(calmFit) calmFit(); }); if(document.fonts && document.fonts.ready) document.fonts.ready.then(function(){ if(calmFit) calmFit(); }); }
   function motHide(){
@@ -4464,7 +4360,7 @@
     calmLate = null;
     motHide();
   }
-  // ---------- «Книги | Мотивы», ?menu=1 (HANDOFF, «Мягкие переходы») ----------
+  // ---------- «Книги | Мотивы» (HANDOFF, «Мягкие переходы») ----------
   // Обе страницы уже в разметке, поэтому замена — смена панелей; остальное как в обычном переходе. Подложка выбранной половины своя, .ic-mot-pill.
   var msPend = 0, cp = null;   // cp — ход подложки: {f, t, t0}
   function capGo(nav, to){
@@ -4630,18 +4526,6 @@
     if(motNav) return;                           // переход уже идёт
     msSwitch(from, to, nav, a.getAttribute("href"));
   });
-  // страницы готовятся заранее, в простое: переход стартует в тот же кадр, что и нажатие
-  function motWarm(){
-    var run = function(){
-      motLoad(function(){});
-      loadLibrary(function(list){
-        if(libMetas) return;
-        Promise.all(list.map(function(b){ return libMetaOf(b); }))
-          .then(function(m){ if(!libMetas) libMetas = m; });
-      });
-    };
-    if(window.requestIdleCallback) requestIdleCallback(run, {timeout:1500}); else setTimeout(run, 400);
-  }
   function motNum(n){
     var L = state.lang;
     if(L === "ru"){ var a = n % 100, b = n % 10; return n+" "+((a > 10 && a < 15) ? "гравюр" : b === 1 ? "гравюра" : (b >= 2 && b <= 4) ? "гравюры" : "гравюр"); }
@@ -4779,7 +4663,7 @@
     bar.querySelector(".ic-mot-findx").addEventListener("click", function(){ motUi.q = ""; findIn.value = ""; setFind(false); fill(); window.scrollTo(0,0); });
     findIn.addEventListener("input", function(){ motUi.q = findIn.value; fill(); });
     findIn.addEventListener("keydown", function(e){ if(e.key==="Enter" || e.key==="Escape"){ e.preventDefault(); findIn.blur(); } });
-    // ?menu=1: подсветка раздела перетекает сразу, вкладки не перестраиваются; содержимое меняется мягким переходом
+    // MENU: подсветка раздела перетекает сразу, вкладки не перестраиваются; содержимое меняется мягким переходом
     function softCat(c){
       var a = tabsEl.querySelector('[aria-pressed="true"]'), b = tabsEl.querySelector('[data-cat="'+c+'"]'), e = tabsEl.querySelector(".ic-plt"), f;
       motUi.cat = c;
@@ -5831,7 +5715,7 @@
       // openChapToc — та остаётся только для плитки «Содержание» на главной
       // книги, см. её собственный вызов ниже по файлу). Обе — ТОТ ЖЕ
       // механизм open/close/анимация-с-задержкой/scroll-lock/взаимоисключение,
-      // вынесенный в общий хелпер makeRbSheet (определён у installScrollHide
+      // вынесенный в общий хелпер makeRbSheet (определён у installBookHide
       // выше) — не дублируем его логику здесь.
       var rbSheets = [];
       // Лупа общего меню книги (bookTabsHtml) — тот же оверлей поиска
@@ -5899,12 +5783,12 @@
       // телефоне меняет знак почти каждый кадр и обнуляет накопитель, не
       // долетая до порога; настоящая прокрутка быстро набирает нужную сумму.
       // Пороги/накопители и синхронизация с .back-bar+.ic-booktabs — в общей
-      // installScrollHide (см. выше, рядом с wireSearchClear); здесь только её
+      // installBookHide (см. выше, рядом с wireSearchClear); здесь только её
       // подключение, с paintPg как дополнительной работой на каждый активный
       // кадр. Строка раздела (rbar) этим раундом (задание, пункт 5) больше НЕ
       // прячется вместе с шапкой+вкладками — она статична (position:sticky;
       // top:var(--top2), app.css), прячутся только .back-bar и .ic-booktabs
-      // (единым движением, их синхронно переключает installScrollHide).
+      // (единым движением, их синхронно переключает installBookHide).
       // suppress — пока ЛЮБАЯ из двух панелей открыта ИЛИ ещё анимируется
       // (открывается/закрывается) шапку+вкладки держим показанными: см.
       // комментарий у makeRbSheet про sheetAnimating/transitionend — без учёта
@@ -5915,7 +5799,7 @@
       // смаха, и мелкое колебание прокрутки у края жеста могло переключить
       // видимость несколько раз подряд. Теперь прячет только после ≥80px
       // прокрутки вниз подряд, показывает после ≥40px вверх подряд, и не
-      // чаще одного переключения за 400мс (см. installScrollHide выше).
+      // чаще одного переключения за 400мс (см. installBookHide выше).
       installBookHide({isActive:function(){ return gen === renderGen; }, onTick:paintPg,
         suppress:function(){
         return rbSheets.some(function(s){ return s.isOpen() || s.isAnimating(); });
@@ -6077,7 +5961,7 @@
         }
         // mo (пункт 2 этого раунда, найдено Playwright-проверкой): сам прыжок
         // снапа — большой разовый скачок window.scrollY за один тик — не
-        // отличим для installScrollHide (app.js) от обычной быстрой
+        // отличим для installBookHide (app.js) от обычной быстрой
         // прокрутки читателем вниз: его independent rAF-цикл измеряет dy
         // между кадрами и, увидев этот скачок, может ТОЛЬКО ПОСЛЕ самого
         // snap() переключить класс ic-rbar-snap (пункт 1) — baseOff уже
@@ -6340,7 +6224,7 @@
       // .ic-rbar-tv) теперь СТАТИЧНА (position:fixed;top:var(--top2),
       // app.css) и никогда не прячется — прячутся только .back-bar и
       // .ic-booktabs (общее меню книги), единым движением, через
-      // installScrollHide (см. его подключение ниже, у az-rail).
+      // installBookHide (см. его подключение ниже, у az-rail).
       rbarRow.addEventListener("click", function(e){
         var b = e.target.closest("[data-rb]"); if(!b) return;
         var act = b.getAttribute("data-rb");
@@ -6376,7 +6260,6 @@
       });
       fill();
       syncHeaderStack();
-      showBarsAlways();
       if(tavolaUi.scroll){ var y = tavolaUi.scroll; tavolaUi.scroll = 0; window.scrollTo(0,y); requestAnimationFrame(function(){ if(gen===renderGen) window.scrollTo(0,y); }); }
       else toTop(true);
       nudgeRepaint();
@@ -6652,7 +6535,6 @@
       });
       fill();
       syncHeaderStack();
-      showBarsAlways();
       var y = namesUi.pos[location.hash];
       if(y){ delete namesUi.pos[location.hash]; window.scrollTo(0,y); requestAnimationFrame(function(){ if(gen===renderGen) window.scrollTo(0,y); }); }
       else toTop(true);
@@ -7725,7 +7607,7 @@
   // the currently-open sheet's own close() so route() can tear it down
   // first; null when no sheet is open.
   var activeSheetClose = null;
-  // ?menu=1: страница под шторкой стоит, потому что прокрутка не начинается (body не закрепляется: с закреплённым body документ сжимается до экрана,
+  // MENU: страница под шторкой стоит, потому что прокрутка не начинается (body не закрепляется: с закреплённым body документ сжимается до экрана,
   // и под нижней панелью Safari страницы нет)
   function calmMove(e){
     if(e.touches && e.touches.length > 1) return;

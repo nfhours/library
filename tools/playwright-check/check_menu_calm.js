@@ -1,4 +1,4 @@
-/* Спокойные переходы при ?menu=1 (HANDOFF, «Спокойные переходы»). WebKit; нужен ffmpeg.
+/* Спокойные переходы (HANDOFF, «Спокойные переходы»). WebKit; нужен ffmpeg.
  * Приём: html и body красятся в ярко-розовый, переход пишется на видео; розовый пиксель — место, где на iPhone виден фон под страницей.
  * BASE=http://localhost:8986/index.html [SIZE=390x664] [ONLY=часть имени] [PINK=0] [KEEP=папка для кадров] node check_menu_calm.js */
 const pw=require('playwright'),fs=require('fs'),os=require('os'),path=require('path'),{execFileSync}=require('child_process');const W=ms=>new Promise(r=>setTimeout(r,ms));
@@ -23,7 +23,7 @@ function frames(file,dir,from,dur){const raw=execFileSync('ffmpeg',['-loglevel',
  for(const [nm,a,y,to,mode] of T){ if(ONLY&&!nm.includes(ONLY)) continue;
   for(const dir of ['туда','назад']){ if(dir==='назад'&&!ctxOk()) break; function ctxOk(){return !!global.__p;}
    let c,p;if(dir==='туда'){ c=await br.newContext({viewport:{width:VW,height:VH},isMobile:mob,hasTouch:mob,recordVideo:{dir:tmp,size:{width:VW,height:VH}}});p=await c.newPage();global.__c=c;global.__p=p;p.t0=Date.now();p.errs=[];p.marks=[];p.on('pageerror',e=>{if(!/insecure/.test(e.message))p.errs.push(e.message);});
-     await p.goto(BASE+'?menu=1&lang=en'+a);if(PINK)await p.addStyleTag({content:'html,body{background:#ff00c8!important}'});await W(1900);await p.waitForLoadState('networkidle').catch(()=>{});if(y)await roll(p,y);
+     await p.goto(BASE+'?lang=en'+a);if(PINK)await p.addStyleTag({content:'html,body{background:#ff00c8!important}'});await W(1900);await p.waitForLoadState('networkidle').catch(()=>{});if(y)await roll(p,y);
    } else {p=global.__p;c=global.__c;await roll(p,350);}
    const b0=await g(p);let y0=b0.y;await p.evaluate(LOG);const at=(Date.now()-p.t0)/1000;
    if(mode==='coast'&&dir==='туда')await p.evaluate(()=>{const h=location.hash;let t=0;(function f(){scrollBy(0,9);if(location.hash===h||t++<4)requestAnimationFrame(f);})();});

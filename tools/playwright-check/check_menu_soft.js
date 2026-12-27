@@ -1,4 +1,4 @@
-/* Мягкие переходы при ?menu=1 (HANDOFF, «Мягкие переходы»): покадрово. WebKit.
+/* Мягкие переходы (HANDOFF, «Мягкие переходы»): покадрово. WebKit.
  * BASE=http://localhost:8986/index.html [SIZE=390x664] [ONLY=nav|fast|back|lang|local|look] node check_menu_soft.js */
 const pw=require('playwright');const BASE=process.env.BASE||'http://localhost:8986/index.html',ONLY=process.env.ONLY||'';const W=ms=>new Promise(r=>setTimeout(r,ms));const [VW,VH]=(process.env.SIZE||'390x664').split('x').map(Number);const mob=VW<900;
 let n=0,bad=0;const ok=(a,c,x)=>{n++;if(!c){bad++;console.log('FAIL '+a+' '+JSON.stringify(x===undefined?'':x).slice(0,420));}};const on=k=>!ONLY||ONLY===k;
@@ -15,7 +15,7 @@ const key=p=>p.evaluate(()=>dispatchEvent(new KeyboardEvent('keydown',{key:'Shif
 const calm=l=>l.filter((x,k)=>!k||x.t-l[k-1].t<=50);
 const mono=(a,up,e)=>a.every((v,i)=>!i||(up?v>=a[i-1]-e:v<=a[i-1]+e));
 (async()=>{const br=await pw.webkit.launch();const mk=async o=>{const c=await br.newContext({viewport:{width:VW,height:VH},isMobile:mob,hasTouch:mob,...o});const p=await c.newPage();p.errs=[];p.on('pageerror',e=>{if(!/insecure/.test(e.message))p.errs.push(e.message);});return p;};
- const open=async(p,u,l='en')=>{await p.goto('about:blank');await p.goto(BASE+'?menu=1&lang='+l+'#/'+u);await W(1800);await p.waitForLoadState('networkidle').catch(()=>{});};
+ const open=async(p,u,l='en')=>{await p.goto('about:blank');await p.goto(BASE+'?lang='+l+'#/'+u);await W(1800);await p.waitForLoadState('networkidle').catch(()=>{});};
  const step=async(p,nm,act,o={})=>{ const b0=await p.evaluate(()=>[location.hash,scrollY,document.getElementById('ic-stack').offsetHeight,document.getElementById('ic-stack').getBoundingClientRect().top]);const L=p.evaluate(LOG(o.ms||1300));await key(p);await act();const l=await L;const p0=l[0].p,i=l.findIndex(x=>x.p!==p0);if(o.same){return l;}
   ok(nm+': страница сменилась',i>0,l.slice(-1));if(i<=0)return l;const A=l.slice(0,i),B=l.slice(i),st=A.findIndex(x=>x.v<1);
   ok(nm+': старая гаснет плавно',mono(calm(A).map(x=>x.v),false,.02)&&(A[A.length-1].v<.45||B[0].t-A[A.length-1].t>50)&&st>=0,A.map(x=>x.v).slice(-14));ok(nm+': замена невидима, новая с нуля',B[0].v<=.03,B.slice(0,3).map(x=>x.v));ok(nm+': новая проявляется плавно до конца',mono(B.map(x=>x.v),true,.02)&&B[B.length-1].v===1&&B.filter(x=>x.v>.03&&x.v<.97).length>=5,B.map(x=>x.v).slice(0,30));

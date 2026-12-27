@@ -49,10 +49,6 @@ if(window.top !== window.self){ document.documentElement.removeAttribute("data-m
   @media (min-width:900px){
     .back-bar{height:61px;align-items:center;padding:3px calc(40px + env(safe-area-inset-right)) 0 calc(40px + env(safe-area-inset-left))}
   }
-  /* Added by the Cartari chapter reader bar (app.js rbTick): slides this bar
-     away together with its own in-chapter nav bar on a scroll down, in sync,
-     so the two disappear and come back as one unit. transform only. */
-  .back-bar.ic-bb-hidden{transform:translateY(-100%)}
   /* Вордмарк (буквы из титула Картари 1626, img/wordmark_library_light.png) — ссылка на главную библиотеки; на самой главной
      — просто картинка. Область нажатия шире картинки отступами (как .brand на сайте), рамки и заливки нет. */
   .back-bar-brand{display:block;flex:none;min-width:0}

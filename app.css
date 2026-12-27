@@ -320,7 +320,7 @@ button.ic-nav-pager-b[disabled]{color:var(--rule);cursor:default}
    #16130f, что у .back-bar/.ic-rbar). position:sticky;top:var(--top)
    — сразу под .back-bar (та же высота, что читает --top, см. syncTopVar в
    app.js); прячется ВМЕСТЕ с .back-bar по направлению прокрутки (общий класс
-   "ic-bb-hidden", installScrollHide — см. app.js), той же анимацией
+   "ic-bb-hidden", installBookHide — см. app.js), той же анимацией
    transform/transition, что .back-bar, — одно совместное движение, без
    рассинхрона (задание, пункт 5).
    .ic-booktabs-fixed (фикс мигания sticky при жесте по рейлу букв через
@@ -366,15 +366,6 @@ button.ic-nav-pager-b[disabled]{color:var(--rule);cursor:default}
 .ic-booktabs a.on{color:rgb(236,229,212);background:rgba(236,229,212,.14);
   box-shadow:inset 0 0 0 1px rgba(236,229,212,.28)}
 .ic-booktabs a:active{transform:scale(.95)}
-/* -100% одной только высоты .ic-booktabs не уводит её с экрана целиком: она
-   sticky на top:var(--top), т.е. уже сдвинута вниз на высоту .back-bar —
-   чтобы её верх после скрытия ушёл выше y=0 (а не просто чуть выше своей
-   исходной позиции, оставаясь видимой), транзишен должен компенсировать и
-   ЭТУ высоту тоже — тот же приём, что уже решён для .ic-rbar.ic-rbar-hidden
-   выше (calc(-100% - var(--top))), найден независимой проверкой на этом
-   раунде: без компенсации после "скрытия" .ic-booktabs оставалась видна
-   почти целиком (верх на +8px вместо ухода за экран). */
-.ic-booktabs.ic-bb-hidden{transform:translateY(calc(-100% - var(--top)))}
 @media (max-height:500px) and (orientation:landscape){
   .ic-booktabs a{padding:8px 6px 7px;font-size:10px}
 }
@@ -409,23 +400,13 @@ button.ic-nav-pager-b[disabled]{color:var(--rule);cursor:default}
   padding:7px calc(10px + env(safe-area-inset-right)) 7px calc(10px + env(safe-area-inset-left));
   will-change:transform;
   transition:top .3s ease}
-/* .ic-rbar-snap (этот раунд, задание пункт 1) — читалка главы (НЕ .ic-rbar-tv,
-   тот не трогаем): когда шапка+меню книги прячутся прокруткой
-   (installScrollHide/setHidden, app.js), строка раздела перестаёт стоять на
-   var(--top2) и сама садится вплотную к верху экрана (+safe-area), без щели
-   над собой — остаётся position:sticky (не fixed), поэтому естественно
-   уходит вниз вместе со страницей и возвращается на var(--top2), когда шапка
-   снова показывается. transition:top (на базовом правиле выше) — та же
-   длительность .3s ease, что у transform шапки/.ic-booktabs, чтобы оба
-   движения читались одним целым. */
-.ic-rbar.ic-rbar-snap{top:env(safe-area-inset-top, 0px)}
 /* .ic-rbar-tv (указатель/«Имена», app.js renderTavola/renderNames) — этим
    раундом (задание: «строка раздела должна вести себя как в главе») БОЛЬШЕ
    НЕ отдельная position:fixed капсула со своим компенсирующим отступом —
    живёт на той же sticky+snap схеме, что и базовый .ic-rbar читалки главы
    (строки выше): резервирует своё место в потоке сама, без --tv-content-top
    (убран, см. .ic-wrap.ic-tv ниже), и снимается к top:0 вместе с шапкой+
-   меню книги через то же .ic-rbar-snap (installScrollHide/setHidden,
+   меню книги через то же .ic-rbar-snap (installBookHide/setHidden,
    app.js, больше не исключает -tv). Раньше здесь был фикс вспышки-
    пропадания меню на iPhone Safari при ведении пальцем по рейлу букв
    (.ic-az-rail/wireAzRail): каждый pointermove дёргал window.scrollTo
@@ -1336,7 +1317,7 @@ button.ic-sr-more{display:block;margin:14px 0 0;padding:8px 16px;font:inherit;fo
 
 /* указатель (#/<slug>/index) и имена (#/<slug>/names): верх страницы —
    ТА ЖЕ капсула, что у панели чтения главы (.ic-rbar/.ic-rbar-row выше,
-   та же разметка .ic-ch-outer/.ic-rbar/.ic-rbar-row, тот же installScrollHide
+   та же разметка .ic-ch-outer/.ic-rbar/.ic-rbar-row, тот же installBookHide
    в app.js) — три ячейки [Книга][Найти][сортировка/тип] вместо пяти у
    читалки. Прежняя трёхрядная тёмная «плита» (.ic-tv-outer/.ic-tv-bar) и её
    инлайн-поле поиска/буквы/счётчик в тёмной полосе — убраны: поиск теперь
@@ -1454,20 +1435,6 @@ button.ic-tv-sheet-reset:active{transform:scale(.95)}
        index.html/выше) — столбик уже был position:fixed с прошлого раунда,
        но без явного слоя композиции; пользователь просит дать его и ему. */
     transform:translateZ(0);will-change:transform;backface-visibility:hidden}
-  /* .ic-az-rail-snap (этот раунд, задание пункт 2) — столбик букв сидит
-     СРАЗУ под строкой раздела в её прилипшем (к top:0) положении, как и в
-     главе, а не в фиксированной точке, рассчитанной на всегда видимую
-     шапку. Остаётся position:fixed (не sticky — именно sticky при частых
-     программных scrollTo раньше давало вспышку, см. комментарий у
-     .ic-rbar-tv выше), просто top переключается между ДВУМЯ заранее
-     посчитанными значениями (--az-top/--az-top-snap, оба пишет
-     syncAzRailBounds за один раз, не на каждый кадр скролла) по тому же
-     классу .ic-az-rail-snap, что installScrollHide/setHidden (app.js)
-     вешает на капсулу и шапку+меню книги в ОДИН тик — порог срабатывания
-     редкий (переход через hideAt/showAt), а не на каждый пиксель прокрутки,
-     поэтому жест по самой полосе (частый scrollTo, см. wireAzRail) не
-     переключает этот класс чаще, чем сама шапка прячется/появляется. */
-  .ic-az-rail.ic-az-rail-snap{top:calc(env(safe-area-inset-top, 0px) + var(--az-top-snap, 56px))}
   /* Кнопки в покое приглушены (opacity:.55) — яркость до 1 только пока
      палец/курсор на полосе (.ic-az-rail-active, выставляется из app.js на
      onDragStart/onDragEnd у wireAzRail — тот же колбэк, что покрывает и
@@ -1611,8 +1578,6 @@ button.ic-tv-sheet-reset:active{transform:scale(.95)}
 .ic-stack-flow .ic-rbar{position:sticky;top:env(safe-area-inset-top, 0px);transition:none;will-change:auto}
 /* на страницах с ic-stack-flow следы старого скрытия не действуют: сам .ic-stack — не блок (display:contents), position/z-index/transform ему не нужны */
 .ic-stack.ic-stack-flow{position:static;z-index:auto;transform:none!important;will-change:auto;transition:none;opacity:1;visibility:visible}
-.ic-stack-flow .back-bar.ic-bb-hidden,.ic-stack-flow .ic-booktabs.ic-bb-hidden{transform:none!important}
-.ic-stack-flow .ic-rbar.ic-rbar-snap{top:env(safe-area-inset-top, 0px)}
 .ic-stack-flow .ic-rbar::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:120px;background:var(--bar);pointer-events:none}
 /* Тёмный фон html/body теперь на ВСЕХ страницах: класс ic-flow-bg на html (index.html). ic-flow-page — только схема шапки (ниже). */
 /* Страницы со схемой «шапка уезжает нативно» (ic-flow-page на html, ставит flowSync() в app.js на всё время страницы, кроме ≈400 мс при повороте экрана):
@@ -2353,7 +2318,7 @@ html.ic-navd .ic .ic-wrap{animation:none}
 .ic-obj-img{width:auto;height:auto}   /* атрибуты width/height не меняют размер */
 .ic-obj-img[data-wh]{box-sizing:content-box;width:min(var(--iw),calc(40vh * var(--ir)))}
 
-/* ---------- ?menu=1: уход и возврат меню (html[data-menu]; app.js, stackHide; HANDOFF, «Уход меню ?menu=1») ---------- */
+/* ---------- MENU: уход и возврат меню (html[data-menu]; app.js, stackHide; HANDOFF, «Уход меню») ---------- */
 /* Движение ведёт app.js. На картинке LIBRARY не ставить opacity, filter, mask, will-change: на iOS она от этого пропадала — гасит плёнка над строкой. */
 html[data-menu] .ic-stack:not(.ic-stack-flow){position:fixed;top:0;left:0;right:0;transition:none}   /* закреплено всегда; место под ним — padding-top корня (app.js, headPad) */
 html[data-menu] .ic-has-sv > .ic-stack:not(.ic-stack-flow){right:var(--pw)}   /* скан рядом с текстом */

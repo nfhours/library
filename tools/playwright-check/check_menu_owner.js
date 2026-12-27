@@ -1,4 +1,4 @@
-/* Правки по записи владельца при ?menu=1 (HANDOFF, «Правки владельца»): место на странице, край страницы, главная, язык, шторка. WebKit.
+/* Правки по записи владельца (HANDOFF, «Правки владельца»): место на странице, край страницы, главная, язык, шторка. WebKit.
  * BASE=http://localhost:8986/index.html [SIZE=390x664] [ONLY=place|edge|home|lang|dim] node check_menu_owner.js */
 const pw=require('playwright');const BASE=process.env.BASE||'http://localhost:8986/index.html',ONLY=process.env.ONLY||'';const W=ms=>new Promise(r=>setTimeout(r,ms));const [VW,VH]=(process.env.SIZE||'390x664').split('x').map(Number);
 let n=0,bad=0;const ok=(a,c,x)=>{n++;if(!c){bad++;console.log('FAIL '+a+' '+JSON.stringify(x===undefined?'':x).slice(0,360));}};const on=k=>!ONLY||ONLY===k;
@@ -7,7 +7,7 @@ const roll=(p,d,w=700)=>p.evaluate(([d,w])=>new Promise(r=>{window.dispatchEvent
 const nav=async(p,h)=>{await p.evaluate(h=>{dispatchEvent(new KeyboardEvent('keydown',{key:'Shift'}));location.hash=h;},h);await W(1300);};
 const back=async p=>{await p.evaluate(()=>{dispatchEvent(new KeyboardEvent('keydown',{key:'Shift'}));history.back();});await W(1400);};
 (async()=>{const br=await pw.webkit.launch();const mob=VW<900;const mk=async()=>{const c=await br.newContext({viewport:{width:VW,height:VH},isMobile:mob,hasTouch:mob});const p=await c.newPage();p.errs=[];p.on('pageerror',e=>{if(!/insecure/.test(e.message))p.errs.push(e.message);});return p;};
- const open=async(p,u,l='en')=>{await p.goto('about:blank');await p.goto(BASE+'?menu=1&lang='+l+'#/'+u);await W(1700);};
+ const open=async(p,u,l='en')=>{await p.goto('about:blank');await p.goto(BASE+'?lang='+l+'#/'+u);await W(1700);};
  if(on('place')){ const B=process.env.BOOK?{[process.env.BOOK]:JSON.parse(process.env.PAGES)}:{ripa1603:['','/list','/plates','/r137'],iconologie:['','/list','/plates','/p1-3'],cartari:['','/text','/plates','/index','/names','/ch/saturno','/plate/PL'],alciato:['','/list','/plates','/alc15'],grosson:['','/plates','/items','/plate/3'],audran:['','/plates','/preface','/aud13'],verrien:['','/plate/3']};
   for(const [b,l] of Object.entries(B)){ const p=await mk();await open(p,b+l[1]);
    if(b==='cartari'){await nav(p,'#/cartari/plates');const h=await p.evaluate(()=>document.querySelectorAll('.ic-gal-item')[3].getAttribute('href'));l[6]='/'+h.split('/').slice(2).join('/');}
