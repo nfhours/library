@@ -1,6 +1,6 @@
 /* Рипа 1603: под каждой гравюрой — страница, на которой напечатана она сама (HANDOFF, «Рипа 1603: список, «Мотивы», гравюры»). WebKit.
  * Все 152 подписи сетки сверяются с engravings.json и pagemap.json (кроме опечаток FIX), «Мотивы» — с сеткой; остальное (список, статья, поиск, другие книги) — с прежней версией OLD.
- * BASE=http://localhost:8993/index.html [OLD=http://localhost:8995/index.html] [OUT=папка снимков] node check_r3_eng_pages.js */
+ * BASE=http://localhost:8993/index.html [OLD=http://localhost:8995/index.html] [SIZES=390,1440] [OUT=папка снимков] node check_r3_eng_pages.js */
 const pw=require('playwright');const BASE=process.env.BASE||'http://localhost:8993/index.html',OLD=process.env.OLD,OUT=process.env.OUT;
 const FIX={135:'110',138:'113',283:'262'};let n=0,bad=0;const ok=(a,c,x)=>{n++;if(!c)bad++;console.log((c?'ok   ':'FAIL ')+a+' '+JSON.stringify(x===undefined?'':x).slice(0,600));};
 (async()=>{const b=await pw.webkit.launch();
@@ -8,7 +8,7 @@ const FIX={135:'110',138:'113',283:'262'};let n=0,bad=0;const ok=(a,c,x)=>{n++;i
  const open=async(p,base,l,u)=>{await p.goto('about:blank');await p.goto(base+'?lang='+l+u);await p.waitForTimeout(700);await p.waitForLoadState('networkidle',{timeout:6000}).catch(()=>{});await p.waitForTimeout(300);};
  const caps=p=>p.evaluate(()=>[...document.querySelectorAll('.ic-gal-item')].map(a=>[(a.querySelector('img')||{src:''}).src.replace(/.*\//,'').replace(/_t\.webp.*/,''),a.dataset.slug||'',a.dataset.id,a.querySelector('.ic-gal-pg').textContent]));
  const text=p=>p.evaluate(()=>document.getElementById('iconologie').innerText);
- for(const w of [390,1440]){const p=await mk(w),q=OLD?await mk(w):null;
+ for(const w of (process.env.SIZES||'390,1440').split(',').map(Number)){const p=await mk(w),q=OLD?await mk(w):null;
   for(const l of ['ru','en','fr']){const T=l+' '+w+': ';
    await open(p,BASE,l,'#/ripa1603/plates');const c=await caps(p);
    const [eng,pm]=await p.evaluate(async()=>{const lib=await(await fetch('library.json')).json(),d=(lib.books||lib).find(x=>x.slug==='ripa1603').path.replace(/\/?$/,'/');return Promise.all(['engravings.json','pagemap.json'].map(async f=>(await fetch(d+f)).json()));});

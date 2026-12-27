@@ -9,7 +9,7 @@
   // у iOS Safari он относится к записи истории, и новая запись снова «auto».
   function ensureManual(){ try{ if(history.scrollRestoration !== "manual") history.scrollRestoration = "manual"; }catch(e){} }
   ensureManual();
-  var APP_VER = "301";
+  var APP_VER = "302";
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*$/, "") : "./";
   var root = document.getElementById("iconologie");
@@ -597,6 +597,8 @@
       if(el && el.tagName==="LINK" && root.querySelector(".ic-alc-fld")) requestAnimationFrame(alcFitAll);
     }, true);
   }
+
+  function cssReady(){ var l = document.querySelector("link[data-ic]"); return !!(l && l.sheet); }   // app.css загружен
 
   /* ---------- i18n ---------- */
   var DICT = {
@@ -5091,6 +5093,12 @@
         root.style.setProperty("--ic-stack-full", Math.round(st0.getBoundingClientRect().height)+"px"); }
       var visW = window.innerWidth;   // высота панелей от прокрутки не меняется: пересчёт только при смене ширины (поворот)
       setVis(); window.addEventListener("resize", function rs(){ if(gen !== renderGen){ window.removeEventListener("resize", rs); return; } if(window.innerWidth === visW) return; visW = window.innerWidth; setVis(); });
+      // app.css может прийти позже данных: меню без стилей выше (233 вместо 137), и гравюра оставалась меньше (237 вместо 290). Когда стили применятся, меню измеряется
+      // ещё раз — в том же кадре, до отрисовки. Только Рипа 1603 (HANDOFF, «Рипа 1603: список, «Мотивы», гравюры»)
+      if(isR3(book) && window.ResizeObserver && !cssReady()){
+        var cssRO = new ResizeObserver(function(){ if(gen === renderGen) setVis(); if(gen !== renderGen || cssReady()) cssRO.disconnect(); });
+        cssRO.observe(document.getElementById("ic-stack"));
+      }
       ripaAnchors();
       var toListB = root.querySelector('[data-rb="tolist"]'); if(toListB) toListB.addEventListener("click", function(){ ripaToList(book, it.id); });
       var tabList = root.querySelector('.ic-bt-tabs a[href="'+hrefFor(book, aud ? "plates" : "list")+'"]');
