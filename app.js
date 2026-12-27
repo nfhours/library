@@ -9,7 +9,7 @@
   // у iOS Safari он относится к записи истории, и новая запись снова «auto».
   function ensureManual(){ try{ if(history.scrollRestoration !== "manual") history.scrollRestoration = "manual"; }catch(e){} }
   ensureManual();
-  var APP_VER = "302";
+  var APP_VER = "303";
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*$/, "") : "./";
   var root = document.getElementById("iconologie");
@@ -5094,9 +5094,11 @@
       var visW = window.innerWidth;   // высота панелей от прокрутки не меняется: пересчёт только при смене ширины (поворот)
       setVis(); window.addEventListener("resize", function rs(){ if(gen !== renderGen){ window.removeEventListener("resize", rs); return; } if(window.innerWidth === visW) return; visW = window.innerWidth; setVis(); });
       // app.css может прийти позже данных: меню без стилей выше (233 вместо 137), и гравюра оставалась меньше (237 вместо 290). Когда стили применятся, меню измеряется
-      // ещё раз — в том же кадре, до отрисовки. Только Рипа 1603 (HANDOFF, «Рипа 1603: список, «Мотивы», гравюры»)
-      if(isR3(book) && window.ResizeObserver && !cssReady()){
-        var cssRO = new ResizeObserver(function(){ if(gen === renderGen) setVis(); if(gen !== renderGen || cssReady()) cssRO.disconnect(); });
+      // ещё раз — в том же кадре, до отрисовки. Обе Рипы, 1603 и 1677 (HANDOFF, «Рипа 1603: список, «Мотивы», гравюры»)
+      // У 1677 проверяется само меню: Safari отдаёт link.sheet раньше, чем применяет стили (меню ещё position:static), и по одному cssReady() пересчёт иногда пропускался
+      var cssOn = isRipa(book) ? function(){ var st = document.getElementById("ic-stack"); return !!st && getComputedStyle(st).position !== "static"; } : cssReady;
+      if((isR3(book) || isRipa(book)) && window.ResizeObserver && !cssOn()){
+        var cssRO = new ResizeObserver(function(){ if(gen === renderGen) setVis(); if(gen !== renderGen || cssOn()) cssRO.disconnect(); });
         cssRO.observe(document.getElementById("ic-stack"));
       }
       ripaAnchors();
