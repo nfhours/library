@@ -19,15 +19,6 @@
 /* Новое меню и переходы (data-menu на html, HANDOFF, «Меню для всех») — у всех, с первого кадра. Внутри чужой рамки (iframe) — прежние меню и тёмный фон. */
 if(window.top !== window.self){ document.documentElement.removeAttribute("data-menu"); document.documentElement.classList.add("ic-flow-bg"); }
 </script>
-<script>
-/* Диагностика щели над меню, не для посетителей (HANDOFF, «Диагностика ?proba=1»): держится до закрытия вкладки, ?proba=0 — снять. Без неё ничего не происходит. */
-(function(){
-  if(window.top !== window.self) return;
-  var m = /[?&]proba=([01])(?!\d)/.exec(location.search), v = m && m[1], n = null;
-  try{ if(m) sessionStorage.setItem("ic-proba", v); else v = sessionStorage.getItem("ic-proba"); n = sessionStorage.getItem("ic-proba-n"); }catch(e){}
-  if(v === "1") document.documentElement.setAttribute("data-proba", /^[1-4]$/.test(n) ? n : "1");
-})();
-</script>
 <style>
   html,body{margin:0;background:#e9e6df}
   /* Только в рамке (iframe). Фон под страницей — цвет шапки на ВСЕХ страницах, с первого кадра: при отскоке у верха и смене панелей Safari виден только он (HANDOFF, раздел 10).
@@ -96,6 +87,6 @@ if(window.top !== window.self){ document.documentElement.removeAttribute("data-m
 <div class="back-bar"><span class="back-bar-brand" id="back-bar-brand"></span><span id="back-bar-lang"></span></div>
 <div id="iconologie" data-book="library" data-top="52px"></div>
 <div id="ic-podl" aria-hidden="true"></div>
-<script src="app.js?v=296"></script>
+<script src="app.js?v=297"></script>
 </body>
 </html>

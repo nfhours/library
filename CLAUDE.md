@@ -2,6 +2,19 @@
 
 ## Метки отката
 
+### backup-before-podlozhka2
+
+Состояние `nfhours/library` `main` перед подложкой под меню для всех и удалением проб (app.js v296, `= 21cf04af`). Метка есть локально и в `origin`. Данные книг не менялись. Откат новым коммитом; версию поднять (в примере 299; если занята — следующую).
+
+```sh
+# в клоне nfhours/library на ветке main
+git fetch origin --tags
+git checkout backup-before-podlozhka2 -- app.js app.css index.html
+sed -i '' 's/app.js?v=[0-9]*/app.js?v=299/' index.html
+sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "299"/' app.js
+git add app.js app.css index.html && git commit -m "Откат к backup-before-podlozhka2" && git push origin main
+```
+
 ### backup-before-proba
 
 Состояние `nfhours/library` `main` перед диагностикой `?proba=1` (app.js v295, `= f01ab8ca`). Метка есть локально и в `origin`. Без параметра сайт тот же; после отката вернутся `?verh=1` и `?verh=2`. Откат новым коммитом; версию поднять (в примере 297; если занята — следующую).

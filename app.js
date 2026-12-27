@@ -9,7 +9,7 @@
   // у iOS Safari он относится к записи истории, и новая запись снова «auto».
   function ensureManual(){ try{ if(history.scrollRestoration !== "manual") history.scrollRestoration = "manual"; }catch(e){} }
   ensureManual();
-  var APP_VER = "296";
+  var APP_VER = "297";
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*$/, "") : "./";
   var root = document.getElementById("iconologie");
@@ -1114,33 +1114,38 @@
   // fallback for contexts with no such bar (Tilda embed).
   var backBarLangEl = document.getElementById("back-bar-lang");
   if(backBarLangEl) document.body.classList.add("has-back-bar-lang");
-  // proba — диагностика щели над меню, ?proba=1 (HANDOFF, «Диагностика ?proba=1»): вместо RU EN FR — четыре способа вести полосу #ic-podl
-  var probaOn = false;
-  function proba(){
-    if(probaOn) return; probaOn = true;
-    var h = document.documentElement, k = document.getElementById("ic-podl"), v = h.getAttribute("data-proba"), last = window.scrollY, st = [0,0,0], len = 0;
-    backBarLangEl.innerHTML = "1234".split("").map(function(n){ return '<button type="button" data-n="'+n+'" aria-pressed="'+(n === v)+'">'+n+'</button>'; }).join("");
-    backBarLangEl.addEventListener("click", function(e){
-      var b = e.target.closest("[data-n]"); if(!b) return;
-      v = b.getAttribute("data-n"); try{ sessionStorage.setItem("ic-proba-n", v); }catch(err){}
-      h.setAttribute("data-proba", v); k.removeAttribute("style"); len = 0; st = [0,0,0];
-      backBarLangEl.querySelectorAll("button").forEach(function(x){ x.setAttribute("aria-pressed", String(x === b)); });
-    });
-    (function step(){
-      var y = window.scrollY, d = last - y; last = y; st.push(Math.max(0, d)); st.shift();
-      if(v === "2"){   // от наименьшей высоты окна: адресная строка Safari длину хода не меняет
-        var n = Math.max(1, Math.ceil(h.scrollHeight - (parseFloat(h.style.getPropertyValue("--ic-svh")) || window.innerHeight)));
-        if(n !== len){ len = n; k.style.setProperty("--podl-len", n+"px"); }
-      } else if(v === "3" || v === "4"){
-        var at = y - 300 - (d > 0 ? Math.min(250, st[0] + st[1] + st[2]) : 0);
-        if(v === "3") k.style.transform = "translateY("+at+"px)"; else k.style.top = at+"px";
-      }
-      requestAnimationFrame(step);
-    })();
+  // podl — тёмная полоса под меню, #ic-podl (HANDOFF, «Подложка под меню»): ведёт её браузер, здесь только длина хода и перезапуск. Длина равна прокрутке страницы;
+  // после замены содержимого WebKit анимацию теряет, поэтому она начинается заново — сменой имени на такое же второе. Перезапуск стоит одного кадра, поэтому подряд
+  // они не идут: первый сразу, следующие — одним, когда страница 150 мс не менялась (у Веррьена её высота плавно меняется прямо во время прокрутки).
+  var podlEl = MENU ? document.getElementById("ic-podl") : null, podlRaf = 0, podlTimer = 0, podlAt = -1e4, podlNew = false, podlLen = 0, podlB = false;
+  function podlSize(){   // от наименьшей высоты окна: адресная строка Safari длину хода не меняет
+    var h = document.documentElement; return Math.max(1, Math.ceil(h.scrollHeight - (parseFloat(h.style.getPropertyValue("--ic-svh")) || window.innerHeight)));
+  }
+  function podlRun(){
+    podlRaf = 0; clearTimeout(podlTimer); podlTimer = 0;
+    var fresh = podlNew; podlNew = false;
+    if(getComputedStyle(podlEl).display === "none") return;
+    var n = podlSize(); if(n === podlLen && !fresh) return;
+    podlLen = n; podlB = !podlB; podlAt = performance.now();
+    podlEl.style.setProperty("--podl-len", n+"px"); podlEl.style.animationName = podlB ? "ic-podl-b" : "ic-podl";
+  }
+  function podlSync(anew){   // anew — содержимое заменено; без него — изменилась только длина
+    if(!podlEl) return;
+    podlNew = podlNew || anew === true; if(podlRaf) return;
+    // страница выросла у самого конца: старой длины уже не хватит
+    if((anew === true && performance.now() - podlAt > 150) || window.scrollY > podlLen){ podlRaf = requestAnimationFrame(podlRun); return; }
+    clearTimeout(podlTimer); podlTimer = setTimeout(podlRun, 150);
+  }
+  if(podlEl){
+    if(window.ResizeObserver) new ResizeObserver(function(){ podlSync(); }).observe(root);
+    // изменения внутри меню не считаются: каждый его уход вставляет и убирает .ic-mv, а перезапуск посреди прокрутки стоит нескольких кадров
+    new MutationObserver(function(l){ if(l.some(function(m){ return !m.target.closest(".ic-stack"); })) podlSync(true); }).observe(root, {childList:true, subtree:true});
+    var podlW = window.innerWidth;
+    window.addEventListener("resize", function(){ var w = window.innerWidth; podlSync(w !== podlW); podlW = w; });
+    window.addEventListener("pageshow", function(){ podlSync(true); });
   }
   function renderBackBarLang(){
     if(!backBarLangEl) return;
-    if(document.documentElement.hasAttribute("data-proba")){ proba(); return; }
     backBarLangEl.innerHTML =
       '<button type="button" data-lang="ru" aria-pressed="'+(state.lang==="ru")+'">RU</button>'+
       '<button type="button" data-lang="en" aria-pressed="'+(state.lang==="en")+'">EN</button>'+

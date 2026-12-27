@@ -2379,24 +2379,15 @@ html[data-menu] .ic h2.ic-mot-sh.ic-mot-sh1{margin-top:26px}
 
 /* ---------- подложка под меню (HANDOFF, «Подложка под меню») ---------- */
 /* Тёмная полоса — часть документа: от 300px над краем окна до 10px под ним, поверх страницы (z 9) и под меню (z 10). За прокруткой её ведёт браузер, без скрипта:
-   на 400000px прокрутки сдвиг 400000px, один к одному при любой высоте окна. Самая длинная страница — 98000px (Картари, «Annotationi», ширина 320).
+   на --podl-len прокрутки сдвиг --podl-len, один к одному. Длину ставит и анимацию перезапускает app.js (podlSync); два одинаковых имени — для перезапуска.
    Только сенсорный экран и только там, где меню закреплено (не ic-stack-flow, не рамка). Нет animation-timeline — нет полосы. */
 #ic-podl{display:none}
 @supports (animation-timeline:scroll(root)) and (animation-range:0px 400000px){
-  @keyframes ic-podl{from{transform:translateY(-300px)}to{transform:translateY(399700px)}}
+  @keyframes ic-podl{from{transform:translateY(-300px)}to{transform:translateY(calc(var(--podl-len,400000px) - 300px))}}
+  @keyframes ic-podl-b{from{transform:translateY(-300px)}to{transform:translateY(calc(var(--podl-len,400000px) - 300px))}}
   @media screen and (pointer:coarse){
     html[data-menu] #iconologie:has(> .ic-stack:not(.ic-stack-flow)) ~ #ic-podl{display:block;position:absolute;top:0;left:0;right:0;height:310px;z-index:9;
-      background:#16130f;pointer-events:none;will-change:transform;transform:translateY(-300px);animation:ic-podl linear both;animation-timeline:scroll(root);animation-range:0px 400000px}
+      background:#16130f;pointer-events:none;will-change:transform;transform:translateY(-300px);animation:ic-podl linear both;animation-timeline:scroll(root);animation-range:0px var(--podl-len,400000px)}
     html[data-menu] #iconologie.ic-has-sv:has(> .ic-stack:not(.ic-stack-flow)) ~ #ic-podl{right:min(560px,calc(100vw - 800px))}   /* скан рядом с текстом: ширина как у меню */
   }
 }
-
-/* ---------- диагностика ?proba=1 (HANDOFF; app.js, proba) — убрать после решения ---------- */
-html[data-menu][data-proba],html[data-menu][data-proba]:has(.ic-home){background:#0040ff}
-html[data-menu][data-proba] body{background:url(img/foxing_n.png) 220px 140px/1400px repeat,url(img/paper_n.jpg) 0 0/1024px repeat,#ddd8ce;min-height:100lvh}
-html[data-menu][data-proba] body:has(.ic-home){background:url(img/paper_n.jpg) 0 0/1024px repeat,#ddd8ce}
-html[data-menu][data-proba] body > #ic-podl#ic-podl#ic-podl{background:#00d43a}
-@keyframes ic-podl2{from{transform:translateY(-300px)}to{transform:translateY(calc(var(--podl-len) - 300px))}}
-html[data-menu][data-proba="2"] body > #ic-podl#ic-podl#ic-podl{animation-name:ic-podl2;animation-range:0px var(--podl-len)}
-html[data-menu][data-proba="3"] body > #ic-podl#ic-podl#ic-podl{animation:none}
-html[data-menu][data-proba="4"] body > #ic-podl#ic-podl#ic-podl{animation:none;transform:none;will-change:auto}
