@@ -2,6 +2,24 @@
 
 ## Метки отката
 
+### backup-before-melochi
+
+Состояние `nfhours/library` `main` перед правкой четырёх фраз в описаниях Рипы 1677 (p1-56, p1-143, p1-165, p2-142) и размера гравюры в статьях Рипы 1603 (app.js v303, `= fcacd995`). Метка есть локально и в `origin`. Фразы и код откатываются независимо, новым коммитом; версию кода поднять (в примере 305; если занята — следующую).
+
+```sh
+# ФРАЗЫ (в клоне nfhours/library на ветке main)
+git fetch origin --tags
+git restore --source=backup-before-melochi --staged --worktree -- books/iconologie/entries.json
+git commit -m "Откат описаний 1677 к backup-before-melochi" && git push origin main
+
+# КОД (там же)
+git fetch origin --tags
+git checkout backup-before-melochi -- app.js app.css index.html
+sed -i '' 's/app.js?v=[0-9]*/app.js?v=305/' index.html
+sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "305"/' app.js
+git add app.js app.css index.html && git commit -m "Откат кода к backup-before-melochi" && git push origin main
+```
+
 ### backup-before-iconologie-tire
 
 Состояние `nfhours/library` `main` перед заменой длинных тире в описаниях Рипы 1677 и правкой размера гравюры в её статьях (app.js v302, `= 4cf02d7b`). Метка есть локально и в `origin`. Описания и код откатываются независимо, новым коммитом; версию кода поднять (в примере 304; если занята — следующую).
