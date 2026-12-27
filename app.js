@@ -9,12 +9,14 @@
   // у iOS Safari он относится к записи истории, и новая запись снова «auto».
   function ensureManual(){ try{ if(history.scrollRestoration !== "manual") history.scrollRestoration = "manual"; }catch(e){} }
   ensureManual();
-  var APP_VER = "293";
+  var APP_VER = "294";
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*$/, "") : "./";
   var root = document.getElementById("iconologie");
   if(!root){ root = document.createElement("div"); root.id = "iconologie"; (me && me.parentNode ? me.parentNode : document.body).appendChild(root); }
-  // ---------- уход и возврат меню, ?menu=1 (data-menu на html, index.html; HANDOFF, «Уход меню ?menu=1») ----------
+  // ---------- уход и возврат меню (HANDOFF, «Уход меню») ----------
+  // MENU — новое меню и переходы: data-menu стоит на html в index.html с v294 у всех. Без него — только внутри чужой рамки (iframe) и на чужой странице:
+  // там работают ветки «не MENU» (sticky-меню, View Transitions, pinBegin, тёмный фон ic-flow-bg).
   // Одна анимация с одним ходом 0…1: сдвиг, плёнки и тень — кадры одной и той же кривой x*x*(3-2x), начало у всех общее. Возврат — она же назад;
   // смена направления на полпути разворачивает её с текущего места. Затемнение задано от пройденного пути, не от времени.
   // Плёнки и тень лежат в .ic-mv — обрезанном блоке ровно над уходящими строками; он есть только пока меню движется, поэтому на бумаге ничего остаться не может.
