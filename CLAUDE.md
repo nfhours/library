@@ -2,6 +2,19 @@
 
 ## Метки отката
 
+### backup-before-menu-podlozhka
+
+Состояние `nfhours/library` `main` перед подложкой под меню и пробой `?verh` (app.js v294, `= 32ad32b0`). Метка есть локально и в `origin`. Данные книг не менялись. Откат новым коммитом; версию поднять (в примере 296; если занята — следующую).
+
+```sh
+# в клоне nfhours/library на ветке main
+git fetch origin --tags
+git checkout backup-before-menu-podlozhka -- app.js app.css index.html
+sed -i '' 's/app.js?v=[0-9]*/app.js?v=296/' index.html
+sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "296"/' app.js
+git add app.js app.css index.html && git commit -m "Откат к backup-before-menu-podlozhka" && git push origin main
+```
+
 ### backup-before-menu-all
 
 Состояние `nfhours/library` `main` перед включением нового меню у всех (app.js v293, `= 6c8fe3ae`). Метка есть локально и в `origin`. Данные книг не менялись. После отката новое меню снова только по `?menu=1`, остальные видят прежнее. Откат новым коммитом; версию поднять (в примере 295; если занята — следующую). Пробные страницы `shchel.html` и `shchel2.html` при этом остаются.
