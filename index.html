@@ -20,26 +20,12 @@
 if(window.top !== window.self){ document.documentElement.removeAttribute("data-menu"); document.documentElement.classList.add("ic-flow-bg"); }
 </script>
 <script>
-/* Проба верха страницы, до решения владельца (HANDOFF, «Подложка под меню»): ?verh=1 или ?verh=2, держится до закрытия вкладки, ?verh=0 — снять.
-   Меняется только background-color у html: на странице его закрывает картинка бумаги, видно его лишь за краями. Без параметра ничего не происходит. */
+/* Диагностика щели над меню, не для посетителей (HANDOFF, «Диагностика ?proba=1»): держится до закрытия вкладки, ?proba=0 — снять. Без неё ничего не происходит. */
 (function(){
   if(window.top !== window.self) return;
-  var m = /[?&]verh=([012])(?!\d)/.exec(location.search), v = m && m[1], h = document.documentElement;
-  try{ if(m) sessionStorage.setItem("ic-verh", v); else v = sessionStorage.getItem("ic-verh"); }catch(e){}
-  if(v !== "1" && v !== "2") return;
-  var last = window.scrollY, until = -1e9, timer = 0, was = null;
-  function paint(){
-    var H = window.innerHeight, max = Math.max(0, h.scrollHeight - H), y = Math.max(0, Math.min(max, window.scrollY)), d = y - last; last = y;
-    if(v === "2"){
-      if(d < 0){ until = performance.now() + 700; clearTimeout(timer); timer = setTimeout(paint, 710); }
-      else if(d > 0) until = -1e9;
-    }
-    var on = y < 1500 && max - y >= 2*H && (v === "1" || performance.now() < until);
-    if(on !== was){ was = on; h.style.backgroundColor = on ? "#16130f" : ""; }
-  }
-  window.addEventListener("scroll", paint, {passive:true}); window.addEventListener("resize", paint);
-  setInterval(paint, 300);   // длина страницы меняется и без прокрутки (догрузка, переход)
-  paint();
+  var m = /[?&]proba=([01])(?!\d)/.exec(location.search), v = m && m[1], n = null;
+  try{ if(m) sessionStorage.setItem("ic-proba", v); else v = sessionStorage.getItem("ic-proba"); n = sessionStorage.getItem("ic-proba-n"); }catch(e){}
+  if(v === "1") document.documentElement.setAttribute("data-proba", /^[1-4]$/.test(n) ? n : "1");
 })();
 </script>
 <style>
@@ -110,6 +96,6 @@ if(window.top !== window.self){ document.documentElement.removeAttribute("data-m
 <div class="back-bar"><span class="back-bar-brand" id="back-bar-brand"></span><span id="back-bar-lang"></span></div>
 <div id="iconologie" data-book="library" data-top="52px"></div>
 <div id="ic-podl" aria-hidden="true"></div>
-<script src="app.js?v=295"></script>
+<script src="app.js?v=296"></script>
 </body>
 </html>

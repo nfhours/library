@@ -9,7 +9,7 @@
   // у iOS Safari он относится к записи истории, и новая запись снова «auto».
   function ensureManual(){ try{ if(history.scrollRestoration !== "manual") history.scrollRestoration = "manual"; }catch(e){} }
   ensureManual();
-  var APP_VER = "295";
+  var APP_VER = "296";
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*$/, "") : "./";
   var root = document.getElementById("iconologie");
@@ -1114,8 +1114,33 @@
   // fallback for contexts with no such bar (Tilda embed).
   var backBarLangEl = document.getElementById("back-bar-lang");
   if(backBarLangEl) document.body.classList.add("has-back-bar-lang");
+  // proba — диагностика щели над меню, ?proba=1 (HANDOFF, «Диагностика ?proba=1»): вместо RU EN FR — четыре способа вести полосу #ic-podl
+  var probaOn = false;
+  function proba(){
+    if(probaOn) return; probaOn = true;
+    var h = document.documentElement, k = document.getElementById("ic-podl"), v = h.getAttribute("data-proba"), last = window.scrollY, st = [0,0,0], len = 0;
+    backBarLangEl.innerHTML = "1234".split("").map(function(n){ return '<button type="button" data-n="'+n+'" aria-pressed="'+(n === v)+'">'+n+'</button>'; }).join("");
+    backBarLangEl.addEventListener("click", function(e){
+      var b = e.target.closest("[data-n]"); if(!b) return;
+      v = b.getAttribute("data-n"); try{ sessionStorage.setItem("ic-proba-n", v); }catch(err){}
+      h.setAttribute("data-proba", v); k.removeAttribute("style"); len = 0; st = [0,0,0];
+      backBarLangEl.querySelectorAll("button").forEach(function(x){ x.setAttribute("aria-pressed", String(x === b)); });
+    });
+    (function step(){
+      var y = window.scrollY, d = last - y; last = y; st.push(Math.max(0, d)); st.shift();
+      if(v === "2"){   // от наименьшей высоты окна: адресная строка Safari длину хода не меняет
+        var n = Math.max(1, Math.ceil(h.scrollHeight - (parseFloat(h.style.getPropertyValue("--ic-svh")) || window.innerHeight)));
+        if(n !== len){ len = n; k.style.setProperty("--podl-len", n+"px"); }
+      } else if(v === "3" || v === "4"){
+        var at = y - 300 - (d > 0 ? Math.min(250, st[0] + st[1] + st[2]) : 0);
+        if(v === "3") k.style.transform = "translateY("+at+"px)"; else k.style.top = at+"px";
+      }
+      requestAnimationFrame(step);
+    })();
+  }
   function renderBackBarLang(){
     if(!backBarLangEl) return;
+    if(document.documentElement.hasAttribute("data-proba")){ proba(); return; }
     backBarLangEl.innerHTML =
       '<button type="button" data-lang="ru" aria-pressed="'+(state.lang==="ru")+'">RU</button>'+
       '<button type="button" data-lang="en" aria-pressed="'+(state.lang==="en")+'">EN</button>'+

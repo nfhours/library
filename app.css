@@ -2390,3 +2390,13 @@ html[data-menu] .ic h2.ic-mot-sh.ic-mot-sh1{margin-top:26px}
     html[data-menu] #iconologie.ic-has-sv:has(> .ic-stack:not(.ic-stack-flow)) ~ #ic-podl{right:min(560px,calc(100vw - 800px))}   /* скан рядом с текстом: ширина как у меню */
   }
 }
+
+/* ---------- диагностика ?proba=1 (HANDOFF; app.js, proba) — убрать после решения ---------- */
+html[data-menu][data-proba],html[data-menu][data-proba]:has(.ic-home){background:#0040ff}
+html[data-menu][data-proba] body{background:url(img/foxing_n.png) 220px 140px/1400px repeat,url(img/paper_n.jpg) 0 0/1024px repeat,#ddd8ce;min-height:100lvh}
+html[data-menu][data-proba] body:has(.ic-home){background:url(img/paper_n.jpg) 0 0/1024px repeat,#ddd8ce}
+html[data-menu][data-proba] body > #ic-podl#ic-podl#ic-podl{background:#00d43a}
+@keyframes ic-podl2{from{transform:translateY(-300px)}to{transform:translateY(calc(var(--podl-len) - 300px))}}
+html[data-menu][data-proba="2"] body > #ic-podl#ic-podl#ic-podl{animation-name:ic-podl2;animation-range:0px var(--podl-len)}
+html[data-menu][data-proba="3"] body > #ic-podl#ic-podl#ic-podl{animation:none}
+html[data-menu][data-proba="4"] body > #ic-podl#ic-podl#ic-podl{animation:none;transform:none;will-change:auto}
