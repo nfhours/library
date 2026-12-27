@@ -2364,11 +2364,3 @@ html[data-menu] .ic h2.ic-mot-sh.ic-mot-sh1{margin-top:26px}
     html[data-menu] #iconologie.ic-has-sv:has(> .ic-stack:not(.ic-stack-flow)) ~ #ic-podl{right:min(560px,calc(100vw - 800px))}   /* скан рядом с текстом: ширина как у меню */
   }
 }
-
-/* ---------- проба ?verh=1 (HANDOFF, «Проба начала страницы») ---------- */
-/* 16px цвета меню над страницей и невидимые метки, у которых браузер сам останавливает прокрутку: первая — 16px, дальше через 8px до 600px (чтобы издалека к началу не тянуло). */
-#ic-verh{background:#16130f}
-#ic-verh i{position:absolute;left:0;width:1px;height:1px;pointer-events:none;scroll-snap-align:start}
-/* последняя метка — от 600px до конца страницы: внутри метки выше экрана браузер не притягивает; короткая тянула бы назад к 600 всё, что остановилось на 600–765 */
-#ic-verh i:last-child{height:auto;bottom:0}
-html[data-verh]{position:relative;scroll-snap-type:y proximity}

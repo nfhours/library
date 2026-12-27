@@ -2,16 +2,34 @@
 
 ## Метки отката
 
+### backup-before-r3-nomera
+
+Состояние `main` обоих репозиториев перед удалением пробы `?verh=1`, правкой номеров страниц 19 статей Рипы 1603 и размера гравюры в статье. Метки есть локально и в `origin`: `nfhours/library` = `ff48e686` (app.js v300, проба в нём ещё есть), `nfhours/ripa-1603` = `70c8e0d`. Код и данные откатываются независимо, новым коммитом; версию поднять (в примере 303; если занята — следующую).
+
+```sh
+# НОМЕРА СТРАНИЦ (в клоне nfhours/ripa-1603 на ветке main)
+git fetch origin --tags
+git restore --source=backup-before-r3-nomera --staged --worktree -- entries.json
+git commit -m "Откат номеров страниц к backup-before-r3-nomera" && git push origin main
+
+# КОД (в клоне nfhours/library на ветке main); без пробы и без правки гравюры — 40c8a62f (v299) вместо метки
+git fetch origin --tags
+git checkout backup-before-r3-nomera -- app.js app.css index.html
+sed -i '' 's/app.js?v=[0-9]*/app.js?v=303/' index.html
+sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "303"/' app.js
+git add app.js app.css index.html && git commit -m "Откат к backup-before-r3-nomera" && git push origin main
+```
+
 ### backup-before-r3-stranicy
 
-Состояние `nfhours/library` `main` перед страницами под гравюрами Рипы 1603 и пробой начала страницы (app.js v298, `= d5a55838`). Метка есть локально и в `origin`. Данные книг не менялись. Убрать только пробу `?verh=1` (вернуть v299) — та же команда с `40c8a62f` вместо метки. Откат новым коммитом; версию поднять (в примере 301; если занята — следующую).
+Состояние `nfhours/library` `main` перед страницами под гравюрами Рипы 1603 и пробой начала страницы (app.js v298, `= d5a55838`). Метка есть локально и в `origin`. Данные книг не менялись. Проба `?verh=1` убрана в v301. Откат новым коммитом; версию поднять (в примере 303; если занята — следующую).
 
 ```sh
 # в клоне nfhours/library на ветке main
 git fetch origin --tags
 git checkout backup-before-r3-stranicy -- app.js app.css index.html
-sed -i '' 's/app.js?v=[0-9]*/app.js?v=301/' index.html
-sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "301"/' app.js
+sed -i '' 's/app.js?v=[0-9]*/app.js?v=303/' index.html
+sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "303"/' app.js
 git add app.js app.css index.html && git commit -m "Откат к backup-before-r3-stranicy" && git push origin main
 ```
 

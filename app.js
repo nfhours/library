@@ -9,7 +9,7 @@
   // у iOS Safari он относится к записи истории, и новая запись снова «auto».
   function ensureManual(){ try{ if(history.scrollRestoration !== "manual") history.scrollRestoration = "manual"; }catch(e){} }
   ensureManual();
-  var APP_VER = "300";
+  var APP_VER = "301";
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*$/, "") : "./";
   var root = document.getElementById("iconologie");
@@ -20,20 +20,6 @@
   // смена направления на полпути разворачивает её с текущего места. Затемнение задано от пройденного пути, не от времени.
   // Плёнки и тень лежат в .ic-mv — обрезанном блоке ровно над уходящими строками; он есть только пока меню движется, поэтому на бумаге ничего остаться не может.
   document.documentElement.setAttribute("data-menu", "");
-  // ---------- проба ?verh=1 (HANDOFF, «Проба начала страницы») ----------
-  // Над страницей TOP0 = 16px цвета меню, обычное место «сверху» — scrollY 16; останавливает там сам браузер (scroll-snap, app.css). Без параметра TOP0 = 0 и ничего не меняется.
-  var TOP0 = (function(){
-    var q = null, on = false; try{ q = new URLSearchParams(location.search).get("verh"); }catch(e){}
-    try{ if(q === "1") sessionStorage.setItem("ic-verh", "1"); else if(q === "0") sessionStorage.removeItem("ic-verh"); on = sessionStorage.getItem("ic-verh") === "1"; }catch(e){ on = q === "1"; }
-    if(!on) return 0;
-    var d = document.createElement("div"), h = ""; d.id = "ic-verh"; d.style.height = "16px"; d.setAttribute("aria-hidden", "true");
-    for(var y = 16; y <= 600; y += 8) h += '<i style="top:'+y+'px"></i>';
-    d.innerHTML = h; document.body.insertBefore(d, document.body.firstChild); document.documentElement.setAttribute("data-verh", "");
-    var to = window.scrollTo;   // выше 16 страница не ставится
-    window.scrollTo = function(a, b){ if(a && typeof a === "object"){ if(a.top < 16) a = Object.assign({}, a, {top:16}); to.call(window, a); } else to.call(window, a, Math.max(16, b)); };
-    window.scrollTo(0, 16);
-    return 16;
-  })();
   var HOME_HASH = "#/";   // пустой адрес сам прокручивает страницу наверх — старая прыгнула бы до замены
   var MV_MS = 340, MV_STEPS = 34, mv = null;   // mv — текущий ход: {st, box, list, out}
   function mvStop(){
@@ -332,7 +318,7 @@
       });
       firstMark(firstScreen());
       var el = keep && root.querySelector(keep.anchor ? '[data-anchor="'+keep.n+'"]' : '.ic-ch-body [data-n="'+keep.n+'"]');
-      if(el && y > TOP0 + 1){ hold = null; restoreBlockPos(keep, renderGen); } else calmHold(y);
+      if(el && y > 1){ hold = null; restoreBlockPos(keep, renderGen); } else calmHold(y);
       syncHomeBtns();
       lv.list = []; lv.from = lv.to = 0; lv.ms = 0;
       if(!still) calmText(1, LANG_IN);
@@ -1926,7 +1912,7 @@
         // trying to type into. Keep it pinned open while the search field
         // (or anything else inside the bar) has focus.
         var focusedInBar = document.activeElement && bar.contains(document.activeElement);
-        target = focusedInBar ? 0 : Math.min(1, Math.max(0, (window.scrollY - TOP0 - START) / RANGE));
+        target = focusedInBar ? 0 : Math.min(1, Math.max(0, (window.scrollY - START) / RANGE));
         current += (target - current) * EASE;
         if(Math.abs(target - current) < 0.001) current = target;
         var shift = naturalHeight * current;
@@ -2120,11 +2106,11 @@
     // scroll that unrelated page instead of doing nothing.
     var gen = renderGen;
     function snap(){
-      if(gen !== renderGen || !hold || hold.y !== TOP0) return;
+      if(gen !== renderGen || !hold || hold.y) return;
       var r=root.getBoundingClientRect(); if(r.top<headerOffset) hardScrollTo(Math.max(0, window.scrollY+r.top-headerOffset));
     }
     // Новый переход: целью стоит верх страницы до конца отрисовки (см. holdAt)
-    holdAt(gen, TOP0);
+    holdAt(gen, 0);
     snap();
     // The big plate/figure images have no explicit width/height, so the page
     // grows once each one finishes loading. The browser's own scroll
@@ -2180,7 +2166,7 @@
   // «возвращением прежнего значения»; страховка — любой touchstart/wheel.
   function hardScrollTo(y){
     var de = document.documentElement;
-    y = Math.max(TOP0, y); hsTarget = y;
+    hsTarget = y;
     // замок только если в миг замены страница ещё ехала по инерции (iOS тогда прокрутку из скрипта не слушает); под ним — бумага html
     setAt = performance.now(); if(!coasting){ window.scrollTo(0, y); return; } coasting = false;
     if(!hsLocked){
@@ -2204,7 +2190,6 @@
   // что страница стоит на цели (инерция, догрузка раскладки, Safari).
   var hold = null;
   function holdAt(gen, y){
-    y = Math.max(TOP0, y);
     var mine = hold = {gen: gen, y: y};
     var touched = false;
     function onT(){ touched = true; }
@@ -2413,7 +2398,7 @@
       else {
         var dy = y - lastY; lastY = y;
         if(opts.suppress && opts.suppress()){ want = false; down = 0; up = 0; }
-        else if(y < TOP0 + TOP_GUARD){ want = false; down = 0; up = 0; }
+        else if(y < TOP_GUARD){ want = false; down = 0; up = 0; }
         else if(dy > 0.5){ down += dy; up = 0; if(down >= HIDE_AT) want = true; }
         else if(dy < -0.5){ up += -dy; down = 0; if(up >= SHOW_AT) want = false; }
       }
@@ -2906,7 +2891,7 @@
       var cgen = renderGen;
       loadChapters(book, function(){ if(cgen===renderGen && state.q.trim()) fill(book); });
     }
-    if(state.scroll && state.scroll !== TOP0){ var y=state.scroll, gen=renderGen; state.scroll=0; window.scrollTo(0,y); requestAnimationFrame(function(){ if(gen===renderGen) window.scrollTo(0,y); }); }
+    if(state.scroll){ var y=state.scroll, gen=renderGen; state.scroll=0; window.scrollTo(0,y); requestAnimationFrame(function(){ if(gen===renderGen) window.scrollTo(0,y); }); }
     else if(!langKeep) toTop(true);
     nudgeRepaint();
   }
@@ -3074,7 +3059,7 @@
       var r=e.target.closest(".ic-plate-row"); if(r && (e.key==="Enter"||e.key===" ")){ e.preventDefault(); state.scroll=window.scrollY; location.hash = hrefFor(book,"plate/"+r.getAttribute("data-n")); }
     });
     refresh();
-    if(state.scroll && state.scroll !== TOP0){ var y=state.scroll, gen=renderGen; state.scroll=0; window.scrollTo(0,y); requestAnimationFrame(function(){ if(gen===renderGen) window.scrollTo(0,y); }); }
+    if(state.scroll){ var y=state.scroll, gen=renderGen; state.scroll=0; window.scrollTo(0,y); requestAnimationFrame(function(){ if(gen===renderGen) window.scrollTo(0,y); }); }
     else if(!langKeep) toTop(true);
     nudgeRepaint();
   }
@@ -6071,7 +6056,7 @@
       });
       fill();
       syncHeaderStack();
-      if(tavolaUi.scroll && tavolaUi.scroll !== TOP0){ var y = tavolaUi.scroll; tavolaUi.scroll = 0; window.scrollTo(0,y); requestAnimationFrame(function(){ if(gen===renderGen) window.scrollTo(0,y); }); }
+      if(tavolaUi.scroll){ var y = tavolaUi.scroll; tavolaUi.scroll = 0; window.scrollTo(0,y); requestAnimationFrame(function(){ if(gen===renderGen) window.scrollTo(0,y); }); }
       else toTop(true);
       nudgeRepaint();
     });
@@ -6346,7 +6331,7 @@
       fill();
       syncHeaderStack();
       var y = namesUi.pos[location.hash];
-      if(y && y !== TOP0){ delete namesUi.pos[location.hash]; window.scrollTo(0,y); requestAnimationFrame(function(){ if(gen===renderGen) window.scrollTo(0,y); }); }
+      if(y){ delete namesUi.pos[location.hash]; window.scrollTo(0,y); requestAnimationFrame(function(){ if(gen===renderGen) window.scrollTo(0,y); }); }
       else toTop(true);
       nudgeRepaint();
     });
@@ -6448,7 +6433,7 @@
       }
     });
     var y = namesUi.pos[location.hash];
-    if(y && y !== TOP0){ delete namesUi.pos[location.hash]; window.scrollTo(0,y); requestAnimationFrame(function(){ if(gen===renderGen) window.scrollTo(0,y); }); }
+    if(y){ delete namesUi.pos[location.hash]; window.scrollTo(0,y); requestAnimationFrame(function(){ if(gen===renderGen) window.scrollTo(0,y); }); }
     else toTop(true);
     syncHeaderStack();
     installBookHide({isActive:function(){ return gen===renderGen; }});
