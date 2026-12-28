@@ -2,6 +2,17 @@
 
 ## Метки отката
 
+### backup-before-grosson-tekst2
+
+Состояние `nfhours/library` `main` перед вторым возвратом тире в русском тексте Гроссона (36 мест) и правкой «Находки дровосека» (app.js v306, `= 95ba9723`). Метка есть локально и в `origin`. Код не менялся, версию не поднимать. Откат новым коммитом:
+
+```sh
+# в клоне nfhours/library на ветке main
+git fetch origin --tags
+git restore --source=backup-before-grosson-tekst2 --staged --worktree -- books/grosson/entries.json books/grosson/book.json books/grosson/finds.json
+git commit -m "Откат текстов Гроссона к backup-before-grosson-tekst2" && git push origin main
+```
+
 ### backup-before-grosson-tekst
 
 Состояние `nfhours/library` `main` перед правкой русских текстов Гроссона: возвращены тире вместо вставленного «это», семь правок в «Находках» (app.js v306, `= 4c700b24`). Метка есть локально и в `origin`. Код не менялся, версию не поднимать. Откат новым коммитом:
