@@ -2380,9 +2380,18 @@ html[data-menu] .ic h2.ic-mot-sh.ic-mot-sh1{margin-top:26px}
 .ic .ic-gf-cut{max-height:132px;overflow:hidden;-webkit-mask:linear-gradient(#000 45%,transparent);mask:linear-gradient(#000 45%,transparent)}
 .ic .ic-gf-bt{display:flex;align-items:center;justify-content:center;width:100%;min-height:48px;padding:8px 12px;border:1px solid #6b6455;border-radius:12px;background:none;margin-top:10px;font:inherit;line-height:1.2;color:var(--ink);text-align:center;text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .ic .ic-gf-bt:active{background:rgba(28,24,19,.1)}
-.ic .ic-gf-pn{display:flex;gap:10px;margin-top:26px}
-.ic .ic-gf-pn .ic-gf-bt{flex:1 1 0;min-width:0;margin:0;background:#16130f;border-color:#16130f;color:rgb(236,229,212)}
-.ic .ic-gf-pn .ic-gf-bt:active{background:#37322b}
+/* листание: кнопка живёт в body (app.js, gfPager). Свой фон только у неё самой, полосы во всю ширину нет: Safari не красит нижнюю панель */
+.ic .ic-wrap.ic-gf-item{padding-bottom:calc(98px + env(safe-area-inset-bottom));touch-action:pan-y pinch-zoom}
+.ic-gf-pager{position:fixed;z-index:9;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;align-items:center;border-radius:30px;background:#16130f;color:#f0eadc;box-shadow:0 5px 18px rgba(0,0,0,.3);
+  font:400 18px/1 "EB Garamond","Iowan Old Style",Georgia,serif;-webkit-user-select:none;user-select:none;transition:opacity .15s;animation:ic-gf-pgin .25s}
+.ic-gf-pager button{width:64px;height:54px;display:grid;place-items:center;margin:0;padding:0;border:0;border-radius:30px;background:none;color:inherit;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.ic-gf-pager svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ic-gf-pager button:active{opacity:.55}
+.ic-gf-pager button:focus-visible{outline:2px solid #f0eadc;outline-offset:-6px}
+.ic-gf-pager span{min-width:82px;text-align:center;white-space:nowrap}
+.ic-gf-pager.ic-gf-pgout,body:has(.ic-svx,.ic-lb,.ic-rb-sheet-open) .ic-gf-pager{opacity:0;pointer-events:none;visibility:hidden;transition:opacity .13s,visibility 0s .13s}
+@keyframes ic-gf-pgin{from{opacity:0}}
+@media (prefers-reduced-motion:reduce){.ic-gf-pager{animation:none;transition:none}}
 .ic .ic-gf-p{margin:19px 0}
 .ic .ic-gf h2.ic-gf-resth{margin:44px 0 12px;font-size:26px;line-height:1.2}
 @media (min-width:801px){.ic .ic-gf-rest{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}}

@@ -9,7 +9,7 @@
   // у iOS Safari он относится к записи истории, и новая запись снова «auto».
   function ensureManual(){ try{ if(history.scrollRestoration !== "manual") history.scrollRestoration = "manual"; }catch(e){} }
   ensureManual();
-  var APP_VER = "306";
+  var APP_VER = "307";
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*$/, "") : "./";
   var root = document.getElementById("iconologie");
@@ -866,6 +866,10 @@
     gfTabSub:     {ru:"Древние вещи и люди, которые на них натыкались", en:"Ancient things and the people who came upon them", fr:"Des choses antiques et les gens qui sont tombés dessus"},
     gfH1:         {ru:"Что находили в земле Марселя", en:"What they found in the ground of Marseille", fr:"Ce qu’on trouvait dans la terre de Marseille"},
     gfLead:       {ru:"Древние вещи и люди, которые на них натыкались. По книге Гроссона, 1773 год.", en:"Ancient things and the people who came upon them. From Grosson’s book, 1773.", fr:"Des choses antiques et les gens qui sont tombés dessus. D’après le livre de Grosson, 1773."},
+    gfPrev:       {ru:"Предыдущая вещь", en:"Previous find", fr:"Trouvaille précédente"},
+    gfNext:       {ru:"Следующая вещь", en:"Next find", fr:"Trouvaille suivante"},
+    gfPager:      {ru:"Листать вещи", en:"Browse the finds", fr:"Parcourir les trouvailles"},
+    gfOf:         {ru:"{i} из {n}", en:"{i} of {n}", fr:"{i} sur {n}"},
     gfRest:       {ru:"Остальное в книге", en:"The rest of the book", fr:"Le reste du livre"},
     gfCoins:      {ru:"Монеты и медали", en:"Coins and medals", fr:"Monnaies et médailles"},
     gfInscr:      {ru:"Надписи", en:"Inscriptions", fr:"Inscriptions"},
@@ -3886,7 +3890,6 @@
     var rbSheets = [], it = book.byId[x.id], src = groFindSrc(book, x), z = whOf(src) || [1,1], n = F.list.length, i = F.list.indexOf(x), name = bt(x.name);
     if(!langKeep) groFindFull = "";
     var full = groFindFull === x.slug;
-    function step(d, key){ var s = F.list[(i+d+n)%n].slug; return '<a class="ic-gf-bt" data-slug="'+esc(s)+'" href="'+esc(hrefFor(book,"finds/"+s))+'">'+esc(t(key))+'</a>'; }
     root.innerHTML = ripaShell(book, "finds", "", RIPA_CTX, hrefFor(book,"finds"))+
       '<div class="ic-wrap ic-gf ic-gf-item"><div class="ic-top-row">'+langSwitch()+'</div>'+
         '<button type="button" class="ic-gf-img" aria-label="'+esc(t("engravingAlt",{title:name}))+'" style="--w:'+z[0]+'px;--r:'+(z[0]/z[1]).toFixed(4)+'"><img src="'+esc(src)+'" width="'+z[0]+'" height="'+z[1]+'" alt=""></button>'+
@@ -3895,26 +3898,75 @@
         '<h2 data-anchor="w">'+esc(t("gfWrites"))+'</h2>'+
         '<div class="ic-gf-txt'+(full ? "" : " ic-gf-cut")+'" id="ic-gf-txt"><div class="ic-gf-orig">'+paraHtml(textFor(it, book))+'</div>'+groNotesHtml(it)+'</div>'+
         (full ? "" : '<button type="button" class="ic-gf-bt ic-gf-more" aria-expanded="false" aria-controls="ic-gf-txt">'+esc(t("gfMore"))+'</button>')+
-        '<div class="ic-gf-pn">'+step(-1,"rpPrevFull")+step(1,"rpNextFull")+'</div>'+
       '</div>';
     root.querySelectorAll(".ic-gf-orig > p").forEach(function(p, k){ p.setAttribute("data-anchor", "t"+k); });
     ripaBind(book, gen, rbSheets);
     root.querySelector(".ic-gf-img").addEventListener("click", function(){ openImgFull(src, name, {cls:"ic-svx-gf"}); });
     var more = root.querySelector(".ic-gf-more");
     if(more) more.addEventListener("click", function(){ groFindFull = x.slug; root.querySelector(".ic-gf-txt").classList.remove("ic-gf-cut"); more.remove(); });
-    // «Предыдущая» и «Следующая» заменяют запись истории: «назад» всегда возвращает в ленту
-    root.querySelector(".ic-gf-pn").addEventListener("click", function(e){
-      var a = e.target.closest("a"); if(!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
-      e.preventDefault(); var h = a.getAttribute("href");
-      if(ctxActiveFor(RIPA_CTX)) chCtx = {hash:h, type:"ripa", label:""};
-      location.replace(h);
-    });
     // соседние гравюры — заранее, когда своя уже есть
     var own = root.querySelector(".ic-gf-img img");
     function near(){ if(gen !== renderGen) return; groPre(book, F.list[(i+1)%n]); groPre(book, F.list[(i-1+n)%n]); }
     if(own.complete) near(); else { own.addEventListener("load", near, {once:true}); own.addEventListener("error", near, {once:true}); }
     groPageEnd(gen, keepPos, rbSheets);
+    gfPager(book, F, i);
   }
+  /* ---------- листание вещей: кнопка «‹ 17 из 40 ›» внизу экрана, палец, стрелки клавиатуры ----------
+     Кнопка — в body, вне #iconologie: общий переход (гаснет и проявляется содержимое root) её не касается, при замене вещи меняется только число.
+     Убирается сама, как только адрес не страница вещи. При крупной гравюре, лупе и шторке спрятана правилом :has в app.css. */
+  var gp = null;   // {el, book, F}
+  function gfAt(){ var p = gp && parseHash(), x = p && p.slug === gp.book.slug && p.view === "finds" && gp.F.by[p.find]; return x ? gp.F.list.indexOf(x) : -1; }
+  function gfNum(i){ var e = gp.el.querySelector("span"), v = t("gfOf",{i:i+1, n:gp.F.list.length}); if(e.textContent !== v) e.textContent = v; }
+  function gfPager(book, F, i){
+    if(!gp){
+      var e = document.createElement("nav"); e.className = "ic-gf-pager";
+      e.innerHTML = '<button type="button" data-d="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><span></span><button type="button" data-d="1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>';
+      e.addEventListener("click", function(ev){ var b = ev.target.closest("button"); if(b) gfStep(+b.getAttribute("data-d")); });
+      document.body.appendChild(e); gp = {el:e};
+    }
+    gp.book = book; gp.F = F; gfNum(i);
+    var b = gp.el.querySelectorAll("button"); gp.el.setAttribute("aria-label", t("gfPager")); b[0].setAttribute("aria-label", t("gfPrev")); b[1].setAttribute("aria-label", t("gfNext"));
+  }
+  // соседняя вещь, по кругу. Запись истории заменяется: «назад» всегда возвращает в ленту
+  function gfStep(d){
+    var i = gfAt(), n; if(i < 0) return;
+    n = gp.F.list.length; i = (i+d+n)%n; gfNum(i);
+    var h = hrefFor(gp.book, "finds/"+gp.F.list[i].slug);
+    if(ctxActiveFor(RIPA_CTX)) chCtx = {hash:h, type:"ripa", label:""};
+    location.replace(h);
+  }
+  window.addEventListener("hashchange", function(){
+    if(!gp || gfAt() >= 0) return;
+    var e = gp.el; gp = null; e.classList.add("ic-gf-pgout"); setTimeout(function(){ e.remove(); }, 140);
+  });
+  function gfBusy(){ return !!document.querySelector(".ic-svx, .ic-lb, .ic-rb-sheet-open"); }
+  function gfSel(){ var s = window.getSelection && window.getSelection(); return !!(s && !s.isCollapsed && String(s)); }
+  (function(){
+    var s = null, EDGE = 28;   // у края экрана — жест Safari «назад»
+    root.addEventListener("touchstart", function(e){
+      var p = e.touches[0], w = window.innerWidth, vv = window.visualViewport; s = null;
+      if(!gp || e.touches.length !== 1 || gfAt() < 0 || p.clientX <= EDGE || p.clientX >= w-EDGE || (vv && vv.scale > 1.02) || gfBusy() || gfSel() || !e.target.closest(".ic-gf-item")) return;
+      s = {x:p.clientX, y:p.clientY, at:performance.now(), go:false};
+    }, {passive:true});
+    root.addEventListener("touchmove", function(e){
+      if(!s) return; if(e.touches.length !== 1){ s = null; return; }
+      if(s.go) return;
+      var a = Math.abs(e.touches[0].clientX-s.x), b = Math.abs(e.touches[0].clientY-s.y);
+      if(a < 10 && b < 10) return;
+      if(a > 1.5*b) s.go = true; else s = null;   // палец пошёл вверх или вниз — это прокрутка
+    }, {passive:true});
+    root.addEventListener("touchcancel", function(){ s = null; }, {passive:true});
+    root.addEventListener("touchend", function(e){
+      var q = s, p = e.changedTouches[0]; s = null; if(!q || e.touches.length) return;
+      var a = p.clientX-q.x, b = p.clientY-q.y;
+      if(Math.abs(a) > 60 && Math.abs(a) > 2*Math.abs(b) && performance.now()-q.at < 1000 && !gfSel() && !gfBusy()) gfStep(a < 0 ? 1 : -1);
+    }, {passive:true});
+    document.addEventListener("keydown", function(e){
+      if(!gp || (e.key !== "ArrowLeft" && e.key !== "ArrowRight") || e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey || gfBusy()) return;
+      if(e.target.closest && e.target.closest("input,textarea,select,[contenteditable]")) return;
+      gfStep(e.key === "ArrowRight" ? 1 : -1);
+    });
+  })();
   function renderGroAbout(book){
     var gen = renderGen, keepPos = (langKeep && langKeep.hash === location.hash) ? langKeep : null, rbSheets = [];
     root.innerHTML = ripaShell(book, "about", "")+

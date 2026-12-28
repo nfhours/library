@@ -1,9 +1,11 @@
 /* Гроссон (books/grosson) в общем каркасе. В меню «Находки» и «О книге» (40 вещей, books/grosson/finds.json); «Таблицы» открываются из конца ленты; «Предметы», «Текст» — по прямым адресам.
  * Блок finds: 40 плиток и картинок, высота ленты не меняется при загрузке, три входа в конце («Монеты», «Надписи», «Все таблицы»), лупа ведёт в вещь, путь, полный текст знак в знак с entries.json, примечания, «Предыдущая»/«Следующая», возврат на место, RU/EN/FR, ширина, просмотр гравюры.
+ * Блок page: кнопка «‹ 17 из 40 ›» (размер, место, не гаснет при переходе, спрятана при гравюре, лупе), листание пальцем (события касания собраны вручную) и клавишами,
+ *   по кругу, «Назад» в ленту на место; прокрутка 20 раз, край экрана, два пальца, выделение — не листают.
  * 390×844 и 1180×820: обложка и плитки; «Таблицы» (шторка «Часть», плитки без пустых полей); «Предметы» (249 строк, поиск по списку, открытие и «назад» на то же место);
  * лупа находит предмет и абзац предисловия (переход + подсветка); шторка предмета одинакова на обоих размерах, заголовок «Таблица N, № M» + название; note и flag на RU/EN/FR;
  * «Как в книге»; нет зелёного; язык по умолчанию как у Картари; смена языка в «Тексте»; консоль чиста.
- * BASE=http://localhost:8975/index.html node check_grosson.js   (части для параллельного запуска: SIZE=390|1180, PART=finds|rest) */
+ * BASE=http://localhost:8975/index.html node check_grosson.js   (части для параллельного запуска: SIZE=390|1180, PART=finds|rest|page) */
 const { webkit } = require('playwright'); const BASE=process.env.BASE||'http://localhost:8975/index.html'; const W=ms=>new Promise(r=>setTimeout(r,ms));
 const fs=require('fs'), BK=require('path').join(__dirname,'../../books/grosson/');
 let bad=0,n=0; const ok=(a,c,x)=>{ n++; if(!c) bad++; if(!c||process.env.V) console.log((c?'ok  ':'FAIL ')+a+(x!==undefined?' '+x:'')); };
@@ -36,7 +38,7 @@ async function finds(br,[w,h]){
    ok(tag+L+' '+x.slug+': имя, meta, путь',v.h1===x.name[L]&&v.m===x.meta[L]&&JSON.stringify(v.path)===JSON.stringify(x.path.map(s=>[s.step[L],s.text[L]])),v.h1);
    ok(tag+L+' '+x.slug+': полный текст знак в знак',JSON.stringify(v.txt)===JSON.stringify(src),v.txt.length+'/'+src.length);
    ok(tag+L+' '+x.slug+': примечания',v.notes.length===nt.length&&nt.every((q,i)=>v.notes[i].endsWith(q)),JSON.stringify(v.notes).slice(0,120));
-   ok(tag+L+' '+x.slug+': гравюра, свёрнуто, кнопки ≥ 44, верх страницы, ширина',v.img&&v.cut&&v.btn.length===3&&v.btn.every(b=>b>=44)&&v.y===0&&await wide(),JSON.stringify([v.img,v.cut,v.btn,v.y]));
+   ok(tag+L+' '+x.slug+': гравюра, свёрнуто, кнопка ≥ 44, верх страницы, ширина',v.img&&v.cut&&v.btn.length===1&&v.btn.every(b=>b>=44)&&v.y===0&&await wide(),JSON.stringify([v.img,v.cut,v.btn,v.y]));
    await p.click('.ic-gf-more'); const o=await p.evaluate(()=>{const t=document.querySelector('.ic-gf-txt');return {all:t.scrollHeight<=t.clientHeight+1&&getComputedStyle(t).maskImage==='none',more:!!document.querySelector('.ic-gf-more')};}); ok(tag+L+' '+x.slug+': «Читать полностью» открывает всё',o.all&&!o.more,JSON.stringify(o)); }
   await hash('#/grosson/about','.ic-gf-pref'); const ab=await p.evaluate(()=>[document.querySelectorAll('.ic-gf-p').length,document.querySelector('.ic-gf-pref').getBoundingClientRect().height]); ok(tag+L+' «О книге»: 4 абзаца, кнопка ≥ 44, ширина',ab[0]===4&&ab[1]>=44&&await wide(),ab.join());
   await p.tap('.ic-gf-pref'); await W(1300); ok(tag+L+' «Предисловие» ведёт в текст',/#\/grosson\/text$/.test(await p.evaluate(()=>location.hash))&&await p.evaluate(()=>document.querySelectorAll('.ic-ch-body [data-n]').length)===39);
@@ -49,7 +51,7 @@ async function finds(br,[w,h]){
  for(const [nm,mid,back,sl] of [['кнопка меню, конец',null,'menu','seandilla'],['кнопка меню, середина',null,'menu','drakon'],['браузер, середина',null,'hist','drakon'],['после «Следующей» и «Предыдущей»','step','menu','seandilla']]){
   await p.evaluate(s=>{window.dispatchEvent(new Event('touchstart'));document.querySelector('.ic-gf-card[data-slug="'+s+'"]').scrollIntoView({block:'center'});},sl); await W(500); const y0=await p.evaluate(()=>scrollY);
   await p.tap('.ic-gf-card[data-slug="'+sl+'"]'); await W(1200); const a=await p.evaluate(()=>[location.hash,scrollY]);
-  if(mid){ await p.tap('.ic-gf-pn a:last-child'); await W(1200); const s1=await p.evaluate(()=>[location.hash,scrollY]); await p.tap('.ic-gf-pn a:first-child'); await W(1200); await p.tap('.ic-gf-pn a:first-child'); await W(1200); const s2=await p.evaluate(()=>[location.hash,scrollY]); ok(tag+'«Следующая» и «Предыдущая»: по порядку, сверху',/voin$/.test(s1[0])&&s1[1]===0&&/klyuch$/.test(s2[0])&&s2[1]===0,JSON.stringify([s1,s2])); }
+  if(mid){ await p.tap('.ic-gf-pager [data-d="1"]'); await W(1200); const s1=await p.evaluate(()=>[location.hash,scrollY]); await p.tap('.ic-gf-pager [data-d="-1"]'); await W(1200); await p.tap('.ic-gf-pager [data-d="-1"]'); await W(1200); const s2=await p.evaluate(()=>[location.hash,scrollY]); ok(tag+'«Следующая» и «Предыдущая»: по порядку, сверху',/voin$/.test(s1[0])&&s1[1]===0&&/klyuch$/.test(s2[0])&&s2[1]===0,JSON.stringify([s1,s2])); }
   if(back==='menu') await p.tap('[data-rb="back"]'); else await p.evaluate(()=>history.back()); await W(1500);
   const b=await p.evaluate(()=>[location.hash,scrollY]); ok(tag+'назад на то же место ('+nm+')',a[0]==='#/grosson/finds/'+sl&&a[1]===0&&b[0]==='#/grosson/finds'&&y0>200&&Math.abs(b[1]-y0)<=1,JSON.stringify([y0,a,b])); }
  // три входа в конце ленты: нужная часть, «Находки» выбраны, «Назад» — в конец ленты; прямой адрес и смена части в шторке
@@ -70,9 +72,52 @@ async function finds(br,[w,h]){
  await p.evaluate(()=>{location.hash='#/grosson/finds/net-takoj';}); await W(1500); ok(tag+'незнакомый адрес ведёт в ленту',await p.evaluate(()=>location.hash==='#/grosson/finds'&&document.querySelectorAll('.ic-gf-card').length===40));
  await ctx.close();
 }
+async function paging(br,[w,h]){
+ const tag=w+' листание: ', ctx=await br.newContext({viewport:{width:w,height:h},hasTouch:true,isMobile:w<600}), p=await ctx.newPage(); p.setDefaultTimeout(20000);
+ p.on('pageerror',e=>errs.push(tag+e.message)); p.on('console',m=>{ if(m.type()==='error'&&!/access control|cancelled/i.test(m.text())) errs.push(tag+m.text().slice(0,140)); });
+ const N=FD.length, S=FD.map(x=>x.slug), at=()=>p.evaluate(()=>location.hash.replace('#/grosson/finds/','')), pg=()=>p.evaluate(()=>{const e=document.querySelector('.ic-gf-pager');if(!e)return null;const c=getComputedStyle(e),r=e.getBoundingClientRect(),b=[...e.querySelectorAll('button')];return {t:e.querySelector('span').textContent,vis:c.visibility==='visible'&&+c.opacity===1,l:r.left,r:innerWidth-r.right,b:innerHeight-r.bottom,w:r.width,fs:parseFloat(getComputedStyle(e.querySelector('span')).fontSize),bt:b.map(x=>[x.getBoundingClientRect().width,x.getBoundingClientRect().height]),al:b.map(x=>x.getAttribute('aria-label'))};});
+ // палец: pts — точки пути; f2 — второй палец; scroll — страница едет вместе с пальцем
+ const drag=(pts,o={})=>p.evaluate(async([pts,o])=>{const el=document.elementFromPoint(Math.min(innerWidth-1,pts[0][0]),pts[0][1])||document.body;const ev=(n,t,c)=>{const e=new Event(n,{bubbles:true,cancelable:true});const mk=q=>({clientX:q[0],clientY:q[1],identifier:0,target:el});e.touches=t.map(mk);e.changedTouches=c.map(mk);el.dispatchEvent(e);};
+  const two=q=>o.f2?[q,[q[0]+60,q[1]+60]]:[q];ev('touchstart',two(pts[0]),two(pts[0]));for(let i=1;i<pts.length;i++){if(o.scroll)scrollBy(0,pts[i-1][1]-pts[i][1]);ev('touchmove',two(pts[i]),two(pts[i]));await new Promise(r=>setTimeout(r,o.step||12));}ev('touchend',[],two(pts[pts.length-1]));},[pts,o]);
+ const line=(x0,y0,x1,y1,n=8)=>Array.from({length:n+1},(_,i)=>[x0+(x1-x0)*i/n,y0+(y1-y0)*i/n]), mx=w/2, L=line(mx+90,400,mx-70,412), R=line(mx-70,400,mx+90,408);
+ const open=async s=>{ await p.goto(BASE+'?lang=ru&p'+w+Math.random()+'#/grosson/finds/'+s); await p.waitForSelector('.ic-gf-pager'); await W(900); };
+ await open('minerva'); const i0=S.indexOf('minerva'); let v=await pg();
+ ok(tag+'кнопка: число, по центру, не во всю ширину, размеры, подписи',v.t===(i0+1)+' из '+N&&v.vis&&Math.abs(v.l-v.r)<=1&&v.w<260&&v.b>=14&&v.b<=40&&v.fs>=17&&v.bt.every(x=>x[0]>=60&&x[1]>=52)&&v.al.join()==='Предыдущая вещь,Следующая вещь',JSON.stringify(v));
+ ok(tag+'старого ряда кнопок нет',await p.evaluate(()=>!document.querySelector('.ic-gf-pn')));
+ await p.tap('.ic-gf-more'); await p.evaluate(()=>scrollTo(0,1e6)); await W(700); ok(tag+'в конце страницы кнопка не закрывает текст',await p.evaluate(()=>{const a=document.querySelector('.ic-gf-txt').getBoundingClientRect().bottom,b=document.querySelector('.ic-gf-pager').getBoundingClientRect().top;return a<=b-4;}));
+ // кнопка стоит на месте и не гаснет, пока меняется страница
+ await p.evaluate(()=>{const e=document.querySelector('.ic-gf-pager');window.__e=e;window.__f=[];const t0=performance.now();(function k(){const q=document.querySelector('.ic-gf-pager'),r=q&&q.getBoundingClientRect(),w=document.querySelector('.ic-gf');window.__f.push([q===e?+getComputedStyle(q).opacity:0,r?Math.round(r.left)+','+Math.round(r.top):'',w?+getComputedStyle(w).opacity:0]);if(performance.now()-t0<1300)requestAnimationFrame(k);})();});
+ await p.tap('.ic-gf-pager [data-d="1"]'); await W(1500); const fr=await p.evaluate(()=>window.__f);
+ ok(tag+'при переходе кнопка не гаснет и не двигается, страница меняется',fr.length>10&&fr.every(x=>x[0]===1)&&new Set(fr.map(x=>x[1])).size===1&&fr.some(x=>x[2]<.2),JSON.stringify([fr.length,[...new Set(fr.map(x=>x[1]))]]));
+ ok(tag+'кнопка: следующая, число, верх страницы',await at()===S[i0+1]&&(await pg()).t===(i0+2)+' из '+N&&await p.evaluate(()=>scrollY)===0); await p.tap('.ic-gf-pager [data-d="-1"]'); await W(900); ok(tag+'кнопка: предыдущая',await at()==='minerva');
+ // палец
+ await drag(L); await W(900); ok(tag+'палец влево — следующая',await at()===S[i0+1],await at()); await drag(R); await W(900); ok(tag+'палец вправо — предыдущая',await at()==='minerva',await at());
+ await p.tap('.ic-gf-more'); await p.evaluate(()=>scrollTo(0,900)); await W(400); const ym=await p.evaluate(()=>scrollY); await drag(L); await W(1000); ok(tag+'из середины длинного текста: следующая, сверху',ym>400&&await at()===S[i0+1]&&await p.evaluate(()=>scrollY)===0,JSON.stringify([ym,await at()]));
+ await open(S[N-1]); await drag(L); await W(900); ok(tag+'с последней на первую',await at()===S[0]&&(await pg()).t==='1 из '+N,await at()); await drag(R); await W(900); ok(tag+'с первой на последнюю',await at()===S[N-1]);
+ // не листает
+ await open('minerva'); await p.tap('.ic-gf-more'); await W(300); let y1=0; for(let i=0;i<20;i++){ const up=i%4<3, dx=[14,-22,35,-48,60,-75,8,-90][i%8]; await drag(up?line(mx-dx/2,640,mx+dx/2,260,10):line(mx-dx/2,260,mx+dx/2,640,10),{scroll:true,step:6}); y1=Math.max(y1,await p.evaluate(()=>scrollY)); } await W(500);
+ ok(tag+'прокрутка вверх и вниз 20 раз не листает',await at()==='minerva'&&y1>600,await at()+' '+y1);
+ await drag([[mx,600],[mx+4,560],[mx+10,500],[mx-60,490],[mx-160,485]]); await W(300); ok(tag+'сначала прокрутка, потом вбок — не листает',await at()==='minerva');
+ await drag(line(10,400,220,404)); await drag(line(w-10,400,w-220,404)); await W(300); ok(tag+'от края экрана не листает',await at()==='minerva');
+ await drag(L,{f2:true}); await W(300); ok(tag+'два пальца не листают',await at()==='minerva');
+ await p.evaluate(()=>{const r=document.createRange();r.selectNodeContents(document.querySelector('.ic-gf-path span'));const s=getSelection();s.removeAllRanges();s.addRange(r);}); await drag(L); await W(300); ok(tag+'при выделенном тексте не листает',await at()==='minerva'); await p.evaluate(()=>getSelection().removeAllRanges());
+ // крупная гравюра, лупа
+ const hid=async()=>!(await pg()).vis; await p.evaluate(()=>scrollTo(0,0)); await W(400); await p.tap('.ic-gf-img'); await W(800); await p.keyboard.press('ArrowRight'); await drag(L); await W(400); ok(tag+'крупная гравюра: кнопки не видно, не листает',await hid()&&await at()==='minerva'); await p.tap('.ic-svx-back'); await W(700); ok(tag+'после гравюры кнопка на месте',(await pg()).vis);
+ await p.evaluate(()=>document.querySelector('[data-rb="booksearch"]').click()); await W(900); await p.keyboard.press('ArrowRight'); await W(300); ok(tag+'лупа: кнопки не видно, стрелки не листают',await hid()&&await at()==='minerva'); await p.keyboard.press('Escape'); await W(800); ok(tag+'после лупы кнопка на месте',(await pg()).vis&&await at()==='minerva');
+ // клавиши
+ await p.keyboard.press('ArrowRight'); await W(900); const k1=await at(); await p.keyboard.press('ArrowLeft'); await W(900); ok(tag+'стрелки клавиатуры',k1===S[i0+1]&&await at()==='minerva',k1);
+ // язык
+ await p.evaluate(()=>{const e=document.querySelector('.ic-gf-pager');window.__f=[];const t0=performance.now();(function k(){const q=document.querySelector('.ic-gf-pager');window.__f.push(q===e&&+getComputedStyle(q).opacity===1);if(performance.now()-t0<1200)requestAnimationFrame(k);})();document.querySelector('#back-bar-lang [data-lang="en"],.ic-lang-b[data-lang="en"]').click();}); await W(1400); v=await pg();
+ ok(tag+'смена языка: EN, кнопка не мигает',v.t===(i0+1)+' of '+N&&v.al[1]==='Next find'&&await p.evaluate(()=>window.__f.every(Boolean)),JSON.stringify(v.t)); await p.evaluate(()=>document.querySelector('.ic-lang-b[data-lang="fr"],#back-bar-lang [data-lang="fr"]').click()); await W(1300); ok(tag+'FR',(await pg()).t===(i0+1)+' sur '+N);
+ // «Назад» после листания пальцем — в ленту на то же место; вне страницы вещи кнопки нет
+ await p.goto(BASE+'?lang=ru&q'+w+'#/grosson/finds'); await p.waitForSelector('.ic-gf-card'); await W(1000); ok(tag+'в ленте кнопки нет',await pg()===null); await p.evaluate(()=>{window.dispatchEvent(new Event('touchstart'));document.querySelector('[data-slug="drakon"]').scrollIntoView({block:'center'});}); await W(500); const y0=await p.evaluate(()=>scrollY);
+ await p.tap('.ic-gf-card[data-slug="drakon"]'); await W(1100); for(let i=0;i<3;i++){ await drag(L); await W(700); } const e3=await at(); await p.tap('[data-rb="back"]'); await W(1500); const b=await p.evaluate(()=>[location.hash,scrollY]); ok(tag+'«Назад» после трёх листаний: лента, то же место, кнопки нет',e3===S[S.indexOf('drakon')+3]&&b[0]==='#/grosson/finds'&&Math.abs(b[1]-y0)<=1&&await pg()===null,JSON.stringify([e3,y0,b]));
+ await p.tap('.ic-gf-card[data-slug="drakon"]'); await W(1100); for(let i=0;i<3;i++) await p.tap('.ic-gf-pager [data-d="1"]'); await W(1300); ok(tag+'три быстрых нажатия — на три вещи вперёд',await at()===S[S.indexOf('drakon')+3]&&await p.evaluate(()=>document.querySelector('.ic-gf h1').textContent)===FD[S.indexOf('drakon')+3].name.ru,await at());
+ await p.evaluate(()=>{location.hash='#/grosson/about';}); await W(1100); ok(tag+'в «О книге» кнопки нет',await pg()===null); await ctx.close();
+}
 const SZ=[[390,844],[1180,820]].filter(z=>!process.env.SIZE||+process.env.SIZE===z[0]), PT=process.env.PART||'';
 (async()=>{ const br=await webkit.launch();
- await Promise.all([...(PT==='finds'?[]:SZ).map(async([w,h])=>{   // оба размера сразу
+ await Promise.all([...(PT&&PT!=='rest'?[]:SZ).map(async([w,h])=>{   // оба размера сразу
   const ctx=await br.newContext({viewport:{width:w,height:h},hasTouch:true,isMobile:w<600}), p=await ctx.newPage(); const tag=w+': '; let nav=0;
   p.on('pageerror',e=>errs.push(tag+e.message)); p.on('console',m=>{ if(m.type()==='error'&&!/access control|cancelled|503|404/i.test(m.text())) errs.push(tag+m.text().slice(0,140)); });
   const go=async hh=>{ await p.goto(BASE+'?r='+(++nav)+hh); await W(2600); return info(p); };
@@ -233,7 +278,7 @@ const SZ=[[390,844],[1180,820]].filter(z=>!process.env.SIZE||+process.env.SIZE==
   await go('#/grosson/text'); await setLang('ru'); await go('#/grosson/text'); const sc=await p.$('[data-rb="scan"]');
   if(sc){ await sc.tap(); await W(900); const svx=await p.evaluate(()=>({imgs:document.querySelectorAll('.ic-svx-feed img').length})); ok(tag+'«Скан» открывает страницы предисловия',svx.imgs===22,JSON.stringify(svx)); await p.evaluate(()=>{ const b=document.querySelector('.ic-svx-back'); if(b) b.click(); }); } else ok(tag+'кнопка «Скан» есть',false);
   await ctx.close();
- }),...(PT==='rest'?[]:SZ).map(z=>finds(br,z))]);
+ }),...(PT&&PT!=='finds'?[]:SZ).map(z=>finds(br,z)),...(PT&&PT!=='page'?[]:SZ).map(z=>paging(br,z))]);
  await br.close();
  const sh=global.shapes||{}; if(sh[390]||sh[1180]) if(!process.env.SIZE) ok('шторка предмета одинакова на 390 и 1180 (цвет, заголовок «Таблица I, № 4», пропорция кеглей)',sh[390]&&sh[1180]&&sh[390][1]===sh[1180][1]&&sh[390][2]===sh[1180][2]&&Math.abs(sh[390][3]/sh[390][4]-sh[1180][3]/sh[1180][4])<0.02,JSON.stringify(sh));
  ok('консоль без ошибок',errs.length===0,errs.slice(0,5).join(' | '));

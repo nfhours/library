@@ -2,6 +2,29 @@
 
 ## Метки отката
 
+### backup-before-grosson-open
+
+Состояние `nfhours/library` `main` перед кнопкой листания вещей Гроссона, возвратом трёх последних тире и открытием книги для всех (app.js v306, `= 632c0eca`). Метка есть локально и в `origin`. Три отката независимы, каждый новым коммитом. Скрытие книги и текст версию кода не меняют; для листания версию поднять (в примере 308; если занята — следующую).
+
+```sh
+# СКРЫТЬ КНИГУ СНОВА: status "wip" (в клоне nfhours/library на ветке main)
+git pull --ff-only origin main
+python3 -c 'import re; s=open("library.json",encoding="utf-8").read(); n,k=re.subn(r"(\"slug\": \"grosson\".*?\"status\": \")ready\"", r"\1wip\"", s, count=1, flags=re.S); assert k==1; open("library.json","w",encoding="utf-8").write(n)'
+git add library.json && git commit -m "Гроссон: книга снова скрыта" && git push origin main
+
+# ПРЕЖНЕЕ ЛИСТАНИЕ: ряд «Предыдущая» и «Следующая» (там же)
+git fetch origin --tags
+git checkout backup-before-grosson-open -- app.js app.css index.html tools/playwright-check/check_grosson.js
+sed -i '' 's/app.js?v=[0-9]*/app.js?v=308/' index.html
+sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "308"/' app.js
+git add app.js app.css index.html tools && git commit -m "Откат листания Гроссона к backup-before-grosson-open" && git push origin main
+
+# ТЕКСТ: три тире (там же)
+git fetch origin --tags
+git restore --source=backup-before-grosson-open --staged --worktree -- books/grosson/entries.json books/grosson/book.json
+git commit -m "Откат текстов Гроссона к backup-before-grosson-open" && git push origin main
+```
+
 ### backup-before-grosson-tekst2
 
 Состояние `nfhours/library` `main` перед вторым возвратом тире в русском тексте Гроссона (36 мест) и правкой «Находки дровосека» (app.js v306, `= 95ba9723`). Метка есть локально и в `origin`. Код не менялся, версию не поднимать. Откат новым коммитом:
