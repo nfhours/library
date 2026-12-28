@@ -9,7 +9,7 @@
   // у iOS Safari он относится к записи истории, и новая запись снова «auto».
   function ensureManual(){ try{ if(history.scrollRestoration !== "manual") history.scrollRestoration = "manual"; }catch(e){} }
   ensureManual();
-  var APP_VER = "307";
+  var APP_VER = "308";
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*$/, "") : "./";
   var root = document.getElementById("iconologie");
@@ -187,6 +187,7 @@
     var b = p.slug && books[p.slug], v = p.view, r = "", tab = "";
     if(p.motifs || !p.slug) return {shell:"lib", row: p.motifs ? (p.mid ? "mid" : "mcat") : "", tab:""};
     if(!b || !b.meta) return {shell:p.slug, row:"?", tab:""};
+    if(isCam(b)){ var ci = p.id && b.byId[p.id]; return {shell:p.slug, row:"", tab:camTabHref(b, v === "part" ? p.part : ci ? ci.part : "")}; }
     if(isGro(b)){ r = v && v !== "finds" && v !== "about" ? v : ""; tab = v === "finds" || v === "plates" || v === "plate" || p.id ? "finds" : v === "about" || v === "text" ? "about" : ""; }
     else if(isRpLayout(b)){ r = v === "list" ? "list" : v === "preface" ? "pref" : p.id && b.byId[p.id] ? "item" : ""; tab = r === "item" ? (isAud(b) ? "plates" : "list") : v||""; }
     else { r = v === "chapter" || v === "tavola" || v === "names" && !p.name ? v : ""; tab = v === "chapter" ? "text" : v === "plate" ? "plates" : v === "tavola" ? "index" : v||""; }
@@ -386,7 +387,8 @@
       else if(!p.slug) u = libMetas ? (library||[]).slice(0,5).map(function(x, i){ return x.thumb ? BASE+x.thumb : libMetas[i] ? bookDir(x)+(libMetas[i].libThumb || "lib-thumb.webp") : ""; }) : [];
       else if(b && b.meta){
         var it = p.id && b.byId[p.id], chap = b.chap, imgs = bookBase(b)+"img/";
-        if(it && isAlc(b)) u = ((b.alc && b.alc.pages[it.id]) || []).slice(0,1).map(function(g){ return alcHeavy(b)+(b.alc.fit && b.alc.fit[g[0]] ? "plates/" : "pages/")+g[0]+".webp"; });
+        if(isCam(b)) u = it ? [camImg(b, it.id)] : p.view === "part" ? camPart(b, p.part).slice(0,6).map(function(x){ return camImg(b, x.id, true); }) : [1,2,3,4].map(function(k){ return bookBase(b)+"kniga/titul"+k+".webp"; });
+        else if(it && isAlc(b)) u = ((b.alc && b.alc.pages[it.id]) || []).slice(0,1).map(function(g){ return alcHeavy(b)+(b.alc.fit && b.alc.fit[g[0]] ? "plates/" : "pages/")+g[0]+".webp"; });
         else if(it){ var eng = it.textOnly ? null : engravingFor(b, it);
           u = eng ? [eng.display] : it.textOnly ? [] : (it.img||[]).slice(0,1).map(function(x){ return imgs+(b.slug==="iconologie" || isR3(b) ? x.replace(/\.(jpe?g|webp)$/i,"_display.webp") : x); }); }
         else if(p.view === "plate"){
@@ -1336,6 +1338,10 @@
       var ab = {ru:"Пропорции человеческого тела", en:"The Proportions of the Human Body", fr:"Les Proportions du corps humain"};
       return {text: ab[state.lang] || ab.ru, cls:"ic-title"};
     }
+    if(slug === "camerarius" && !p.view && !p.id){
+      var cm = {ru:"Символы и эмблемы", en:"Symbols and Emblems", fr:"Symboles et emblèmes"};
+      return {text: cm[state.lang] || cm.ru, cls:"ic-title"};
+    }
     if(p.view === "tavola") return {text: t("hmIndex"), cls:"ic-h-fr"};
     if(p.view === "names") return {text: t("hmNames"), cls:"ic-h-fr"};
     if(p.view === "chapter" && p.chapter && CHAP_SHORT[p.chapter]){
@@ -1699,6 +1705,7 @@
     if(slug==="grosson" && rest[0]==="items") return {slug:slug, view:"items"};
     if(slug==="grosson" && rest[0]==="plates") return {slug:slug, view:"plates", part:/^([1-5]|all)$/.test(rest[1]) ? rest[1] : ""};
     if(slug==="grosson" && rest[0]==="finds") return {slug:slug, view:"finds", find:rest[1]};
+    if(slug==="camerarius" && CAM_P.indexOf(rest[0]) >= 0) return {slug:slug, view:"part", part:rest[0]};
     if(rest[0]==="about") return {slug:slug, view:"about"};
     if(rest[0]==="home") return {slug:slug, view:"home", tab:rest[1]};
     if(rest[0]==="text") return {slug:slug, view:"text"};
@@ -1771,6 +1778,7 @@
         return;
       }
       if(isGro(book)){ renderGroRoute(book, p); return; }
+      if(isCam(book)){ renderCamRoute(book, p); return; }
       var isPlateBook = book.meta.viewer==="plate";
       var hasHome = !!(book.meta.home && book.meta.chapters);
       // Legacy #/<slug>/home[,/gallery,/search] -> новые адреса обложки/
@@ -1856,6 +1864,7 @@
       if(p.view === "names" && b.meta.names && !namesCache[b.slug]) return function(cb){ loadNames(b, function(){ cb(); }); };
       if(p.view === "preface" && isAud(b) && !b.pref) return function(cb){ loadAudPreface(b, function(){ cb(); }); };
       if(p.view === "finds" && isGro(b) && !b.finds) return function(cb){ loadGroFinds(b, function(){ cb(); }); };
+      if(isCam(b) && p.id && b.byId[p.id] && !camTextOf(b, b.byId[p.id].part)) return function(cb){ camLoadText(b, b.byId[p.id].part, function(){ cb(); }); };
     }
     if(b === "error" || (b && !(isAlc(b) && !b.alc) && !needCh(b))) return null;
     return function(cb){
@@ -3118,6 +3127,7 @@
   function isRpLayout(book){ return isRipa(book) || isAud(book) || isAlc(book) || isR3(book); }
   // Гроссон: viewer "plate" в общем каркасе книги (Таблицы · Текст · Поиск; карточка таблицы — renderGroCard)
   function isGro(book){ return !!book && book.slug==="grosson"; }
+  function isCam(book){ return !!book && book.slug==="camerarius"; }
   var RIPA_CTX = {ripa:1};
   // «Найти статью» в новом виде — только названия (RU/EN/FR и оригинальное французское заглавие); предметы и текст ищет лупа
   function ripaFindKey(it){
@@ -3979,6 +3989,216 @@
     ripaBind(book, gen, rbSheets);
     groPageEnd(gen, keepPos, rbSheets);
   }
+
+  /* ---------- Камерарий (camerarius, данные — отдельный репозиторий nfhours/camerarius, сборка tools/build_camerarius.py) ----------
+     Меню повторяет оглавление: Книга (#/camerarius) · Растения · Звери · Птицы · Рыбы (.../plants, animals, birds, fish), эмблема — .../1-001.
+     Надписи и страница «Книга» — book.json (ui), список — entries.json, полный текст — text/<язык>-<часть>.json, грузится отдельно.
+     Свои классы ic-cam-*, своя кнопка листания; чужих книг код не касается. */
+  var CAM_P = ["plants","animals","birds","fish"];
+  function camUi(book){ var u = book.meta.ui; return u[state.lang] || u.ru; }
+  function camPart(book, part){ if(!book.camL) book.camL = {}; return book.camL[part] || (book.camL[part] = book.items.filter(function(x){ return x.part === part; })); }
+  function camImg(book, id, small){ return bookBase(book)+(small ? "thumb/" : "img/")+id+".webp"; }
+  function camTabHref(book, part){ return part ? hrefFor(book, part) : coverHref(book); }
+  function camTextOf(book, part){ return book.camT && book.camT[state.lang+"-"+part]; }
+  function camLoadText(book, part, cb){
+    var k = state.lang+"-"+part; book.camT = book.camT || {};
+    if(book.camT[k]){ cb(book.camT[k]); return; }
+    var W = book.camW = book.camW || {};
+    if(W[k]){ W[k].push(cb); return; }
+    W[k] = [cb];
+    fetch(bookBase(book)+"text/"+k+".json", {cache:"no-cache"}).then(function(r){ if(!r.ok) throw 0; return r.json(); }).then(function(d){ book.camT[k] = d; }).catch(function(){})
+      .then(function(){ var l = W[k]; delete W[k]; l.forEach(function(f){ f(book.camT[k] || null); }); });
+  }
+  function camShell(book, part){
+    var tabs = camUi(book).tabs;
+    return '<div class="ic-stack" id="ic-stack"><nav class="ic-booktabs ic-cam-nav" id="ic-booktabs" aria-label="'+esc(t("hmNavLabel"))+'"><div class="ic-bt-tabs">'+
+      [""].concat(CAM_P).map(function(p, i){ return '<a href="'+esc(camTabHref(book, p))+'"'+(p === part ? ' class="on" aria-current="page"' : "")+'><span class="ic-bt-label">'+esc(tabs[i])+'</span></a>'; }).join("")+
+      '</div></nav></div><div id="ic-rb-dim"></div>';
+  }
+  function camPage(book, part, cls, html){
+    root.innerHTML = camShell(book, part)+'<div class="ic-wrap ic-cam '+cls+'"><div class="ic-top-row">'+langSwitch()+'</div>'+html+'</div>';
+    bindLangSwitch(root); syncHeaderStack();
+    root.querySelector(".ic-cam-nav").addEventListener("click", function(e){   // своя же вкладка: наверх
+      var a = e.target.closest("a"); if(a && a.getAttribute("href") === location.hash){ e.preventDefault(); window.scrollTo({top:0, behavior:calmStill() ? "auto" : "smooth"}); }
+    });
+  }
+  function renderCamRoute(book, p){
+    var gen = renderGen, keepPos = (langKeep && langKeep.hash === location.hash) ? langKeep : null;
+    if(p.view === "part") renderCamPart(book, p.part, gen, keepPos);
+    else if(p.id && book.byId[p.id]) renderCamItem(book, book.byId[p.id], gen, keepPos);
+    else if(p.view || p.id) location.replace(coverHref(book));
+    else renderCamBook(book, gen, keepPos);
+  }
+  function camSized(book, n, alt, attrs){ var z = book.meta.size[n]; return '<img src="'+esc(bookBase(book)+"kniga/"+n+".webp")+'" width="'+z[0]+'" height="'+z[1]+'" alt="'+esc(alt)+'" decoding="async"'+(attrs||"")+'>'; }
+  function renderCamBook(book, gen, keepPos){
+    var u = camUi(book), one = esc(hrefFor(book,"3-002"));
+    camPage(book, "", "ic-cam-book",
+      '<h1 data-anchor="h">'+esc(u.h1)+'</h1><p class="ic-cam-by">'+esc(u.by)+'</p><p class="ic-cam-lead" data-anchor="l">'+esc(u.lead)+'</p>'+
+      '<div class="ic-cam-covers">'+CAM_P.map(function(p, i){ var x = u.parts[i];
+        return '<a href="'+esc(hrefFor(book,p))+'" data-anchor="c'+i+'">'+camSized(book, "titul"+(i+1), u.titleAlt.replace("{h}", x.h))+'<b>'+esc(x.h)+'</b><span>'+esc(x.s)+'</span></a>'; }).join("")+'</div>'+
+      '<h2 class="ic-cam-h" data-anchor="how">'+esc(u.how)+'</h2>'+
+      '<a class="ic-cam-spread" href="'+one+'" data-anchor="sp">'+camSized(book, "razvorot", u.spreadAlt, ' loading="lazy"')+'</a>'+
+      '<dl class="ic-cam-how">'+u.how4.map(function(x, i){ return '<div data-anchor="w'+i+'"><dt>'+esc(x[0])+'</dt><dd>'+esc(x[1])+'</dd></div>'; }).join("")+'</dl>'+
+      '<a class="ic-cam-pill" href="'+one+'">'+esc(u.open)+'</a>'+
+      '<h2 class="ic-cam-h" data-anchor="diff">'+esc(u.diff)+'</h2>'+
+      '<div class="ic-cam-cmp"><figure><div>'+camSized(book, "ripa-lest", u.ripa[2], ' loading="lazy"')+'</div><figcaption><b>'+esc(u.ripa[0])+'</b>'+esc(u.ripa[1])+'</figcaption></figure>'+
+        '<figure><div><img src="'+esc(camImg(book,"2-090"))+'" width="'+book.byId["2-090"].w+'" height="'+book.byId["2-090"].w+'" alt="'+esc(u.cam[2])+'" loading="lazy" decoding="async"></div><figcaption><b>'+esc(u.cam[0])+'</b>'+esc(u.cam[1])+'</figcaption></figure></div>'+
+      '<p data-anchor="dp">'+esc(u.diffP)+'</p>'+
+      '<h2 class="ic-cam-h" data-anchor="used">'+esc(u.used)+'</h2>'+
+      '<div class="ic-cam-sheet">'+u.used2.map(function(x, i){ return (i ? '<hr>' : "")+'<h3 data-anchor="u'+i+'">'+esc(x[0])+'</h3><p>'+esc(x[1])+'</p>'; }).join("")+'</div>'+
+      '<h2 class="ic-cam-h" data-anchor="made">'+esc(u.made)+'</h2>'+
+      '<div class="ic-cam-sheet"><dl class="ic-cam-facts">'+u.facts.map(function(x, i){ return '<dt>'+esc(x[0])+'</dt><dd data-anchor="f'+i+'">'+esc(x[1])+'</dd>'; }).join("")+'</dl><hr><p data-anchor="n">'+esc(u.note)+'</p></div>');
+    groPageEnd(gen, keepPos, []);
+  }
+  // первая фраза объяснения (у эмблем с историей — первая фраза истории)
+  function camFirst(it){
+    var L = state.lang, s = it.st ? (it.st[L] || it.st.ru).p[0] : bt(it.m), m = s.match(/^.*?[\p{L}\d»”]{2}[.?](?= |$)/u);
+    return m ? m[0] : s;
+  }
+  var camFocus = "";   // эмблема, до которой долистали: «К списку» покажет её строку, даже если вход был с другой
+  function renderCamPart(book, part, gen, keepPos){
+    var u = camUi(book), i = CAM_P.indexOf(part), x = u.parts[i], F = camFocus; camFocus = "";
+    camPage(book, part, "ic-cam-part",
+      '<h1 data-anchor="h">'+esc(x.h)+'</h1><p class="ic-cam-lead">'+esc(x.p)+'</p><div class="ic-cam-rows">'+
+      camPart(book, part).map(function(it, k){
+        return '<a class="ic-cam-row" href="'+esc(hrefFor(book,it.id))+'" data-id="'+it.id+'" data-anchor="r'+it.id+'"><img src="'+esc(camImg(book,it.id,true))+'" width="400" height="400" alt="'+esc(u.engAlt.replace("{t}", bt(it.who)))+'" decoding="async"'+(k < 8 ? "" : ' loading="lazy"')+'>'+
+          '<span class="ic-cam-rt"><b>'+esc(bt(it.who))+'</b><i>'+esc(bt(it.g))+'</i><span>'+esc(camFirst(it))+'</span></span></a>'; }).join("")+'</div>');
+    var box = root.querySelector(".ic-cam-rows");
+    box.addEventListener("click", function(e){
+      var a = e.target.closest(".ic-cam-row"); if(!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+      e.preventDefault(); ripaOpen(book, a.getAttribute("data-id"), "");
+    });
+    // дальние картинки проявляются, когда загрузились; место под них занято сразу
+    [].forEach.call(box.querySelectorAll('img[loading="lazy"]'), function(im){
+      if(im.complete && im.naturalWidth || imgSeen[im.src]) return;
+      im.classList.add("ic-cam-late");
+      function on(){ im.classList.add("ic-cam-in"); }
+      im.addEventListener("load", on, {once:true}); im.addEventListener("error", on, {once:true});
+    });
+    groPageEnd(gen, keepPos, []);
+    if(F && book.byId[F] && book.byId[F].part === part && !keepPos){
+      var r = box.querySelector('[data-id="'+F+'"]').getBoundingClientRect(), top = r.top + window.scrollY, y = backTo ? backTo.y : -1e9, head = document.getElementById("ic-stack").offsetHeight;
+      if(top < y + head || top + r.height > y + window.innerHeight){
+        y = Math.max(0, Math.round(top - head - Math.max(0, (window.innerHeight - head - r.height)/2)));
+        if(backTo) backTo.y = y; else { holdAt(gen, y); hardScrollTo(y); }
+      }
+    }
+    if(!book.camWarm){ book.camWarm = 1; setTimeout(function(){ if(gen === renderGen) camLoadText(book, part, function(){}); book.camWarm = 0; }, 1200); }   // полный текст части — заранее, когда список уже показан
+  }
+  // Длинный абзац делится только по концу предложения: перед точкой обычное слово (не сокращение), дальше прописная, не внутри кавычек. Слова и знаки те же.
+  var CAM_ABBR = /^(цент|chil|chap|chant|centur)$/i;
+  function camCut(p){
+    if(p.length < 420) return [p];
+    var out = [], s = 0, q = 0, k, c, m;
+    for(k = 0; k < p.length; k++){
+      c = p.charAt(k); if(c === "«" || c === "“") q++; if(c === "»" || c === "”") q--;
+      if(c !== " " || q > 0 || k-s <= 240 || p.length-k <= 110) continue;
+      m = /(\p{L}+)[»”)]*[.?!][»”)]*$/u.exec(p.slice(Math.max(s, k-60), k));
+      if(m && /\p{Ll}{4}$/u.test(m[1]) && !CAM_ABBR.test(m[1]) && /^[«“]?\p{Lu}/u.test(p.slice(k+1, k+3))){ out.push(p.slice(s, k)); s = k+1; }
+    }
+    out.push(p.slice(s)); return out;
+  }
+  function camTextHtml(x){
+    function verse(l){ return '<p class="ic-cam-v">'+l.map(esc).join("<br>")+'</p>'; }
+    return verse(x.d)+x.t.map(function(b){ return Array.isArray(b) ? verse(b) : camCut(b).map(function(s){ return '<p>'+esc(s)+'</p>'; }).join(""); }).join("");
+  }
+  var camFull = "";   // эмблема с раскрытым текстом: смена языка его не сворачивает
+  function renderCamItem(book, it, gen, keepPos){
+    var u = camUi(book), L = camPart(book, it.part), i = L.indexOf(it), n = L.length, name = bt(it.who), st = it.st && (it.st[state.lang] || it.st.ru);
+    if(!langKeep) camFull = "";
+    camPage(book, it.part, "ic-cam-item",
+      '<img class="ic-cam-hero" src="'+esc(camImg(book,it.id))+'" width="'+it.w+'" height="'+it.w+'" alt="'+esc(u.engAlt.replace("{t}", name))+'">'+
+      '<h1 data-anchor="h">'+esc(name)+'</h1><p class="ic-cam-g">'+esc(bt(it.g))+'</p>'+
+      '<div class="ic-cam-sheet"><h2 data-anchor="m">'+esc(u.means)+'</h2><p class="ic-cam-big">'+esc(bt(it.m))+'</p>'+
+        (st ? '<hr><h2 data-anchor="e">'+esc(u.onEng)+'</h2><p>'+esc(st.w)+'</p><hr><h2 data-anchor="s">'+esc(u.story)+'</h2>'+st.p.map(function(s, k){ return '<p data-anchor="s'+k+'">'+esc(s)+'</p>'; }).join("") : "")+'</div>'+
+      '<div class="ic-cam-motto" data-anchor="d"><span>'+esc(u.motto)+'</span><p>'+esc(u.q[0]+bt(it.mo)+u.q[1])+'</p><span lang="la">'+esc(it.la)+'</span></div>'+
+      '<div class="ic-cam-sheet"><h2 data-anchor="w">'+esc(u.writes)+'</h2><div class="ic-cam-txt ic-cam-cut ic-cam-wait" id="ic-cam-txt"></div>'+
+        '<button type="button" class="ic-cam-more" aria-expanded="false" aria-controls="ic-cam-txt">'+esc(u.more)+'</button></div>');
+    var box = root.querySelector(".ic-cam-txt"), more = root.querySelector(".ic-cam-more");
+    function open(){ box.classList.remove("ic-cam-cut"); if(more.parentNode) more.remove(); }
+    function put(T){
+      if(gen !== renderGen) return;
+      box.classList.remove("ic-cam-wait");
+      if(!T || !T[it.id]){ box.textContent = u.textErr; open(); return; }
+      box.innerHTML = camTextHtml(T[it.id]);
+      [].forEach.call(box.children, function(p, k){ p.setAttribute("data-anchor", "t"+k); });
+      if(camFull === it.id || box.scrollHeight <= box.clientHeight + 4) open();
+    }
+    more.addEventListener("click", function(){ camFull = it.id; open(); });
+    var T = camTextOf(book, it.part); if(T) put(T); else camLoadText(book, it.part, put);
+    // соседние гравюры — заранее, когда своя уже есть
+    var own = root.querySelector(".ic-cam-hero");
+    function near(){ if(gen === renderGen) [1, n-1].forEach(function(d){ camPre(camImg(book, L[(i+d)%n].id)); }); }
+    if(own.complete) near(); else { own.addEventListener("load", near, {once:true}); own.addEventListener("error", near, {once:true}); }
+    groPageEnd(gen, keepPos, []);
+    camPager(book, L, i);
+  }
+  var camPreL = [];
+  function camPre(src){
+    if(camPreL.some(function(k){ return k.gsrc === src; })) return;
+    var im = new Image(); im.gsrc = src; im.src = src; if(im.decode) im.decode().catch(function(){});
+    camPreL.push(im); if(camPreL.length > 6) camPreL.shift();
+  }
+  // висящая кнопка «К списку | ‹ N из 100 ›»: в body, вне #iconologie, как у Гроссона, — при листании стоит на месте, меняется только число
+  var camPg = null;   // {el, book, L, moved}
+  function camAt(){ var p = camPg && parseHash(), x = p && p.slug === camPg.book.slug && p.id && camPg.book.byId[p.id]; return x ? camPg.L.indexOf(x) : -1; }
+  function camNum(i){ var e = camPg.el.querySelector("span.ic-cam-num"), v = camUi(camPg.book).of.replace("{i}", i+1).replace("{n}", camPg.L.length); if(e.textContent !== v) e.textContent = v; }
+  function camPager(book, L, i){
+    if(!camPg){
+      var e = document.createElement("nav"); e.className = "ic-cam-fl";
+      var sv = function(d){ return '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+d+'"/></svg>'; }, l = "M15 5l-7 7 7 7", r = "M9 5l7 7-7 7";
+      e.innerHTML = '<button type="button" class="ic-cam-bk">'+sv(l)+'<span></span></button><i></i><button type="button" data-d="-1">'+sv(l)+'</button><span class="ic-cam-num"></span><button type="button" data-d="1">'+sv(r)+'</button>';
+      e.addEventListener("click", function(ev){ var b = ev.target.closest("button"); if(!b) return; var d = +b.getAttribute("data-d"); if(d) camStep(d); else camBack(); });
+      document.body.appendChild(e); camPg = {el:e, moved:false};
+    }
+    camPg.book = book; camPg.L = L; camNum(i);
+    var u = camUi(book), b = camPg.el.querySelectorAll("button"); camPg.el.setAttribute("aria-label", u.pager);
+    b[0].querySelector("span").textContent = u.back; b[1].setAttribute("aria-label", u.prev); b[2].setAttribute("aria-label", u.next);
+  }
+  // соседняя эмблема, по кругу; запись истории заменяется — «назад» ведёт в список
+  function camStep(d){
+    var i = camAt(), n; if(i < 0) return;
+    n = camPg.L.length; i = (i+d+n)%n; camPg.moved = true; camNum(i);
+    var h = hrefFor(camPg.book, camPg.L[i].id);
+    if(ctxActiveFor(RIPA_CTX)) chCtx = {hash:h, type:"ripa", label:""};
+    location.replace(h);
+  }
+  function camBack(){
+    var i = camAt(); if(i < 0) return;
+    var it = camPg.L[i], h = hrefFor(camPg.book, it.part), from = ctxActiveFor(RIPA_CTX);
+    camFocus = camPg.moved || !from ? it.id : "";
+    if(from) history.back(); else location.hash = h.replace(/^#/, "");
+  }
+  window.addEventListener("hashchange", function(){
+    if(!camPg || camAt() >= 0) return;
+    var e = camPg.el; camPg = null; e.classList.add("ic-cam-flout"); setTimeout(function(){ e.remove(); }, 140);
+  });
+  (function(){
+    var s = null, EDGE = 28;   // у края экрана — жест Safari «назад»
+    root.addEventListener("touchstart", function(e){
+      var p = e.touches[0], w = window.innerWidth, vv = window.visualViewport; s = null;
+      if(!camPg || e.touches.length !== 1 || camAt() < 0 || p.clientX <= EDGE || p.clientX >= w-EDGE || (vv && vv.scale > 1.02) || gfBusy() || gfSel() || !e.target.closest(".ic-cam-item")) return;
+      s = {x:p.clientX, y:p.clientY, at:performance.now(), go:false};
+    }, {passive:true});
+    root.addEventListener("touchmove", function(e){
+      if(!s) return; if(e.touches.length !== 1){ s = null; return; }
+      if(s.go) return;
+      var a = Math.abs(e.touches[0].clientX-s.x), b = Math.abs(e.touches[0].clientY-s.y);
+      if(a < 10 && b < 10) return;
+      if(a > 1.5*b) s.go = true; else s = null;
+    }, {passive:true});
+    root.addEventListener("touchcancel", function(){ s = null; }, {passive:true});
+    root.addEventListener("touchend", function(e){
+      var q = s, p = e.changedTouches[0]; s = null; if(!q || e.touches.length) return;
+      var a = p.clientX-q.x, b = p.clientY-q.y;
+      if(Math.abs(a) > 60 && Math.abs(a) > 2*Math.abs(b) && performance.now()-q.at < 1000 && !gfSel() && !gfBusy()) camStep(a < 0 ? 1 : -1);
+    }, {passive:true});
+    document.addEventListener("keydown", function(e){
+      if(!camPg || (e.key !== "ArrowLeft" && e.key !== "ArrowRight") || e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey || gfBusy()) return;
+      if(e.target.closest && e.target.closest("input,textarea,select,[contenteditable]")) return;
+      camStep(e.key === "ArrowRight" ? 1 : -1);
+    });
+  })();
 
   // Поиск по книге — лупа-шторка (как у Картари и Рипы): предметы, таблицы, предисловие; переход с подсветкой слова
   function groDocs(book){

@@ -2403,6 +2403,93 @@ html[data-menu] .ic h2.ic-mot-sh.ic-mot-sh1{margin-top:26px}
 /* гравюра крупно: рисунок на прозрачном, поэтому под ним бумага */
 .ic-svx-gf .ic-svx-feed img{background:var(--sheet)}
 
+/* ---------- Камерарий (app.js, renderCamRoute). Размеры и цвета — из снимков, одобренных владельцем (podacha/obrazec книги). Всё под ic-cam: других книг не касается ---------- */
+.ic .ic-cam-nav .ic-bt-tabs{justify-content:space-between;gap:0}
+.ic .ic-cam-nav .ic-bt-tabs a{flex:0 1 auto;height:44px;padding:0 clamp(5px,2.4vw,12px);font-size:18px;letter-spacing:0;text-transform:none;border-radius:12px;white-space:nowrap}
+.ic .ic-cam-nav .ic-bt-label{overflow:visible}
+@media (max-width:374px){.ic .ic-cam-nav .ic-bt-tabs a{padding:0 3px;font-size:17px}}
+@media (min-width:760px){.ic .ic-cam-nav .ic-bt-tabs{justify-content:center;gap:2px}.ic .ic-cam-nav .ic-bt-tabs a{flex:0 1 170px}}
+.ic .ic-wrap.ic-cam{max-width:652px;padding:26px 16px 70px;font-size:19px;line-height:1.4;color:#1f1a14}
+.ic .ic-wrap.ic-cam-part{max-width:1112px}
+.ic .ic-cam h1{font-family:var(--serif);font-weight:500;font-size:36px;line-height:1.1;margin:0 0 8px;text-align:center;text-wrap:balance;color:inherit}
+.ic .ic-cam p{margin:0 0 12px}
+.ic .ic-cam a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
+.ic .ic-cam :is(a,button):focus-visible{outline:2px solid #7c2a1e;outline-offset:4px;border-radius:8px}
+.ic .ic-cam-lead{text-align:center;font-size:20px;line-height:1.4;max-width:32em;margin:0 auto 28px!important;color:#3a3329;text-wrap:pretty}
+.ic .ic-cam-book .ic-cam-lead{max-width:22.5em}
+.ic .ic-cam-by{text-align:center;font-size:21px;color:#443c30;margin:0 0 12px!important}
+.ic .ic-cam h2.ic-cam-h{font-family:var(--serif);font-weight:500;font-size:27px;line-height:1.2;text-align:center;color:inherit;margin:42px 0 16px;text-wrap:balance}
+.ic .ic-cam-sheet{background:#ebe7dc;border-radius:20px;box-shadow:0 6px 26px #3a2f1a1c;padding:22px 20px;margin:0 0 22px}
+.ic .ic-cam-sheet :is(h2,h3){font-family:var(--serif);font-weight:600;font-size:20px;line-height:1.2;color:#7c2a1e;margin:0 0 8px;text-align:left}
+.ic .ic-cam-sheet > :last-child{margin-bottom:0}
+.ic .ic-cam-sheet hr{border:0;height:1px;background:#cfc8b8;margin:18px 0}
+/* «Книга» */
+.ic .ic-cam-covers{display:grid;grid-template-columns:1fr 1fr;gap:26px 18px}
+.ic .ic-cam-covers a{display:block;text-align:center}
+.ic .ic-cam-covers img{display:block;width:100%;height:auto;aspect-ratio:.68;object-fit:cover;border-radius:5px;box-shadow:0 10px 26px #3a2f1a3d,0 1px 3px #3a2f1a30}
+.ic .ic-cam-covers b{display:block;font-weight:600;font-size:21px;line-height:1.15;margin-top:13px}
+.ic .ic-cam-covers span{display:block;font-size:18px;line-height:1.25;margin-top:3px;color:#443c30}
+.ic .ic-cam-spread{display:block}
+.ic .ic-cam-spread img{display:block;width:100%;height:auto;border-radius:6px;box-shadow:0 10px 26px #3a2f1a3d}
+.ic .ic-cam-how{display:grid;gap:14px;margin:20px 0 18px}
+.ic .ic-cam-how div{display:grid;grid-template-columns:7.4em 1fr;gap:10px;line-height:1.35}
+.ic .ic-cam-how dt{font-weight:600}.ic .ic-cam-how dd{margin:0}
+.ic .ic-cam a.ic-cam-pill{display:flex;align-items:center;justify-content:center;width:fit-content;min-height:46px;margin:0 auto;padding:4px 20px;box-sizing:border-box;border-radius:24px;background:#ece8dd;box-shadow:0 3px 14px #3a2f1a24}
+.ic .ic-cam-cmp{display:grid;grid-template-columns:1fr 1fr;gap:16px;text-align:center;margin:0 0 16px}
+.ic .ic-cam-cmp figure{margin:0}
+.ic .ic-cam-cmp figure > div{height:clamp(150px,44vw,250px);display:flex;align-items:center;justify-content:center}
+.ic .ic-cam-cmp img{display:block;width:auto;height:auto;max-width:100%;max-height:100%}
+.ic .ic-cam-cmp figcaption{font-size:18px;line-height:1.25;margin-top:8px;color:inherit;font-style:normal;text-align:center}
+.ic .ic-cam-cmp b{display:block;font-weight:600;font-size:20px}
+.ic .ic-cam-facts{display:grid;grid-template-columns:auto 1fr;gap:9px 18px;margin:0;line-height:1.3}
+.ic .ic-cam-facts dt{color:#5b5143}.ic .ic-cam-facts dd{margin:0;font-weight:500}
+/* часть */
+.ic .ic-cam-rows{display:grid;gap:26px}
+.ic .ic-cam-row{display:grid;grid-template-columns:132px 1fr;gap:16px;align-items:center}
+.ic .ic-cam-row img{display:block;width:100%;height:auto;aspect-ratio:1}
+.ic .ic-cam-late{opacity:0;transition:opacity .35s}.ic .ic-cam-late.ic-cam-in{opacity:1}
+.ic .ic-cam-rt{display:block;min-width:0}
+.ic .ic-cam-rt b{display:block;font-weight:600;font-size:22px;line-height:1.12}
+.ic .ic-cam-rt i{display:block;font-style:normal;font-size:18px;line-height:1.2;color:#7c2a1e;margin:3px 0 5px}
+.ic .ic-cam-rt span{display:block;font-size:18px;line-height:1.3;color:#3a3329}
+@media (hover:hover){.ic .ic-cam-row:hover b,.ic .ic-cam-covers a:hover b{color:#7c2a1e}}
+/* эмблема: кнопка листания висит над низом, под ней запас */
+.ic .ic-wrap.ic-cam-item{padding-bottom:calc(98px + env(safe-area-inset-bottom));touch-action:pan-y pinch-zoom}
+.ic .ic-cam-hero{display:block;width:min(100%,calc(var(--ic-svh,100svh)*.56));height:auto;aspect-ratio:1;margin:0 auto 18px}
+.ic .ic-cam-item h1{margin-bottom:4px}
+.ic .ic-cam-g{text-align:center;font-size:21px;color:#443c30;margin:0 0 22px!important}
+.ic .ic-cam-big{font-size:22px;line-height:1.38}
+.ic .ic-cam-motto{text-align:center;margin:30px 0 32px}
+.ic .ic-cam-motto p{margin:0;font-size:27px;line-height:1.2;text-wrap:balance}
+.ic .ic-cam-motto span{display:block;font-size:18px;line-height:1.3;color:#7c2a1e;margin-bottom:6px}
+.ic .ic-cam-motto p + span{color:#443c30;margin:8px 0 0}
+.ic .ic-cam-txt p{line-height:1.52;overflow-wrap:break-word}
+.ic .ic-cam-txt p.ic-cam-v{padding-left:16px;border-left:2px solid #cfc8b8}
+.ic .ic-cam-wait{min-height:215px}
+.ic .ic-cam-cut{max-height:215px;overflow:hidden;-webkit-mask:linear-gradient(#000 55%,transparent);mask:linear-gradient(#000 55%,transparent)}
+.ic button.ic-cam-more{display:block;width:100%;min-height:50px;margin:6px 0 0;padding:6px 12px;border:0;border-radius:15px;background:#16130f;color:#f3eee2;font:inherit;line-height:1.2;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.ic button.ic-cam-more:active{opacity:.8}
+.ic-cam-fl{position:fixed;z-index:9;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;align-items:center;border-radius:30px;background:#16130f;color:#f0eadc;box-shadow:0 6px 22px #0000004d;white-space:nowrap;
+  font:400 18px/1 "EB Garamond","Iowan Old Style",Georgia,serif;-webkit-user-select:none;user-select:none;transition:opacity .15s;animation:ic-cam-in .25s}
+.ic-cam-fl button{display:flex;align-items:center;justify-content:center;gap:7px;min-width:52px;height:54px;margin:0;padding:0;border:0;border-radius:30px;background:none;color:inherit;font:inherit;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.ic-cam-fl button.ic-cam-bk{padding:0 20px 0 15px}
+.ic-cam-fl svg{flex:none;width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ic-cam-fl > i{width:1px;height:54px;background:#57503f}
+.ic-cam-fl button:active{opacity:.55}
+.ic-cam-fl button:focus-visible{outline:2px solid #f0eadc;outline-offset:-6px}
+.ic-cam-num{min-width:78px;text-align:center}
+.ic-cam-fl.ic-cam-flout,body:has(.ic-svx,.ic-lb,.ic-rb-sheet-open) .ic-cam-fl{opacity:0;pointer-events:none;visibility:hidden;transition:opacity .13s,visibility 0s .13s}
+@keyframes ic-cam-in{from{opacity:0}}
+@media (min-width:760px){
+  .ic .ic-wrap.ic-cam{padding-top:40px}
+  .ic .ic-cam h1{font-size:44px}
+  .ic .ic-wrap.ic-cam-book{max-width:792px}
+  .ic .ic-cam-covers{grid-template-columns:repeat(4,1fr)}
+  .ic .ic-cam-rows{grid-template-columns:1fr 1fr;gap:36px 40px}
+  .ic .ic-cam-row{grid-template-columns:170px 1fr}
+}
+@media (prefers-reduced-motion:reduce){.ic-cam-fl{animation:none;transition:none}.ic .ic-cam-late{transition:none}}
+
 /* ---------- подложка под меню (HANDOFF, «Подложка под меню») ---------- */
 /* Тёмная полоса — часть документа: от 300px над краем окна до 10px под ним, поверх страницы (z 9) и под меню (z 10). За прокруткой её ведёт браузер, без скрипта:
    на --podl-len прокрутки сдвиг --podl-len, один к одному. Длину ставит и анимацию перезапускает app.js (podlSync); два одинаковых имени — для перезапуска.

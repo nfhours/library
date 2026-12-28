@@ -62,6 +62,39 @@
           "fr": "Première édition illustrée : allégories en figures avec leurs attributs"
         }
       }
+    },
+    {
+      "slug": "camerarius",
+      "path": "https://nfhours.github.io/camerarius/",
+      "status": "wip",
+      "thumb": "books/_lib/camerarius.webp",
+      "meta": {
+        "title": {
+          "original": "Symbolorum et emblematum centuriae",
+          "ru": "Символы и эмблемы (1605)",
+          "en": "Symbols and Emblems (1605)",
+          "fr": "Symboles et emblèmes (1605)"
+        },
+        "author": "Joachim Camerarius",
+        "place": "Nürnberg",
+        "year": 1605,
+        "libThumb": "lib-thumb.webp",
+        "libAuthor": {
+          "ru": "Иоахим Камерарий",
+          "en": "Joachim Camerarius",
+          "fr": "Joachim Camerarius"
+        },
+        "libTitle": {
+          "ru": "Символы и эмблемы (1605)",
+          "en": "Symbols and Emblems (1605)",
+          "fr": "Symboles et emblèmes (1605)"
+        },
+        "libDesc": {
+          "ru": "Четыреста растений, зверей, птиц и рыб: чему каждый учит человека",
+          "en": "Four hundred plants, animals, birds and fish, and what each one teaches",
+          "fr": "Quatre cents plantes, animaux, oiseaux et poissons, et ce que chacun enseigne"
+        }
+      }
     }
   ]
 }

@@ -2,6 +2,26 @@
 
 ## Метки отката
 
+### backup-before-camerarius
+
+Состояние `nfhours/library` `main` перед книгой Камерария «Символы и эмблемы» (1605), скрытой, status "wip" (app.js v307, `= 4ce1e491`). Метка есть локально и в `origin`. Данные книги — отдельный репозиторий `nfhours/camerarius` (Pages), другие книги не менялись. Код книги отдельный (`isCam`, классы `ic-cam-*`). Два отката независимы, каждый новым коммитом; для кода версию поднять (в примере 309; если занята — следующую).
+
+```sh
+# УБРАТЬ КНИГУ ИЗ СПИСКА (в клоне nfhours/library на ветке main); версию кода не менять
+git pull --ff-only origin main
+python3 -c 'import re; s=open("library.json",encoding="utf-8").read(); n,k=re.subn(r",\n    \{\n      \"slug\": \"camerarius\".*?\n    \}(?=,?\n)", "", s, count=1, flags=re.S); assert k==1; __import__("json").loads(n); open("library.json","w",encoding="utf-8").write(n)'
+git add library.json && git commit -m "Камерарий: книга убрана из списка" && git push origin main
+
+# ВЕРНУТЬ ПРЕЖНИЙ КОД ЦЕЛИКОМ, вместе с записью в списке (там же)
+git fetch origin --tags
+git checkout backup-before-camerarius -- app.js app.css index.html library.json books/_lib/img_sizes.json tools/playwright-check/check_libhome.js tools/playwright-check/check_motifs.js
+sed -i '' 's/app.js?v=[0-9]*/app.js?v=309/' index.html
+sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "309"/' app.js
+git add app.js app.css index.html library.json books/_lib/img_sizes.json tools && git commit -m "Откат к backup-before-camerarius" && git push origin main
+```
+
+Репозиторий данных при откате можно оставить: без записи в `library.json` сайт его не читает.
+
 ### backup-before-grosson-open
 
 Состояние `nfhours/library` `main` перед кнопкой листания вещей Гроссона, возвратом трёх последних тире и открытием книги для всех (app.js v306, `= 632c0eca`). Метка есть локально и в `origin`. Три отката независимы, каждый новым коммитом. Скрытие книги и текст версию кода не меняют; для листания версию поднять (в примере 308; если занята — следующую).
