@@ -9,7 +9,7 @@
 ```sh
 # СКРЫТЬ КНИГУ СНОВА: status "wip" (в клоне nfhours/library на ветке main)
 git pull --ff-only origin main
-python3 -c 'import re; s=open("library.json",encoding="utf-8").read(); n,k=re.subn(r"(\"slug\": \"grosson\".*?\"status\": \")ready\"", r"\1wip\"", s, count=1, flags=re.S); assert k==1; open("library.json","w",encoding="utf-8").write(n)'
+python3 -c 'import re; s=open("library.json",encoding="utf-8").read(); n,k=re.subn(r"(\"slug\": \"grosson\".*?\"status\": \")ready", r"\1wip", s, count=1, flags=re.S); assert k==1; open("library.json","w",encoding="utf-8").write(n)'
 git add library.json && git commit -m "Гроссон: книга снова скрыта" && git push origin main
 
 # ПРЕЖНЕЕ ЛИСТАНИЕ: ряд «Предыдущая» и «Следующая» (там же)
