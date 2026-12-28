@@ -471,9 +471,9 @@
       "fr": "L’idée de Grosson"
      },
      "text": {
-      "ru": "Жезл держали дома, в шкафчике с домашними богами.",
-      "en": "The staff was kept at home, in a small cabinet with the household gods.",
-      "fr": "On gardait ce bâton chez soi, dans un petit cabinet, avec les dieux de la maison."
+      "ru": "Жезл держали в домашнем святилище.",
+      "en": "The staff was kept in a household shrine.",
+      "fr": "On gardait ce bâton dans un sanctuaire domestique."
      }
     }
    ]
@@ -715,9 +715,9 @@
       "fr": "Antiquité"
      },
      "text": {
-      "ru": "Видимо, моряк пережил бурю и подарил этот камень храму Дианы.",
-      "en": "It seems that a sailor survived a storm and gave this stone to the temple of Diana.",
-      "fr": "Un marin, semble-t-il, survécut à une tempête et offrit cette pierre au temple de Diane."
+      "ru": "Гроссон считает, что моряк пережил бурю и подарил этот камень храму Дианы.",
+      "en": "Grosson believes that a sailor survived a storm and gave this stone to the temple of Diana.",
+      "fr": "Grosson pense qu’un marin survécut à une tempête et offrit cette pierre au temple de Diane."
      }
     },
     {
@@ -879,9 +879,9 @@
       "fr": "1773"
      },
      "text": {
-      "ru": "В Марселе в бабки играют школьники. Одна сторона у них зовётся «собакой», как у римлян, а лучший бросок «королём», как у греков.",
-      "en": "In Marseille, schoolboys play knucklebones. They call one side “dog”, as the Romans did, and the best throw “king”, as the Greeks did.",
-      "fr": "À Marseille, les écoliers jouent aux osselets. Ils nomment un des côtés « chien », comme les Romains, et le meilleur coup « roi », comme les Grecs."
+      "ru": "В Марселе в бабки играют школьники. Одна сторона у них зовётся «собакой», как у римлян, а бросок, где все кости легли по-разному, «королём», как у греков.",
+      "en": "In Marseille, schoolboys play knucklebones. They call one side “dog”, as the Romans did, and the throw where all the bones land differently “king”, as the Greeks did.",
+      "fr": "À Marseille, les écoliers jouent aux osselets. Ils nomment un des côtés « chien », comme les Romains, et le coup où tous les osselets sont différents « roi », comme les Grecs."
      }
     }
    ]
@@ -1181,9 +1181,9 @@
       "fr": "Antiquité"
      },
      "text": {
-      "ru": "Небольшой алтарь с гирляндами. Гроссон думает, что он стоял в священном лесу и был посвящён Кибеле.",
-      "en": "A small altar with garlands. Grosson thinks it stood in a sacred forest and was dedicated to Cybele.",
-      "fr": "Un petit autel orné de guirlandes. Grosson pense qu’il se trouvait dans une forêt sacrée et qu’il était consacré à Cybèle."
+      "ru": "Небольшой алтарь с гирляндами. Гроссон думает, что он стоял в священном лесу и был посвящён Кибеле или другому богу плодородия.",
+      "en": "A small altar with garlands. Grosson thinks it stood in a sacred forest and was dedicated to Cybele or another deity of fertility.",
+      "fr": "Un petit autel orné de guirlandes. Grosson pense qu’il se trouvait dans une forêt sacrée et qu’il était consacré à Cybèle ou à une autre divinité de la fertilité."
      }
     },
     {
@@ -1461,9 +1461,9 @@
       "fr": "Antiquité"
      },
      "text": {
-      "ru": "Жрец Юпитера играет на длинной трубке.",
-      "en": "A priest of Jupiter plays a long pipe.",
-      "fr": "Un prêtre de Jupiter joue de la sarbacane, une longue flûte."
+      "ru": "Жрец Юпитера играет на трубке.",
+      "en": "A priest of Jupiter plays a pipe.",
+      "fr": "Un prêtre de Jupiter joue de la sarbacane."
      }
     },
     {
@@ -2161,9 +2161,9 @@
       "fr": "La vérification"
      },
      "text": {
-      "ru": "Гроссон прикинул путь: ход упёрся бы в порт, где стоит морская вода. А пещера в Сен-Викторе кончается скалой через несколько шагов.",
-      "en": "Grosson worked out the route: the passage would run into the port, where there is sea water. And the cave at Saint-Victor ends in rock after a few steps.",
-      "fr": "Grosson a suivi le tracé : le passage aurait buté sur le port, rempli par la mer. Et la caverne de Saint-Victor est fermée par le roc au bout de quelques pas."
+      "ru": "Гроссон прикинул путь: ход упёрся бы в порт, где стоит морская вода. А пещера в Сен-Викторе очень скоро кончается скалой.",
+      "en": "Grosson worked out the route: the passage would run into the port, where there is sea water. And the cave at Saint-Victor very soon ends in rock.",
+      "fr": "Grosson a suivi le tracé : le passage aurait buté sur le port, rempli par la mer. Et la caverne de Saint-Victor est très vite fermée par le roc."
      }
     },
     {
@@ -2533,9 +2533,9 @@
       "fr": "Antiquité"
      },
      "text": {
-      "ru": "Римская гробница из белого мрамора. Имени на ней нет.",
-      "en": "A Roman tomb of white marble. There is no name on it.",
-      "fr": "Un tombeau romain en marbre blanc. Il ne porte pas de nom."
+      "ru": "Римская гробница из белого мрамора.",
+      "en": "A Roman tomb of white marble.",
+      "fr": "Un tombeau romain en marbre blanc."
      }
     },
     {
