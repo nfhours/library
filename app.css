@@ -2350,6 +2350,44 @@ html[data-menu] .ic .ic-mot-tabs.ic-plt-on .ic-mot-tab[aria-pressed="true"]{back
 /* раздел «Мотивов»: от выбора книги до подписи столько же, сколько от плиток до подписи на вкладке «Все» */
 html[data-menu] .ic h2.ic-mot-sh.ic-mot-sh1{margin-top:26px}
 
+/* ---------- Гроссон: «Находки», страница вещи, «О книге» (app.js, renderGroFinds). Размеры и цвета — из образца, одобренного владельцем: мельче и бледнее не делать ---------- */
+.ic .ic-wrap.ic-gf{max-width:652px;padding:20px 16px 60px;font-size:19px;line-height:1.4}
+.ic .ic-wrap.ic-gf-feedp{max-width:1000px}
+.ic .ic-gf h1{font-family:var(--serif);font-weight:500;font-size:34px;line-height:1.1;margin:0 0 8px;text-wrap:balance}
+.ic .ic-gf h2{font-family:var(--serif);font-weight:600;font-size:21px;line-height:1.4;color:var(--accent);margin:14px 0 8px}
+.ic .ic-gf-lead{margin:0 0 22px;max-width:34em}
+.ic .ic-gf-feed{display:flex;gap:14px;align-items:flex-start}
+.ic .ic-gf-feed > div{flex:1 1 0;min-width:0;display:grid;gap:20px}
+@media (min-width:421px){.ic .ic-gf-feed > div{gap:22px}}
+.ic .ic-gf-card{display:block;color:var(--ink);text-decoration:none;-webkit-tap-highlight-color:transparent}
+.ic .ic-gf-card img{display:block;width:100%;height:auto}
+.ic .ic-gf-card b{display:block;font-weight:600;font-size:20px;line-height:1.15;margin-top:7px}
+.ic .ic-gf-card span{display:block;font-size:18px;line-height:1.24;margin-top:3px;color:#3d362c}
+@media (hover:hover){.ic .ic-gf-card:hover b{color:var(--accent)}}
+.ic .ic-gf :is(a,button):focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+/* место под гравюру известно до загрузки: --w и --r из img_sizes.json */
+.ic .ic-gf-img{display:block;width:min(100%,var(--w),calc(var(--ic-svh,100svh) * .58 * var(--r)));margin:0 auto 14px;padding:0;border:0;background:none;cursor:zoom-in;-webkit-tap-highlight-color:transparent}
+.ic .ic-gf-img img{display:block;width:100%;height:auto}
+.ic .ic-gf-meta{margin:0 0 18px;color:#4a4237}
+.ic .ic-gf-path{list-style:none;margin:0;padding:0}
+.ic .ic-gf-path li{position:relative;padding:0 0 17px 27px}
+.ic .ic-gf-path li::before{content:"";position:absolute;left:0;top:8px;width:11px;height:11px;border-radius:50%;background:var(--accent)}
+.ic .ic-gf-path li:not(:last-child)::after{content:"";position:absolute;left:5px;top:22px;bottom:-6px;width:1px;background:var(--accent);opacity:.5}
+.ic .ic-gf-path b{display:block;font-weight:600;color:var(--accent);line-height:1.3}
+.ic .ic-gf-path span{display:block}
+.ic .ic-gf-txt p{margin:0 0 14px;line-height:1.5}
+.ic .ic-gf-txt .ic-gro-note{font-size:18px;color:#3d362c}
+.ic .ic-gf-cut{max-height:132px;overflow:hidden;-webkit-mask:linear-gradient(#000 45%,transparent);mask:linear-gradient(#000 45%,transparent)}
+.ic .ic-gf-bt{display:flex;align-items:center;justify-content:center;width:100%;min-height:48px;padding:8px 12px;border:1px solid #6b6455;border-radius:12px;background:none;margin-top:10px;font:inherit;line-height:1.2;color:var(--ink);text-align:center;text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.ic .ic-gf-bt:active{background:rgba(28,24,19,.1)}
+.ic .ic-gf-pn{display:flex;gap:10px;margin-top:26px}
+.ic .ic-gf-pn .ic-gf-bt{flex:1 1 0;min-width:0;margin:0;background:#16130f;border-color:#16130f;color:rgb(236,229,212)}
+.ic .ic-gf-pn .ic-gf-bt:active{background:#37322b}
+.ic .ic-gf-p{margin:19px 0}
+.ic .ic-gf-pref{margin-top:26px}
+/* гравюра крупно: рисунок на прозрачном, поэтому под ним бумага */
+.ic-svx-gf .ic-svx-feed img{background:var(--sheet)}
+
 /* ---------- подложка под меню (HANDOFF, «Подложка под меню») ---------- */
 /* Тёмная полоса — часть документа: от 300px над краем окна до 10px под ним, поверх страницы (z 9) и под меню (z 10). За прокруткой её ведёт браузер, без скрипта:
    на --podl-len прокрутки сдвиг --podl-len, один к одному. Длину ставит и анимацию перезапускает app.js (podlSync); два одинаковых имени — для перезапуска.

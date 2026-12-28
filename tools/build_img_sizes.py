@@ -40,7 +40,7 @@ def main():
         ("iconologie", b("iconologie"), "pages/", every),
         ("alciato", b("alciato"), "", every), ("alciato", alc, "plates/", lambda f: f.startswith("fm")),
         ("audran", b("audran"), "", every), ("audran", b("audran"), "img/", lambda f: "_full" not in f),
-        ("grosson", b("grosson"), "", every), ("grosson", b("grosson"), "img/", every), ("grosson", b("grosson"), "pages/", every),
+        ("grosson", b("grosson"), "", every), ("grosson", b("grosson"), "img/", every), ("grosson", b("grosson"), "img/finds/", every), ("grosson", b("grosson"), "pages/", every),
         ("verrien", b("verrien"), "", every), ("verrien", b("verrien"), "img/", lambda f: f in ver), ("verrien", b("verrien"), "pages/", every),
         ("ripa1603", r3, "", every), ("ripa1603", r3, "img/", disp),
         ("_lib", b("_lib"), "", every),

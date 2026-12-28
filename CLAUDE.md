@@ -2,6 +2,19 @@
 
 ## Метки отката
 
+### backup-before-grosson-nahodki
+
+Состояние `nfhours/library` `main` перед новой подачей Гроссона: «Находки», страница вещи, «О книге» (app.js v304, `= 40bff7ae`). Метка есть локально и в `origin`. `entries.json` и старые картинки Гроссона не менялись. Откат новым коммитом; версию поднять (в примере 306; если занята — следующую). Файлы `books/grosson/finds.json` и `books/grosson/img/finds/` старый код не читает, их можно оставить.
+
+```sh
+# в клоне nfhours/library на ветке main
+git fetch origin --tags
+git checkout backup-before-grosson-nahodki -- app.js app.css index.html books/_lib/img_sizes.json tools/build_img_sizes.py tools/playwright-check/check_grosson.js
+sed -i '' 's/app.js?v=[0-9]*/app.js?v=306/' index.html
+sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "306"/' app.js
+git add app.js app.css index.html books/_lib/img_sizes.json tools && git commit -m "Откат к backup-before-grosson-nahodki" && git push origin main
+```
+
 ### backup-before-melochi
 
 Состояние `nfhours/library` `main` перед правкой четырёх фраз в описаниях Рипы 1677 (p1-56, p1-143, p1-165, p2-142) и размера гравюры в статьях Рипы 1603 (app.js v303, `= fcacd995`). Метка есть локально и в `origin`. Фразы и код откатываются независимо, новым коммитом; версию кода поднять (в примере 305; если занята — следующую).
