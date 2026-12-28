@@ -27,9 +27,9 @@
       "fr": "Antiquité"
      },
      "text": {
-      "ru": "Подсвечник в виде воина. Гроссон думал, что это галльский Марс: в прорези на поясе, видимо, был меч.",
-      "en": "A candlestick in the shape of a warrior. Grosson thought it was the Gallic Mars: the slot in the belt probably held a sword.",
-      "fr": "Un chandelier en forme de guerrier. Grosson pensait que c’était le Mars des Gaulois : l’entaille à la ceinture devait porter un glaive."
+      "ru": "Подсвечник в виде воина. Гроссон думал, что это галльский Марс: в прорези на левом боку, видимо, был меч.",
+      "en": "A candlestick in the shape of a warrior. Grosson thought it was the Gallic Mars: the slot on the left side probably held a sword.",
+      "fr": "Un chandelier en forme de guerrier. Grosson pensait que c’était le Mars des Gaulois : l’entaille du côté gauche devait porter un glaive."
      }
     },
     {
@@ -261,9 +261,9 @@
       "fr": "La dispute"
      },
      "text": {
-      "ru": "Граф де Кайлюс решил, что это детская игрушка. Гроссон не согласился.",
-      "en": "The Comte de Caylus decided it was a child’s toy. Grosson disagreed.",
-      "fr": "Le comte de Caylus décida que c’était un jouet d’enfant. Grosson n’était pas d’accord."
+      "ru": "Граф де Кайлюс подозревал, что это детская игрушка. Гроссон не согласился.",
+      "en": "The Comte de Caylus suspected it was a child’s toy. Grosson disagreed.",
+      "fr": "Le comte de Caylus soupçonnait que c’était un jouet d’enfant. Grosson n’était pas d’accord."
      }
     },
     {
@@ -273,31 +273,31 @@
       "fr": "L’idée de Grosson"
      },
      "text": {
-      "ru": "Моряки бросали такой сосуд в воду с молитвой, чтобы утихла буря. Он честно пишет, что это только гипотеза.",
-      "en": "Sailors threw such a vessel into the water with a prayer to calm a storm. He honestly writes that this is only a hypothesis.",
-      "fr": "Les marins jetaient un tel vase à l’eau avec une prière, pour apaiser la tempête. Il écrit honnêtement que ce n’est qu’une hypothèse."
+      "ru": "Марсельцы бросали такой сосуд в воду с молитвой, когда отплывали или попадали в бурю. Он честно пишет, что это только гипотеза.",
+      "en": "The people of Marseille threw such a vessel into the water with a prayer when they set sail or were caught in a storm. He honestly writes that this is only a hypothesis.",
+      "fr": "Les Marseillais jetaient un tel vase à l’eau avec une prière, au départ ou dans la tempête. Il écrit honnêtement que ce n’est qu’une hypothèse."
      }
     }
    ]
   },
   {
-   "id": "pl21-1",
-   "slug": "sudya",
-   "img": "finds/sudya.webp",
+   "id": "pl35-1",
+   "slug": "piramida",
+   "img": "finds/piramida.webp",
    "name": {
-    "ru": "Гробница судьи",
-    "en": "The Judge’s Tomb",
-    "fr": "Le tombeau du juge"
+    "ru": "Пирамида у дороги",
+    "en": "Pyramid by the Road",
+    "fr": "La pyramide au bord de la route"
    },
    "line": {
-    "ru": "В ней стали крестить детей",
-    "en": "Children came to be baptized in it",
-    "fr": "On y baptisa des enfants"
+    "ru": "С неё следили, не идёт ли чума",
+    "en": "They watched from it for the plague",
+    "fr": "On y guettait la peste"
    },
    "meta": {
-    "ru": "Белый мрамор, таблица XXI",
-    "en": "White marble, plate XXI",
-    "fr": "Marbre blanc, planche XXI"
+    "ru": "Здание, таблица XXXV",
+    "en": "Building, plate XXXV",
+    "fr": "Édifice, planche XXXV"
    },
    "path": [
     {
@@ -307,33 +307,33 @@
       "fr": "Antiquité"
      },
      "text": {
-      "ru": "Гробница римского времени. В середине человек на возвышении судит спорящих. Вероятно, здесь лежал судья.",
-      "en": "A tomb from Roman times. In the middle, a man on a raised seat judges a dispute. A judge was probably buried here.",
-      "fr": "Un tombeau de l’époque romaine. Au milieu, un homme assis sur une estrade juge des plaideurs. C’est probablement un juge qui reposait ici."
+      "ru": "Римская гробница в виде четырёхгранной пирамиды. Стоит на холме в селении Пэн, между Сен-Марселем и Обанью.",
+      "en": "A Roman tomb in the shape of a four-sided pyramid. It stands on a hill in the hamlet of La Penne, between Saint-Marcel and Aubagne.",
+      "fr": "Un tombeau romain en forme de pyramide à quatre faces. Il se trouve sur une colline, au hameau de la Penne, entre Saint-Marcel et Aubagne."
      }
     },
     {
      "step": {
-      "ru": "Находка",
-      "en": "The find",
-      "fr": "La trouvaille"
+      "ru": "Предание",
+      "en": "The tradition",
+      "fr": "La tradition"
      },
      "text": {
-      "ru": "Нашли у Кафедрального собора, где раньше было большое кладбище.",
-      "en": "It was found near the Cathedral, where there was once a large cemetery.",
-      "fr": "Il fut trouvé près de la Cathédrale, où il y avait autrefois un grand cimetière."
+      "ru": "Жители верили, что тут убили римлянина по имени Пенелл, когда Цезарь осаждал Марсель. Гроссон не верит: Пенель значит просто «маленький Пэн».",
+      "en": "The villagers believed that a Roman named Penella was killed here when Caesar was besieging Marseille. Grosson does not believe it: Penelle simply means “little Penne”.",
+      "fr": "Les habitants croyaient qu’un Romain nommé Penella avait été tué ici, quand César assiégeait Marseille. Grosson n’y croit pas : Penelle veut simplement dire « petite Penne »."
      }
     },
     {
      "step": {
-      "ru": "Новая жизнь",
-      "en": "A new life",
-      "fr": "Une nouvelle vie"
+      "ru": "1720 год",
+      "en": "1720",
+      "fr": "1720"
      },
      "text": {
-      "ru": "Скульптор Пьер Пюже получил заказ на купель и решил, что лучше этой гробницы ничего не найти.",
-      "en": "The sculptor Pierre Puget was commissioned to make a font and decided he could find nothing better than this tomb.",
-      "fr": "Le sculpteur Pierre Puget fut chargé de faire des fonts baptismaux et jugea qu’il ne trouverait rien de mieux que ce tombeau."
+      "ru": "В Марселе чума. Жители пробили пирамиду, чтобы забираться на вершину и смотреть, что делается вокруг.",
+      "en": "Plague in Marseille. The villagers broke through the pyramid so they could climb to the top and see what was happening around them.",
+      "fr": "La peste est à Marseille. Les habitants percèrent la pyramide pour monter au sommet et voir ce qui se passait autour."
      }
     },
     {
@@ -343,9 +343,9 @@
       "fr": "1773"
      },
      "text": {
-      "ru": "В церкви по-прежнему крестят в римской гробнице.",
-      "en": "In the church, people are still baptized in a Roman tomb.",
-      "fr": "Dans l’église, on baptise toujours dans un tombeau romain."
+      "ru": "Кто строился рядом, брал из неё камни. Гроссон просит власти остановить это, пока пирамида ещё стоит.",
+      "en": "Anyone building nearby took stones from it. Grosson asks the authorities to stop this while the pyramid still stands.",
+      "fr": "Ceux qui bâtissaient à côté y prenaient des pierres. Grosson demande aux magistrats d’arrêter cela tant que la pyramide est encore debout."
      }
     }
    ]
@@ -421,6 +421,64 @@
    ]
   },
   {
+   "id": "pl18-2",
+   "slug": "mom",
+   "img": "finds/mom.webp",
+   "name": {
+    "ru": "Насмешник Мом",
+    "en": "Momus the Mocker",
+    "fr": "Momus le railleur"
+   },
+   "line": {
+    "ru": "Он смеялся даже над богами",
+    "en": "He laughed even at the gods",
+    "fr": "Il riait même des dieux"
+   },
+   "meta": {
+    "ru": "Бронза, таблица XVIII",
+    "en": "Bronze, plate XVIII",
+    "fr": "Bronze, planche XVIII"
+   },
+   "path": [
+    {
+     "step": {
+      "ru": "Древность",
+      "en": "Antiquity",
+      "fr": "Antiquité"
+     },
+     "text": {
+      "ru": "Бронзовый жезл с головой Мома, бога насмешки. Глаза закрыты, потому что его считали сыном Сна и Ночи.",
+      "en": "A bronze staff with the head of Momus, god of mockery. His eyes are closed because he was thought to be the son of Sleep and Night.",
+      "fr": "Un bâton de bronze avec la tête de Momus, dieu de la raillerie. Il a les yeux fermés, car on le disait fils du Sommeil et de la Nuit."
+     }
+    },
+    {
+     "step": {
+      "ru": "Упрёк богам",
+      "en": "A reproach to the gods",
+      "fr": "Un reproche aux dieux"
+     },
+     "text": {
+      "ru": "Мом ругал богов за то, что они не сделали в груди человека отверстия: тогда было бы видно, что у него внутри.",
+      "en": "Momus scolded the gods for not making an opening in the human chest: then one could see what a person has inside.",
+      "fr": "Momus reprochait aux dieux de n’avoir pas fait une ouverture dans la poitrine de l’homme : on aurait vu ce qu’il a à l’intérieur."
+     }
+    },
+    {
+     "step": {
+      "ru": "Догадка Гроссона",
+      "en": "Grosson’s guess",
+      "fr": "L’idée de Grosson"
+     },
+     "text": {
+      "ru": "Жезл держали дома, в шкафчике с домашними богами.",
+      "en": "The staff was kept at home, in a small cabinet with the household gods.",
+      "fr": "On gardait ce bâton chez soi, dans un petit cabinet, avec les dieux de la maison."
+     }
+    }
+   ]
+  },
+  {
    "id": "pl33-6",
    "slug": "kolco",
    "img": "finds/kolco.webp",
@@ -491,6 +549,484 @@
    ]
   },
   {
+   "id": "pl10-1",
+   "slug": "bratya",
+   "img": "finds/bratya.webp",
+   "name": {
+    "ru": "Три брата",
+    "en": "Three Brothers",
+    "fr": "Les trois frères"
+   },
+   "line": {
+    "ru": "Учёный принял их за ангелов",
+    "en": "A scholar took them for angels",
+    "fr": "Un savant les prit pour des anges"
+   },
+   "meta": {
+    "ru": "Белый мрамор, таблица X",
+    "en": "White marble, plate X",
+    "fr": "Marbre blanc, planche X"
+   },
+   "path": [
+    {
+     "step": {
+      "ru": "Древность",
+      "en": "Antiquity",
+      "fr": "Antiquité"
+     },
+     "text": {
+      "ru": "Трое мужчин дают клятву перед домашним богом. Лица почти одинаковые, и Гроссон решил, что это братья.",
+      "en": "Three men swear an oath before the household god. Their faces are almost the same, and Grosson decided they were brothers.",
+      "fr": "Trois hommes prêtent serment devant le dieu de la maison. Leurs visages sont presque les mêmes, et Grosson en conclut que c’étaient des frères."
+     }
+    },
+    {
+     "step": {
+      "ru": "Находка",
+      "en": "The find",
+      "fr": "La trouvaille"
+     },
+     "text": {
+      "ru": "Камень нашли у Кафедрального собора. Потом он долго был на стене дома на улице Фуар.",
+      "en": "The stone was found near the Cathedral. Then for a long time it was on the wall of a house on the rue de la Foire.",
+      "fr": "La pierre fut trouvée près de la Cathédrale. Elle resta ensuite longtemps sur le mur d’une maison de la rue de la Foire."
+     }
+    },
+    {
+     "step": {
+      "ru": "Спор",
+      "en": "The dispute",
+      "fr": "La dispute"
+     },
+     "text": {
+      "ru": "Учёный Пейреск увидел здесь трёх ангелов у Содома, а в столбе жену Лота, ставшую солью. Гроссон отвечает: разве у женщины бывает борода?",
+      "en": "The scholar Peiresc saw here the three angels at Sodom, and in the post Lot’s wife turned to salt. Grosson answers: does a woman have a beard?",
+      "fr": "Le savant Peiresc y vit les trois anges à Sodome, et dans le pieu la femme de Loth changée en sel. Grosson répond : une femme a-t-elle de la barbe ?"
+     }
+    },
+    {
+     "step": {
+      "ru": "1773 год",
+      "en": "1773",
+      "fr": "1773"
+     },
+     "text": {
+      "ru": "Со стены камень давно сняли. Гроссон нашёл его рисунок в папках одного художника.",
+      "en": "The stone was taken down from the wall long ago. Grosson found a drawing of it in an artist’s portfolios.",
+      "fr": "La pierre a été enlevée du mur depuis longtemps. Grosson en a retrouvé le dessin dans les portefeuilles d’un artiste."
+     }
+    }
+   ]
+  },
+  {
+   "id": "pl21-1",
+   "slug": "sudya",
+   "img": "finds/sudya.webp",
+   "name": {
+    "ru": "Гробница судьи",
+    "en": "The Judge’s Tomb",
+    "fr": "Le tombeau du juge"
+   },
+   "line": {
+    "ru": "Стала купелью в соборе",
+    "en": "It became a font in the cathedral",
+    "fr": "Devenu fonts baptismaux à la cathédrale"
+   },
+   "meta": {
+    "ru": "Белый мрамор, таблица XXI",
+    "en": "White marble, plate XXI",
+    "fr": "Marbre blanc, planche XXI"
+   },
+   "path": [
+    {
+     "step": {
+      "ru": "Древность",
+      "en": "Antiquity",
+      "fr": "Antiquité"
+     },
+     "text": {
+      "ru": "Гробница римского времени. В середине человек на возвышении судит спорящих. Вероятно, здесь лежал судья.",
+      "en": "A tomb from Roman times. In the middle, a man on a raised seat judges a dispute. A judge was probably buried here.",
+      "fr": "Un tombeau de l’époque romaine. Au milieu, un homme assis sur une estrade juge des plaideurs. C’est probablement un juge qui reposait ici."
+     }
+    },
+    {
+     "step": {
+      "ru": "Находка",
+      "en": "The find",
+      "fr": "La trouvaille"
+     },
+     "text": {
+      "ru": "Нашли у Кафедрального собора, где раньше было большое кладбище.",
+      "en": "It was found near the Cathedral, where there was once a large cemetery.",
+      "fr": "Il fut trouvé près de la Cathédrale, où il y avait autrefois un grand cimetière."
+     }
+    },
+    {
+     "step": {
+      "ru": "Новая жизнь",
+      "en": "A new life",
+      "fr": "Une nouvelle vie"
+     },
+     "text": {
+      "ru": "Скульптор Пьер Пюже получил заказ на купель и решил, что лучше этой гробницы ничего не найти.",
+      "en": "The sculptor Pierre Puget was commissioned to make a font and decided he could find nothing better than this tomb.",
+      "fr": "Le sculpteur Pierre Puget fut chargé de faire des fonts baptismaux et jugea qu’il ne trouverait rien de mieux que ce tombeau."
+     }
+    },
+    {
+     "step": {
+      "ru": "1773 год",
+      "en": "1773",
+      "fr": "1773"
+     },
+     "text": {
+      "ru": "В церкви по-прежнему крестят в римской гробнице.",
+      "en": "In the church, people are still baptized in a Roman tomb.",
+      "fr": "Dans l’église, on baptise toujours dans un tombeau romain."
+     }
+    }
+   ]
+  },
+  {
+   "id": "pl14-3",
+   "slug": "lodka",
+   "img": "finds/lodka.webp",
+   "name": {
+    "ru": "Лодка в бурю",
+    "en": "Boat in a Storm",
+    "fr": "La barque dans la tempête"
+   },
+   "line": {
+    "ru": "Языческий дар попал на алтарь святого",
+    "en": "A pagan gift ended up on a saint’s altar",
+    "fr": "Un don païen sur l’autel d’un saint"
+   },
+   "meta": {
+    "ru": "Белый мрамор, таблица XIV",
+    "en": "White marble, plate XIV",
+    "fr": "Marbre blanc, planche XIV"
+   },
+   "path": [
+    {
+     "step": {
+      "ru": "Древность",
+      "en": "Antiquity",
+      "fr": "Antiquité"
+     },
+     "text": {
+      "ru": "Видимо, моряк пережил бурю и подарил этот камень храму Дианы.",
+      "en": "It seems that a sailor survived a storm and gave this stone to the temple of Diana.",
+      "fr": "Un marin, semble-t-il, survécut à une tempête et offrit cette pierre au temple de Diane."
+     }
+    },
+    {
+     "step": {
+      "ru": "Ошибка",
+      "en": "The mistake",
+      "fr": "L’erreur"
+     },
+     "text": {
+      "ru": "Много веков спустя мрамор нашли и решили, что это лодка, на которой в Марсель приплыл святой Лазарь. Камень поставили на его алтарь в соборе.",
+      "en": "Many centuries later the marble was found and taken for the boat in which Saint Lazarus came to Marseille. The stone was placed on his altar in the cathedral.",
+      "fr": "Bien des siècles plus tard, on trouva le marbre et on crut y voir la barque sur laquelle saint Lazare arriva à Marseille. La pierre fut placée sur son autel, à la cathédrale."
+     }
+    },
+    {
+     "step": {
+      "ru": "Улика",
+      "en": "The clue",
+      "fr": "L’indice"
+     },
+     "text": {
+      "ru": "Гроссон заметил на камне жезл языческого жреца. Значит, к святому лодка отношения не имеет.",
+      "en": "Grosson noticed a pagan priest’s staff on the stone. So the boat has nothing to do with the saint.",
+      "fr": "Grosson remarqua sur la pierre le bâton d’un prêtre païen. La barque n’a donc aucun rapport avec le saint."
+     }
+    },
+    {
+     "step": {
+      "ru": "1773 год",
+      "en": "1773",
+      "fr": "1773"
+     },
+     "text": {
+      "ru": "Лодка по-прежнему на алтаре святого Лазаря.",
+      "en": "The boat is still on the altar of Saint Lazarus.",
+      "fr": "La barque est toujours sur l’autel de saint Lazare."
+     }
+    }
+   ]
+  },
+  {
+   "id": "pl17-2",
+   "slug": "stakan",
+   "img": "finds/stakan.webp",
+   "name": {
+    "ru": "Стаканчик для костей",
+    "en": "Dice Cup",
+    "fr": "Le cornet à dés"
+   },
+   "line": {
+    "ru": "На нём бог, который велит молчать",
+    "en": "On it is a god who orders silence",
+    "fr": "On y voit un dieu qui ordonne de se taire"
+   },
+   "meta": {
+    "ru": "Кость, таблица XVII",
+    "en": "Bone, plate XVII",
+    "fr": "Os, planche XVII"
+   },
+   "path": [
+    {
+     "step": {
+      "ru": "Древность",
+      "en": "Antiquity",
+      "fr": "Antiquité"
+     },
+     "text": {
+      "ru": "Игральный стаканчик из большой бычьей кости. На одной стороне рог, на другой Гарпократ, бог молчания, с пальцем у рта.",
+      "en": "A gaming cup made from a large ox bone. On one side is a horn, on the other Harpocrates, god of silence, with a finger to his lips.",
+      "fr": "Un cornet à jouer fait d’un gros os de bœuf. D’un côté une corne, de l’autre Harpocrate, dieu du silence, un doigt sur la bouche."
+     }
+    },
+    {
+     "step": {
+      "ru": "Сова на плече",
+      "en": "The owl on his shoulder",
+      "fr": "La chouette sur l’épaule"
+     },
+     "text": {
+      "ru": "Гроссон объясняет птицу так: сова принадлежит мудрой Минерве, значит, молчать благоразумно.",
+      "en": "Grosson explains the bird this way: the owl belongs to wise Minerva, so it is prudent to keep silent.",
+      "fr": "Grosson explique ainsi l’oiseau : la chouette appartient à la sage Minerve, il est donc prudent de se taire."
+     }
+    },
+    {
+     "step": {
+      "ru": "Находка",
+      "en": "The find",
+      "fr": "La trouvaille"
+     },
+     "text": {
+      "ru": "Стаканчик нашли в саду г-на де Леона, у улицы Святой Варвары. Внутри лежали три игральные кости с цифрами.",
+      "en": "The cup was found in the garden of M. de Léon, near the rue Sainte-Barbe. Inside lay three gaming bones with numbers.",
+      "fr": "Le cornet fut trouvé dans le jardin de M. de Léon, près de la rue Sainte-Barbe. Il contenait trois osselets marqués de chiffres."
+     }
+    },
+    {
+     "step": {
+      "ru": "1773 год",
+      "en": "1773",
+      "fr": "1773"
+     },
+     "text": {
+      "ru": "Гроссон рассказывает о находке со слов Рюффи, историка Марселя.",
+      "en": "Grosson tells of the find from the words of Ruffi, the historian of Marseille.",
+      "fr": "Grosson raconte la trouvaille d’après Ruffi, l’historien de Marseille."
+     }
+    }
+   ]
+  },
+  {
+   "id": "pl17-3",
+   "slug": "kosti",
+   "img": "finds/kosti.webp",
+   "name": {
+    "ru": "Кости из стаканчика",
+    "en": "Bones from the Cup",
+    "fr": "Les osselets du cornet"
+   },
+   "line": {
+    "ru": "В них ещё играют марсельские школьники",
+    "en": "Marseille schoolboys still play with them",
+    "fr": "Les écoliers de Marseille y jouent encore"
+   },
+   "meta": {
+    "ru": "Камень, таблица XVII",
+    "en": "Stone, plate XVII",
+    "fr": "Pierre, planche XVII"
+   },
+   "path": [
+    {
+     "step": {
+      "ru": "Древность",
+      "en": "Antiquity",
+      "fr": "Antiquité"
+     },
+     "text": {
+      "ru": "Три бабки лежали в стаканчике с богом молчания. Их сделали из камня, на сторонах вырезали цифры.",
+      "en": "Three knucklebones lay in the cup with the god of silence. They were made of stone, with numbers cut on the sides.",
+      "fr": "Trois osselets se trouvaient dans le cornet au dieu du silence. On les avait faits en pierre et on avait gravé des chiffres sur les côtés."
+     }
+    },
+    {
+     "step": {
+      "ru": "Кто играл",
+      "en": "Who played",
+      "fr": "Qui jouait"
+     },
+     "text": {
+      "ru": "У Гомера женихи Пенелопы играют в бабки перед дворцом Улисса. Римляне переняли игру у греков.",
+      "en": "In Homer, Penelope’s suitors play knucklebones in front of the palace of Ulysses. The Romans took the game from the Greeks.",
+      "fr": "Chez Homère, les prétendants de Pénélope jouent aux osselets devant le palais d’Ulysse. Les Romains reprirent ce jeu aux Grecs."
+     }
+    },
+    {
+     "step": {
+      "ru": "1773 год",
+      "en": "1773",
+      "fr": "1773"
+     },
+     "text": {
+      "ru": "В Марселе в бабки играют школьники. Одна сторона у них зовётся «собакой», как у римлян, а лучший бросок «королём», как у греков.",
+      "en": "In Marseille, schoolboys play knucklebones. They call one side “dog”, as the Romans did, and the best throw “king”, as the Greeks did.",
+      "fr": "À Marseille, les écoliers jouent aux osselets. Ils nomment un des côtés « chien », comme les Romains, et le meilleur coup « roi », comme les Grecs."
+     }
+    }
+   ]
+  },
+  {
+   "id": "pl33-2",
+   "slug": "drakon",
+   "img": "finds/drakon.webp",
+   "name": {
+    "ru": "Кувшин с драконом",
+    "en": "Jug with a Dragon",
+    "fr": "La cruche au dragon"
+   },
+   "line": {
+    "ru": "Лежал под рухнувшим сводом",
+    "en": "It lay under a fallen vault",
+    "fr": "Elle était sous une voûte écroulée"
+   },
+   "meta": {
+    "ru": "Красная медь, таблица XXXIII",
+    "en": "Red copper, plate XXXIII",
+    "fr": "Cuivre rouge, planche XXXIII"
+   },
+   "path": [
+    {
+     "step": {
+      "ru": "Древность",
+      "en": "Antiquity",
+      "fr": "Antiquité"
+     },
+     "text": {
+      "ru": "В таком кувшине носили домой воду. Носик сделан в виде головы дракона.",
+      "en": "Water was carried home in a jug like this. The spout is made in the shape of a dragon’s head.",
+      "fr": "On portait l’eau à la maison dans une telle cruche. Le bec a la forme d’une tête de dragon."
+     }
+    },
+    {
+     "step": {
+      "ru": "Находка",
+      "en": "The find",
+      "fr": "La trouvaille"
+     },
+     "text": {
+      "ru": "Нашли в старом городе под обломками свода. Видимо, там проходил водный канал.",
+      "en": "It was found in the old city under the ruins of a vault. A water channel seems to have run there.",
+      "fr": "Elle fut trouvée dans la vieille ville, sous les ruines d’une voûte. Il y avait là, semble-t-il, un canal."
+     }
+    },
+    {
+     "step": {
+      "ru": "Догадка Гроссона",
+      "en": "Grosson’s guess",
+      "fr": "L’idée de Grosson"
+     },
+     "text": {
+      "ru": "Шея дракона в кольцах, как тело гусеницы. Наверное, из-за таких картинок люди и поверили, что змея превращается в дракона.",
+      "en": "The dragon’s neck is ringed like the body of a caterpillar. It was probably such pictures that made people believe a snake turns into a dragon.",
+      "fr": "Le cou du dragon est annelé comme le corps d’une chenille. C’est sans doute à cause de telles images qu’on a cru que le serpent devenait dragon."
+     }
+    },
+    {
+     "step": {
+      "ru": "1773 год",
+      "en": "1773",
+      "fr": "1773"
+     },
+     "text": {
+      "ru": "Кувшин стоит у самого Гроссона. Он хвалит его вкус и пропорции.",
+      "en": "The jug belongs to Grosson himself. He praises its taste and proportions.",
+      "fr": "La cruche est chez Grosson lui-même. Il en loue le goût et les proportions."
+     }
+    }
+   ]
+  },
+  {
+   "id": "pl21-2",
+   "slug": "rab",
+   "img": "finds/rab.webp",
+   "name": {
+    "ru": "Раб становится свободным",
+    "en": "A Slave Becomes Free",
+    "fr": "Un esclave devient libre"
+   },
+   "line": {
+    "ru": "Одно касание тростью, и он сам себе хозяин",
+    "en": "One touch of a rod and he is his own master",
+    "fr": "Un coup de baguette, et il est son propre maître"
+   },
+   "meta": {
+    "ru": "Гробница, таблица XXI",
+    "en": "Tomb, plate XXI",
+    "fr": "Tombeau, planche XXI"
+   },
+   "path": [
+    {
+     "step": {
+      "ru": "Древность",
+      "en": "Antiquity",
+      "fr": "Antiquité"
+     },
+     "text": {
+      "ru": "Справа римский обряд. Хозяин говорит, что отпускает раба, судья касается его головы тростью, и с этой минуты раб свободен.",
+      "en": "On the right is a Roman rite. The master says he is freeing the slave, the judge touches his head with a rod, and from that moment the slave is free.",
+      "fr": "À droite, une cérémonie romaine. Le maître dit qu’il affranchit l’esclave, le juge lui touche la tête de sa baguette, et dès ce moment l’esclave est libre."
+     }
+    },
+    {
+     "step": {
+      "ru": "Новая жизнь",
+      "en": "A new life",
+      "fr": "Une nouvelle vie"
+     },
+     "text": {
+      "ru": "Гробницу взяли со старого кладбища Паради и положили в неё останки святой Евсевии.",
+      "en": "The tomb was taken from the old Paradis cemetery, and the remains of Saint Eusebia were placed in it.",
+      "fr": "On prit le tombeau à l’ancien cimetière de Paradis et on y déposa les restes de sainte Eusébie."
+     }
+    },
+    {
+     "step": {
+      "ru": "Загадка",
+      "en": "The riddle",
+      "fr": "L’énigme"
+     },
+     "text": {
+      "ru": "Внизу в середине сидит скорченная фигура с грифоном. Гроссон признаётся, что не может её объяснить. Может быть, так показали тесноту рабства.",
+      "en": "At the bottom, in the middle, sits a hunched figure with a griffin. Grosson admits he cannot explain it. Perhaps it shows how cramped slavery is.",
+      "fr": "En bas, au milieu, une figure recroquevillée est assise avec un griffon. Grosson avoue qu’il ne peut l’expliquer. Peut-être a-t-on montré ainsi la contrainte de l’esclavage."
+     }
+    },
+    {
+     "step": {
+      "ru": "1773 год",
+      "en": "1773",
+      "fr": "1773"
+     },
+     "text": {
+      "ru": "Гробница стоит в нижней церкви Сен-Виктора.",
+      "en": "The tomb stands in the lower church of Saint-Victor.",
+      "fr": "Le tombeau est dans l’église inférieure de Saint-Victor."
+     }
+    }
+   ]
+  },
+  {
    "id": "pl14-1",
    "slug": "tit",
    "img": "finds/tit.webp",
@@ -553,9 +1089,137 @@
       "fr": "1773"
      },
      "text": {
-      "ru": "Мрамор сильно пострадал, но на него всё ещё приходят смотреть.",
-      "en": "The marble is badly damaged, but people still come to see it.",
-      "fr": "Le marbre a beaucoup souffert, mais on vient toujours le voir."
+      "ru": "Мрамор пострадал от времени, но на него всё ещё приходят смотреть.",
+      "en": "The marble has suffered from time, but people still come to see it.",
+      "fr": "Le marbre a souffert du temps, mais on vient toujours le voir."
+     }
+    }
+   ]
+  },
+  {
+   "id": "pl15-3",
+   "slug": "minerva",
+   "img": "finds/minerva.webp",
+   "name": {
+    "ru": "Минерва",
+    "en": "Minerva",
+    "fr": "Minerve"
+   },
+   "line": {
+    "ru": "Врач строил дом и попал в её храм",
+    "en": "A doctor was building a house and struck her temple",
+    "fr": "Un médecin bâtissait sa maison et tomba sur son temple"
+   },
+   "meta": {
+    "ru": "Бронза, таблица XV",
+    "en": "Bronze, plate XV",
+    "fr": "Bronze, planche XV"
+   },
+   "path": [
+    {
+     "step": {
+      "ru": "Древность",
+      "en": "Antiquity",
+      "fr": "Antiquité"
+     },
+     "text": {
+      "ru": "Галлы осадили Марсель. Их вождь объявил, что богиня во сне велела ему мириться, и поднёс её статуе золотое ожерелье.",
+      "en": "The Gauls besieged Marseille. Their chief announced that the goddess had told him in a dream to make peace, and he gave her statue a gold necklace.",
+      "fr": "Les Gaulois assiégeaient Marseille. Leur chef annonça que la déesse lui avait ordonné en songe de faire la paix, et il offrit à sa statue un collier d’or."
+     }
+    },
+    {
+     "step": {
+      "ru": "Находка",
+      "en": "The find",
+      "fr": "La trouvaille"
+     },
+     "text": {
+      "ru": "Врач Пейрюи рыл фундамент на улице Консулов. Среди обломков храма лежали Минерва и Юпитер. Минерву рабочие повредили.",
+      "en": "The doctor Peiruis was digging a foundation on the rue des Consuls. Minerva and Jupiter lay among the ruins of a temple. The workmen damaged Minerva.",
+      "fr": "Le médecin Peiruis faisait creuser des fondations rue des Consuls. Minerve et Jupiter étaient parmi les débris d’un temple. Les ouvriers abîmèrent Minerve."
+     }
+    },
+    {
+     "step": {
+      "ru": "Догадка Гроссона",
+      "en": "Grosson’s guess",
+      "fr": "L’idée de Grosson"
+     },
+     "text": {
+      "ru": "Может быть, это та самая статуя. А сон вождь придумал, чтобы уйти без позора, и золото на ожерелье, вероятно, дали сами марсельцы.",
+      "en": "Perhaps this is that very statue. As for the dream, the chief invented it to leave without shame, and the gold for the necklace probably came from the people of Marseille themselves.",
+      "fr": "C’est peut-être cette même statue. Quant au songe, le chef l’inventa pour partir sans honte, et l’or du collier venait probablement des Marseillais eux-mêmes."
+     }
+    }
+   ]
+  },
+  {
+   "id": "pl32-3",
+   "slug": "drovosek",
+   "img": "finds/drovosek.webp",
+   "name": {
+    "ru": "Находка дровосека",
+    "en": "The Woodcutter’s Find",
+    "fr": "La trouvaille du bûcheron"
+   },
+   "line": {
+    "ru": "Он думал, что внутри кости святых",
+    "en": "He thought there were saints’ bones inside",
+    "fr": "Il crut y voir des os de saints"
+   },
+   "meta": {
+    "ru": "Белый мрамор, таблица XXXII",
+    "en": "White marble, plate XXXII",
+    "fr": "Marbre blanc, planche XXXII"
+   },
+   "path": [
+    {
+     "step": {
+      "ru": "Древность",
+      "en": "Antiquity",
+      "fr": "Antiquité"
+     },
+     "text": {
+      "ru": "Небольшой алтарь с гирляндами. Гроссон думает, что он стоял в священном лесу и был посвящён Кибеле.",
+      "en": "A small altar with garlands. Grosson thinks it stood in a sacred forest and was dedicated to Cybele.",
+      "fr": "Un petit autel orné de guirlandes. Grosson pense qu’il se trouvait dans une forêt sacrée et qu’il était consacré à Cybèle."
+     }
+    },
+    {
+     "step": {
+      "ru": "1586 год",
+      "en": "1586",
+      "fr": "1586"
+     },
+     "text": {
+      "ru": "Дровосек нашёл его в горах. Внутри была зола с мелкими костями. Он решил, что это мощи святых, и отнёс алтарь священнику.",
+      "en": "A woodcutter found it in the mountains. Inside were ashes with small bones. He decided they were the relics of saints and took the altar to a priest.",
+      "fr": "Un bûcheron le trouva dans la montagne. Il contenait des cendres et de petits os. Il crut que c’étaient des reliques de saints et porta l’autel au prieur."
+     }
+    },
+    {
+     "step": {
+      "ru": "Новая жизнь",
+      "en": "A new life",
+      "fr": "Une nouvelle vie"
+     },
+     "text": {
+      "ru": "Священник сделал из алтаря чашу для святой воды.",
+      "en": "The priest made the altar into a holy water font.",
+      "fr": "Le prieur fit de l’autel un bénitier."
+     }
+    },
+    {
+     "step": {
+      "ru": "Что думал Гроссон",
+      "en": "What Grosson thought",
+      "fr": "Ce que pensait Grosson"
+     },
+     "text": {
+      "ru": "Кости не человеческие. Это остатки жертвы, которые не догорели.",
+      "en": "The bones are not human. They are the remains of a sacrifice that did not burn completely.",
+      "fr": "Les os ne sont pas humains. Ce sont les restes d’une victime, que le feu n’avait pas consumés."
      }
     }
    ]
@@ -626,6 +1290,356 @@
       "ru": "Неосторожный посетитель её повредил. Теперь урна стоит в гроте за железной решёткой.",
       "en": "A careless visitor damaged it. Now the urn stands in a grotto behind an iron grille.",
       "fr": "Un visiteur imprudent l’a abîmée. L’urne est maintenant dans une grotte, derrière une grille de fer."
+     }
+    }
+   ]
+  },
+  {
+   "id": "pl18-1",
+   "slug": "melitina",
+   "img": "finds/melitina.webp",
+   "name": {
+    "ru": "Мелитина, жена врача",
+    "en": "Melitine, a Doctor’s Wife",
+    "fr": "Mélitine, femme de médecin"
+   },
+   "line": {
+    "ru": "На её гробнице инструменты мужа",
+    "en": "Her husband’s instruments are on her tomb",
+    "fr": "Sur sa tombe, les instruments de son mari"
+   },
+   "meta": {
+    "ru": "Мрамор, таблица XVIII",
+    "en": "Marble, plate XVIII",
+    "fr": "Marbre, planche XVIII"
+   },
+   "path": [
+    {
+     "step": {
+      "ru": "Древность",
+      "en": "Antiquity",
+      "fr": "Antiquité"
+     },
+     "text": {
+      "ru": "Надпись называет её: Мелитина, дочь Деметрия, жена врача Эрмогена. Вокруг вырезаны вещи из его работы: банка для крови, флакон, лопаточка для мазей.",
+      "en": "The inscription names her: Melitine, daughter of Demetrius, wife of the doctor Hermogenes. Around her are carved things from his work: a cupping glass, a flask, a spatula for ointments.",
+      "fr": "L’inscription la nomme : Mélitine, fille de Démétrius, femme du médecin Hermogène. Autour d’elle sont sculptés les objets de son métier : une ventouse, une fiole, une spatule pour les onguents."
+     }
+    },
+    {
+     "step": {
+      "ru": "Находка",
+      "en": "The find",
+      "fr": "La trouvaille"
+     },
+     "text": {
+      "ru": "Плиту нашли на улице Негрель. Когда-то это место было за городской стеной.",
+      "en": "The slab was found on the rue de Négrel. That place was once outside the city wall.",
+      "fr": "La dalle fut trouvée rue de Négrel. Cet endroit était autrefois hors des murs de la ville."
+     }
+    },
+    {
+     "step": {
+      "ru": "Врачи Марселя",
+      "en": "Doctors of Marseille",
+      "fr": "Les médecins de Marseille"
+     },
+     "text": {
+      "ru": "Гроссон напоминает: врач Кринас на свои деньги восстановил стены города, и ему поставили статую.",
+      "en": "Grosson recalls: the doctor Crinas rebuilt the city walls with his own money, and a statue was set up to him.",
+      "fr": "Grosson le rappelle : le médecin Crinas releva les murs de la ville à ses frais, et on lui éleva une statue."
+     }
+    },
+    {
+     "step": {
+      "ru": "1773 год",
+      "en": "1773",
+      "fr": "1773"
+     },
+     "text": {
+      "ru": "Плита у г-на Мишеля, того самого, у кого стоит воин с подсвечниками.",
+      "en": "The slab belongs to M. Michel, the same man who has the warrior with candlesticks.",
+      "fr": "La dalle est chez M. Michel, celui-là même qui possède le guerrier aux chandeliers."
+     }
+    }
+   ]
+  },
+  {
+   "id": "pl25-1",
+   "slug": "serapis",
+   "img": "finds/serapis.webp",
+   "name": {
+    "ru": "Серапис из-под дома",
+    "en": "Serapis from under a House",
+    "fr": "Le Sérapis sous la maison"
+   },
+   "line": {
+    "ru": "Кто-то записал, как его нашли",
+    "en": "Someone wrote down how he was found",
+    "fr": "Quelqu’un nota comment on l’avait trouvé"
+   },
+   "meta": {
+    "ru": "Бронза, таблица XXV",
+    "en": "Bronze, plate XXV",
+    "fr": "Bronze, planche XXV"
+   },
+   "path": [
+    {
+     "step": {
+      "ru": "Древность",
+      "en": "Antiquity",
+      "fr": "Antiquité"
+     },
+     "text": {
+      "ru": "Бронзовый бюст Юпитера Сераписа.",
+      "en": "A bronze bust of Jupiter Serapis.",
+      "fr": "Un buste de Jupiter Sérapis en bronze."
+     }
+    },
+    {
+     "step": {
+      "ru": "1704 год",
+      "en": "1704",
+      "fr": "1704"
+     },
+     "text": {
+      "ru": "Рыли фундамент дома г-на Мульер в конце Марсельского Курса. Бюст лежал на глубине шестнадцати пядей, рядом со сводом старого фонтана.",
+      "en": "They were digging the foundation of M. Moulières’s house at the end of the Cours de Marseille. The bust lay sixteen pans deep, near the vault of an old fountain.",
+      "fr": "On creusait les fondations de la maison du sieur Moulières, au bout du Cours de Marseille. Le buste était à seize pans de profondeur, près de la voûte d’une ancienne fontaine."
+     }
+    },
+    {
+     "step": {
+      "ru": "Копия",
+      "en": "The copy",
+      "fr": "La copie"
+     },
+     "text": {
+      "ru": "Г-н Гравье, знаток древностей, завёл себе копию бюста и записал внизу, где и как его нашли.",
+      "en": "M. Gravier, who knew antiquities well, got himself a copy of the bust and wrote at the bottom where and how it was found.",
+      "fr": "M. Gravier, connaisseur d’antiquités, se procura une copie du buste et écrivit au bas où et comment on l’avait trouvé."
+     }
+    },
+    {
+     "step": {
+      "ru": "1773 год",
+      "en": "1773",
+      "fr": "1773"
+     },
+     "text": {
+      "ru": "Его сын показал рисунок Гроссону. О самом бюсте Гроссон больше ничего не говорит.",
+      "en": "His son showed the drawing to Grosson. Of the bust itself Grosson says nothing more.",
+      "fr": "Son fils montra le dessin à Grosson. Du buste lui-même, Grosson ne dit rien de plus."
+     }
+    }
+   ]
+  },
+  {
+   "id": "pl15-2",
+   "slug": "zhrec",
+   "img": "finds/zhrec.webp",
+   "name": {
+    "ru": "Жрец с трубкой",
+    "en": "Priest with a Pipe",
+    "fr": "Le prêtre à la sarbacane"
+   },
+   "line": {
+    "ru": "Марсельца записали в алжирцы",
+    "en": "A Marseille native was put down as Algerian",
+    "fr": "Un Marseillais pris pour un Algérien"
+   },
+   "meta": {
+    "ru": "Бронза, таблица XV",
+    "en": "Bronze, plate XV",
+    "fr": "Bronze, planche XV"
+   },
+   "path": [
+    {
+     "step": {
+      "ru": "Древность",
+      "en": "Antiquity",
+      "fr": "Antiquité"
+     },
+     "text": {
+      "ru": "Жрец Юпитера играет на длинной трубке.",
+      "en": "A priest of Jupiter plays a long pipe.",
+      "fr": "Un prêtre de Jupiter joue de la sarbacane, une longue flûte."
+     }
+    },
+    {
+     "step": {
+      "ru": "Находка",
+      "en": "The find",
+      "fr": "La trouvaille"
+     },
+     "text": {
+      "ru": "Рабочие копали в марсельском квартале Кюреттри и продали фигурку г-ну Жермену.",
+      "en": "Workmen were digging in the Curetteries quarter of Marseille and sold the figure to M. Germain.",
+      "fr": "Des ouvriers creusaient au quartier marseillais des Curetteries et vendirent la figurine à M. Germain."
+     }
+    },
+    {
+     "step": {
+      "ru": "Ошибка",
+      "en": "The mistake",
+      "fr": "L’erreur"
+     },
+     "text": {
+      "ru": "Жермен отослал её графу де Кайлюсу вместе с вещами из Алжира. Граф напечатал, что и жрец оттуда.",
+      "en": "Germain sent it to the Comte de Caylus together with things from Algiers. The Count printed that the priest was from there too.",
+      "fr": "Germain la remit au comte de Caylus avec des objets d’Alger. Le comte imprima que le prêtre en venait aussi."
+     }
+    },
+    {
+     "step": {
+      "ru": "1773 год",
+      "en": "1773",
+      "fr": "1773"
+     },
+     "text": {
+      "ru": "Гроссон требует жреца обратно, как семейное добро, которое отняли, и ставит его в свою книгу.",
+      "en": "Grosson claims the priest back, like family property that had been taken away, and puts him in his book.",
+      "fr": "Grosson réclame le prêtre comme un bien de famille qu’on aurait enlevé, et le place dans son livre."
+     }
+    }
+   ]
+  },
+  {
+   "id": "pl15-4",
+   "slug": "portret",
+   "img": "finds/portret.webp",
+   "name": {
+    "ru": "Портрет в могиле",
+    "en": "Portrait in a Grave",
+    "fr": "Un portrait dans la tombe"
+   },
+   "line": {
+    "ru": "Может быть, это возлюбленная",
+    "en": "Perhaps it is the woman he loved",
+    "fr": "C’est peut-être la femme aimée"
+   },
+   "meta": {
+    "ru": "Глина, таблица XV",
+    "en": "Clay, plate XV",
+    "fr": "Terre cuite, planche XV"
+   },
+   "path": [
+    {
+     "step": {
+      "ru": "Древность",
+      "en": "Antiquity",
+      "fr": "Antiquité"
+     },
+     "text": {
+      "ru": "Медальон размером с монету. Когда-то он был позолочен, золото осталось только в складках одежды.",
+      "en": "A medallion the size of a coin. It was once gilded, but gold remains only in the folds of the clothing.",
+      "fr": "Un médaillon grand comme une pièce de monnaie. Il était doré autrefois, il ne reste de l’or que dans les plis du vêtement."
+     }
+    },
+    {
+     "step": {
+      "ru": "Находка",
+      "en": "The find",
+      "fr": "La trouvaille"
+     },
+     "text": {
+      "ru": "Лежал в гробнице без надписи и украшений, на земле г-жи Кораль у цитадели.",
+      "en": "It lay in a tomb without inscription or ornament, on Mme Corail’s land near the citadel.",
+      "fr": "Il était dans un tombeau sans inscription ni ornement, sur le terrain de Mme Corail, près de la citadelle."
+     }
+    },
+    {
+     "step": {
+      "ru": "Догадки Гроссона",
+      "en": "Grosson’s guesses",
+      "fr": "Les idées de Grosson"
+     },
+     "text": {
+      "ru": "Может быть, это богиня Диана. Может быть, человек попросил похоронить его с портретом любимой. А может быть, такой знак носил раб, отпущенный на волю.",
+      "en": "Perhaps it is the goddess Diana. Perhaps a man asked to be buried with a portrait of the woman he loved. Or perhaps such a badge was worn by a slave who had been set free.",
+      "fr": "C’est peut-être la déesse Diane. Peut-être un homme a-t-il demandé à être enterré avec le portrait de celle qu’il aimait. Ou peut-être un esclave affranchi portait-il un tel insigne."
+     }
+    },
+    {
+     "step": {
+      "ru": "1773 год",
+      "en": "1773",
+      "fr": "1773"
+     },
+     "text": {
+      "ru": "Медальон у сына хозяйки. Гроссон благодарит его за то, что показал.",
+      "en": "The medallion belongs to the landowner’s son. Grosson thanks him for showing it.",
+      "fr": "Le médaillon est chez le fils de la propriétaire. Grosson le remercie de le lui avoir montré."
+     }
+    }
+   ]
+  },
+  {
+   "id": "pl20-3",
+   "slug": "kon",
+   "img": "finds/kon.webp",
+   "name": {
+    "ru": "Голова коня",
+    "en": "Horse’s Head",
+    "fr": "Tête de cheval"
+   },
+   "line": {
+    "ru": "Учёный граф не понял, зачем она",
+    "en": "A learned count did not understand what it was for",
+    "fr": "Un savant comte ne comprit pas à quoi elle servait"
+   },
+   "meta": {
+    "ru": "Бронза, таблица XX",
+    "en": "Bronze, plate XX",
+    "fr": "Bronze, planche XX"
+   },
+   "path": [
+    {
+     "step": {
+      "ru": "Древность",
+      "en": "Antiquity",
+      "fr": "Antiquité"
+     },
+     "text": {
+      "ru": "Маленькая конская голова. Внизу отверстия: её прибивали к палке.",
+      "en": "A small horse’s head. There are holes at the bottom: it was nailed to a stick.",
+      "fr": "Une petite tête de cheval. Il y a des trous en bas : on la clouait à un bâton."
+     }
+    },
+    {
+     "step": {
+      "ru": "Находка",
+      "en": "The find",
+      "fr": "La trouvaille"
+     },
+     "text": {
+      "ru": "Нашли в квартале Сен-Лу. Металл позеленел, но работа видна.",
+      "en": "It was found in the Saint-Loup quarter. The metal has turned green, but the workmanship can be seen.",
+      "fr": "Elle fut trouvée au quartier de Saint-Loup. Le métal a verdi, mais on voit encore le travail."
+     }
+    },
+    {
+     "step": {
+      "ru": "Спор",
+      "en": "The dispute",
+      "fr": "La dispute"
+     },
+     "text": {
+      "ru": "Граф де Кайлюс описал похожую и признался, что не знает, зачем она. Гроссон думает, что с таким жезлом бегали гонцы.",
+      "en": "The Comte de Caylus described a similar one and admitted he did not know what it was for. Grosson thinks messengers ran with such a staff.",
+      "fr": "Le comte de Caylus en décrivit une semblable et avoua ne pas en connaître l’usage. Grosson pense que les courriers portaient un tel bâton."
+     }
+    },
+    {
+     "step": {
+      "ru": "1773 год",
+      "en": "1773",
+      "fr": "1773"
+     },
+     "text": {
+      "ru": "Голова у г-на Мишеля.",
+      "en": "The head belongs to M. Michel.",
+      "fr": "La tête est chez M. Michel."
      }
     }
    ]
@@ -766,6 +1780,844 @@
       "ru": "Он много раз её срисовывал и слёз не нашёл. Для него это душа, которая спокойно плывёт в лодке Харона.",
       "en": "He drew it many times and found no tears. To him it is a soul calmly sailing in Charon’s boat.",
       "fr": "Il l’a dessinée plusieurs fois et n’a pas trouvé de larmes. Pour lui, c’est une âme qui vogue tranquillement dans la barque de Caron."
+     }
+    }
+   ]
+  },
+  {
+   "id": "pl32-7",
+   "slug": "leudem",
+   "img": "finds/leudem.webp",
+   "name": {
+    "ru": "Леудем, победитель",
+    "en": "Leudemus the Victor",
+    "fr": "Leudémus le vainqueur"
+   },
+   "line": {
+    "ru": "На урне записали, что он победил среди юношей",
+    "en": "The urn records that he won among the youths",
+    "fr": "L’urne dit qu’il fut vainqueur parmi les jeunes gens"
+   },
+   "meta": {
+    "ru": "Глина и медь, таблица XXXII",
+    "en": "Clay and copper, plate XXXII",
+    "fr": "Terre cuite et cuivre, planche XXXII"
+   },
+   "path": [
+    {
+     "step": {
+      "ru": "Древность",
+      "en": "Antiquity",
+      "fr": "Antiquité"
+     },
+     "text": {
+      "ru": "Урна с пеплом. На медной пластине по-гречески: Леудем, сын Дионисия, победил среди юношей и дважды был начальником гимнасия.",
+      "en": "An urn with ashes. On a copper plate, in Greek: Leudemus, son of Dionysius, won among the youths and was twice head of the gymnasium.",
+      "fr": "Une urne remplie de cendres. Sur une lame de cuivre, en grec : Leudémus, fils de Dionysius, fut vainqueur parmi les jeunes gens et deux fois chef du gymnase."
+     }
+    },
+    {
+     "step": {
+      "ru": "Находка",
+      "en": "The find",
+      "fr": "La trouvaille"
+     },
+     "text": {
+      "ru": "Её выкопали в конце XVI века, когда закладывали дом. Рядом были ещё две урны поменьше.",
+      "en": "It was dug up at the end of the 16th century, when a house was being founded. Two smaller urns were beside it.",
+      "fr": "On la déterra à la fin du XVIe siècle, en jetant les fondements d’une maison. Il y avait à côté deux autres urnes, un peu moins grandes."
+     }
+    },
+    {
+     "step": {
+      "ru": "1773 год",
+      "en": "1773",
+      "fr": "1773"
+     },
+     "text": {
+      "ru": "Гроссон ворчит: сегодня над такой надписью посмеялись бы. Причёски теперь на греческий манер, а греческих упражнений детям не позволят.",
+      "en": "Grosson grumbles: today people would laugh at such an inscription. Hair is now done in the Greek style, but children would not be allowed Greek exercises.",
+      "fr": "Grosson bougonne : aujourd’hui, on rirait d’une telle inscription. On se coiffe maintenant à la grecque, mais on ne permettrait pas aux enfants les exercices grecs."
+     }
+    }
+   ]
+  },
+  {
+   "id": "pl33-9",
+   "slug": "venok",
+   "img": "finds/venok.webp",
+   "name": {
+    "ru": "Лампа с дубовым венком",
+    "en": "Lamp with an Oak Wreath",
+    "fr": "La lampe à la couronne de chêne"
+   },
+   "line": {
+    "ru": "Такой венок давали за спасённую жизнь",
+    "en": "Such a wreath was given for saving a life",
+    "fr": "On donnait cette couronne pour une vie sauvée"
+   },
+   "meta": {
+    "ru": "Глина, таблица XXXIII",
+    "en": "Clay, plate XXXIII",
+    "fr": "Terre cuite, planche XXXIII"
+   },
+   "path": [
+    {
+     "step": {
+      "ru": "Древность",
+      "en": "Antiquity",
+      "fr": "Antiquité"
+     },
+     "text": {
+      "ru": "В Риме дубовый венок получал тот, кто спас гражданина в бою. На играх перед ним вставали даже сенаторы.",
+      "en": "In Rome, an oak wreath went to the man who saved a citizen in battle. At the games even senators stood up for him.",
+      "fr": "À Rome, la couronne de chêne revenait à celui qui avait sauvé un citoyen au combat. Aux jeux, même les sénateurs se levaient devant lui."
+     }
+    },
+    {
+     "step": {
+      "ru": "Находка",
+      "en": "The find",
+      "fr": "La trouvaille"
+     },
+     "text": {
+      "ru": "Лампу нашли в 1756 году на Шан-Майор, где раньше хоронили.",
+      "en": "The lamp was found in 1756 on the Champ-Major, where people were once buried.",
+      "fr": "La lampe fut trouvée en 1756 au Champ-Major, où l’on enterrait autrefois."
+     }
+    },
+    {
+     "step": {
+      "ru": "Догадка Гроссона",
+      "en": "Grosson’s guess",
+      "fr": "L’idée de Grosson"
+     },
+     "text": {
+      "ru": "Она горела на похоронах человека, который получил такой венок.",
+      "en": "It burned at the funeral of a man who had received such a wreath.",
+      "fr": "Elle brûla aux funérailles d’un homme qui avait reçu une telle couronne."
+     }
+    },
+    {
+     "step": {
+      "ru": "У графа",
+      "en": "With the Count",
+      "fr": "Chez le comte"
+     },
+     "text": {
+      "ru": "Лампа долго была у Гроссона, потом он уступил её графу де Кайлюсу.",
+      "en": "Grosson had the lamp for a long time, then gave it up to the Comte de Caylus.",
+      "fr": "La lampe resta longtemps chez Grosson, puis il la céda au comte de Caylus."
+     }
+    }
+   ]
+  },
+  {
+   "id": "pl29-4",
+   "slug": "lev",
+   "img": "finds/lev.webp",
+   "name": {
+    "ru": "Лампа со львом",
+    "en": "Lamp with a Lion",
+    "fr": "La lampe au lion"
+   },
+   "line": {
+    "ru": "Нашли в Марселе, а приписали чужому народу",
+    "en": "Found in Marseille, but credited to another people",
+    "fr": "Trouvée à Marseille, attribuée à un autre peuple"
+   },
+   "meta": {
+    "ru": "Глина, таблица XXIX",
+    "en": "Clay, plate XXIX",
+    "fr": "Terre cuite, planche XXIX"
+   },
+   "path": [
+    {
+     "step": {
+      "ru": "Древность",
+      "en": "Antiquity",
+      "fr": "Antiquité"
+     },
+     "text": {
+      "ru": "Лев был знаком Марселя. Гроссон думает, что мастера поэтому и ставили его на лампы.",
+      "en": "The lion was the emblem of Marseille. Grosson thinks that is why craftsmen put it on lamps.",
+      "fr": "Le lion était l’emblème de Marseille. Grosson pense que c’est pour cela que les artisans le mettaient sur les lampes."
+     }
+    },
+    {
+     "step": {
+      "ru": "Находка",
+      "en": "The find",
+      "fr": "La trouvaille"
+     },
+     "text": {
+      "ru": "Лампу нашли в квартале Кожевников. Г-н Барраль подарил её Гроссону по дружбе.",
+      "en": "The lamp was found in the Tanneries quarter. M. Barral gave it to Grosson out of friendship.",
+      "fr": "La lampe fut trouvée au quartier des Tanneries. M. Barral la donna à Grosson par amitié."
+     }
+    },
+    {
+     "step": {
+      "ru": "Ошибка",
+      "en": "The mistake",
+      "fr": "L’erreur"
+     },
+     "text": {
+      "ru": "Граф де Кайлюс похвалил лампу в своей книге, но приписал этрускам. Гроссон забыл рассказать ему, откуда она.",
+      "en": "The Comte de Caylus praised the lamp in his book but credited it to the Etruscans. Grosson had forgotten to tell him where it came from.",
+      "fr": "Le comte de Caylus loua la lampe dans son livre, mais l’attribua aux Étrusques. Grosson avait oublié de lui dire d’où elle venait."
+     }
+    },
+    {
+     "step": {
+      "ru": "1773 год",
+      "en": "1773",
+      "fr": "1773"
+     },
+     "text": {
+      "ru": "Он доказывает, что лампа марсельская, и просит прощения, что так долго говорит об одной лампе.",
+      "en": "He argues that the lamp is from Marseille, and asks forgiveness for talking so long about one lamp.",
+      "fr": "Il démontre que la lampe est marseillaise et demande pardon de parler si longtemps d’une seule lampe."
+     }
+    }
+   ]
+  },
+  {
+   "id": "pl29-1",
+   "slug": "osel",
+   "img": "finds/osel.webp",
+   "name": {
+    "ru": "Лампа с ослом",
+    "en": "Lamp with a Donkey",
+    "fr": "La lampe à l’âne"
+   },
+   "line": {
+    "ru": "Гроссон не стал искать в нём смысл",
+    "en": "Grosson did not look for a meaning in it",
+    "fr": "Grosson n’y a pas cherché de sens"
+   },
+   "meta": {
+    "ru": "Глина, таблица XXIX",
+    "en": "Clay, plate XXIX",
+    "fr": "Terre cuite, planche XXIX"
+   },
+   "path": [
+    {
+     "step": {
+      "ru": "Древность",
+      "en": "Antiquity",
+      "fr": "Antiquité"
+     },
+     "text": {
+      "ru": "Глиняная лампа. В середине на корточках сидит осёл.",
+      "en": "A clay lamp. In the middle a donkey sits on its haunches.",
+      "fr": "Une lampe de terre cuite. Au milieu, un âne accroupi."
+     }
+    },
+    {
+     "step": {
+      "ru": "Находка",
+      "en": "The find",
+      "fr": "La trouvaille"
+     },
+     "text": {
+      "ru": "Нашли на земле, которую занял Арсенал.",
+      "en": "It was found on land taken over by the Arsenal.",
+      "fr": "Elle fut trouvée dans les terrains occupés par l’Arsenal."
+     }
+    },
+    {
+     "step": {
+      "ru": "Что думал Гроссон",
+      "en": "What Grosson thought",
+      "fr": "Ce que pensait Grosson"
+     },
+     "text": {
+      "ru": "Объяснять осла не нужно. Так захотелось мастеру.",
+      "en": "The donkey needs no explaining. That is what the craftsman felt like doing.",
+      "fr": "Il est inutile d’expliquer l’âne. C’est un caprice de l’artiste."
+     }
+    }
+   ]
+  },
+  {
+   "id": "pl22-2",
+   "slug": "yulia",
+   "img": "finds/yulia.webp",
+   "name": {
+    "ru": "Юлия Квинтина",
+    "en": "Julia Quintina",
+    "fr": "Julia Quintina"
+   },
+   "line": {
+    "ru": "Мать похоронила дочь среди кентавров",
+    "en": "A mother buried her daughter among centaurs",
+    "fr": "Une mère enterra sa fille parmi les centaures"
+   },
+   "meta": {
+    "ru": "Белый мрамор, таблица XXII",
+    "en": "White marble, plate XXII",
+    "fr": "Marbre blanc, planche XXII"
+   },
+   "path": [
+    {
+     "step": {
+      "ru": "Древность",
+      "en": "Antiquity",
+      "fr": "Antiquité"
+     },
+     "text": {
+      "ru": "Надпись в медальоне: Юлии Квинтине, преблагочестивой дочери, от матери Коссутии Гиклы.",
+      "en": "The inscription in the medallion: to Julia Quintina, most devoted daughter, from her mother Cossutia Hycla.",
+      "fr": "L’inscription du médaillon : à Julia Quintina, fille très pieuse, sa mère Cossutia Hycla."
+     }
+    },
+    {
+     "step": {
+      "ru": "Странность",
+      "en": "An oddity",
+      "fr": "Une bizarrerie"
+     },
+     "text": {
+      "ru": "Вокруг кентавры, пленники и Победа, как на гробнице полководца. Гроссон не понимает, при чём тут женщина, и винит капризы заказчиков.",
+      "en": "Around it are centaurs, captives and Victory, as on a general’s tomb. Grosson does not understand what a woman has to do with this, and blames the whims of clients.",
+      "fr": "Autour, des centaures, des captifs et la Victoire, comme sur le tombeau d’un conquérant. Grosson ne comprend pas ce qu’une femme vient y faire, et accuse les caprices de ceux qui commandent."
+     }
+    },
+    {
+     "step": {
+      "ru": "Новая жизнь",
+      "en": "A new life",
+      "fr": "Une nouvelle vie"
+     },
+     "text": {
+      "ru": "В гробницу положили останки святого Морона.",
+      "en": "The remains of Saint Mauront were placed in the tomb.",
+      "fr": "On déposa dans le tombeau les restes de saint Mauront."
+     }
+    },
+    {
+     "step": {
+      "ru": "1773 год",
+      "en": "1773",
+      "fr": "1773"
+     },
+     "text": {
+      "ru": "Она стоит над его алтарём в нижней церкви Сен-Виктора.",
+      "en": "It stands above his altar in the lower church of Saint-Victor.",
+      "fr": "Il est au-dessus de son autel, dans l’église inférieure de Saint-Victor."
+     }
+    }
+   ]
+  },
+  {
+   "id": "pl36-1",
+   "slug": "podval",
+   "img": "finds/podval.webp",
+   "name": {
+    "ru": "Подвалы под аббатством",
+    "en": "Cellars under the Abbey",
+    "fr": "Les caves sous l’abbaye"
+   },
+   "line": {
+    "ru": "Говорили, что отсюда есть ход под городом",
+    "en": "People said a passage ran from here under the city",
+    "fr": "On disait qu’un passage partait d’ici sous la ville"
+   },
+   "meta": {
+    "ru": "План, таблица XXXVI",
+    "en": "Plan, plate XXXVI",
+    "fr": "Plan, planche XXXVI"
+   },
+   "path": [
+    {
+     "step": {
+      "ru": "Древность",
+      "en": "Antiquity",
+      "fr": "Antiquité"
+     },
+     "text": {
+      "ru": "Семь каменных залов под площадью Ланш. Гроссон думает, что здесь были бани и склады арсенала.",
+      "en": "Seven stone halls under the Place de Lenche. Grosson thinks there were baths and arsenal stores here.",
+      "fr": "Sept salles de pierre sous la place de Lenche. Grosson pense qu’il y avait ici des bains et les magasins de l’arsenal."
+     }
+    },
+    {
+     "step": {
+      "ru": "Предание",
+      "en": "The tradition",
+      "fr": "La tradition"
+     },
+     "text": {
+      "ru": "Одну комнатку называли темницей святого Лазаря. Ещё говорили, что отсюда есть подземный ход до самого Сен-Виктора.",
+      "en": "One small room was called the prison of Saint Lazarus. It was also said that an underground passage led from here all the way to Saint-Victor.",
+      "fr": "On appelait une petite pièce la prison de saint Lazare. On disait aussi qu’un souterrain menait d’ici jusqu’à Saint-Victor."
+     }
+    },
+    {
+     "step": {
+      "ru": "Проверка",
+      "en": "The test",
+      "fr": "La vérification"
+     },
+     "text": {
+      "ru": "Гроссон прикинул путь: ход упёрся бы в порт, где стоит морская вода. А пещера в Сен-Викторе кончается скалой через несколько шагов.",
+      "en": "Grosson worked out the route: the passage would run into the port, where there is sea water. And the cave at Saint-Victor ends in rock after a few steps.",
+      "fr": "Grosson a suivi le tracé : le passage aurait buté sur le port, rempli par la mer. Et la caverne de Saint-Victor est fermée par le roc au bout de quelques pas."
+     }
+    },
+    {
+     "step": {
+      "ru": "1773 год",
+      "en": "1773",
+      "fr": "1773"
+     },
+     "text": {
+      "ru": "Аббатиса пустила его в подвалы, а друг-архитектор снял этот план.",
+      "en": "The abbess let him into the cellars, and an architect friend drew this plan.",
+      "fr": "L’abbesse lui ouvrit les caves, et un ami architecte leva ce plan."
+     }
+    }
+   ]
+  },
+  {
+   "id": "pl23-2",
+   "slug": "kolonna",
+   "img": "finds/kolonna.webp",
+   "name": {
+    "ru": "Колонна в огороде",
+    "en": "Column in a Kitchen Garden",
+    "fr": "La colonne du potager"
+   },
+   "line": {
+    "ru": "Приезжий объявил, что открыл её",
+    "en": "A visitor announced that he had discovered it",
+    "fr": "Un visiteur annonça qu’il l’avait découverte"
+   },
+   "meta": {
+    "ru": "Камень, таблица XXIII",
+    "en": "Stone, plate XXIII",
+    "fr": "Pierre, planche XXIII"
+   },
+   "path": [
+    {
+     "step": {
+      "ru": "Древность",
+      "en": "Antiquity",
+      "fr": "Antiquité"
+     },
+     "text": {
+      "ru": "Высокая колонна. Гроссон думает, что она стояла в старинной крещальне, а ту собрали из обломков храма Дианы.",
+      "en": "A tall column. Grosson thinks it stood in an old baptistery, which had been put together from the ruins of the temple of Diana.",
+      "fr": "Une haute colonne. Grosson pense qu’elle se trouvait dans un ancien baptistère, construit avec les débris du temple de Diane."
+     }
+    },
+    {
+     "step": {
+      "ru": "Открытие",
+      "en": "The discovery",
+      "fr": "La découverte"
+     },
+     "text": {
+      "ru": "Художник Клериссо написал в городской газете, что нашёл часть самого храма Дианы.",
+      "en": "The artist Clérisseau wrote in the city paper that he had found part of the temple of Diana itself.",
+      "fr": "L’artiste Clérisseau écrivit dans le journal de la ville qu’il avait trouvé une partie du temple de Diane lui-même."
+     }
+    },
+    {
+     "step": {
+      "ru": "Ответ Гроссона",
+      "en": "Grosson’s reply",
+      "fr": "La réponse de Grosson"
+     },
+     "text": {
+      "ru": "Об этих развалинах знали все образованные горожане, и Рюффи писал о них раньше. Почитал бы историю города, не стал бы объявлять.",
+      "en": "All educated townspeople knew of these ruins, and Ruffi had written about them earlier. Had he read the history of the city, he would not have made the announcement.",
+      "fr": "Tous les citoyens instruits connaissaient ces ruines, et Ruffi en avait parlé avant lui. S’il avait lu l’histoire de la ville, il ne l’aurait pas annoncé."
+     }
+    },
+    {
+     "step": {
+      "ru": "1773 год",
+      "en": "1773",
+      "fr": "1773"
+     },
+     "text": {
+      "ru": "Колонна стоит в огороде при соборе.",
+      "en": "The column stands in a kitchen garden by the cathedral.",
+      "fr": "La colonne est dans un jardin potager près de la cathédrale."
+     }
+    }
+   ]
+  },
+  {
+   "id": "pl31-2",
+   "slug": "chasha",
+   "img": "finds/chasha.webp",
+   "name": {
+    "ru": "Чаша с двумя носиками",
+    "en": "Bowl with Two Spouts",
+    "fr": "La patère à deux becs"
+   },
+   "line": {
+    "ru": "Гроссон ошибся и сам это напечатал",
+    "en": "Grosson was wrong and printed it himself",
+    "fr": "Grosson s’est trompé et l’a imprimé lui-même"
+   },
+   "meta": {
+    "ru": "Глина, таблица XXXI",
+    "en": "Clay, plate XXXI",
+    "fr": "Terre cuite, planche XXXI"
+   },
+   "path": [
+    {
+     "step": {
+      "ru": "Древность",
+      "en": "Antiquity",
+      "fr": "Antiquité"
+     },
+     "text": {
+      "ru": "Из такой чаши лили на могилу вино, молоко или кровь жертв.",
+      "en": "From a bowl like this, wine, milk or the blood of victims was poured on a grave.",
+      "fr": "Avec une telle patère, on versait sur la tombe du vin, du lait ou le sang des victimes."
+     }
+    },
+    {
+     "step": {
+      "ru": "Находка",
+      "en": "The find",
+      "fr": "La trouvaille"
+     },
+     "text": {
+      "ru": "Нашли у Сен-Виктора, когда строили площадь перед церковью.",
+      "en": "It was found at Saint-Victor when the square in front of the church was being built.",
+      "fr": "Elle fut trouvée à Saint-Victor, quand on construisait la place devant l’église."
+     }
+    },
+    {
+     "step": {
+      "ru": "Догадка Гроссона",
+      "en": "Grosson’s guess",
+      "fr": "L’idée de Grosson"
+     },
+     "text": {
+      "ru": "Он просмотрел все книги о древностях, нашёл только одну похожую, тоже из Марселя, и решил, что такие чаши делали лишь здесь.",
+      "en": "He looked through all the books on antiquities, found only one like it, also from Marseille, and decided that such bowls were made only here.",
+      "fr": "Il parcourut tous les livres d’antiquités, n’en trouva qu’une semblable, elle aussi de Marseille, et conclut qu’on n’en faisait qu’ici."
+     }
+    },
+    {
+     "step": {
+      "ru": "Поправка",
+      "en": "The correction",
+      "fr": "La correction"
+     },
+     "text": {
+      "ru": "Потом ему прислали точно такую же с Мальты. В сноске он пишет, что ошибался.",
+      "en": "Then he was sent one exactly like it from Malta. In a footnote he writes that he was mistaken.",
+      "fr": "Puis on lui en envoya une toute pareille de Malte. Il écrit dans une note qu’il se trompait."
+     }
+    }
+   ]
+  },
+  {
+   "id": "pl29-8",
+   "slug": "pechat",
+   "img": "finds/pechat.webp",
+   "name": {
+    "ru": "Печать Марка Коссутия",
+    "en": "Seal of Marcus Cossutius",
+    "fr": "Le sceau de Marcus Cossutius"
+   },
+   "line": {
+    "ru": "Буквы наоборот, чтобы читался оттиск",
+    "en": "The letters are reversed so that the imprint can be read",
+    "fr": "Les lettres sont à l’envers pour que l’empreinte se lise"
+   },
+   "meta": {
+    "ru": "Бронза, таблица XXIX",
+    "en": "Bronze, plate XXIX",
+    "fr": "Bronze, planche XXIX"
+   },
+   "path": [
+    {
+     "step": {
+      "ru": "Древность",
+      "en": "Antiquity",
+      "fr": "Antiquité"
+     },
+     "text": {
+      "ru": "Печать Марка Коссутия Хресима. Гроссон думает, что имя Хресим греческое, а Коссутием он стал по имени покровителя.",
+      "en": "The seal of Marcus Cossutius Chresimus. Grosson thinks the name Chresimus is Greek, and that he became Cossutius after his patron.",
+      "fr": "Le sceau de Marcus Cossutius Chresimus. Grosson pense que le nom de Chresimus est grec, et que celui de Cossutius lui vint de son patron."
+     }
+    },
+    {
+     "step": {
+      "ru": "Зачем печать",
+      "en": "What a seal was for",
+      "fr": "À quoi servait un sceau"
+     },
+     "text": {
+      "ru": "Ею скрепляли договоры и завещания. Мать Цицерона запечатывала даже пустые кувшины.",
+      "en": "It was used to seal contracts and wills. Cicero’s mother sealed even empty jugs.",
+      "fr": "On en scellait les contrats et les testaments. La mère de Cicéron cachetait jusqu’aux cruches vides."
+     }
+    },
+    {
+     "step": {
+      "ru": "1773 год",
+      "en": "1773",
+      "fr": "1773"
+     },
+     "text": {
+      "ru": "Печать у г-на Гравье.",
+      "en": "The seal belongs to M. Gravier.",
+      "fr": "Le sceau est chez M. Gravier."
+     }
+    }
+   ]
+  },
+  {
+   "id": "pl30-5",
+   "slug": "slezy",
+   "img": "finds/slezy.webp",
+   "name": {
+    "ru": "Склянка для слёз",
+    "en": "Tear Bottle",
+    "fr": "La fiole à larmes"
+   },
+   "line": {
+    "ru": "Плакать нанимали чужих людей",
+    "en": "Strangers were hired to weep",
+    "fr": "On louait des étrangers pour pleurer"
+   },
+   "meta": {
+    "ru": "Стекло, таблица XXX",
+    "en": "Glass, plate XXX",
+    "fr": "Verre, planche XXX"
+   },
+   "path": [
+    {
+     "step": {
+      "ru": "Древность",
+      "en": "Antiquity",
+      "fr": "Antiquité"
+     },
+     "text": {
+      "ru": "Гроссон рассказывает так: на похороны звали плакальщиков, их слёзы собирали в склянку и клали в могилу.",
+      "en": "Grosson tells it this way: mourners were called to a funeral, their tears were collected in a small bottle and placed in the grave.",
+      "fr": "Grosson le raconte ainsi : on appelait des pleureurs aux funérailles, on recueillait leurs larmes dans une petite bouteille et on la mettait dans la tombe."
+     }
+    },
+    {
+     "step": {
+      "ru": "Находка",
+      "en": "The find",
+      "fr": "La trouvaille"
+     },
+     "text": {
+      "ru": "Когда строили площадь Сен-Виктор, сняли слой земли и открыли множество гробниц. Все любители древностей набрали себе таких склянок.",
+      "en": "When the Place Saint-Victor was being built, a layer of earth was removed and many tombs were uncovered. All the lovers of antiquities helped themselves to such bottles.",
+      "fr": "En construisant la place Saint-Victor, on enleva une couche de terre et on découvrit quantité de tombeaux. Tous les curieux se pourvurent de ces fioles."
+     }
+    },
+    {
+     "step": {
+      "ru": "Спор",
+      "en": "The dispute",
+      "fr": "La dispute"
+     },
+     "text": {
+      "ru": "Римский автор уверял, что в Марселе по умершим не плачут. Гроссон возражает: тогда откуда столько склянок?",
+      "en": "A Roman author claimed that in Marseille they do not weep for the dead. Grosson objects: then where do so many bottles come from?",
+      "fr": "Un auteur romain assurait qu’à Marseille on ne pleurait pas les morts. Grosson objecte : d’où viennent alors tant de fioles ?"
+     }
+    },
+    {
+     "step": {
+      "ru": "У Гроссона",
+      "en": "At Grosson’s",
+      "fr": "Chez Grosson"
+     },
+     "text": {
+      "ru": "Их у него было до двенадцати.",
+      "en": "He had as many as twelve of them.",
+      "fr": "Il en a eu jusqu’à douze."
+     }
+    }
+   ]
+  },
+  {
+   "id": "pl12-1",
+   "slug": "mat",
+   "img": "finds/mat.webp",
+   "name": {
+    "ru": "Последние слова матери",
+    "en": "A Mother’s Last Words",
+    "fr": "Les dernières paroles d’une mère"
+   },
+   "line": {
+    "ru": "Она просит позаботиться о детях",
+    "en": "She asks that her children be cared for",
+    "fr": "Elle demande qu’on prenne soin de ses enfants"
+   },
+   "meta": {
+    "ru": "Мрамор, таблица XII",
+    "en": "Marble, plate XII",
+    "fr": "Marbre, planche XII"
+   },
+   "path": [
+    {
+     "step": {
+      "ru": "Древность",
+      "en": "Antiquity",
+      "fr": "Antiquité"
+     },
+     "text": {
+      "ru": "Гроссон видит здесь прощание. Женщина умирает и просит служанку заботиться о её детях, а детям велит её слушаться.",
+      "en": "Grosson sees a farewell here. A woman is dying and asks a servant to care for her children, and tells the children to obey her.",
+      "fr": "Grosson voit ici un adieu. Une femme meurt et prie une servante de prendre soin de ses enfants, et dit aux enfants de l’écouter."
+     }
+    },
+    {
+     "step": {
+      "ru": "Находка",
+      "en": "The find",
+      "fr": "La trouvaille"
+     },
+     "text": {
+      "ru": "Обломок нашли на старом кладбище у аббатства Сен-Виктор.",
+      "en": "The fragment was found in the old cemetery by the Abbey of Saint-Victor.",
+      "fr": "Le fragment fut trouvé dans l’ancien cimetière, près de l’abbaye Saint-Victor."
+     }
+    },
+    {
+     "step": {
+      "ru": "1773 год",
+      "en": "1773",
+      "fr": "1773"
+     },
+     "text": {
+      "ru": "Он вделан в стену аббатства. Гроссон относит его к лучшим временам марсельского искусства.",
+      "en": "It is set into the wall of the abbey. Grosson places it in the best days of the art of Marseille.",
+      "fr": "Il est encastré dans le mur de l’abbaye. Grosson le rapporte aux plus beaux temps de l’art marseillais."
+     }
+    }
+   ]
+  },
+  {
+   "id": "pl27-2",
+   "slug": "umyvalnik",
+   "img": "finds/umyvalnik.webp",
+   "name": {
+    "ru": "Гробница, которой нет",
+    "en": "The Tomb That Is Gone",
+    "fr": "Le tombeau qui n’existe plus"
+   },
+   "line": {
+    "ru": "Служила умывальником и пропала",
+    "en": "It served as a washbasin and disappeared",
+    "fr": "Il servit de lave-mains et disparut"
+   },
+   "meta": {
+    "ru": "Белый мрамор, таблица XXVII",
+    "en": "White marble, plate XXVII",
+    "fr": "Marbre blanc, planche XXVII"
+   },
+   "path": [
+    {
+     "step": {
+      "ru": "Древность",
+      "en": "Antiquity",
+      "fr": "Antiquité"
+     },
+     "text": {
+      "ru": "Римская гробница из белого мрамора. Имени на ней нет.",
+      "en": "A Roman tomb of white marble. There is no name on it.",
+      "fr": "Un tombeau romain en marbre blanc. Il ne porte pas de nom."
+     }
+    },
+    {
+     "step": {
+      "ru": "Новая жизнь",
+      "en": "A new life",
+      "fr": "Une nouvelle vie"
+     },
+     "text": {
+      "ru": "Её перенесли в ризницу церкви Обсерванс, где она, вероятно, служила умывальником.",
+      "en": "It was moved to the sacristy of the church of the Observance, where it probably served as a washbasin.",
+      "fr": "On le transporta dans la sacristie de l’église de l’Observance, où il servit probablement de lave-mains."
+     }
+    },
+    {
+     "step": {
+      "ru": "1773 год",
+      "en": "1773",
+      "fr": "1773"
+     },
+     "text": {
+      "ru": "Гробницы давно нет. Гроссон пишет с горечью: похоже, будто старались уничтожить всё, чем город мог бы гордиться.",
+      "en": "The tomb is long gone. Grosson writes bitterly: it looks as if people had tried to destroy everything the city could be proud of.",
+      "fr": "Le tombeau n’existe plus depuis longtemps. Grosson écrit avec amertume : il semble qu’on se soit attaché à faire disparaître tout ce dont la ville pouvait être fière."
+     }
+    }
+   ]
+  },
+  {
+   "id": "pl30-2",
+   "slug": "klyuch",
+   "img": "finds/klyuch.webp",
+   "name": {
+    "ru": "Старый ключ",
+    "en": "Old Key",
+    "fr": "La vieille clef"
+   },
+   "line": {
+    "ru": "Гроссон предупредил, что он скучный",
+    "en": "Grosson warned that it is dull",
+    "fr": "Grosson a prévenu qu’elle était ennuyeuse"
+   },
+   "meta": {
+    "ru": "Таблица XXX",
+    "en": "Plate XXX",
+    "fr": "Planche XXX"
+   },
+   "path": [
+    {
+     "step": {
+      "ru": "Древность",
+      "en": "Antiquity",
+      "fr": "Antiquité"
+     },
+     "text": {
+      "ru": "Почти все ключи, найденные в Марселе, такие. Видимо, ими двигали простой засов.",
+      "en": "Almost all the keys found in Marseille are like this. It seems they moved a simple latch.",
+      "fr": "Presque toutes les clefs trouvées à Marseille sont ainsi. Elles faisaient mouvoir, semble-t-il, un simple loquet."
+     }
+    },
+    {
+     "step": {
+      "ru": "Честно",
+      "en": "Honestly",
+      "fr": "Honnêtement"
+     },
+     "text": {
+      "ru": "Гроссон пишет, что такая вещь может вызвать у читателя одно равнодушие. Но мелочь порой ведёт к полезным открытиям.",
+      "en": "Grosson writes that such a thing may leave the reader merely indifferent. But a trifle sometimes leads to useful discoveries.",
+      "fr": "Grosson écrit qu’une telle chose peut ne laisser au lecteur que de l’indifférence. Mais un petit détail conduit parfois à des découvertes utiles."
+     }
+    },
+    {
+     "step": {
+      "ru": "1773 год",
+      "en": "1773",
+      "fr": "1773"
+     },
+     "text": {
+      "ru": "У него несколько таких ключей. На Востоке, говорят путешественники, двери так запирают до сих пор.",
+      "en": "He has several such keys. In the East, travelers say, doors are still locked this way.",
+      "fr": "Il a plusieurs clefs de ce genre. En Orient, disent les voyageurs, on ferme encore ainsi les portes."
      }
     }
    ]

@@ -9,7 +9,7 @@
   // у iOS Safari он относится к записи истории, и новая запись снова «auto».
   function ensureManual(){ try{ if(history.scrollRestoration !== "manual") history.scrollRestoration = "manual"; }catch(e){} }
   ensureManual();
-  var APP_VER = "305";
+  var APP_VER = "306";
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*$/, "") : "./";
   var root = document.getElementById("iconologie");
@@ -187,7 +187,7 @@
     var b = p.slug && books[p.slug], v = p.view, r = "", tab = "";
     if(p.motifs || !p.slug) return {shell:"lib", row: p.motifs ? (p.mid ? "mid" : "mcat") : "", tab:""};
     if(!b || !b.meta) return {shell:p.slug, row:"?", tab:""};
-    if(isGro(b)){ r = v && v !== "finds" && v !== "about" ? v : ""; tab = v === "finds" ? "finds" : v === "about" || v === "text" ? "about" : ""; }
+    if(isGro(b)){ r = v && v !== "finds" && v !== "about" ? v : ""; tab = v === "finds" || v === "plates" || v === "plate" || p.id ? "finds" : v === "about" || v === "text" ? "about" : ""; }
     else if(isRpLayout(b)){ r = v === "list" ? "list" : v === "preface" ? "pref" : p.id && b.byId[p.id] ? "item" : ""; tab = r === "item" ? (isAud(b) ? "plates" : "list") : v||""; }
     else { r = v === "chapter" || v === "tavola" || v === "names" && !p.name ? v : ""; tab = v === "chapter" ? "text" : v === "plate" ? "plates" : v === "tavola" ? "index" : v||""; }
     return {shell:p.slug, row:r, tab: tab ? hrefFor(b, tab) : ""};
@@ -866,6 +866,12 @@
     gfTabSub:     {ru:"Древние вещи и люди, которые на них натыкались", en:"Ancient things and the people who came upon them", fr:"Des choses antiques et les gens qui sont tombés dessus"},
     gfH1:         {ru:"Что находили в земле Марселя", en:"What they found in the ground of Marseille", fr:"Ce qu’on trouvait dans la terre de Marseille"},
     gfLead:       {ru:"Древние вещи и люди, которые на них натыкались. По книге Гроссона, 1773 год.", en:"Ancient things and the people who came upon them. From Grosson’s book, 1773.", fr:"Des choses antiques et les gens qui sont tombés dessus. D’après le livre de Grosson, 1773."},
+    gfRest:       {ru:"Остальное в книге", en:"The rest of the book", fr:"Le reste du livre"},
+    gfCoins:      {ru:"Монеты и медали", en:"Coins and medals", fr:"Monnaies et médailles"},
+    gfInscr:      {ru:"Надписи", en:"Inscriptions", fr:"Inscriptions"},
+    gfAllPl:      {ru:"Все таблицы", en:"All plates", fr:"Toutes les planches"},
+    gfPlN:        {ru:"{n} таблиц", en:"{n} plates", fr:"{n} planches"},
+    gfAllSub:     {ru:"{m} предметов на {n} таблицах", en:"{m} objects on {n} plates", fr:"{m} objets sur {n} planches"},
     gfWrites:     {ru:"Что пишет Гроссон", en:"What Grosson writes", fr:"Ce qu’écrit Grosson"},
     gfMore:       {ru:"Читать полностью", en:"Read in full", fr:"Lire en entier"},
     gfAbout:      {ru:"О книге", en:"About", fr:"Le livre"},
@@ -873,7 +879,7 @@
     gfAboutSub:   {ru:"Гроссон и его Марсель, 1773 год", en:"Grosson and his Marseille, 1773", fr:"Grosson et son Marseille, 1773"},
     gfPreface:    {ru:"Предисловие Гроссона", en:"Grosson’s preface", fr:"La préface de Grosson"},
     // абзацы через \n
-    gfAboutTxt:   {ru:"В 1773 году марселец Жан-Батист Бернар Гроссон издал описание древностей своего города. Он записывал, что нашли, где, кто это подобрал и у кого вещь стоит теперь.\nДля него это уже была глубокая старина. Для нас старина и он сам, и его соседи. Рыбаки тянут сети, рабочие роют подвал, и вдруг оттуда выходит Рим.\nМногого он не знал и честно гадал. Поэтому рядом с находкой стоит его догадка, а не точный ответ.\nЗа гравюры платили сами марсельцы. На многих листах внизу подписано, на чьи деньги сделана картинка.",
+    gfAboutTxt:   {ru:"В 1773 году марселец Жан-Батист-Бернар Гроссон издал описание древностей своего города. Он записывал, что нашли, где, кто это подобрал и у кого вещь стоит теперь.\nДля него это уже была глубокая старина. Для нас старина и он сам, и его соседи. Рыбаки тянут сети, рабочие роют подвал, и вдруг оттуда выходит Рим.\nМногого он не знал и честно гадал. Поэтому рядом с находкой стоит его догадка, а не точный ответ.\nЗа гравюры платили сами марсельцы. На многих листах внизу подписано, на чьи деньги сделана картинка.",
       en:"In 1773 Jean-Baptiste-Bernard Grosson of Marseille published a description of the antiquities of his city. He wrote down what was found, where, who picked it up and who has it now.\nFor him this was already the distant past. For us, he and his neighbors are the past too. Fishermen haul in their nets, workmen dig a cellar, and suddenly out comes Rome.\nThere was much he did not know, and he guessed honestly. So beside each find stands his guess, not an exact answer.\nThe people of Marseille paid for the engravings themselves. Many plates are signed at the bottom with the name of whoever paid for the picture.",
       fr:"En 1773, le Marseillais Jean-Baptiste-Bernard Grosson publia une description des antiquités de sa ville. Il notait ce qu’on avait trouvé, où, qui l’avait ramassé et chez qui la chose se trouve maintenant.\nPour lui, c’était déjà un passé lointain. Pour nous, lui et ses voisins le sont aussi. Des pêcheurs tirent leurs filets, des ouvriers creusent une cave, et soudain Rome en sort.\nIl ignorait beaucoup de choses et cherchait honnêtement à deviner. À côté de la trouvaille, il y a donc son idée, et non une réponse exacte.\nLes Marseillais ont payé eux-mêmes les gravures. Au bas de nombreuses planches, on lit aux frais de qui l’image a été faite."},
     grNoRes:      {ru:"Ничего не найдено.", en:"Nothing found.", fr:"Aucun résultat."},
@@ -1687,6 +1693,7 @@
     if((slug==="iconologie" || slug==="alciato" || slug==="ripa1603") && rest[0]==="list") return {slug:slug, view:"list"};
     if(slug==="audran" && rest[0]==="preface") return {slug:slug, view:"preface"};
     if(slug==="grosson" && rest[0]==="items") return {slug:slug, view:"items"};
+    if(slug==="grosson" && rest[0]==="plates") return {slug:slug, view:"plates", part:/^([1-5]|all)$/.test(rest[1]) ? rest[1] : ""};
     if(slug==="grosson" && rest[0]==="finds") return {slug:slug, view:"finds", find:rest[1]};
     if(rest[0]==="about") return {slug:slug, view:"about"};
     if(rest[0]==="home") return {slug:slug, view:"home", tab:rest[1]};
@@ -3639,20 +3646,35 @@
     holdAt(gen, ty); hardScrollTo(ty);
   }
 
-  function renderGroPlates(book){
+  // плотные колонки: следующая плитка — в самую короткую колонку; последние пять — иначе, если низ от этого заметно ровнее. h — высоты в долях ширины колонки
+  function groCols(h, n){
+    var H = [], out = [], m = Math.max(0, h.length-5), i, best = null; while(H.length < n) H.push(0);
+    for(i = 0; i < m; i++){ var c = H.indexOf(Math.min.apply(null, H)); H[c] += h[i]; out.push(c); }
+    (function tail(k, H, a){
+      if(k === h.length){ var d = Math.max.apply(null, H) - Math.min.apply(null, H); if(!best || d < best.d - .3) best = {d:d, a:a}; return; }
+      H.map(function(x, c){ return [x, c]; }).sort(function(x, y){ return x[0]-y[0] || x[1]-y[1]; }).forEach(function(q){ var c = q[1], H2 = H.slice(); H2[c] += h[k]; tail(k+1, H2, a.concat(c)); });
+    })(m, H, []);
+    return out.concat(best.a);
+  }
+  // «Таблицы»: #/grosson/plates (часть — как выбрана в шторке), #/grosson/plates/1…5 и /all — сразу нужная часть. Входы в них — в конце «Находок»
+  function renderGroPlates(book, part){
     var gen = renderGen, keepPos = (langKeep && langKeep.hash === location.hash) ? langKeep : null, rbSheets = [];
     restoreState(book.slug);
-    var G = groPlates(book), parts = book.meta.parts || [];
+    if(part){ state.filter = part; keep(book.slug); }
+    var G = groPlates(book), parts = book.meta.parts || [], wide = window.matchMedia("(min-width:801px)");
     if(!/^[1-5]$/.test(state.filter)) state.filter = "all";
     function partLbl(){ return (state.filter==="all" ? t("rpPartAll") : partLabel(book, +state.filter))+" ▾"; }
     function gridHtml(){
       return parts.filter(function(pt){ return state.filter==="all" || String(pt.n)===state.filter; }).map(function(pt){
         var pls = G.list.filter(function(p){ return p.part===pt.n; }); if(!pls.length) return "";
-        return '<h2 class="ic-pl-h" data-part="'+pt.n+'">'+esc(partLabel(book, pt.n))+'</h2><ul class="ic-gal ic-gal-grid">'+pls.map(function(p){
-          var o = p.objs[0], src = o.img && o.img[0] ? BASE+"books/"+book.slug+"/img/"+o.img[0] : "", th = p.meta && p.meta.thumb;
-          return '<li><a class="ic-gal-item" href="'+esc(hrefFor(book,"plate/"+p.n))+'" data-plate="'+esc(p.n)+'" data-anchor="t'+esc(p.n)+'"><span class="ic-gal-img ic-rp-gimg">'+(src ? '<img loading="lazy" decoding="async" src="'+esc(src)+'"'+(th ? ' width="'+th[0]+'" height="'+th[1]+'"' : "")+' alt="">' : "")+'</span>'+
+        var n = wide.matches ? 3 : 2, C = [], at = groCols(pls.map(function(p){ var th = p.meta && p.meta.thumb; return (th ? th[1]/th[0] : 1) + (n === 3 ? .4 : .5); }), n);
+        while(C.length < n) C.push("");
+        pls.forEach(function(p, k){
+          var o = p.objs[0], src = o.img && o.img[0] ? BASE+"books/"+book.slug+"/img/"+o.img[0] : "", th = p.meta && p.meta.thumb, c = at[k];
+          C[c] += '<li><a class="ic-gal-item" href="'+esc(hrefFor(book,"plate/"+p.n))+'" data-plate="'+esc(p.n)+'" data-anchor="t'+esc(p.n)+'"><span class="ic-gal-img ic-rp-gimg">'+(src ? '<img loading="lazy" decoding="async" src="'+esc(src)+'"'+(th ? ' width="'+th[0]+'" height="'+th[1]+'"' : "")+' alt="">' : "")+'</span>'+
             '<span class="ic-gal-cap">'+esc(groPlateTitle(p))+'<small class="ic-gal-pg">'+esc(t("pageAbbr"))+' '+esc(o.page||"")+'</small></span></a></li>';
-        }).join("")+'</ul>';
+        });
+        return '<h2 class="ic-pl-h" data-part="'+pt.n+'">'+esc(partLabel(book, pt.n))+'</h2><div class="ic-gro-cols">'+C.map(function(c){ return c ? '<ul class="ic-gal ic-gal-grid">'+c+'</ul>' : '<div></div>'; }).join("")+'</div>';
       }).join("");
     }
     var rbar = '<div class="ic-rbar-row">'+
@@ -3663,7 +3685,7 @@
           [["all", t("rpPartAll")]].concat(parts.map(function(pt){ return [String(pt.n), partLabel(book, pt.n)]; })).map(function(x){
             return '<button type="button" class="ic-tv-typerow" data-f="'+x[0]+'" aria-pressed="'+(state.filter===x[0])+'"><span>'+esc(x[1])+'</span></button>'; }).join("")+
         '</div>');
-    root.innerHTML = ripaShell(book, "plates", rbar, null)+
+    root.innerHTML = ripaShell(book, "finds", rbar, RIPA_CTX, hrefFor(book,"finds"))+
       '<div class="ic-ch-outer"><div class="ic-wrap ic-rp ic-rp-gro"><header class="ic-head ic-rp-head"><h1 class="ic-h-fr ic-rp-h1">'+esc(t("audTables"))+'</h1></header>'+
         '<div class="ic-gro-grid">'+gridHtml()+'</div></div></div>';
     ripaBind(book, gen, rbSheets);
@@ -3673,6 +3695,9 @@
     partEl.querySelector(".ic-tv-typelist").addEventListener("click", function(e){
       var b = e.target.closest("[data-f]"); if(!b) return;
       state.filter = b.getAttribute("data-f"); keep(book.slug);
+      // адрес — всегда выбранной части; «назад» остаётся тем же
+      var h = hrefFor(book, "plates/"+state.filter); if(ctxActiveFor(RIPA_CTX)) chCtx = {hash:h, type:"ripa", label:""};
+      try{ history.replaceState(history.state, "", h); }catch(err){}
       grid.innerHTML = gridHtml();
       partBtn.classList.toggle("ic-rbar-on", state.filter!=="all");
       partBtn.querySelector(".ic-rbar-sort-label").textContent = partLbl();
@@ -3683,6 +3708,9 @@
       var a = e.target.closest(".ic-gal-item");
       if(a && !e.metaKey && !e.ctrlKey && !e.shiftKey && e.button===0){ e.preventDefault(); groOpen(book, a.getAttribute("data-plate"), "", ""); }
     });
+    wide.addEventListener("change", function ch(){ if(gen !== renderGen){ wide.removeEventListener("change", ch); return; } grid.innerHTML = gridHtml(); });
+    // открыли по прямому адресу: «назад» ведёт в конец «Находок», ко входам
+    root.querySelector('[data-rb="back"]').addEventListener("click", function(){ if(this.getAttribute("data-active") !== "1" && cameFromHash !== hrefFor(book,"finds")) groFeedEnd = true; }, true);
     state.scroll = 0;
     if(keepPos) restoreBlockPos(keepPos, gen); else restoreOrTop(gen);
     installBookHide({isActive:function(){ return gen===renderGen; }, suppress:function(){ return rbSheets.some(function(s){ return s.isOpen() || s.isAnimating(); }); }});
@@ -3795,6 +3823,13 @@
       .then(function(){ cb(book.finds || null); });
   }
   function groFindSrc(book, x){ return bookBase(book)+"img/"+x.img; }
+  // гравюра вещи заранее: загрузить и раскодировать (соседние вещи; плитка, которой коснулись)
+  var groPreL = [], groFeedEnd = false;
+  function groPre(book, x){
+    var src = groFindSrc(book, x); if(groPreL.some(function(k){ return k.gsrc === src; })) return;
+    var im = new Image(); im.gsrc = src; im.src = src; if(im.decode) im.decode().catch(function(){});
+    groPreL.push(im); if(groPreL.length > 6) groPreL.shift();
+  }
   function groPageEnd(gen, keepPos, rbSheets){
     state.scroll = 0;
     if(keepPos) restoreBlockPos(keepPos, gen); else restoreOrTop(gen);
@@ -3813,27 +3848,38 @@
   }
   function renderGroFeed(book, F, gen, keepPos){
     var rbSheets = [], wide = window.matchMedia("(min-width:801px)");
-    // колонки: следующая вещь — в самую короткую (высота картинки и подписи в долях ширины), поэтому дыр нет
     function cols(){
-      var n = wide.matches ? 3 : 2, H = [], C = [];
-      while(H.length < n){ H.push(0); C.push(""); }
-      F.list.forEach(function(x){
-        var src = groFindSrc(book, x), z = whOf(src) || [1,1], c = H.indexOf(Math.min.apply(null, H)); H[c] += z[1]/z[0] + .42;
-        C[c] += '<a class="ic-gf-card" href="'+esc(hrefFor(book,"finds/"+x.slug))+'" data-slug="'+esc(x.slug)+'" data-anchor="f-'+esc(x.slug)+'"><img src="'+esc(src)+'" width="'+z[0]+'" height="'+z[1]+'" decoding="async" alt="'+esc(t("engravingAlt",{title:bt(x.name)}))+'"><b>'+esc(bt(x.name))+'</b><span>'+esc(bt(x.line))+'</span></a>';
+      var n = wide.matches ? 3 : 2, C = [], at = groCols(F.list.map(function(x){ var z = whOf(groFindSrc(book, x)) || [1,1]; return z[1]/z[0] + (n === 3 ? .24 : .5); }), n);
+      while(C.length < n) C.push("");
+      F.list.forEach(function(x, i){
+        var src = groFindSrc(book, x), z = whOf(src) || [1,1], c = at[i];
+        C[c] += '<a class="ic-gf-card" href="'+esc(hrefFor(book,"finds/"+x.slug))+'" data-slug="'+esc(x.slug)+'" data-anchor="f-'+esc(x.slug)+'"><img src="'+esc(src)+'" width="'+z[0]+'" height="'+z[1]+'"'+(i < 6 ? "" : ' loading="lazy"')+' decoding="async" alt="'+esc(t("engravingAlt",{title:bt(x.name)}))+'"><b>'+esc(bt(x.name))+'</b><span>'+esc(bt(x.line))+'</span></a>';
       });
       return C.map(function(c){ return '<div>'+c+'</div>'; }).join("");
     }
+    var pls = groPlates(book).list, nOf = function(k){ return pls.filter(function(p){ return p.part === k; }).length; };
     root.innerHTML = ripaShell(book, "finds", "")+
       '<div class="ic-wrap ic-gf ic-gf-feedp"><div class="ic-top-row">'+langSwitch()+'</div>'+
-        '<h1>'+esc(t("gfH1"))+'</h1><p class="ic-gf-lead">'+esc(t("gfLead"))+'</p><div class="ic-gf-feed">'+cols()+'</div></div>';
+        '<h1>'+esc(t("gfH1"))+'</h1><p class="ic-gf-lead">'+esc(t("gfLead"))+'</p><div class="ic-gf-feed">'+cols()+'</div>'+
+        '<h2 class="ic-gf-resth" data-anchor="rest">'+esc(t("gfRest"))+'</h2><nav class="ic-home-tiles ic-gf-rest" aria-label="'+esc(t("gfRest"))+'">'+
+          homeTile(hrefFor(book,"plates/1"), t("gfCoins"), t("gfPlN",{n:nOf(1)}), false, ' data-go="plates/1"')+
+          homeTile(hrefFor(book,"plates/5"), t("gfInscr"), t("gfPlN",{n:nOf(5)}), false, ' data-go="plates/5"')+
+          homeTile(hrefFor(book,"plates/all"), t("gfAllPl"), t("gfAllSub",{n:pls.length, m:book.items.length}), false, ' data-go="plates/all"')+
+        '</nav></div>';
     ripaBind(book, gen, rbSheets);
     var feed = root.querySelector(".ic-gf-feed");
+    ["pointerdown","touchstart"].forEach(function(n){ feed.addEventListener(n, function(e){ var a = e.target.closest(".ic-gf-card"); if(a) groPre(book, F.by[a.getAttribute("data-slug")]); }, {passive:true}); });
+    root.querySelector(".ic-gf-rest").addEventListener("click", function(e){
+      var a = e.target.closest("[data-go]"); if(!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+      e.preventDefault(); ripaOpen(book, a.getAttribute("data-go"), "");
+    });
     feed.addEventListener("click", function(e){
       var a = e.target.closest(".ic-gf-card"); if(!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
       e.preventDefault(); ripaOpen(book, "finds/"+a.getAttribute("data-slug"), "");
     });
     wide.addEventListener("change", function ch(){ if(gen !== renderGen){ wide.removeEventListener("change", ch); return; } feed.innerHTML = cols(); });   // поворот планшета
     groPageEnd(gen, keepPos, rbSheets);
+    if(groFeedEnd){ groFeedEnd = false; var ey = Math.max(0, document.documentElement.scrollHeight - window.innerHeight); holdAt(gen, ey); hardScrollTo(ey); }
   }
   var groFindFull = "";   // вещь, у которой раскрыт полный текст: смена языка его не сворачивает
   function renderGroFind(book, F, x, gen, keepPos){
@@ -3863,6 +3909,10 @@
       if(ctxActiveFor(RIPA_CTX)) chCtx = {hash:h, type:"ripa", label:""};
       location.replace(h);
     });
+    // соседние гравюры — заранее, когда своя уже есть
+    var own = root.querySelector(".ic-gf-img img");
+    function near(){ if(gen !== renderGen) return; groPre(book, F.list[(i+1)%n]); groPre(book, F.list[(i-1+n)%n]); }
+    if(own.complete) near(); else { own.addEventListener("load", near, {once:true}); own.addEventListener("error", near, {once:true}); }
     groPageEnd(gen, keepPos, rbSheets);
   }
   function renderGroAbout(book){
@@ -3901,6 +3951,7 @@
     var sheetEl = root.querySelector("#ic-rb-sheet.ic-rp-loupe"); if(!sheetEl) return;
     var form = sheetEl.querySelector(".ic-home-search"), q = form.querySelector(".ic-search"), box = sheetEl.querySelector(".ic-sr"), timer = 0;
     q.value = ripaLoupeUi.q; wireSearchClear(q);
+    function findOf(id){ return id && book.finds ? book.finds.list.filter(function(x){ return x.id === id; })[0] : null; }   // предмет есть среди «Находок» — ведём туда
     function snippet(d, words){
       for(var i = 0; i < d.texts.length; i++){
         var raw = d.texts[i], nr = d.nt[i];
@@ -3925,7 +3976,7 @@
       if(!res.length){ box.innerHTML = '<p class="ic-sr-hint">'+esc(t("grNoRes"))+'</p>'; return; }
       var LIM = 60;
       box.innerHTML = '<p class="ic-sr-hint">'+esc(t("found",{n:res.length}))+'</p><ul class="ic-sr-ul">'+res.slice(0,LIM).map(function(d){
-        var sn = snippet(d, words), href = d.kind==="p" ? hrefFor(book,"text") : hrefFor(book,"plate/"+d.plate);
+        var sn = snippet(d, words), fd = findOf(d.id), href = d.kind==="p" ? hrefFor(book,"text") : hrefFor(book, fd ? "finds/"+fd.slug : "plate/"+d.plate);
         var meta = d.kind==="p" ? esc(t("bkTabText")) : esc(t("pageAbbr"))+' '+esc(d.page||"");
         return '<li><a class="ic-sr-a ic-rp-sra" href="'+esc(href)+'" data-kind="'+d.kind+'" data-id="'+esc(d.id||"")+'" data-plate="'+esc(d.plate||"")+'"><span class="ic-rp-srb">'+(d.ref ? '<small class="ic-gro-ref">'+esc(d.ref)+'</small>' : "")+'<span class="ic-sr-t">'+esc(d.title)+'</span>'+(sn ? '<span class="ic-sr-snip">'+sn+'</span>' : "")+'</span><span class="ic-rp-srp">'+meta+'</span></a></li>';
       }).join("")+'</ul>'+(res.length>LIM ? '<p class="ic-sr-hint">'+esc(t("rpSrMore",{n:res.length-LIM}))+'</p>' : "");
@@ -3935,14 +3986,17 @@
     box.addEventListener("click", function(e){
       var a = e.target.closest("a.ic-sr-a"); if(!a) return;
       e.preventDefault();
-      var kind = a.getAttribute("data-kind");
-      if(kind==="p"){
+      var kind = a.getAttribute("data-kind"), fd = findOf(a.getAttribute("data-id"));
+      if(fd){
+        if(location.hash === hrefFor(book,"finds/"+fd.slug)) root.querySelector('[data-rb="booksearch"]').click();   // уже на этой вещи: только закрыть лупу
+        else ripaOpen(book, "finds/"+fd.slug, "");
+      } else if(kind==="p"){
         chCtx = {hash:hrefFor(book,"text"), type:"ripa", label:""};
         ripaHl = {id:"", q:q.value.trim()}; namesUi.pos[location.hash] = window.scrollY;
         location.hash = hrefFor(book,"text").replace(/^#/,"");
       } else groOpen(book, a.getAttribute("data-plate"), a.getAttribute("data-id"), q.value);
     });
-    run();
+    run(); if(!book.finds) loadGroFinds(book, function(F){ if(F && gen === renderGen && q.value.trim()) run(); });
   }
 
   // Пред./След. карточек таблиц — заменяют запись истории
@@ -3991,7 +4045,7 @@
         (prev ? '<button type="button" class="ic-rp-nb ic-rp-nb-prev" data-go="'+prev.n+'">'+RP_CHEV_L+'<span class="ic-rp-nb-t"><small>'+t("rpPrevFull")+'</small><span>'+esc(groPlateShort(prev))+'</span></span></button>' : '<span></span>')+
         (next ? '<button type="button" class="ic-rp-nb ic-rp-nb-next" data-go="'+next.n+'"><span class="ic-rp-nb-t"><small>'+t("rpNextFull")+'</small><span>'+esc(groPlateShort(next))+'</span></span>'+RP_CHEV_R+'</button>' : '<span></span>')+
       '</div>';
-    root.innerHTML = ripaShell(book, "plates", rbar, RIPA_CTX)+
+    root.innerHTML = ripaShell(book, "finds", rbar, RIPA_CTX)+
       '<div class="ic-ch-outer"><div class="ic-wrap ic-rp ic-rp-gro"><div class="ic-top-row">'+langSwitch()+'</div>'+
         '<header class="ic-head"><p class="ic-kicker">'+esc(partLabel(book, P.part))+'</p><h1 class="ic-h-fr">'+esc(title)+'</h1></header>'+
         introHtml+
@@ -4055,7 +4109,7 @@
       if(!v && !p.id) renderRipaHome(book);
       else if(v==="finds") renderGroFinds(book, p.find);
       else if(v==="about") renderGroAbout(book);
-      else if(v==="plates") renderGroPlates(book);
+      else if(v==="plates") renderGroPlates(book, p.part);
       else if(v==="items") renderGroItems(book);
       else if(v==="text") renderGroText(book);
       else if(v==="plate") renderGroCard(book, p.plateNum);

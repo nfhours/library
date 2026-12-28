@@ -2384,6 +2384,12 @@ html[data-menu] .ic h2.ic-mot-sh.ic-mot-sh1{margin-top:26px}
 .ic .ic-gf-pn .ic-gf-bt{flex:1 1 0;min-width:0;margin:0;background:#16130f;border-color:#16130f;color:rgb(236,229,212)}
 .ic .ic-gf-pn .ic-gf-bt:active{background:#37322b}
 .ic .ic-gf-p{margin:19px 0}
+.ic .ic-gf h2.ic-gf-resth{margin:44px 0 12px;font-size:26px;line-height:1.2}
+@media (min-width:801px){.ic .ic-gf-rest{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}}
+/* «Таблицы»: плотные колонки, как в ленте */
+.ic .ic-gro-cols{display:flex;gap:14px;align-items:flex-start;margin-top:22px}
+.ic .ic-gro-cols > *{flex:1 1 0;min-width:0}
+.ic .ic-gro-cols > .ic-gal{grid-template-columns:minmax(0,1fr);gap:22px;margin:0}
 .ic .ic-gf-pref{margin-top:26px}
 /* гравюра крупно: рисунок на прозрачном, поэтому под ним бумага */
 .ic-svx-gf .ic-svx-feed img{background:var(--sheet)}

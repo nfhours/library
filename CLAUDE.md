@@ -2,6 +2,24 @@
 
 ## Метки отката
 
+### backup-before-grosson-40
+
+Состояние `nfhours/library` `main` перед лентой Гроссона из 40 вещей и заменой длинных тире в его переводе (app.js v305, `= c8b82630`). Метка есть локально и в `origin`. Данные и код откатываются независимо, новым коммитом; версию кода поднять (в примере 307; если занята — следующую). Описание книги и подзаголовок лежат в `book.json` и откатываются вместе с данными. Картинки `books/grosson/img/finds/` можно оставить.
+
+```sh
+# ДАННЫЕ: русский перевод, «О книге», описание книги (в клоне nfhours/library на ветке main)
+git fetch origin --tags
+git restore --source=backup-before-grosson-40 --staged --worktree -- books/grosson/entries.json books/grosson/book.json
+git commit -m "Откат перевода Гроссона к backup-before-grosson-40" && git push origin main
+
+# КОД И ЛЕНТА: снова 12 вещей (там же)
+git fetch origin --tags
+git checkout backup-before-grosson-40 -- app.js app.css index.html books/grosson/finds.json books/_lib/img_sizes.json tools/playwright-check/check_grosson.js
+sed -i '' 's/app.js?v=[0-9]*/app.js?v=307/' index.html
+sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "307"/' app.js
+git add app.js app.css index.html books/grosson/finds.json books/_lib/img_sizes.json tools && git commit -m "Откат ленты Гроссона к backup-before-grosson-40" && git push origin main
+```
+
 ### backup-before-grosson-nahodki
 
 Состояние `nfhours/library` `main` перед новой подачей Гроссона: «Находки», страница вещи, «О книге» (app.js v304, `= 40bff7ae`). Метка есть локально и в `origin`. `entries.json` и старые картинки Гроссона не менялись. Откат новым коммитом; версию поднять (в примере 306; если занята — следующую). Файлы `books/grosson/finds.json` и `books/grosson/img/finds/` старый код не читает, их можно оставить.

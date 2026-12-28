@@ -1,9 +1,9 @@
-/* Гроссон (books/grosson) в общем каркасе. В меню «Находки» и «О книге» (12 вещей, books/grosson/finds.json); «Таблицы», «Предметы», «Текст» — по прямым адресам.
- * Блок finds: 12 плиток и картинок, путь, полный текст знак в знак с entries.json, примечания, «Предыдущая»/«Следующая», возврат на место, RU/EN/FR, ширина, просмотр гравюры.
+/* Гроссон (books/grosson) в общем каркасе. В меню «Находки» и «О книге» (40 вещей, books/grosson/finds.json); «Таблицы» открываются из конца ленты; «Предметы», «Текст» — по прямым адресам.
+ * Блок finds: 40 плиток и картинок, высота ленты не меняется при загрузке, три входа в конце («Монеты», «Надписи», «Все таблицы»), лупа ведёт в вещь, путь, полный текст знак в знак с entries.json, примечания, «Предыдущая»/«Следующая», возврат на место, RU/EN/FR, ширина, просмотр гравюры.
  * 390×844 и 1180×820: обложка и плитки; «Таблицы» (шторка «Часть», плитки без пустых полей); «Предметы» (249 строк, поиск по списку, открытие и «назад» на то же место);
  * лупа находит предмет и абзац предисловия (переход + подсветка); шторка предмета одинакова на обоих размерах, заголовок «Таблица N, № M» + название; note и flag на RU/EN/FR;
  * «Как в книге»; нет зелёного; язык по умолчанию как у Картари; смена языка в «Тексте»; консоль чиста.
- * BASE=http://localhost:8975/index.html node check_grosson.js */
+ * BASE=http://localhost:8975/index.html node check_grosson.js   (части для параллельного запуска: SIZE=390|1180, PART=finds|rest) */
 const { webkit } = require('playwright'); const BASE=process.env.BASE||'http://localhost:8975/index.html'; const W=ms=>new Promise(r=>setTimeout(r,ms));
 const fs=require('fs'), BK=require('path').join(__dirname,'../../books/grosson/');
 let bad=0,n=0; const ok=(a,c,x)=>{ n++; if(!c) bad++; if(!c||process.env.V) console.log((c?'ok  ':'FAIL ')+a+(x!==undefined?' '+x:'')); };
@@ -15,19 +15,23 @@ const greenCount=p=>p.evaluate(()=>{ const bad=[]; document.querySelectorAll('.i
 // ---- «Находки», страница вещи, «О книге» ----
 const FD=JSON.parse(fs.readFileSync(BK+'finds.json')).items, EN={}; JSON.parse(fs.readFileSync(BK+'entries.json')).items.forEach(x=>EN[x.id]=x); const nz=x=>String(x).replace(/\s+/g,' ').trim();
 async function finds(br,[w,h]){
- const ctx=await br.newContext({viewport:{width:w,height:h},hasTouch:true,isMobile:w<600}), p=await ctx.newPage(), tag=w+' находки: ';
- p.on('pageerror',e=>errs.push(tag+e.message)); p.on('console',m=>{ if(m.type()==='error'&&!/access control|cancelled/i.test(m.text())) errs.push(tag+m.text().slice(0,140)); });
- ok(tag+'в данных 12 вещей, у всех ru/en/fr, без длинных тире',FD.length===12&&FD.every(x=>EN[x.id]&&['ru','en','fr'].every(l=>x.name[l]&&x.line[l]&&x.meta[l]&&x.path.length>1&&x.path.every(s=>s.step[l]&&s.text[l])))&&!/[—–!]/.test(JSON.stringify(FD)));
- const hash=async(hh,sel)=>{ await p.evaluate(h=>{location.hash=h;},hh); await p.waitForFunction(([h,s])=>location.hash===h&&document.querySelector(s),[hh,sel]); await W(900); };
- const wide=()=>p.evaluate(()=>document.scrollingElement.scrollWidth<=document.scrollingElement.clientWidth);
- for(const L of ['ru','en','fr']){
+ const tag=w+' находки: ', open=async()=>{ const ctx=await br.newContext({viewport:{width:w,height:h},hasTouch:true,isMobile:w<600}), p=await ctx.newPage(); p.setDefaultTimeout(20000);
+  p.on('pageerror',e=>errs.push(tag+e.message)); p.on('console',m=>{ if(m.type()==='error'&&!/access control|cancelled/i.test(m.text())) errs.push(tag+m.text().slice(0,140)); });
+  const hash=async(hh,sel)=>{ await p.evaluate(h=>{location.hash=h;},hh); await p.waitForFunction(([h,s])=>location.hash===h&&document.querySelector(s),[hh,sel]); await W(sel==='.ic-gf-item h1'?650:900); };
+  return {ctx,p,hash,wide:()=>p.evaluate(()=>document.scrollingElement.scrollWidth<=document.scrollingElement.clientWidth)}; };
+ ok(tag+'в данных 40 вещей, у всех ru/en/fr, без длинных тире',FD.length===40&&new Set(FD.map(x=>x.slug)).size===40&&FD.every(x=>EN[x.id]&&['ru','en','fr'].every(l=>x.name[l]&&x.line[l]&&x.meta[l]&&x.path.length>1&&x.path.every(s=>s.step[l]&&s.text[l])))&&!/[—–!]/.test(JSON.stringify(FD)));
+ await Promise.all(['ru','en','fr'].map(async L=>{ const {ctx,p,hash,wide}=await open();
   await p.goto(BASE+'?lang='+L+'&f'+w+'#/grosson/finds'); await p.waitForSelector('.ic-gf-card'); await W(1200);
-  const f=await p.evaluate(()=>({tabs:[...document.querySelectorAll('.ic-bt-tabs a')].map(a=>a.textContent.trim()+(a.classList.contains('on')?'*':'')).join('|'),cols:document.querySelectorAll('.ic-gf-feed > div').length,cards:[...document.querySelectorAll('.ic-gf-card')].map(a=>({s:a.dataset.slug,href:a.getAttribute('href'),n:a.querySelector('b').textContent,l:a.querySelector('span').textContent,ok:a.querySelector('img').complete&&a.querySelector('img').naturalWidth>0}))}));
+  const H0=await p.evaluate(()=>[document.documentElement.scrollHeight,[...document.querySelectorAll('.ic-gf-card img')].filter(i=>i.loading!=='lazy').length]);
+  await p.evaluate(async()=>{ for(let y=0;y<document.documentElement.scrollHeight;y+=600){ window.scrollTo(0,y); await new Promise(r=>setTimeout(r,60)); } }); await p.waitForFunction(()=>[...document.querySelectorAll('.ic-gf-card img')].every(i=>i.complete&&i.naturalWidth)).catch(()=>{});
+  const H1=await p.evaluate(()=>document.documentElement.scrollHeight); ok(tag+L+' лента не прыгает: высота та же после загрузки картинок, сразу грузятся только первые 6',H0[0]===H1&&H0[1]===6,H0+' '+H1);
+  const f=await p.evaluate(()=>({tabs:[...document.querySelectorAll('.ic-bt-tabs a')].map(a=>a.textContent.trim()+(a.classList.contains('on')?'*':'')).join('|'),cols:document.querySelectorAll('.ic-gf-feed > div').length,cards:[...document.querySelectorAll('.ic-gf-card')].map(a=>({s:a.dataset.slug,href:a.getAttribute('href'),n:a.querySelector('b').textContent,l:a.querySelector('span').textContent,ok:a.querySelector('img').complete&&a.querySelector('img').naturalWidth>0})),rest:[(document.querySelector('.ic-gf-resth')||{}).textContent,...[...document.querySelectorAll('.ic-gf-rest .ic-home-tile')].map(a=>a.querySelector('b').textContent+' '+a.getAttribute('href'))].join('|'),low:Math.max(...[...document.querySelectorAll('.ic-gf-feed > div')].map(d=>d.lastElementChild.getBoundingClientRect().bottom))<=document.querySelector('.ic-gf-resth').getBoundingClientRect().top}));
   ok(tag+L+' меню',f.tabs==={ru:'Находки*|О книге',en:'Finds*|About',fr:'Trouvailles*|Le livre'}[L],f.tabs);
-  ok(tag+L+' 12 плиток, картинки загружены, ссылки, имена и строки из данных',f.cards.length===12&&FD.every(x=>{const c=f.cards.find(c=>c.s===x.slug);return c&&c.ok&&c.href==='#/grosson/finds/'+x.slug&&c.n===x.name[L]&&c.l===x.line[L];}),JSON.stringify(f.cards.filter(c=>!c.ok)));
+  const RT={ru:['Остальное в книге','Монеты и медали','Надписи','Все таблицы'],en:['The rest of the book','Coins and medals','Inscriptions','All plates'],fr:['Le reste du livre','Monnaies et médailles','Inscriptions','Toutes les planches']}[L]; ok(tag+L+' конец ленты: заголовок и три входа',f.low&&f.rest===RT[0]+['1','5','all'].map((k,i)=>'|'+RT[i+1]+' #/grosson/plates/'+k).join(''),f.rest);
+  ok(tag+L+' 40 плиток, картинки загружены, ссылки, имена и строки из данных',f.cards.length===40&&FD.every(x=>{const c=f.cards.find(c=>c.s===x.slug);return c&&c.ok&&c.href==='#/grosson/finds/'+x.slug&&c.n===x.name[L]&&c.l===x.line[L];}),JSON.stringify(f.cards.filter(c=>!c.ok)));
   ok(tag+L+' колонок '+(w<600?2:3),f.cols===(w<600?2:3)); ok(tag+L+' лента по ширине',await wide());
   for(const x of FD){ await hash('#/grosson/finds/'+x.slug,'.ic-gf-item h1');
-   const v=await p.evaluate(()=>{const q=s=>document.querySelector(s),i=q('.ic-gf-img img'),t=q('.ic-gf-txt');return {h1:q('.ic-gf h1').textContent,m:q('.ic-gf-meta').textContent,path:[...document.querySelectorAll('.ic-gf-path li')].map(l=>[l.querySelector('b').textContent,l.querySelector('span').textContent]),txt:[...document.querySelectorAll('.ic-gf-orig > p')].map(e=>e.textContent),notes:[...t.querySelectorAll('.ic-gro-note')].map(e=>e.textContent),img:i.complete&&i.naturalWidth>0,cut:t.scrollHeight>t.clientHeight+20,btn:[...document.querySelectorAll('.ic-gf-bt')].map(b=>b.getBoundingClientRect().height),y:scrollY};});
+   const v=await p.evaluate(()=>{const q=s=>document.querySelector(s),i=q('.ic-gf-img img'),t=q('.ic-gf-txt');return {h1:q('.ic-gf h1').textContent,m:q('.ic-gf-meta').textContent,path:[...document.querySelectorAll('.ic-gf-path li')].map(l=>[l.querySelector('b').textContent,l.querySelector('span').textContent]),txt:[...document.querySelectorAll('.ic-gf-orig > p')].map(e=>e.textContent),notes:[...t.querySelectorAll('.ic-gro-note')].map(e=>e.textContent),img:i.complete&&i.naturalWidth>0,cut:t.scrollHeight>t.clientHeight+20||(getComputedStyle(t).maskImage!=='none'&&t.scrollHeight>100),btn:[...document.querySelectorAll('.ic-gf-bt')].map(b=>b.getBoundingClientRect().height),y:scrollY};});
    const e=EN[x.id], src=L==='fr'?e.text_fr:e['text_'+L], nt=[e['note_'+L]||'',L==='ru'?e.flag||'':e['flag_'+L]||e.flag||''].filter(Boolean);
    ok(tag+L+' '+x.slug+': имя, meta, путь',v.h1===x.name[L]&&v.m===x.meta[L]&&JSON.stringify(v.path)===JSON.stringify(x.path.map(s=>[s.step[L],s.text[L]])),v.h1);
    ok(tag+L+' '+x.slug+': полный текст знак в знак',JSON.stringify(v.txt)===JSON.stringify(src),v.txt.length+'/'+src.length);
@@ -37,25 +41,38 @@ async function finds(br,[w,h]){
   await hash('#/grosson/about','.ic-gf-pref'); const ab=await p.evaluate(()=>[document.querySelectorAll('.ic-gf-p').length,document.querySelector('.ic-gf-pref').getBoundingClientRect().height]); ok(tag+L+' «О книге»: 4 абзаца, кнопка ≥ 44, ширина',ab[0]===4&&ab[1]>=44&&await wide(),ab.join());
   await p.tap('.ic-gf-pref'); await W(1300); ok(tag+L+' «Предисловие» ведёт в текст',/#\/grosson\/text$/.test(await p.evaluate(()=>location.hash))&&await p.evaluate(()=>document.querySelectorAll('.ic-ch-body [data-n]').length)===39);
   await p.tap('[data-rb="back"]'); await W(1100); ok(tag+L+' из предисловия назад в «О книге»',/#\/grosson\/about$/.test(await p.evaluate(()=>location.hash)));
- }
+  await ctx.close();
+ }));
+ const {ctx,p,hash,wide}=await open();
  // возврат на место: кнопкой меню, кнопкой браузера, после «Следующей»
  await p.goto(BASE+'?lang=ru&b'+w+'#/grosson/finds'); await p.waitForSelector('.ic-gf-card'); await W(1200);
- for(const [nm,mid,back] of [['кнопка меню',null,'menu'],['браузер',null,'hist'],['после «Следующей» и «Предыдущей»','step','menu']]){
-  await p.evaluate(()=>{window.dispatchEvent(new Event('touchstart'));document.querySelector('.ic-gf-card[data-slug="seandilla"]').scrollIntoView({block:'center'});}); await W(500); const y0=await p.evaluate(()=>scrollY);
-  await p.tap('.ic-gf-card[data-slug="seandilla"]'); await W(1200); const a=await p.evaluate(()=>[location.hash,scrollY]);
-  if(mid){ await p.tap('.ic-gf-pn a:last-child'); await W(1200); const s1=await p.evaluate(()=>[location.hash,scrollY]); await p.tap('.ic-gf-pn a:first-child'); await W(1200); await p.tap('.ic-gf-pn a:first-child'); await W(1200); const s2=await p.evaluate(()=>[location.hash,scrollY]); ok(tag+'«Следующая» и «Предыдущая»: по порядку, сверху',/voin$/.test(s1[0])&&s1[1]===0&&/lampa$/.test(s2[0])&&s2[1]===0,JSON.stringify([s1,s2])); }
+ for(const [nm,mid,back,sl] of [['кнопка меню, конец',null,'menu','seandilla'],['кнопка меню, середина',null,'menu','drakon'],['браузер, середина',null,'hist','drakon'],['после «Следующей» и «Предыдущей»','step','menu','seandilla']]){
+  await p.evaluate(s=>{window.dispatchEvent(new Event('touchstart'));document.querySelector('.ic-gf-card[data-slug="'+s+'"]').scrollIntoView({block:'center'});},sl); await W(500); const y0=await p.evaluate(()=>scrollY);
+  await p.tap('.ic-gf-card[data-slug="'+sl+'"]'); await W(1200); const a=await p.evaluate(()=>[location.hash,scrollY]);
+  if(mid){ await p.tap('.ic-gf-pn a:last-child'); await W(1200); const s1=await p.evaluate(()=>[location.hash,scrollY]); await p.tap('.ic-gf-pn a:first-child'); await W(1200); await p.tap('.ic-gf-pn a:first-child'); await W(1200); const s2=await p.evaluate(()=>[location.hash,scrollY]); ok(tag+'«Следующая» и «Предыдущая»: по порядку, сверху',/voin$/.test(s1[0])&&s1[1]===0&&/klyuch$/.test(s2[0])&&s2[1]===0,JSON.stringify([s1,s2])); }
   if(back==='menu') await p.tap('[data-rb="back"]'); else await p.evaluate(()=>history.back()); await W(1500);
-  const b=await p.evaluate(()=>[location.hash,scrollY]); ok(tag+'назад на то же место ('+nm+')',/finds\/seandilla$/.test(a[0])&&a[1]===0&&b[0]==='#/grosson/finds'&&y0>200&&Math.abs(b[1]-y0)<=1,JSON.stringify([y0,a,b])); }
+  const b=await p.evaluate(()=>[location.hash,scrollY]); ok(tag+'назад на то же место ('+nm+')',a[0]==='#/grosson/finds/'+sl&&a[1]===0&&b[0]==='#/grosson/finds'&&y0>200&&Math.abs(b[1]-y0)<=1,JSON.stringify([y0,a,b])); }
+ // три входа в конце ленты: нужная часть, «Находки» выбраны, «Назад» — в конец ленты; прямой адрес и смена части в шторке
+ const pl=()=>p.evaluate(()=>({h:location.hash,n:document.querySelectorAll('.ic-gal-item').length,heads:document.querySelectorAll('.ic-gro-grid .ic-pl-h').length,tab:[...document.querySelectorAll('.ic-bt-tabs a')].map(a=>a.textContent.trim()+(a.classList.contains('on')?'*':'')).join('|'),y:Math.round(scrollY),end:document.documentElement.scrollHeight-innerHeight,sw:document.scrollingElement.scrollWidth<=document.scrollingElement.clientWidth}));
+ for(const [k,cnt,hd] of [['1',9,1],['5',11,1],['all',47,5]]){ await p.evaluate(()=>{window.dispatchEvent(new Event('touchstart'));window.scrollTo(0,1e6);}); await W(700); const y0=await p.evaluate(()=>scrollY);
+  await p.tap('.ic-gf-rest [data-go="plates/'+k+'"]'); await W(1300); const a=await pl(); ok(tag+'вход plates/'+k+': '+cnt+' таблиц, меню, верх, ширина',a.h==='#/grosson/plates/'+k&&a.n===cnt&&a.heads===hd&&a.tab==='Находки*|О книге'&&a.y===0&&a.sw,JSON.stringify(a));
+  if(k==='5'){ await p.tap('[data-rb="part"]'); await W(600); await p.tap('#ic-gro-part [data-f="3"]'); await W(900); const q=await pl(); ok(tag+'смена части в шторке меняет адрес',q.h==='#/grosson/plates/3'&&q.n===5,JSON.stringify(q)); }
+  await p.tap('[data-rb="back"]'); await W(1500); const b=await pl(); ok(tag+'plates/'+k+': назад в конец ленты',b.h==='#/grosson/finds'&&Math.abs(b.y-y0)<=1&&y0>1000,JSON.stringify([y0,b.y,b.h])); }
+ await p.goto(BASE+'?lang=ru&d'+w+'#/grosson/plates/5'); await p.waitForSelector('.ic-gal-item'); await W(1200); const d0=await pl(); await p.tap('[data-rb="back"]'); await W(1800); const d1=await pl(); ok(tag+'прямой адрес plates/5: 11 таблиц, назад в конец ленты',d0.n===11&&d1.h==='#/grosson/finds'&&Math.abs(d1.y-d1.end)<=2,JSON.stringify([d0,d1]));
+ // лупа: предмет из «Находок» — его страница, прочий — карточка таблицы
+ for(const x of [FD[Math.floor(FD.length/2)],FD.find(f=>f.slug==='krab')]){ await p.evaluate(()=>document.querySelector('[data-rb="booksearch"]').click()); await W(700); await p.fill('#ic-rb-sheet .ic-search',String(EN[x.id].title_ru||EN[x.id].ru||'').replace(/[«».,()\/;:]/g,' ').trim().split(/\s+/).slice(0,4).join(' ')); await W(1000);
+  const g=await p.evaluate(id=>{const a=document.querySelector('#ic-rb-sheet a.ic-sr-a[data-id="'+id+'"]');if(!a)return null;a.click();return a.getAttribute('href');},x.id); await W(1500); const v=await p.evaluate(()=>[location.hash,!!document.querySelector('.ic-gf-item')]); ok(tag+'лупа ведёт в «Находки»: '+x.slug,g==='#/grosson/finds/'+x.slug&&v[0]===g&&v[1],JSON.stringify([g,v])); }
  // смена языка не сворачивает раскрытый текст; просмотр гравюры
  await hash('#/grosson/finds/milon','.ic-gf-more'); await p.tap('.ic-gf-more'); await p.evaluate(()=>{const l=document.querySelector('.ic-lang-b[data-lang="en"],#back-bar-lang [data-lang="en"]');l.click();}); await W(1300);
  ok(tag+'смена языка: текст остаётся раскрытым',await p.evaluate(()=>!document.querySelector('.ic-gf-cut')&&/^Milo/.test(document.querySelector('.ic-gf h1').textContent)));
  await p.evaluate(()=>window.scrollTo(0,0)); await W(400); await p.tap('.ic-gf-img'); await W(900); const sv=await p.evaluate(()=>{const i=document.querySelector('.ic-svx-gf .ic-svx-feed img');return i?[i.naturalWidth,Math.round(i.getBoundingClientRect().height)]:null;}); ok(tag+'гравюра открывается крупно',sv&&sv[0]>0&&sv[1]>300,JSON.stringify(sv)); if(process.env.OUT) await p.screenshot({path:process.env.OUT+'/prosmotr_'+w+'.png'});
  await p.tap('.ic-svx-back'); await W(700); ok(tag+'просмотр закрывается, вещь на месте',await p.evaluate(()=>!document.querySelector('.ic-svx')&&/finds\/milon$/.test(location.hash)));
- await p.evaluate(()=>{location.hash='#/grosson/finds/net-takoj';}); await W(1500); ok(tag+'незнакомый адрес ведёт в ленту',await p.evaluate(()=>location.hash==='#/grosson/finds'&&document.querySelectorAll('.ic-gf-card').length===12));
+ await p.evaluate(()=>{location.hash='#/grosson/finds/net-takoj';}); await W(1500); ok(tag+'незнакомый адрес ведёт в ленту',await p.evaluate(()=>location.hash==='#/grosson/finds'&&document.querySelectorAll('.ic-gf-card').length===40));
  await ctx.close();
 }
+const SZ=[[390,844],[1180,820]].filter(z=>!process.env.SIZE||+process.env.SIZE===z[0]), PT=process.env.PART||'';
 (async()=>{ const br=await webkit.launch();
- await Promise.all([...[[390,844],[1180,820]].map(async([w,h])=>{   // оба размера сразу
+ await Promise.all([...(PT==='finds'?[]:SZ).map(async([w,h])=>{   // оба размера сразу
   const ctx=await br.newContext({viewport:{width:w,height:h},hasTouch:true,isMobile:w<600}), p=await ctx.newPage(); const tag=w+': '; let nav=0;
   p.on('pageerror',e=>errs.push(tag+e.message)); p.on('console',m=>{ if(m.type()==='error'&&!/access control|cancelled|503|404/i.test(m.text())) errs.push(tag+m.text().slice(0,140)); });
   const go=async hh=>{ await p.goto(BASE+'?r='+(++nav)+hh); await W(2600); return info(p); };
@@ -74,7 +91,7 @@ async function finds(br,[w,h]){
   for(const [i,exp] of [[0,'finds'],[1,'about']]){ await go('#/grosson'); await p.evaluate(i=>document.querySelectorAll('.ic-home-tile')[i].click(),i); await W(2200); ok(tag+'плитка '+i+' ведёт в '+exp,new RegExp('#/grosson/'+exp+'$').test(await p.evaluate(()=>location.hash))); }
   // ---- «Таблицы» ----
   const a=await go('#/grosson/plates'), b=await go('#/grosson/items'), c=await go('#/grosson/text');
-  ok(tag+'«Таблицы»: 47 плиток, 5 частей; в меню «Находки» и «О книге»',a.tabs==='Находки|О книге'&&a.items===47&&a.heads===5,JSON.stringify(a));
+  ok(tag+'«Таблицы»: 47 плиток, 5 частей; в меню выбраны «Находки»',a.tabs==='Находки*|О книге'&&a.items===47&&a.heads===5,JSON.stringify(a));
   ok(tag+'«Предметы»: 249 строк',b.tabs==='Находки|О книге'&&b.rows===249,JSON.stringify([b.tabs,b.rows]));
   ok(tag+'«Текст»: 39 абзацев, подсвечена «О книге»',c.tabs==='Находки|О книге*'&&c.paras===39,JSON.stringify([c.tabs,c.paras]));
   ok(tag+'три раздела различаются',new Set([a.h1,b.h1,c.h1]).size===3,[a.h1,b.h1,c.h1].join(' / '));
@@ -84,7 +101,8 @@ async function finds(br,[w,h]){
   const bars=await p.evaluate(()=>{ const r=document.querySelector('.ic-rbar'), t=document.getElementById('ic-booktabs'); const g=e=>e?[Math.round(e.getBoundingClientRect().left),Math.round(e.getBoundingClientRect().width)]:null; return {rb:g(r),bt:g(t)}; });
   ok(tag+'полосы шапки во всю ширину',bars.rb&&bars.rb[0]===0&&bars.rb[1]===w&&bars.bt&&bars.bt[1]===w,JSON.stringify(bars));
   const lb0=await p.$eval('[data-rb="part"]',e=>e.textContent.trim()); ok(tag+'строка раздела показывает значение («Все части ▾»)',/Все части/.test(lb0)&&/▾/.test(lb0),lb0);
-  const empt=await p.$$eval('.ic-gal-img',e=>Math.max(...e.map(g=>{ const r=g.getBoundingClientRect(),i=g.querySelector('img').getBoundingClientRect(); return 1-(i.height+6)/r.height; })));   // 6 px — рамка и отступ плитки (у очень узких вырезок они сами дают > 15%) ok(tag+'плитки без пустых полей > 15% высоты',empt<=0.15,empt.toFixed(3));
+  const empt=await p.$$eval('.ic-gal-img',e=>Math.max(...e.map(g=>{ const r=g.getBoundingClientRect(),i=g.querySelector('img').getBoundingClientRect(); return 1-(i.height+6)/r.height; })));   // 6 px — рамка и отступ плитки (у очень узких вырезок они сами дают > 15%)
+  ok(tag+'плитки без пустых полей > 15% высоты',empt<=0.15,empt.toFixed(3));
   await p.tap('[data-rb="part"]'); await W(600);
   const rows=await p.$$eval('#ic-gro-part [data-f]',e=>e.map(x=>x.textContent.trim()+(x.getAttribute('aria-pressed')==='true'?'*':''))); const rh=await p.$$eval('#ic-gro-part [data-f]',e=>e.map(x=>Math.round(x.getBoundingClientRect().height)));
   ok(tag+'шторка «Часть»: все + 5 частей, строки ≥ 44',rows.length===6&&rh.every(x=>x>=44),rows.join(' | '));
@@ -215,8 +233,8 @@ async function finds(br,[w,h]){
   await go('#/grosson/text'); await setLang('ru'); await go('#/grosson/text'); const sc=await p.$('[data-rb="scan"]');
   if(sc){ await sc.tap(); await W(900); const svx=await p.evaluate(()=>({imgs:document.querySelectorAll('.ic-svx-feed img').length})); ok(tag+'«Скан» открывает страницы предисловия',svx.imgs===22,JSON.stringify(svx)); await p.evaluate(()=>{ const b=document.querySelector('.ic-svx-back'); if(b) b.click(); }); } else ok(tag+'кнопка «Скан» есть',false);
   await ctx.close();
- }),...[[390,844],[1180,820]].map(z=>finds(br,z))]);
+ }),...(PT==='rest'?[]:SZ).map(z=>finds(br,z))]);
  await br.close();
- const sh=global.shapes||{}; ok('шторка предмета одинакова на 390 и 1180 (цвет, заголовок «Таблица I, № 4», пропорция кеглей)',sh[390]&&sh[1180]&&sh[390][1]===sh[1180][1]&&sh[390][2]===sh[1180][2]&&Math.abs(sh[390][3]/sh[390][4]-sh[1180][3]/sh[1180][4])<0.02,JSON.stringify(sh));
+ const sh=global.shapes||{}; if(sh[390]||sh[1180]) if(!process.env.SIZE) ok('шторка предмета одинакова на 390 и 1180 (цвет, заголовок «Таблица I, № 4», пропорция кеглей)',sh[390]&&sh[1180]&&sh[390][1]===sh[1180][1]&&sh[390][2]===sh[1180][2]&&Math.abs(sh[390][3]/sh[390][4]-sh[1180][3]/sh[1180][4])<0.02,JSON.stringify(sh));
  ok('консоль без ошибок',errs.length===0,errs.slice(0,5).join(' | '));
  console.log(bad?('FAIL: '+bad+' из '+n):('OK ('+n+' проверок)')); process.exit(bad?1:0); })();
