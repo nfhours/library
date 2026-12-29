@@ -9,7 +9,7 @@
 
 Читает папку книги ~/Projects/knigi-novye/camerarius (entries.json, img/, podacha/) и сканы ~/Projects/photos/camerarius, ничего в них не меняет.
 Пишет в репозиторий данных ~/Projects/camerarius (GitHub Pages, nfhours/camerarius):
-  book.json            — сведения о книге, надписи и страница «Книга» на трёх языках (podacha/kniga.json)
+  book.json            — сведения о книге, надписи и страница «Книга» на трёх языках (podacha/kniga.json), группы эмблем (podacha/gruppy.json)
   entries.json         — лёгкий список: подпись, слово-смысл, объяснение, история, девиз
   text/<язык>-<часть>.json — двустишие и полный текст, посимвольно из entries.json книги
   img/<id>.webp        — гравюра в полном размере: бумага прозрачна, краска одного цвета
@@ -173,8 +173,15 @@ def text():
     B = json.load(open(POD + "kniga.json", encoding="utf-8"))
     fx = lambda v: fr_sp(v) if isinstance(v, str) else [fx(x) for x in v] if isinstance(v, list) else {a: fx(b) for a, b in v.items()}
     B["ui"]["fr"] = fx(B["ui"]["fr"])
+    G = json.load(open(POD + "gruppy.json", encoding="utf-8"))
+    for c, p in enumerate(PARTS, 1):      # в каждой части ровно её сто эмблем, без повторов и пропусков
+        assert sorted(i for g in G[p] for i in g["ids"]) == ["%d-%03d" % (c, n) for n in range(1, 101)], p
+        assert all(g[l] for g in G[p] for l in LANGS), p
+    B["groups"] = {p: [{"n": {l: g[l] for l in LANGS}, "ids": g["ids"]} for g in G[p]] for p in PARTS}
     B["size"] = {n: list(Image.open(OUT + "kniga/" + n + ".webp").size) for n in list(TITLES) + ["razvorot", "ripa-lest"]}
-    open(OUT + "book.json", "w", encoding="utf-8").write(json.dumps(B, ensure_ascii=False, indent=1) + "\n")
+    s = json.dumps(B, ensure_ascii=False, indent=1)
+    s = re.sub(r'\[\s+("\d-\d{3}"(?:,\s+"\d-\d{3}")*)\s+\]', lambda m: "[" + re.sub(r"\s+", " ", m.group(1)) + "]", s)
+    open(OUT + "book.json", "w", encoding="utf-8").write(s + "\n")
     print("тексты: 400")
 
 

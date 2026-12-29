@@ -5,6 +5,7 @@
 const pw = require('playwright'), fs = require('fs'), os = require('os'), path = require('path'), cp = require('child_process');
 const BASE = process.argv[2] || 'http://localhost:8977/', ENG = !process.argv[3] || process.argv[3] === 'оба' ? ['chromium','webkit'] : [process.argv[3]], OUT = process.argv[4] || fs.mkdtempSync(path.join(os.tmpdir(), 'cam-')), WS = process.argv[5] ? [+process.argv[5]] : [390, 1280];
 fs.mkdirSync(OUT, {recursive:true});
+const GR = JSON.parse(fs.readFileSync(os.homedir()+'/Projects/knigi-novye/camerarius/podacha/gruppy.json', 'utf8')), PT = ['plants','animals','birds','fish'], ORD = PT.map(p => GR[p].flatMap(g => g.ids)), nx = (id, k) => { const L = ORD[id[0]-1]; return L[(L.indexOf(id)+k+100)%100]; }, no = id => ORD[id[0]-1].indexOf(id)+1;   // порядок эмблем: по группам
 let bad = 0, n = 0; const ok = (a, v, x) => { n++; if(!v){ bad++; console.log('НЕТ', a, x === undefined ? '' : JSON.stringify(x).slice(0, 500)); } }, W = ms => new Promise(r => setTimeout(r, ms));
 const PY = `
 import sys,subprocess,numpy as np
@@ -28,21 +29,25 @@ async function run(b, eng, w, slow, still){
   await p.goto(BASE+'?perehod#/camerarius/birds'); await p.waitForSelector('.ic-cam-row'); await p.waitForTimeout(slow ? 3500 : 2500);
   const start = Date.now()-t00; await p.evaluate(() => { __f.length = 0; });
   const id = () => p.evaluate(() => ({hash:location.hash, hero:(document.querySelector('.ic-cam-hero')||{src:''}).src.slice(-10, -5), num:(document.querySelector('.ic-cam-num')||{}).textContent, y:scrollY, h1:document.querySelector('.ic-cam h1').textContent, old:document.querySelectorAll('.ic-cam-old').length}));
-  const wait = slow ? 2100 : 900, scroll = y => p.evaluate(y => { window.dispatchEvent(new Event('wheel')); scrollTo(0, y); }, y);
+  const LQ = nx('3-012', 10), wait = slow ? 2100 : 900, scroll = y => p.evaluate(y => { window.dispatchEvent(new Event('wheel')); scrollTo(0, y); }, y);
   const row = i => p.evaluate(i => document.querySelector('#iconologie .ic-cam-row[data-id="'+i+'"]').click(), i);
   const next = d => p.evaluate(d => document.querySelector('.ic-cam-fl [data-d="'+d+'"]').click(), d), bk = () => p.evaluate(() => document.querySelector('.ic-cam-bk').click());
-  await scroll(1500); await W(wait); const y0 = (await id()).y;
-  await row('3-012'); await W(wait); let s = await id(); ok(T+'из списка в эмблему, сверху', s.hash.endsWith('3-012') && s.hero === '3-012' && s.y === 0 && s.num === '12 из 100' && !s.old, s);
+  await scroll(await p.evaluate(() => Math.round(document.querySelector('[data-id="3-012"]').getBoundingClientRect().top+scrollY-300))); await W(wait); const y0 = (await id()).y;
+  await row('3-012'); await W(wait); let s = await id(); ok(T+'из списка в эмблему, сверху', s.hash.endsWith('3-012') && s.hero === '3-012' && s.y === 0 && s.num === no('3-012')+' из 100' && !s.old, s);
   await bk(); await W(wait); s = await id(); ok(T+'«К списку»: то же место', s.hash.endsWith('/birds') && Math.abs(s.y-y0) < 3, [s, y0]);
   await row('3-012'); await W(wait); await scroll(600); await W(300);
   await p.goBack(); await W(wait); s = await id(); ok(T+'«назад» браузера: то же место', s.hash.endsWith('/birds') && Math.abs(s.y-y0) < 3, [s, y0]);
   await row('3-012'); await W(wait); await scroll(700); await W(250);
-  await next(1); await W(wait); s = await id(); ok(T+'листание кнопкой', s.hero === '3-013' && s.y === 0 && s.num === '13 из 100', s);
+  await next(1); await W(wait); s = await id(); ok(T+'листание кнопкой', s.hero === nx('3-012', 1) && s.y === 0 && s.num === no('3-012')+1+' из 100', s);
   if(w < 700){ await p.evaluate(() => { const t = document.querySelector('.ic-cam-hero'), ev = (n, x) => { const e = new Event(n, {bubbles:true, cancelable:true}); e.touches = n === 'touchend' ? [] : [{clientX:x, clientY:300}]; e.changedTouches = [{clientX:x, clientY:300}]; t.dispatchEvent(e); }; ev('touchstart', 300); ev('touchmove', 240); ev('touchmove', 150); ev('touchend', 150); });
-    await W(wait); s = await id(); ok(T+'листание пальцем', s.hero === '3-014' && s.num === '14 из 100', s); await next(-1); await W(wait); }
-  for(let i = 0; i < 9; i++){ await next(1); await W(70); } await W(wait+300); s = await id(); ok(T+'быстрое листание: последняя, без очереди', s.hero === '3-022' && s.hash.endsWith('3-022') && s.num === '22 из 100' && !s.old, s);
-  await W(300); await bk(); await W(wait); s = await id(); const vis = await p.evaluate(() => { const r = document.querySelector('.ic-cam-row[data-id="3-022"]').getBoundingClientRect(); return r.top >= 0 && r.bottom <= innerHeight; }); ok(T+'после листания строка последней видна', s.hash.endsWith('/birds') && vis, s);
+    await W(wait); s = await id(); ok(T+'листание пальцем', s.hero === nx('3-012', 2), s); await next(-1); await W(wait); }
+  for(let i = 0; i < 9; i++){ await next(1); await W(70); } await W(wait+300); s = await id(); ok(T+'быстрое листание: последняя, без очереди', s.hero === LQ && s.hash.endsWith(LQ) && s.num === no(LQ)+' из 100' && !s.old, s);
+  await W(300); await bk(); await W(wait); s = await id(); const vis = await p.evaluate(i => { const r = document.querySelector('#iconologie .ic-cam-row[data-id="'+i+'"]').getBoundingClientRect(); return r.top >= 0 && r.bottom <= innerHeight; }, LQ); ok(T+'после листания строка последней видна', s.hash.endsWith('/birds') && vis, s);
   if(slow){ await row('3-040'); await W(60); await row('3-044'); await W(wait); s = await id(); ok(T+'два нажатия подряд: вторая', s.hero === '3-044', s); await bk(); await W(wait); s = await id(); ok(T+'…и «К списку» в список', s.hash.endsWith('/birds'), s); }
+  // группы и смена вида
+  for(const k of [4, 9, 0]){ await p.evaluate(k => document.querySelectorAll('#iconologie .ic-cam-grs button')[k].click(), k); await W(wait+600); }
+  for(const v of ['grid','list','grid']){ await p.evaluate(v => document.querySelector('#iconologie .ic-cam-sw [data-v="'+v+'"]').click(), v); await W(wait); ok(T+'вид '+v, await p.evaluate(v => !!document.querySelector('#iconologie .ic-cam-'+v) && !document.querySelector('.ic-cam-old'), v)); }
+  await scroll(1500); await W(wait); await p.evaluate(() => document.querySelector('#iconologie .ic-cam-sw [data-v="list"]').click()); await W(wait);
   for(const t of ['/plants', '/fish', '', '/animals']){ await p.evaluate(t => document.querySelector('.ic-cam-nav a[href="#/camerarius'+t+'"]').click(), t); await W(wait); s = await id(); ok(T+'вкладка '+(t||'книга'), s.hash === '#/camerarius'+t && s.y === 0 && !s.old, s); }
   const F = await p.evaluate(() => __f), low = F.filter(x => x[1] < .45), wrong = F.filter((x, i) => i > 60 && x[4] && x[3].endsWith(x[4]) === false && x[2] === 0 && F.slice(i, i+45).every(z => z[3] === x[3] && z[4] === x[4]));
   ok(T+'кадры: страница всегда видна ('+F.length+')', !low.length, low.slice(0, 5)); ok(T+'не та эмблема не застревает', !wrong.length, wrong.slice(0, 3));
