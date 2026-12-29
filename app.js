@@ -9,7 +9,7 @@
   // у iOS Safari он относится к записи истории, и новая запись снова «auto».
   function ensureManual(){ try{ if(history.scrollRestoration !== "manual") history.scrollRestoration = "manual"; }catch(e){} }
   ensureManual();
-  var APP_VER = "311";
+  var APP_VER = "312";
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*$/, "") : "./";
   var root = document.getElementById("iconologie");
@@ -4002,7 +4002,7 @@
     if(!book.camL) book.camL = {};
     return book.camL[part] || (book.camL[part] = [].concat.apply([], camGroups(book, part).map(function(g){ return g.ids.map(function(id){ return book.byId[id]; }); })));
   }
-  function camImg(book, id, small){ var v = book.imgV && book.imgV[id]; return bookBase(book)+(small ? "thumb/" : "img/")+id+".webp"+(v ? "?v="+v : ""); }   // imgV: картинки, пересобранные после выкладки (старая не должна остаться в кеше)
+  function camImg(book, id, small){ var m = book.meta && book.meta.imgV, v = m && m[id]; return bookBase(book)+(small ? "thumb/" : "img/")+id+".webp"+(v ? "?v="+v : ""); }   // imgV: картинки, пересобранные после выкладки (старая не должна остаться в кеше)
   function camTabHref(book, part){ return part ? hrefFor(book, part) : coverHref(book); }
   function camTextOf(book, part){ return book.camT && book.camT[state.lang+"-"+part]; }
   function camLoadText(book, part, cb){

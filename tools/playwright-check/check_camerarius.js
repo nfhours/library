@@ -116,9 +116,18 @@ async function vid(b, eng, w){
   await d.evaluate(() => { location.hash = '#/'; }); await W(1500); const row = await d.evaluate(() => { const r = document.querySelector('.ic-lib-row[data-slug="camerarius"]'); return r && [r.getAttribute('aria-disabled'), (r.querySelector('.ic-lib-tag')||{}).textContent, r.querySelector('img').naturalWidth]; }); ok(T+'в списке «в работе», не открывается', row && row[0] === 'true' && row[1] && row[2] > 0, row);
   ok(T+'консоль', !p.errs.length && !d.errs.length, p.errs.concat(d.errs)); await d.context().close(); await p.context().close();
 }
+// пересобранные гравюры (book.json, imgV) идут со своим номером в адресе и в списке, и крупно; остальные без номера
+async function ver(b, eng){
+  const c = await b.newContext(), p = await c.newPage(); let V = null; p.on('response', async r => { if(/camerarius\/book\.json/.test(r.url())) V = (await r.json().catch(() => ({}))).imgV || {}; });
+  const get = () => p.evaluate(() => [...document.querySelectorAll('#iconologie img')].map(i => i.src.match(/(img|thumb)\/(\d-\d{3})\.webp(?:\?v=(\d+))?$/)).filter(Boolean).map(m => [m[2], +(m[3] || 0)])), bad = [];
+  let k = 0; for(const h of ['', '/plants', '/animals', '/birds', '/fish']){ await p.goto(BASE+'?ver#/camerarius'+h); await p.waitForSelector('.ic-cam h1'); await W(1200); for(const [id, v] of await get()){ k++; if(v !== (V[id] || 0)) bad.push([id, v]); } }
+  for(const id of Object.keys(V).concat('1-001')){ await p.goto(BASE+'?ver#/camerarius/'+id); await p.waitForFunction(i => { const h = document.querySelector('.ic-cam-hero'); return h && h.src.includes('/'+i+'.webp') && h.complete && h.naturalWidth; }, id); for(const [i, v] of await get()){ k++; if(v !== (V[i] || 0)) bad.push([i, v]); } }
+  ok(eng+' номера пересобранных гравюр в адресах ('+k+')', Object.keys(V).length > 0 && k > 400 && !bad.length, bad.slice(0, 8)); await c.close();
+}
 (async () => {
   await Promise.all(ENG.map(async eng => { const b = await pw[eng].launch();
     if(MODE !== 'vid' && eng === ENG[0]) await vse(b);
+    if(MODE !== 'vse') await ver(b, eng).catch(e => ok(eng+' номера', false, e.message));
     if(MODE !== 'vse') await Promise.all((process.argv[5] ? [+process.argv[5]] : [360, 390, 768, 1280]).map(w => vid(b, eng, w).catch(e => ok(eng+' '+w+' до конца', false, e.message))));
     await b.close(); }));
   console.log((bad ? 'ОШИБОК '+bad : 'ВСЁ ВЕРНО')+' из '+n); process.exit(bad ? 1 : 0);

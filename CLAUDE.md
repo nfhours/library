@@ -4,14 +4,14 @@
 
 ### backup-before-camerarius-4
 
-Состояние перед исправлением двух миганий, фразой на странице «Книга» и чисткой 22 гравюр Камерария (app.js v310). Метка есть локально и в `origin`: `nfhours/library` = `fe410834`, `nfhours/camerarius` = `4765046`; в папке книги `~/Projects/knigi-novye/camerarius` только локально (`c2a5d09`). Код, гравюры и фраза откатываются независимо, каждый новым коммитом; для кода версию поднять (в примере 312; если занята — следующую). Книга остаётся скрытой.
+Состояние перед исправлением двух миганий, фразой на странице «Книга» и чисткой 22 гравюр Камерария (app.js v310). Метка есть локально и в `origin`: `nfhours/library` = `fe410834`, `nfhours/camerarius` = `4765046`; в папке книги `~/Projects/knigi-novye/camerarius` только локально (`c2a5d09`). Код, гравюры и фраза откатываются независимо, каждый новым коммитом; для кода версию поднять (в примере 313; если занята — следующую). Книга остаётся скрытой.
 
 ```sh
 # КОД: прыжок к группе и смена вида (в клоне nfhours/library на ветке main); сборку гравюр не трогает
 git fetch origin --tags
 git checkout backup-before-camerarius-4 -- app.js app.css index.html tools/playwright-check/check_camerarius.js tools/playwright-check/check_camerarius_perehod.js
-sed -i '' 's/app.js?v=[0-9]*/app.js?v=312/' index.html
-sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "312"/' app.js
+sed -i '' 's/app.js?v=[0-9]*/app.js?v=313/' index.html
+sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "313"/' app.js
 git add app.js app.css index.html tools && git commit -m "Откат кода к backup-before-camerarius-4" && git push origin main
 
 # ГРАВЮРЫ: все 22 прежние (в клоне nfhours/camerarius на ветке main). Номер в imgV поднять, а не убрать, иначе у людей останется очищенная из кеша
@@ -33,14 +33,14 @@ git checkout backup-before-camerarius-4 -- podacha/kniga.json && git commit -m "
 
 ### backup-before-camerarius-3
 
-Состояние перед группами, видами «Списком / Плиткой», полным текстом и «К книге» у Камерария (app.js v309). Метка есть локально и в `origin`: `nfhours/library` = `e4b3a4ff`, `nfhours/camerarius` = `050851c`; в папке книги `~/Projects/knigi-novye/camerarius` только локально. Достаточно откатить код: лишние поля в данных старый код не читает. Данные без отката кода не откатывать: пропадут надписи переключателя и группы. Каждый откат новым коммитом; для кода версию поднять (в примере 312; если занята — следующую). Книга остаётся скрытой.
+Состояние перед группами, видами «Списком / Плиткой», полным текстом и «К книге» у Камерария (app.js v309). Метка есть локально и в `origin`: `nfhours/library` = `e4b3a4ff`, `nfhours/camerarius` = `050851c`; в папке книги `~/Projects/knigi-novye/camerarius` только локально. Достаточно откатить код: лишние поля в данных старый код не читает. Данные без отката кода не откатывать: пропадут надписи переключателя и группы. Каждый откат новым коммитом; для кода версию поднять (в примере 313; если занята — следующую). Книга остаётся скрытой.
 
 ```sh
 # КОД (в клоне nfhours/library на ветке main)
 git fetch origin --tags
 git checkout backup-before-camerarius-3 -- app.js app.css index.html tools/build_camerarius.py tools/playwright-check/check_camerarius.js tools/playwright-check/check_camerarius_perehod.js
-sed -i '' 's/app.js?v=[0-9]*/app.js?v=312/' index.html
-sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "312"/' app.js
+sed -i '' 's/app.js?v=[0-9]*/app.js?v=313/' index.html
+sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "313"/' app.js
 git add app.js app.css index.html tools && git commit -m "Откат кода к backup-before-camerarius-3" && git push origin main
 
 # ДАННЫЕ, только после отката кода (в клоне nfhours/camerarius на ветке main)
@@ -53,14 +53,14 @@ git checkout backup-before-camerarius-3 -- podacha/kniga.json && git commit -m "
 
 ### backup-before-camerarius-2
 
-Состояние перед красной строкой, сменой страниц без пустого экрана и снятием города у Камерария (app.js v308). Метка есть локально и в `origin`: `nfhours/library` = `434b2126`, `nfhours/camerarius` = `ce5ac6a`; в папке книги `~/Projects/knigi-novye/camerarius` только локально. Код и город откатываются независимо, новым коммитом; для кода версию поднять (в примере 312; если занята — следующую). Книга остаётся скрытой.
+Состояние перед красной строкой, сменой страниц без пустого экрана и снятием города у Камерария (app.js v308). Метка есть локально и в `origin`: `nfhours/library` = `434b2126`, `nfhours/camerarius` = `ce5ac6a`; в папке книги `~/Projects/knigi-novye/camerarius` только локально. Код и город откатываются независимо, новым коммитом; для кода версию поднять (в примере 313; если занята — следующую). Книга остаётся скрытой.
 
 ```sh
 # КОД: отступы и переходы (в клоне nfhours/library на ветке main)
 git fetch origin --tags
 git checkout backup-before-camerarius-2 -- app.js app.css index.html
-sed -i '' 's/app.js?v=[0-9]*/app.js?v=312/' index.html
-sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "312"/' app.js
+sed -i '' 's/app.js?v=[0-9]*/app.js?v=313/' index.html
+sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "313"/' app.js
 git add app.js app.css index.html && git commit -m "Откат кода к backup-before-camerarius-2" && git push origin main
 
 # ГОРОД «Nürnberg» в списке книг (там же)
@@ -77,7 +77,7 @@ git checkout backup-before-camerarius-2 -- podacha/kniga.json README.md && git c
 
 ### backup-before-camerarius
 
-Состояние `nfhours/library` `main` перед книгой Камерария «Символы и эмблемы» (1605), скрытой, status "wip" (app.js v307, `= 4ce1e491`). Метка есть локально и в `origin`. Данные книги — отдельный репозиторий `nfhours/camerarius` (Pages), другие книги не менялись. Код книги отдельный (`isCam`, классы `ic-cam-*`). Два отката независимы, каждый новым коммитом; для кода версию поднять (в примере 312; если занята — следующую).
+Состояние `nfhours/library` `main` перед книгой Камерария «Символы и эмблемы» (1605), скрытой, status "wip" (app.js v307, `= 4ce1e491`). Метка есть локально и в `origin`. Данные книги — отдельный репозиторий `nfhours/camerarius` (Pages), другие книги не менялись. Код книги отдельный (`isCam`, классы `ic-cam-*`). Два отката независимы, каждый новым коммитом; для кода версию поднять (в примере 313; если занята — следующую).
 
 ```sh
 # УБРАТЬ КНИГУ ИЗ СПИСКА (в клоне nfhours/library на ветке main); версию кода не менять
@@ -88,8 +88,8 @@ git add library.json && git commit -m "Камерарий: книга убран
 # ВЕРНУТЬ ПРЕЖНИЙ КОД ЦЕЛИКОМ, вместе с записью в списке (там же)
 git fetch origin --tags
 git checkout backup-before-camerarius -- app.js app.css index.html library.json books/_lib/img_sizes.json tools/playwright-check/check_libhome.js tools/playwright-check/check_motifs.js
-sed -i '' 's/app.js?v=[0-9]*/app.js?v=312/' index.html
-sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "312"/' app.js
+sed -i '' 's/app.js?v=[0-9]*/app.js?v=313/' index.html
+sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "313"/' app.js
 git add app.js app.css index.html library.json books/_lib/img_sizes.json tools && git commit -m "Откат к backup-before-camerarius" && git push origin main
 ```
 
