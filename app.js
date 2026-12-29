@@ -9,7 +9,7 @@
   // у iOS Safari он относится к записи истории, и новая запись снова «auto».
   function ensureManual(){ try{ if(history.scrollRestoration !== "manual") history.scrollRestoration = "manual"; }catch(e){} }
   ensureManual();
-  var APP_VER = "312";
+  var APP_VER = "313";
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*$/, "") : "./";
   var root = document.getElementById("iconologie");
@@ -4067,13 +4067,22 @@
   function camViewNow(){ if(!camView){ try{ camView = localStorage.getItem("ic-cam-view") === "grid" ? "grid" : "list"; }catch(e){ camView = "list"; } } return camView; }
   var camAnch = {};    // адрес части -> {v: вид, a: эмблема вверху экрана}: вид с тех пор могли сменить
   var camKeepAt = null;   // смена вида: эмблема остаётся на своём месте экрана
+  // Смена вида подряд без прокрутки: эмблема выбрана один раз, а в каждом виде помнится своё место. Выбирать заново нельзя: в «Плитке» вверху
+  // первая из двух в ряду, и каждая смена уводила бы на шаг вверх. Человек прокрутил (или другая страница, язык, ширина) — отсчёт заново.
+  var camStay = null;     // {k: страница, y: где её оставила смена вида, a: эмблема, pos: {вид: {y: прокрутка, e: низ ряда групп, если он прилип}}}
+  function camStayNow(){
+    var k = [calmHash(location.hash), state.lang, window.innerWidth].join("|");
+    return camStay && camStay.k === k && Math.abs(window.scrollY - camStay.y) <= 1 ? camStay : {k:k, y:window.scrollY, a:camAnchor(), pos:{}};
+  }
   var camRail = null;  // ряд групп открытой страницы: {el, edge()}
   function camAnchor(){
     var l = root.querySelectorAll(".ic-cam-row"), edge = camRail ? camRail.edge() : 0, i, r;
-    for(i = 0; i < l.length; i++){ r = l[i].getBoundingClientRect(); if(r.top + r.height*.45 > edge) return {id:l[i].getAttribute("data-id"), dy:Math.max(12, r.top - edge)}; }
+    for(i = 0; i < l.length; i++){ r = l[i].getBoundingClientRect(); if(r.top + r.height*.45 > edge) return {id:l[i].getAttribute("data-id"), dy:Math.max(12, r.top - edge), y:camTop()}; }
     return null;
   }
-  function camAnchorY(a){ var e = root.querySelector('.ic-cam-row[data-id="'+a.id+'"]'); return e ? Math.max(0, Math.round(e.getBoundingClientRect().top + window.scrollY - camRail.edge() - a.dy)) : 0; }
+  function camTop(){ return camRail && camRail.edge() > camRail.low() + 1 ? window.scrollY : null; }   // ряд групп ещё не прилип (верх страницы): в обоих видах место одно и то же
+  // считается, пока новая страница не прокручена и ряд групп не прилип: брать надо low(), где он будет, а не edge(), где он сейчас
+  function camAnchorY(a){ if(a.y != null) return a.y; var e = root.querySelector('.ic-cam-row[data-id="'+a.id+'"]'); return e ? Math.max(0, Math.round(e.getBoundingClientRect().top + window.scrollY - camRail.low() - a.dy)) : 0; }
   function renderCamPart(book, part, gen, keepPos){
     var u = camUi(book), i = CAM_P.indexOf(part), x = u.parts[i], F = camFocus, V = camViewNow(), G = camGroups(book, part), k = 0; camFocus = "";
     function gname(g){ return g.n ? g.n[state.lang] || g.n.ru : ""; }
@@ -4106,7 +4115,7 @@
     camRailInit(gen);
     groPageEnd(gen, keepPos, []);
     var y = null, h = calmHash(location.hash), old = backTo && camAnch[h];
-    if(camKeepAt) y = camAnchorY(camKeepAt);
+    if(camKeepAt){ var was = camKeepAt.pos[V]; y = was ? was.e == null ? was.y : Math.max(0, was.y + was.e - camRail.low()) : camAnchorY(camKeepAt.a); }   // шапка была свёрнута, а теперь полная: место — от ряда групп
     else if(!keepPos){
       if(old && old.v !== V && old.a) y = camAnchorY(old.a);
       if(F && book.byId[F] && book.byId[F].part === part){
@@ -4130,14 +4139,17 @@
     var end = performance.now() + CAM_VIEW, last = "";
     (function ready(){
       if(!alive()) return;
-      var a = camAnchor(), i = a ? L.findIndex(function(x){ return x.id === a.id; }) : 0;
+      var a = camStayNow().a, i = a ? L.findIndex(function(x){ return x.id === a.id; }) : 0;
       if(a && a.id !== last && performance.now() < end){
         last = a.id;
         Promise.race([Promise.all(L.slice(Math.max(0, i-6), i+14).map(function(x){ return camLoad(camImg(book, x.id, true)); })), new Promise(function(f){ setTimeout(f, end - performance.now()); })]).then(ready);
         return;
       }
       var busy = camOld.length || so.ms ? camEnd - performance.now() : 0; if(busy > 0){ setTimeout(ready, Math.min(busy, 40)); return; }
-      camSwap(function(){ camKeepAt = camAnchor(); backTo = null; try{ route(); }finally{ camKeepAt = null; } }, true, performance.now(), alive, function(){
+      camSwap(function(){
+        var s = camStay = camStayNow(); s.pos[v === "grid" ? "list" : "grid"] = {y:window.scrollY, e:camTop() == null ? camRail.low() : null};
+        camKeepAt = s.a && s; backTo = null; try{ route(); }finally{ camKeepAt = null; } s.y = window.scrollY;
+      }, true, performance.now(), alive, function(){
         var b = own && root.querySelector('.ic-cam-sw [data-v="'+camView+'"]'); if(b) b.focus({preventScroll:true});
       });
     })();
@@ -4208,7 +4220,7 @@
     window.addEventListener("pointerup", function up2(){ if(gen !== renderGen) window.removeEventListener("pointerup", up2); drag = null; });
     rail.addEventListener("click", function(e){ var b = e.target.closest("button"); if(!b || moved){ moved = false; return; } jump(+b.getAttribute("data-g")); });
     place();
-    camRail = {el:el, sync:sync, edge:function(){ var r = el.getBoundingClientRect(); return Math.max(headH(hidden()) + el.offsetHeight, Math.min(r.bottom, window.innerHeight*.4)); }};
+    camRail = {el:el, sync:sync, low:function(){ return headH(hidden()) + el.offsetHeight; }, edge:function(){ var r = el.getBoundingClientRect(); return Math.max(headH(hidden()) + el.offsetHeight, Math.min(r.bottom, window.innerHeight*.4)); }};
   }
   // Длинный абзац делится только по концу предложения: перед точкой обычное слово (не сокращение), дальше прописная, не внутри кавычек. Слова и знаки те же.
   var CAM_ABBR = /^(цент|chil|chap|chant|centur)$/i;
