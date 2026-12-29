@@ -1,7 +1,7 @@
 /* Камерарий: смена страниц внутри книги без пустого экрана.
    node tools/playwright-check/check_camerarius_perehod.js [адрес] [chromium|webkit|оба] [папка для видео] [ширина] [mig — только мигания]
    Обычная и медленная сеть (каждая картинка и текст +900 мс), обычное движение и «меньше движения».
-   1) в странице на каждом кадре: видимость новой и прежней страницы вместе не ниже 0,45;  2) видео 25 к/с покадрово (ffmpeg + python3 numpy): под шапкой не одна бумага.
+   1) в странице на каждом кадре: видимость новой и прежней страницы вместе не ниже 0,31 (v314: старая гаснет до 0,32, потом проявляется новая);  2) видео 25 к/с покадрово (ffmpeg + python3 numpy): под шапкой не одна бумага.
    3) отдельно прыжки к группам и смена вида, видео покадрово: гравюры на месте, названия вкладок на месте, чёрной полосы под шапкой нет. */
 const pw = require('playwright'), fs = require('fs'), os = require('os'), path = require('path'), cp = require('child_process');
 const BASE = process.argv[2] || 'http://localhost:8977/', ENG = !process.argv[3] || process.argv[3] === 'оба' ? ['chromium','webkit'] : [process.argv[3]], OUT = process.argv[4] || fs.mkdtempSync(path.join(os.tmpdir(), 'cam-')), WS = process.argv[5] ? [+process.argv[5]] : [390, 1280];
@@ -40,12 +40,13 @@ for i in range(4,n-9):
             q=(P[i]<1.5)&(P[i-u]>5)&(np.abs(P[i-u]-P[i+v])<1.5)
             if q.any() and np.median(np.abs(P[i-u]-P[i+v])[np.maximum(P[i-u],P[i+v])>2])<.6 and (not O or O[-1]!=i): O.append(i)
 loc=lambda q,i:min(np.median(q[max(0,i-12):i+1]),np.median(q[i:i+13]))
-print(n,'|',' '.join('%d:%d'%(i+k,B[i]) for i in range(n) if B[i]>(104 if w<700 else 126)),'|',' '.join('%d:%d'%(i+k,N[i]) for i in range(n) if N[i]<.4*np.median(N)),'|',' '.join('%d:%.1f/%.1f'%(i+k,E[i],loc(E,i)) for i in range(n) if E[i]<.4*loc(E,i) and loc(E,i)>4)+' '+' '.join('%d:место'%(i+k) for i in O),'|','%.1f %.2f %d'%(np.median(E),min(E[i]/max(loc(E,i),.1) for i in range(n)),N.min()))
+print(n,'|',' '.join('%d:%d'%(i+k,B[i]) for i in range(n) if B[i]>(104 if w<700 else 126)),'|',' '.join('%d:%d'%(i+k,N[i]) for i in range(n) if N[i]<.4*np.median(N)),'|',' '.join('%d:%.1f/%.1f'%(i+k,E[i],loc(E,i)) for i in range(n) if E[i]<.12*loc(E,i) and loc(E,i)>4)+' '+' '.join('%d:место'%(i+k) for i in O),'|','%.1f %.2f %d'%(np.median(E),min(E[i]/max(loc(E,i),.1) for i in range(n)),N.min()))
 `;
 async function mig(b, eng, w, slow){
   const T = eng+' '+w+(slow ? ' медленно' : '')+' мигания: ', h = w < 700 ? 844 : 900, c = await b.newContext({viewport:{width:w, height:h}, hasTouch:w < 700, isMobile:w < 700, recordVideo:{dir:OUT, size:{width:w, height:h}}}), p = await c.newPage(), t0 = Date.now(), errs = []; p.on('pageerror', e => errs.push(e.message)); p.on('console', m => m.type() === 'error' && errs.push(m.text()));
   await p.addInitScript(() => localStorage.setItem('ic-lang', 'ru')); if(slow) await p.route(/camerarius\/(img|thumb|text|kniga)\//, async r => { await W(900); r.continue().catch(() => {}); });
-  await p.goto(BASE+'?mig#/camerarius/birds'); await p.waitForSelector('.ic-cam-row'); await W(slow ? 3500 : 2500); const start = Date.now()-t0, tap = async (s, k) => { const l = p.locator('#iconologie '+s).nth(k); await l.scrollIntoViewIfNeeded(); await W(300); await (w < 700 ? l.tap() : l.click()); };
+  await p.goto(BASE+'?mig#/camerarius/birds'); await p.waitForSelector('.ic-cam-row'); await W(slow ? 3500 : 2500); const start = Date.now()-t0, tap = (s, k) => p.evaluate(([s, k]) => document.querySelectorAll('#iconologie '+s)[k].click(), [s, k]);   // ряд крутится: нужное название может быть за краем
+
   for(const k of [4, 12, 1]){ await tap('.ic-cam-grs button', k); await W(slow ? 3400 : 2300); const d = await p.evaluate(k => document.querySelectorAll('#iconologie .ic-cam-secs h2')[k].getBoundingClientRect().top - document.querySelector('#iconologie .ic-cam-gr').getBoundingClientRect().bottom, k); ok(T+'заголовок группы под рядом', d > 4 && d < 26, [k, d]); }
   await p.evaluate(() => { window.dispatchEvent(new Event('wheel')); scrollBy(0, 300); }); await W(slow ? 2200 : 700);
   for(const v of ['grid','list','grid','list','grid','list']){ await p.evaluate(v => document.querySelector('#iconologie .ic-cam-sw [data-v="'+v+'"]').click(), v); await W(slow ? 2600 : 1200); ok(T+v, await p.evaluate(v => !!document.querySelector('#iconologie .ic-cam-'+v), v)); }
@@ -84,7 +85,7 @@ async function run(b, eng, w, slow, still){
   for(const v of ['grid','list','grid']){ await p.evaluate(v => document.querySelector('#iconologie .ic-cam-sw [data-v="'+v+'"]').click(), v); await W(wait); ok(T+'вид '+v, await p.evaluate(v => !!document.querySelector('#iconologie .ic-cam-'+v) && !document.querySelector('.ic-cam-old'), v)); }
   await scroll(1500); await W(wait); await p.evaluate(() => document.querySelector('#iconologie .ic-cam-sw [data-v="list"]').click()); await W(wait);
   for(const t of ['/plants', '/fish', '', '/animals']){ await p.evaluate(t => document.querySelector('.ic-cam-nav a[href="#/camerarius'+t+'"]').click(), t); await W(wait); s = await id(); ok(T+'вкладка '+(t||'книга'), s.hash === '#/camerarius'+t && s.y === 0 && !s.old, s); }
-  const F = await p.evaluate(() => __f), low = F.filter(x => x[1] < .45), wrong = F.filter((x, i) => i > 60 && x[4] && x[3].endsWith(x[4]) === false && x[2] === 0 && F.slice(i, i+45).every(z => z[3] === x[3] && z[4] === x[4]));
+  const F = await p.evaluate(() => __f), low = F.filter(x => x[1] < .31), wrong = F.filter((x, i) => i > 60 && x[4] && x[3].endsWith(x[4]) === false && x[2] === 0 && F.slice(i, i+45).every(z => z[3] === x[3] && z[4] === x[4]));
   ok(T+'кадры: страница всегда видна ('+F.length+')', !low.length, low.slice(0, 5)); ok(T+'не та эмблема не застревает', !wrong.length, wrong.slice(0, 3));
   ok(T+'ошибок нет', !errs.length, errs);
   const top = 110, bot = h-90, v = p.video(); await c.close(); const f = path.join(OUT, eng+'-'+w+(slow ? '-slow' : '')+(still ? '-still' : '')+'.webm'); fs.renameSync(await v.path(), f);

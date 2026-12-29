@@ -5,6 +5,7 @@
   python3 tools/build_camerarius.py            — всё
   python3 tools/build_camerarius.py text       — только тексты (book.json, entries.json, text/)
   python3 tools/build_camerarius.py img [1-001 …] — гравюры img/ и thumb/ (все или названные)
+  python3 tools/build_camerarius.py thumb      — только лёгкие thumb/ для списков, img/ не трогает (после смены настроек поднять THUMB_V)
   python3 tools/build_camerarius.py oborot     — только 22 гравюры, где убран текст с оборота (OBOROT)
   python3 tools/build_camerarius.py kniga      — титулы, разворот и гравюры страницы «Книга»
 
@@ -32,6 +33,8 @@ INK = (22, 18, 12)          # краска; бумаги в файле нет
 PAPER = (240, 234, 219)     # бумага титулов и разворота
 PARTS = ("plants", "animals", "birds", "fish")
 LANGS = ("ru", "en", "fr")
+THUMB = dict(quality=20, alpha_quality=40, method=6)     # списки: весь рисунок в альфа-канале, вес задаёт alpha_quality
+THUMB_V = 2                 # номер лёгких гравюр в адресе (?v=): настройки сменились — поднять
 
 
 # ---------- гравюры ----------
@@ -144,11 +147,16 @@ def engraving(id_):
     return Image.fromarray(o)
 
 
+def one_thumb(id_, im=None):
+    im = im or engraving(id_)
+    im.resize((400, 400), Image.LANCZOS).save(OUT + "thumb/" + id_ + ".webp", **THUMB)
+    return id_, im.size
+
+
 def one_img(id_):
     im = engraving(id_)
     im.save(OUT + "img/" + id_ + ".webp", quality=60, alpha_quality=90, method=6)
-    im.resize((400, 400), Image.LANCZOS).save(OUT + "thumb/" + id_ + ".webp", quality=60, alpha_quality=88, method=6)
-    return id_, im.size
+    return one_thumb(id_, im)
 
 
 # ---------- страница «Книга» ----------
@@ -259,6 +267,7 @@ def text():
     B["groups"] = {p: [{"n": {l: g[l] for l in LANGS}, "ids": g["ids"]} for g in G[p]] for p in PARTS}
     B["size"] = {n: list(Image.open(OUT + "kniga/" + n + ".webp").size) for n in list(TITLES) + ["razvorot", "ripa-lest"]}
     B["imgV"] = {i: IMG_V for i in OBOROT}
+    B["thumbV"] = THUMB_V
     s = json.dumps(B, ensure_ascii=False, indent=1)
     s = re.sub(r'\[\s+("\d-\d{3}"(?:,\s+"\d-\d{3}")*)\s+\]', lambda m: "[" + re.sub(r"\s+", " ", m.group(1)) + "]", s)
     open(OUT + "book.json", "w", encoding="utf-8").write(s + "\n")
@@ -273,6 +282,9 @@ if __name__ == "__main__":
         ids = list(OBOROT) if a and a[0] == "oborot" else a[1:] or ["%d-%03d" % (c, n) for c in range(1, 5) for n in range(1, 101)]
         with ProcessPoolExecutor() as ex:
             print("гравюры:", len(list(ex.map(one_img, ids))))
+    if a and a[0] == "thumb":
+        with ProcessPoolExecutor() as ex:
+            print("лёгкие гравюры:", len(list(ex.map(one_thumb, a[1:] or ["%d-%03d" % (c, n) for c in range(1, 5) for n in range(1, 101)]))))
     if not a or a[0] == "kniga":
         print(kniga())
     if not a or a[0] == "text":
