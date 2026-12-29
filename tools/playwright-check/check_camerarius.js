@@ -1,4 +1,5 @@
-/* Камерарий: node tools/playwright-check/check_camerarius.js [адрес] [vse|vid] [chromium|webkit]
+/* Камерарий: node tools/playwright-check/check_camerarius.js [адрес] [vse|vid] [chromium|webkit] [ширина]
+   Нагруженная машина: Chromium перестаёт выдавать кадры, и нажатие на группу «застывает» — запускать по одной ширине.
    vse — 400 эмблем на трёх языках: открываются, гравюра загружена, объяснение есть, текст посимвольно равен entries.json папки книги (без деления на абзацы).
    vse — ещё и списки: порядок и названия групп, слово-смысл, девиз, объяснение целиком, оба вида.
    vid — вид и поведение: ширины 360/390/768/1280, меню, группы, два вида, листание, «К книге», «К списку», «назад», смена языка, консоль, сдвиг вбок, места под картинки.
@@ -104,6 +105,7 @@ async function vid(b, eng, w){
     ok(T+L+' группы: консоль', !g.errs.length, g.errs); await g.context().close(); }
   // «Книга» → эмблема → листание → перезагрузка → «К книге» на то же место
   const kn = await page(b, w, 'ru'); await kn.goto(BASE+'?k'+w+'#/camerarius'); await kn.waitForSelector('.ic-cam-covers'); await W(900);
+  await kn.evaluate(() => window.dispatchEvent(new Event('wheel')));   // пока человек не тронул страницу, она держит верх
   await kn.locator('#iconologie a[href*="3-002"]').last().scrollIntoViewIfNeeded(); await W(600); const ky = await kn.evaluate(() => Math.round(scrollY)); await kn.locator('#iconologie a[href*="3-002"]').last().click(); await W(1000);
   const bt0 = await kn.evaluate(() => document.querySelector('.ic-cam-bk').textContent.trim()); await kn.click('.ic-cam-fl [data-d="1"]'); await W(800); await kn.click('.ic-cam-fl [data-d="1"]'); await W(800); await kn.reload(); await W(1500); const bt1 = await kn.evaluate(() => document.querySelector('.ic-cam-bk').textContent.trim()+location.hash);
   await kn.click('.ic-cam-bk'); await W(1300); const ke = await kn.evaluate(() => [location.hash, Math.round(scrollY)]); ok(T+'«К книге»: то же место', bt0 === 'К книге' && bt1 === 'К книге#/camerarius/'+nx('3-002', 2) && ke[0] === '#/camerarius' && Math.abs(ke[1]-ky) < 3, [bt0, bt1, ke, ky]); ok(T+'«Книга»: консоль', !kn.errs.length, kn.errs); await kn.context().close();
@@ -117,7 +119,7 @@ async function vid(b, eng, w){
 (async () => {
   await Promise.all(ENG.map(async eng => { const b = await pw[eng].launch();
     if(MODE !== 'vid' && eng === ENG[0]) await vse(b);
-    if(MODE !== 'vse') await Promise.all([360, 390, 768, 1280].map(w => vid(b, eng, w).catch(e => ok(eng+' '+w+' до конца', false, e.message))));
+    if(MODE !== 'vse') await Promise.all((process.argv[5] ? [+process.argv[5]] : [360, 390, 768, 1280]).map(w => vid(b, eng, w).catch(e => ok(eng+' '+w+' до конца', false, e.message))));
     await b.close(); }));
   console.log((bad ? 'ОШИБОК '+bad : 'ВСЁ ВЕРНО')+' из '+n); process.exit(bad ? 1 : 0);
 })();
