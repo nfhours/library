@@ -2490,6 +2490,7 @@ html[data-menu] .ic h2.ic-mot-sh.ic-mot-sh1{margin-top:26px}
 .ic .ic-cam-txt p:not(.ic-cam-v) + p:not(.ic-cam-v){margin-top:.15em}
 .ic .ic-cam-txt p:last-child{margin-bottom:12px}
 .ic .ic-cam p.ic-cam-st:not(:last-child){margin-bottom:.15em}
+#iconologie.ic-cam-jump ~ #ic-podl{opacity:0}   /* прыжок к группе и смена страницы (app.js, camPodl) */
 /* прежняя страница книги поверх новой, пока та проявляется (camSwap); под шапкой, нажатий не ловит */
 .ic.ic-cam-old{position:fixed;z-index:1;top:0;left:0;right:0;height:100lvh;min-height:0;overflow:hidden;background:none;pointer-events:none}
 .ic.ic-cam-old .ic-wrap{animation:none}

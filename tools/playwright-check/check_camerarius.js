@@ -24,7 +24,7 @@ async function vse(b){
       const id = ORD[P-1][i-1];
       const r = await p.evaluate(async id => {
         if(!location.hash.endsWith(id)) location.replace('#/camerarius/'+id);
-        const t0 = Date.now(), q = s => document.querySelector(s), good = () => { const h = q('.ic-cam-hero'); return h && h.src.endsWith('/'+id+'.webp') && h.complete && q('.ic-cam-txt:not(.ic-cam-wait)'); };
+        const t0 = Date.now(), q = s => document.querySelector(s), good = () => { const h = q('.ic-cam-hero'); return h && h.src.split('?')[0].endsWith('/'+id+'.webp') && h.complete && q('.ic-cam-txt:not(.ic-cam-wait)'); };
         while(!good() && Date.now()-t0 < 15000) await new Promise(r => setTimeout(r, 15));
         const h = q('.ic-cam-hero'), x = q('.ic-cam-txt');
         return {img:h && h.naturalWidth, h1:q('.ic-cam h1').textContent, g:q('.ic-cam-g').textContent, big:q('.ic-cam-big').textContent, motto:q('.ic-cam-motto p').textContent, la:q('.ic-cam-motto [lang]').textContent,
