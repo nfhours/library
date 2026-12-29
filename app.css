@@ -2463,7 +2463,16 @@ html[data-menu] .ic h2.ic-mot-sh.ic-mot-sh1{margin-top:26px}
 .ic .ic-cam-motto p{margin:0;font-size:27px;line-height:1.2;text-wrap:balance}
 .ic .ic-cam-motto span{display:block;font-size:18px;line-height:1.3;color:#7c2a1e;margin-bottom:6px}
 .ic .ic-cam-motto p + span{color:#443c30;margin:8px 0 0}
-.ic .ic-cam-txt p{line-height:1.52;overflow-wrap:break-word}
+.ic .ic-cam-txt p{line-height:1.52;overflow-wrap:break-word;margin:0}
+/* красная строка, как у .ic-text p: проза Камерария и «История». Стихи без отступа, до и после них 12px */
+.ic .ic-cam :is(.ic-cam-txt p:not(.ic-cam-v),p.ic-cam-st){text-indent:1.6em}
+.ic .ic-cam-txt p + p{margin-top:12px}
+.ic .ic-cam-txt p:not(.ic-cam-v) + p:not(.ic-cam-v){margin-top:.15em}
+.ic .ic-cam-txt p:last-child{margin-bottom:12px}
+.ic .ic-cam p.ic-cam-st:not(:last-child){margin-bottom:.15em}
+/* прежняя страница книги поверх новой, пока та проявляется (camSwap); под шапкой, нажатий не ловит */
+.ic.ic-cam-old{position:fixed;z-index:1;top:0;left:0;right:0;height:100lvh;min-height:0;overflow:hidden;background:none;pointer-events:none}
+.ic.ic-cam-old .ic-wrap{animation:none}
 .ic .ic-cam-txt p.ic-cam-v{padding-left:16px;border-left:2px solid #cfc8b8}
 .ic .ic-cam-wait{min-height:215px}
 .ic .ic-cam-cut{max-height:215px;overflow:hidden;-webkit-mask:linear-gradient(#000 55%,transparent);mask:linear-gradient(#000 55%,transparent)}

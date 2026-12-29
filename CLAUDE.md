@@ -2,9 +2,33 @@
 
 ## Метки отката
 
+### backup-before-camerarius-2
+
+Состояние перед красной строкой, сменой страниц без пустого экрана и снятием города у Камерария (app.js v308). Метка есть локально и в `origin`: `nfhours/library` = `434b2126`, `nfhours/camerarius` = `ce5ac6a`; в папке книги `~/Projects/knigi-novye/camerarius` только локально. Код и город откатываются независимо, новым коммитом; для кода версию поднять (в примере 310; если занята — следующую). Книга остаётся скрытой.
+
+```sh
+# КОД: отступы и переходы (в клоне nfhours/library на ветке main)
+git fetch origin --tags
+git checkout backup-before-camerarius-2 -- app.js app.css index.html
+sed -i '' 's/app.js?v=[0-9]*/app.js?v=310/' index.html
+sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "310"/' app.js
+git add app.js app.css index.html && git commit -m "Откат кода к backup-before-camerarius-2" && git push origin main
+
+# ГОРОД «Nürnberg» в списке книг (там же)
+git fetch origin --tags
+git checkout backup-before-camerarius-2 -- library.json
+git commit -m "Камерарий: город возвращён" && git push origin main
+# и в данных (в клоне nfhours/camerarius на ветке main)
+git fetch origin --tags
+git checkout backup-before-camerarius-2 -- book.json README.md
+git commit -m "Откат к backup-before-camerarius-2" && git push origin main
+# и в источнике сборки (в ~/Projects/knigi-novye/camerarius), иначе следующая сборка снова уберёт город
+git checkout backup-before-camerarius-2 -- podacha/kniga.json README.md && git commit -m "Откат к backup-before-camerarius-2"
+```
+
 ### backup-before-camerarius
 
-Состояние `nfhours/library` `main` перед книгой Камерария «Символы и эмблемы» (1605), скрытой, status "wip" (app.js v307, `= 4ce1e491`). Метка есть локально и в `origin`. Данные книги — отдельный репозиторий `nfhours/camerarius` (Pages), другие книги не менялись. Код книги отдельный (`isCam`, классы `ic-cam-*`). Два отката независимы, каждый новым коммитом; для кода версию поднять (в примере 309; если занята — следующую).
+Состояние `nfhours/library` `main` перед книгой Камерария «Символы и эмблемы» (1605), скрытой, status "wip" (app.js v307, `= 4ce1e491`). Метка есть локально и в `origin`. Данные книги — отдельный репозиторий `nfhours/camerarius` (Pages), другие книги не менялись. Код книги отдельный (`isCam`, классы `ic-cam-*`). Два отката независимы, каждый новым коммитом; для кода версию поднять (в примере 310; если занята — следующую).
 
 ```sh
 # УБРАТЬ КНИГУ ИЗ СПИСКА (в клоне nfhours/library на ветке main); версию кода не менять
@@ -15,8 +39,8 @@ git add library.json && git commit -m "Камерарий: книга убран
 # ВЕРНУТЬ ПРЕЖНИЙ КОД ЦЕЛИКОМ, вместе с записью в списке (там же)
 git fetch origin --tags
 git checkout backup-before-camerarius -- app.js app.css index.html library.json books/_lib/img_sizes.json tools/playwright-check/check_libhome.js tools/playwright-check/check_motifs.js
-sed -i '' 's/app.js?v=[0-9]*/app.js?v=309/' index.html
-sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "309"/' app.js
+sed -i '' 's/app.js?v=[0-9]*/app.js?v=310/' index.html
+sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "310"/' app.js
 git add app.js app.css index.html library.json books/_lib/img_sizes.json tools && git commit -m "Откат к backup-before-camerarius" && git push origin main
 ```
 
