@@ -328,7 +328,7 @@
     }
     function add(x, e){ x.nodes.push(e); document.body.appendChild(e); return e; }
     function later(x, f, ms){ x.timers.push(setTimeout(function(){ if(X === x) f(); }, ms)); }
-    function cancel_(){ var x = X; if(!x) return; X = null; x.timers.forEach(clearTimeout); x.nodes.forEach(function(e){ e.remove(); }); }
+    function cancel_(){ var x = X; if(!x) return; X = null; x.timers.forEach(clearTimeout); x.nodes.forEach(function(e){ e.remove(); }); if(x.undo) x.undo(); }
     // страница поставлена под слой: слой снимается, когда она нарисована
     function release(x, swap){
       swap(); if(X !== x) return; x.released = true;
@@ -375,7 +375,7 @@
     function go_(o, swap){
       clearTimeout(idleT); clearTimeout(rest); if(fl) fl.end(); G = null; uncover(); stopNear();
       var held = X && X.turn; if(o.kind === "step" && held){ var x0 = X; x0.turn = false; release(x0, function(){ swap(null); }); return; }
-      var prev = m, x = begin(), veil = add(x, node("ic-kl-veil")), el, mm, y = null, f = null, small = null, big = null, r0, r1, hero, row_, pic_, still = o.still || H.still();
+      var prev = m, x = begin(), veil = add(x, node("ic-kl-veil")), el, mm, y = null, f = null, small = null, big = null, r0, r1, hero, row_, pic_, land_ = null, still = o.still || H.still();
       var fromLeaf = leaf, shown = !!prev && prev.isConnected;
       if(o.kind === "out" || o.kind === "list"){
         el = listCopy(o.t); add(x, el); mm = el.firstChild; y = listPlace(mm, o); mm.style.transform = "translateY("+(-y)+"px)";
@@ -397,11 +397,21 @@
         r0 = hero && hero.getBoundingClientRect();
         if(hero && pic_ && r0.bottom > TOP() + 30){
           r1 = pic_.getBoundingClientRect(); var hi = hero.querySelector("img"), ok = hi && hi.complete && hi.naturalWidth;
-          if(r1.bottom > TOP() && r1.top < window.innerHeight && (ok || loadedPic(o.id))){ f = flyer(x, ok ? hi.src : pics[o.id].src, r0); pic_.style.visibility = "hidden"; }
+          if(r1.bottom > TOP() && r1.top < window.innerHeight && (ok || loadedPic(o.id))){ f = flyer(x, ok ? hi.src : pics[o.id].src, r0); pic_.style.visibility = "hidden";
+            if(ok && loadedPic(o.id)){ land_ = new Image(); land_.src = pics[o.id].src; land_.alt = ""; land_.decoding = "sync"; if(land_.decode) land_.decode().catch(function(){}); } }
         }
       }
       menuShow(o.kind === "in" || o.kind === "leaf" || o.kind === "step");
-      var go = false, done = function(){ if(X !== x || x.done) return; x.done = go = true; veil.style.opacity = el.style.opacity = "1"; if(f && o.kind === "in") hero.style.visibility = ""; release(x, function(){ swap(y); }); };
+      // Гравюры прозрачные: две друг на друге темнеют. Поэтому летящая проявляется в том же кадре, в котором прячется та, из которой она вылетает,
+      // а гравюра в копии под ней не показывается до конца: летящая снимается вместе со слоем
+      var src = f && (o.kind === "in" ? pic_ : hero);
+      // садится в строку та же миниатюра, что стоит в списке (уменьшенная большая на вид чуть светлее); подмена — на ходу, пока гравюра движется
+      function settle_(){ if(land_ && land_.parentNode !== f) f.replaceChild(land_, f.firstChild); }
+      function lift_(){ f.style.opacity = ""; src.style.visibility = "hidden"; }
+      if(f){ f.style.opacity = ".001"; x.undo = function(){ src.style.visibility = ""; }; }
+      var go = false, done = function(){ if(X !== x || x.done) return; x.done = true; veil.style.opacity = el.style.opacity = "1";
+        if(f && !go){ lift_(); f.style.transform = o.kind === "in" ? "none" : tr(r1, r0); }   // нажали ещё раз до начала движения: гравюра сразу на новом месте
+        go = true; settle_(); release(x, function(){ swap(y); }); };
       x.finish = done;
       var run = function(){
         if(X !== x || go) return; go = true;
@@ -410,10 +420,10 @@
         var D_ = !f ? 220 : o.kind === "in" ? FLY_IN : FLY_OUT, last;
         if(!f){ anim_(veil, {opacity:[0, 1]}, {duration:D_, easing:"ease-in-out"}); last = anim_(el, {opacity:[0, 1]}, {duration:D_, easing:"ease-in-out"}); }
         else if(o.kind === "in"){
-          pic_.style.visibility = "hidden"; anim_(f, {transform:[f.style.transform, "none"]}, {duration:D_, easing:EASE});
+          lift_(); anim_(f, {transform:[f.style.transform, "none"]}, {duration:D_, easing:EASE});
           anim_(veil, {opacity:[0, 1]}, {duration:D_*.5, easing:"ease-out"}); last = anim_(el, {opacity:[0, 1]}, {duration:D_*.62, delay:D_*.38, easing:"ease-out"});
         } else {
-          hero.style.visibility = "hidden"; anim_(f, {transform:["none", tr(r1, r0)]}, {duration:D_, easing:IO});
+          lift_(); anim_(f, {transform:["none", tr(r1, r0)]}, {duration:D_, easing:IO}); later(x, settle_, D_*.55);
           anim_(veil, {opacity:[0, 1]}, {duration:D_*.55, easing:"ease-in-out"}); last = anim_(el, {opacity:[0, 1]}, {duration:D_*.8, delay:D_*.2, easing:"ease-in-out"});
         }
         last.onfinish = done; later(x, done, D_ + 150);
@@ -601,7 +611,9 @@
     }
     function halt_(){ clearTimeout(idleT); clearTimeout(rest); stopNear(); fl = null; G = null; tch = null; uncover(); if(m){ halt(m); m.style.transform = m.style.opacity = ""; } drop(); near_ = []; }
     var W0 = VW(); window.addEventListener("resize", function(){
-      if(VW() === W0) return; W0 = VW(); cancel_(); queued = 0; stopNear(); if(!m || !m.isConnected) return; if(leaf && art){ size(); put(W.c[W.near < 0 ? 0 : W.near]); ahead(); } if(fl) fl.end(); G = tch = null; uncover(); m.style.transform = ""; drop(); if(!on()) return;
+      if(VW() === W0) return; W0 = VW(); queued = 0;
+      if(X && !X.turn && !X.released && X.finish) X.finish();   // поворот посреди перехода: сначала ставим страницу, потом убираем слой
+      cancel_(); if(m) halt(m); stopNear(); if(!m || !m.isConnected) return; if(leaf && art){ size(); put(W.c[W.near < 0 ? 0 : W.near]); ahead(); } if(fl) fl.end(); G = tch = null; uncover(); m.style.transform = ""; drop(); if(!on()) return;
       var k = here(), sw = m.querySelector(".ic-kl-sw"); if(sw) pill(sw, sw.querySelector('[aria-pressed="true"]'), true); size(); measure(); if(k) H.scroll(Y(k)); lock = k ? k : -1; put(W.c[k]); idle();
     });
 

@@ -9,7 +9,7 @@
   // у iOS Safari он относится к записи истории, и новая запись снова «auto».
   function ensureManual(){ try{ if(history.scrollRestoration !== "manual") history.scrollRestoration = "manual"; }catch(e){} }
   ensureManual();
-  var APP_VER = "318";
+  var APP_VER = "319";
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*$/, "") : "./";
   var root = document.getElementById("iconologie");
@@ -4168,8 +4168,8 @@
     // соседние гравюры — заранее, когда своя уже есть
     var own = root.querySelector(":scope > .ic-cam .ic-cam-hero"), pre = camPreL.filter(function(k){ return k.gsrc === camImg(book, it.id) && imgDone(k); })[0];
     if(pre){ camPreL.splice(camPreL.indexOf(pre), 1); ["class","width","height","alt"].forEach(function(n){ pre.setAttribute(n, own.getAttribute(n)); }); pre.decoding = "sync"; own.replaceWith(pre); own = pre; }   // уже нарисована заранее
-    function seen(){ own.parentNode.style.backgroundImage = ""; own.parentNode.classList.remove("ic-cam-th"); own.parentNode.classList.add("ic-cam-ok"); camPre(camImg(book, it.id)); }
-    if(imgDone(own)) seen(); else own.addEventListener("load", seen, {once:true});
+    function seen(){ if(own.parentNode.classList.contains("ic-cam-th")) own.style.transition = "none"; own.parentNode.style.backgroundImage = ""; own.parentNode.classList.remove("ic-cam-th"); own.parentNode.classList.add("ic-cam-ok"); camPre(camImg(book, it.id)); }
+    if(imgDone(own)) seen(); else own.addEventListener("load", function(){ if(own.decode) own.decode().then(seen, seen); else seen(); }, {once:true});
     function near(){ if(gen === renderGen) [1, n-1].forEach(function(d){ camPre(camImg(book, L[(i+d)%n].id)); }); }
     if(own.complete) near(); else { own.addEventListener("load", near, {once:true}); own.addEventListener("error", near, {once:true}); }
     groPageEnd(gen, keepPos, []);

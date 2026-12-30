@@ -2,6 +2,19 @@
 
 ## Метки отката
 
+### backup-before-camerarius-potemnenie
+
+Состояние перед правкой потемнения гравюры в начале и конце перехода у Камерария (app.js v318). Метка есть локально и в `origin`: `nfhours/library` = `f2334a78`. Менялся только код (`listy.js`, строка в `app.js`), данные не трогались. Откат новым коммитом; версию поднять (в примере 320; если занята — следующую).
+
+```sh
+# в клоне nfhours/library на ветке main
+git fetch origin --tags
+git checkout backup-before-camerarius-potemnenie -- app.js app.css index.html listy.js
+sed -i '' 's/app.js?v=[0-9]*/app.js?v=320/' index.html
+sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "320"/' app.js
+git add app.js app.css index.html listy.js && git commit -m "Откат к backup-before-camerarius-potemnenie" && git push origin main
+```
+
 ### backup-before-camerarius-perehod
 
 Состояние перед новым переходом «список, статья, список», рядом групп в статье, листанием статей, нижним меню и строкой «Добавлено мной» у Камерария (app.js v317). Метка есть локально и в `origin`: `nfhours/library` = `aa4f56a3`, `nfhours/camerarius` = `16fd80f`; в папке книги только локально (`dbca3af`). Книга остаётся открытой. Код и строка таблицы откатываются независимо, новым коммитом; для кода версию поднять (в примере 319; если занята — следующую). Порядок при откате всего: сначала данные, потом код (старый код без поля `note` показал бы пустой абзац).
