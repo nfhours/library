@@ -1,5 +1,5 @@
 /* Камерарий: node tools/playwright-check/check_camerarius.js [адрес] [vse|vid] [chromium|webkit] [ширина]
-   Нагруженная машина: Chromium перестаёт выдавать кадры, и нажатие на группу «застывает» — запускать по одной ширине.
+   Нагруженная машина: Chromium перестаёт выдавать кадры, и нажатие на группу «застывает» — запускать по одной ширине; CHAST делит прогон на части.
    vse — 400 эмблем на трёх языках: открываются, гравюра загружена, объяснение есть, текст посимвольно равен entries.json папки книги (без деления на абзацы).
    vse — ещё и списки: порядок и названия групп, слово-смысл, девиз, объяснение целиком, оба вида.
    vid — вид и поведение: ширины 360/390/768/1280, меню, группы, два вида, листание, «К книге», «К списку», «назад», смена языка, консоль, сдвиг вбок, места под картинки.
@@ -30,13 +30,13 @@ async function vse(b){
         return {img:h && h.naturalWidth, h1:q('.ic-cam h1').textContent, g:q('.ic-cam-g').textContent, big:q('.ic-cam-big').textContent, motto:q('.ic-cam-motto p').textContent, la:q('.ic-cam-motto [lang]').textContent,
           num:q('.ic-cam-num').textContent, sheets:document.querySelectorAll('.ic-cam-sheet h2').length, txt:[...x.children].map(c => c.innerHTML.split('<br>').map(s => { const d = document.createElement('div'); d.innerHTML = s; return d.textContent; }).join('\n')).join('\n')};
       }, id);
-      const e = src[id][L], want = [...e.distich, ...e.text.flatMap(t => t.s)].join('\n'), one = s => s.replace(/[ \n]/g, ' ');
+      const e = src[id][L], want = [...e.distich, ...e.text.flatMap(t => t.s)].join('\n'), one = s => s.replace(/[ \n\u00a0]/g, ' ');
       ok(L+' '+id+' гравюра', r.img > 700, r.img); ok(L+' '+id+' подпись, смысл, объяснение', r.h1 && r.g && r.big.length > 20);
-      ok(L+' '+id+' девиз', r.motto.includes(e.motto) && r.la === src[id].motto, r.motto); ok(L+' '+id+' текст', one(r.txt) === one(want), one(r.txt).slice(0, 80)); ok(L+' '+id+' номер', r.num.startsWith(i+' ') && r.num.endsWith(' 100'), r.num); cnt++;
+      if(L === 'fr') ok('fr '+id+' кавычки не отрываются от слов', !/« |« | »/.test(r.txt+r.motto+r.big) && !/«[ \n]|[ \n]»/.test(r.txt+r.motto+r.big)); ok(L+' '+id+' девиз', one(r.motto).includes(one(e.motto)) && r.la === src[id].motto, r.motto); ok(L+' '+id+' текст', one(r.txt) === one(want), one(r.txt).slice(0, 80)); ok(L+' '+id+' номер', r.num.startsWith(i+' ') && r.num.endsWith(' 100'), r.num); cnt++;
     }
     for(const v of ['list','grid']){
-      await p.evaluate(([v, h]) => { localStorage.setItem('ic-cam-view', v); location.hash = h; }, [v, '#/camerarius/'+PT[P-1]]); if(v === 'grid') await p.click('#iconologie .ic-cam-sw [data-v="grid"]'); await p.waitForSelector('#iconologie .ic-cam-'+v); await W(300);
-      const r = await p.evaluate(() => { const t = e => e ? e.textContent.replace(/\u00ad/g, '') : null; return [...document.querySelectorAll('#iconologie .ic-cam-secs section')].map(s => [t(s.querySelector('h2')), [...s.querySelectorAll('.ic-cam-row')].map(a => [a.dataset.id, t(a.querySelector('b')), (i => i && getComputedStyle(i).display === 'none' ? null : t(i))(a.querySelector('i')), t(a.querySelector('.ic-cam-rt > span')), a.querySelector('img').alt, a.textContent.includes('\u00ad')])]); });
+      await p.evaluate(([v, h]) => { localStorage.setItem('ic-cam-view', v); location.hash = h; }, [v, '#/camerarius/'+PT[P-1]]); if(v === 'grid') await p.click('#iconologie .ic-kl-sw [data-v="grid"]'); await p.waitForSelector('#iconologie .ic-kl-'+v); await W(300);
+      const r = await p.evaluate(() => { const t = e => e ? e.textContent.replace(/\u00ad/g, '') : null; return [...document.querySelectorAll('#iconologie .ic-kl-secs .ic-kl-sec')].map(s => [t(s.querySelector('h2')), [...s.querySelectorAll('.ic-kl-row')].map(a => [a.dataset.id, t(a.querySelector('b')), (i => i && getComputedStyle(i).display === 'none' ? null : t(i))(a.querySelector('i')), t(a.querySelector('.ic-kl-tx > span')), a.querySelector('img').alt, a.textContent.includes('\u00ad')])]); });
       ok(L+P+v+' группы', JSON.stringify(r.map(g => [g[0], g[1].map(x => x[0])])) === JSON.stringify(GR[PT[P-1]].map(g => [g[L], g.ids])));
       const sp = s => s.replace(/[\u00a0\u202f]/g, ' ');
       for(const x of r.flatMap(g => g[1])){ const e = site[x[0]]; ok(L+' '+x[0]+' '+v+' смысл, девиз, объяснение', sp(x[1]) === sp(e.g[L]) && sp(x[3]) === sp(e.m[L]) && (v === 'grid' ? x[2] === null : sp(x[2]).slice(1, -1).trim() === sp(e.mo[L]) && /^[«“]/.test(x[2])) && sp(x[4]).includes(sp(e.who[L])), JSON.stringify(x)); }
@@ -44,15 +44,17 @@ async function vse(b){
     ok(L+P+' консоль', !p.errs.length, p.errs); ok(L+P+' все 100', cnt === 100); await p.context().close();
   })));
 }
+const CH = x => !process.env.CHAST || process.env.CHAST.split(',').includes(x);   // долгий прогон по частям: CHAST=ru | en | fr (группы этого языка) | ost (всё остальное)
 async function vid(b, eng, w){
-  const p = await page(b, w, 'ru'), T = eng+' '+w+' '; const st = () => p.evaluate(() => ({h:location.hash, y:Math.round(scrollY), sw:document.documentElement.scrollWidth-innerWidth, tab:(document.querySelector('.ic-cam-nav a.on')||{}).textContent, h1:(document.querySelector('.ic-cam h1')||{}).textContent, fl:!!document.querySelector('.ic-cam-fl:not(.ic-cam-flout)')}));
+  const p = await page(b, w, 'ru'), T = eng+' '+w+' '; const st = () => p.evaluate(() => ({h:location.hash, y:Math.round(scrollY), sw:document.documentElement.scrollWidth-innerWidth, tab:(document.querySelector('.ic-kl-nav a.on')||{}).textContent, h1:(document.querySelector('.ic-cam h1')||{}).textContent, fl:!!document.querySelector('.ic-cam-fl:not(.ic-cam-flout)')}));
   const see = s => p.waitForSelector(s, {timeout:20000});
+  if(CH('ost')){
   // мелкий текст, вкладки в экране
   const small = () => p.evaluate(() => { const bad = []; const tw = document.createTreeWalker(document.querySelector('.ic-cam'), 4); while(tw.nextNode()){ const e = tw.currentNode.parentElement; if(tw.currentNode.nodeValue.trim() && e.getClientRects().length && parseFloat(getComputedStyle(e).fontSize) < 18) bad.push(e.className+':'+tw.currentNode.nodeValue.slice(0, 20)); } return bad; });
   await p.goto(BASE+'?a'+w+'#/camerarius'); await see('.ic-cam-covers'); await W(900);
   for(const L of ['fr','en','ru']){
     await p.evaluate(l => document.querySelector('#back-bar-lang [data-lang="'+l+'"], .ic-lang-b[data-lang="'+l+'"]').click(), L); await W(700);
-    const m = await p.evaluate(() => [...document.querySelectorAll('.ic-cam-nav a')].map(a => { const r = a.getBoundingClientRect(), l = a.querySelector('span'); return [r.left >= 0 && r.right <= innerWidth, l.scrollWidth <= l.clientWidth+1, parseFloat(getComputedStyle(a).fontSize)]; }));
+    const m = await p.evaluate(() => [...document.querySelectorAll('.ic-kl-nav a')].map(a => { const r = a.getBoundingClientRect(), l = a.querySelector('span'); return [r.left >= 0 && r.right <= innerWidth, l.scrollWidth <= l.clientWidth+1, parseFloat(getComputedStyle(a).fontSize)]; }));
     ok(T+L+' пять вкладок видны целиком', m.length === 5 && m.every(x => x[0] && x[1] && x[2] >= (w < 380 ? 17 : 18)), JSON.stringify(m));
     for(const h of ['', '/plants', '/animals', '/birds', '/fish', '/1-083', '/3-041']){
       await p.evaluate(x => { location.hash = '#/camerarius'+x; }, h); await W(650);
@@ -66,7 +68,7 @@ async function vid(b, eng, w){
     const a = await q.evaluate(() => document.querySelector('.ic-cam').offsetHeight); await W(2600); const c = await q.evaluate(() => document.querySelector('.ic-cam').offsetHeight); ok(T+h+' без скачков при загрузке', a === c, a+' → '+c); await q.context().close();
   }
   // часть → эмблема → назад той же строкой
-  await p.evaluate(() => { location.hash = '#/camerarius/birds'; }); await see('.ic-cam-row'); await W(2600);   // первые секунды страница держит своё место
+  await p.evaluate(() => { location.hash = '#/camerarius/birds'; }); await see('.ic-kl-row'); await W(2600);   // первые секунды страница держит своё место
   await p.evaluate(() => { window.dispatchEvent(new Event('wheel')); const r = document.querySelector('[data-id="3-041"]').getBoundingClientRect(); scrollTo(0, scrollY+r.top-300); }); await W(400); const y0 = (await st()).y;
   const tap = s => w < 1000 ? p.tap(s) : p.click(s);
   await tap('#iconologie [data-id="3-041"]'); await see('.ic-cam-fl'); await W(900); let s = await st(); ok(T+'эмблема сверху, кнопка есть', s.h.endsWith('3-041') && s.y === 0 && s.fl, JSON.stringify(s));
@@ -76,7 +78,7 @@ async function vid(b, eng, w){
   // листание: кнопка, клавиши, круг; список показывает строку последней эмблемы
   await tap('#iconologie [data-id="3-041"]'); await see('.ic-cam-fl'); await W(700); await tap('.ic-cam-fl [data-d="1"]'); await W(700); await p.keyboard.press('ArrowRight'); await W(700); s = await st(); ok(T+'кнопка и стрелка: через одну', s.h.endsWith(nx('3-041', 2)), s.h);
   for(let i = 0; i < 20; i++){ await p.keyboard.press('ArrowRight'); await W(60); } await W(800); s = await st(); ok(T+'быстрое листание: ещё 20', s.h.endsWith(nx('3-041', 22)), s.h);
-  await tap('.ic-cam-bk'); await W(1100); const vis = await p.evaluate(i => { const r = document.querySelector('#iconologie [data-id="'+i+'"]').getBoundingClientRect(); return [location.hash, r.top > document.querySelector('#iconologie .ic-cam-gr').getBoundingClientRect().bottom-1, r.bottom < innerHeight]; }, nx('3-041', 22)); ok(T+'после листания видна строка последней', vis[1] && vis[2], vis);
+  await tap('.ic-cam-bk'); await W(1100); const vis = await p.evaluate(i => { const r = document.querySelector('#iconologie [data-id="'+i+'"]').getBoundingClientRect(); return [location.hash, r.top > document.querySelector('#iconologie .ic-kl-gr').getBoundingClientRect().bottom-1, r.bottom < innerHeight]; }, nx('3-041', 22)); ok(T+'после листания видна строка последней', vis[1] && vis[2], vis);
   await p.evaluate(i => { location.hash = '#/camerarius/'+i; }, ORD[2][99]); await W(800); await p.keyboard.press('ArrowRight'); await W(800); s = await st(); ok(T+'по кругу: с последней к первой', s.h.endsWith(ORD[2][0]), s.h);
   if(w === 390){   // палец
     await p.evaluate(() => { location.hash = '#/camerarius/'+'3-100'; }); await see('.ic-cam-fl'); await W(700);
@@ -85,24 +87,26 @@ async function vid(b, eng, w){
   // текст сразу целиком; кнопка в 8px от низа и не закрывает последнюю строку
   await p.evaluate(() => { location.hash = '#/camerarius/3-002'; }); await W(1200); await p.evaluate(() => { window.dispatchEvent(new Event('wheel')); scrollTo(0, 1e6); }); await W(500);
   let f = await p.evaluate(() => { const r = document.querySelector('.ic-cam-fl').getBoundingClientRect(), t = [...document.querySelectorAll('.ic-cam-txt p')].pop().getBoundingClientRect(); return [document.querySelector('.ic-cam-txt').offsetHeight, document.querySelectorAll('.ic-cam-more,.ic-cam-cut').length, Math.round(innerHeight-r.bottom), Math.round(r.top-t.bottom)]; }); ok(T+'текст целиком, кнопка у края, строка не закрыта', f[0] > (w < 700 ? 900 : 400) && !f[1] && f[2] === 8 && f[3] >= 10, f);
+  }
   // группы: каждая кнопка, обе высоты шапки, вниз и вверх; оба вида; ничего не вылезает
-  for(const L of ['ru','en','fr']){ const g = await page(b, w, L);
+  for(const L of ['ru','en','fr'].filter(l => CH(l))){ const g = await page(b, w, L);
     for(const v of ['list','grid']) for(const part of L === 'ru' ? PT : ['birds']){
-      await g.goto(BASE+'?g'+w+L+v+part+'#/camerarius/'+part); await g.waitForSelector('.ic-cam-row'); await W(500);
-      if(v === 'grid' && await g.locator('.ic-cam-list').count()){ await g.click('.ic-cam-sw [data-v="grid"]'); await W(500); }
-      const over = await g.evaluate(async () => { await document.fonts.ready; const o = []; for(const e of document.querySelectorAll('#iconologie .ic-cam-rt > *, .ic-cam-secs h2')){ if(e.scrollWidth > e.clientWidth+1) o.push(e.textContent); const r = document.createRange(); r.selectNodeContents(e); const q = r.getBoundingClientRect(), z = e.getBoundingClientRect(); if(q.right > z.right+1.5 || q.left < z.left-1.5) o.push(e.textContent); } const B = [...document.querySelectorAll('.ic-cam-grs button,.ic-cam-sw button')]; return [o, B.every(x => x.offsetHeight >= 44 && parseFloat(getComputedStyle(x).fontSize) >= 18), document.documentElement.scrollWidth-innerWidth]; });
+      await g.goto(BASE+'?g'+w+L+v+part+'#/camerarius/'+part); await g.waitForSelector('.ic-kl-row'); await W(500);
+      if(v === 'grid' && await g.locator('.ic-kl-list').count()){ await g.click('.ic-kl-sw [data-v="grid"]'); await W(500); }
+      const over = await g.evaluate(async () => { await document.fonts.ready; const o = []; for(const e of document.querySelectorAll('#iconologie .ic-kl-tx > *, .ic-kl-secs h2')){ if(e.scrollWidth > e.clientWidth+1) o.push(e.textContent); const r = document.createRange(); r.selectNodeContents(e); const q = r.getBoundingClientRect(), z = e.getBoundingClientRect(); if(q.right > z.right+1.5 || q.left < z.left-1.5) o.push(e.textContent); } const B = [...document.querySelectorAll('.ic-kl-grs button,.ic-kl-sw button')]; return [o, B.every(x => x.offsetHeight >= 44 && parseFloat(getComputedStyle(x).fontSize) >= 18), document.documentElement.scrollWidth-innerWidth]; });
       ok(T+L+v+part+' слова целы, кнопки ≥44 и ≥18', !over[0].length && over[1] && over[2] <= 0, over);
-      const ed = await g.evaluate(() => { const q = document.querySelector('.ic-cam-gr').getBoundingClientRect(); return [q.left, document.documentElement.clientWidth-q.right, q.top+1-document.getElementById('ic-stack').offsetHeight]; }); ok(T+L+v+part+' ряд групп до краёв окна', ed.every(x => Math.abs(x) < 1.5), ed);
+      const ed = await g.evaluate(() => { const q = document.querySelector('.ic-kl-gr').getBoundingClientRect(); return [q.left, document.documentElement.clientWidth-q.right, q.top+1-document.getElementById('ic-stack').offsetHeight]; }); ok(T+L+v+part+' ряд групп до краёв окна', ed.every(x => Math.abs(x) < 1.5), ed);
       const N = GR[part].length, seq = part === 'birds' ? [4, 1, N-1, N-2, 0] : [N-1, 1];
-      for(const k of seq){ await g.evaluate(k => { window.dispatchEvent(new Event('touchstart')); document.querySelectorAll('.ic-cam-grs button')[k].click(); }, k); await W(1200); await g.evaluate(async () => { let y = -1, x = -1, n = 0; const t0 = performance.now(), r = document.querySelector('.ic-cam-grs'); while(n < 5 && performance.now()-t0 < 6000){ await new Promise(f => setTimeout(f, 100)); n = scrollY === y && r.scrollLeft === x ? n+1 : 0; y = scrollY; x = r.scrollLeft; } });
-        const j = await g.evaluate(k => { const h = document.querySelectorAll('.ic-cam-secs h2')[k].getBoundingClientRect(), q = document.querySelector('.ic-cam-gr').getBoundingClientRect(), z = document.getElementById('ic-stack').getBoundingClientRect(), c = document.querySelector('.ic-cam-grs [aria-current]'), cr = c.getBoundingClientRect(); return {gap:Math.round(h.top-q.bottom), stick:Math.round(q.top-z.bottom), cur:[...c.parentNode.children].indexOf(c), vis:cr.left >= -1 && cr.right <= innerWidth+1, end:scrollY+innerHeight >= document.documentElement.scrollHeight-2, sec:document.querySelectorAll('.ic-cam-secs section').length}; }, k);
-        ok(T+L+v+part+' группа '+k, j.gap >= 0 && (j.gap < 60 || j.end) && j.stick === -1 && (j.cur === k || j.end) && j.vis && j.sec === N, JSON.stringify(j)); }
+      for(const k of seq){ await g.evaluate(k => { window.dispatchEvent(new Event('touchstart')); document.querySelectorAll('.ic-kl-grs button')[k].click(); }, k); await W(1200); await g.evaluate(async () => { let y = -1, x = -1, n = 0; const t0 = performance.now(), r = document.querySelector('.ic-kl-grs'); while(n < 5 && performance.now()-t0 < 6000){ await new Promise(f => setTimeout(f, 100)); n = scrollY === y && r.scrollLeft === x ? n+1 : 0; y = scrollY; x = r.scrollLeft; } });
+        const j = await g.evaluate(k => { const h = document.querySelectorAll('#iconologie .ic-kl-secs h2')[k].getBoundingClientRect(), q = document.querySelector('.ic-kl-gr').getBoundingClientRect(), z = document.getElementById('ic-stack').getBoundingClientRect(), c = document.querySelector('.ic-kl-grs [aria-current]'), cr = c.getBoundingClientRect(); return {y:scrollY, gap:Math.round(h.top-q.bottom), stick:Math.round(q.top-z.bottom), cur:[...c.parentNode.children].indexOf(c), vis:cr.left >= -1 && cr.right <= innerWidth+1, end:scrollY+innerHeight >= document.documentElement.scrollHeight-2, sec:document.querySelectorAll('#iconologie .ic-kl-secs .ic-kl-sec').length}; }, k);
+        ok(T+L+v+part+' группа '+k, (k ? j.gap === 14 : j.y === 0) && j.stick === -1 && (j.cur === k || j.end) && j.vis && j.sec === N, JSON.stringify(j)); }
     }
     // смена вида посреди страницы: та же эмблема там же; вид запомнен и общий для частей
     await g.evaluate(() => { window.dispatchEvent(new Event('wheel')); scrollTo(0, 3000); }); await W(900);
-    const top = () => g.evaluate(() => { const e = document.querySelector('#iconologie .ic-cam-gr').getBoundingClientRect().bottom, a = [...document.querySelectorAll('#iconologie .ic-cam-row')].find(x => { const r = x.getBoundingClientRect(); return r.top+r.height*.45 > e; }); return [a.dataset.id, Math.round(a.getBoundingClientRect().top)]; });
-    const t1 = await top(); await g.evaluate(() => document.querySelector('.ic-cam-sw [data-v="list"]').click()); await W(900); const on = await g.evaluate(i => { const r = document.querySelector('#iconologie [data-id="'+i+'"]').getBoundingClientRect(); return [r.top, r.bottom, innerHeight, !!document.querySelector('#iconologie .ic-cam-list'), localStorage.getItem('ic-cam-view')]; }, t1[0]); ok(T+L+' смена вида: та же эмблема', on[0] > 60 && on[0] < on[2]*.75 && on[3] && on[4] === 'list', [t1, on]);
+    const top = () => g.evaluate(() => { const e = document.querySelector('#iconologie .ic-kl-gr').getBoundingClientRect().bottom, a = [...document.querySelectorAll('#iconologie .ic-kl-row')].find(x => { const r = x.getBoundingClientRect(); return r.top+r.height*.45 > e; }); return [a.dataset.id, Math.round(a.getBoundingClientRect().top)]; });
+    const t1 = await top(); await g.evaluate(() => document.querySelector('.ic-kl-sw [data-v="list"]').click()); await W(900); const on = await g.evaluate(i => { const r = document.querySelector('#iconologie [data-id="'+i+'"]').getBoundingClientRect(); return [r.top, r.bottom, innerHeight, !!document.querySelector('#iconologie .ic-kl-list'), localStorage.getItem('ic-cam-view')]; }, t1[0]); ok(T+L+' смена вида: та же эмблема', on[0] > 60 && on[0] < on[2]*.75 && on[3] && on[4] === 'list', [t1, on]);
     ok(T+L+' группы: консоль', !g.errs.length, g.errs); await g.context().close(); }
+  if(!CH('ost')){ await p.context().close(); return; }
   // «Книга» → эмблема → листание → перезагрузка → «К книге» на то же место
   const kn = await page(b, w, 'ru'); await kn.goto(BASE+'?k'+w+'#/camerarius'); await kn.waitForSelector('.ic-cam-covers'); await W(900);
   await kn.evaluate(() => window.dispatchEvent(new Event('wheel')));   // пока человек не тронул страницу, она держит верх
@@ -127,7 +131,7 @@ async function ver(b, eng){
 (async () => {
   await Promise.all(ENG.map(async eng => { const b = await pw[eng].launch();
     if(MODE !== 'vid' && eng === ENG[0]) await vse(b);
-    if(MODE !== 'vse') await ver(b, eng).catch(e => ok(eng+' номера', false, e.message));
+    if(MODE !== 'vse' && CH('ost')) await ver(b, eng).catch(e => ok(eng+' номера', false, e.message));
     if(MODE !== 'vse') await Promise.all((process.argv[5] ? [+process.argv[5]] : [360, 390, 768, 1280]).map(w => vid(b, eng, w).catch(e => ok(eng+' '+w+' до конца', false, e.message))));
     await b.close(); }));
   console.log((bad ? 'ОШИБОК '+bad : 'ВСЁ ВЕРНО')+' из '+n); process.exit(bad ? 1 : 0);

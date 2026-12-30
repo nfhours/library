@@ -13,12 +13,12 @@
 Пишет в репозиторий данных ~/Projects/camerarius (GitHub Pages, nfhours/camerarius):
   book.json            — сведения о книге, надписи и страница «Книга» на трёх языках (podacha/kniga.json), группы эмблем (podacha/gruppy.json)
   entries.json         — лёгкий список: подпись, слово-смысл, объяснение, история, девиз
-  text/<язык>-<часть>.json — двустишие и полный текст, посимвольно из entries.json книги
+  text/<язык>-<часть>.json — двустишие и полный текст, посимвольно из entries.json книги (во французском пробел внутри « » неразрывный)
   img/<id>.webp        — гравюра в полном размере: бумага прозрачна, краска одного цвета
   thumb/<id>.webp      — она же 400 px для списков
-  kniga/               — титулы частей, разворот, медальон Рипы 1677
+  kniga/               — титулы частей, разворот, медальон Рипы 1677, картины конца частей (podacha/konec)
 """
-import json, os, re, sys
+import json, os, re, shutil, sys
 from concurrent.futures import ProcessPoolExecutor
 import cv2
 import numpy as np
@@ -221,6 +221,19 @@ def fr_sp(s):
     return re.sub(r" ([:;?»])", "\u00a0\\1", s).replace("« ", "«\u00a0")
 
 
+def fr_kv(s):
+    """Полный текст: кавычка не отрывается от слова; остальное — посимвольно как в книге."""
+    return s.replace("« ", "«\u00a0").replace(" »", "\u00a0»") if isinstance(s, str) else [fr_kv(x) for x in s]
+
+
+KONEC = ("k1", "k2", "k3", "k4", "polosa")     # конец части: картины с титулов (podacha/konec, вырезаны владельцем) и узор под «Книгой»
+
+
+def konec():
+    for n in KONEC:
+        shutil.copyfile(POD + "konec/" + n + ".webp", OUT + "kniga/" + n + ".webp")
+
+
 def text():
     E = json.load(open(SRC + "entries.json", encoding="utf-8"))
     pro, smy = rows("prosto.txt"), rows("smysl.txt")
@@ -246,8 +259,9 @@ def text():
                 who, g, m = ours[l][k]
             assert who and g and m, (k, l)
             it["who"][l], it["g"][l], it["m"][l] = f(who), f(g), f(m)
-            it["mo"][l] = e[l]["motto"]
-            full[l, part][k] = {"d": e[l]["distich"], "t": [b["s"] for b in e[l]["text"]]}
+            q = fr_kv if l == "fr" else lambda x: x
+            it["mo"][l] = q(e[l]["motto"])
+            full[l, part][k] = {"d": q(e[l]["distich"]), "t": [q(b["s"]) for b in e[l]["text"]]}
         it["fr"], it["ru"], it["en"] = (it["who"][l] for l in ("fr", "ru", "en"))     # общие поля библиотеки
         items.append(it)
     assert len(items) == 400
@@ -265,7 +279,7 @@ def text():
         assert sorted(i for g in G[p] for i in g["ids"]) == ["%d-%03d" % (c, n) for n in range(1, 101)], p
         assert all(g[l] for g in G[p] for l in LANGS), p
     B["groups"] = {p: [{"n": {l: g[l] for l in LANGS}, "ids": g["ids"]} for g in G[p]] for p in PARTS}
-    B["size"] = {n: list(Image.open(OUT + "kniga/" + n + ".webp").size) for n in list(TITLES) + ["razvorot", "ripa-lest"]}
+    B["size"] = {n: list(Image.open(OUT + "kniga/" + n + ".webp").size) for n in list(TITLES) + ["razvorot", "ripa-lest", *KONEC]}
     B["imgV"] = {i: IMG_V for i in OBOROT}
     B["thumbV"] = THUMB_V
     s = json.dumps(B, ensure_ascii=False, indent=1)
@@ -287,5 +301,7 @@ if __name__ == "__main__":
             print("лёгкие гравюры:", len(list(ex.map(one_thumb, a[1:] or ["%d-%03d" % (c, n) for c in range(1, 5) for n in range(1, 101)]))))
     if not a or a[0] == "kniga":
         print(kniga())
+    if not a or a[0] in ("kniga", "text"):
+        konec()
     if not a or a[0] == "text":
         text()
