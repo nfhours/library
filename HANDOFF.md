@@ -827,3 +827,13 @@ e9c36a9|2026-10-25|Fix cartb20 page: 417 -> 378
 ## Камерарий, v319: гравюра не темнеет при переходе
 
 Прозрачные гравюры накладывались: в начале входа и возврата (летящая поверх той, что ещё не спрятана) и после посадки на входе (копия под летящей). Правка в `listy.js`, `go_`. На медленной сети заодно убран пустой кадр после посадки (`app.js`, `seen` в `renderCamItem`). Замеры и видео: `_review/camerarius-10/`. Откат: `backup-before-camerarius-potemnenie`.
+
+## «Символы и емблемата», 1705 (v320, 30.12.2026; закрыта, status "wip")
+
+- Комплект и задание: `~/Projects/knigi-novye/symbola1705/komplekt/`. Данные: `nfhours/symbola1705` (Pages), локально `~/Projects/symbola1705`. Сборка: `tools/build_symbola1705.py` (довод `text` — только тексты).
+- Код в `app.js`: `isSym`, `sym*`; Камерарий и она делят `camHost`, `renderCamTab`, `camGo`. Стили `ic-sym-*` в `app.css`, `ic-kl-or`, `ic-kl-srow`, `ic-kl-wall`, `ic-kl-round` в `listy.css`.
+- Адреса: `#/symbola1705`, `/odd`, `/all` (стена), `/<тема>` (love, plant, bird, beast, thing, arms, hero, snake, sky, sea), `/sheets`, `/0588`. Соседние гравюры идут по вкладке, из которой вошли (`history.state.camFrom`), при прямой ссылке — по теме.
+- **Флаг `hidden: true` в `library.json`.** Книги со status "wip" главная показывает бледными в разделе «В работе»; `hidden` убирает карточку совсем. **Открыть книгу:** поставить `"status": "ready"` и убрать строку `"hidden": true`; версию кода не менять.
+- Новые настройки `listy.js` (`strip`, `round`, `lazy`; у вкладок `wall`, `under`, `view`) описаны в `_docs/shablon-knigi.md`; у Камерария не заданы.
+- Старые опечатки в русских девизах стоят намеренно. Голландский `title` из исходного `entries.json` на сайте не показывается.
+- Проверка: `tools/playwright-check/check_symbola1705.js` (все 840 на трёх языках против `kniga.json`; поведение при 390, 430 и 1280). Отчёт: `_review/symbola1705/otchet.md`.

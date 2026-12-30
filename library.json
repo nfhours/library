@@ -94,6 +94,34 @@
           "fr": "Quatre cents plantes, animaux, oiseaux et poissons, et ce que chacun enseigne"
         }
       }
+    },
+    {
+      "slug": "symbola1705",
+      "path": "https://nfhours.github.io/symbola1705/",
+      "status": "wip",
+      "hidden": true,
+      "thumb": "books/_lib/symbola1705.webp",
+      "meta": {
+        "title": {
+          "original": "Symbola et emblemata",
+          "ru": "Символы и емблемата (1705)",
+          "en": "Symbols and Emblems (1705)",
+          "fr": "Symboles et emblèmes (1705)"
+        },
+        "author": "",
+        "year": 1705,
+        "libThumb": "lib-thumb.webp",
+        "libTitle": {
+          "ru": "Символы и емблемата (1705)",
+          "en": "Symbols and Emblems (1705)",
+          "fr": "Symboles et emblèmes (1705)"
+        },
+        "libDesc": {
+          "ru": "840 маленьких гравюр с девизами на восьми языках. Напечатана для России по указу Петра Великого",
+          "en": "840 small engravings with mottoes in eight languages, printed for Russia by order of Peter the Great",
+          "fr": "840 petites gravures avec des devises en huit langues, imprimées pour la Russie sur ordre de Pierre le Grand"
+        }
+      }
     }
   ]
 }

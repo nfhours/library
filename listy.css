@@ -106,6 +106,28 @@ html:has(#iconologie > .ic-kl-in),.ic .ic-kl{overflow-anchor:none}
 @media (max-width:374px){.ic .ic-kl-row{grid-template-columns:100px minmax(0,1fr);gap:11px}}
 @media (hover:hover){.ic .ic-kl-row:hover b{color:var(--kl-motto)}}
 
+/* ---------- строка-картинка из книги, смысл в скобках, пометка (items.strip, items.mark) ---------- */
+/* u — слово: окно на полосу --u; все меры в точках скана, --s переводит их в точки экрана */
+.ic .ic-kl .ic-kl-or{display:flex;flex-wrap:wrap;--s:.27px;margin:0 0 5px;padding:0 1px}
+.ic .ic-kl-or u{display:block;flex:none;text-decoration:none;height:calc(104*var(--s));width:calc(var(--w)*var(--s));margin-right:calc(var(--g)*var(--s));background:var(--u) calc(var(--x)*-1*var(--s)) calc(-10*var(--s))/calc(var(--W)*var(--s)) calc(122*var(--s)) no-repeat}
+.ic .ic-kl-art .ic-kl-or{--s:.4px;justify-content:center;margin:0 0 10px}
+.ic .ic-kl-srow .ic-kl-tx b{font-weight:400;font-size:20px;line-height:1.24;margin:4px 0 5px;color:var(--kl-motto);text-wrap:pretty;hyphens:none;-webkit-hyphens:none}
+.ic .ic-kl-srow .ic-kl-tx b small{display:block;font-size:17px;line-height:1.3;margin-top:3px;color:#4d4536}
+.ic .ic-kl-srow .ic-kl-tx i{color:#4d4536}
+.ic .ic-kl-grid .ic-kl-rows:has(> .ic-kl-srow){align-items:start}
+.ic .ic-kl-grid .ic-kl-srow .ic-kl-or{justify-content:center;margin-top:8px}
+.ic .ic-kl-grid .ic-kl-srow .ic-kl-tx b{text-wrap:pretty}
+/* ---------- стена тем (tabs.wall): ряда групп нет, страница начинается выше ---------- */
+.ic .ic-kl-wl{margin-top:-38px}
+.ic .ic-kl-wall{display:grid;grid-template-columns:1fr 1fr;gap:28px 18px;align-items:start}
+.ic .ic-kl .ic-kl-wall a{display:block;text-align:center}
+.ic .ic-kl-wall img{display:block;width:100%;height:auto;aspect-ratio:1;border-radius:50%;transition:transform .25s;-webkit-user-drag:none}
+.ic .ic-kl-wall a:active img{transform:scale(.97)}
+.ic .ic-kl-wall b{display:block;font-weight:500;font-size:23px;line-height:1.15;margin-top:10px}
+.ic .ic-kl-wall span{display:block;font-size:19px;color:#4d4536}
+@media (min-width:620px){.ic .ic-kl-wall{grid-template-columns:repeat(3,1fr)}}
+.ic-kl-fly.ic-kl-round img{border-radius:50%}   /* настройка round */
+
 /* ---------- конец части ---------- */
 .ic .ic-kl-fin{display:flow-root;text-align:center}
 .ic .ic-kl-fin img{display:block;height:auto}

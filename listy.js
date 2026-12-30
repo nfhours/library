@@ -25,7 +25,9 @@
     try{ view = localStorage.getItem(C.viewKey) === "grid" ? "grid" : "list"; }catch(e){}
 
     // ---------- данные ----------
-    function data(){ if(key !== H.key()){ key = H.key(); D = C.data(); D.by = {}; D.tabs.forEach(function(t, i){ t.i = i; D.by[t.id] = t; }); } return D; }
+    function data(){ if(key !== H.key()){ key = H.key(); D = C.data(); D.by = {}; D.tabs.forEach(function(t, i){ t.i = i; D.by[t.id] = t; if(t.wall) t.groups = [{name:t.label, bare:true, html:wall(t)}]; }); } return D; }
+    function navT(t){ return D.by[t].under || t; }                                          // вкладка в шапке: у темы это вкладка со стеной
+    function vw(t){ return D.by[t].view || view; }                                          // у вкладки может быть один вид, без переключателя
     function names(t){ return D.by[t].groups; }
     function listed(t){ return !!D.by[t].groups[0].items; }
     function ids(t){ var o = []; names(t).forEach(function(g){ (g.items||[]).forEach(function(x){ o.push(x.id); }); }); return o; }
@@ -36,11 +38,31 @@
     function end(t){ return C.end === 5 && frame(t) === 5 ? 2 : C.end; }                    // картина на нижней линии: у рамки 5 линию не разорвать, картина встаёт под рамкой
 
     // ---------- разметка: одна и та же для страницы и для листа ----------
+    // строка-картинка: полоса, вырезанная из книги, кусками по словам, чтобы переносилась. Куски [x, ширина, пробел] — в точках скана, высота полосы 122; масштаб --s в listy.css
+    var strips = {};   // id -> {im, ok}
+    function strip(x){
+      var s = x.strip, o = strips[x.id];
+      return '<span class="ic-kl-or" data-r="'+esc(x.id)+'" role="img" aria-label="'+esc(s.alt)+'" style="--W:'+s.w+(o && o.ok ? ";--u:url("+esc(o.im.src)+")" : "")+'">'+s.p.map(function(a){ return '<u style="--x:'+a[0]+';--w:'+a[1]+';--g:'+Math.min(a[2], 44)+'"></u>'; }).join("")+'</span>';
+    }
+    function stripLoad(i){
+      if(!C.strip || strips[i]) return; var o = strips[i] = {im:new Image(), ok:false};
+      o.im.onload = function(){ o.ok = true; all('.ic-kl-or[data-r="'+i+'"]', document).forEach(function(e){ e.style.setProperty("--u", "url("+o.im.src+")"); }); };
+      o.im.onerror = function(){ delete strips[i]; o.n = 1; setTimeout(function(){ if(document.querySelector('.ic-kl-or[data-r="'+i+'"]')) stripLoad(i); }, 2500); };
+      o.im.src = C.strip(i);
+    }
+    // стена: большие гравюры-двери, по одной на тему
+    function wall(t){
+      return '<div class="ic-kl-wl"><h1 data-anchor="h">'+esc(t.title)+'</h1><p class="ic-kl-lead">'+esc(t.lead)+'</p><div class="ic-kl-wall">'+t.wall.map(function(x){
+        return '<a href="'+esc(x.href)+'" data-anchor="w'+esc(x.id)+'" draggable="false"><img src="'+esc(x.src)+'" width="'+x.w+'" height="'+x.h+'" alt="" decoding="sync"><b>'+esc(x.title)+'</b><span>'+esc(x.text)+'</span></a>'; }).join("")+'</div></div>';
+    }
     function row(x){
+      if(x.strip) return '<a class="ic-kl-row ic-kl-srow" href="'+esc(x.href)+'" data-id="'+esc(x.id)+'" data-anchor="r'+esc(x.id)+'" draggable="false"><span class="ic-kl-pic"></span>'+
+        '<span class="ic-kl-tx">'+strip(x)+'<b>('+esc(x.title)+')'+(x.mark ? '<small>'+esc(x.mark)+'</small>' : "")+'</b><i>'+esc(x.text)+'</i></span></a>';
       return '<a class="ic-kl-row" href="'+esc(x.href)+'" data-id="'+esc(x.id)+'" data-anchor="r'+esc(x.id)+'" draggable="false"><span class="ic-kl-pic"></span>'+
         '<span class="ic-kl-tx"><b>'+esc(x.title)+'</b>'+(x.motto ? '<i>'+esc(x.motto)+'</i>' : "")+'<span>'+esc(x.text)+'</span></span></a>';
     }
-    function group(g, k, cap){
+    function group(g, k, cap, sh){
+      if(sh) return '<fieldset role="group" class="ic-kl-sec" data-g="'+k+'" data-anchor="g'+k+'" data-sh style="min-height:'+sh+'px"><legend><h2>'+esc(g.title || g.name)+'</h2></legend><div class="ic-kl-rows"></div></fieldset>';
       var b = g.items ? '<div class="ic-kl-rows">'+(cap ? g.items.slice(0, cap) : g.items).map(row).join("")+'</div>' : g.html;
       if(g.bare) return '<section class="ic-kl-sec ic-kl-bare" data-g="'+k+'">'+b+'</section>';
       return '<fieldset role="group" class="ic-kl-sec" data-g="'+k+'" data-anchor="g'+k+'"><legend><h2>'+esc(g.title || g.name)+'</h2></legend>'+b+'</fieldset>';
@@ -48,7 +70,7 @@
     function head(t){
       var T = D.by[t]; if(!listed(t)) return "";
       return '<div class="ic-kl-hd"><h1 data-anchor="h">'+esc(T.title)+'</h1><p class="ic-kl-lead">'+esc(T.lead)+'</p>'+
-        '<div class="ic-kl-sw" role="group" aria-label="'+esc(D.viewsLabel)+'"><i class="ic-kl-pl"></i>'+["list","grid"].map(function(v, n){ return '<button type="button" data-v="'+v+'" aria-pressed="'+(v === view)+'">'+esc(D.views[n])+'</button>'; }).join("")+'</div></div>';
+        (T.view ? "" : '<div class="ic-kl-sw" role="group" aria-label="'+esc(D.viewsLabel)+'"><i class="ic-kl-pl"></i>'+["list","grid"].map(function(v, n){ return '<button type="button" data-v="'+v+'" aria-pressed="'+(v === view)+'">'+esc(D.views[n])+'</button>'; }).join("")+'</div>')+'</div>';
     }
     function pic(e, cls){ return '<img class="'+cls+'" src="'+esc(e.src)+'" width="'+e.w+'" height="'+e.h+'" alt="'+esc(e.alt||"")+'" decoding="sync">'; }
     function fin(t){
@@ -58,16 +80,26 @@
       else if(e && v !== 1) h = pic(e, "ic-kl-med")+(v === 3 && e.text ? '<p>'+esc(D.q[0]+e.text+D.q[1])+'</p>' : "");
       return h ? '<div class="ic-kl-fin">'+h+'</div>' : "";
     }
+    // Очень длинная вкладка (lazy и один вид, view): раз построенная, дальше она собирается с пустыми рамками вдали от экрана. Высоты рамок запомнены, страница той же длины;
+    // рамка наполняется, когда до неё остаётся экран-другой (hydrate)
+    var HC = {};   // язык|вкладка|ширина -> {h: высоты, y: места заголовков}
+    function hk(t){ return key+"|"+t+"|"+VW(); }
+    function virt(t){ return C.lazy && D.by[t].view ? HC[hk(t)] : null; }
+    function close_(c, k, y){ var h = window.innerHeight; return c.y[k] < y + h*2.5 && (k + 1 >= c.y.length || c.y[k+1] > y - h*1.5); }
+    function secsV(t, y, i){
+      var c = virt(t), f = i ? item(t, i) : null; if(!c) return secs(t, 0, names(t).length);
+      return names(t).map(function(g, k){ return group(g, k, 0, close_(c, k, y || 0) || f && Math.abs(k - f.k) < 3 ? 0 : c.h[k]); }).join("");
+    }
     function secs(t, a, b, cap){ return names(t).slice(a, b).map(function(g, i){ return group(g, a+i, cap); }).join(""); }
     function open_(t){ return '<div class="ic-wrap ic-kl '+(D.by[t].cls||"")+'" data-frame="'+frame(t)+'" data-end="'+end(t)+'" style="'+esc(vars())+'">'; }
-    function page(t){ return open_(t)+(D.pre||"")+head(t)+'<div class="ic-kl-secs ic-kl-'+view+'">'+secs(t, 0, 99)+'</div>'+fin(t)+'</div>'; }
+    function page(t, y, i, full){ return open_(t)+(D.pre||"")+head(t)+'<div class="ic-kl-secs ic-kl-'+vw(t)+'">'+(full ? secs(t, 0, names(t).length) : secsV(t, y, i))+'</div>'+fin(t)+'</div>'; }
 
     // ---------- шапка ----------
     function stack(){ return root.querySelector(":scope > .ic-stack"); }
     function TOP(){ var s = stack(); return s ? s.offsetHeight + (W.el ? W.el.offsetHeight - 1 : 0) : 0; }   // низ ряда: край на 1px заходит под вкладки
     function shell(){
       return '<div class="ic-stack ic-kl-stack" id="ic-stack" style="'+esc(vars())+'"><nav class="ic-booktabs ic-kl-nav" id="ic-booktabs" aria-label="'+esc(D.navLabel)+'"><div class="ic-bt-tabs"><i class="ic-kl-pl"></i>'+
-        D.tabs.map(function(t){ return '<a href="'+esc(t.href)+'" data-t="'+esc(t.id)+'" draggable="false"><span class="ic-bt-label">'+esc(t.label)+'</span></a>'; }).join("")+
+        D.tabs.filter(function(t){ return !t.under; }).map(function(t){ return '<a href="'+esc(t.href)+'" data-t="'+esc(t.id)+'" draggable="false"><span class="ic-bt-label">'+esc(t.label)+'</span></a>'; }).join("")+
         '</div></nav><nav class="ic-kl-gr ic-kl-off" aria-label="'+esc(D.rowLabel)+'"><div class="ic-kl-gin"><div class="ic-kl-grs"></div><div class="ic-kl-lens" aria-hidden="true"><div class="ic-kl-grs"></div></div></div></nav></div><div id="ic-rb-dim"></div>';
     }
     // подложка едет к выбранному сразу, в момент нажатия
@@ -78,14 +110,14 @@
       if(now){ void p.offsetWidth; p.style.transition = ""; }
     }
     function navOn(t, now){
-      var box = stack().querySelector(".ic-bt-tabs"), on;
-      all("a", box).forEach(function(a){ var y = a.getAttribute("data-t") === t; if(y) on = a; a.classList.toggle("on", y); if(y) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
+      var box = stack().querySelector(".ic-bt-tabs"), on, n = navT(t);
+      all("a", box).forEach(function(a){ var y = a.getAttribute("data-t") === n; if(y) on = a; a.classList.toggle("on", y); if(y) a.setAttribute("aria-current", n === t ? "page" : "true"); else a.removeAttribute("aria-current"); });
       pill(box, on, now);
     }
     function rowShow(on){ if(!W.el) return; W.el.classList.toggle("ic-kl-off", !on); stack().classList.toggle("ic-kl-gron", on); }
     // новые слова в ряду: d — откуда приезжают, 0 — сразу
     function mark(t, d, now){
-      var k = key+"|"+t, fresh = W.k !== k; tab = t; navOn(t, now); rowShow(true);
+      var k = key+"|"+t, fresh = W.k !== k; tab = t; navOn(t, now); rowShow(!D.by[t].wall);
       if(fresh){
         W.k = k; stopRow(); clearTimeout(rest); W.drag = null;
         W.trk.innerHTML = names(t).map(function(g, i){ return '<button type="button" data-g="'+i+'">'+esc(g.name)+'</button>'; }).join("");
@@ -174,29 +206,42 @@
     }
     // высоты кусков целые: заголовок на странице и на листе стоит точка в точку, снятие листа не видно
     function whole(r){
-      fitNames(r); var s = all(".ic-kl-hd,.ic-kl-sec,.ic-kl-fin", r); s.forEach(function(e){ e.style.minHeight = ""; });
+      fitNames(r); var s = all(".ic-kl-hd,.ic-kl-sec:not([data-sh]),.ic-kl-fin", r); s.forEach(function(e){ e.style.minHeight = ""; });
       s.map(function(e){ return Math.ceil(e.getBoundingClientRect().height - .01); }).forEach(function(v, i){ s[i].style.minHeight = v+"px"; });
     }
     function tall(){ return Math.max(window.innerHeight, parseFloat(document.documentElement.style.getPropertyValue("--ic-vh")) || 0); }   // наибольшая высота окна: адресная строка Safari запас внизу не меняет
     function measure(){
-      if(!on()) return; whole(m); hs = heads(m).map(topOf);
+      if(!on()) return; if(m.klH && m.klH !== hk(tab)) hydrate(true); whole(m); hs = heads(m).map(topOf);
+      if(C.lazy && D.by[tab].view && !m.querySelector("[data-sh]")) HC[hk(tab)] = {h:heads(m).map(function(e){ return e.offsetHeight; }), y:hs};
       var e = m.lastElementChild; m.style.paddingBottom = Math.max(70, Math.ceil(tall() - TOP() - GAP - (topOf(e) + e.offsetHeight - hs[hs.length-1])))+"px";   // последняя группа тоже встаёт под шапку
       sized = sig();
+    }
+    function hydrate(every){
+      if(!m || !m.klH) return; var c = {y:hs}, y = window.scrollY, n = 0;
+      all("[data-sh]", m).forEach(function(e){
+        var k = +e.getAttribute("data-g"); if(every !== true && every !== k && !close_(c, k, y)) return; n++;
+        e.querySelector(".ic-kl-rows").innerHTML = names(m.klT)[k].items.map(row).join(""); e.removeAttribute("data-sh"); pics_(e, m.klT);
+      });
+      if(!m.querySelector("[data-sh]")) m.klH = ""; if(n) sized = sig();
     }
     // размеры того, что внутри рамок: свои высоты (whole) снаружи прячут, что шрифт пришёл позже разметки
     function parts(){ return all(".ic-kl-sec > *,.ic-kl-sec > legend > h2,.ic-kl-hd > *", m); }
     function sig(){ return m.offsetWidth+parts().map(function(e){ return "|"+e.offsetWidth+","+e.offsetHeight; }).join(""); }
+    // стена помнит своё место, пока ходят по её темам; ушли на другую вкладку — снова с верха
+    var wallY = 0;
+    function wallKeep(t){ var w = D.by[tab]; if(D.by[t].wall) return; if(!D.by[t].under) wallY = 0; else if(w && w.wall && !leaf && on()) wallY = window.scrollY; }
     function Y(k){ return k ? Math.max(0, Math.round(hs[k] - TOP() - GAP)) : 0; }
     function place(){   // где мы: число с дробью; последние 150 точек перед новым заголовком его название плавно въезжает на место
       var y = window.scrollY + TOP() + 30, i = 0, b, p; while(i < hs.length-1 && hs[i+1] <= y) i++; if(i >= hs.length-1) return i;
       b = Math.min(B, (hs[i+1] - hs[i])*.6); p = clamp((y - hs[i+1] + b)/b, 0, 1); return i + p*p*(3 - 2*p);
     }
+    var fedAt = 0;
     function here(){ return lock >= 0 ? lock : clamp(W.near, 0, W.n-1); }   // группа, от которой листаем, — та, что выделена
     window.addEventListener("scroll", function(){
-      if(!on()) return; if(cover && Math.abs(window.scrollY - cover.y) > 1 && !cover.hush) uncover();
+      if(!on()) return; if(m.klH && hs.length) hydrate(); if(cover && Math.abs(window.scrollY - cover.y) > 1 && !cover.hush) uncover();
       if(!hs.length || fl || G || W.drag && W.drag.on) return; clearTimeout(rest);
       rest = setTimeout(function(){ if(!on() || fl || G) return; if(lock < 0 && !W.drag && !W.fling) go(W.c[Math.round(place())]); feed(8); idle(); }, 170);
-      if(lock < 0) go(at(place()));
+      if(lock < 0) go(at(place())); if(C.lazy && performance.now() - fedAt > 120){ fedAt = performance.now(); feed(8); }
     }, {passive:true});
     ["touchmove","wheel","keydown"].forEach(function(n){ window.addEventListener(n, function(e){ if(!fl && !G && !(e.target && e.target.closest && e.target.closest(".ic-stack"))) lock = -1; }, {passive:true}); });
 
@@ -214,21 +259,30 @@
       return im;
     }
     function copy(s){ var o = pics[s.parentNode.getAttribute("data-id")], im; if(!o || o.st !== 2 || s.firstChild) return; im = new Image(); im.width = im.height = o.width; im.alt = ""; im.decoding = "sync"; im.src = o.src; s.appendChild(im); s.classList.add("ic-kl-ok"); }
+    // lazy: в работе только группы рядом с экраном (длинная вкладка не грузится целиком)
+    function around(){
+      if(!C.lazy || !cur.length || !hs.length) return cur; var y = window.scrollY, h = window.innerHeight, o = [];
+      names(tab).forEach(function(g, k){ if(hs[k] < y + h*3 && (k + 1 >= hs.length || hs[k+1] > y - h)) (g.items || []).forEach(function(x){ o.push(x.id); }); }); return o;
+    }
     function feed(max){
       var L, run, wait, vis, far, h = window.innerHeight, q;
-      L = cur.map(thumb); far = D.tabs.reduce(function(o, t){ return t.id === tab ? o : o.concat(ids(t.id).slice(0, 5)); }, []).map(thumb), q = near_.map(thumb).concat(far).filter(function(x){ return L.indexOf(x) < 0; });
+      L = around().map(thumb); far = D.tabs.reduce(function(o, t){ return t.id === tab || !t.groups[0].items || t.under && !D.by[tab].wall ? o : o.concat(ids(t.id).slice(0, 5)); }, []).map(thumb), q = near_.map(thumb).concat(far).filter(function(x){ return L.indexOf(x) < 0; });
       if(document.readyState !== "complete"){ q = []; max = Math.min(max, 8 - L.filter(function(x){ return x.st === 2; }).length); if(!armed){ armed = true; window.addEventListener("load", function(){ setTimeout(function(){ feed(4); }, 0); }); } }   // прямой заход: только первый экран, чтобы браузер не показывал бесконечную загрузку
       run = L.concat(q).filter(function(x){ return x.st === 1; }).length; if(run >= max) return;
       wait = L.filter(function(x){ return !x.st; });
       vis = wait.filter(function(x){ var r = x.parentNode && x.parentNode.getBoundingClientRect(); return r && r.width && r.bottom > 0 && r.top < h + 200; });
       near_.map(thumb).forEach(function(x){ if(!x.st && vis.indexOf(x) < 0 && document.readyState === "complete") vis.push(x); });
-      vis.concat(wait.concat(far.filter(function(x){ return !x.st && document.readyState === "complete"; })).filter(function(x, i, a){ return vis.indexOf(x) < 0 && a.indexOf(x) === i; })).slice(0, max - run).forEach(function(x){ x.st = 1; x.src = C.thumb(x.klId); });
+      vis.concat(wait.concat(far.filter(function(x){ return !x.st && document.readyState === "complete"; })).filter(function(x, i, a){ return vis.indexOf(x) < 0 && a.indexOf(x) === i; })).slice(0, max - run).forEach(function(x){ x.st = 1; x.src = C.thumb(x.klId); stripLoad(x.klId); });
     }
     function fill(t){
-      var L = ids(t), alt = {}; names(t).forEach(function(g){ (g.items||[]).forEach(function(x){ alt[x.id] = x.alt; }); });
+      var L = ids(t);
       cur.forEach(function(id){ var x = thumb(id); if(x.st === 1 && L.indexOf(id) < 0){ x.st = 0; x.removeAttribute("src"); } });   // ушли из части: её очередь новой не мешает
       cur = L; near_ = [];
-      all(".ic-kl-pic", m).forEach(function(s){ var im = thumb(s.parentNode.getAttribute("data-id")); if(im.st === 3){ im.st = 0; im.tries = 0; } im.className = ""; im.alt = alt[im.klId] || ""; if(im.st === 2) s.classList.add("ic-kl-ok"); s.appendChild(im); });
+      pics_(m, t);
+    }
+    function pics_(e, t){
+      var alt = {}; names(t).forEach(function(g){ (g.items||[]).forEach(function(x){ alt[x.id] = x.alt; }); });
+      all(".ic-kl-pic", e).forEach(function(s){ var im = thumb(s.parentNode.getAttribute("data-id")); if(im.st === 3){ im.st = 0; im.tries = 0; } im.className = ""; im.alt = alt[im.klId] || ""; if(im.st === 2) s.classList.add("ic-kl-ok"); s.appendChild(im); });
     }
 
     // ---------- листы ----------
@@ -236,13 +290,13 @@
     function id(t, k){ return t+":"+k; }
     function wide(){ return VW() + 24; }
     function shift(p, x){ p.el.style.transform = "translate3d("+x+"px,0,0)"; }
-    function near(t, k, d){ k += d; if(k >= 0 && k < names(t).length) return [t, k]; var o = D.tabs[D.by[t].i + d]; return o ? [o.id, d > 0 ? 0 : o.groups.length-1] : null; }
+    function near(t, k, d){ k += d; if(k >= 0 && k < names(t).length) return [t, k]; var o = D.tabs[D.by[t].i + d]; if(d < 0 && o && o.under) o = D.by[o.under]; return o ? [o.id, d > 0 ? 0 : o.groups.length-1] : null; }
     function pane(t, k, d){
       var i = id(t, k), p = P[i], el, mm, box, n = names(t).length, b, y, top = TOP(), h = window.innerHeight;
       if(!p){
         if(!bay){ bay = document.createElement("div"); bay.className = "ic-kl-bay"; bay.setAttribute("aria-hidden", "true"); bay.inert = true; document.body.appendChild(bay); }
         el = document.createElement("div"); el.className = "ic ic-kl-pane"; el.style.width = VW()+"px"; el.style.paddingTop = root.style.paddingTop; b = Math.min(n, k+2);
-        el.innerHTML = open_(t)+(k ? "" : (D.pre||"")+head(t))+'<div class="ic-kl-secs ic-kl-'+view+'">'+secs(t, k, b, 24)+'</div></div>';
+        el.innerHTML = open_(t)+(k ? "" : (D.pre||"")+head(t))+'<div class="ic-kl-secs ic-kl-'+vw(t)+'">'+secs(t, k, b, 24)+'</div></div>';
         all("img[loading]", el).forEach(function(x){ x.loading = "eager"; }); all("[data-anchor],[id]", el).forEach(function(x){ x.removeAttribute("data-anchor"); x.removeAttribute("id"); });
         el.style.transform = "translate3d("+d*wide()+"px,0,0)"; bay.appendChild(el); mm = el.firstChild; box = mm.querySelector(".ic-kl-secs");
         while(b < n && box.getBoundingClientRect().bottom < h + (k ? 400 : 60)) box.insertAdjacentHTML("beforeend", secs(t, b, ++b, 24));
@@ -255,6 +309,7 @@
         p.ready = Promise.all(all("img", mm).filter(function(x){ return x.getBoundingClientRect().top < h; }).map(function(x){ return x.decode ? x.decode().catch(function(){}) : 0; }))
           .then(function(){ return new Promise(function(r){ requestAnimationFrame(function(){ requestAnimationFrame(r); }); }); });
       }
+      if(D.by[t].wall) p.el.firstChild.style.transform = "translateY("+(-wallY)+"px)";
       shift(p, d*wide()); return p;
     }
     function drop(keep){ for(var i in P) if((!keep || keep.indexOf(i) < 0) && P[i] !== cover){ P[i].el.remove(); delete P[i]; } }
@@ -274,7 +329,7 @@
       fl = null; if(cover && cover !== p) uncover();
       if(other) H.show(function(){ build(p.t); }, p.t); else { halt(old); }
       m.style.transform = ""; m.style.opacity = ".001"; if(other) measure();
-      halt(p.el); shift(p, 0); y = Y(p.k); H.scroll(y); y = window.scrollY;
+      halt(p.el); shift(p, 0); y = D.by[p.t].wall ? wallY : Y(p.k); H.scroll(y); y = window.scrollY; hydrate();
       seen.t = p.t; seen.k = p.k; c = cover = p; c.y = y; c.hush = false;
       if(other && H.touch()){ c.hush = true; requestAnimationFrame(function(){ if(cover !== c) return; window.scrollTo(0, y ? y - 1 : 1); requestAnimationFrame(function(){ if(cover !== c) return; H.scroll(y); requestAnimationFrame(function(){ c.hush = false; }); }); }); }   // Safari: см. camNudge в app.js
       c.tm = setTimeout(function(){ requestAnimationFrame(function(){ requestAnimationFrame(function(){ if(cover === c){ uncover(); idle(); } }); }); }, 160);
@@ -308,7 +363,7 @@
       show(t); H.go(D.by[t].href, seen.t, true);
     }
     function show(t){
-      if(want.t === t && !(leaf && !fl) && tab === t) return; if(!fl && !leaf) seen.k = here();
+      if(want.t === t && !(leaf && !fl) && tab === t) return; if(!fl && !leaf) seen.k = here(); wallKeep(t);
       var same = W.k === key+"|"+t; mark(t, D.by[tab] ? Math.sign(D.by[t].i - D.by[tab].i) : 0); if(same && leaf) spin(W.c[0], 380); if(leaf){ art = null; queued = 0; stopNear(); menuShow(false); }   /* из статьи на вкладку: соседних у неё больше нет */ lock = 0; want.t = t; want.k = 0; if(!fl) sync();
     }
 
@@ -341,9 +396,9 @@
       if(leaf){ if(q) turn(q); else ahead(); } else idle();
     }
     // копия страницы списка: та же разметка, гравюры из памяти
-    function listCopy(t){
+    function listCopy(t, y, i){
       var el = node("ic ic-kl-pane ic-kl-cov"), mm; el.style.width = VW()+"px"; el.style.paddingTop = root.style.paddingTop;
-      el.innerHTML = page(t); all("img[loading]", el).forEach(function(x){ x.loading = "eager"; }); all("[data-anchor],[id]", el).forEach(function(x){ x.removeAttribute("data-anchor"); x.removeAttribute("id"); });
+      el.innerHTML = page(t, y, i); all("img[loading]", el).forEach(function(x){ x.loading = "eager"; }); all("[data-anchor],[id]", el).forEach(function(x){ x.removeAttribute("data-anchor"); x.removeAttribute("id"); });
       return el;
     }
     // где встанет список: сохранённое место, а строка emblem вне его — по середине видимой части; y === null — считать с верха
@@ -366,7 +421,7 @@
         .map(function(i){ return i.decode ? i.decode().catch(function(){}) : 0; })).then(function(){ return new Promise(function(r){ two(r); }); });
     }
     function flyer(x, src, r){
-      var f = node("ic-kl-fly"), im = new Image(); f.style.cssText = "left:"+r.left+"px;top:"+r.top+"px;width:"+r.width+"px;height:"+r.height+"px";
+      var f = node("ic-kl-fly"+(C.round ? " ic-kl-round" : "")), im = new Image(); f.style.cssText = "left:"+r.left+"px;top:"+r.top+"px;width:"+r.width+"px;height:"+r.height+"px";
       im.alt = ""; im.decoding = "sync"; im.src = src; f.appendChild(im); add(x, f); return f;
     }
     function tr(a, b){ return "translate("+(a.left - b.left)+"px,"+(a.top - b.top)+"px) scale("+a.width/b.width+")"; }
@@ -378,7 +433,7 @@
       var prev = m, x = begin(), veil = add(x, node("ic-kl-veil")), el, mm, y = null, f = null, small = null, big = null, r0, r1, hero, row_, pic_, land_ = null, still = o.still || H.still();
       var fromLeaf = leaf, shown = !!prev && prev.isConnected;
       if(o.kind === "out" || o.kind === "list"){
-        el = listCopy(o.t); add(x, el); mm = el.firstChild; y = listPlace(mm, o); mm.style.transform = "translateY("+(-y)+"px)";
+        el = listCopy(o.t, o.g != null && virt(o.t) ? virt(o.t).y[o.g] : o.y, o.focus); add(x, el); mm = el.firstChild; y = listPlace(mm, o); mm.style.transform = "translateY("+(-y)+"px)";
       } else {
         el = node("ic ic-kl-pane ic-kl-cov"); el.style.width = VW()+"px"; el.style.paddingTop = root.style.paddingTop; el.innerHTML = o.html; add(x, el); mm = el.firstChild;
         all("[data-anchor],[id]", el).forEach(function(e){ e.removeAttribute("data-anchor"); e.removeAttribute("id"); });
@@ -546,7 +601,7 @@
       }
       if(yes){
         ms = clamp((w - Math.abs(x))/Math.max(Math.abs(v), 1.1)*1.5, 220, 420); want.t = p.t; want.k = p.k; lock = p.k;
-        if(p.t !== seen.t){ var was = seen.t; mark(p.t, d); put(W.c[p.k]); H.go(D.by[p.t].href, was, true); } else spin(W.c[p.k], ms);
+        if(p.t !== seen.t){ var was = seen.t; wallKeep(p.t); mark(p.t, d); put(W.c[p.k]); H.go(D.by[p.t].href, was, true); } else spin(W.c[p.k], ms);
         if(H.still()){ land(p); uncover(); } else slide(p, d, x, ms); return;
       }
       spin(W.c[g.k], 260); if(H.still()){ if(p) shift(p, d*w); idle(); return; }
@@ -599,15 +654,15 @@
       else { root.innerHTML = shell()+html; m = root.querySelector(":scope > .ic-wrap"); nav = root.querySelector(".ic-kl-nav"); nav.klKey = C.name+key; bindNav(nav); bindRow(root.querySelector(".ic-kl-gr")); now = true; H.placed(true); }
       m.classList.add("ic-kl-in"); return now;
     }
-    function build(t){
-      data(); insert(page(t), t); leaf = false; hs = []; fill(t);
+    function build(t, full){
+      data(); insert(page(t, 0, "", full), t); m.klH = m.querySelector("[data-sh]") ? hk(t) : ""; m.klT = t; leaf = false; hs = []; fill(t);
       var sw = m.querySelector(".ic-kl-sw"), me = m; if(sw){
         sw.addEventListener("click", function(e){ var b = e.target.closest("button"); if(b) setView(b.getAttribute("data-v")); });
         var fix = function(){ pill(sw, sw.querySelector('[aria-pressed="true"]'), true); }; fix();
         if(window.ResizeObserver){ var rp = new ResizeObserver(function(){ if(m !== me) rp.disconnect(); else fix(); }); all("button", sw).forEach(function(b){ rp.observe(b); }); }
       }
       function ok(){ return !(fl || G || cover || leaf || sig() === sized); }
-      if(window.ResizeObserver){ var ro = new ResizeObserver(function(){ if(m !== me){ ro.disconnect(); return; } if(!ok()) return; requestAnimationFrame(function(){ if(m !== me || !ok()) return; var k = lock; drop(); measure(); if(k > 0) H.scroll(Y(k)); put(k >= 0 ? W.c[k] : at(place())); idle(); }); }); parts().forEach(function(e){ ro.observe(e); }); }   // шрифт пришёл позже разметки
+      if(window.ResizeObserver){ var ro = new ResizeObserver(function(){ if(m !== me){ ro.disconnect(); return; } if(!ok()) return; requestAnimationFrame(function(){ if(m !== me || !ok()) return; var k = lock; drop(); if(m.klH) hydrate(true); measure(); if(k > 0) H.scroll(Y(k)); put(k >= 0 ? W.c[k] : at(place())); idle(); }); }); parts().forEach(function(e){ ro.observe(e); }); }   // шрифт пришёл позже разметки
     }
     function halt_(){ clearTimeout(idleT); clearTimeout(rest); stopNear(); fl = null; G = null; tch = null; uncover(); if(m){ halt(m); m.style.transform = m.style.opacity = ""; } drop(); near_ = []; }
     var W0 = VW(); window.addEventListener("resize", function(){
@@ -619,8 +674,8 @@
 
     return {
       // страница вкладки целиком и сразу: прямой заход, «назад», возврат, смена языка. Место ставит сайт, потом settle()
-      mount:function(t){ var d; data(); halt_(); d = D.by[tab] && D.by[t] ? Math.sign(D.by[t].i - D.by[tab].i) : 0; var had = !!stack() && !!W.el && W.el.isConnected; art = null; queued = 0; menuShow(false); build(t); mark(t, d, !had); lock = -1; seen = {t:t, k:0}; want = {t:t, k:0}; measure(); feed(8); },
-      settle:function(){ if(!on() || fl) return; if(!hs.length) measure(); lock = -1; put(at(Math.round(place()))); seen.k = W.near; feed(8); idle(); },
+      mount:function(t, full){ var d; data(); wallKeep(t); halt_(); d = D.by[tab] && D.by[t] ? Math.sign(D.by[t].i - D.by[tab].i) : 0; var had = !!stack() && !!W.el && W.el.isConnected; art = null; queued = 0; menuShow(false); build(t, full); mark(t, d, !had); lock = -1; seen = {t:t, k:0}; want = {t:t, k:0}; measure(); feed(8); },
+      settle:function(){ if(!on() || fl) return; if(!hs.length) measure(); hydrate(); lock = -1; put(at(Math.round(place()))); seen.k = W.near; feed(8); idle(); },
       // статья (эмблема i): вкладка выбрана, ряд групп на месте, выделена её группа, внизу меню
       leaf:function(i){ data(); halt_(); var t = C.article(i).t, was = leaf && tab === t, now = insert(article(i), t); leaf = true; art = i; tab = t; hs = []; cur.forEach(function(i){ var x = thumb(i); if(x.st === 1){ x.st = 0; x.removeAttribute("src"); } }); cur = []; var k = item(t, i).k; seen = {t:t, k:k}; want = {t:t, k:k}; mark(t, 0, now); lock = k; if(was) spin(W.c[k], 300); else put(W.c[k]); menuShow(true); if(!X) ahead(); },
       // переход: что показать (o) и чем поставить настоящую страницу (swap)
@@ -629,6 +684,8 @@
       exit:function(){ cancel_(); queued = 0; stopNear(); menuShow(false); halt_(); },
       show:function(t){ data(); show(t); },
       stop:halt_,
+      row:function(i){ var r = item(tab, i); if(r) hydrate(r.k); return m.querySelector('.ic-kl-row[data-id="'+i+'"]'); },
+      strip:function(x){ stripLoad(x.id); return strip(x); },   // та же строка-картинка для статьи
       jump:jump, setView:setView, anchor:anchor, anchorY:anchorY,
       view:function(){ return view; }, tab:function(){ return tab; }, seen:function(){ return leaf ? null : seen.t; }, isLeaf:function(){ return leaf; }, loaded:function(i){ return !!pics[i] && pics[i].st === 2; }, top:TOP, el:function(){ return m; }
     };

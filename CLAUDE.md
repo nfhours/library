@@ -2,6 +2,22 @@
 
 ## Метки отката
 
+### backup-before-symbola1705
+
+Состояние перед книгой «Символы и емблемата», 1705 (app.js v319). Метка есть локально и в `origin`: `nfhours/library` = `7a453eae`. Данные книги — отдельный репозиторий `nfhours/symbola1705`, другие книги не менялись. Книга закрыта: status "wip" и `hidden` (карточки на главной нет, прямая ссылка работает). Откат новым коммитом; для кода версию поднять (в примере 321; если занята — следующую).
+
+```sh
+# ВЕРНУТЬ ПРЕЖНИЙ КОД ЦЕЛИКОМ, вместе с записью в списке (в клоне nfhours/library на ветке main)
+git fetch origin --tags
+git checkout backup-before-symbola1705 -- app.js app.css index.html listy.js listy.css library.json README.md _docs/shablon-knigi.md tools/serve_local.py
+git rm --quiet books/_lib/symbola1705.webp tools/build_symbola1705.py tools/playwright-check/check_symbola1705.js
+sed -i '' 's/app.js?v=[0-9]*/app.js?v=321/' index.html
+sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "321"/' app.js
+git add -u && git commit -m "Откат к backup-before-symbola1705" && git push origin main
+```
+
+Репозиторий данных при откате можно оставить: без записи в `library.json` сайт его не читает.
+
 ### backup-before-camerarius-potemnenie
 
 Состояние перед правкой потемнения гравюры в начале и конце перехода у Камерария (app.js v318). Метка есть локально и в `origin`: `nfhours/library` = `f2334a78`. Менялся только код (`listy.js`, строка в `app.js`), данные не трогались. Откат новым коммитом; версию поднять (в примере 320; если занята — следующую).
