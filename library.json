@@ -52,9 +52,9 @@
           "fr": "Cesare Ripa"
         },
         "libTitle": {
-          "ru": "Иконология (1603)",
-          "en": "Iconologia (1603)",
-          "fr": "Iconologia (1603)"
+          "ru": "Иконология",
+          "en": "Iconologia",
+          "fr": "Iconologia"
         },
         "libDesc": {
           "ru": "Первое иллюстрированное издание: аллегории в виде фигур с атрибутами",
@@ -84,9 +84,9 @@
           "fr": "Joachim Camerarius"
         },
         "libTitle": {
-          "ru": "Символы и эмблемы (1605)",
-          "en": "Symbols and Emblems (1605)",
-          "fr": "Symboles et emblèmes (1605)"
+          "ru": "Символы и эмблемы",
+          "en": "Symbols and Emblems",
+          "fr": "Symboles et emblèmes"
         },
         "libDesc": {
           "ru": "Четыреста растений, зверей, птиц и рыб: чему каждый учит человека",
@@ -98,23 +98,23 @@
     {
       "slug": "symbola1705",
       "path": "https://nfhours.github.io/symbola1705/",
-      "status": "wip",
-      "hidden": true,
+      "status": "ready",
       "thumb": "books/_lib/symbola1705.webp",
       "meta": {
         "title": {
           "original": "Symbola et emblemata",
-          "ru": "Символы и емблемата (1705)",
+          "ru": "Символы и эмблемы (1705)",
           "en": "Symbols and Emblems (1705)",
           "fr": "Symboles et emblèmes (1705)"
         },
         "author": "",
+        "place": "Amsterdam",
         "year": 1705,
         "libThumb": "lib-thumb.webp",
         "libTitle": {
-          "ru": "Символы и емблемата (1705)",
-          "en": "Symbols and Emblems (1705)",
-          "fr": "Symboles et emblèmes (1705)"
+          "ru": "Символы и эмблемы",
+          "en": "Symbols and Emblems",
+          "fr": "Symboles et emblèmes"
         },
         "libDesc": {
           "ru": "840 маленьких гравюр с девизами на восьми языках. Напечатана для России по указу Петра Великого",

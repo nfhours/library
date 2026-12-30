@@ -2,6 +2,26 @@
 
 ## Метки отката
 
+### backup-before-symbola-open
+
+Состояние перед открытием Петровской («Символы и эмблемы», 1705), переименованием и карточками без года в названии (app.js v321). Метка есть локально и в `origin`: `nfhours/library` = `540c2548`, `nfhours/symbola1705` = `706d751`. Откат новым коммитом; для кода версию поднять (в примере 323; если занята — следующую). Порядок: сначала код, потом данные.
+
+**Только спрятать книгу снова** (в клоне nfhours/library на ветке main, версию не менять): в `library.json` у `symbola1705` вернуть `"status": "wip"` и строку `"hidden": true`.
+
+```sh
+# КОД И СПИСОК КНИГ (в клоне nfhours/library на ветке main)
+git fetch origin --tags
+git checkout backup-before-symbola-open -- app.js index.html library.json tools/build_symbola1705.py tools/playwright-check/check_symbola1705.js
+sed -i '' 's/app.js?v=[0-9]*/app.js?v=323/' index.html
+sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "323"/' app.js
+git add app.js index.html library.json tools && git commit -m "Откат к backup-before-symbola-open" && git push origin main
+
+# ДАННЫЕ Петровской (в клоне nfhours/symbola1705 на ветке main)
+git fetch origin --tags
+git checkout backup-before-symbola-open -- book.json entries.json
+git commit -m "Откат к backup-before-symbola-open" && git push origin main
+```
+
 ### backup-before-listy-2
 
 Состояние перед доработкой Петровской и Камерария по записям с iPhone (app.js v320): плашки разделов, отступы, ряд групп, строки EN и FR, стена листов. Метка есть локально и в `origin`: `nfhours/library` = `3f1b782e`, `nfhours/symbola1705` = `e96bff7`. Достаточно откатить код: прежний код работает с новыми данными. Данные откатывать только после кода. Каждый откат новым коммитом; для кода версию поднять (в примере 322; если занята — следующую).

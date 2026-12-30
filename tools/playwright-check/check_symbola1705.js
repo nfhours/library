@@ -91,7 +91,7 @@ async function walk(b, w){
   await W(2200); s = await calm('после быстрых нажатий'); ok(T+'после быстрых нажатий: адрес и страница сходятся', s.id && !s.sheet ? s.h === '/'+s.id : !s.sheet || s.h === '/sheets/'+s.sheet, s); ok(T+'страница не пуста', await p.$eval(I, e => e.offsetHeight > 400));
   // мелкий текст: не меньше пробы, не бледнее
   if(m){ await p.goto('about:blank'); await p.goto(BASE+'?lang=ru#/symbola1705/sheets'); await p.waitForSelector(I); await W(900); const f = await p.evaluate(() => { const o = []; document.querySelectorAll('#iconologie > .ic-sym *').forEach(e => { if([...e.childNodes].some(n => n.nodeType === 3 && n.textContent.trim())){ const c = getComputedStyle(e), q = c.color.match(/\d+/g).map(Number); o.push([parseFloat(c.fontSize), (q[0]*3+q[1]*6+q[2])/10]); } }); return [Math.min(...o.map(x => x[0])), Math.max(...o.map(x => x[1]))]; }); ok(T+'мелкий текст', f[0] >= 17 && f[1] < 82, f); }
-  await p.goto('about:blank'); await p.goto(BASE); await p.waitForSelector('.ic-lib-row'); ok(T+'на главной книги нет', !await p.$('.ic-lib-row[data-slug="symbola1705"]')); await c.close();
+  await p.goto('about:blank'); await p.goto(BASE); await p.waitForSelector('.ic-lib-row'); ok(T+'на главной книга открыта', !!await p.$('.ic-lib-row[data-slug="symbola1705"][role="link"]')); await c.close();
 }
 (async () => {
   const b = await pw[ENG].launch(), J = [];

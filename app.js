@@ -9,7 +9,7 @@
   // у iOS Safari он относится к записи истории, и новая запись снова «auto».
   function ensureManual(){ try{ if(history.scrollRestoration !== "manual") history.scrollRestoration = "manual"; }catch(e){} }
   ensureManual();
-  var APP_VER = "321";
+  var APP_VER = "322";
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*$/, "") : "./";
   var root = document.getElementById("iconologie");
@@ -2834,7 +2834,8 @@
     "Paris":     {ru:"Париж",   en:"Paris",     fr:"Paris"},
     "Lyon":      {ru:"Лион",    en:"Lyon",      fr:"Lyon"},
     "Marseille": {ru:"Марсель", en:"Marseille", fr:"Marseille"},
-    "Roma":      {ru:"Рим",     en:"Rome",      fr:"Rome"}
+    "Roma":      {ru:"Рим",     en:"Rome",      fr:"Rome"},
+    "Amsterdam": {ru:"Амстердам", en:"Amsterdam", fr:"Amsterdam"}
   };
   // каталог данных книги: «path» в library.json — относительный (books/<slug>/) или абсолютный URL отдельного репозитория (тяжёлые файлы)
   function bookDir(b){ return /^https?:\/\//.test(b.path || "") ? b.path.replace(/\/?$/, "/") : BASE+"books/"+b.slug+"/"; }

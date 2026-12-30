@@ -29,9 +29,9 @@ MOTTO = ("ru", "la", "fr", "it", "es", "nl", "en", "de")
 KN = {"k43.webp": 43, "k8.webp": 8, "k627.webp": 627}     # круги страницы «Книга»
 CARD = 43                                                  # карточка: орёл над пушкой
 META = {
-    "title": {"original": "Symbola et emblemata", "ru": "Символы и емблемата (1705)", "en": "Symbols and Emblems (1705)", "fr": "Symboles et emblèmes (1705)"},
-    "author": "", "year": 1705, "libThumb": "lib-thumb.webp",
-    "libTitle": {"ru": "Символы и емблемата (1705)", "en": "Symbols and Emblems (1705)", "fr": "Symboles et emblèmes (1705)"},
+    "title": {"original": "Symbola et emblemata", "ru": "Символы и эмблемы (1705)", "en": "Symbols and Emblems (1705)", "fr": "Symboles et emblèmes (1705)"},
+    "author": "", "place": "Amsterdam", "year": 1705, "libThumb": "lib-thumb.webp",
+    "libTitle": {"ru": "Символы и эмблемы", "en": "Symbols and Emblems", "fr": "Symboles et emblèmes"},
     "libDesc": {"ru": "840 маленьких гравюр с девизами на восьми языках. Напечатана для России по указу Петра Великого",
                 "en": "840 small engravings with mottoes in eight languages, printed for Russia by order of Peter the Great",
                 "fr": "840 petites gravures avec des devises en huit langues, imprimées pour la Russie sur ordre de Pierre le Grand"}}
