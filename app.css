@@ -2404,7 +2404,7 @@ html[data-menu] .ic h2.ic-mot-sh.ic-mot-sh1{margin-top:26px}
 .ic-svx-gf .ic-svx-feed img{background:var(--sheet)}
 
 /* ---------- Камерарий (app.js, renderCamRoute): страница «Книга», эмблема, кнопка листания. Вкладки, ряд групп, рамки, список и плитка — listy.css. Всё под ic-cam: других книг не касается ---------- */
-.ic .ic-wrap.ic-cam-item{max-width:652px;padding:26px 16px calc(88px + env(safe-area-inset-bottom));font-size:19px;line-height:1.4;color:#1f1a14;touch-action:pan-y pinch-zoom;animation:none}   /* кнопка листания висит над низом, под ней запас */
+.ic .ic-wrap.ic-cam-item{max-width:652px;font-size:19px;line-height:1.4;color:#1f1a14;touch-action:pan-y pinch-zoom;animation:none}   /* кнопка листания висит над низом, под ней запас */
 .ic .ic-cam h1{font-family:var(--serif);font-weight:500;font-size:36px;line-height:1.1;margin:0 0 8px;text-align:center;text-wrap:balance;color:inherit}
 .ic .ic-cam p{margin:0 0 12px}
 .ic .ic-cam a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
@@ -2436,16 +2436,16 @@ html[data-menu] .ic h2.ic-mot-sh.ic-mot-sh1{margin-top:26px}
 .ic .ic-cam-facts{display:grid;grid-template-columns:max-content minmax(0,1fr);column-gap:14px;margin:0}
 .ic .ic-cam-facts > div{display:grid;grid-column:1/-1;grid-template-columns:5.4em minmax(0,1fr);grid-template-columns:subgrid;align-items:baseline;padding:11px 0;border-bottom:1px solid #b9af9a}
 .ic .ic-cam-facts > div:first-child{padding-top:0}
-.ic .ic-cam-facts dt{font-weight:600;font-size:20px;line-height:1.3;color:#7c2a1e;white-space:nowrap}
+.ic .ic-cam-facts > div:last-child{border-bottom:0;padding-bottom:0}   /* «Добавлено мной»: подпись в две строки, линии под ней нет */
+.ic .ic-cam-facts dt{font-weight:600;font-size:20px;line-height:1.3;color:#7c2a1e;white-space:pre}
 .ic .ic-cam-facts dd{margin:0;font-size:19px;line-height:1.35;overflow-wrap:break-word}
-.ic .ic-cam-book .ic-cam-note{margin-top:20px}
 .ic .ic-cam-book .ic-kl-sec > legend h2{font-size:25px;padding:7px 15px 9px}
 .ic .ic-cam-book fieldset{padding:22px 14.5px 22.5px}
 @media (min-width:620px){.ic .ic-cam-book fieldset{padding:24px 24px 28px}}
 @media (hover:hover){.ic .ic-cam-covers a:hover b{color:#7c2a1e}}
 /* эмблема */
 .ic .ic-cam-sheet{background:#ebe7dc;border-radius:20px;box-shadow:0 6px 26px #3a2f1a1c;padding:22px 20px;margin:0 0 22px}
-.ic .ic-cam-sheet h2{font-family:var(--serif);font-weight:600;font-size:20px;line-height:1.2;color:#7c2a1e;margin:0 0 8px;text-align:left}
+.ic .ic-cam .ic-cam-sheet h2{font-family:var(--serif);font-weight:600;font-size:20px;line-height:1.2;color:#7c2a1e;margin:0 0 8px;text-align:left}
 .ic .ic-cam-sheet > :last-child{margin-bottom:0}
 .ic .ic-cam-sheet hr{border:0;height:1px;background:#cfc8b8;margin:18px 0}
 /* место гравюры: пока её нет — мягкий круг цвета бумаги */
@@ -2455,7 +2455,7 @@ html[data-menu] .ic h2.ic-mot-sh.ic-mot-sh1{margin-top:26px}
 .ic .ic-cam-pic.ic-cam-ok img{opacity:1}
 .ic .ic-cam-pic.ic-cam-th{border-radius:0;background-color:transparent;background-position:center;background-size:100% 100%}.ic .ic-cam-pic.ic-cam-th img{transition:none}
 .ic .ic-cam-hw{width:min(100%,calc(var(--ic-svh,100svh)*.56));margin:0 auto 18px}
-.ic .ic-cam-item h1{margin-bottom:4px}
+.ic .ic-cam.ic-cam-item h1{margin-bottom:4px}
 .ic .ic-cam-g{text-align:center;font-size:21px;color:#443c30;margin:0 0 22px!important}
 .ic .ic-cam-big{font-size:22px;line-height:1.38}
 .ic .ic-cam-motto{text-align:center;margin:30px 0 32px}
@@ -2472,22 +2472,10 @@ html[data-menu] .ic h2.ic-mot-sh.ic-mot-sh1{margin-top:26px}
 #iconologie.ic-cam-jump ~ #ic-podl{opacity:0}   /* прыжок к группе и смена страницы (app.js, camPodl) */
 .ic .ic-cam-txt p.ic-cam-v{padding-left:16px;border-left:2px solid #cfc8b8}
 .ic .ic-cam-wait{min-height:400px}   /* текст ещё грузится: ниже него ничего нет, странице прыгать нечему */
-.ic-cam-fl{position:fixed;z-index:9;left:50%;bottom:calc(8px + env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;align-items:center;border-radius:30px;background:#16130f;color:#f0eadc;box-shadow:0 6px 22px #0000004d;white-space:nowrap;
-  font:400 18px/1 "EB Garamond","Iowan Old Style",Georgia,serif;-webkit-user-select:none;user-select:none;transition:opacity .15s;animation:ic-cam-in .25s}
-.ic-cam-fl button{display:flex;align-items:center;justify-content:center;gap:7px;min-width:52px;height:54px;margin:0;padding:0;border:0;border-radius:30px;background:none;color:inherit;font:inherit;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
-.ic-cam-fl button.ic-cam-bk{padding:0 20px 0 15px}
-.ic-cam-fl svg{flex:none;width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.ic-cam-fl > i{width:1px;height:54px;background:#57503f}
-.ic-cam-fl button:active{opacity:.55}
-.ic-cam-fl button:focus-visible{outline:2px solid #f0eadc;outline-offset:-6px}
-.ic-cam-num{min-width:78px;text-align:center}
-.ic-cam-fl.ic-cam-flout,body:has(.ic-svx,.ic-lb,.ic-rb-sheet-open) .ic-cam-fl{opacity:0;pointer-events:none;visibility:hidden;transition:opacity .13s,visibility 0s .13s}
-@keyframes ic-cam-in{from{opacity:0}}
 @media (min-width:760px){
-  .ic .ic-wrap.ic-cam-item{padding-top:40px}
-  .ic .ic-cam-item h1{font-size:44px}
+  .ic .ic-cam.ic-cam-item h1{font-size:44px}
 }
-@media (prefers-reduced-motion:reduce){.ic-cam-fl{animation:none;transition:none}.ic .ic-cam-pic img{transition:none!important}}
+@media (prefers-reduced-motion:reduce){.ic .ic-cam-pic img{transition:none!important}}
 
 /* ---------- подложка под меню (HANDOFF, «Подложка под меню») ---------- */
 /* Тёмная полоса — часть документа: от 300px над краем окна до 10px под ним, поверх страницы (z 9) и под меню (z 10). За прокруткой её ведёт браузер, без скрипта:

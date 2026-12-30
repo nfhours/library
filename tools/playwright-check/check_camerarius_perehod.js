@@ -64,20 +64,20 @@ async function run(b, eng, w, slow, still){
   if(slow) await p.route(/camerarius\/(img|thumb|text|kniga)\//, async r => { await W(900); r.continue().catch(() => {}); });
   await p.goto(BASE+'?perehod#/camerarius/birds'); await p.waitForSelector('.ic-kl-row'); await p.waitForTimeout(slow ? 3500 : 2500);
   const start = Date.now()-t00; await p.evaluate(() => { __f.length = 0; });
-  const id = () => p.evaluate(() => ({hash:location.hash, hero:(document.querySelector('.ic-cam-hero')||{src:''}).src.split('?')[0].slice(-10, -5), num:(document.querySelector('.ic-cam-num')||{}).textContent, y:scrollY, h1:document.querySelector('.ic-cam h1').textContent, old:document.querySelectorAll('.ic-cam-old').length}));
+  const id = () => p.evaluate(() => ({hash:location.hash, hero:(document.querySelector('.ic-cam-hero')||{src:''}).src.split('?')[0].slice(-10, -5), y:scrollY, h1:document.querySelector('.ic-cam h1').textContent, old:document.querySelectorAll('.ic-cam-old').length}));
   const LQ = nx('3-012', 10), wait = slow ? 2100 : 900, scroll = y => p.evaluate(y => { window.dispatchEvent(new Event('wheel')); scrollTo(0, y); }, y);
   const row = i => p.evaluate(i => document.querySelector('#iconologie .ic-kl-row[data-id="'+i+'"]').click(), i);
-  const next = d => p.evaluate(d => document.querySelector('.ic-cam-fl [data-d="'+d+'"]').click(), d), bk = () => p.evaluate(() => document.querySelector('.ic-cam-bk').click());
+  const next = d => p.evaluate(d => document.querySelector('.ic-kl-menu [data-d="'+d+'"]').click(), d), bk = () => p.evaluate(() => document.querySelector('.ic-kl-home').click());
   await scroll(await p.evaluate(() => Math.round(document.querySelector('[data-id="3-012"]').getBoundingClientRect().top+scrollY-300))); await W(wait); const y0 = (await id()).y;
-  await row('3-012'); await W(wait); let s = await id(); ok(T+'из списка в эмблему, сверху', s.hash.endsWith('3-012') && s.hero === '3-012' && s.y === 0 && s.num === no('3-012')+' из 100' && !s.old, s);
+  await row('3-012'); await W(wait); let s = await id(); ok(T+'из списка в эмблему, сверху', s.hash.endsWith('3-012') && s.hero === '3-012' && s.y === 0 && !s.old, s);
   await bk(); await W(wait); s = await id(); ok(T+'«К списку»: то же место', s.hash.endsWith('/birds') && Math.abs(s.y-y0) < 3, [s, y0]);
   await row('3-012'); await W(wait); await scroll(600); await W(300);
   await p.goBack(); await W(wait); s = await id(); ok(T+'«назад» браузера: то же место', s.hash.endsWith('/birds') && Math.abs(s.y-y0) < 3, [s, y0]);
   await row('3-012'); await W(wait); await scroll(700); await W(250);
-  await next(1); await W(wait); s = await id(); ok(T+'листание кнопкой', s.hero === nx('3-012', 1) && s.y === 0 && s.num === no('3-012')+1+' из 100', s);
+  await next(1); await W(wait); s = await id(); ok(T+'листание кнопкой', s.hero === nx('3-012', 1) && s.y === 0, s);
   if(w < 700){ await p.evaluate(() => { const t = document.querySelector('.ic-cam-hero'), ev = (n, x) => { const e = new Event(n, {bubbles:true, cancelable:true}); e.touches = n === 'touchend' ? [] : [{clientX:x, clientY:300}]; e.changedTouches = [{clientX:x, clientY:300}]; t.dispatchEvent(e); }; ev('touchstart', 300); ev('touchmove', 240); ev('touchmove', 150); ev('touchend', 150); });
     await W(wait); s = await id(); ok(T+'листание пальцем', s.hero === nx('3-012', 2), s); await next(-1); await W(wait); }
-  for(let i = 0; i < 9; i++){ await next(1); await W(70); } await W(wait+300); s = await id(); ok(T+'быстрое листание: последняя, без очереди', s.hero === LQ && s.hash.endsWith(LQ) && s.num === no(LQ)+' из 100' && !s.old, s);
+  for(let i = 0; i < 9; i++){ await next(1); await W(70); } await W(wait+300); s = await id(); ok(T+'быстрое листание: последняя, без очереди', s.hero === LQ && s.hash.endsWith(LQ) && !s.old, s);
   await W(300); await bk(); await W(wait); s = await id(); const vis = await p.evaluate(i => { const r = document.querySelector('#iconologie .ic-kl-row[data-id="'+i+'"]').getBoundingClientRect(); return r.top >= 0 && r.bottom <= innerHeight; }, LQ); ok(T+'после листания строка последней видна', s.hash.endsWith('/birds') && vis, s);
   if(slow){ await row('3-040'); await W(60); await next(1); await W(60); await next(1); await W(wait); s = await id(); ok(T+'листаем, не дождавшись гравюры: последняя', s.hero === nx('3-040', 2), s); await bk(); await W(wait); s = await id(); ok(T+'…и «К списку» в список', s.hash.endsWith('/birds'), s); }
   // группы и смена вида

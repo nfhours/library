@@ -72,7 +72,7 @@ const S = {
     // смахивание по эмблеме её не открывает, нажатие открывает
     s = await jump(p, 3); const q = await at(p, '[data-g="3"] .ic-kl-row'); await finger(p, way(q[0], q[1], -170, 4), 12); s = await calm(p); ok('смахивание по эмблеме: листает, не открывает', good(s, 'animals', 4), s);
     await finger(p, way(q[0], 400, -12, 0, 3), 14, 200); s = await calm(p); ok('чуть сдвинули и отпустили: эмблема не открылась', s.h === '#/camerarius/animals', s);
-    await tap(p, await at(p, '[data-g="4"] .ic-kl-row')); await W(900); ok('нажатие открывает эмблему, ряда нет', await p.evaluate(() => /\/2-\d{3}$/.test(location.hash) && getComputedStyle(document.querySelector('.ic-kl-gr')).visibility === 'hidden'), await p.evaluate(() => location.hash));
+    await tap(p, await at(p, '[data-g="4"] .ic-kl-row')); await W(900); ok('нажатие открывает эмблему, ряд на месте', await p.evaluate(() => /\/2-\d{3}$/.test(location.hash) && getComputedStyle(document.querySelector('.ic-kl-gr')).visibility === 'visible'), await p.evaluate(() => location.hash));
     ok('ошибок нет', !p.errs.length, p.errs); await p.context().close();
   },
   // край вкладки туда и обратно, адрес и история
@@ -121,9 +121,9 @@ const S = {
   async nazad(b){
     const p = await open(b, '/birds'); let s = await jump(p, 4); await p.evaluate(() => { dispatchEvent(new Event('wheel')); scrollBy(0, 180); }); s = await calm(p); const y = s.y;
     const row = async () => { const id = await p.evaluate(() => { const r = [...document.querySelectorAll('#iconologie .ic-kl-row')].find(x => { const r = x.getBoundingClientRect(); return r.top > 150 && r.bottom < innerHeight-10; }); return r.dataset.id; }); await tap(p, await at(p, '.ic-kl-row[data-id="'+id+'"]')); await W(1000); return id; };
-    let id = await row(); ok('эмблема открыта сверху, ряда нет', await p.evaluate(id => location.hash.endsWith(id) && scrollY === 0 && document.querySelector('.ic-kl-gr').classList.contains('ic-kl-off'), id));
+    let id = await row(); ok('эмблема открыта сверху, ряд на месте', await p.evaluate(id => location.hash.endsWith(id) && scrollY === 0 && !document.querySelector('.ic-kl-gr').classList.contains('ic-kl-off'), id));
     await p.goBack(); let z = await calm(p); ok('«назад» из эмблемы: то же место', z.y === y && z.k === s.k && z.t === 'birds' && !z.over && z.op === '1', [s, z]);
-    await row(); await tap(p, await p.evaluate(() => { const r = document.querySelector('.ic-cam-bk').getBoundingClientRect(); return [r.x+r.width/2, r.y+r.height/2]; })); z = await calm(p); ok('«К списку»: то же место', z.y === y && z.k === s.k, [s, z]);
+    await row(); await tap(p, await p.evaluate(() => { const r = document.querySelector('.ic-kl-home').getBoundingClientRect(); return [r.x+r.width/2, r.y+r.height/2]; })); z = await calm(p); ok('«К списку»: то же место', z.y === y && z.k === s.k, [s, z]);
     await tab(p, 'plants'); z = await calm(p); ok('другая вкладка', good(z, 'plants', 0), z); await p.goBack(); z = await calm(p); ok('«назад» из другой вкладки: то же место', z.y === y && z.t === 'birds' && z.k === s.k, [s, z]); await p.goForward(); z = await calm(p); ok('«вперёд»', z.t === 'plants' && z.y === 0, z);
     await row(); await tab(p, 'plants'); z = await calm(p); ok('с эмблемы на вкладку', good(z, 'plants', 0), z); await row(); await tab(p, 'fish'); z = await calm(p); ok('с эмблемы на другую вкладку', good(z, 'fish', 0), z);
     if(touch){ await swipe(p, 1); z = await calm(p); ok('после возврата листается', good(z, 'fish', 1), z); }

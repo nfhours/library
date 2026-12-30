@@ -21,7 +21,7 @@ async function one(b, w, lg){
   });
   ok(T+'рамка «Книги» 5', v.fr === '5', v.fr);
   ok(T+'названия целы: внутри рамки, в одну строку, без заплаты', v.heads.length === 4 && v.heads.every(h => h.side > 22 && h.in && h.lines === 1 && /rgba\(0, 0, 0, 0\)/.test(h.bg) && h.br === 'rgb(143, 130, 104)' && h.rad === '4px'), v.heads);
-  ok(T+'таблица ровная', v.dl === 'DL' && v.rows.length === 5 && v.rows.every(r => r.one && r.base < .75 && Math.abs(r.left-v.rows[0].left) < .1 && r.gap >= 13.5 && /^1px solid rgb\(185, 175, 154\)/.test(r.line) && r.full < .1 && r.fit && r.a) && Math.min(...v.rows.map(r => r.gap)) < 15, v.rows);
+  ok(T+'таблица ровная', v.dl === 'DL' && v.rows.length === 6 && v.rows.every((r, i) => (i === 5 ? !r.one : r.one) && r.base < .75 && Math.abs(r.left-v.rows[0].left) < .1 && r.gap >= 13.5 && (i === 5 ? /^0px/ : /^1px solid rgb\(185, 175, 154\)/).test(r.line) && r.full < .1 && r.fit && r.a) && Math.min(...v.rows.map(r => r.gap)) < 15, v.rows);
   ok(T+'подзаголовки по центру, 21 px, текст с красной строкой', v.h3.length === 2 && v.h3.every(h => h[0] < 1 && h[1] === '21px') && v.ind.every(i => /^(left|start)$/.test(i[0]) && i[1] > 25), [v.h3, v.ind]);
   ok(T+'ничего не вылезает', v.over <= 0 && !v.out, [v.over, v.out]);
   ok(T+'слой только у ряда', v.lay.length === 1 && v.lay[0] === 'transform', v.lay);
@@ -29,7 +29,7 @@ async function one(b, w, lg){
   if(DIR) for(let k = 0; k < 5; k++){ await p.evaluate(k => document.querySelectorAll('.ic-kl-gr button')[k].click(), k); await W(1000); await p.screenshot({path:DIR+'/'+[E, w, lg, k].join('-')+'.png'}); }
   if(lg === 'ru'){
     // бумага: без содержимого и шапки точки те же при любой прокрутке, в части, в эмблеме и после возврата
-    await p.addStyleTag({content:'#iconologie > *,.ic-kl-bay,.ic-cam-fl,#back-bar{visibility:hidden!important}#iconologie > * *{visibility:hidden!important}#iconologie{background-image:none!important}#ic-podl{display:none!important}'}); await W(700);
+    await p.addStyleTag({content:'#iconologie > *,.ic-kl-bay,.ic-kl-menu,.ic-kl-cov,.ic-kl-fly,#back-bar{visibility:hidden!important}#iconologie > * *{visibility:hidden!important}#iconologie{background-image:none!important}#ic-podl{display:none!important}'}); await W(700);
     const S = async (h, y) => { if(h !== null) await p.evaluate(h => { location.hash = h; }, h); await W(h === null ? 0 : 1100); if(y != null) await p.evaluate(y => window.scrollTo(0, y), y); await W(250); return [await p.screenshot(), await p.evaluate(() => scrollY)]; };
     const L = [await S(null, 0), await S(null, 700), await S('#/camerarius/birds', 0), await S(null, 2345), await S('#/camerarius/3-014', 0), await S(null, 400)]; await p.goBack(); L.push(await S(null)); await W(900); L.push(await S(null));
     ok(T+'прокрутка в проверке бумаги была', L[1][1] === 700 && L[3][1] === 2345, L.map(q => q[1])); ok(T+'бумага стоит', L.every(q => q[0].equals(L[0][0])), L.map(q => q[0].equals(L[0][0])));

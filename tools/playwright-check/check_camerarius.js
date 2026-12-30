@@ -28,11 +28,11 @@ async function vse(b){
         while(!good() && Date.now()-t0 < 15000) await new Promise(r => setTimeout(r, 15));
         const h = q('.ic-cam-hero'), x = q('.ic-cam-txt');
         return {img:h && h.naturalWidth, h1:q('.ic-cam h1').textContent, g:q('.ic-cam-g').textContent, big:q('.ic-cam-big').textContent, motto:q('.ic-cam-motto p').textContent, la:q('.ic-cam-motto [lang]').textContent,
-          num:q('.ic-cam-num').textContent, sheets:document.querySelectorAll('.ic-cam-sheet h2').length, txt:[...x.children].map(c => c.innerHTML.split('<br>').map(s => { const d = document.createElement('div'); d.innerHTML = s; return d.textContent; }).join('\n')).join('\n')};
+          sheets:document.querySelectorAll('#iconologie .ic-cam-sheet h2').length, txt:[...x.children].map(c => c.innerHTML.split('<br>').map(s => { const d = document.createElement('div'); d.innerHTML = s; return d.textContent; }).join('\n')).join('\n')};
       }, id);
       const e = src[id][L], want = [...e.distich, ...e.text.flatMap(t => t.s)].join('\n'), one = s => s.replace(/[ \n\u00a0]/g, ' ');
       ok(L+' '+id+' гравюра', r.img > 700, r.img); ok(L+' '+id+' подпись, смысл, объяснение', r.h1 && r.g && r.big.length > 20);
-      if(L === 'fr') ok('fr '+id+' кавычки не отрываются от слов', !/« |« | »/.test(r.txt+r.motto+r.big) && !/«[ \n]|[ \n]»/.test(r.txt+r.motto+r.big)); ok(L+' '+id+' девиз', one(r.motto).includes(one(e.motto)) && r.la === src[id].motto, r.motto); ok(L+' '+id+' текст', one(r.txt) === one(want), one(r.txt).slice(0, 80)); ok(L+' '+id+' номер', r.num.startsWith(i+' ') && r.num.endsWith(' 100'), r.num); cnt++;
+      if(L === 'fr') ok('fr '+id+' кавычки не отрываются от слов', !/« |« | »/.test(r.txt+r.motto+r.big) && !/«[ \n]|[ \n]»/.test(r.txt+r.motto+r.big)); ok(L+' '+id+' девиз', one(r.motto).includes(one(e.motto)) && r.la === src[id].motto, r.motto); ok(L+' '+id+' текст', one(r.txt) === one(want), one(r.txt).slice(0, 80)); cnt++;
     }
     for(const v of ['list','grid']){
       await p.evaluate(([v, h]) => { localStorage.setItem('ic-cam-view', v); location.hash = h; }, [v, '#/camerarius/'+PT[P-1]]); if(v === 'grid') await p.click('#iconologie .ic-kl-sw [data-v="grid"]'); await p.waitForSelector('#iconologie .ic-kl-'+v); await W(300);
@@ -46,7 +46,7 @@ async function vse(b){
 }
 const CH = x => !process.env.CHAST || process.env.CHAST.split(',').includes(x);   // долгий прогон по частям: CHAST=ru | en | fr (группы этого языка) | ost (всё остальное)
 async function vid(b, eng, w){
-  const p = await page(b, w, 'ru'), T = eng+' '+w+' '; const st = () => p.evaluate(() => ({h:location.hash, y:Math.round(scrollY), sw:document.documentElement.scrollWidth-innerWidth, tab:(document.querySelector('.ic-kl-nav a.on')||{}).textContent, h1:(document.querySelector('.ic-cam h1')||{}).textContent, fl:!!document.querySelector('.ic-cam-fl:not(.ic-cam-flout)')}));
+  const p = await page(b, w, 'ru'), T = eng+' '+w+' '; const st = () => p.evaluate(() => ({h:location.hash, y:Math.round(scrollY), sw:document.documentElement.scrollWidth-innerWidth, tab:(document.querySelector('.ic-kl-nav a.on')||{}).textContent, h1:(document.querySelector('.ic-cam h1')||{}).textContent, fl:!!document.querySelector('.ic-kl-menu:not(.ic-kl-menuout)')}));
   const see = s => p.waitForSelector(s, {timeout:20000});
   if(CH('ost')){
   // мелкий текст, вкладки в экране
@@ -71,22 +71,22 @@ async function vid(b, eng, w){
   await p.evaluate(() => { location.hash = '#/camerarius/birds'; }); await see('.ic-kl-row'); await W(2600);   // первые секунды страница держит своё место
   await p.evaluate(() => { window.dispatchEvent(new Event('wheel')); const r = document.querySelector('[data-id="3-041"]').getBoundingClientRect(); scrollTo(0, scrollY+r.top-300); }); await W(400); const y0 = (await st()).y;
   const tap = s => w < 1000 ? p.tap(s) : p.click(s);
-  await tap('#iconologie [data-id="3-041"]'); await see('.ic-cam-fl'); await W(900); let s = await st(); ok(T+'эмблема сверху, кнопка есть', s.h.endsWith('3-041') && s.y === 0 && s.fl, JSON.stringify(s));
-  const box = await p.evaluate(() => { const r = document.querySelector('.ic-cam-fl').getBoundingClientRect(); return [r.left >= 0, r.right <= innerWidth, r.bottom <= innerHeight]; }); ok(T+'кнопка в экране', box.every(Boolean), box);
-  await tap('.ic-cam-bk'); await W(1000); s = await st(); ok(T+'«К списку» — та же строка', s.h.endsWith('/birds') && Math.abs(s.y-y0) <= 2 && !s.fl, JSON.stringify([y0, s]));
-  await tap('#iconologie [data-id="3-041"]'); await see('.ic-cam-fl'); await W(700); await p.goBack(); await W(1000); s = await st(); ok(T+'«назад» браузера — та же строка', s.h.endsWith('/birds') && Math.abs(s.y-y0) <= 2, JSON.stringify([y0, s]));
+  await tap('#iconologie [data-id="3-041"]'); await see('.ic-kl-menu.ic-kl-up'); await W(900); let s = await st(); ok(T+'эмблема сверху, кнопка есть', s.h.endsWith('3-041') && s.y === 0 && s.fl, JSON.stringify(s));
+  const box = await p.evaluate(() => { const r = document.querySelector('.ic-kl-menu.ic-kl-up').getBoundingClientRect(); return [r.left >= 0, r.right <= innerWidth, r.bottom <= innerHeight]; }); ok(T+'кнопка в экране', box.every(Boolean), box);
+  await tap('.ic-kl-home'); await W(1000); s = await st(); ok(T+'«К списку» — та же строка', s.h.endsWith('/birds') && Math.abs(s.y-y0) <= 2 && !s.fl, JSON.stringify([y0, s]));
+  await tap('#iconologie [data-id="3-041"]'); await see('.ic-kl-menu.ic-kl-up'); await W(700); await p.goBack(); await W(1000); s = await st(); ok(T+'«назад» браузера — та же строка', s.h.endsWith('/birds') && Math.abs(s.y-y0) <= 2, JSON.stringify([y0, s]));
   // листание: кнопка, клавиши, круг; список показывает строку последней эмблемы
-  await tap('#iconologie [data-id="3-041"]'); await see('.ic-cam-fl'); await W(700); await tap('.ic-cam-fl [data-d="1"]'); await W(700); await p.keyboard.press('ArrowRight'); await W(700); s = await st(); ok(T+'кнопка и стрелка: через одну', s.h.endsWith(nx('3-041', 2)), s.h);
+  await tap('#iconologie [data-id="3-041"]'); await see('.ic-kl-menu.ic-kl-up'); await W(700); await tap('.ic-kl-menu [data-d="1"]'); await W(700); await p.keyboard.press('ArrowRight'); await W(700); s = await st(); ok(T+'кнопка и стрелка: через одну', s.h.endsWith(nx('3-041', 2)), s.h);
   for(let i = 0; i < 20; i++){ await p.keyboard.press('ArrowRight'); await W(60); } await W(800); s = await st(); ok(T+'быстрое листание: ещё 20', s.h.endsWith(nx('3-041', 22)), s.h);
-  await tap('.ic-cam-bk'); await W(1100); const vis = await p.evaluate(i => { const r = document.querySelector('#iconologie [data-id="'+i+'"]').getBoundingClientRect(); return [location.hash, r.top > document.querySelector('#iconologie .ic-kl-gr').getBoundingClientRect().bottom-1, r.bottom < innerHeight]; }, nx('3-041', 22)); ok(T+'после листания видна строка последней', vis[1] && vis[2], vis);
+  await tap('.ic-kl-home'); await W(1100); const vis = await p.evaluate(i => { const r = document.querySelector('#iconologie [data-id="'+i+'"]').getBoundingClientRect(); return [location.hash, r.top > document.querySelector('#iconologie .ic-kl-gr').getBoundingClientRect().bottom-1, r.bottom < innerHeight]; }, nx('3-041', 22)); ok(T+'после листания видна строка последней', vis[1] && vis[2], vis);
   await p.evaluate(i => { location.hash = '#/camerarius/'+i; }, ORD[2][99]); await W(800); await p.keyboard.press('ArrowRight'); await W(800); s = await st(); ok(T+'по кругу: с последней к первой', s.h.endsWith(ORD[2][0]), s.h);
   if(w === 390){   // палец
-    await p.evaluate(() => { location.hash = '#/camerarius/'+'3-100'; }); await see('.ic-cam-fl'); await W(700);
+    await p.evaluate(() => { location.hash = '#/camerarius/'+'3-100'; }); await see('.ic-kl-menu.ic-kl-up'); await W(700);
     await p.evaluate(() => { const el = document.querySelector('.ic-cam-hero'), f = (t, x, y) => { const e = new Event(t, {bubbles:true, cancelable:true}), q = {clientX:x, clientY:y}; e.touches = t === 'touchend' ? [] : [q]; e.changedTouches = [q]; el.dispatchEvent(e); }; f('touchstart', 300, 300); f('touchmove', 240, 302); f('touchmove', 150, 305); f('touchend', 150, 305); }); await W(800); s = await st(); ok(T+'палец влево: следующая по группам', s.h.endsWith(nx('3-100', 1)), s.h);
   }
   // текст сразу целиком; кнопка в 8px от низа и не закрывает последнюю строку
   await p.evaluate(() => { location.hash = '#/camerarius/3-002'; }); await W(1200); await p.evaluate(() => { window.dispatchEvent(new Event('wheel')); scrollTo(0, 1e6); }); await W(500);
-  let f = await p.evaluate(() => { const r = document.querySelector('.ic-cam-fl').getBoundingClientRect(), t = [...document.querySelectorAll('.ic-cam-txt p')].pop().getBoundingClientRect(); return [document.querySelector('.ic-cam-txt').offsetHeight, document.querySelectorAll('.ic-cam-more,.ic-cam-cut').length, Math.round(innerHeight-r.bottom), Math.round(r.top-t.bottom)]; }); ok(T+'текст целиком, кнопка у края, строка не закрыта', f[0] > (w < 700 ? 900 : 400) && !f[1] && f[2] === 8 && f[3] >= 10, f);
+  let f = await p.evaluate(() => { const r = document.querySelector('.ic-kl-menu.ic-kl-up').getBoundingClientRect(), t = [...document.querySelectorAll('#iconologie .ic-cam-txt p')].pop().getBoundingClientRect(); return [document.querySelector('.ic-cam-txt').offsetHeight, document.querySelectorAll('.ic-cam-more,.ic-cam-cut').length, Math.round(innerHeight-r.bottom), Math.round(r.top-t.bottom)]; }); ok(T+'текст целиком, кнопка у края, строка не закрыта', f[0] > (w < 700 ? 900 : 400) && !f[1] && f[2] === 0 && f[3] >= 30, f);
   }
   // группы: каждая кнопка, обе высоты шапки, вниз и вверх; оба вида; ничего не вылезает
   for(const L of ['ru','en','fr'].filter(l => CH(l))){ const g = await page(b, w, L);
@@ -111,10 +111,10 @@ async function vid(b, eng, w){
   const kn = await page(b, w, 'ru'); await kn.goto(BASE+'?k'+w+'#/camerarius'); await kn.waitForSelector('.ic-cam-covers'); await W(900);
   await kn.evaluate(() => window.dispatchEvent(new Event('wheel')));   // пока человек не тронул страницу, она держит верх
   await kn.locator('#iconologie a[href*="3-002"]').last().scrollIntoViewIfNeeded(); await W(600); const ky = await kn.evaluate(() => Math.round(scrollY)); await kn.locator('#iconologie a[href*="3-002"]').last().click(); await W(1000);
-  const bt0 = await kn.evaluate(() => document.querySelector('.ic-cam-bk').textContent.trim()); await kn.click('.ic-cam-fl [data-d="1"]'); await W(800); await kn.click('.ic-cam-fl [data-d="1"]'); await W(800); await kn.reload(); await W(1500); const bt1 = await kn.evaluate(() => document.querySelector('.ic-cam-bk').textContent.trim()+location.hash);
-  await kn.click('.ic-cam-bk'); await W(1300); const ke = await kn.evaluate(() => [location.hash, Math.round(scrollY)]); ok(T+'«К книге»: то же место', bt0 === 'К книге' && bt1 === 'К книге#/camerarius/'+nx('3-002', 2) && ke[0] === '#/camerarius' && Math.abs(ke[1]-ky) < 3, [bt0, bt1, ke, ky]); ok(T+'«Книга»: консоль', !kn.errs.length, kn.errs); await kn.context().close();
+  const bt0 = await kn.evaluate(() => document.querySelector('.ic-kl-home').getAttribute('aria-label')); await kn.click('.ic-kl-menu [data-d="1"]'); await W(800); await kn.click('.ic-kl-menu [data-d="1"]'); await W(800); await kn.reload(); await W(1500); const bt1 = await kn.evaluate(() => document.querySelector('.ic-kl-home').getAttribute('aria-label')+location.hash);
+  await kn.click('.ic-kl-home'); await W(1300); const ke = await kn.evaluate(() => [location.hash, Math.round(scrollY)]); ok(T+'«К книге»: то же место', bt0 === 'К книге' && bt1 === 'К книге#/camerarius/'+nx('3-002', 2) && ke[0] === '#/camerarius' && Math.abs(ke[1]-ky) < 3, [bt0, bt1, ke, ky]); ok(T+'«Книга»: консоль', !kn.errs.length, kn.errs); await kn.context().close();
   // прямая ссылка и «К списку» без истории; чужой адрес; ничего не смешивается
-  const d = await page(b, w, 'ru'); await d.goto(BASE+'?d'+w+'#/camerarius/4-050'); await d.waitForSelector('.ic-cam-fl'); await W(900); await d.click('.ic-cam-bk'); await W(1300);
+  const d = await page(b, w, 'ru'); await d.goto(BASE+'?d'+w+'#/camerarius/4-050'); await d.waitForSelector('.ic-kl-menu.ic-kl-up'); await W(900); await d.click('.ic-kl-home'); await W(1300);
   const dv = await d.evaluate(() => { const r = document.querySelector('[data-id="4-050"]').getBoundingClientRect(); return [location.hash, r.top > 90 && r.bottom < innerHeight, [...document.querySelectorAll('.ic-cam *')].filter(e => getComputedStyle(e).mixBlendMode !== 'normal').length]; }); ok(T+'прямая ссылка → «К списку» к своей строке, смешивания нет', dv[0].endsWith('/fish') && dv[1] && dv[2] === 0, dv);
   await d.evaluate(() => { location.hash = '#/camerarius/zzz'; }); await W(900); ok(T+'неверный адрес → «Книга»', await d.evaluate(() => location.hash === '#/camerarius' && !!document.querySelector('.ic-cam-covers')));
   await d.evaluate(() => { location.hash = '#/'; }); await W(1500); const row = await d.evaluate(() => { const r = document.querySelector('.ic-lib-row[data-slug="camerarius"]'); return r && [r.getAttribute('aria-disabled'), (r.querySelector('.ic-lib-tag')||{}).textContent, r.querySelector('img').naturalWidth]; }); ok(T+'в списке среди готовых, открывается', row && !row[0] && !row[1] && row[2] > 0, row);
@@ -125,7 +125,7 @@ async function ver(b, eng){
   const c = await b.newContext(), p = await c.newPage(); let V = null, TV = 0; p.on('response', async r => { if(/camerarius\/book\.json/.test(r.url())) { const j = await r.json().catch(() => ({})); V = j.imgV || {}; TV = j.thumbV || 0; } });
   const get = () => p.evaluate(() => [...document.querySelectorAll('#iconologie img')].map(i => i.src.match(/(img|thumb)\/(\d-\d{3})\.webp(?:\?v=(\d+))?$/)).filter(Boolean).map(m => [m[2], +(m[3] || 0), m[1]])), bad = [];
   let k = 0; for(const h of ['', '/plants', '/animals', '/birds', '/fish']){ await p.goto(BASE+'?ver#/camerarius'+h); await p.waitForSelector('.ic-cam h1'); await W(1200); for(const [id, v, d] of await get()){ k++; if(v !== (d === 'thumb' ? TV : V[id] || 0)) bad.push([id, v, d]); } }
-  for(const id of Object.keys(V).concat('1-001')){ await p.goto(BASE+'?ver#/camerarius/'+id); await p.waitForFunction(i => { const h = document.querySelector('.ic-cam-hero'); return h && h.src.includes('/'+i+'.webp') && h.complete && h.naturalWidth; }, id); for(const [i, v] of await get()){ k++; if(v !== (V[i] || 0)) bad.push([i, v]); } }
+  for(const id of Object.keys(V).concat('1-001')){ await p.goto(BASE+'?ver#/camerarius/'+id); await p.waitForFunction(i => { const h = document.querySelector('.ic-cam-hero'); return h && h.src.includes('/'+i+'.webp') && h.complete && h.naturalWidth; }, id); for(const [i, v, d] of await get()){ k++; if(v !== (d === 'thumb' ? TV : V[i] || 0)) bad.push([i, v, d]); } }
   ok(eng+' номера пересобранных гравюр в адресах ('+k+')', Object.keys(V).length > 0 && k > 400 && !bad.length, bad.slice(0, 8)); await c.close();
 }
 (async () => {

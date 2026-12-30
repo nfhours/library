@@ -9,7 +9,7 @@
   // у iOS Safari он относится к записи истории, и новая запись снова «auto».
   function ensureManual(){ try{ if(history.scrollRestoration !== "manual") history.scrollRestoration = "manual"; }catch(e){} }
   ensureManual();
-  var APP_VER = "317";
+  var APP_VER = "318";
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*$/, "") : "./";
   var root = document.getElementById("iconologie");
@@ -4036,6 +4036,8 @@
       colors:{bar:"#16130f", row:"#3f382d", mark:"#2c261d", paper:"#ebe7dc", line:"#a2967d", corner:"#8f8268", motto:"#7c2a1e"},
       thumb:function(id){ return camImg(book, id, true); },
       data:function(){ return camBook(book); },
+      leafCls:"ic-cam-item", leafHero:".ic-cam-hw", leafImg:function(id){ return camImg(book, id); }, article:function(id){ return camArticle(book, id); },
+      menu:function(){ var u = camUi(book); return {label:u.pager, prev:u.prev, next:u.next, home:(camSrc()||{}).k === "book" ? u.toBook : u.back}; },
       host:{
         root:root, key:function(){ return state.lang; }, still:calmStill,
         touch:function(){ return navigator.maxTouchPoints > 0; },
@@ -4045,7 +4047,10 @@
         // листание сменило вкладку: адрес — обычный переход; место оставленной страницы запоминается сейчас, пока она на экране
         go:function(href, from, own){ var h = location.hash; if(from != null && camTabHref(book, from) === h){ camLeft = {h:h, y:window.scrollY}; camLeave(book, h); } if(href === h) return; camOwn = own ? href : ""; location.hash = href.replace(/^#/, ""); },
         show:function(fn){ renderGen++; backTo = null; camFocus = ""; camShown = location.hash; camPodl(); calmSwap(fn, true); },
-        shown:function(t){ camWarm(book, t); }
+        shown:function(t){ camWarm(book, t); },
+        step:function(d){ camStep(d); }, back:function(){ camBack(); },
+        // группа, нажатая в статье: пришли из этой же части — возвращаемся в историю, иначе открываем часть
+        toGroup:function(t, k){ var src = camSrc(), h = camTabHref(book, t); camGroup = {t:t, k:k}; if(src && src.h === h) history.back(); else location.hash = h.replace(/^#/, ""); }
       }
     });
   }
@@ -4087,7 +4092,7 @@
           '<figure><div><img src="'+esc(camImg(book,"2-090"))+'" width="'+book.byId["2-090"].w+'" height="'+book.byId["2-090"].w+'" alt="'+esc(u.cam[2])+'" loading="lazy" decoding="async"></div><figcaption><b>'+esc(u.cam[0])+'</b>'+esc(u.cam[1])+'</figcaption></figure></div>'+
         '<p class="ic-cam-p" data-anchor="dp">'+esc(u.diffP)+'</p>'},
       {title:u.used, html:u.used2.map(function(x, i){ return '<h3 data-anchor="u'+i+'">'+esc(x[0])+'</h3><p class="ic-cam-p">'+esc(x[1])+'</p>'; }).join("")},
-      {title:u.made, html:'<dl class="ic-cam-facts">'+u.facts.map(function(x, i){ return '<div><dt>'+esc(x[0])+'</dt><dd data-anchor="f'+i+'">'+esc(x[1])+'</dd></div>'; }).join("")+'</dl><p class="ic-cam-p ic-cam-note" data-anchor="n">'+esc(u.note)+'</p>'}
+      {title:u.made, html:'<dl class="ic-cam-facts">'+u.facts.map(function(x, i){ return '<div><dt>'+esc(x[0])+'</dt><dd data-anchor="f'+i+'">'+esc(x[1])+'</dd></div>'; }).join("")+'</dl>'}
     ].map(function(g, i){ g.name = n[i]; return g; });
   }
   // длинные слова, которым тесно в узкой колонке: места переноса заданы в данных (hy), слово целое, пока помещается
@@ -4135,35 +4140,40 @@
     function verse(l){ return '<p class="ic-cam-v">'+l.map(esc).join("<br>")+'</p>'; }
     return verse(x.d)+x.t.map(function(b){ return Array.isArray(b) ? verse(b) : camCut(b).map(function(s){ return '<p>'+esc(s)+'</p>'; }).join(""); }).join("");
   }
-  function renderCamItem(book, it, gen, keepPos){
-    var u = camUi(book), L = camPart(book, it.part), i = L.indexOf(it), n = L.length, name = bt(it.who), st = it.st && (it.st[state.lang] || it.st.ru);
-    camKl(book).leaf('<div class="ic-wrap ic-cam ic-cam-item"><div class="ic-top-row">'+langSwitch()+'</div>'+
-      '<span class="ic-cam-pic ic-cam-hw"><img class="ic-cam-hero" src="'+esc(camImg(book,it.id))+'" width="'+it.w+'" height="'+it.w+'" alt="'+esc(u.engAlt.replace("{t}", name))+'" decoding="sync"></span>'+
+  // статья эмблемы (без обёртки: её, ряд групп, соседние и меню даёт listy.js). Та же разметка идёт на страницу, в слой перехода и на соседний лист
+  function camArticle(book, id){
+    var u = camUi(book), it = book.byId[id], name = bt(it.who), st = it.st && (it.st[state.lang] || it.st.ru), T = camTextOf(book, it.part), big = camImg(book, id);
+    var ok = camPreL.some(function(k){ return k.gsrc === big && imgDone(k); }), th = !ok && camKl(book).loaded(id);
+    return {t:it.part, html:'<div class="ic-top-row">'+langSwitch()+'</div>'+
+      '<span class="ic-cam-pic ic-cam-hw'+(ok ? " ic-cam-ok" : th ? " ic-cam-th" : "")+'"'+(th ? ' style="background-image:url(\''+esc(camImg(book, id, true))+'\')"' : "")+'><img class="ic-cam-hero" src="'+esc(big)+'" width="'+it.w+'" height="'+it.w+'" alt="'+esc(u.engAlt.replace("{t}", name))+'" decoding="sync"></span>'+
       '<h1 data-anchor="h">'+esc(name)+'</h1><p class="ic-cam-g">'+esc(bt(it.g))+'</p>'+
       '<div class="ic-cam-sheet"><h2 data-anchor="m">'+esc(u.means)+'</h2><p class="ic-cam-big">'+esc(bt(it.m))+'</p>'+
         (st ? '<hr><h2 data-anchor="e">'+esc(u.onEng)+'</h2><p>'+esc(st.w)+'</p><hr><h2 data-anchor="s">'+esc(u.story)+'</h2>'+st.p.map(function(s, k){ return '<p class="ic-cam-st" data-anchor="s'+k+'">'+esc(s)+'</p>'; }).join("") : "")+'</div>'+
       '<div class="ic-cam-motto" data-anchor="d"><span>'+esc(u.motto)+'</span><p>'+esc(u.q[0]+bt(it.mo)+u.q[1])+'</p><span lang="la">'+esc(it.la)+'</span></div>'+
-      '<div class="ic-cam-sheet"><h2 data-anchor="w">'+esc(u.writes)+'</h2><div class="ic-cam-txt ic-cam-wait"></div></div></div>', it.part);
-    var box = root.querySelector(".ic-cam-txt"), late = false;
+      '<div class="ic-cam-sheet"><h2 data-anchor="w">'+esc(u.writes)+'</h2>'+(T && T[id] ? '<div class="ic-cam-txt">'+camTextHtml(T[id])+'</div>' : '<div class="ic-cam-txt ic-cam-wait"></div>')+'</div>'};
+  }
+  function renderCamItem(book, it, gen, keepPos){
+    var u = camUi(book), L = camPart(book, it.part), i = L.indexOf(it), n = L.length;
+    camKl(book).leaf(it.id);
+    var box = root.querySelector(":scope > .ic-cam .ic-cam-txt"), late = false;
+    function anchors(){ [].forEach.call(box.children, function(p, k){ p.setAttribute("data-anchor", "t"+k); }); }
     function put(T){
       if(gen !== renderGen) return;
       box.classList.remove("ic-cam-wait");
       if(!T || !T[it.id]){ box.textContent = u.textErr; return; }
-      box.innerHTML = camTextHtml(T[it.id]);
-      [].forEach.call(box.children, function(p, k){ p.setAttribute("data-anchor", "t"+k); });
+      box.innerHTML = camTextHtml(T[it.id]); anchors();
       if(late && !calmStill()) tween(box, function(p){ return {opacity:p}; }, 250).onfinish = function(){ this.cancel(); };
     }
-    var T = camTextOf(book, it.part); if(T) put(T); else { late = true; camLoadText(book, it.part, put); }
+    if(box.classList.contains("ic-cam-wait")){ late = true; camLoadText(book, it.part, put); } else anchors();
     // соседние гравюры — заранее, когда своя уже есть
-    var own = root.querySelector(".ic-cam-hero"), pre = camPreL.filter(function(k){ return k.gsrc === camImg(book, it.id) && imgDone(k); })[0];
+    var own = root.querySelector(":scope > .ic-cam .ic-cam-hero"), pre = camPreL.filter(function(k){ return k.gsrc === camImg(book, it.id) && imgDone(k); })[0];
     if(pre){ camPreL.splice(camPreL.indexOf(pre), 1); ["class","width","height","alt"].forEach(function(n){ pre.setAttribute(n, own.getAttribute(n)); }); pre.decoding = "sync"; own.replaceWith(pre); own = pre; }   // уже нарисована заранее
-    function seen(){ own.parentNode.style.backgroundImage = ""; own.parentNode.classList.add("ic-cam-ok"); }
-    if(!imgDone(own) && camKl(book).loaded(it.id)){ own.parentNode.classList.add("ic-cam-th"); own.parentNode.style.backgroundImage = 'url("'+camImg(book, it.id, true)+'")'; }   // пока грузится крупная — та же гравюра из списка
+    function seen(){ own.parentNode.style.backgroundImage = ""; own.parentNode.classList.remove("ic-cam-th"); own.parentNode.classList.add("ic-cam-ok"); camPre(camImg(book, it.id)); }
     if(imgDone(own)) seen(); else own.addEventListener("load", seen, {once:true});
     function near(){ if(gen === renderGen) [1, n-1].forEach(function(d){ camPre(camImg(book, L[(i+d)%n].id)); }); }
     if(own.complete) near(); else { own.addEventListener("load", near, {once:true}); own.addEventListener("error", near, {once:true}); }
     groPageEnd(gen, keepPos, []);
-    camPager(book, L, i);
+    camPg = {book:book, L:L};
   }
   var camPreL = [];
   function camPre(src){
@@ -4171,22 +4181,8 @@
     var im = new Image(); im.gsrc = src; im.src = src; if(im.decode) im.decode().catch(function(){});
     camPreL.push(im); if(camPreL.length > 6) camPreL.shift();
   }
-  // висящая кнопка «К списку | ‹ N из 100 ›»: в body, вне #iconologie, как у Гроссона, — при листании стоит на месте, меняется только число
-  var camPg = null;   // {el, book, L}
+  var camPg = null;   // {book, L} — пока на экране эмблема
   function camAt(){ var p = camPg && parseHash(), x = p && p.slug === camPg.book.slug && p.id && camPg.book.byId[p.id]; return x ? camPg.L.indexOf(x) : -1; }
-  function camNum(i){ var e = camPg.el.querySelector("span.ic-cam-num"), v = camUi(camPg.book).of.replace("{i}", i+1).replace("{n}", camPg.L.length); if(e.textContent !== v) e.textContent = v; }
-  function camPager(book, L, i){
-    if(!camPg){
-      var e = document.createElement("nav"); e.className = "ic-cam-fl";
-      var sv = function(d){ return '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+d+'"/></svg>'; }, l = "M15 5l-7 7 7 7", r = "M9 5l7 7-7 7";
-      e.innerHTML = '<button type="button" class="ic-cam-bk">'+sv(l)+'<span></span></button><i></i><button type="button" data-d="-1">'+sv(l)+'</button><span class="ic-cam-num"></span><button type="button" data-d="1">'+sv(r)+'</button>';
-      e.addEventListener("click", function(ev){ var b = ev.target.closest("button"); if(!b) return; var d = +b.getAttribute("data-d"); if(d) camStep(d); else camBack(); });
-      document.body.appendChild(e); camPg = {el:e};
-    }
-    camPg.book = book; camPg.L = L; camNum(i);
-    var u = camUi(book), b = camPg.el.querySelectorAll("button"); camPg.el.setAttribute("aria-label", u.pager);
-    b[0].querySelector("span").textContent = (camSrc()||{}).k === "book" ? u.toBook : u.back; b[1].setAttribute("aria-label", u.prev); b[2].setAttribute("aria-label", u.next);
-  }
   // откуда открыли эмблему: {k:"book"|"list", h:адрес, y:место}. Лежит в записи истории (history.state.camFrom): переживает перезагрузку, у прямой ссылки её нет
   var camMove = null;   // листание: {hash, src} — новой записи достаётся источник прежней
   function camSrc(){ var s = history.state; return camMove && camMove.hash === location.hash ? camMove.src : s && s.camFrom || null; }
@@ -4194,7 +4190,7 @@
   // соседняя эмблема, по кругу; запись истории заменяется — «назад» ведёт туда, откуда пришли
   function camStep(d){
     var i = camAt(), n; if(i < 0) return;
-    n = camPg.L.length; i = (i+d+n)%n; camNum(i);
+    n = camPg.L.length; i = (i+d+n)%n;
     var h = hrefFor(camPg.book, camPg.L[i].id); camMove = {src:camSrc(), hash:h};
     location.replace(h);
   }
@@ -4204,14 +4200,14 @@
     if(src){ if(namesUi.pos[src.h] == null) namesUi.pos[src.h] = src.y; history.back(); return; }
     camFocus = it.id; location.hash = hrefFor(camPg.book, it.part).replace(/^#/, "");
   }
-  window.addEventListener("hashchange", function(){
-    if(!camPg || camAt() >= 0) return;
-    var e = camPg.el; camPg = null; e.classList.add("ic-cam-flout"); setTimeout(function(){ e.remove(); }, 140);
-  });
+  window.addEventListener("hashchange", function(){ if(camPg && camAt() < 0) camPg = null; });
   // ---------- смена страниц внутри книги ----------
   // Вкладку на вкладку меняет листание. Эмблема, «назад» и «Уменьшение движения» — сразу, одним кадром: пустого экрана и двух страниц разом нет.
   // Общий код не изменён: navigate обёрнута, всё, что не «Камерарий → Камерарий», идёт прежним путём.
   var camShown = "";     // адрес страницы, которая на экране
+  var camGroup = null;   // {t, k}: в статье нажали группу — часть открывается на ней
+  var camUA = false;     // Safari сам показал переход «назад» (смахивание от края): второй раз не показываем
+  window.addEventListener("popstate", function(e){ camUA = !!e.hasUAVisualTransition; }, true);
   var camOwn = "";       // адрес, который листание поставило само: страница уже едет
   var camLeft = null;    // {h, y}: где оставлена страница, с которой ушло листание
   function camNow(){ return root.querySelector(":scope > .ic-cam"); }
@@ -4229,7 +4225,8 @@
   navigate = function(back, animate){
     var p = parseHash(), b = p.slug && books[p.slug], from = camNow(), own = isCam(b) && b.meta && window.Listy && from && (p.view === "part" || p.id && b.byId[p.id] || !p.view && !p.id);
     if(p.slug === "camerarius") camLib();
-    if(!own){ if(from && window.Listy){ var k0 = camKl(books.camerarius); if(!k0.isLeaf()) camLeave(books.camerarius, cameFromHash); k0.stop(); } camOwn = ""; camLeft = null; navigateAll(back, animate); return; }
+    var ua = camUA; camUA = false;
+    if(!own){ if(from && window.Listy){ var k0 = camKl(books.camerarius); if(!k0.isLeaf()) camLeave(books.camerarius, cameFromHash); k0.exit(); } camOwn = ""; camLeft = null; camGroup = null; navigateAll(back, animate); return; }
     var L = camKl(b), h = cameFromHash, was = parseHash(h), wasIt = was.id && b.byId[was.id], tab = p.id ? null : p.view === "part" ? p.part : "", mine = camOwn === location.hash;
     // место оставленной страницы: листание записало его в миг нажатия; страница, которую показать не успели, места не имеет
     if(camLeft && camLeft.h === h) namesUi.pos[h] = camLeft.y;
@@ -4243,33 +4240,27 @@
     navSeq++; y0 = namesUi.pos[location.hash];
     backTo = back && y0 != null ? {hash:calmHash(location.hash), y:y0} : null;
     if(!back) calmForget();
-    if(tab != null && !back && !camFocus && (mine || animate && !calmStill())){ L.show(tab); return; }
-    L.stop(); camPut(b, function(){ navBack = back; route(); navBack = false; });
+    var grp = camGroup && camGroup.t === tab ? camGroup.k : null; camGroup = null;
+    if(tab != null && (mine || !L.isLeaf()) && !back && !camFocus && grp == null && (mine || animate && !calmStill())){ L.show(tab); return; }
+    function swap(y){
+      if(grp != null) backTo = null;
+      camPut(b, function(){ navBack = back; route(); navBack = false; });
+      if(y != null && (grp != null || Math.abs(window.scrollY - y) > 2)){ holdAt(renderGen, y); hardScrollTo(y); L.settle(); }
+    }
+    // переход: вырастание из списка и обратно, соседняя статья, прочее — мягкое проявление; пустого кадра нет ни при одном
+    var leafNow = L.isLeaf(), o, fid;
+    if(p.id) o = {kind:leafNow ? "step" : "in", id:p.id};
+    else if(!leafNow){ L.exit(); swap(null); return; }
+    else { fid = tab && camFocus || "";   // гравюра садится в строку только по «К списку» и «назад»
+      o = {kind:grp == null && fid ? "out" : "list", t:tab, id:fid, focus:fid, y:back ? y0 || 0 : 0, g:grp}; }
+    o.still = ua; L.go(o, swap);
+  
   };
   (function(){
-    var s = null, EDGE = 28;   // у края экрана — жест Safari «назад»
-    root.addEventListener("touchstart", function(e){
-      var p = e.touches[0], w = window.innerWidth, vv = window.visualViewport; s = null;
-      if(!camPg || e.touches.length !== 1 || camAt() < 0 || p.clientX <= EDGE || p.clientX >= w-EDGE || (vv && vv.scale > 1.02) || gfBusy() || gfSel() || !e.target.closest(".ic-cam-item")) return;
-      s = {x:p.clientX, y:p.clientY, at:performance.now(), go:false};
-    }, {passive:true});
-    root.addEventListener("touchmove", function(e){
-      if(!s) return; if(e.touches.length !== 1){ s = null; return; }
-      if(s.go) return;
-      var a = Math.abs(e.touches[0].clientX-s.x), b = Math.abs(e.touches[0].clientY-s.y);
-      if(a < 10 && b < 10) return;
-      if(a > 1.5*b) s.go = true; else s = null;
-    }, {passive:true});
-    root.addEventListener("touchcancel", function(){ s = null; }, {passive:true});
-    root.addEventListener("touchend", function(e){
-      var q = s, p = e.changedTouches[0]; s = null; if(!q || e.touches.length) return;
-      var a = p.clientX-q.x, b = p.clientY-q.y;
-      if(Math.abs(a) > 60 && Math.abs(a) > 2*Math.abs(b) && performance.now()-q.at < 1000 && !gfSel() && !gfBusy()) camStep(a < 0 ? 1 : -1);
-    }, {passive:true});
     document.addEventListener("keydown", function(e){
       if(!camPg || (e.key !== "ArrowLeft" && e.key !== "ArrowRight") || e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey || gfBusy()) return;
       if(e.target.closest && e.target.closest("input,textarea,select,[contenteditable]")) return;
-      camStep(e.key === "ArrowRight" ? 1 : -1);
+      camKl(camPg.book).turn(e.key === "ArrowRight" ? 1 : -1);
     });
   })();
 

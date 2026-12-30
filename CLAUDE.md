@@ -2,6 +2,27 @@
 
 ## Метки отката
 
+### backup-before-camerarius-perehod
+
+Состояние перед новым переходом «список, статья, список», рядом групп в статье, листанием статей, нижним меню и строкой «Добавлено мной» у Камерария (app.js v317). Метка есть локально и в `origin`: `nfhours/library` = `aa4f56a3`, `nfhours/camerarius` = `16fd80f`; в папке книги только локально (`dbca3af`). Книга остаётся открытой. Код и строка таблицы откатываются независимо, новым коммитом; для кода версию поднять (в примере 319; если занята — следующую). Порядок при откате всего: сначала данные, потом код (старый код без поля `note` показал бы пустой абзац).
+
+```sh
+# СТРОКА ТАБЛИЦЫ: вернуть абзац под таблицей (в клоне nfhours/camerarius на ветке main)
+git fetch origin --tags
+git checkout backup-before-camerarius-perehod -- book.json
+git commit -m "Откат к backup-before-camerarius-perehod" && git push origin main
+# и источник сборки (в ~/Projects/knigi-novye/camerarius)
+git checkout backup-before-camerarius-perehod -- podacha/kniga.json && git commit -m "Откат к backup-before-camerarius-perehod"
+
+# КОД (в клоне nfhours/library на ветке main)
+git fetch origin --tags
+git checkout backup-before-camerarius-perehod -- app.js app.css index.html listy.js listy.css _docs/shablon-knigi.md tools/playwright-check
+git rm --quiet _docs/listy/statya.webp
+sed -i '' 's/app.js?v=[0-9]*/app.js?v=319/' index.html
+sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "319"/' app.js
+git add app.js app.css index.html listy.js listy.css _docs tools && git commit -m "Откат кода к backup-before-camerarius-perehod" && git push origin main
+```
+
 ### backup-before-camerarius-open
 
 Состояние перед открытием Камерария для всех (status "ready", app.js v316). Метка есть локально и в `origin`: `nfhours/library` = `038acac0`, `nfhours/camerarius` = `16fd80f`; в папке книги только локально (`dbca3af`). Тексты и данные не менялись. Откат новым коммитом.

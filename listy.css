@@ -125,4 +125,33 @@ html:has(#iconologie > .ic-kl-in),.ic .ic-kl{overflow-anchor:none}
 .ic .ic-kl-next img{width:74px}
 .ic .ic-kl-next small{display:block;font-size:18px;font-weight:400;color:#4a4235;margin-bottom:2px}
 
-@media (prefers-reduced-motion:reduce){.ic .ic-kl-pic img,.ic .ic-kl-gr,.ic-kl-pl,.ic-kl-pl::before,.ic-kl-pl::after,.ic .ic-kl-nav .ic-bt-tabs a{transition:none!important}}
+/* ---------- статья: ряд групп на месте, соседние статьи, нижнее меню ---------- */
+.ic .ic-wrap.ic-kl.ic-kl-art{padding-bottom:calc(128px + env(safe-area-inset-bottom));--kl-menu:64px}   /* последние строки выше полосы и круглой кнопки */
+.ic .ic-kl .ic-kl-nb{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:30px 0 0;padding-top:26px;border-top:1px solid var(--kl-line);text-align:center}
+.ic .ic-kl .ic-kl-nb a{display:block;font-size:19px;line-height:1.25;overflow-wrap:break-word}
+.ic .ic-kl .ic-kl-nb img{display:block;width:96px;height:96px;margin:0 auto 10px}
+
+/* слои перехода: под шапкой (z 10), над страницей. Щит забирает нажатия: в старую страницу они не попадают */
+.ic-kl-shield,.ic-kl-veil,.ic.ic-kl-pane.ic-kl-cov,.ic-kl-fly{position:fixed;z-index:3;left:0;top:0}
+.ic-kl-shield{right:0;bottom:0;touch-action:none}
+.ic-kl-veil{width:100vw;height:100vh;height:100lvh;pointer-events:none;background:url(img/foxing_n.png) 220px 140px/1400px repeat,url(img/paper_n.jpg) 0 0/1024px repeat,#ddd8ce}   /* та же бумага, что позади страницы */
+.ic.ic-kl-pane.ic-kl-cov{pointer-events:none;height:100vh;height:100lvh}
+.ic-kl-bay .ic.ic-kl-pane.ic-kl-cov{position:absolute;height:100%}
+.ic-kl-fly{display:block;pointer-events:none;transform-origin:0 0;will-change:transform}
+.ic-kl-fly img{display:block;width:100%;height:100%}
+.ic-kl-cov img,.ic-kl-shield ~ .ic-kl-pane img{transition:none!important}
+
+/* нижнее меню: тёмная полоса цвета ряда групп, посередине круглая кнопка списка */
+.ic-kl-menu{position:fixed;z-index:9;left:0;right:0;bottom:0;display:flex;justify-content:center;align-items:flex-start;gap:40px;height:calc(64px + env(safe-area-inset-bottom));background:var(--kl-row);box-shadow:0 -4px 16px #0000002e;
+  transform:translateY(calc(100% + 24px));transition:transform .42s cubic-bezier(.3,.7,.2,1);-webkit-user-select:none;user-select:none}
+.ic-kl-menu.ic-kl-up{transform:none}
+.ic-kl-menu.ic-kl-gone{pointer-events:none;transition:transform .48s cubic-bezier(.45,.05,.15,1)}
+.ic-kl-menu button{display:flex;align-items:center;justify-content:center;flex:none;width:52px;height:52px;margin:7px 0 0;padding:0;border:0;border-radius:50%;background:#5a5040;color:#f4f0e6;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.ic-kl-menu button.ic-kl-home{width:74px;height:74px;margin-top:-17px;border:4px solid var(--kl-row);background:#efe9db;color:#1f1a14}
+.ic-kl-menu svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ic-kl-menu button:active{opacity:.6}
+.ic-kl-menu button:focus-visible{outline:2px solid #f4f0e6;outline-offset:3px}
+body:has(.ic-svx,.ic-lb,.ic-rb-sheet-open) .ic-kl-menu{visibility:hidden;pointer-events:none}
+
+@media (prefers-reduced-motion:reduce){.ic-kl-menu{transition:none!important}
+  .ic .ic-kl-pic img,.ic .ic-kl-gr,.ic-kl-pl,.ic-kl-pl::before,.ic-kl-pl::after,.ic .ic-kl-nav .ic-bt-tabs a{transition:none!important}}
