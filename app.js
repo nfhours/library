@@ -9,7 +9,7 @@
   // у iOS Safari он относится к записи истории, и новая запись снова «auto».
   function ensureManual(){ try{ if(history.scrollRestoration !== "manual") history.scrollRestoration = "manual"; }catch(e){} }
   ensureManual();
-  var APP_VER = "315";
+  var APP_VER = "316";
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*$/, "") : "./";
   var root = document.getElementById("iconologie");
@@ -4032,8 +4032,8 @@
     if(book.kl) return book.kl;
     return book.kl = window.Listy({
       name:"camerarius", viewKey:"ic-cam-view",
-      frame:1, end:3,        // вид рамки 1–4, вид конца части 1–6 (_docs/shablon-knigi.md)
-      colors:{bar:"#16130f", row:"#3f382d", mark:"#2c261d", paper:"#ebe7dc", line:"#a2967d", motto:"#7c2a1e"},
+      frame:1, end:3,        // вид рамки 1–5 (у «Книги» свой, camBook), вид конца части 1–6 (_docs/shablon-knigi.md)
+      colors:{bar:"#16130f", row:"#3f382d", mark:"#2c261d", paper:"#ebe7dc", line:"#a2967d", corner:"#8f8268", motto:"#7c2a1e"},
       thumb:function(id){ return camImg(book, id, true); },
       data:function(){ return camBook(book); },
       host:{
@@ -4055,7 +4055,7 @@
     return {
       navLabel:t("hmNavLabel"), rowLabel:u.groups, viewsLabel:u.viewsLabel, views:u.views, q:u.q, next:"", pattern:pic("polosa"),
       pre:'<div class="ic-top-row">'+langSwitch()+'</div>',
-      tabs:[{id:"", href:coverHref(book), label:u.tabs[0], title:u.h1, cls:"ic-cam ic-cam-book", groups:camBookSecs(book), end:pic("polosa")}].concat(CAM_P.map(function(p, i){
+      tabs:[{id:"", href:coverHref(book), label:u.tabs[0], title:u.h1, cls:"ic-cam ic-cam-book", frame:5, groups:camBookSecs(book), end:pic("polosa")}].concat(CAM_P.map(function(p, i){
         var x = u.parts[i], e = (u.ends||[])[i] || ["",""];
         return {id:p, href:hrefFor(book, p), label:u.tabs[i+1], title:x.h, lead:x.p, cls:"ic-cam ic-cam-part", end:pic("k"+(i+1), e[1], e[0]),
           groups:camGroups(book, p).map(function(g){ return {name:g.n ? g.n[state.lang] || g.n.ru : "", items:g.ids.map(function(id){ var it = book.byId[id];
@@ -4087,7 +4087,7 @@
           '<figure><div><img src="'+esc(camImg(book,"2-090"))+'" width="'+book.byId["2-090"].w+'" height="'+book.byId["2-090"].w+'" alt="'+esc(u.cam[2])+'" loading="lazy" decoding="async"></div><figcaption><b>'+esc(u.cam[0])+'</b>'+esc(u.cam[1])+'</figcaption></figure></div>'+
         '<p class="ic-cam-p" data-anchor="dp">'+esc(u.diffP)+'</p>'},
       {title:u.used, html:u.used2.map(function(x, i){ return '<h3 data-anchor="u'+i+'">'+esc(x[0])+'</h3><p class="ic-cam-p">'+esc(x[1])+'</p>'; }).join("")},
-      {title:u.made, html:'<dl class="ic-cam-facts">'+u.facts.map(function(x, i){ return '<dt>'+esc(x[0])+'</dt><dd data-anchor="f'+i+'">'+esc(x[1])+'</dd>'; }).join("")+'</dl><p class="ic-cam-p ic-cam-note" data-anchor="n">'+esc(u.note)+'</p>'}
+      {title:u.made, html:'<dl class="ic-cam-facts">'+u.facts.map(function(x, i){ return '<div><dt>'+esc(x[0])+'</dt><dd data-anchor="f'+i+'">'+esc(x[1])+'</dd></div>'; }).join("")+'</dl><p class="ic-cam-p ic-cam-note" data-anchor="n">'+esc(u.note)+'</p>'}
     ].map(function(g, i){ g.name = n[i]; return g; });
   }
   // длинные слова, которым тесно в узкой колонке: места переноса заданы в данных (hy), слово целое, пока помещается

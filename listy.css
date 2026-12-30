@@ -1,5 +1,5 @@
 /* Listy — книга листами (listy.js, _docs/shablon-knigi.md). Всё под ic-kl: книг без модуля не касается. Цвета — настройки книги (--kl-*), здесь запасные. */
-.ic-kl,.ic-kl-stack{--kl-bar:#16130f;--kl-row:#3f382d;--kl-mark:#2c261d;--kl-paper:#ebe7dc;--kl-line:#a2967d;--kl-motto:#7c2a1e}
+.ic-kl,.ic-kl-stack{--kl-bar:#16130f;--kl-row:#3f382d;--kl-mark:#2c261d;--kl-paper:#ebe7dc;--kl-line:#a2967d;--kl-corner:#8f8268;--kl-motto:#7c2a1e}
 
 /* ---------- шапка: вкладки ---------- */
 .ic .ic-kl-nav .ic-bt-tabs{position:relative;justify-content:space-between;gap:0}
@@ -24,22 +24,27 @@ html[data-menu] .ic .ic-stack.ic-kl-stack:not(.ic-stack-flow){background-color:v
 
 /* ---------- шапка: ряд групп ---------- */
 /* приклеен снизу к вкладкам, без групп прячется под шапку (z -1). clip, а не hidden: фокус не сдвинет */
-.ic .ic-kl-gr{position:absolute;z-index:-1;left:0;right:0;top:100%;height:51px;margin-top:-1px;overflow:hidden;overflow:clip;background:var(--kl-row);touch-action:pan-y;-webkit-user-select:none;user-select:none;
+.ic .ic-kl-gr{position:absolute;z-index:-1;left:0;right:0;top:100%;height:51px;margin-top:-1px;overflow:hidden;overflow:clip;background:var(--kl-row);will-change:transform;touch-action:pan-y;-webkit-user-select:none;user-select:none;
   font-family:var(--serif);transition:transform .3s cubic-bezier(.3,.7,.2,1),visibility .3s}
 .ic .ic-kl-gr.ic-kl-off{transform:translateY(-100%);visibility:hidden}
-.ic .ic-kl-grs{position:absolute;left:0;top:0;display:flex;gap:4px;will-change:transform}
+/* слой только у ряда, он шириной в экран; у ленты названий слоя быть не должно (listy.js, «ряд групп») */
+.ic .ic-kl-gin{position:absolute;inset:0;overflow:hidden;overflow:clip;isolation:isolate}
+.ic .ic-kl-grs{position:absolute;left:0;top:0;display:flex;gap:4px}
 .ic .ic-kl-grs :is(button,span){flex:none;display:block;box-sizing:border-box;height:51px;margin:0;padding:0 17px;border:0;background:none;color:#d3cbb9;font:400 18px/51px var(--serif);letter-spacing:0;white-space:nowrap;cursor:pointer;touch-action:pan-y;-webkit-tap-highlight-color:transparent}
 .ic .ic-kl-lens{position:absolute;z-index:2;left:0;right:0;top:7px;height:38px;pointer-events:none;background:var(--kl-mark);will-change:clip-path}
 .ic .ic-kl-lens .ic-kl-grs{top:-7px}
 .ic .ic-kl-lens .ic-kl-grs span{color:#fff}
-.ic .ic-kl-gr::before,.ic .ic-kl-gr::after{content:"";position:absolute;z-index:1;top:0;bottom:0;left:0;width:28px;pointer-events:none;background:linear-gradient(90deg,var(--kl-row),transparent)}
-.ic .ic-kl-gr::after{left:auto;right:0;background:linear-gradient(-90deg,var(--kl-row),transparent)}
+.ic .ic-kl-gin::before,.ic .ic-kl-gin::after{content:"";position:absolute;z-index:1;top:0;bottom:0;left:0;width:28px;pointer-events:none;background:linear-gradient(90deg,var(--kl-row),transparent)}
+.ic .ic-kl-gin::after{left:auto;right:0;background:linear-gradient(-90deg,var(--kl-row),transparent)}
 .ic .ic-kl-gr button:focus-visible{outline:2px solid #d3cbb9;outline-offset:-9px;border-radius:14px}
 
 /* ---------- бумага и листы ---------- */
-/* рисунок бумаги сдвигается вместе с прокруткой, которую ставит листание (listy.js, paperBy): на экране бумага стоит */
-html[data-menu]:has(#iconologie > .ic-kl-in){background-position:220px calc(140px + var(--kl-by,0px)),0 var(--kl-by,0px)}
-html[data-menu] #iconologie:has(> .ic-kl-in){background-position:0 0,220px calc(140px + var(--kl-by,0px)),0 var(--kl-by,0px)}
+/* Бумага — слой размером с экран позади страницы, та же и там же, что у остальных книг в начале страницы; прокрутка её не двигает.
+   Не background-attachment:fixed: на iPhone он не работает. У html остаётся ровный цвет бумаги: он виден при оттягивании страницы и под панелями Safari */
+html[data-menu]:has(#iconologie > .ic-kl-in){background:#ddd8ce}
+html[data-menu] #iconologie:has(> .ic-kl-in){background:linear-gradient(#16130f,#16130f) 0 0/100% 34px no-repeat}
+body:has(> #iconologie > .ic-kl-in)::before{content:"";position:fixed;z-index:-1;left:0;right:0;top:0;height:100vh;height:100lvh;pointer-events:none;
+  background:url(img/foxing_n.png) 220px 140px/1400px repeat,url(img/paper_n.jpg) 0 0/1024px repeat,#ddd8ce}
 /* привязка прокрутки в браузере сама подвигает страницу, пока её сдвигает анимация */
 html:has(#iconologie > .ic-kl-in),.ic .ic-kl{overflow-anchor:none}
 #iconologie:has(> .ic-kl-in){overflow-x:clip}
@@ -76,6 +81,10 @@ html:has(#iconologie > .ic-kl-in),.ic .ic-kl{overflow-anchor:none}
 .ic [data-frame="4"] fieldset.ic-kl-sec{background:color-mix(in srgb,var(--kl-paper) 82%,transparent)}
 .ic [data-frame="4"] .ic-kl-sec > legend h2{background:var(--kl-paper)}
 @media (min-width:620px){.ic fieldset.ic-kl-sec{padding:27px 24px 28px}}
+/* 5: вырезанные углы. Обе линии расступаются под названием сами, но WebKit вырезает их только в пределах толщины границы: сверху она 12 px, название стоит
+   по её середине, и внешняя линия рисунка опущена туда же (пустые 5 px над ней) */
+.ic [data-frame="5"] fieldset.ic-kl-sec{border-color:transparent;border-top-width:12px;border-radius:0;border-image:var(--kl-cut) 25 20 20/25px 20px 20px stretch}
+.ic [data-frame="5"] .ic-kl-sec > legend h2{border-color:var(--kl-corner);border-radius:4px}
 
 /* ---------- список и плитка ---------- */
 .ic .ic-kl-rows{display:grid;gap:26px}
