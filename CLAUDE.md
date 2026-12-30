@@ -2,6 +2,25 @@
 
 ## Метки отката
 
+### backup-before-listy-2
+
+Состояние перед доработкой Петровской и Камерария по записям с iPhone (app.js v320): плашки разделов, отступы, ряд групп, строки EN и FR, стена листов. Метка есть локально и в `origin`: `nfhours/library` = `3f1b782e`, `nfhours/symbola1705` = `e96bff7`. Достаточно откатить код: прежний код работает с новыми данными. Данные откатывать только после кода. Каждый откат новым коммитом; для кода версию поднять (в примере 322; если занята — следующую).
+
+```sh
+# КОД, обе книги (в клоне nfhours/library на ветке main)
+git fetch origin --tags
+git checkout backup-before-listy-2 -- app.js app.css index.html listy.js listy.css _docs/shablon-knigi.md tools/build_symbola1705.py tools/playwright-check/check_symbola1705.js
+git rm --quiet tools/playwright-check/check_symbola1705_listy.js tools/playwright-check/check_listy_ryad.js
+sed -i '' 's/app.js?v=[0-9]*/app.js?v=322/' index.html
+sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "322"/' app.js
+git add app.js app.css index.html listy.js listy.css _docs tools && git commit -m "Откат к backup-before-listy-2" && git push origin main
+
+# ДАННЫЕ Петровской: прежние тексты, если нужны (в клоне nfhours/symbola1705 на ветке main)
+git fetch origin --tags
+git checkout backup-before-listy-2 -- book.json entries.json README.md
+git commit -m "Откат к backup-before-listy-2" && git push origin main
+```
+
 ### backup-before-symbola1705
 
 Состояние перед книгой «Символы и емблемата», 1705 (app.js v319). Метка есть локально и в `origin`: `nfhours/library` = `7a453eae`. Данные книги — отдельный репозиторий `nfhours/symbola1705`, другие книги не менялись. Книга закрыта: status "wip" и `hidden` (карточки на главной нет, прямая ссылка работает). Откат новым коммитом; для кода версию поднять (в примере 321; если занята — следующую).

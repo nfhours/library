@@ -29,8 +29,8 @@ html[data-menu] .ic .ic-stack.ic-kl-stack:not(.ic-stack-flow){background-color:v
 .ic .ic-kl-gr.ic-kl-off{transform:translateY(-100%);visibility:hidden}
 /* слой только у ряда, он шириной в экран; у ленты названий слоя быть не должно (listy.js, «ряд групп») */
 .ic .ic-kl-gin{position:absolute;inset:0;overflow:hidden;overflow:clip;isolation:isolate}
-.ic .ic-kl-grs{position:absolute;left:0;top:0;display:flex;gap:4px}
-.ic .ic-kl-grs :is(button,span){flex:none;display:block;box-sizing:border-box;height:51px;margin:0;padding:0 17px;border:0;background:none;color:#d3cbb9;font:400 18px/51px var(--serif);letter-spacing:0;white-space:nowrap;cursor:pointer;touch-action:pan-y;-webkit-tap-highlight-color:transparent}
+.ic .ic-kl-grs{position:absolute;left:0;top:0;display:flex;gap:var(--kl-rg,4px)}
+.ic .ic-kl-grs :is(button,span){flex:none;display:block;box-sizing:border-box;height:51px;margin:0;padding:0 var(--kl-rp,17px);border:0;background:none;color:#d3cbb9;font:400 18px/51px var(--serif);letter-spacing:0;white-space:nowrap;cursor:pointer;touch-action:pan-y;-webkit-tap-highlight-color:transparent}
 .ic .ic-kl-lens{position:absolute;z-index:2;left:0;right:0;top:7px;height:38px;pointer-events:none;background:var(--kl-mark);will-change:clip-path}
 .ic .ic-kl-lens .ic-kl-grs{top:-7px}
 .ic .ic-kl-lens .ic-kl-grs span{color:#fff}
@@ -109,14 +109,40 @@ html:has(#iconologie > .ic-kl-in),.ic .ic-kl{overflow-anchor:none}
 /* ---------- строка-картинка из книги, смысл в скобках, пометка (items.strip, items.mark) ---------- */
 /* u — слово: окно на полосу --u; все меры в точках скана, --s переводит их в точки экрана */
 .ic .ic-kl .ic-kl-or{display:flex;flex-wrap:wrap;--s:.27px;margin:0 0 5px;padding:0 1px}
-.ic .ic-kl-or u{display:block;flex:none;text-decoration:none;height:calc(104*var(--s));width:calc(var(--w)*var(--s));margin-right:calc(var(--g)*var(--s));background:var(--u) calc(var(--x)*-1*var(--s)) calc(-10*var(--s))/calc(var(--W)*var(--s)) calc(122*var(--s)) no-repeat}
+.ic .ic-kl-or u{display:block;flex:none;text-decoration:none;height:calc(var(--oh,104)*var(--t));width:calc(var(--w)*var(--t));margin-right:calc(var(--g)*var(--t));background:var(--u) calc(var(--x)*-1*var(--t)) calc(var(--oy,10)*-1*var(--t))/calc(var(--W)*var(--t)) calc(var(--oH,122)*var(--t)) no-repeat}
 .ic .ic-kl-art .ic-kl-or{--s:.4px;justify-content:center;margin:0 0 10px}
+/* строка латинским шрифтом: полоса 66 точек, базовая линия 47 */
+.ic .ic-kl .ic-kl-or[data-st="lat"]{--s:.36px;--oH:66;--oh:66;--oy:0;margin-bottom:3px}
+.ic .ic-kl-art .ic-kl-or[data-st="lat"]{--s:.5px;margin-bottom:10px}
+.ic .ic-kl-or{container-type:inline-size}
+.ic .ic-kl-or u{--t:min(var(--s),calc(100cqi/var(--M)))}   /* --M — самое широкое слово строки: не влезает — вся строка чуть мельче, вбок не вылезает */
+/* ---------- название раздела на плашке посередине верхнего края карточки (cap: light, dark). Карточка раздела — класс ic-kl-card ---------- */
+.ic .ic-cam .ic-kl-card{position:relative}
+.ic .ic-kl-art:is([data-cap="light"],[data-cap="dark"]) .ic-kl-card{display:flow-root;margin:44px 0 0;padding-top:0;overflow:visible}
+.ic .ic-kl-art:is([data-cap="light"],[data-cap="dark"]) .ic-kl-card > h2{width:fit-content;max-width:100%;box-sizing:border-box;margin:-22px auto 14px;padding:6px 22px 8px;border:1.5px solid var(--kl-line);border-radius:16px;font-size:21px;line-height:1.2;text-align:center;text-wrap:balance}
+.ic .ic-kl-art[data-cap="light"] .ic-kl-card > h2{background:#f4f0e6;box-shadow:0 4px 14px #3a2f1a1a}
+.ic .ic-kl-art[data-cap="dark"] .ic-kl-card > h2{background:var(--kl-row);border-color:var(--kl-row);color:#f4f0e6;box-shadow:0 5px 16px #3a2f1a40}
+.ic .ic-kl-art:is([data-cap="light"],[data-cap="dark"]) .ic-cam-big{text-align:center;text-wrap:balance}
+/* air: содержимое рамки дальше от линии, слева и справа одинаково */
+.ic [data-air="1"] fieldset.ic-kl-sec{padding:30px 18px 28px}
+@media (max-width:374px){.ic .ic-kl-art:is([data-cap="light"],[data-cap="dark"]) .ic-kl-card > h2{padding:6px 15px 8px}}
+@media (min-width:620px){.ic [data-air="1"] fieldset.ic-kl-sec{padding:30px 28px 30px}}
 .ic .ic-kl-srow .ic-kl-tx b{font-weight:400;font-size:20px;line-height:1.24;margin:4px 0 5px;color:var(--kl-motto);text-wrap:pretty;hyphens:none;-webkit-hyphens:none}
 .ic .ic-kl-srow .ic-kl-tx b small{display:block;font-size:17px;line-height:1.3;margin-top:3px;color:#4d4536}
 .ic .ic-kl-srow .ic-kl-tx i{color:#4d4536}
 .ic .ic-kl-grid .ic-kl-rows:has(> .ic-kl-srow){align-items:start}
 .ic .ic-kl-grid .ic-kl-srow .ic-kl-or{justify-content:center;margin-top:8px}
 .ic .ic-kl-grid .ic-kl-srow .ic-kl-tx b{text-wrap:pretty}
+.ic .ic-kl-grid .ic-kl-nob .ic-kl-tx i{display:block;text-wrap:balance}   /* смысла в скобках нет: под строкой сразу, что нарисовано */
+/* ---------- стена маленьких листов (tabs.plates) и открытый лист ---------- */
+.ic .ic-kl-pw{display:grid;grid-template-columns:repeat(var(--pc),minmax(0,1fr));gap:20px 12px}
+.ic .ic-kl a.ic-kl-pc{display:block;text-align:center;-webkit-touch-callout:none}
+.ic .ic-kl-pb{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:9px 8px;border-radius:10px;background:#ebe7dc;box-shadow:0 5px 18px #3a2f1a21}
+.ic .ic-kl-pc b{display:block;height:24px;margin-top:9px;font-weight:500;font-size:19px;line-height:24px;white-space:nowrap}
+.ic .ic-kl-pc .ic-kl-pic img{border-radius:50%;transition:none}
+@media (min-width:620px){.ic .ic-kl-pw{grid-template-columns:repeat(var(--pcw),minmax(0,1fr))}}
+@media (hover:hover){.ic .ic-kl-pc:hover b{color:var(--kl-motto)}}
+.ic .ic-kl-ps .ic-kl-sec{margin-top:2px}
 /* ---------- стена тем (tabs.wall): ряда групп нет, страница начинается выше ---------- */
 .ic .ic-kl-wl{margin-top:-38px}
 .ic .ic-kl-wall{display:grid;grid-template-columns:1fr 1fr;gap:28px 18px;align-items:start}
@@ -148,7 +174,7 @@ html:has(#iconologie > .ic-kl-in),.ic .ic-kl{overflow-anchor:none}
 .ic .ic-kl-next small{display:block;font-size:18px;font-weight:400;color:#4a4235;margin-bottom:2px}
 
 /* ---------- статья: ряд групп на месте, соседние статьи, нижнее меню ---------- */
-.ic .ic-wrap.ic-kl.ic-kl-art{padding-bottom:calc(128px + env(safe-area-inset-bottom));--kl-menu:64px}   /* последние строки выше полосы и круглой кнопки */
+.ic .ic-wrap.ic-kl:is(.ic-kl-art,.ic-kl-ps){padding-bottom:calc(128px + env(safe-area-inset-bottom));--kl-menu:64px}   /* последние строки выше полосы и круглой кнопки */
 .ic .ic-kl .ic-kl-nb{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:30px 0 0;padding-top:26px;border-top:1px solid var(--kl-line);text-align:center}
 .ic .ic-kl .ic-kl-nb a{display:block;font-size:19px;line-height:1.25;overflow-wrap:break-word}
 .ic .ic-kl .ic-kl-nb img{display:block;width:96px;height:96px;margin:0 auto 10px}

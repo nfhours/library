@@ -5,12 +5,14 @@
   python3 tools/build_symbola1705.py          — всё
   python3 tools/build_symbola1705.py text     — только тексты (book.json, entries.json)
 
-Читает комплект ~/Projects/knigi-novye/symbola1705/komplekt/podacha (тексты уже готовы: здесь они не правятся и не сокращаются), ничего в нём не меняет.
+Читает ~/Projects/knigi-novye/symbola1705: тексты (kniga.json) и английские и французские строки — komplekt2/podacha, гравюры и русские строки — komplekt/podacha.
+Тексты уже готовы: здесь они не правятся и не сокращаются; в комплектах ничего не меняется.
 entries.json из папки книги не читается: голландское title на сайте не показывается.
 Пишет в репозиторий данных ~/Projects/symbola1705 (GitHub Pages, nfhours/symbola1705):
   book.json    — сведения о книге, надписи и страница «Книга» (ui), вкладки и группы (tabs), стена тем (wall)
-  entries.json — 840 гравюр: смысл, что нарисовано, девиз на восьми языках, пояснение, рассказ; s — ширина строки из книги и её куски по словам
-  img/ thumb/ str/  — гравюра, 400 px для списков, строка девиза из книги (как в комплекте)
+  entries.json — 840 гравюр: смысл, что нарисовано, девиз на восьми языках, пояснение, рассказ; s — ширина строки из книги и её куски по словам;
+                 o — то же для английской и французской строки (у № 168 английской в книге нет). Старый код сайта поле o не читает
+  img/ thumb/ str/  — гравюра, 400 px для списков, строка девиза из книги (как в комплекте); str/en/ str/fr/ — строки на этих языках, высота 66
   stena/       — гравюры стены тем и страницы «Книга», 560 px, бумага прозрачна (в комплекте те же с залитым фоном)
   kniga/       — титул и страница с подписями;  lib-thumb.webp — карточка для главной (копия: books/_lib/symbola1705.webp)
 """
@@ -18,6 +20,7 @@ import json, os, re, shutil, sys
 from PIL import Image
 
 POD = os.path.expanduser("~/Projects/knigi-novye/symbola1705/komplekt/podacha/")
+POD2 = os.path.expanduser("~/Projects/knigi-novye/symbola1705/komplekt2/podacha/")
 OUT = os.path.expanduser("~/Projects/symbola1705/")
 LIB = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "books/_lib/symbola1705.webp")
 LANGS = ("ru", "en", "fr")
@@ -62,9 +65,11 @@ def book_page(parts, lang):
 
 
 def text():
-    K = json.load(open(POD + "kniga.json", encoding="utf-8"))
+    K = json.load(open(POD2 + "kniga.json", encoding="utf-8"))
     S = json.load(open(POD + "str.json", encoding="utf-8"))
     E, T = K["emblems"], K["tabs"]
+    O = json.load(open(POD2 + "str-en-fr.json", encoding="utf-8"))
+    assert set(O) == {"en", "fr"} and set(O["fr"]) == {nn(i) for i in range(1, 841)} and set(O["fr"]) - set(O["en"]) == {"0168"} and not set(O["en"]) - set(O["fr"])
     assert sorted(map(int, E)) == list(range(1, 841))
     assert sorted(i for t in THEMES for g in T[t]["groups"] for i in g["ids"]) == list(range(1, 841))     # в темах каждая ровно один раз
     odd = [i for g in T["odd"]["groups"] for i in g["ids"]]
@@ -76,6 +81,15 @@ def text():
         sw, sh = Image.open(POD + "str/%s.webp" % nn(i)).size
         assert abs(sw / sh / (w / 122) - 1) < .02, i     # размеры в str.json — в точках скана (высота 122), файл может быть мельче
         it = {"id": nn(i), "who": e["who"], "mean": e["mean"], "mo": [e["motto"].get(k, "") for k in MOTTO], "w": Image.open(POD + "big/%s.webp" % nn(i)).size[0], "s": [w, parts]}
+        it["o"] = {}
+        for l in ("en", "fr"):
+            if nn(i) not in O[l]:
+                assert not e["motto"][l], i
+                continue
+            ow, op = O[l][nn(i)]
+            assert e["motto"][l] and Image.open(POD2 + "str/%s/%s.webp" % (l, nn(i))).size == (ow, 66), (i, l)     # здесь полосы в натуральную величину
+            assert op and all(x >= 0 and w > 0 and g >= 0 and x + w <= ow for x, w, g in op), (i, l)
+            it["o"][l] = [ow, op]
         for f in ("note", "story"):
             if e[f]["ru"]:
                 assert all(e[f][l] for l in LANGS), (i, f)
@@ -100,11 +114,16 @@ def text():
 
 
 def pics():
-    K = json.load(open(POD + "kniga.json", encoding="utf-8"))
+    K = json.load(open(POD2 + "kniga.json", encoding="utf-8"))
     for a, b in (("big", "img"), ("thumb", "thumb"), ("str", "str")):
         os.makedirs(OUT + b, exist_ok=True)
         for i in range(1, 841):
             shutil.copyfile(POD + "%s/%s.webp" % (a, nn(i)), OUT + "%s/%s.webp" % (b, nn(i)))
+    for l in ("en", "fr"):
+        os.makedirs(OUT + "str/" + l, exist_ok=True)
+        for f in sorted(os.listdir(POD2 + "str/" + l)):
+            if f.endswith(".webp"):
+                shutil.copyfile(POD2 + "str/%s/%s" % (l, f), OUT + "str/%s/%s" % (l, f))
     for d in ("kniga", "stena"):
         os.makedirs(OUT + d, exist_ok=True)
     for f in ("titul.webp", "stranica.webp"):
@@ -116,7 +135,7 @@ def pics():
     c.paste(g, (8, 59), g)
     c.save(OUT + "lib-thumb.webp", quality=88, method=6)
     shutil.copyfile(OUT + "lib-thumb.webp", LIB)
-    print("картинки: 840 × 3, стена, «Книга», карточка")
+    print("картинки: 840 × 3, строки en и fr, стена, «Книга», карточка")
 
 
 if __name__ == "__main__":

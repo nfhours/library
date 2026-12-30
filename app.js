@@ -9,7 +9,7 @@
   // у iOS Safari он относится к записи истории, и новая запись снова «auto».
   function ensureManual(){ try{ if(history.scrollRestoration !== "manual") history.scrollRestoration = "manual"; }catch(e){} }
   ensureManual();
-  var APP_VER = "320";
+  var APP_VER = "321";
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*$/, "") : "./";
   var root = document.getElementById("iconologie");
@@ -388,7 +388,7 @@
       else if(b && b.meta){
         var it = p.id && b.byId[p.id], chap = b.chap, imgs = bookBase(b)+"img/";
         if(isCam(b)) u = it ? [camImg(b, it.id)] : p.view === "part" ? camPart(b, p.part).slice(0,6).map(function(x){ return camImg(b, x.id, true); }) : [1,2,3,4].map(function(k){ return bookBase(b)+"kniga/titul"+k+".webp"; });
-        else if(isSym(b)) u = it ? [camImg(b, it.id)] : p.view !== "part" ? [bookBase(b)+"kniga/titul.webp"] : p.part === "all" ? b.meta.themes.slice(0,6).map(function(k){ return symWall(b, k); }) : klItems(b, p.part).slice(0,6).map(function(x){ return camImg(b, x.id, true); });
+        else if(isSym(b)) u = it ? it.sheet ? it.sheet.map(function(i){ return camImg(b, i, true); }) : [camImg(b, it.id)] : p.view !== "part" ? [bookBase(b)+"kniga/titul.webp"] : p.part === "sheets" ? klItems(b, "sheets").slice(0,12).map(function(x){ return camImg(b, x.id, true); }) : p.part === "all" ? b.meta.themes.slice(0,6).map(function(k){ return symWall(b, k); }) : klItems(b, p.part).slice(0,6).map(function(x){ return camImg(b, x.id, true); });
         else if(it && isAlc(b)) u = ((b.alc && b.alc.pages[it.id]) || []).slice(0,1).map(function(g){ return alcHeavy(b)+(b.alc.fit && b.alc.fit[g[0]] ? "plates/" : "pages/")+g[0]+".webp"; });
         else if(it){ var eng = it.textOnly ? null : engravingFor(b, it);
           u = eng ? [eng.display] : it.textOnly ? [] : (it.img||[]).slice(0,1).map(function(x){ return imgs+(b.slug==="iconologie" || isR3(b) ? x.replace(/\.(jpe?g|webp)$/i,"_display.webp") : x); }); }
@@ -1125,9 +1125,12 @@
     var chap = /^#\/[^?]*\/ch\//.test(location.hash) || /^#\/ch\//.test(location.hash);
     var edge = viewEdge(), els = root.querySelectorAll(chap ? ".ic-ch-body [data-n]" : "[data-anchor]");
     if(!chap && !els.length) return null;
+    // книги на listy.js: рамка группы сама с меткой, но держаться надо за строку внутри неё, а под меню стоит ещё ряд групп
+    var kl = !chap && root.querySelector(":scope > .ic-kl-in"), gr = kl && root.querySelector(".ic-kl-gr:not(.ic-kl-off)"), low = edge + (gr ? gr.offsetHeight - 1 : 0);
     for(var i=0;i<els.length;i++){
       var r = els[i].getBoundingClientRect();
-      if(r.bottom > edge + 1) return {hash: location.hash, n: anchorOf(els[i]), dy: r.top - edge, anchor: !chap};
+      if(kl && r.top < low && els[i].querySelector("[data-anchor]")) continue;
+      if(r.bottom > low + 1) return {hash: location.hash, n: anchorOf(els[i]), dy: r.top - edge, anchor: !chap};
     }
     return null;
   }
@@ -1711,6 +1714,7 @@
     if(slug==="grosson" && rest[0]==="plates") return {slug:slug, view:"plates", part:/^([1-5]|all)$/.test(rest[1]) ? rest[1] : ""};
     if(slug==="grosson" && rest[0]==="finds") return {slug:slug, view:"finds", find:rest[1]};
     if(slug==="camerarius" && CAM_P.indexOf(rest[0]) >= 0) return {slug:slug, view:"part", part:rest[0]};
+    if(slug==="symbola1705" && rest[0]==="sheets" && rest[1]) return {slug:slug, id:"sheets/"+rest[1]};   // открытый лист: #/symbola1705/sheets/7-12
     if(slug==="symbola1705" && SYM_P.indexOf(rest[0]) >= 0) return {slug:slug, view:"part", part:rest[0]};
     if(rest[0]==="about") return {slug:slug, view:"about"};
     if(rest[0]==="home") return {slug:slug, view:"home", tab:rest[1]};
@@ -4039,7 +4043,7 @@
   function camKl(book){
     if(book.kl) return book.kl;
     return book.kl = window.Listy(isSym(book) ? symKl(book) : {
-      name:"camerarius", viewKey:"ic-cam-view",
+      name:"camerarius", cap:"light", air:1, nb:false, even:true, viewKey:"ic-cam-view",
       frame:1, end:3,        // вид рамки 1–5 (у «Книги» свой, camBook), вид конца части 1–6 (_docs/shablon-knigi.md)
       colors:{bar:"#16130f", row:"#3f382d", mark:"#2c261d", paper:"#ebe7dc", line:"#a2967d", corner:"#8f8268", motto:"#7c2a1e"},
       thumb:function(id){ return camImg(book, id, true); },
@@ -4059,7 +4063,7 @@
         placed:function(){ imgsReady(); bindLangSwitch(root); var st = pinStack(); if(st && st.classList.contains("ic-stack-hidden")) stackHide(st, false); syncHeaderStack(); headPad(); },
         // листание сменило вкладку: адрес — обычный переход; место оставленной страницы запоминается сейчас, пока она на экране
         go:function(href, from, own){ var h = location.hash; if(from != null && camTabHref(book, from) === h){ camLeft = {h:h, y:window.scrollY}; camLeave(book, h); } if(href === h) return; camOwn = own ? href : ""; location.hash = href.replace(/^#/, ""); },
-        show:function(fn){ renderGen++; backTo = null; camFocus = ""; camShown = location.hash; camPodl(); calmSwap(fn, true); },
+        show:function(fn){ renderGen++; backTo = null; camFocus = ""; camShown = location.hash; camHref = location.href; camPodl(); calmSwap(fn, true); },
         shown:function(t){ camWarm(book, t); },
         step:function(d){ camStep(d); }, back:function(){ camBack(); },
         // группа, нажатая в статье: пришли из этой же части — возвращаемся в историю, иначе открываем часть
@@ -4084,7 +4088,9 @@
   // в «Необычном», поэтому вкладка — та, из которой вошли (history.state.camFrom), а по прямой ссылке — тема
   function klPart(book, it){
     if(!isSym(book)) return it.part;
+    if(it.sheet) return "sheets";
     var s = camSrc(), p = s && s.h && parseHash(s.h);
+    if(p && p.slug === book.slug && p.id && book.byId[p.id] && book.byId[p.id].sheet) return "sheets";   // вошли из открытого листа
     return p && p.slug === book.slug && p.view === "part" && klItems(book, p.part).indexOf(it) >= 0 ? p.part : symData(book).theme[it.id];
   }
   function klItems(book, part){ return isSym(book) ? symData(book).list[part] || [] : camPart(book, part); }
@@ -4095,9 +4101,11 @@
   var SYM_P = ["odd","all","love","plant","bird","beast","thing","arms","hero","snake","sky","sea","sheets"];
   function symData(book){
     var D = book.symD, T = book.meta.tabs, i; if(D) return D;
-    D = book.symD = {list:{}, theme:{}, groups:{}};
+    D = book.symD = {list:{}, theme:{}, groups:{}, plateOf:{}};
     for(i in T) D.groups[i] = T[i].groups;
-    D.groups.sheets = []; for(i = 0; i < book.items.length; i += 6) D.groups.sheets.push({s:(i+1)+"–"+(i+6), ids:book.items.slice(i, i+6).map(function(x){ return x.id; })});
+    D.plates = []; for(i = 0; i < book.items.length; i += 6) D.plates.push({id:"sheets/"+(i+1)+"-"+(i+6), n:i+1, s:(i+1)+"–"+(i+6), sheet:book.items.slice(i, i+6).map(function(x){ return x.id; })});
+    D.plates.forEach(function(x){ book.byId[x.id] = x; x.sheet.forEach(function(k){ D.plateOf[k] = x; }); });   // листы открываются своей страницей: адрес — тоже номер книги
+    D.list.sheets = book.items;
     for(i in D.groups) D.list[i] = [].concat.apply([], D.groups[i].map(function(g){ return g.ids.map(function(id){ return book.byId[id]; }); }));
     book.meta.themes.forEach(function(k){ D.list[k].forEach(function(x){ D.theme[x.id] = k; }); });
     return D;
@@ -4109,13 +4117,14 @@
   }
   function symItem(book, it){
     var u = camUi(book);
-    return {id:it.id, href:hrefFor(book, it.id), alt:bt(it.who), title:bt(it.mean), text:bt(it.who), mark:it.guess ? u.guess : "", strip:{w:it.s[0], p:it.s[1], alt:it.mo[0]}};
+    var l = state.lang, o = l !== "ru" && it.o && it.o[l];   // на английском и французском строка своя, из той же книги; у № 168 английской в книге нет
+    return {id:it.id, href:hrefFor(book, it.id), alt:bt(it.who), title:o ? "" : bt(it.mean), text:bt(it.who), mark:it.guess && !o ? u.guess : "", strip:o ? {w:o[0], p:o[1], alt:it.mo[l === "en" ? 6 : 2], cls:"lat", lang:l} : {w:it.s[0], p:it.s[1], alt:it.mo[0], lang:"ru"}};
   }
   function symKl(book){
     return {
       name:"symbola1705", viewKey:"ic-sym-view", frame:1, end:1, lazy:true, round:true,
       colors:{bar:"#16130f", row:"#3f382d", mark:"#2c261d", paper:"#ebe7dc", line:"#a2967d", corner:"#8f8268", motto:"#7c2a1e"},
-      thumb:function(id){ return camImg(book, id, true); }, strip:function(id){ return bookBase(book)+"str/"+id+".webp"; },
+      thumb:function(id){ return camImg(book, id, true); }, cap:"light", air:1, nb:false, even:true, strip:function(id){ var l = state.lang, o = book.byId[id].o; return bookBase(book)+"str/"+(l !== "ru" && o && o[l] ? l+"/" : "")+id+".webp"; },
       data:function(){ return symBook(book); },
       leafCls:"ic-cam-item", leafHero:".ic-cam-hw", leafImg:function(id){ return camImg(book, id); }, article:function(id){ return symArticle(book, id); },
       menu:function(){ var u = camUi(book); return {label:u.pager, prev:u.prev, next:u.next, home:u.back}; },
@@ -4135,7 +4144,8 @@
         {id:"", href:coverHref(book), label:u.tabs[0], cls:"ic-cam ic-sym ic-cam-book", frame:5, groups:u.BOOK.map(function(g, i){ return {name:u.BK[i], title:g.t, bare:!i, html:g.h.replace(/\{base\}/g, esc(base))}; })},
         tab("odd", bt(M.tabs.odd.title), {label:u.tabs[1]}),
         tab("all", bt(M.all), {label:u.tabs[2], wall:M.themes.map(function(k){ var T = bt(M.tabs[k].title); return {id:k, href:hrefFor(book, k), src:symWall(book, k), w:560, h:560, title:T[0], text:T[1]}; })})
-      ].concat(M.themes.map(function(k){ return tab(k, bt(M.tabs[k].title), {under:"all"}); }), [tab("sheets", bt(M.sheets), {label:u.tabs[3], view:"grid"})])
+      ].concat(M.themes.map(function(k){ return tab(k, bt(M.tabs[k].title), {under:"all"}); }), [tab("sheets", bt(M.sheets), {label:u.tabs[3], plates:{cols:3, wide:5, step:20,   // стена маленьких листов: колонок на телефоне и на широком экране, в ряду — каждый двадцатый лист (1, 121…)
+        list:D.plates.map(function(x){ return {id:x.id, href:hrefFor(book, x.id), n:String(x.n), label:x.s, items:x.sheet.map(function(i){ return symItem(book, book.byId[i]); })}; })}})])
     };
   }
   function symArticle(book, id){
@@ -4143,21 +4153,21 @@
     var ok = camPreL.some(function(k){ return k.gsrc === big && imgDone(k); }), th = !ok && L.loaded(id), ML = ["la","fr","it","es","nl","en","de"];
     return {t:klPart(book, it), html:
       '<span class="ic-cam-pic ic-cam-hw'+(ok ? " ic-cam-ok" : th ? " ic-cam-th" : "")+'"'+(th ? ' style="background-image:url(\''+esc(camImg(book, id, true))+'\')"' : "")+'><img class="ic-cam-hero" src="'+esc(big)+'" width="'+it.w+'" height="'+it.w+'" alt="'+esc(x.alt)+'" decoding="sync"></span>'+
-      L.strip(x)+'<h1 data-anchor="h">('+esc(x.title)+')</h1>'+(x.mark ? '<p class="ic-sym-gs">'+esc(x.mark)+'</p>' : "")+'<p class="ic-sym-who" data-anchor="o">'+esc(x.text)+'</p>'+
-      (it.story ? '<div class="ic-cam-sheet"><h2 data-anchor="s">'+esc(u.what)+'</h2><p data-anchor="s1">'+esc(bt(it.story))+'</p></div>' : "")+
-      '<div class="ic-cam-sheet"><h2 data-anchor="e">'+esc(u.eight)+'</h2><div class="ic-sym-lg"><span>'+esc(u.ru)+'</span><div data-anchor="m0">'+esc(it.mo[0])+'</div>'+
+      L.strip(x)+(x.title ? '<h1 data-anchor="h">('+esc(x.title)+')</h1>'+(x.mark ? '<p class="ic-sym-gs">'+esc(x.mark)+'</p>' : "")+'<p class="ic-sym-who" data-anchor="o">'+esc(x.text)+'</p>' : '<h1 class="ic-sym-hw" data-anchor="o">'+esc(x.text)+'</h1>')+
+      (it.story ? '<div class="ic-cam-sheet ic-kl-card"><h2 data-anchor="s">'+esc(u.what)+'</h2><p data-anchor="s1">'+esc(bt(it.story))+'</p></div>' : "")+
+      '<div class="ic-cam-sheet ic-kl-card"><h2 data-anchor="e">'+esc(u.eight)+'</h2><div class="ic-sym-lg"><span>'+esc(u.ru)+'</span><div data-anchor="m0"><span lang="ru">'+esc(it.mo[0])+'</span>'+(x.title ? "" : '<small>('+esc(bt(it.mean))+')</small>'+(it.guess ? '<small>'+esc(u.guess)+'</small>' : ""))+'</div>'+
         ML.map(function(l, i){ var s = it.mo[i+1]; return s ? '<span>'+esc(u.LN[i])+'</span><div lang="'+l+'" data-anchor="m'+(i+1)+'">'+esc(s)+'</div>' : ""; }).join("")+'</div>'+
-        (it.note ? '<h2 data-anchor="n">'+esc(u.note)+'</h2><p data-anchor="n1">'+esc(bt(it.note))+'</p>' : "")+'</div>'};
+        (it.note ? '</div><div class="ic-cam-sheet ic-kl-card"><h2 data-anchor="n">'+esc(u.note)+'</h2><p data-anchor="n1">'+esc(bt(it.note))+'</p>' : "")+'</div>'};
   }
 
   function renderCamRoute(book, p){
-    var gen = renderGen, keepPos = (langKeep && langKeep.hash === location.hash) ? langKeep : null; camCur = book;
+    var gen = renderGen, keepPos = (langKeep && langKeep.hash === location.hash) ? langKeep : null; camCur = book; if(isSym(book)) symData(book);
     if(!window.Listy){ camLib(function(){ if(gen !== renderGen) return; if(window.Listy) route(); else root.innerHTML = '<div class="ic-wrap"><p class="ic-empty">'+esc(t("loadError"))+'</p></div>'; }); return; }
     if(p.view === "part") renderCamTab(book, p.part, gen, keepPos);
     else if(p.id && book.byId[p.id]) renderCamItem(book, book.byId[p.id], gen, keepPos);
     else if(p.view || p.id){ location.replace(coverHref(book)); return; }
     else renderCamTab(book, "", gen, keepPos);
-    camShown = location.hash;
+    camShown = location.hash; camHref = location.href;
   }
   function camSized(book, n, alt, attrs){ var z = book.meta.size[n]; return '<img src="'+esc(bookBase(book)+"kniga/"+n+".webp")+'" width="'+z[0]+'" height="'+z[1]+'" alt="'+esc(alt)+'" decoding="async"'+(attrs||"")+'>'; }
   // страница «Книга»: разделы, первый без рамки
@@ -4191,7 +4201,7 @@
     L.mount(part, !!keepPos); state.scroll = 0; if(keepPos) restoreBlockPos(keepPos, gen); else restoreOrTop(gen); nudgeRepaint();   // как groPageEnd, но шапка не сворачивается
     if(!keepPos && part){
       if(old && old.v !== L.view() && old.a) y = L.anchorY(old.a);
-      if(F && book.byId[F] && klItems(book, part).indexOf(book.byId[F]) >= 0){
+      if(F && book.byId[F] && (book.byId[F].sheet ? part === "sheets" : klItems(book, part).indexOf(book.byId[F]) >= 0)){
         var r = L.row(F), head = L.top(), at = y != null ? y : backTo ? backTo.y : -1e9, box = r.getBoundingClientRect(), top = box.top + window.scrollY;
         if(top < at + head || top + box.height > at + window.innerHeight) y = Math.max(0, Math.round(top - head - Math.max(12, (window.innerHeight - head - box.height)/2)));
       }
@@ -4229,14 +4239,15 @@
     return {t:it.part, html:'<div class="ic-top-row">'+langSwitch()+'</div>'+
       '<span class="ic-cam-pic ic-cam-hw'+(ok ? " ic-cam-ok" : th ? " ic-cam-th" : "")+'"'+(th ? ' style="background-image:url(\''+esc(camImg(book, id, true))+'\')"' : "")+'><img class="ic-cam-hero" src="'+esc(big)+'" width="'+it.w+'" height="'+it.w+'" alt="'+esc(u.engAlt.replace("{t}", name))+'" decoding="sync"></span>'+
       '<h1 data-anchor="h">'+esc(name)+'</h1><p class="ic-cam-g">'+esc(bt(it.g))+'</p>'+
-      '<div class="ic-cam-sheet"><h2 data-anchor="m">'+esc(u.means)+'</h2><p class="ic-cam-big">'+esc(bt(it.m))+'</p>'+
-        (st ? '<hr><h2 data-anchor="e">'+esc(u.onEng)+'</h2><p>'+esc(st.w)+'</p><hr><h2 data-anchor="s">'+esc(u.story)+'</h2>'+st.p.map(function(s, k){ return '<p class="ic-cam-st" data-anchor="s'+k+'">'+esc(s)+'</p>'; }).join("") : "")+'</div>'+
+      '<div class="ic-cam-sheet ic-kl-card"><h2 data-anchor="m">'+esc(u.means)+'</h2><p class="ic-cam-big">'+esc(bt(it.m))+'</p>'+
+        (st ? '</div><div class="ic-cam-sheet ic-kl-card"><h2 data-anchor="e">'+esc(u.onEng)+'</h2><p>'+esc(st.w)+'</p></div><div class="ic-cam-sheet ic-kl-card"><h2 data-anchor="s">'+esc(u.story)+'</h2>'+st.p.map(function(s, k){ return '<p class="ic-cam-st" data-anchor="s'+k+'">'+esc(s)+'</p>'; }).join("") : "")+'</div>'+
       '<div class="ic-cam-motto" data-anchor="d"><span>'+esc(u.motto)+'</span><p>'+esc(u.q[0]+bt(it.mo)+u.q[1])+'</p><span lang="la">'+esc(it.la)+'</span></div>'+
-      '<div class="ic-cam-sheet"><h2 data-anchor="w">'+esc(u.writes)+'</h2>'+(T && T[id] ? '<div class="ic-cam-txt">'+camTextHtml(T[id])+'</div>' : '<div class="ic-cam-txt ic-cam-wait"></div>')+'</div>'};
+      '<div class="ic-cam-sheet ic-kl-card"><h2 data-anchor="w">'+esc(u.writes)+'</h2>'+(T && T[id] ? '<div class="ic-cam-txt">'+camTextHtml(T[id])+'</div>' : '<div class="ic-cam-txt ic-cam-wait"></div>')+'</div>'};
   }
   function renderCamItem(book, it, gen, keepPos){
-    var u = camUi(book), L = klItems(book, klPart(book, it)), i = L.indexOf(it), n = L.length;
+    var u = camUi(book), L = it.sheet ? symData(book).plates : klItems(book, klPart(book, it)), i = L.indexOf(it), n = L.length;
     camKl(book).leaf(it.id);
+    if(it.sheet){ groPageEnd(gen, keepPos, []); camPg = {book:book, L:L}; return; }
     var box = root.querySelector(":scope > .ic-cam .ic-cam-txt"), late = false;
     function anchors(){ [].forEach.call(box.children, function(p, k){ p.setAttribute("data-anchor", "t"+k); }); }
     function put(T){
@@ -4288,6 +4299,19 @@
   // Общий код не изменён: navigate обёрнута, всё, что не «Камерарий → Камерарий», идёт прежним путём.
   var camCur = null;     // книга, которая на экране
   var camShown = "";     // адрес страницы, которая на экране
+  // Смена языка дописывает в адрес ?lang=. При возврате к записи с другим ?lang= браузер шлёт popstate, но не hashchange: адрес менялся, а страница оставалась.
+  // Тогда hashchange досылается, а язык в адресе ставится нынешний. Только для книг на listy.js
+  var camHref = "", camHc = 0;
+  window.addEventListener("hashchange", function(){ camHc++; }, true);
+  window.addEventListener("popstate", function(){
+    var cut = function(u){ return u.split("#")[0]; }, n = camHc, was = camHref;
+    if(!was || !camNow() || cut(was) === cut(location.href) || was.split("#")[1] === location.href.split("#")[1]) return;
+    setTimeout(function(){
+      if(camHc !== n || camHref !== was || !camNow()) return;
+      try{ var u = new URL(location.href); u.searchParams.set("lang", state.lang); history.replaceState(history.state, "", u.toString()); }catch(e){}
+      window.dispatchEvent(new HashChangeEvent("hashchange", {oldURL:was, newURL:location.href}));
+    }, 0);
+  });
   var camGroup = null;   // {t, k}: в статье нажали группу — часть открывается на ней
   var camUA = false;     // Safari сам показал переход «назад» (смахивание от края): второй раз не показываем
   window.addEventListener("popstate", function(e){ camUA = !!e.hasUAVisualTransition; }, true);
@@ -4310,7 +4334,10 @@
     if(p.slug === "camerarius" || p.slug === "symbola1705") camLib();
     var ua = camUA; camUA = false;
     if(!own){ if(from && window.Listy){ var k0 = camKl(camCur); if(!k0.isLeaf()) camLeave(camCur, cameFromHash); k0.exit(); } camOwn = ""; camLeft = null; camGroup = null; navigateAll(back, animate); return; }
-    var L = camKl(b), h = cameFromHash, was = parseHash(h), wasIt = was.id && b.byId[was.id], tab = p.id ? null : p.view === "part" ? p.part : "", mine = camOwn === location.hash;
+    var L = camKl(b), h = cameFromHash, was = parseHash(h), wasIt = was.id && b.byId[was.id], sh = isSym(b) && back && wasIt && !wasIt.sheet && L.isLeaf() && L.tab() === "sheets" ? symData(b).plateOf[wasIt.id] : null;
+    // из гравюры назад на лист: если до неё долистали с другого листа, открывается тот, где она стоит
+    if(sh && p.id && b.byId[p.id].sheet && p.id !== sh.id){ try{ history.replaceState(history.state, "", hrefFor(b, sh.id)); p = parseHash(); }catch(e){} }
+    var tab = p.id ? null : p.view === "part" ? p.part : "", mine = camOwn === location.hash;
     // место оставленной страницы: листание записало его в миг нажатия; страница, которую показать не успели, места не имеет
     if(camLeft && camLeft.h === h) namesUi.pos[h] = camLeft.y;
     else if(mine || camShown !== h) delete namesUi.pos[h];
@@ -4318,8 +4345,8 @@
     camLeft = null; camOwn = "";
     var y1 = namesUi.pos[h], y0;
     if(p.view !== "part") camFocus = "";
-    else if(back && wasIt && (isSym(b) ? L.isLeaf() && L.tab() : wasIt.part) === p.part) camFocus = wasIt.id;   // «назад» браузера — как «К списку»
-    if(p.id){ camSrcSet(camMove && camMove.hash === location.hash ? camMove.src : back || wasIt ? null : {k:was.view === "part" ? "list" : "book", h:h, y:y1 || 0}); camMove = null; }
+    else if(back && wasIt && (isSym(b) ? L.isLeaf() && L.tab() : wasIt.part) === p.part) camFocus = sh ? sh.id : wasIt.id;   // «назад» браузера — как «К списку»
+    if(p.id){ camSrcSet(camMove && camMove.hash === location.hash ? camMove.src : back || wasIt && !(wasIt.sheet && !b.byId[p.id].sheet) ? null : {k:was.view === "part" || wasIt ? "list" : "book", h:h, y:y1 || 0}); camMove = null; }
     navSeq++; y0 = namesUi.pos[location.hash];
     backTo = back && y0 != null ? {hash:calmHash(location.hash), y:y0} : null;
     if(!back) calmForget();
@@ -4332,7 +4359,8 @@
     }
     // переход: вырастание из списка и обратно, соседняя статья, прочее — мягкое проявление; пустого кадра нет ни при одном
     var leafNow = L.isLeaf(), o, fid;
-    if(p.id) o = {kind:leafNow ? "step" : "in", id:p.id};
+    if(p.id && leafNow && wasIt && !wasIt.sheet && b.byId[p.id].sheet) o = {kind:"out", id:wasIt.id, to:p.id, t:L.tab(), focus:wasIt.id, y:back ? y0 || 0 : 0};   // гравюра садится на свой лист
+    else if(p.id) o = {kind:leafNow && !(wasIt && wasIt.sheet && !b.byId[p.id].sheet) ? "step" : "in", id:p.id};
     else if(!leafNow){ L.exit(); swap(null); return; }
     else { fid = tab && camFocus || "";   // гравюра садится в строку только по «К списку» и «назад»
       o = {kind:grp == null && fid ? "out" : "list", t:tab, id:fid, focus:fid, y:back ? y0 || 0 : 0, g:grp}; }

@@ -830,6 +830,17 @@ e9c36a9|2026-10-25|Fix cartb20 page: 417 -> 378
 
 ## «Символы и емблемата», 1705 (v320, 30.12.2026; закрыта, status "wip")
 
+### v321: английские и французские строки, стена листов, плашки разделов
+
+- Задание: `~/Projects/knigi-novye/symbola1705/komplekt2/PROMT.md`. Книга остаётся закрытой. Тексты и строки EN и FR — `komplekt2/podacha`, гравюры и русские строки — прежний `komplekt/podacha`; сборка берёт из обоих.
+- `entries.json`, поле `o`: `{en:[ширина, куски], fr:[…]}`; файлы `str/en/`, `str/fr/`. У № 168 английской строки в книге нет: на EN стоит русская со смыслом в скобках.
+- «Листы»: стена (`/sheets`), открытый лист `/sheets/7-12`. Лист лежит в `book.byId` под своим адресом (`"sheets/7-12"`, поле `sheet`), в `book.items` его нет. «Назад» из гравюры ведёт на лист, где она стоит, даже если до неё долистали с другого.
+- Обеим книгам включены `cap`, `nb:false`, `air`, `even` (`_docs/shablon-knigi.md`). Там же — почему ряд групп застревал.
+- **Смена языка и «назад», обе книги на listy.js:** `?lang=` в адресе менялся, браузер слал `popstate` без `hashchange`, и страница оставалась на месте. Теперь `hashchange` досылается (`camHref` в `app.js`). Место при смене языка держится за строку, а не за рамку всей группы (`captureBlockPos`). Другие книги этим кодом не затронуты.
+- Проверки: `check_symbola1705.js`, `check_symbola1705_listy.js`, `check_listy_ryad.js`. Отчёт: `_review/symbola1705-2/otchet.md`.
+
+### v320
+
 - Комплект и задание: `~/Projects/knigi-novye/symbola1705/komplekt/`. Данные: `nfhours/symbola1705` (Pages), локально `~/Projects/symbola1705`. Сборка: `tools/build_symbola1705.py` (довод `text` — только тексты).
 - Код в `app.js`: `isSym`, `sym*`; Камерарий и она делят `camHost`, `renderCamTab`, `camGo`. Стили `ic-sym-*` в `app.css`, `ic-kl-or`, `ic-kl-srow`, `ic-kl-wall`, `ic-kl-round` в `listy.css`.
 - Адреса: `#/symbola1705`, `/odd`, `/all` (стена), `/<тема>` (love, plant, bird, beast, thing, arms, hero, snake, sky, sea), `/sheets`, `/0588`. Соседние гравюры идут по вкладке, из которой вошли (`history.state.camFrom`), при прямой ссылке — по теме.

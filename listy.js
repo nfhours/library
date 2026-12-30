@@ -25,12 +25,20 @@
     try{ view = localStorage.getItem(C.viewKey) === "grid" ? "grid" : "list"; }catch(e){}
 
     // ---------- данные ----------
-    function data(){ if(key !== H.key()){ key = H.key(); D = C.data(); D.by = {}; D.tabs.forEach(function(t, i){ t.i = i; D.by[t.id] = t; if(t.wall) t.groups = [{name:t.label, bare:true, html:wall(t)}]; }); } return D; }
+    function data(){ if(key !== H.key()){ key = H.key(); D = C.data(); D.by = {}; D.tabs.forEach(function(t, i){ t.i = i; D.by[t.id] = t; if(t.plates) plates_(t); if(t.wall) t.groups = [{name:t.label, bare:true, html:wall(t)}]; }); } return D; }
     function navT(t){ return D.by[t].under || t; }                                          // вкладка в шапке: у темы это вкладка со стеной
     function vw(t){ return D.by[t].view || view; }                                          // у вкладки может быть один вид, без переключателя
     function names(t){ return D.by[t].groups; }
     function listed(t){ return !!D.by[t].groups[0].items; }
-    function ids(t){ var o = []; names(t).forEach(function(g){ (g.items||[]).forEach(function(x){ o.push(x.id); }); }); return o; }
+    // стена маленьких листов (tabs.plates): в ряду — каждый step-й лист, лист открывается своей страницей (статья особого вида: article). pi — листы, gi — гравюры на них
+    function plates_(t){
+      var p = t.plates, k; t.groups = []; t.pi = {}; t.gi = {}; t.order = p.list.map(function(x){ return x.id; });
+      for(k = 0; k*p.step < p.list.length; k++) t.groups.push({name:p.list[k*p.step].n, items:p.list.slice(k*p.step, (k+1)*p.step)});
+      t.groups.forEach(function(g, k){ g.items.forEach(function(x){ t.pi[x.id] = {x:x, k:k}; x.items.forEach(function(y){ t.gi[y.id] = {x:y, k:k, p:x.id}; }); }); }); t.flat = [].concat.apply([], p.list.map(function(x){ return x.items.map(function(y){ return y.id; }); }));
+    }
+    function plateTab(i){ return D.tabs.filter(function(t){ return t.pi && t.pi[i]; })[0]; }
+    function onWall(){ return !leaf && !!m && !!D.by[tab] && !!D.by[tab].plates; }
+    function ids(t){ if(D.by[t].flat) return D.by[t].flat; var o = []; names(t).forEach(function(g){ (g.items||[]).forEach(function(x){ o.push(x.id); }); }); return o; }
     function vars(){ var s = "", k; for(k in C.colors) s += "--kl-"+k+":"+C.colors[k]+";"; return s+cut_; }
     // рамка 5, «вырезанные углы»: двойная линия, внешняя 1,5, внутренняя 1. Рисунок для border-image, углы по 20 точек, сверху пустые 5: почему — listy.css. Цвет — настройка corner
     var cut_ = '--kl-cut:url("data:image/svg+xml,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="60" height="65" fill="none" stroke="'+(C.colors.corner || C.colors.line)+'"><g transform="translate(0 5)"><path stroke-width="1.5" d="M15 1H45A14 14 0 0 0 59 15V45A14 14 0 0 0 45 59H15A14 14 0 0 0 1 45V15A14 14 0 0 0 15 1Z"/><path stroke-width="1" d="M18 5H42A13 13 0 0 0 55 18V42A13 13 0 0 0 42 55H18A13 13 0 0 0 5 42V18A13 13 0 0 0 18 5Z"/></g></svg>')+'");';
@@ -41,14 +49,14 @@
     // строка-картинка: полоса, вырезанная из книги, кусками по словам, чтобы переносилась. Куски [x, ширина, пробел] — в точках скана, высота полосы 122; масштаб --s в listy.css
     var strips = {};   // id -> {im, ok}
     function strip(x){
-      var s = x.strip, o = strips[x.id];
-      return '<span class="ic-kl-or" data-r="'+esc(x.id)+'" role="img" aria-label="'+esc(s.alt)+'" style="--W:'+s.w+(o && o.ok ? ";--u:url("+esc(o.im.src)+")" : "")+'">'+s.p.map(function(a){ return '<u style="--x:'+a[0]+';--w:'+a[1]+';--g:'+Math.min(a[2], 44)+'"></u>'; }).join("")+'</span>';
+      if(pics[x.id] && pics[x.id].st) stripLoad(x.id); var s = x.strip, o = strips[C.strip(x.id)];
+      return '<span class="ic-kl-or" data-r="'+esc(x.id)+'"'+(s.cls ? ' data-st="'+esc(s.cls)+'"' : "")+(s.lang ? ' lang="'+esc(s.lang)+'"' : "")+' role="img" aria-label="'+esc(s.alt)+'" style="--W:'+s.w+';--M:'+Math.max.apply(null, s.p.map(function(a){ return a[1]; }))+(o && o.ok ? ";--u:url("+esc(o.im.src)+")" : "")+'">'+s.p.map(function(a){ return '<u style="--x:'+a[0]+';--w:'+a[1]+';--g:'+Math.min(a[2], 44)+'"></u>'; }).join("")+'</span>';
     }
     function stripLoad(i){
-      if(!C.strip || strips[i]) return; var o = strips[i] = {im:new Image(), ok:false};
-      o.im.onload = function(){ o.ok = true; all('.ic-kl-or[data-r="'+i+'"]', document).forEach(function(e){ e.style.setProperty("--u", "url("+o.im.src+")"); }); };
-      o.im.onerror = function(){ delete strips[i]; o.n = 1; setTimeout(function(){ if(document.querySelector('.ic-kl-or[data-r="'+i+'"]')) stripLoad(i); }, 2500); };
-      o.im.src = C.strip(i);
+      if(!C.strip || strips[C.strip(i)]) return; var a = C.strip(i), o = strips[a] = {im:new Image(), ok:false};   // у каждого языка своя полоса: ключ — адрес файла
+      o.im.onload = function(){ o.ok = true; if(C.strip(i) === a) all('.ic-kl-or[data-r="'+i+'"]', document).forEach(function(e){ e.style.setProperty("--u", "url("+o.im.src+")"); }); };
+      o.im.onerror = function(){ delete strips[a]; o.n = 1; setTimeout(function(){ if(document.querySelector('.ic-kl-or[data-r="'+i+'"]')) stripLoad(i); }, 2500); };
+      o.im.src = a;
     }
     // стена: большие гравюры-двери, по одной на тему
     function wall(t){
@@ -56,11 +64,23 @@
         return '<a href="'+esc(x.href)+'" data-anchor="w'+esc(x.id)+'" draggable="false"><img src="'+esc(x.src)+'" width="'+x.w+'" height="'+x.h+'" alt="" decoding="sync"><b>'+esc(x.title)+'</b><span>'+esc(x.text)+'</span></a>'; }).join("")+'</div></div>';
     }
     function row(x){
-      if(x.strip) return '<a class="ic-kl-row ic-kl-srow" href="'+esc(x.href)+'" data-id="'+esc(x.id)+'" data-anchor="r'+esc(x.id)+'" draggable="false"><span class="ic-kl-pic"></span>'+
-        '<span class="ic-kl-tx">'+strip(x)+'<b>('+esc(x.title)+')'+(x.mark ? '<small>'+esc(x.mark)+'</small>' : "")+'</b><i>'+esc(x.text)+'</i></span></a>';
+      if(x.strip) return '<a class="ic-kl-row ic-kl-srow'+(x.title ? "" : " ic-kl-nob")+'" href="'+esc(x.href)+'" data-id="'+esc(x.id)+'" data-anchor="r'+esc(x.id)+'" draggable="false"><span class="ic-kl-pic"></span>'+
+        '<span class="ic-kl-tx">'+strip(x)+(x.title ? '<b>('+esc(x.title)+')'+(x.mark ? '<small>'+esc(x.mark)+'</small>' : "")+'</b>' : "")+'<i>'+esc(x.text)+'</i></span></a>';
       return '<a class="ic-kl-row" href="'+esc(x.href)+'" data-id="'+esc(x.id)+'" data-anchor="r'+esc(x.id)+'" draggable="false"><span class="ic-kl-pic"></span>'+
         '<span class="ic-kl-tx"><b>'+esc(x.title)+'</b>'+(x.motto ? '<i>'+esc(x.motto)+'</i>' : "")+'<span>'+esc(x.text)+'</span></span></a>';
     }
+    function plateRow(t, a){ return a ? Math.floor(a*D.by[t].plates.step/cols(t))*cols(t) : 0; }   // лист, с которого начинается строка стены, где стоит лист группы a
+    function cols(t){ var p = D.by[t].plates; return window.matchMedia("(min-width:620px)").matches ? p.wide || p.cols : p.cols; }
+    function few(t){ return cols(t)*(Math.ceil(tall()/120) + 1); }
+    function plates(t, a, n){
+      var p = D.by[t].plates;
+      return '<section class="ic-kl-sec ic-kl-bare"><div class="ic-kl-pw" data-step="'+p.step+'" style="--pc:'+p.cols+';--pcw:'+(p.wide || p.cols)+'">'+p.list.slice(a, a+n).map(function(x){
+        return '<a class="ic-kl-pc" href="'+esc(x.href)+'" data-id="'+esc(x.id)+'" data-anchor="p'+esc(x.id)+'" aria-label="'+esc(x.label)+'" draggable="false"><span class="ic-kl-pb">'+x.items.map(function(y){ return '<span class="ic-kl-pic" data-p="'+esc(y.id)+'"></span>'; }).join("")+'</span><b>'+esc(x.label)+'</b></a>'; }).join("")+'</div></section>';
+    }
+    // у строки номер гравюры на самой строке, на стене листов — у каждого круга
+    function pid(s){ return s.getAttribute("data-p") || s.parentNode.getAttribute("data-id"); }
+    function pidSel(i){ return '.ic-kl-row[data-id="'+i+'"] > .ic-kl-pic,.ic-kl-pic[data-p="'+i+'"]'; }
+    function rowSel(i){ return '.ic-kl-row[data-id="'+i+'"],.ic-kl-pc[data-id="'+i+'"]'; }
     function group(g, k, cap, sh){
       if(sh) return '<fieldset role="group" class="ic-kl-sec" data-g="'+k+'" data-anchor="g'+k+'" data-sh style="min-height:'+sh+'px"><legend><h2>'+esc(g.title || g.name)+'</h2></legend><div class="ic-kl-rows"></div></fieldset>';
       var b = g.items ? '<div class="ic-kl-rows">'+(cap ? g.items.slice(0, cap) : g.items).map(row).join("")+'</div>' : g.html;
@@ -70,7 +90,7 @@
     function head(t){
       var T = D.by[t]; if(!listed(t)) return "";
       return '<div class="ic-kl-hd"><h1 data-anchor="h">'+esc(T.title)+'</h1><p class="ic-kl-lead">'+esc(T.lead)+'</p>'+
-        (T.view ? "" : '<div class="ic-kl-sw" role="group" aria-label="'+esc(D.viewsLabel)+'"><i class="ic-kl-pl"></i>'+["list","grid"].map(function(v, n){ return '<button type="button" data-v="'+v+'" aria-pressed="'+(v === view)+'">'+esc(D.views[n])+'</button>'; }).join("")+'</div>')+'</div>';
+        (T.view || T.plates ? "" : '<div class="ic-kl-sw" role="group" aria-label="'+esc(D.viewsLabel)+'"><i class="ic-kl-pl"></i>'+["list","grid"].map(function(v, n){ return '<button type="button" data-v="'+v+'" aria-pressed="'+(v === view)+'">'+esc(D.views[n])+'</button>'; }).join("")+'</div>')+'</div>';
     }
     function pic(e, cls){ return '<img class="'+cls+'" src="'+esc(e.src)+'" width="'+e.w+'" height="'+e.h+'" alt="'+esc(e.alt||"")+'" decoding="sync">'; }
     function fin(t){
@@ -90,8 +110,8 @@
       var c = virt(t), f = i ? item(t, i) : null; if(!c) return secs(t, 0, names(t).length);
       return names(t).map(function(g, k){ return group(g, k, 0, close_(c, k, y || 0) || f && Math.abs(k - f.k) < 3 ? 0 : c.h[k]); }).join("");
     }
-    function secs(t, a, b, cap){ return names(t).slice(a, b).map(function(g, i){ return group(g, a+i, cap); }).join(""); }
-    function open_(t){ return '<div class="ic-wrap ic-kl '+(D.by[t].cls||"")+'" data-frame="'+frame(t)+'" data-end="'+end(t)+'" style="'+esc(vars())+'">'; }
+    function secs(t, a, b, cap){ if(D.by[t].plates) return plates(t, plateRow(t, a), cap ? few(t) : 1e9); return names(t).slice(a, b).map(function(g, i){ return group(g, a+i, cap); }).join(""); }
+    function open_(t){ return '<div class="ic-wrap ic-kl '+(D.by[t].cls||"")+'" data-air="'+(C.air||"")+'" data-frame="'+frame(t)+'" data-end="'+end(t)+'" style="'+esc(vars())+'">'; }
     function page(t, y, i, full){ return open_(t)+(D.pre||"")+head(t)+'<div class="ic-kl-secs ic-kl-'+vw(t)+'">'+(full ? secs(t, 0, names(t).length) : secsV(t, y, i))+'</div>'+fin(t)+'</div>'; }
 
     // ---------- шапка ----------
@@ -134,7 +154,7 @@
       nav.addEventListener("touchcancel", function(){ s = null; }, {passive:true});
       nav.addEventListener("touchend", function(e){ var q = s; s = null; if(!q || e.touches.length || performance.now()-q.at > 600 || !e.cancelable) return; e.preventDefault(); press(q.a.getAttribute("data-t")); });
       nav.addEventListener("click", function(e){ var a = e.target.closest("a"); if(!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return; e.preventDefault(); press(a.getAttribute("data-t")); });
-      if(window.ResizeObserver){ var ro = new ResizeObserver(function(){ if(!nav.isConnected){ ro.disconnect(); return; } pill(box, box.querySelector("a.on"), true); if(rowOn() && !fl && !G && left() !== W.l){ size(); put(W.c[here()]); } }); all("a", box).forEach(function(a){ ro.observe(a); }); }   // шрифт и стили пришли позже, поворот экрана
+      if(window.ResizeObserver){ var ro = new ResizeObserver(function(){ if(!nav.isConnected){ ro.disconnect(); return; } pill(box, box.querySelector("a.on"), true); if(rowOn() && !fl && !G && (left() !== W.l || right() !== W.r)){ size(); put(W.c[here()]); } }); all("a", box).forEach(function(a){ ro.observe(a); }); }   // шрифт и стили пришли позже, поворот экрана
     }
 
     // ---------- ряд групп ----------
@@ -144,7 +164,15 @@
     // на 1–2 кадра роняет слова. Слой только у самого ряда, он шириной в экран.
     function left(){ var a = VW() < 760 ? null : stack().querySelector(".ic-bt-tabs a"); return a ? Math.round(a.getBoundingClientRect().left) : PAD; }   // широкий экран: ряд начинается ровно под первой вкладкой
     function fit(x){ return clamp(x - VW()/2, -W.l, Math.max(-W.l, W.full - VW() + PAD)); }
-    function size(){ var b = all("button", W.trk); W.l = left(); W.n = b.length; W.w = b.map(function(e){ return e.offsetWidth; }); W.c = b.map(function(e, i){ return e.offsetLeft + W.w[i]/2; }); W.full = W.c[W.n-1] + W.w[W.n-1]/2; }
+    function size(){ var b = all("button", W.trk); W.l = left(); W.r = right(); even(b); W.n = b.length; W.w = b.map(function(e){ return e.offsetWidth; }); W.c = b.map(function(e, i){ return e.offsetLeft + W.w[i]/2; }); W.full = W.c[W.n-1] + W.w[W.n-1]/2; }
+    function right(){ var a = VW() < 760 ? [] : all(".ic-bt-tabs a", stack()), e = a[a.length-1]; return e ? VW() - Math.round(e.getBoundingClientRect().right) : PAD; }
+    // even: все названия помещаются — встают ровно по ширине, промежутки одинаковые (поле внутри 14, в тесноте до 9). Не помещаются — отступы обычные, ряд листается
+    function even(b){
+      var e = W.el.style, n = b.length, A = VW() - W.l - W.r, T, p; e.removeProperty("--kl-rp"); e.removeProperty("--kl-rg"); if(!C.even || n < 2) return;
+      T = b.reduce(function(s, x){ return s + x.getBoundingClientRect().width - 2*parseFloat(getComputedStyle(x).paddingLeft); }, 0);
+      p = Math.min(14, Math.floor((A - T - 4*(n-1))/n)/2); if(p < 9) return;
+      e.setProperty("--kl-rp", p+"px"); e.setProperty("--kl-rg", Math.floor((A - T - 2*n*p)/(n-1)*100)/100+"px");
+    }
     function at(f){ var i = clamp(Math.floor(f), 0, W.n-1), j = Math.min(i+1, W.n-1); return mix(W.c[i], W.c[j], f-i); }
     function draw(){
       var i = 0, p, w, k, a; while(i < W.n-2 && W.x > W.c[i+1]) i++;
@@ -173,9 +201,13 @@
         W.drag = {id:e.pointerId, x0:e.clientX, s:W.s, on:false, px:e.clientX, pt:e.timeStamp, v:0, k:b && !W.fling ? +b.getAttribute("data-g") : -1}; if(W.fling) stopRow();
       });
       el.addEventListener("click", function(e){ var b = e.target.closest("button"); if(b && performance.now() - W.skip > 700) jump(+b.getAttribute("data-g")); });   // клавиатура и помощники чтения; палец и мышь — по pointerup
-      if(window.ResizeObserver){ var ro = new ResizeObserver(function(){ if(W.el !== el || !el.isConnected){ ro.disconnect(); return; } if(!rowOn() || fl || G) return; size(); put(W.c[here()]); }); ro.observe(W.trk); }
+      if(window.ResizeObserver){ var ro = new ResizeObserver(function(){ if(W.el !== el || !el.isConnected){ ro.disconnect(); return; } if(!rowOn()) return; requestAnimationFrame(function(){ if(W.el !== el || !rowOn()) return; if(fl || G || W.drag){ W.late = true; return; } var f = W.full; size(); if(W.full !== f) put(W.c[here()]); }); }); ro.observe(W.trk); }   // late: шрифт пришёл во время движения — мерка сразу после него (idle)
+      // Safari, бывает, не присылает pointerup, если палец с ряда ушёл в прокрутку страницы: ряд считал, что палец всё ещё на нём, и стоял. Конец касания проверяется и по touch-событиям
+      ["touchend","touchcancel"].forEach(function(n){ el.addEventListener(n, function(e){ var g = W.drag; if(g && !held(e)) setTimeout(function(){ if(W.drag === g) rowUp({pointerId:g.id, type:"pointercancel", timeStamp:g.pt + 1e3}); }, 60); }, {passive:true}); });
     }
     W.skip = -1e9;
+    function held(e){ return [].some.call(e.touches, function(q){ return q.target.closest && q.target.closest(".ic-kl-gr"); }); }
+    document.addEventListener("touchstart", function(e){ var g = W.drag; if(g && !held(e)) rowUp({pointerId:g.id, type:"pointercancel", timeStamp:g.pt + 1e3}); }, {passive:true, capture:true});
     window.addEventListener("pointermove", function(e){
       var g = W.drag, d, a, b, s; if(!g || e.pointerId !== g.id) return;
       if(!g.on){ if(Math.abs(e.clientX - g.x0) < 7) return; g.on = true; g.x0 = e.clientX; g.s = W.s; stopRow(); W.x = W.tx; }
@@ -197,7 +229,7 @@
     // ---------- место на странице ----------
     function on(){ return !!m && m.isConnected && !leaf && !!W.el; }
     function rowOn(){ return !!m && m.isConnected && !!W.el && (!leaf || !!art); }
-    function heads(e){ return all(".ic-kl-sec", e); }
+    function heads(e){ var w = e.querySelector(".ic-kl-pw"), s = w && +w.getAttribute("data-step"); if(!w) return all(".ic-kl-sec", e); return [].filter.call(w.children, function(x, i){ return i % s === 0; }); }
     // длинное название: чуть меньше буквы именно у него; если и так тесно — две строки
     function fitNames(r){
       var h = all("legend h2", r); h.forEach(function(e){ e.style.fontSize = ""; e.classList.remove("ic-kl-two"); });
@@ -206,16 +238,29 @@
     }
     // высоты кусков целые: заголовок на странице и на листе стоит точка в точку, снятие листа не видно
     function whole(r){
-      fitNames(r); var s = all(".ic-kl-hd,.ic-kl-sec:not([data-sh]),.ic-kl-fin", r); s.forEach(function(e){ e.style.minHeight = ""; });
+      fitNames(r); var w = r.querySelector(".ic-kl-pw"); if(w){ w.style.gridAutoRows = ""; w.style.gridAutoRows = Math.ceil(w.firstChild.getBoundingClientRect().height - .01)+"px"; }
+      var s = all(".ic-kl-hd,.ic-kl-sec:not([data-sh]),.ic-kl-fin", r); s.forEach(function(e){ e.style.minHeight = ""; });
       s.map(function(e){ return Math.ceil(e.getBoundingClientRect().height - .01); }).forEach(function(v, i){ s[i].style.minHeight = v+"px"; });
     }
     function tall(){ return Math.max(window.innerHeight, parseFloat(document.documentElement.style.getPropertyValue("--ic-vh")) || 0); }   // наибольшая высота окна: адресная строка Safari запас внизу не меняет
     function measure(){
-      if(!on()) return; if(m.klH && m.klH !== hk(tab)) hydrate(true); whole(m); hs = heads(m).map(topOf);
+      if(!on()) return; if(m.klH && m.klH !== hk(tab)) hydrate(true); whole(m); hs = heads(m).map(topOf); m.klW = geo(m); wallPics();
       if(C.lazy && D.by[tab].view && !m.querySelector("[data-sh]")) HC[hk(tab)] = {h:heads(m).map(function(e){ return e.offsetHeight; }), y:hs};
       var e = m.lastElementChild; m.style.paddingBottom = Math.max(70, Math.ceil(tall() - TOP() - GAP - (topOf(e) + e.offsetHeight - hs[hs.length-1])))+"px";   // последняя группа тоже встаёт под шапку
       sized = sig();
     }
+    // ---------- стена листов: круги стоят только рядом с экраном, место под них есть всегда ----------
+    function geo(e){ var w = e.querySelector(".ic-kl-pw"), c = w && w.children, n = 1; if(!w) return null; while(c[n] && c[n].offsetTop === c[0].offsetTop) n++; return {c:c, y:topOf(c[0]), n:n, h:c[n] ? c[n].offsetTop - c[0].offsetTop : c[0].offsetHeight, a:-1, b:-1}; }
+    function band(q, y, up, dn){ var h = window.innerHeight; return [clamp(Math.floor((y - up*h - q.y)/q.h)*q.n, 0, q.c.length), clamp((Math.floor((y + dn*h - q.y)/q.h) + 1)*q.n, 0, q.c.length)]; }
+    function wallPics(){
+      var q = m && m.klW, r, o, i; if(!q || leaf) return; r = band(q, window.scrollY, 1.5, 2.5); if(r[0] === q.a && r[1] === q.b) return; q.a = r[0]; q.b = r[1]; o = band(q, window.scrollY, 4, 5);
+      for(i = 0; i < q.c.length; i++){
+        if(i >= r[0] && i < r[1]){ if(!q.c[i].klOn){ q.c[i].klOn = true; pics_(q.c[i], tab); } }
+        else if(q.c[i].klOn && (i < o[0] || i >= o[1])){ q.c[i].klOn = false; all(".ic-kl-pic", q.c[i]).forEach(function(s){ if(s.firstChild) s.firstChild.remove(); s.classList.remove("ic-kl-ok"); }); }
+      }
+    }
+    // копия стены в слое или на соседнем листе: круги только там, где их видно
+    function copyBand(e, y){ var q = geo(e), r = band(q, y, .1, 1.1); for(var i = r[0]; i < r[1]; i++) all(".ic-kl-pic", q.c[i]).forEach(copy); }
     function hydrate(every){
       if(!m || !m.klH) return; var c = {y:hs}, y = window.scrollY, n = 0;
       all("[data-sh]", m).forEach(function(e){
@@ -235,11 +280,16 @@
       var y = window.scrollY + TOP() + 30, i = 0, b, p; while(i < hs.length-1 && hs[i+1] <= y) i++; if(i >= hs.length-1) return i;
       b = Math.min(B, (hs[i+1] - hs[i])*.6); p = clamp((y - hs[i+1] + b)/b, 0, 1); return i + p*p*(3 - 2*p);
     }
+    // Группа выделена нажатием (lock), пока страница стоит там, куда её поставили. Ушла сама — ряд снова идёт за ней, чем бы её ни прокрутили:
+    // касание, начатое на ряду, замок раньше не снимало, и ряд стоял
+    var aim = {y:0, t:0};
+    function to(y, soft){ var e = document.documentElement; H.scroll(y, soft); aim = soft ? {y:Math.min(y, e.scrollHeight - window.innerHeight), t:performance.now() + 1500} : {y:window.scrollY, t:0}; }
+    function unlock(){ if(lock < 0) return; var d = Math.abs(window.scrollY - aim.y); if(d <= 1) aim.t = 0; else if(d > 6 && performance.now() > aim.t) lock = -1; }
     var fedAt = 0;
     function here(){ return lock >= 0 ? lock : clamp(W.near, 0, W.n-1); }   // группа, от которой листаем, — та, что выделена
     window.addEventListener("scroll", function(){
-      if(!on()) return; if(m.klH && hs.length) hydrate(); if(cover && Math.abs(window.scrollY - cover.y) > 1 && !cover.hush) uncover();
-      if(!hs.length || fl || G || W.drag && W.drag.on) return; clearTimeout(rest);
+      if(!on()) return; if(m.klH && hs.length) hydrate(); if(m.klW) wallPics(); if(cover && Math.abs(window.scrollY - cover.y) > 1 && !cover.hush) uncover();
+      if(!hs.length || fl || G) return; unlock(); if(W.drag && W.drag.on) return; clearTimeout(rest);
       rest = setTimeout(function(){ if(!on() || fl || G) return; if(lock < 0 && !W.drag && !W.fling) go(W.c[Math.round(place())]); feed(8); idle(); }, 170);
       if(lock < 0) go(at(place())); if(C.lazy && performance.now() - fedAt > 120){ fedAt = performance.now(); feed(8); }
     }, {passive:true});
@@ -252,37 +302,40 @@
     function thumb(id){
       var im = pics[id]; if(im) return im; im = pics[id] = new Image(); im.width = im.height = C.thumbSize || 400; im.decoding = "sync"; im.draggable = false; im.st = 0; im.klId = id;   // 0 — ждёт, 1 — грузится, 2 — есть, 3 — сбой
       im.addEventListener("load", function(){
-        if(im.st !== 1) return; im.st = 2; if(im.parentNode) im.parentNode.classList.add("ic-kl-ok");
-        for(var p in P) all('.ic-kl-row[data-id="'+id+'"] .ic-kl-pic', P[p].el).forEach(copy); feed(4);
+        if(im.st !== 1) return; im.st = 2; var show = function(){ if(im.st === 2 && im.parentNode) im.parentNode.classList.add("ic-kl-ok"); };
+        if(onWall() && im.decode) im.decode().then(show, show); else show();   // на стене кругов много: раскрываются не в кадре прокрутки
+        var p; for(p in P) all(pidSel(id), P[p].el).forEach(copy); for(p in near2) all(pidSel(id), near2[p].el).forEach(copy); feed(4);
       });
       im.addEventListener("error", function(){ if(im.st !== 1) return; im.st = 3; im.tries = (im.tries||0) + 1; feed(4); if(im.tries < 4) setTimeout(function(){ if(im.st === 3){ im.st = 0; feed(4); } }, 1500*im.tries); });   // связь сорвалась — ещё три попытки
       return im;
     }
-    function copy(s){ var o = pics[s.parentNode.getAttribute("data-id")], im; if(!o || o.st !== 2 || s.firstChild) return; im = new Image(); im.width = im.height = o.width; im.alt = ""; im.decoding = "sync"; im.src = o.src; s.appendChild(im); s.classList.add("ic-kl-ok"); }
+    function copy(s){ var o = pics[pid(s)], im; if(!o || o.st !== 2 || s.firstChild) return; im = new Image(); im.width = im.height = o.width; im.alt = ""; im.decoding = "sync"; im.src = o.src; s.appendChild(im); s.classList.add("ic-kl-ok"); }
     // lazy: в работе только группы рядом с экраном (длинная вкладка не грузится целиком)
     function around(){
+      if(onWall()){ var q = m.klW, b = q ? band(q, window.scrollY, .7, 1.6) : [0, 9], p = D.by[tab].plates.list; return [].concat.apply([], p.slice(b[0], b[1]).map(function(x){ return x.items.map(function(y){ return y.id; }); })); }
       if(!C.lazy || !cur.length || !hs.length) return cur; var y = window.scrollY, h = window.innerHeight, o = [];
       names(tab).forEach(function(g, k){ if(hs[k] < y + h*3 && (k + 1 >= hs.length || hs[k+1] > y - h)) (g.items || []).forEach(function(x){ o.push(x.id); }); }); return o;
     }
     function feed(max){
       var L, run, wait, vis, far, h = window.innerHeight, q;
+      if(onWall()) max *= 2;   // мелкие круги: их на экране полсотни
       L = around().map(thumb); far = D.tabs.reduce(function(o, t){ return t.id === tab || !t.groups[0].items || t.under && !D.by[tab].wall ? o : o.concat(ids(t.id).slice(0, 5)); }, []).map(thumb), q = near_.map(thumb).concat(far).filter(function(x){ return L.indexOf(x) < 0; });
       if(document.readyState !== "complete"){ q = []; max = Math.min(max, 8 - L.filter(function(x){ return x.st === 2; }).length); if(!armed){ armed = true; window.addEventListener("load", function(){ setTimeout(function(){ feed(4); }, 0); }); } }   // прямой заход: только первый экран, чтобы браузер не показывал бесконечную загрузку
       run = L.concat(q).filter(function(x){ return x.st === 1; }).length; if(run >= max) return;
       wait = L.filter(function(x){ return !x.st; });
       vis = wait.filter(function(x){ var r = x.parentNode && x.parentNode.getBoundingClientRect(); return r && r.width && r.bottom > 0 && r.top < h + 200; });
       near_.map(thumb).forEach(function(x){ if(!x.st && vis.indexOf(x) < 0 && document.readyState === "complete") vis.push(x); });
-      vis.concat(wait.concat(far.filter(function(x){ return !x.st && document.readyState === "complete"; })).filter(function(x, i, a){ return vis.indexOf(x) < 0 && a.indexOf(x) === i; })).slice(0, max - run).forEach(function(x){ x.st = 1; x.src = C.thumb(x.klId); stripLoad(x.klId); });
+      vis.concat(wait.concat(far.filter(function(x){ return !x.st && document.readyState === "complete"; })).filter(function(x, i, a){ return vis.indexOf(x) < 0 && a.indexOf(x) === i; })).slice(0, max - run).forEach(function(x){ x.st = 1; x.src = C.thumb(x.klId); if(!onWall()) stripLoad(x.klId); });
     }
     function fill(t){
       var L = ids(t);
-      cur.forEach(function(id){ var x = thumb(id); if(x.st === 1 && L.indexOf(id) < 0){ x.st = 0; x.removeAttribute("src"); } });   // ушли из части: её очередь новой не мешает
+      cur.forEach(function(id){ var x = pics[id]; if(x && x.st === 1 && L.indexOf(id) < 0){ x.st = 0; x.removeAttribute("src"); } });   // ушли из части: её очередь новой не мешает
       cur = L; near_ = [];
-      pics_(m, t);
+      if(!D.by[t].plates) pics_(m, t);
     }
     function pics_(e, t){
-      var alt = {}; names(t).forEach(function(g){ (g.items||[]).forEach(function(x){ alt[x.id] = x.alt; }); });
-      all(".ic-kl-pic", e).forEach(function(s){ var im = thumb(s.parentNode.getAttribute("data-id")); if(im.st === 3){ im.st = 0; im.tries = 0; } im.className = ""; im.alt = alt[im.klId] || ""; if(im.st === 2) s.classList.add("ic-kl-ok"); s.appendChild(im); });
+      var alt = {}, T = D.by[t]; if(T.gi){ if(e.classList.contains("ic-kl-ps")) T.flat.forEach(function(i){ alt[i] = T.gi[i].x.alt; }); } else names(t).forEach(function(g){ (g.items||[]).forEach(function(x){ alt[x.id] = x.alt; }); });
+      all(".ic-kl-pic", e).forEach(function(s){ var im = thumb(pid(s)); if(im.st === 3){ im.st = 0; im.tries = 0; } im.className = ""; im.alt = alt[im.klId] || ""; if(im.parentNode && im.parentNode !== s) im.parentNode.classList.remove("ic-kl-ok"); if(im.st === 2) s.classList.add("ic-kl-ok"); s.appendChild(im); });
     }
 
     // ---------- листы ----------
@@ -299,12 +352,13 @@
         el.innerHTML = open_(t)+(k ? "" : (D.pre||"")+head(t))+'<div class="ic-kl-secs ic-kl-'+vw(t)+'">'+secs(t, k, b, 24)+'</div></div>';
         all("img[loading]", el).forEach(function(x){ x.loading = "eager"; }); all("[data-anchor],[id]", el).forEach(function(x){ x.removeAttribute("data-anchor"); x.removeAttribute("id"); });
         el.style.transform = "translate3d("+d*wide()+"px,0,0)"; bay.appendChild(el); mm = el.firstChild; box = mm.querySelector(".ic-kl-secs");
+        if(D.by[t].plates) b = plateRow(t, k) + few(t) >= D.by[t].plates.list.length ? n : n + 1;
         while(b < n && box.getBoundingClientRect().bottom < h + (k ? 400 : 60)) box.insertAdjacentHTML("beforeend", secs(t, b, ++b, 24));
         if(b === n) mm.insertAdjacentHTML("beforeend", fin(t));
         var sw = mm.querySelector(".ic-kl-sw"); if(sw) pill(sw, sw.querySelector('[aria-pressed="true"]'), true);
-        whole(mm); all(".ic-kl-pic", mm).forEach(copy);
+        whole(mm); if(D.by[t].plates) copyBand(mm, k ? topOf(mm.querySelector(".ic-kl-pc")) - top : 0); else all(".ic-kl-pic", mm).forEach(copy);
         if(k){ y = mm.querySelector(".ic-kl-sec").getBoundingClientRect().top; mm.style.transform = "translateY("+(top + GAP - y)+"px)"; }
-        var first_ = all(".ic-kl-pic", mm).filter(function(s){ var r = s.getBoundingClientRect(); return r.top < h && !s.firstChild; }).map(function(s){ return s.parentNode.getAttribute("data-id"); });
+        var first_ = all(".ic-kl-pic", mm).filter(function(s){ var r = s.getBoundingClientRect(); return r.top < h && !s.firstChild; }).map(pid);
         p = P[i] = {el:el, t:t, k:k, ids:first_};
         p.ready = Promise.all(all("img", mm).filter(function(x){ return x.getBoundingClientRect().top < h; }).map(function(x){ return x.decode ? x.decode().catch(function(){}) : 0; }))
           .then(function(){ return new Promise(function(r){ requestAnimationFrame(function(){ requestAnimationFrame(r); }); }); });
@@ -316,10 +370,10 @@
     // соседние листы собираются, когда всё стоит
     function idle(){
       clearTimeout(idleT); idleT = setTimeout(function(){
-        if(!on() || fl || G || cover || document.readyState === "loading") return;
+        if(!on() || fl || G || cover || document.readyState === "loading") return; if(W.late && !W.drag){ W.late = false; size(); put(W.c[here()]); }
         var k = here(), a = [-1, 1].map(function(d){ return [near(tab, k, d), d]; }).filter(function(x){ return x[0]; });
         drop(a.map(function(x){ return id(x[0][0], x[0][1]); })); near_ = [];
-        a.forEach(function(x){ near_ = near_.concat(pane(x[0][0], x[0][1], x[1]).ids); }); if(near_.length) feed(4);
+        a.forEach(function(x){ var p = pane(x[0][0], x[0][1], x[1]); near_ = near_.concat(D.by[p.t].plates ? p.ids.slice(0, 6*cols(p.t)) : p.ids); });   // у стены листов заранее — только верхняя строка if(near_.length) feed(4);
       }, 120);
     }
     function uncover(){ if(!cover) return; var c = cover; cover = null; clearTimeout(c.tm); c.el.remove(); delete P[id(c.t, c.k)]; if(m) m.style.opacity = ""; }
@@ -329,7 +383,7 @@
       fl = null; if(cover && cover !== p) uncover();
       if(other) H.show(function(){ build(p.t); }, p.t); else { halt(old); }
       m.style.transform = ""; m.style.opacity = ".001"; if(other) measure();
-      halt(p.el); shift(p, 0); y = D.by[p.t].wall ? wallY : Y(p.k); H.scroll(y); y = window.scrollY; hydrate();
+      halt(p.el); shift(p, 0); y = D.by[p.t].wall ? wallY : Y(p.k); to(y); y = window.scrollY; hydrate(); wallPics();
       seen.t = p.t; seen.k = p.k; c = cover = p; c.y = y; c.hush = false;
       if(other && H.touch()){ c.hush = true; requestAnimationFrame(function(){ if(cover !== c) return; window.scrollTo(0, y ? y - 1 : 1); requestAnimationFrame(function(){ if(cover !== c) return; H.scroll(y); requestAnimationFrame(function(){ c.hush = false; }); }); }); }   // Safari: см. camNudge в app.js
       c.tm = setTimeout(function(){ requestAnimationFrame(function(){ requestAnimationFrame(function(){ if(cover === c){ uncover(); idle(); } }); }); }, 160);
@@ -352,13 +406,13 @@
     function jump(k){
       if(!on() && !fl){ if(rowOn()) H.toGroup(tab, clamp(k, 0, W.n-1)); return; } k = clamp(k, 0, W.n-1);
       if(!fl && !leaf && want.t === seen.t) seen.k = here(); lock = k; want.k = k;
-      if(!fl && !leaf && want.t === seen.t && k === seen.k){ spin(W.c[k], 380); H.scroll(Y(k), !H.still()); return; }
+      if(!fl && !leaf && want.t === seen.t && k === seen.k){ spin(W.c[k], 380); to(Y(k), !H.still()); return; }
       spin(W.c[k], 380); sync();
     }
     // нажатие на вкладку: шапка отвечает сразу, адрес меняет сайт (H.go), лист едет
     function press(t){
       if(!D.by[t]) return;
-      if(t === tab && !leaf){ if(fl || want.k) jump(0); else { H.scroll(0, !H.still()); lock = -1; } return; }
+      if(t === tab && !leaf){ if(fl || want.k) jump(0); else { to(0, !H.still()); lock = -1; } return; }
       if(H.still()){ H.go(D.by[t].href, seen.t); return; }
       show(t); H.go(D.by[t].href, seen.t, true);
     }
@@ -405,15 +459,16 @@
     function listPlace(mm, o){
       var sw = mm.querySelector(".ic-kl-sw"), secs_, e, y = o.y || 0, top = TOP(), h = window.innerHeight, r, at, box, max;
       if(sw) pill(sw, sw.querySelector('[aria-pressed="true"]'), true);
-      all(".ic-kl-pic", mm).forEach(copy); whole(mm);
+      if(!D.by[o.t].plates) all(".ic-kl-pic", mm).forEach(copy); whole(mm);
       secs_ = heads(mm); e = mm.lastElementChild; mm.style.paddingBottom = Math.max(70, Math.ceil(tall() - top - GAP - (topOf(e) + e.offsetHeight - topOf(secs_[secs_.length-1]))))+"px";
       if(o.g != null) y = o.g ? Math.max(0, Math.round(topOf(secs_[o.g]) - top - GAP)) : 0;
-      else if(o.focus){
-        r = mm.querySelector('.ic-kl-row[data-id="'+o.focus+'"]');
-        if(r){ at = topOf(r); box = r.offsetHeight;
-          if(at < y + top || at + box > y + h) y = Math.max(0, Math.round(at - top - Math.max(12, (h - top - box)/2))); }
-      }
-      max = Math.max(0, topOf(mm) + mm.offsetHeight - h); return Math.min(y, max);
+      else y = seat(mm, o, y);
+      max = Math.max(0, topOf(mm) + mm.offsetHeight - h); y = Math.min(y, max); if(D.by[o.t].plates) copyBand(mm, y); return y;
+    }
+    // строка (или лист на стене), в которую вернулись, видна целиком: иначе встаёт посередине
+    function seat(mm, o, y){
+      var r = o.focus && mm.querySelector(rowSel(o.focus)), at, box, top = TOP(), h = window.innerHeight; if(!r) return y; at = topOf(r); box = r.offsetHeight;
+      if(at < y + top || at + box > y + h - (o.to ? 64 : 0)) y = Math.max(0, Math.round(at - top - Math.max(12, (h - top - box)/2))); return y;
     }
     function ready(x, el){
       var h = window.innerHeight;
@@ -426,59 +481,62 @@
     }
     function tr(a, b){ return "translate("+(a.left - b.left)+"px,"+(a.top - b.top)+"px) scale("+a.width/b.width+")"; }
     function anim_(e, k, o){ o.fill = "both"; return e.animate(k, o); }
-    // o: {kind:"in"|"out"|"fade", id, t, y, g, focus, html, small, still}; swap() ставит настоящую страницу, ему передаётся место списка
+    // o: {kind:"in"|"out"|"list"|"leaf"|"step", id, t, y, g, focus, html, still}; to — лист, в который возвращаются из гравюры (html — его разметка); swap() ставит настоящую страницу, ему передаётся место списка
     function go_(o, swap){
       clearTimeout(idleT); clearTimeout(rest); if(fl) fl.end(); G = null; uncover(); stopNear();
       var held = X && X.turn; if(o.kind === "step" && held){ var x0 = X; x0.turn = false; release(x0, function(){ swap(null); }); return; }
-      var prev = m, x = begin(), veil = add(x, node("ic-kl-veil")), el, mm, y = null, f = null, small = null, big = null, r0, r1, hero, row_, pic_, land_ = null, still = o.still || H.still();
-      var fromLeaf = leaf, shown = !!prev && prev.isConnected;
-      if(o.kind === "out" || o.kind === "list"){
+      var prev = m, x = begin(), veil = add(x, node("ic-kl-veil")), el, mm, y = null, F = [], hero, r, still = o.still || H.still();
+      var shown = !!prev && prev.isConnected;
+      if((o.kind === "out" || o.kind === "list") && !o.to){
         el = listCopy(o.t, o.g != null && virt(o.t) ? virt(o.t).y[o.g] : o.y, o.focus); add(x, el); mm = el.firstChild; y = listPlace(mm, o); mm.style.transform = "translateY("+(-y)+"px)";
       } else {
         el = node("ic ic-kl-pane ic-kl-cov"); el.style.width = VW()+"px"; el.style.paddingTop = root.style.paddingTop; el.innerHTML = o.html; add(x, el); mm = el.firstChild;
         all("[data-anchor],[id]", el).forEach(function(e){ e.removeAttribute("data-anchor"); e.removeAttribute("id"); });
+        all(".ic-kl-pic", mm).forEach(copy);
+        if(o.to){ y = Math.min(seat(mm, o, o.y || 0), Math.max(0, topOf(mm) + mm.offsetHeight - window.innerHeight)); mm.style.transform = "translateY("+(-y)+"px)"; }
       }
       veil.style.opacity = el.style.opacity = ".001";
-      if(shown && !still && o.kind === "in" && !fromLeaf){
-        row_ = prev.querySelector('.ic-kl-row[data-id="'+o.id+'"]'); pic_ = row_ && row_.querySelector(".ic-kl-pic"); hero = mm.querySelector(C.leafHero);
-        r0 = pic_ && pic_.getBoundingClientRect();
-        if(pic_ && hero && loadedPic(o.id) && r0.bottom > TOP() + 8 && r0.top < window.innerHeight){
-          r1 = hero.getBoundingClientRect(); small = pics[o.id].src; big = C.leafImg(o.id);
-          f = flyer(x, small, r1); f.style.transform = tr(r0, r1); hero.style.visibility = "hidden";
-          var sharp = new Image(); sharp.src = big; if(sharp.decode) sharp.decode().then(function(){ if(X !== x) return; var im = f.firstChild; sharp.alt = ""; sharp.decoding = "sync"; f.replaceChild(sharp, im); }, function(){});
-        }
-      } else if(shown && !still && o.kind === "out"){
-        hero = prev.querySelector(C.leafHero); row_ = mm.querySelector('.ic-kl-row[data-id="'+o.id+'"]'); pic_ = row_ && row_.querySelector(".ic-kl-pic");
-        r0 = hero && hero.getBoundingClientRect();
-        if(hero && pic_ && r0.bottom > TOP() + 30){
-          r1 = pic_.getBoundingClientRect(); var hi = hero.querySelector("img"), ok = hi && hi.complete && hi.naturalWidth;
-          if(r1.bottom > TOP() && r1.top < window.innerHeight && (ok || loadedPic(o.id))){ f = flyer(x, ok ? hi.src : pics[o.id].src, r0); pic_.style.visibility = "hidden";
-            if(ok && loadedPic(o.id)){ land_ = new Image(); land_.src = pics[o.id].src; land_.alt = ""; land_.decoding = "sync"; if(land_.decode) land_.decode().catch(function(){}); } }
+      // гравюра (на листе их шесть) летит со своего места на старой странице на своё место в новой. a — откуда, b — куда; размер слоя — больший из двух
+      function pair(a, b, src, grow, low){
+        if(!a || !b || !src) return null; var r0 = a.getBoundingClientRect(), r1 = b.getBoundingClientRect(), p; if(r0.bottom <= TOP() + low || r0.top >= window.innerHeight) return null;
+        if(!grow && (r1.bottom <= TOP() || r1.top >= window.innerHeight)) return null;
+        p = {f:flyer(x, src, grow ? r1 : r0), src:a, from:grow ? tr(r0, r1) : "none", to:grow ? "none" : tr(r1, r0), land:null}; p.f.style.transform = p.from; b.style.visibility = "hidden"; F.push(p); return p;
+      }
+      function has(i){ return loadedPic(i) ? pics[i].src : ""; }
+      if(shown && !still && (o.kind === "in" || o.kind === "out")){
+        var P_ = D.by[tab].pi && D.by[tab].pi[o.id];
+        if(P_) P_.x.items.forEach(function(z){ pair(prev.querySelector(pidSel(z.id)), mm.querySelector(pidSel(z.id)), has(z.id), o.kind === "in", 8); });
+        else if(o.kind === "in"){
+          r = pair(prev.querySelector(pidSel(o.id)), mm.querySelector(C.leafHero), has(o.id), true, 8);
+          if(r){ var sharp = new Image(), rf = r.f; sharp.src = C.leafImg(o.id); if(sharp.decode) sharp.decode().then(function(){ if(X !== x) return; sharp.alt = ""; sharp.decoding = "sync"; rf.replaceChild(sharp, rf.firstChild); }, function(){}); }
+        } else {
+          hero = prev.querySelector(C.leafHero); var hi = hero && hero.querySelector("img"), ok = hi && hi.complete && hi.naturalWidth;
+          r = pair(hero, mm.querySelector(pidSel(o.id)), ok ? hi.src : has(o.id), false, 30);
+          if(r && ok && loadedPic(o.id)){ r.land = new Image(); r.land.src = pics[o.id].src; r.land.alt = ""; r.land.decoding = "sync"; if(r.land.decode) r.land.decode().catch(function(){}); }
         }
       }
-      menuShow(o.kind === "in" || o.kind === "leaf" || o.kind === "step");
+      menuShow(o.kind === "in" || o.kind === "leaf" || o.kind === "step" || !!o.to);
       // Гравюры прозрачные: две друг на друге темнеют. Поэтому летящая проявляется в том же кадре, в котором прячется та, из которой она вылетает,
       // а гравюра в копии под ней не показывается до конца: летящая снимается вместе со слоем
-      var src = f && (o.kind === "in" ? pic_ : hero);
       // садится в строку та же миниатюра, что стоит в списке (уменьшенная большая на вид чуть светлее); подмена — на ходу, пока гравюра движется
-      function settle_(){ if(land_ && land_.parentNode !== f) f.replaceChild(land_, f.firstChild); }
-      function lift_(){ f.style.opacity = ""; src.style.visibility = "hidden"; }
-      if(f){ f.style.opacity = ".001"; x.undo = function(){ src.style.visibility = ""; }; }
+      function settle_(){ F.forEach(function(p){ if(p.land && p.land.parentNode !== p.f) p.f.replaceChild(p.land, p.f.firstChild); }); }
+      function lift_(){ F.forEach(function(p){ p.f.style.opacity = ""; p.src.style.visibility = "hidden"; }); }
+      F.forEach(function(p){ p.f.style.opacity = ".001"; }); x.undo = function(){ F.forEach(function(p){ p.src.style.visibility = ""; }); };
       var go = false, done = function(){ if(X !== x || x.done) return; x.done = true; veil.style.opacity = el.style.opacity = "1";
-        if(f && !go){ lift_(); f.style.transform = o.kind === "in" ? "none" : tr(r1, r0); }   // нажали ещё раз до начала движения: гравюра сразу на новом месте
+        if(!go){ lift_(); F.forEach(function(p){ p.f.style.transform = p.to; }); }   // нажали ещё раз до начала движения: гравюра сразу на новом месте
         go = true; settle_(); release(x, function(){ swap(y); }); };
       x.finish = done;
       var run = function(){
         if(X !== x || go) return; go = true;
         if(still || !shown){ done(); return; }
         // с гравюрой — движения как в пробе; без неё старая страница прямо переходит в новую, пустой бумаги между ними нет
-        var D_ = !f ? 220 : o.kind === "in" ? FLY_IN : FLY_OUT, last;
-        if(!f){ anim_(veil, {opacity:[0, 1]}, {duration:D_, easing:"ease-in-out"}); last = anim_(el, {opacity:[0, 1]}, {duration:D_, easing:"ease-in-out"}); }
+        var D_ = !F.length ? 220 : o.kind === "in" ? FLY_IN : FLY_OUT, last;
+        if(!F.length){ anim_(veil, {opacity:[0, 1]}, {duration:D_, easing:"ease-in-out"}); last = anim_(el, {opacity:[0, 1]}, {duration:D_, easing:"ease-in-out"}); }
         else if(o.kind === "in"){
-          lift_(); anim_(f, {transform:[f.style.transform, "none"]}, {duration:D_, easing:EASE});
+          lift_(); F.forEach(function(p){ anim_(p.f, {transform:[p.from, p.to]}, {duration:D_, easing:EASE}); });
           anim_(veil, {opacity:[0, 1]}, {duration:D_*.5, easing:"ease-out"}); last = anim_(el, {opacity:[0, 1]}, {duration:D_*.62, delay:D_*.38, easing:"ease-out"});
         } else {
-          lift_(); anim_(f, {transform:["none", tr(r1, r0)]}, {duration:D_, easing:IO}); later(x, settle_, D_*.55);
+          lift_(); F.forEach(function(p){ anim_(p.f, {transform:[p.from, p.to]}, {duration:D_, easing:IO}); }); later(x, settle_, D_*.55);
           anim_(veil, {opacity:[0, 1]}, {duration:D_*.55, easing:"ease-in-out"}); last = anim_(el, {opacity:[0, 1]}, {duration:D_*.8, delay:D_*.2, easing:"ease-in-out"});
         }
         last.onfinish = done; later(x, done, D_ + 150);
@@ -489,25 +547,33 @@
 
     // ---------- статья: соседние, нижнее меню ----------
     var art = null, near2 = {}, menu = null, queued = 0, aheadT = 0;
-    function beside(d){ var L = ids(tab), i = L.indexOf(art); return L[(i + d + L.length) % L.length]; }
-    function item(t, i){ var r = null; names(t).forEach(function(g, k){ (g.items||[]).forEach(function(x){ if(x.id === i) r = {x:x, k:k}; }); }); return r; }
+    function beside(d){ var L = plateTab(art) ? D.by[tab].order : ids(tab), i = L.indexOf(art); return L[(i + d + L.length) % L.length]; }
+    function item(t, i){ var r = null, T = D.by[t]; if(T.pi) return T.pi[i] || T.gi[i] || null; names(t).forEach(function(g, k){ (g.items||[]).forEach(function(x){ if(x.id === i) r = {x:x, k:k}; }); }); return r; }
     // две маленькие гравюры в конце статьи
     function nb(t, i){
       var L = ids(t), n = L.indexOf(i), u = C.menu();
       return '<div class="ic-kl-nb">'+[-1, 1].map(function(d){ var y = item(t, L[(n + d + L.length) % L.length]).x;
         return '<a href="'+esc(y.href)+'" data-d="'+d+'" aria-label="'+esc((d < 0 ? u.prev : u.next)+": "+y.title.replace(/\u00ad/g, ""))+'" draggable="false"><img src="'+esc(C.thumb(y.id))+'" width="96" height="96" alt="" decoding="sync"><span>'+esc(y.title)+'</span></a>'; }).join("")+'</div>';
     }
-    function article(i){ var a = C.article(i); return open_(a.t).replace('class="', 'class="ic-kl-art '+(C.leafCls||"")+' ')+a.html+nb(a.t, i)+'</div>'; }
+    function sheetOf(i){ var T = plateTab(i); return T && T.pi[i].x; }
+    // открытый лист: рамка с номерами, гравюры по две в ряд, те же строки, что в плитке
+    function article(i){ var s = sheetOf(i); if(s){ s.items.forEach(function(x){ stripLoad(x.id); }); return open_(plateTab(i).id).replace('class="', 'class="ic-kl-ps ')+(D.pre||"")+'<div class="ic-kl-secs ic-kl-grid">'+group({name:s.label, items:s.items}, 0)+'</div></div>'; }
+      var a = C.article(i); return open_(a.t).replace('class="', 'class="ic-kl-art '+(C.leafCls||"")+' ').replace('data-frame', 'data-cap="'+(C.cap||"")+'" data-frame')+a.html+(C.nb === false ? "" : nb(a.t, i))+'</div>'; }
     function stopNear(){ clearTimeout(aheadT); for(var d in near2) near2[d].el.remove(); near2 = {}; }
     function side(d){
       var p = near2[d]; if(p) return p;
       var i = beside(d), el = node("ic ic-kl-pane ic-kl-cov"), k = item(tab, i).k;
       if(!bay){ bay = node("ic-kl-bay"); document.body.appendChild(bay); }
       el.style.width = VW()+"px"; el.style.paddingTop = root.style.paddingTop; el.innerHTML = article(i); all("[data-anchor],[id]", el).forEach(function(e){ e.removeAttribute("data-anchor"); e.removeAttribute("id"); });
-      el.style.transform = "translate3d("+d*wide()+"px,0,0)"; bay.appendChild(el);
+      all(".ic-kl-pic", el).forEach(copy); el.style.transform = "translate3d("+d*wide()+"px,0,0)"; bay.appendChild(el);
       p = near2[d] = {el:el, id:i, k:k, d:d}; p.ready = ready(null, el.firstChild.querySelector(C.leafHero) || el); return p;
     }
-    function ahead(){ clearTimeout(aheadT); aheadT = setTimeout(function(){ if(leaf && art && !X && !G && m && m.isConnected){ side(1); side(-1); } }, 200); }
+    function ahead(){ clearTimeout(aheadT); aheadT = setTimeout(function(){ if(leaf && art && !X && !G && m && m.isConnected){ side(1); side(-1); sheetsBy(art); } }, 200); }
+    // круги соседних листов, по два в обе стороны: грузятся, как только лист поехал, иначе при быстром листании они пустые
+    function sheetsBy(i){
+      if(!sheetOf(i)) return; var L = plateTab(i).order, n = L.indexOf(i); near_ = [];
+      [0, 1, -1, 2, -2].forEach(function(d){ sheetOf(L[(n + d + L.length) % L.length]).items.forEach(function(y){ near_.push(y.id); }); }); feed(12);
+    }
     // соседняя статья: лист уже едет или поехал за пальцем с x0
     function turn(d, x0, ms){
       if(!(leaf && art) && !(X && !X.turn)) return;
@@ -515,7 +581,7 @@
       if(X && !X.turn){ queued = d; X.finish(); return; }   // ещё идёт вход: ставим статью, за ней и листаем
       if(X){ if(X.turn) X.finish(); queued = d; return; }
       if(!leaf || !art) return;   // уже уходим из статьи на вкладку
-      var p = side(d), x = begin(), still = H.still(), w = wide(), el = m, o; delete near2[d]; stopNear(); x.turn = true; x0 = x0 || 0; ms = ms || 400;
+      var p = side(d), x = begin(), still = H.still(), w = wide(), el = m, o; delete near2[d]; stopNear(); x.turn = true; sheetsBy(p.id); x0 = x0 || 0; ms = ms || 400;
       x.nodes.push(p.el);
       var done = false; x.finish = function(){
         if(done || X !== x) return; done = true;
@@ -662,29 +728,29 @@
         if(window.ResizeObserver){ var rp = new ResizeObserver(function(){ if(m !== me) rp.disconnect(); else fix(); }); all("button", sw).forEach(function(b){ rp.observe(b); }); }
       }
       function ok(){ return !(fl || G || cover || leaf || sig() === sized); }
-      if(window.ResizeObserver){ var ro = new ResizeObserver(function(){ if(m !== me){ ro.disconnect(); return; } if(!ok()) return; requestAnimationFrame(function(){ if(m !== me || !ok()) return; var k = lock; drop(); if(m.klH) hydrate(true); measure(); if(k > 0) H.scroll(Y(k)); put(k >= 0 ? W.c[k] : at(place())); idle(); }); }); parts().forEach(function(e){ ro.observe(e); }); }   // шрифт пришёл позже разметки
+      if(window.ResizeObserver){ var ro = new ResizeObserver(function(){ if(m !== me){ ro.disconnect(); return; } if(!ok()) return; requestAnimationFrame(function(){ if(m !== me || !ok()) return; var k = lock; drop(); if(m.klH) hydrate(true); measure(); if(k > 0) to(Y(k)); put(k >= 0 ? W.c[k] : at(place())); idle(); }); }); parts().forEach(function(e){ ro.observe(e); }); }   // шрифт пришёл позже разметки
     }
     function halt_(){ clearTimeout(idleT); clearTimeout(rest); stopNear(); fl = null; G = null; tch = null; uncover(); if(m){ halt(m); m.style.transform = m.style.opacity = ""; } drop(); near_ = []; }
     var W0 = VW(); window.addEventListener("resize", function(){
       if(VW() === W0) return; W0 = VW(); queued = 0;
       if(X && !X.turn && !X.released && X.finish) X.finish();   // поворот посреди перехода: сначала ставим страницу, потом убираем слой
       cancel_(); if(m) halt(m); stopNear(); if(!m || !m.isConnected) return; if(leaf && art){ size(); put(W.c[W.near < 0 ? 0 : W.near]); ahead(); } if(fl) fl.end(); G = tch = null; uncover(); m.style.transform = ""; drop(); if(!on()) return;
-      var k = here(), sw = m.querySelector(".ic-kl-sw"); if(sw) pill(sw, sw.querySelector('[aria-pressed="true"]'), true); size(); measure(); if(k) H.scroll(Y(k)); lock = k ? k : -1; put(W.c[k]); idle();
+      var k = here(), sw = m.querySelector(".ic-kl-sw"); if(sw) pill(sw, sw.querySelector('[aria-pressed="true"]'), true); size(); measure(); if(k) to(Y(k)); lock = k ? k : -1; put(W.c[k]); idle();
     });
 
     return {
       // страница вкладки целиком и сразу: прямой заход, «назад», возврат, смена языка. Место ставит сайт, потом settle()
       mount:function(t, full){ var d; data(); wallKeep(t); halt_(); d = D.by[tab] && D.by[t] ? Math.sign(D.by[t].i - D.by[tab].i) : 0; var had = !!stack() && !!W.el && W.el.isConnected; art = null; queued = 0; menuShow(false); build(t, full); mark(t, d, !had); lock = -1; seen = {t:t, k:0}; want = {t:t, k:0}; measure(); feed(8); },
-      settle:function(){ if(!on() || fl) return; if(!hs.length) measure(); hydrate(); lock = -1; put(at(Math.round(place()))); seen.k = W.near; feed(8); idle(); },
+      settle:function(){ if(!on() || fl) return; if(!hs.length) measure(); hydrate(); lock = -1; wallPics(); put(at(Math.round(place()))); seen.k = W.near; feed(8); idle(); },
       // статья (эмблема i): вкладка выбрана, ряд групп на месте, выделена её группа, внизу меню
-      leaf:function(i){ data(); halt_(); var t = C.article(i).t, was = leaf && tab === t, now = insert(article(i), t); leaf = true; art = i; tab = t; hs = []; cur.forEach(function(i){ var x = thumb(i); if(x.st === 1){ x.st = 0; x.removeAttribute("src"); } }); cur = []; var k = item(t, i).k; seen = {t:t, k:k}; want = {t:t, k:k}; mark(t, 0, now); lock = k; if(was) spin(W.c[k], 300); else put(W.c[k]); menuShow(true); if(!X) ahead(); },
+      leaf:function(i){ data(); halt_(); var s = sheetOf(i), t = s ? plateTab(i).id : C.article(i).t, was = leaf && tab === t, now = insert(article(i), t); leaf = true; art = i; tab = t; hs = []; cur.forEach(function(i){ var x = pics[i]; if(x && x.st === 1 && !(s && s.items.some(function(y){ return y.id === i; }))){ x.st = 0; x.removeAttribute("src"); } }); cur = s ? s.items.map(function(y){ return y.id; }) : []; if(s) pics_(m, t); var k = item(t, i).k; seen = {t:t, k:k}; want = {t:t, k:k}; mark(t, 0, now); lock = k; if(was) spin(W.c[k], 300); else put(W.c[k]); menuShow(true); if(s) sheetsBy(i); if(!X) ahead(); },
       // переход: что показать (o) и чем поставить настоящую страницу (swap)
-      go:function(o, swap){ data(); if(o.kind === "in" || o.kind === "leaf" || o.kind === "step") o.html = article(o.id); go_(o, swap); },
+      go:function(o, swap){ data(); if(o.kind === "in" || o.kind === "leaf" || o.kind === "step") o.html = article(o.id); if(o.to) o.html = article(o.to); go_(o, swap); },
       turn:function(d){ turn(d); },
       exit:function(){ cancel_(); queued = 0; stopNear(); menuShow(false); halt_(); },
       show:function(t){ data(); show(t); },
       stop:halt_,
-      row:function(i){ var r = item(tab, i); if(r) hydrate(r.k); return m.querySelector('.ic-kl-row[data-id="'+i+'"]'); },
+      row:function(i){ var r = item(tab, i); if(r) hydrate(r.k); return m.querySelector(rowSel(D.by[tab].gi && D.by[tab].gi[i] ? D.by[tab].gi[i].p : i)); },
       strip:function(x){ stripLoad(x.id); return strip(x); },   // та же строка-картинка для статьи
       jump:jump, setView:setView, anchor:anchor, anchorY:anchorY,
       view:function(){ return view; }, tab:function(){ return tab; }, seen:function(){ return leaf ? null : seen.t; }, isLeaf:function(){ return leaf; }, loaded:function(i){ return !!pics[i] && pics[i].st === 2; }, top:TOP, el:function(){ return m; }
