@@ -2440,8 +2440,8 @@ html[data-menu] .ic h2.ic-mot-sh.ic-mot-sh1{margin-top:26px}
 .ic .ic-cam-facts dd{margin:0;font-size:19px;line-height:1.35;overflow-wrap:break-word}
 .ic .ic-cam-book .ic-cam-note{margin-top:20px}
 .ic .ic-cam-book .ic-kl-sec > legend h2{font-size:25px;padding:7px 15px 9px}
-.ic .ic-cam-book fieldset{padding:22px 14.5px 22.5px}.ic .ic-cam-book fieldset:has(> h3){padding-left:18.5px;padding-right:18.5px}
-@media (min-width:620px){.ic .ic-cam-book fieldset,.ic .ic-cam-book fieldset:has(> h3){padding:24px 24px 28px}}
+.ic .ic-cam-book fieldset{padding:22px 14.5px 22.5px}
+@media (min-width:620px){.ic .ic-cam-book fieldset{padding:24px 24px 28px}}
 @media (hover:hover){.ic .ic-cam-covers a:hover b{color:#7c2a1e}}
 /* эмблема */
 .ic .ic-cam-sheet{background:#ebe7dc;border-radius:20px;box-shadow:0 6px 26px #3a2f1a1c;padding:22px 20px;margin:0 0 22px}

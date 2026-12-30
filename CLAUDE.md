@@ -2,6 +2,26 @@
 
 ## Метки отката
 
+### backup-before-camerarius-open
+
+Состояние перед открытием Камерария для всех (status "ready", app.js v316). Метка есть локально и в `origin`: `nfhours/library` = `038acac0`, `nfhours/camerarius` = `16fd80f`; в папке книги только локально (`dbca3af`). Тексты и данные не менялись. Откат новым коммитом.
+
+**Только спрятать книгу снова** (самое короткое; в клоне nfhours/library на ветке main, версию не менять):
+
+```sh
+git pull --ff-only origin main && python3 -c 'import re; p="library.json"; s=open(p,encoding="utf-8").read(); n,k=re.subn(r"(\"slug\": \"camerarius\".*?\"status\": \")ready",r"\1wip",s,count=1,flags=re.S); assert k==1; open(p,"w",encoding="utf-8").write(n)' && git commit -am "Камерарий: книга снова скрыта" && git push origin main
+```
+
+**Весь шаг целиком** (status, отступ в «Где пригодились рисунки», README, проверки); версию поднять (в примере 318; если занята — следующую):
+
+```sh
+git fetch origin --tags
+git checkout backup-before-camerarius-open -- app.js app.css index.html library.json README.md tools/playwright-check/check_libhome.js tools/playwright-check/check_motifs.js tools/playwright-check/check_camerarius.js
+sed -i '' 's/app.js?v=[0-9]*/app.js?v=318/' index.html
+sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "318"/' app.js
+git add app.js app.css index.html library.json README.md tools && git commit -m "Откат к backup-before-camerarius-open" && git push origin main
+```
+
 ### backup-before-camerarius-kniga
 
 Состояние перед новым видом страницы «Книга» у Камерария (рамка с вырезанными углами, таблица «Кто делал книгу»), неподвижной бумагой, починкой моргания ряда групп и рядом под первой вкладкой на широком экране (app.js v315). Метка есть локально и в `origin`: `nfhours/library` = `39a19184`, `nfhours/camerarius` = `16fd80f`; в папке книги `~/Projects/knigi-novye/camerarius` только локально (`dbca3af`). Данные и тексты в этом шаге не менялись: откатывать нужно только код, новым коммитом; версию поднять (в примере 317; если занята — следующую). Книга остаётся скрытой.
