@@ -9,7 +9,7 @@
   // у iOS Safari он относится к записи истории, и новая запись снова «auto».
   function ensureManual(){ try{ if(history.scrollRestoration !== "manual") history.scrollRestoration = "manual"; }catch(e){} }
   ensureManual();
-  var APP_VER = "322";
+  var APP_VER = "323";
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*$/, "") : "./";
   var root = document.getElementById("iconologie");
@@ -1347,7 +1347,7 @@
       return {text: cm[state.lang] || cm.ru, cls:"ic-title"};
     }
     if(slug === "symbola1705" && !p.view && !p.id){
-      var sy = {ru:"Символы и емблемата", en:"Symbols and Emblems", fr:"Symboles et emblèmes"};
+      var sy = {ru:"Символы и эмблемы", en:"Symbols and Emblems", fr:"Symboles et emblèmes"};
       return {text: sy[state.lang] || sy.ru, cls:"ic-title"};
     }
     if(p.view === "tavola") return {text: t("hmIndex"), cls:"ic-h-fr"};

@@ -2,6 +2,19 @@
 
 ## Метки отката
 
+### backup-before-linii
+
+Состояние перед нижней линией у первой карточки каждого списка на главной и новым названием Петровской на экране загрузки (app.js v322). Метка есть локально и в `origin`: `nfhours/library` = `f6ebce15`, `nfhours/symbola1705` = `b5d1ff7` (там менялся только README, откатывать незачем). Откат новым коммитом; версию поднять (в примере 324; если занята — следующую).
+
+```sh
+# в клоне nfhours/library на ветке main
+git fetch origin --tags
+git checkout backup-before-linii -- app.js app.css index.html tools/build_symbola1705.py
+sed -i '' 's/app.js?v=[0-9]*/app.js?v=324/' index.html
+sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "324"/' app.js
+git add app.js app.css index.html tools && git commit -m "Откат к backup-before-linii" && git push origin main
+```
+
 ### backup-before-symbola-open
 
 Состояние перед открытием Петровской («Символы и эмблемы», 1705), переименованием и карточками без года в названии (app.js v321). Метка есть локально и в `origin`: `nfhours/library` = `540c2548`, `nfhours/symbola1705` = `706d751`. Откат новым коммитом; для кода версию поднять (в примере 323; если занята — следующую). Порядок: сначала код, потом данные.

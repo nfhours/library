@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Данные книги «Символы и емблемата» (Амстердам, 1705) для сайта.
+"""Данные книги «Символы и эмблемы» (Амстердам, 1705) для сайта.
 
   python3 tools/build_symbola1705.py          — всё
   python3 tools/build_symbola1705.py text     — только тексты (book.json, entries.json)

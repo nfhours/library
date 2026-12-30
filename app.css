@@ -912,6 +912,9 @@ button.ic-scan-prev,button.ic-scan-next{width:38px;height:38px;border:1px solid 
 ul.ic-lib-list{list-style:none;margin:20px 0 0;padding:0}
 li.ic-lib-row{display:flex;align-items:flex-start;gap:16px;padding:14px 0;min-height:44px;border-bottom:1px solid transparent;--fc:var(--rule);cursor:pointer;-webkit-tap-highlight-color:transparent;position:relative}
 ul.ic-lib-list > li.ic-lib-row:first-child{border-top:1px solid transparent;--fc:var(--rule);position:relative}
+/* у первой карточки ::after занят верхней линией (top:-1px, ниже), поэтому нижнюю рисует ::before того же вида */
+ul.ic-lib-list > li.ic-lib-row:first-child::before{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;pointer-events:none;
+  background:linear-gradient(90deg,transparent 0,var(--fc,var(--rule)) var(--fa),var(--fc,var(--rule)) var(--fb),transparent 100%)}
 .ic-lib-thumb{flex:0 0 84px;width:84px;display:flex;justify-content:center}
 .ic-lib-thumb img{display:block;width:84px;max-height:110px;height:auto;object-fit:contain;filter:drop-shadow(0 4px 7px rgba(70,46,20,.38))}
 .ic-lib-txt{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:3px}
