@@ -2,6 +2,20 @@
 
 ## Метки отката
 
+### backup-before-ripa-proba
+
+Состояние перед закрытой пробой «Рипа 1677 на новом движке» (`#/ripa-proba`, app.js v324, `= 4623ca8b`). Метка есть локально и в `origin`. `books/iconologie` не менялась. Откат новым коммитом; версию поднять (в примере 326; если занята — следующую).
+
+```sh
+# в клоне nfhours/library на ветке main
+git fetch origin --tags
+git checkout backup-before-ripa-proba -- app.js app.css index.html library.json
+git rm -r --quiet books/ripa-proba
+sed -i '' 's/app.js?v=[0-9]*/app.js?v=326/' index.html
+sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "326"/' app.js
+git add app.js app.css index.html library.json && git commit -m "Откат к backup-before-ripa-proba" && git push origin main
+```
+
 ### backup-before-motivy
 
 Состояние перед «Мотивами» с Камерарием и «Символами и эмблемами» (app.js v323, `= 17ab5dbf`). Метка есть локально и в `origin`. Данные и вид книг не менялись. Откат новым коммитом; версию поднять (в примере 325; если занята — следующую).
