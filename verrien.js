@@ -53,16 +53,17 @@
     B.innerHTML = '<div id="vr-sh"></div><div id="vr-st"></div><div id="vr-cap"></div><button id="vr-x"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l14 14M20 6L6 20"/></svg></button>';
     function $(s){ return VM.querySelector(s) || B.querySelector(s); }
     function $$(s){ return [].slice.call(VM.querySelectorAll(s)); }
-    var R0 = document.documentElement, base = book.dir, M = [], By = {}, L = [], V = 0, tab = "1", RR = [], DONE = new Set(), SHT = {};
+    var R0 = document.documentElement, base = book.dir, M = [], By = {}, L = [], V = 0, tab = "1", RR = [], DONE = new Set(), SHT = {}, KEEP = {};
     book.mono.forEach(function(m){ var a = [m[0], m[1], m[2], m[3]]; M.push(a); (By[a[0]] = By[a[0]] || []).push(a); });
     // буквы из титула Картари: рисунки лежат в данных книги
     var sym = document.createElement("div"); sym.className = "vr-sym"; document.body.appendChild(sym);
     (function load(k){ fetch(base+"letters.svg").then(function(r){ if(!r.ok) throw 0; return r.text(); }).then(function(t){ sym.innerHTML = t; }).catch(function(){ if(k < 3) setTimeout(function(){ load(k+1); }, 900); }); })(0);
-    function sheet(u){ return SHT[u] || (SHT[u] = new Promise(function(ok){ var i = new Image(); i.onload = function(){ var f = function(){ DONE.add(u); ok(); }; if(i.decode) i.decode().then(f, f); else f(); }; i.onerror = function(){ delete SHT[u]; ok(); }; i.src = u; })); }
+    function sheet(u){ return SHT[u] || (SHT[u] = new Promise(function(ok){ var i = new Image(); i.onload = function(){ var f = function(){ DONE.add(u); KEEP[u] = i; ok(); }; if(i.decode) i.decode().then(f, f); else f(); }; i.onerror = function(){ delete SHT[u]; ok(); }; i.src = u; })); }
     function pu(g){ return base+"mono/p"+g+".webp"; }
     function hu(g){ return base+"mono/h"+g+".webp"; }
     function bp(k){ return "background-position:"+(k%5*25)+"% "+((k/5|0)*50)+"%"; }
-    function sp(g, k){ return '<span class="s" style="background-image:url('+pu(g)+');'+bp(k)+'"></span>'; }
+    // знак в круге — картинкой с decoding="sync": фон Safari раскодирует после показа, и на первых кадрах листа круг стоял пустым
+    function big(u, k){ return '<span class="s"><img src="'+u+'" alt="" decoding="sync" draggable="false" style="left:'+(-(k%5)*100)+'%;top:'+(-(k/5|0)*100)+'%"></span>'; }
     function key(a){ return Array.from(new Set(a)).sort().join(""); }
     var OK = window.CSS && CSS.supports("transition-timing-function", SP) ? SP : "cubic-bezier(.3,1.2,.4,1)";
     function anim(e, f, o){ return S.calm() || !e || !e.animate ? null : e.animate(f, o); }
@@ -119,8 +120,7 @@
       function show(ready){
         if(id !== tk) return;
         var n = document.createElement("div"); n.className = "no";
-        n.innerHTML = m ? sp(m[1], m[2]) : '<div id="vr-hint">'+esc(hint)+'</div>';
-        if(ready) n.firstChild.style.backgroundImage = "url("+ready+")";
+        n.innerHTML = m ? big(ready || pu(m[1]), m[2]) : '<div id="vr-hint">'+esc(hint)+'</div>';
         n.setAttribute("data-k", tag);
         var old = [].slice.call(H.children); H.appendChild(n); H.classList.remove("sp"); void n.offsetWidth;
         requestAnimationFrame(function(){ n.classList.remove("no"); old.forEach(function(o){ o.classList.add("no"); clearTimeout(o.t); o.t = setTimeout(function(){ o.remove(); }, 420); }); });
@@ -203,6 +203,10 @@
     document.addEventListener("keydown", function(e){ if(I < 0) return; if(e.key === "Escape") close(); if(e.key === "ArrowRight") step(1); if(e.key === "ArrowLeft") step(-1); if(e.key === "Tab") e.preventDefault(); });
     window.addEventListener("hashchange", function(){ close(true); });
 
+    // обводка — только когда ходят клавишами: после пальца Safari рисовал её на крестике
+    ["pointerdown","touchstart","mousedown"].forEach(function(n){ window.addEventListener(n, function(){ R0.classList.remove("vr-kb"); }, {passive:true, capture:true}); });
+    window.addEventListener("keydown", function(e){ if(!e.metaKey && !e.ctrlKey && !e.altKey) R0.classList.add("vr-kb"); }, true);
+
     // вид: тёмный основной
     function theme(l){ R0.classList.toggle("vr-lt", l); $("#vr-th").setAttribute("aria-label", l ? U().dark : U().paper); try{ localStorage.setItem("ic-vr-light", l ? "1" : ""); }catch(e){} }
     function pill(){ var b = $(".u .on"), i = $(".u>i"); if(b && b.offsetWidth){ i.style.width = b.offsetWidth+"px"; i.style.transform = "translateX("+b.offsetLeft+"px)"; } }
@@ -226,12 +230,21 @@
     words(); theme(light); wheels();
     document.body.appendChild(B);
     var hot = false; window.addEventListener("touchstart", function(e){ hot = !!(e.target.closest && e.target.closest("#vr-dr,#vr-li,#vr-big")); }, {passive:true, capture:true});
+    function still(s, l){
+      var e = VM.cloneNode(true), d = [].slice.call(e.querySelectorAll(".d")), sc = e.querySelector("#vr-li .sc");
+      if(!VM.classList.contains("ls")) e.querySelector("#vr-g").textContent = "";
+      e.setAttribute("aria-hidden", "true"); e.inert = true;
+      return {el:e, set:function(){ d.forEach(function(x, i){ x.scrollTo({top:s[i] || keepS[i] || 0, behavior:"instant"}); }); sc.scrollTop = l; }};
+    }
     // узел стоит то на листе, который едет, то на странице
     function sit(box){
       var g = box && box.querySelector(".vr-mg"); if(!g) return;
       words(); if(VM.parentNode === g) return;
-      var s = D.map(function(d){ return d.scrollTop; }), l = $("#vr-li .sc").scrollTop;
-      g.appendChild(VM); hush(200);
+      var s = D.map(function(d){ return d.scrollTop; }), l = $("#vr-li .sc").scrollTop, was = VM.parentNode, c = null;
+      // лист ещё закрывает страницу: на нём остаётся неподвижная копия, иначе видна пустая бумага, пока лист не снят
+      if(was && was.isConnected && was.closest(".ic-kl-pane")) c = still(s, l);
+      g.textContent = ""; g.appendChild(VM); hush(200);
+      if(c){ was.appendChild(c.el); c.set(); }
       D.forEach(function(d, i){ d.scrollTo({top:s[i] || keepS[i] || 0, behavior:"instant"}); bend(d); });
       $("#vr-li .sc").scrollTop = l; pill();
     }

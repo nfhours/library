@@ -9,7 +9,7 @@
   // у iOS Safari он относится к записи истории, и новая запись снова «auto».
   function ensureManual(){ try{ if(history.scrollRestoration !== "manual") history.scrollRestoration = "manual"; }catch(e){} }
   ensureManual();
-  var APP_VER = "326";
+  var APP_VER = "327";
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*$/, "") : "./";
   var root = document.getElementById("iconologie");
@@ -4504,7 +4504,7 @@
   window.addEventListener("popstate", function(e){ camUA = !!e.hasUAVisualTransition; }, true);
   var camOwn = "";       // адрес, который листание поставило само: страница уже едет
   var camLeft = null;    // {h, y}: где оставлена страница, с которой ушло листание
-  function camNow(){ return root.querySelector(":scope > .ic-cam"); }
+  function camNow(){ return root.querySelector(":scope > .ic-cam,:scope > .ic-kl.vr-m"); }   // у экрана монограмм Веррьена класса ic-cam нет: без него уход с монограмм шёл общим путём, через пустую бумагу
   function camLeave(book, h){ var L = camKl(book); camAnch[calmHash(h)] = {v:L.view(), a:L.anchor()}; }
   function camPut(book, put){ camPodl(); calmSwap(put, true); camKl(book).settle(); camNudge(); }
   // На записи с iPhone новая страница осталась на прокрутке старой, хотя для скрипта уже стояла вверху: повторная команда «наверх» ничего не меняла и до экрана не дошла,

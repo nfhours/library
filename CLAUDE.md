@@ -2,6 +2,28 @@
 
 ## Метки отката
 
+### backup-before-verrien-pravki
+
+Состояние перед правками Веррьена после переноса (app.js v326): 240 французских, 234 английских и 67 русских названий, переходы к монограммам и от них без пустой бумаги, обводка крестика. Метка есть локально и в `origin`: `nfhours/library` = `98a974a7`, `nfhours/verrien` = `07c195d`. Код и названия откатываются независимо, новым коммитом; для кода версию поднять (в примере 328; если занята — следующую). Книга остаётся закрытой (`wip`).
+
+```sh
+# КОД (в клоне nfhours/library на ветке main)
+git fetch origin --tags
+git checkout backup-before-verrien-pravki -- app.js index.html listy.js verrien.js verrien.css tools/playwright-check/check_verrien.js tools/playwright-check/check_verrien_kadry.js
+git rm --quiet tools/playwright-check/check_verrien_nazvaniya.js
+sed -i '' 's/app.js?v=[0-9]*/app.js?v=328/' index.html
+sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "328"/' app.js
+git add app.js index.html listy.js verrien.js verrien.css tools && git commit -m "Откат кода к backup-before-verrien-pravki" && git push origin main
+
+# НАЗВАНИЯ (в клоне nfhours/verrien на ветке main)
+git fetch origin --tags
+git checkout backup-before-verrien-pravki -- entries.json
+git commit -m "Откат названий к backup-before-verrien-pravki" && git push origin main
+# и источники сборки: английские (в клоне nfhours/library) и комплект, иначе следующая сборка вернёт правку
+git checkout backup-before-verrien-pravki -- tools/verrien_en.json && git commit -m "Откат английских названий Веррьена" && git push origin main
+cp ~/Projects/knigi-novye/verrien/komplekt/podacha/entries-do-popravok.json ~/Projects/knigi-novye/verrien/komplekt/podacha/entries.json
+```
+
 ### backup-before-verrien-listy
 
 Состояние перед новым Веррьеном на `listy.js` (app.js v325, `= 490276ec`). Метка есть локально и в `origin`. Старая папка `books/verrien` не менялась: после отката книга снова читает её. Репозиторий `nfhours/verrien` можно оставить. Откат новым коммитом; версию поднять (в примере 327; если занята — следующую).

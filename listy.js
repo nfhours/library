@@ -496,7 +496,7 @@
       var prev = m, x = begin(), veil = add(x, node("ic-kl-veil")), el, mm, y = null, F = [], hero, r, still = o.still || H.still();
       var shown = !!prev && prev.isConnected;
       if((o.kind === "out" || o.kind === "list") && !o.to){
-        el = listCopy(o.t, o.g != null && virt(o.t) ? virt(o.t).y[o.g] : o.y, o.focus); add(x, el); mm = el.firstChild; y = listPlace(mm, o); mm.style.transform = "translateY("+(-y)+"px)";
+        el = listCopy(o.t, o.g != null && virt(o.t) ? virt(o.t).y[o.g] : o.y, o.focus); add(x, el); if(H.pane) H.pane(el, o.t); mm = el.firstChild; y = listPlace(mm, o); mm.style.transform = "translateY("+(-y)+"px)";
       } else {
         el = node("ic ic-kl-pane ic-kl-cov"); el.style.width = VW()+"px"; el.style.paddingTop = root.style.paddingTop; el.innerHTML = o.html; add(x, el); mm = el.firstChild;
         all("[data-anchor],[id]", el).forEach(function(e){ e.removeAttribute("data-anchor"); e.removeAttribute("id"); });
