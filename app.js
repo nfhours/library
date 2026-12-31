@@ -9,7 +9,7 @@
   // у iOS Safari он относится к записи истории, и новая запись снова «auto».
   function ensureManual(){ try{ if(history.scrollRestoration !== "manual") history.scrollRestoration = "manual"; }catch(e){} }
   ensureManual();
-  var APP_VER = "325";
+  var APP_VER = "326";
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*$/, "") : "./";
   var root = document.getElementById("iconologie");
@@ -388,6 +388,7 @@
       else if(b && b.meta){
         var it = p.id && b.byId[p.id], chap = b.chap, imgs = bookBase(b)+"img/";
         if(isRp2(b)) u = it ? [camImg(b, it.id)] : klItems(b, p.part || "one").slice(0,6).map(function(x){ return camImg(b, x.id, true); });
+        else if(isVer(b)) u = it ? [camImg(b, it.id)] : [];
         else if(isCam(b)) u = it ? [camImg(b, it.id)] : p.view === "part" ? camPart(b, p.part).slice(0,6).map(function(x){ return camImg(b, x.id, true); }) : [1,2,3,4].map(function(k){ return bookBase(b)+"kniga/titul"+k+".webp"; });
         else if(isSym(b)) u = it ? it.sheet ? it.sheet.map(function(i){ return camImg(b, i, true); }) : [camImg(b, it.id)] : p.view !== "part" ? [bookBase(b)+"kniga/titul.webp"] : p.part === "sheets" ? klItems(b, "sheets").slice(0,12).map(function(x){ return camImg(b, x.id, true); }) : p.part === "all" ? b.meta.themes.slice(0,6).map(function(k){ return symWall(b, k); }) : klItems(b, p.part).slice(0,6).map(function(x){ return camImg(b, x.id, true); });
         else if(it && isAlc(b)) u = ((b.alc && b.alc.pages[it.id]) || []).slice(0,1).map(function(g){ return alcHeavy(b)+(b.alc.fit && b.alc.fit[g[0]] ? "plates/" : "pages/")+g[0]+".webp"; });
@@ -1564,6 +1565,7 @@
       var book = {slug:slug, meta:meta, items:items, byId:byId, dir:dataDir,
         ornaments:groupOrnaments(ornList, ornSlug),
         engravings:groupEngravings(engRes, ornSlug)};
+      if(data.mono) book.mono = data.mono;   // Веррьен: знаки алфавитов (буквы, лист, место на листе, страница)
       if(res[4]){ book.engPg = {}; res[4].forEach(function(e){ book.engPg[e.file] = R3_MISPRINT[e.scan] || e.printed; }); }   // страница, на которой напечатана гравюра (engPage)
       books[slug] = book;
       finishProgress();
@@ -1717,6 +1719,7 @@
     if(slug==="grosson" && rest[0]==="finds") return {slug:slug, view:"finds", find:rest[1]};
     if(slug==="camerarius" && CAM_P.indexOf(rest[0]) >= 0) return {slug:slug, view:"part", part:rest[0]};
     if(slug==="ripa-proba" && RP2_P.indexOf(rest[0]) >= 0) return {slug:slug, view:"part", part:rest[0]};
+    if(slug==="verrien" && /^(e[1-6]?|a|g)$/.test(rest[0])) return {slug:slug, view:"part", part:rest[0]};
     if(slug==="symbola1705" && rest[0]==="sheets" && rest[1]) return {slug:slug, id:"sheets/"+rest[1]};   // открытый лист: #/symbola1705/sheets/7-12
     if(slug==="symbola1705" && SYM_P.indexOf(rest[0]) >= 0) return {slug:slug, view:"part", part:rest[0]};
     if(rest[0]==="about") return {slug:slug, view:"about"};
@@ -1750,6 +1753,7 @@
     if(activeSheetClose){ activeSheetClose(); }
     if(sv) sv.close();
     var p = parseHash(), gen = renderGen;
+    document.documentElement.classList.toggle("vr-on", p.slug === "verrien");
     renderBackBarBrand(!p.slug && !p.motifs);
     // .back-bar-fixed/.ic-booktabs-fixed (index.html/app.css) — фикс
     // мигания sticky при частых программных scrollTo в жесте по рейлу букв
@@ -1877,14 +1881,14 @@
       if(p.view === "names" && b.meta.names && !namesCache[b.slug]) return function(cb){ loadNames(b, function(){ cb(); }); };
       if(p.view === "preface" && isAud(b) && !b.pref) return function(cb){ loadAudPreface(b, function(){ cb(); }); };
       if(p.view === "finds" && isGro(b) && !b.finds) return function(cb){ loadGroFinds(b, function(){ cb(); }); };
-      if(isKl(b) && !window.Listy && !camLibBad) return camLib;
+      if(isKl(b) && !klReady(b)) return function(cb){ klLib(b, cb); };
       if(isCam(b) && p.id && b.byId[p.id] && !camTextOf(b, b.byId[p.id].part)) return function(cb){ camLoadText(b, b.byId[p.id].part, function(){ cb(); }); };
     }
     if(b === "error" || (b && !(isAlc(b) && !b.alc) && !needCh(b))) return null;
     return function(cb){
       openBook(p.slug, {silent:true}, function(bk){
         if(!bk){ delete books[p.slug]; cb(); return; }   // не загрузилась: route() попробует ещё раз и покажет ошибку
-        if(isAlc(bk) && !bk.alc) alcLoad(bk, cb); else if(p.view === "finds" && isGro(bk) && !bk.finds) loadGroFinds(bk, function(){ cb(); }); else if(isKl(bk)) camLib(cb); else if(needCh(bk)) loadChapters(bk, function(){ cb(); }); else cb();
+        if(isAlc(bk) && !bk.alc) alcLoad(bk, cb); else if(p.view === "finds" && isGro(bk) && !bk.finds) loadGroFinds(bk, function(){ cb(); }); else if(isKl(bk)) klLib(bk, cb); else if(needCh(bk)) loadChapters(bk, function(){ cb(); }); else cb();
       });
     };
   }
@@ -3145,7 +3149,8 @@
   function isCam(book){ return !!book && book.slug==="camerarius"; }
   function isSym(book){ return !!book && book.slug==="symbola1705"; }
   function isRp2(book){ return !!book && book.slug==="ripa-proba"; }   // закрытая проба: Рипа 1677 на listy.js
-  function isKl(book){ return isCam(book) || isSym(book) || isRp2(book); }   // книги на модуле listy.js
+  function isVer(book){ return !!book && book.slug==="verrien"; }
+  function isKl(book){ return isCam(book) || isSym(book) || isRp2(book) || isVer(book); }   // книги на модуле listy.js
   var RIPA_CTX = {ripa:1};
   // «Найти статью» в новом виде — только названия (RU/EN/FR и оригинальное французское заглавие); предметы и текст ищет лупа
   function ripaFindKey(it){
@@ -4014,14 +4019,14 @@
      Вкладки, ряд групп, листание, рамки, список и плитка, конец части — общий модуль listy.js с настройками книги (camBook; _docs/shablon-knigi.md).
      Здесь — данные, страница «Книга», эмблема с кнопкой листания и связь модуля с адресом страницы. Классы ic-cam-*; чужих книг код не касается. */
   var CAM_P = ["plants","animals","birds","fish"];
-  function camUi(book){ if(isRp2(book)) return RP2_UI[state.lang] || RP2_UI.ru; var u = book.meta.ui; return u[state.lang] || u.ru; }
+  function camUi(book){ if(isVer(book)) return {}; if(isRp2(book)) return RP2_UI[state.lang] || RP2_UI.ru; var u = book.meta.ui; return u[state.lang] || u.ru; }
   // группы части (book.json, groups); порядок эмблем везде один: по группам — в списке, листании и счётчике
   function camGroups(book, part){ var G = book.meta.groups && book.meta.groups[part]; return G || [{n:null, ids:book.items.filter(function(x){ return x.part === part; }).map(function(x){ return x.id; })}]; }
   function camPart(book, part){
     if(!book.camL) book.camL = {};
     return book.camL[part] || (book.camL[part] = [].concat.apply([], camGroups(book, part).map(function(g){ return g.ids.map(function(id){ return book.byId[id]; }); })));
   }
-  function camImg(book, id, small){ if(isRp2(book)){ var pi = (book.byId[id].img||[])[0]; return !pi ? BLANK : small ? BASE+"books/ripa-proba/thumb/"+pi : bookBase(book)+"img/"+pi.replace(/\.webp$/, "_display.webp"); } var m = book.meta && book.meta.imgV, v = small ? book.meta && book.meta.thumbV : m && m[id]; return bookBase(book)+(small ? "thumb/" : "img/")+id+".webp"+(v ? "?v="+v : ""); }   // imgV, thumbV: пересобранные после выкладки (старые не должны остаться в кеше)
+  function camImg(book, id, small){ if(isVer(book) && book.byId[id].kind === "g") small = false; if(isRp2(book)){ var pi = (book.byId[id].img||[])[0]; return !pi ? BLANK : small ? BASE+"books/ripa-proba/thumb/"+pi : bookBase(book)+"img/"+pi.replace(/\.webp$/, "_display.webp"); } var m = book.meta && book.meta.imgV, v = small ? book.meta && book.meta.thumbV : m && m[id]; return bookBase(book)+(small ? "thumb/" : "img/")+id+".webp"+(v ? "?v="+v : ""); }   // imgV, thumbV: пересобранные после выкладки (старые не должны остаться в кеше)
   function camTabHref(book, part){ return part ? hrefFor(book, part) : coverHref(book); }
   function camTextOf(book, part){ return book.camT && book.camT[state.lang+"-"+part]; }
   function camLoadText(book, part, cb){
@@ -4044,10 +4049,24 @@
     (function load(k){ var x = document.createElement("script"); x.src = BASE+"listy.js?v="+APP_VER+(k ? "&"+k : ""); x.onload = one; x.onerror = function(){ if(k < 2) setTimeout(function(){ load(k+1); }, 800); else one(); }; document.head.appendChild(x); })(0);
   }
   if(/^#\/(camerarius|symbola1705|ripa-proba)/.test(location.hash)) camLib();
+  // Веррьену сверх модуля нужны свои verrien.js и verrien.css (экран монограмм и настройки книги)
+  var verQ = null, verBad = false;
+  function klReady(book){ return (window.Listy || camLibBad) && (!isVer(book) || window.Verrien || verBad); }
+  function klLib(book, cb){
+    if(!isVer(book)){ camLib(cb); return; }
+    camLib(function(){
+      if(window.Verrien || verBad){ if(cb) cb(); return; }
+      if(verQ){ if(cb) verQ.push(cb); return; }
+      verQ = cb ? [cb] : []; var left = 2;
+      function one(){ if(--left) return; var q = verQ; verQ = null; if(window.Verrien) window.Verrien.init({lang:function(){ return state.lang; }, esc:esc, calm:calmStill}); else verBad = true; q.forEach(function(f){ f(); }); }
+      var l = document.createElement("link"); l.rel = "stylesheet"; l.href = BASE+"verrien.css?v="+APP_VER; l.onload = l.onerror = one; document.head.appendChild(l);
+      (function load(k){ var x = document.createElement("script"); x.src = BASE+"verrien.js?v="+APP_VER+(k ? "&"+k : ""); x.onload = one; x.onerror = function(){ if(k < 2) setTimeout(function(){ load(k+1); }, 800); else one(); }; document.head.appendChild(x); })(0);
+    });
+  }
   // настройки книги для модуля
   function camKl(book){
     if(book.kl) return book.kl;
-    return book.kl = window.Listy(isRp2(book) ? rp2Kl(book) : isSym(book) ? symKl(book) : {
+    return book.kl = window.Listy(isVer(book) ? verKl(book) : isRp2(book) ? rp2Kl(book) : isSym(book) ? symKl(book) : {
       name:"camerarius", cap:"light", air:1, nb:false, even:true, viewKey:"ic-cam-view",
       frame:1, end:3,        // вид рамки 1–5 (у «Книги» свой, camBook), вид конца части 1–6 (_docs/shablon-knigi.md)
       colors:{bar:"#16130f", row:"#3f382d", mark:"#2c261d", paper:"#ebe7dc", line:"#a2967d", corner:"#8f8268", motto:"#7c2a1e"},
@@ -4059,6 +4078,44 @@
       host:camHost(book)
     });
   }
+  /* ---------- Веррьен (#/verrien): монограммы · эмблемы по темам · аллегории · гербы. Данные — nfhours/verrien, сборка tools/build_verrien.py.
+     Разметка, слова и экран монограмм — verrien.js; здесь только связь с сайтом. ---------- */
+  function verKl(book){
+    var V = window.Verrien, h = camHost(book), placed = h.placed, busy = h.busy;
+    function href(x){ return x ? hrefFor(book, x) : coverHref(book); }
+    function sit(el){ if(el && el.querySelector && el.querySelector(".vr-mg")) V.mono(book).sit(el); }
+    h.placed = function(first){ placed(first); var p = root.querySelector(":scope > .ic-kl.vr-m"); if(p){ verHead(); sit(p); } };
+    h.pane = function(el, t){ if(t === "") sit(el); };
+    h.seat = function(m){ if(m && m.classList.contains("vr-m")) sit(m); };
+    h.busy = function(){ return busy() || (V.has() && V.mono(book).busy()); };
+    return {
+      name:"verrien", viewKey:"ic-vr-view", frame:1, end:6, air:1, nb:false, even:true, lazy:true, cap:"light", thumbSize:420,
+      colors:{bar:"#16130f", row:"#3f382d", mark:"#2c261d", paper:"#ebe7dc", line:"#a2967d", corner:"#8f8268", motto:"#7c2a1e"},
+      thumb:function(id){ return camImg(book, id, true); }, data:function(){ return V.data(book, href); },
+      leafCls:"ic-cam-item", leafHero:".ic-cam-hw", leafImg:function(id){ return camImg(book, id); }, article:function(id){ return verArticle(book, id); },
+      menu:V.menu, host:h
+    };
+  }
+  // высота шапки: экран монограмм занимает всё под ней
+  // меряется не только сразу: шапка дособирается после разметки (вордмарк, переключатель языка, шрифт)
+  var verRO = null, verSt = null;
+  function verHead(){
+    var st = root.querySelector(":scope > .ic-stack"); if(!st) return;
+    function put(){ if(st.isConnected && st.offsetHeight) document.documentElement.style.setProperty("--hh", st.offsetHeight+"px"); }
+    put();
+    if(window.ResizeObserver && st !== verSt){ if(verRO) verRO.disconnect(); verSt = st; verRO = new ResizeObserver(function(){ requestAnimationFrame(put); }); verRO.observe(st); }
+  }
+  window.addEventListener("resize", function(){ if(document.documentElement.classList.contains("vr-on")) verHead(); });
+  function verArticle(book, id){
+    var it = book.byId[id], big = camImg(book, id), ok = camPreL.some(function(k){ return k.gsrc === big && imgDone(k); });
+    return window.Verrien.article(book, it, {src:big, ready:ok, thumb:!ok && camKl(book).loaded(id) ? camImg(book, id, true) : "", top:'<div class="ic-top-row">'+langSwitch()+'</div>'});
+  }
+  // старые адреса (#/verrien/plates, /plate/7, /search, знаки алфавитов) — на ближайшее новое место, пустых страниц нет
+  function verOld(book, p){
+    var x = p.view === "plates" ? "e" : p.view === "plate" ? (book.meta.oldPlates || {})[p.plateNum] : "";
+    return x ? hrefFor(book, x) : coverHref(book);
+  }
+
   /* ---------- Проба: Рипа 1677 на listy.js (#/ripa-proba, нигде не показана). Данные — books/iconologie, только чтение; миниатюры — books/ripa-proba/thumb ----------
      Книга · Часть первая (по буквам) · Часть вторая (по группам) · Мотивы. Тексты берутся из данных книги и надписей сайта целиком. */
   var RP2_P = ["one","two","motifs"], BLANK = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7";
@@ -4179,13 +4236,14 @@
   // в «Необычном», поэтому вкладка — та, из которой вошли (history.state.camFrom), а по прямой ссылке — тема
   function klPart(book, it){
     if(isRp2(book)) return RP2_P[it.part-1];
+    if(isVer(book)) return it.kind === "e" ? "e"+(it.g || "") : it.kind;
     if(!isSym(book)) return it.part;
     if(it.sheet) return "sheets";
     var s = camSrc(), p = s && s.h && parseHash(s.h);
     if(p && p.slug === book.slug && p.id && book.byId[p.id] && book.byId[p.id].sheet) return "sheets";   // вошли из открытого листа
     return p && p.slug === book.slug && p.view === "part" && klItems(book, p.part).indexOf(it) >= 0 ? p.part : symData(book).theme[it.id];
   }
-  function klItems(book, part){ if(isRp2(book)) return book.items.filter(function(x){ return RP2_P[x.part-1] === part; }); return isSym(book) ? symData(book).list[part] || [] : camPart(book, part); }
+  function klItems(book, part){ if(isVer(book)) return window.Verrien.part(book, part); if(isRp2(book)) return book.items.filter(function(x){ return RP2_P[x.part-1] === part; }); return isSym(book) ? symData(book).list[part] || [] : camPart(book, part); }
 
   /* ---------- «Символы и емблемата», 1705 (symbola1705, данные — nfhours/symbola1705, сборка tools/build_symbola1705.py) ----------
      Книга (#/symbola1705) · Необычное (/odd) · Гравюры (/all — стена из десяти тем, тема — /love, /plant…) · Листы (/sheets), гравюра — /0588.
@@ -4255,11 +4313,12 @@
 
   function renderCamRoute(book, p){
     var gen = renderGen, keepPos = (langKeep && langKeep.hash === location.hash) ? langKeep : null; camCur = book; if(isSym(book)) symData(book);
-    if(!window.Listy){ camLib(function(){ if(gen !== renderGen) return; if(window.Listy) route(); else root.innerHTML = '<div class="ic-wrap"><p class="ic-empty">'+esc(t("loadError"))+'</p></div>'; }); return; }
+    if(!klReady(book) || camLibBad || verBad && isVer(book)){ klLib(book, function(){ if(gen !== renderGen) return; if(window.Listy && (!isVer(book) || window.Verrien)) route(); else root.innerHTML = '<div class="ic-wrap"><p class="ic-empty">'+esc(t("loadError"))+'</p></div>'; }); return; }
     var mf = p.id && motFromParse();
     if(isRp2(book) && !MOT.ready){ motLoad(function(){ if(gen === renderGen) route(); }); return; }
     if(mf && !MOT.ready){ motLoad(function(){ if(gen === renderGen) route(); }); return; }
     if(mf && motSelect(mf.param).sel.some(motNotReady)){ motEnsure(motSelect(mf.param).sel, gen, function(){ if(gen === renderGen) route(); }); return; }
+    if(isVer(book) && (p.view ? p.view !== "part" : p.id && !book.byId[p.id])){ location.replace(verOld(book, p)); return; }
     if(p.view === "part") renderCamTab(book, p.part, gen, keepPos);
     else if(p.id && book.byId[p.id]) renderCamItem(book, book.byId[p.id], gen, keepPos);
     else if(p.view || p.id){ location.replace(coverHref(book)); return; }
@@ -4307,7 +4366,7 @@
     L.settle();   // «назад» ставит место ещё раз после замены (calmSwap), тогда settle повторит camPut
     camWarm(book, part);
   }
-  function camWarm(book, part){ if(isRp2(book)) return; if(isSym(book)){ symWarm(book); return; } if(!part || book.camWarm) return; var gen = renderGen; book.camWarm = 1; setTimeout(function(){ book.camWarm = 0; if(gen === renderGen) camLoadText(book, part, function(){}); }, 1200); }   // полный текст части — заранее, когда список уже показан
+  function camWarm(book, part){ if(isRp2(book) || isVer(book)) return; if(isSym(book)){ symWarm(book); return; } if(!part || book.camWarm) return; var gen = renderGen; book.camWarm = 1; setTimeout(function(){ book.camWarm = 0; if(gen === renderGen) camLoadText(book, part, function(){}); }, 1200); }   // полный текст части — заранее, когда список уже показан
   // Подложку под меню (#ic-podl) ведёт браузер по прокрутке; когда страницу крутит скрипт, WebKit на несколько кадров роняет её на страницу (HANDOFF, «Подложка под меню»).
   // На это время её не видно (app.css, .ic-cam-jump); общий код не тронут.
   var camPodlT = 0;
@@ -4458,8 +4517,8 @@
   }
   var navigateAll = navigate;
   navigate = function(back, animate){
-    var p = parseHash(), b = p.slug && books[p.slug], from = camNow(), own = isKl(b) && b.meta && window.Listy && from && camCur === b && (p.view === "part" || p.id && b.byId[p.id] || !p.view && !p.id);
-    if(p.slug === "camerarius" || p.slug === "symbola1705" || p.slug === "ripa-proba") camLib();
+    var p = parseHash(), b = p.slug && books[p.slug], from = camNow(), own = isKl(b) && b.meta && klReady(b) && window.Listy && from && camCur === b && (p.view === "part" || p.id && b.byId[p.id] || !p.view && !p.id);
+    if(p.slug === "camerarius" || p.slug === "symbola1705" || p.slug === "ripa-proba") camLib(); else if(p.slug === "verrien") klLib({slug:p.slug});
     var ua = camUA; camUA = false;
     if(!own){ if(from && window.Listy){ var k0 = camKl(camCur); if(!k0.isLeaf()) camLeave(camCur, cameFromHash); k0.exit(); } camOwn = ""; camLeft = null; camGroup = null; navigateAll(back, animate); return; }
     var L = camKl(b), h = cameFromHash, was = parseHash(h), wasIt = was.id && b.byId[was.id], sh = isSym(b) && back && wasIt && !wasIt.sheet && L.isLeaf() && L.tab() === "sheets" ? symData(b).plateOf[wasIt.id] : null;
@@ -4473,7 +4532,7 @@
     camLeft = null; camOwn = "";
     var y1 = namesUi.pos[h], y0;
     if(p.view !== "part") camFocus = "";
-    else if(back && wasIt && (isSym(b) ? L.isLeaf() && L.tab() : isRp2(b) ? klPart(b, wasIt) : wasIt.part) === p.part) camFocus = sh ? sh.id : wasIt.id;   // «назад» браузера — как «К списку»
+    else if(back && wasIt && (isSym(b) ? L.isLeaf() && L.tab() : isRp2(b) || isVer(b) ? klPart(b, wasIt) : wasIt.part) === p.part) camFocus = sh ? sh.id : wasIt.id;   // «назад» браузера — как «К списку»
     if(p.id){ camSrcSet(camMove && camMove.hash === location.hash ? camMove.src : back || wasIt && !(wasIt.sheet && !b.byId[p.id].sheet) ? null : {k:was.view === "part" || wasIt ? "list" : "book", h:h, y:y1 || 0}); camMove = null; }
     navSeq++; y0 = namesUi.pos[location.hash];
     backTo = back && y0 != null ? {hash:calmHash(location.hash), y:y0} : null;

@@ -26,7 +26,10 @@
 
     // ---------- данные ----------
     function data(){ if(key !== H.key()){ key = H.key(); D = C.data(); D.by = {}; D.tabs.forEach(function(t, i){ t.i = i; D.by[t.id] = t; if(t.plates) plates_(t); if(t.wall) t.groups = [{name:t.label, bare:true, html:wall(t)}]; }); } return D; }
-    function navT(t){ return D.by[t].under || t; }                                          // вкладка в шапке: у темы это вкладка со стеной
+    function navT(t){ return D.by[t].under || D.by[t].fam || t; }
+    function kin(t){ var f = D.by[t].fam; return f ? D.tabs.filter(function(x){ return x.fam === f; }) : null; }
+    function O(t){ var K = kin(t || tab); return K ? K.indexOf(D.by[t || tab]) : 0; }
+    function rows(t){ return kin(t) || names(t); }                                          // вкладка в шапке: у темы это вкладка со стеной
     function vw(t){ return D.by[t].view || view; }                                          // у вкладки может быть один вид, без переключателя
     function names(t){ return D.by[t].groups; }
     function listed(t){ return !!D.by[t].groups[0].items; }
@@ -83,9 +86,13 @@
     function rowSel(i){ return '.ic-kl-row[data-id="'+i+'"],.ic-kl-pc[data-id="'+i+'"]'; }
     function group(g, k, cap, sh){
       if(sh) return '<fieldset role="group" class="ic-kl-sec" data-g="'+k+'" data-anchor="g'+k+'" data-sh style="min-height:'+sh+'px"><legend><h2>'+esc(g.title || g.name)+'</h2></legend><div class="ic-kl-rows"></div></fieldset>';
-      var b = g.items ? '<div class="ic-kl-rows">'+(cap ? g.items.slice(0, cap) : g.items).map(row).join("")+'</div>' : g.html;
+      if(g.subs) return subs_(g, k, cap); var b = g.items ? '<div class="ic-kl-rows">'+(cap ? g.items.slice(0, cap) : g.items).map(row).join("")+'</div>' : g.html;
       if(g.bare) return '<section class="ic-kl-sec ic-kl-bare" data-g="'+k+'">'+b+'</section>';
       return '<fieldset role="group" class="ic-kl-sec" data-g="'+k+'" data-anchor="g'+k+'"><legend><h2>'+esc(g.title || g.name)+'</h2></legend>'+b+'</fieldset>';
+    }
+    function subs_(g, k, cap){
+      var left = cap || 1e9; return '<section class="ic-kl-sec ic-kl-bare ic-kl-big" data-g="'+k+'">'+(g.solo ? "" : '<h2 data-anchor="g'+k+'">'+esc(g.title || g.name)+'</h2><p class="ic-kl-lead">'+esc(g.lead||"")+'</p>')+g.subs.map(function(s){
+        if(left <= 0) return ""; var l = s.items.slice(0, left); left -= l.length; return '<fieldset role="group" class="ic-kl-sec ic-kl-sub"><legend><h2>'+esc(s.name)+'</h2></legend><div class="ic-kl-rows">'+l.map(row).join("")+'</div></fieldset>'; }).join("")+'</section>';
     }
     function head(t){
       var T = D.by[t]; if(!listed(t)) return "";
@@ -94,7 +101,7 @@
     }
     function pic(e, cls){ return '<img class="'+cls+'" src="'+esc(e.src)+'" width="'+e.w+'" height="'+e.h+'" alt="'+esc(e.alt||"")+'" decoding="sync">'; }
     function fin(t){
-      var T = D.by[t], e = T.end, n = D.tabs[T.i+1], v = end(t), h = "";
+      var T = D.by[t], e = T.end, n = D.tabs[T.i+1], v = end(t), h = ""; if(T.nofin) return "";
       if(v === 6){ if(!n) return ""; h = '<a class="ic-kl-next" href="'+esc(n.href)+'">'+(n.end && n.end.src ? pic({src:n.end.src, w:n.end.w, h:n.end.h}, "") : "")+'<span><small>'+esc(D.next)+'</small>'+esc(n.title || n.label)+'</span></a>'; }
       else if(v === 4 || e && e.wide && v !== 1){ var o = e && e.wide ? e : D.pattern; if(o) h = pic(o, "ic-kl-wide"); }
       else if(e && v !== 1) h = pic(e, "ic-kl-med")+(v === 3 && e.text ? '<p>'+esc(D.q[0]+e.text+D.q[1])+'</p>' : "");
@@ -119,7 +126,7 @@
     function TOP(){ var s = stack(); return s ? s.offsetHeight + (W.el ? W.el.offsetHeight - 1 : 0) : 0; }   // низ ряда: край на 1px заходит под вкладки
     function shell(){
       return '<div class="ic-stack ic-kl-stack" id="ic-stack" style="'+esc(vars())+'"><nav class="ic-booktabs ic-kl-nav" id="ic-booktabs" aria-label="'+esc(D.navLabel)+'"><div class="ic-bt-tabs"><i class="ic-kl-pl"></i>'+
-        D.tabs.filter(function(t){ return !t.under; }).map(function(t){ return '<a href="'+esc(t.href)+'" data-t="'+esc(t.id)+'" draggable="false"><span class="ic-bt-label">'+esc(t.label)+'</span></a>'; }).join("")+
+        D.tabs.filter(function(t){ return !t.under && (!t.fam || t.fam === t.id); }).map(function(t){ return '<a href="'+esc(t.href)+'" data-t="'+esc(t.id)+'" draggable="false"><span class="ic-bt-label">'+esc(t.top || t.label)+'</span></a>'; }).join("")+
         '</div></nav><nav class="ic-kl-gr ic-kl-off" aria-label="'+esc(D.rowLabel)+'"><div class="ic-kl-gin"><div class="ic-kl-grs"></div><div class="ic-kl-lens" aria-hidden="true"><div class="ic-kl-grs"></div></div></div></nav></div><div id="ic-rb-dim"></div>';
     }
     // подложка едет к выбранному сразу, в момент нажатия
@@ -137,12 +144,12 @@
     function rowShow(on){ if(!W.el) return; W.el.classList.toggle("ic-kl-off", !on); stack().classList.toggle("ic-kl-gron", on); }
     // новые слова в ряду: d — откуда приезжают, 0 — сразу
     function mark(t, d, now){
-      var k = key+"|"+t, fresh = W.k !== k; tab = t; navOn(t, now); rowShow(!D.by[t].wall);
+      var k = key+"|"+(D.by[t].fam || t), fresh = W.k !== k; tab = t; navOn(t, now); rowShow(!D.by[t].wall && !D.by[t].norow);
       if(fresh){
         W.k = k; stopRow(); clearTimeout(rest); W.drag = null;
-        W.trk.innerHTML = names(t).map(function(g, i){ return '<button type="button" data-g="'+i+'">'+esc(g.name)+'</button>'; }).join("");
-        W.tr2.innerHTML = names(t).map(function(g){ return '<span>'+esc(g.name)+'</span>'; }).join("");
-        size(); W.near = -1; put(W.c[0]);
+        W.trk.innerHTML = rows(t).map(function(g, i){ return '<button type="button" data-g="'+i+'">'+esc(g.name)+'</button>'; }).join("");
+        W.tr2.innerHTML = rows(t).map(function(g){ return '<span>'+esc(g.name)+'</span>'; }).join("");
+        size(); W.near = -1; put(W.c[O(t)]);
         if(d && !now && !H.still()){ halt(W.inn); W.inn.animate({opacity:[0,1], translate:[d*46+"px 0", "0 0"]}, {duration:380, easing:EASE}); }   // обёртка шириной в экран, не длинная лента
       }
     }
@@ -154,7 +161,7 @@
       nav.addEventListener("touchcancel", function(){ s = null; }, {passive:true});
       nav.addEventListener("touchend", function(e){ var q = s; s = null; if(!q || e.touches.length || performance.now()-q.at > 600 || !e.cancelable) return; e.preventDefault(); press(q.a.getAttribute("data-t")); });
       nav.addEventListener("click", function(e){ var a = e.target.closest("a"); if(!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return; e.preventDefault(); press(a.getAttribute("data-t")); });
-      if(window.ResizeObserver){ var ro = new ResizeObserver(function(){ if(!nav.isConnected){ ro.disconnect(); return; } pill(box, box.querySelector("a.on"), true); if(rowOn() && !fl && !G && (left() !== W.l || right() !== W.r)){ size(); put(W.c[here()]); } }); all("a", box).forEach(function(a){ ro.observe(a); }); }   // шрифт и стили пришли позже, поворот экрана
+      if(window.ResizeObserver){ var ro = new ResizeObserver(function(){ if(!nav.isConnected){ ro.disconnect(); return; } pill(box, box.querySelector("a.on"), true); if(rowOn() && !fl && !G && (left() !== W.l || right() !== W.r)){ size(); put(W.c[O() + here()]); } }); all("a", box).forEach(function(a){ ro.observe(a); }); }   // шрифт и стили пришли позже, поворот экрана
     }
 
     // ---------- ряд групп ----------
@@ -201,7 +208,7 @@
         W.drag = {id:e.pointerId, x0:e.clientX, s:W.s, on:false, px:e.clientX, pt:e.timeStamp, v:0, k:b && !W.fling ? +b.getAttribute("data-g") : -1}; if(W.fling) stopRow();
       });
       el.addEventListener("click", function(e){ var b = e.target.closest("button"); if(b && performance.now() - W.skip > 700) jump(+b.getAttribute("data-g")); });   // клавиатура и помощники чтения; палец и мышь — по pointerup
-      if(window.ResizeObserver){ var ro = new ResizeObserver(function(){ if(W.el !== el || !el.isConnected){ ro.disconnect(); return; } if(!rowOn()) return; requestAnimationFrame(function(){ if(W.el !== el || !rowOn()) return; if(fl || G || W.drag){ W.late = true; return; } var f = W.full; size(); if(W.full !== f) put(W.c[here()]); }); }); ro.observe(W.trk); }   // late: шрифт пришёл во время движения — мерка сразу после него (idle)
+      if(window.ResizeObserver){ var ro = new ResizeObserver(function(){ if(W.el !== el || !el.isConnected){ ro.disconnect(); return; } if(!rowOn()) return; requestAnimationFrame(function(){ if(W.el !== el || !rowOn()) return; if(fl || G || W.drag){ W.late = true; return; } var f = W.full; size(); if(W.full !== f) put(W.c[O() + here()]); }); }); ro.observe(W.trk); }   // late: шрифт пришёл во время движения — мерка сразу после него (idle)
       // Safari, бывает, не присылает pointerup, если палец с ряда ушёл в прокрутку страницы: ряд считал, что палец всё ещё на нём, и стоял. Конец касания проверяется и по touch-событиям
       ["touchend","touchcancel"].forEach(function(n){ el.addEventListener(n, function(e){ var g = W.drag; if(g && !held(e)) setTimeout(function(){ if(W.drag === g) rowUp({pointerId:g.id, type:"pointercancel", timeStamp:g.pt + 1e3}); }, 60); }, {passive:true}); });
     }
@@ -229,7 +236,7 @@
     // ---------- место на странице ----------
     function on(){ return !!m && m.isConnected && !leaf && !!W.el; }
     function rowOn(){ return !!m && m.isConnected && !!W.el && (!leaf || !!art); }
-    function heads(e){ var w = e.querySelector(".ic-kl-pw"), s = w && +w.getAttribute("data-step"); if(!w) return all(".ic-kl-sec", e); return [].filter.call(w.children, function(x, i){ return i % s === 0; }); }
+    function heads(e){ var w = e.querySelector(".ic-kl-pw"), s = w && +w.getAttribute("data-step"); if(!w) return all(".ic-kl-sec:not(.ic-kl-sub)", e); return [].filter.call(w.children, function(x, i){ return i % s === 0; }); }
     // длинное название: чуть меньше буквы именно у него; если и так тесно — две строки
     function fitNames(r){
       var h = all("legend h2", r); h.forEach(function(e){ e.style.fontSize = ""; e.classList.remove("ic-kl-two"); });
@@ -286,12 +293,12 @@
     function to(y, soft){ var e = document.documentElement; H.scroll(y, soft); aim = soft ? {y:Math.min(y, e.scrollHeight - window.innerHeight), t:performance.now() + 1500} : {y:window.scrollY, t:0}; }
     function unlock(){ if(lock < 0) return; var d = Math.abs(window.scrollY - aim.y); if(d <= 1) aim.t = 0; else if(d > 6 && performance.now() > aim.t) lock = -1; }
     var fedAt = 0;
-    function here(){ return lock >= 0 ? lock : clamp(W.near, 0, W.n-1); }   // группа, от которой листаем, — та, что выделена
+    function here(){ return lock >= 0 ? lock : clamp(W.near - O(), 0, names(tab).length-1); }   // группа, от которой листаем, — та, что выделена
     window.addEventListener("scroll", function(){
       if(!on()) return; if(m.klH && hs.length) hydrate(); if(m.klW) wallPics(); if(cover && Math.abs(window.scrollY - cover.y) > 1 && !cover.hush) uncover();
       if(!hs.length || fl || G) return; unlock(); if(W.drag && W.drag.on) return; clearTimeout(rest);
-      rest = setTimeout(function(){ if(!on() || fl || G) return; if(lock < 0 && !W.drag && !W.fling) go(W.c[Math.round(place())]); feed(8); idle(); }, 170);
-      if(lock < 0) go(at(place())); if(C.lazy && performance.now() - fedAt > 120){ fedAt = performance.now(); feed(8); }
+      rest = setTimeout(function(){ if(!on() || fl || G) return; if(lock < 0 && !W.drag && !W.fling) go(W.c[O() + Math.round(place())]); feed(8); idle(); }, 170);
+      if(lock < 0) go(at(O() + place())); if(C.lazy && performance.now() - fedAt > 120){ fedAt = performance.now(); feed(8); }
     }, {passive:true});
     ["touchmove","wheel","keydown"].forEach(function(n){ window.addEventListener(n, function(e){ if(!fl && !G && !(e.target && e.target.closest && e.target.closest(".ic-stack"))) lock = -1; }, {passive:true}); });
 
@@ -364,19 +371,19 @@
           .then(function(){ return new Promise(function(r){ requestAnimationFrame(function(){ requestAnimationFrame(r); }); }); });
       }
       if(D.by[t].wall) p.el.firstChild.style.transform = "translateY("+(-wallY)+"px)";
-      shift(p, d*wide()); return p;
+      shift(p, d*wide()); if(H.pane) H.pane(p.el, t); return p;
     }
     function drop(keep){ for(var i in P) if((!keep || keep.indexOf(i) < 0) && P[i] !== cover){ P[i].el.remove(); delete P[i]; } }
     // соседние листы собираются, когда всё стоит
     function idle(){
       clearTimeout(idleT); idleT = setTimeout(function(){
-        if(!on() || fl || G || cover || document.readyState === "loading") return; if(W.late && !W.drag){ W.late = false; size(); put(W.c[here()]); }
+        if(!on() || fl || G || cover || document.readyState === "loading") return; if(W.late && !W.drag){ W.late = false; size(); put(W.c[O() + here()]); }
         var k = here(), a = [-1, 1].map(function(d){ return [near(tab, k, d), d]; }).filter(function(x){ return x[0]; });
         drop(a.map(function(x){ return id(x[0][0], x[0][1]); })); near_ = [];
         a.forEach(function(x){ var p = pane(x[0][0], x[0][1], x[1]); near_ = near_.concat(D.by[p.t].plates ? p.ids.slice(0, 6*cols(p.t)) : p.ids); });   // у стены листов заранее — только верхняя строка if(near_.length) feed(4);
       }, 120);
     }
-    function uncover(){ if(!cover) return; var c = cover; cover = null; clearTimeout(c.tm); c.el.remove(); delete P[id(c.t, c.k)]; if(m) m.style.opacity = ""; }
+    function uncover(){ if(!cover) return; var c = cover; cover = null; if(H.seat) H.seat(m); clearTimeout(c.tm); c.el.remove(); delete P[id(c.t, c.k)]; if(m) m.style.opacity = ""; }
     // лист встал: ставим под него страницу
     function land(p){
       var y, c, other = p.t !== seen.t || leaf, old = m; if(leaf){ menuShow(false); stopNear(); }
@@ -404,6 +411,7 @@
       });
     }
     function jump(k){
+      var K = kin(tab); if(K){ k = clamp(k, 0, K.length-1); if(leaf && !fl && K[k].id === tab) H.toGroup(tab, 0); else press(K[k].id); return; }
       if(!on() && !fl){ if(rowOn()) H.toGroup(tab, clamp(k, 0, W.n-1)); return; } k = clamp(k, 0, W.n-1);
       if(!fl && !leaf && want.t === seen.t) seen.k = here(); lock = k; want.k = k;
       if(!fl && !leaf && want.t === seen.t && k === seen.k){ spin(W.c[k], 380); to(Y(k), !H.still()); return; }
@@ -418,7 +426,7 @@
     }
     function show(t){
       if(want.t === t && !(leaf && !fl) && tab === t) return; if(!fl && !leaf) seen.k = here(); wallKeep(t);
-      var same = W.k === key+"|"+t; mark(t, D.by[tab] ? Math.sign(D.by[t].i - D.by[tab].i) : 0); if(same && leaf) spin(W.c[0], 380); if(leaf){ art = null; queued = 0; stopNear(); menuShow(false); }   /* из статьи на вкладку: соседних у неё больше нет */ lock = 0; want.t = t; want.k = 0; if(!fl) sync();
+      var same = W.k === key+"|"+(D.by[t].fam || t), fam_ = same && !!D.by[t].fam; mark(t, D.by[tab] ? Math.sign(D.by[t].i - D.by[tab].i) : 0); if(same && (leaf || fam_)) spin(W.c[O(t)], 380); if(leaf){ art = null; queued = 0; stopNear(); menuShow(false); }   /* из статьи на вкладку: соседних у неё больше нет */ lock = 0; want.t = t; want.k = 0; if(!fl) sync();
     }
 
     // ---------- переход «список, статья, список» ----------
@@ -592,7 +600,7 @@
         later(x, function(){ x.turn = false; cancel_(); settled(); }, 1500);   // адрес так и не сменился: слой не остаётся
         H.step(d);
       };
-      spin(W.c[p.k], ms); lock = p.k;
+      spin(W.c[O() + p.k], ms); lock = p.k;
       if(still){ x.finish(); return; }
       later(x, function(){ x.finish(); }, ms + 320);
       Promise.race([p.ready, new Promise(function(r){ setTimeout(r, 200); })]).then(function(){
@@ -640,7 +648,7 @@
         if(leaf){ clearTimeout(aheadT); stopRow(); G = {art:true, x0:tch.wait ? tch.x : p.clientX, x:0, d:0, cur:null, k:W.near, ox:0, os:0}; }
         else {
         uncover(); clearTimeout(rest); clearTimeout(idleT); stopRow(); var k = here(); seen.k = want.k = k; want.t = seen.t;
-        G = {k:k, x0:p.clientX, x:0, d:0, cur:null, ox:W.x - W.c[k], os:W.s - fit(W.c[k])}; lock = k;
+        G = {k:k, x0:p.clientX, x:0, d:0, cur:null, ox:W.x - W.c[O()+k], os:W.s - fit(W.c[O()+k])}; lock = k;
         }
       }
       if(e.cancelable) e.preventDefault();
@@ -649,14 +657,14 @@
       if(G.art && alone()){ G.x = x*.28; m.style.transform = "translate3d("+G.x+"px,0,0)"; return; }   // тянется и возвращается
       if(G.art){
         if(G.cur && G.d !== d) shift(G.cur, G.d*wide()); G.d = d; G.cur = side(d); shift(G.cur, d*wide() + x); G.x = x; m.style.transform = "translate3d("+x+"px,0,0)";
-        q = clamp(Math.abs(x)/wide(), 0, 1); W.x = W.tx = mix(W.c[G.k], W.c[G.cur.k], q); W.s = W.ts = fit(W.x); draw(); return;
+        q = clamp(Math.abs(x)/wide(), 0, 1); W.x = W.tx = mix(W.c[G.k], W.c[O() + G.cur.k], q); W.s = W.ts = fit(W.x); draw(); return;
       }
       n = near(seen.t, G.k, d);
       if(G.cur && G.d !== d) shift(G.cur, G.d*wide()); G.d = d;
       if(!n){ x *= .28; G.cur = null; } else { G.cur = pane(n[0], n[1], d); shift(G.cur, d*wide() + x); }
       G.x = x; m.style.transform = "translate3d("+x+"px,0,0)";
       // ряд идёт вместе с пальцем; если он был сдвинут, возвращается к своему месту по ходу
-      q = clamp(Math.abs(x)/wide(), 0, 1); s = Math.max(0, 1 - q*4); W.x = W.tx = (n && n[0] === seen.t ? mix(W.c[G.k], W.c[n[1]], q) : W.c[G.k]) + G.ox*s; W.ts = fit(W.x); W.s = W.ts + G.os*s; draw();
+      q = clamp(Math.abs(x)/wide(), 0, 1); s = Math.max(0, 1 - q*4); W.x = W.tx = (n && (n[0] === seen.t || D.by[seen.t].fam && D.by[n[0]].fam === D.by[seen.t].fam) ? mix(W.c[O()+G.k], W.c[O(n[0])+n[1]], q) : W.c[O()+G.k]) + G.ox*s; W.ts = fit(W.x); W.s = W.ts + G.os*s; draw();
     }
     function lift(e){
       var g = G, q = tch, x, d, p, v, w = wide(), yes, ms, o, el = m; tch = null;
@@ -671,7 +679,7 @@
       }
       if(yes){
         ms = clamp((w - Math.abs(x))/Math.max(Math.abs(v), 1.1)*1.5, 220, 420); want.t = p.t; want.k = p.k; lock = p.k;
-        if(p.t !== seen.t){ var was = seen.t; wallKeep(p.t); mark(p.t, d); put(W.c[p.k]); H.go(D.by[p.t].href, was, true); } else spin(W.c[p.k], ms);
+        if(p.t !== seen.t){ var was = seen.t; wallKeep(p.t); var sf = D.by[was].fam && D.by[was].fam === D.by[p.t].fam; mark(p.t, d); if(sf) spin(W.c[O(p.t)], ms); else put(W.c[O(p.t) + p.k]); H.go(D.by[p.t].href, was, true); } else spin(W.c[O() + p.k], ms);
         if(H.still()){ land(p); uncover(); } else slide(p, d, x, ms); return;
       }
       spin(W.c[g.k], 260); if(H.still()){ if(p) shift(p, d*w); idle(); return; }
@@ -706,7 +714,7 @@
       view = v; try{ localStorage.setItem(C.viewKey, v); }catch(e){} drop();
       all(".ic-kl-sw button", m).forEach(function(b){ var y = b.getAttribute("data-v") === v; b.setAttribute("aria-pressed", y); if(y) pill(b.parentNode, b); });
       s.pos[was] = window.scrollY; var box = m.querySelector(".ic-kl-secs"); box.classList.remove("ic-kl-"+was); box.classList.add("ic-kl-"+v); measure();
-      H.scroll(s.pos[v] != null ? s.pos[v] : s.a ? anchorY(s.a) : window.scrollY); s.y = window.scrollY; lock = -1; go(W.c[Math.round(place())]);
+      H.scroll(s.pos[v] != null ? s.pos[v] : s.a ? anchorY(s.a) : window.scrollY); s.y = window.scrollY; lock = -1; go(W.c[O() + Math.round(place())]);
       if(!H.still()) L.forEach(function(p, i){
         var o = old[i], tx = p.nextElementSibling, n; halt(p); halt(tx); n = p.getBoundingClientRect(); if(!vis(n)) return;
         if(vis(o)) p.animate([{transform:"translate("+(o.left-n.left)+"px,"+(o.top-n.top)+"px) scale("+o.width/n.width+")"}, {transform:"none"}], {duration:380, easing:EASE});
@@ -732,22 +740,22 @@
         if(window.ResizeObserver){ var rp = new ResizeObserver(function(){ if(m !== me) rp.disconnect(); else fix(); }); all("button", sw).forEach(function(b){ rp.observe(b); }); }
       }
       function ok(){ return !(fl || G || cover || leaf || sig() === sized); }
-      if(window.ResizeObserver){ var ro = new ResizeObserver(function(){ if(m !== me){ ro.disconnect(); return; } if(!ok()) return; requestAnimationFrame(function(){ if(m !== me || !ok()) return; var k = lock; drop(); if(m.klH) hydrate(true); measure(); if(k > 0) to(Y(k)); put(k >= 0 ? W.c[k] : at(place())); idle(); }); }); parts().forEach(function(e){ ro.observe(e); }); }   // шрифт пришёл позже разметки
+      if(window.ResizeObserver){ var ro = new ResizeObserver(function(){ if(m !== me){ ro.disconnect(); return; } if(!ok()) return; requestAnimationFrame(function(){ if(m !== me || !ok()) return; var k = lock; drop(); if(m.klH) hydrate(true); measure(); if(k > 0) to(Y(k)); put(k >= 0 ? W.c[O() + k] : at(O() + place())); idle(); }); }); parts().forEach(function(e){ ro.observe(e); }); }   // шрифт пришёл позже разметки
     }
     function halt_(){ clearTimeout(idleT); clearTimeout(rest); stopNear(); fl = null; G = null; tch = null; uncover(); if(m){ halt(m); m.style.transform = m.style.opacity = ""; } drop(); near_ = []; }
     var W0 = VW(); window.addEventListener("resize", function(){
       if(VW() === W0) return; W0 = VW(); queued = 0;
       if(X && !X.turn && !X.released && X.finish) X.finish();   // поворот посреди перехода: сначала ставим страницу, потом убираем слой
       cancel_(); if(m) halt(m); stopNear(); if(!m || !m.isConnected) return; if(leaf && art){ size(); put(W.c[W.near < 0 ? 0 : W.near]); ahead(); } if(fl) fl.end(); G = tch = null; uncover(); m.style.transform = ""; drop(); if(!on()) return;
-      var k = here(), sw = m.querySelector(".ic-kl-sw"); if(sw) pill(sw, sw.querySelector('[aria-pressed="true"]'), true); size(); measure(); if(k) to(Y(k)); lock = k ? k : -1; put(W.c[k]); idle();
+      var k = here(), sw = m.querySelector(".ic-kl-sw"); if(sw) pill(sw, sw.querySelector('[aria-pressed="true"]'), true); size(); measure(); if(k) to(Y(k)); lock = k ? k : -1; put(W.c[O() + k]); idle();
     });
 
     return {
       // страница вкладки целиком и сразу: прямой заход, «назад», возврат, смена языка. Место ставит сайт, потом settle()
       mount:function(t, full){ var d; data(); wallKeep(t); halt_(); d = D.by[tab] && D.by[t] ? Math.sign(D.by[t].i - D.by[tab].i) : 0; var had = !!stack() && !!W.el && W.el.isConnected; art = null; queued = 0; menuShow(false); build(t, full); mark(t, d, !had); lock = -1; seen = {t:t, k:0}; want = {t:t, k:0}; measure(); feed(8); },
-      settle:function(){ if(!on() || fl) return; if(!hs.length) measure(); hydrate(); lock = -1; wallPics(); put(at(Math.round(place()))); seen.k = W.near; feed(8); idle(); },
+      settle:function(){ if(!on() || fl) return; if(!hs.length) measure(); hydrate(); lock = -1; wallPics(); put(at(O() + Math.round(place()))); seen.k = W.near - O(); feed(8); idle(); },
       // статья (эмблема i): вкладка выбрана, ряд групп на месте, выделена её группа, внизу меню
-      leaf:function(i){ data(); halt_(); var s = sheetOf(i), t = s ? plateTab(i).id : C.article(i).t, was = leaf && tab === t, now = insert(article(i), t); leaf = true; art = i; tab = t; hs = []; cur.forEach(function(i){ var x = pics[i]; if(x && x.st === 1 && !(s && s.items.some(function(y){ return y.id === i; }))){ x.st = 0; x.removeAttribute("src"); } }); cur = s ? s.items.map(function(y){ return y.id; }) : []; if(s) pics_(m, t); var k = item(t, i).k; seen = {t:t, k:k}; want = {t:t, k:k}; mark(t, 0, now); lock = k; if(was) spin(W.c[k], 300); else put(W.c[k]); menuShow(true); if(s) sheetsBy(i); if(!X) ahead(); },
+      leaf:function(i){ data(); halt_(); var s = sheetOf(i), t = s ? plateTab(i).id : C.article(i).t, was = leaf && tab === t, now = insert(article(i), t); leaf = true; art = i; tab = t; hs = []; cur.forEach(function(i){ var x = pics[i]; if(x && x.st === 1 && !(s && s.items.some(function(y){ return y.id === i; }))){ x.st = 0; x.removeAttribute("src"); } }); cur = s ? s.items.map(function(y){ return y.id; }) : []; if(s) pics_(m, t); var k = item(t, i).k; seen = {t:t, k:k}; want = {t:t, k:k}; mark(t, 0, now); lock = k; if(was) spin(W.c[O() + k], 300); else put(W.c[O() + k]); menuShow(true); if(s) sheetsBy(i); if(!X) ahead(); },
       // переход: что показать (o) и чем поставить настоящую страницу (swap)
       go:function(o, swap){ data(); if(o.kind === "in" || o.kind === "leaf" || o.kind === "step") o.html = article(o.id); if(o.to) o.html = article(o.to); go_(o, swap); },
       turn:function(d){ turn(d); },

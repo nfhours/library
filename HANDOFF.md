@@ -869,3 +869,13 @@ e9c36a9|2026-10-25|Fix cartb20 page: 417 -> 378
 - Комплект: `~/Projects/knigi-novye/ripa-proba/`. Код: `isRp2`, `rp2*`, `RP2_*` в `app.js`; стили `ic-rp2*` в `app.css`; миниатюры `books/ripa-proba/thumb`. Данные читаются из `books/iconologie/` (не менялись). Запись в `library.json` с `hidden: true`, ссылок на пробу нет.
 - Из «Мотивов» пробы гравюры открываются в нынешней `#/iconologie`. «Подпись:» (6 статей) и пометку у p1-136 проба не выводит.
 - Отчёт и проверки: `_review/ripa-proba/`. Откат: `backup-before-ripa-proba` (CLAUDE.md).
+
+## Веррьен на listy.js (v326, `#/verrien`; закрыт, status "wip")
+
+**Книгу не открывать, пока не сделан финальный прогон: `_docs/verrien-proverka.md`.** Сам прогон ещё не делался.
+
+- Комплект: `~/Projects/knigi-novye/verrien/komplekt/` (одобренная проба в `podacha/proba/`). Данные: репозиторий `nfhours/verrien`, локально `~/Projects/verrien`, сборка `python3 tools/build_verrien.py`. Английский перевод: `tools/verrien_en.json`.
+- Код: `verrien.js` (экран монограмм, настройки книги, слова), `verrien.css` (всё под `html.vr-on`), в `app.js` — `isVer`, `verKl`, `verArticle`, `verOld`, `klLib`. Движок: `fam`, `subs`, `solo`, `norow`, `nofin`, `host.pane`, `host.seat` (`_docs/shablon-knigi.md`).
+- Адреса: `#/verrien` монограммы, `/e` и `/e1`…`/e6` темы, `/a`, `/g`, статья `/{id}`. Старые адреса ведут на ближайшее новое (`oldPlates` в `book.json`).
+- 46 французских названий эмблем в данных обрываются на полуслове (как и в прежней книге): список в `_review/verrien/otchet.md`. Исправлять по скану на финальном прогоне.
+- Проверка: `tools/playwright-check/check_verrien.js`. Отчёт: `_review/verrien/`. Откат: `backup-before-verrien-listy` (CLAUDE.md).

@@ -13,6 +13,7 @@
                  без флага сервер ничего не подменяет.
 --camerarius PATH  то же для Камерария: /_camerarius/… отдаётся из PATH (копия репозитория camerarius).
 --symbola1705 PATH  то же для «Символов и емблемата» (копия репозитория symbola1705).
+--verrien PATH  то же для Веррьена (копия репозитория verrien).
 --cache          заголовок Cache-Control: max-age=600, как у GitHub Pages (для проверок с возвратом на страницу).
 --overlay DIR    файлы из DIR отдаются вместо одноимённых файлов репозитория (например, прежние
                  app.js/app.css/index.html для снимков «до» при сравнении эталонов).
@@ -29,13 +30,15 @@ def main():
     ap.add_argument("--ripa1603", default="")
     ap.add_argument("--camerarius", default="")
     ap.add_argument("--symbola1705", default="")
+    ap.add_argument("--verrien", default="")
     ap.add_argument("--overlay", default="")
     ap.add_argument("--cache", action="store_true")
     a = ap.parse_args()
     ripa = os.path.abspath(os.path.expanduser(a.ripa1603)) if a.ripa1603 else ""
     cam = os.path.abspath(os.path.expanduser(a.camerarius)) if a.camerarius else ""
     sym = os.path.abspath(os.path.expanduser(a.symbola1705)) if a.symbola1705 else ""
-    local = {"ripa1603": ripa, "camerarius": cam, "symbola1705": sym}
+    ver = os.path.abspath(os.path.expanduser(a.verrien)) if a.verrien else ""
+    local = {"ripa1603": ripa, "camerarius": cam, "symbola1705": sym, "verrien": ver}
     overlay = os.path.abspath(os.path.expanduser(a.overlay)) if a.overlay else ""
 
     class H(SimpleHTTPRequestHandler):
@@ -50,6 +53,8 @@ def main():
                 return os.path.join(cam, p[len("_camerarius"):].lstrip("/"))
             if sym and (p == "_symbola1705" or p.startswith("_symbola1705/")):
                 return os.path.join(sym, p[len("_symbola1705"):].lstrip("/"))
+            if ver and (p == "_verrien" or p.startswith("_verrien/")):
+                return os.path.join(ver, p[len("_verrien"):].lstrip("/"))
             if overlay and p and os.path.isfile(os.path.join(overlay, p)):
                 return os.path.join(overlay, p)
             return super().translate_path(path)
@@ -59,7 +64,7 @@ def main():
             super().end_headers()
 
         def do_GET(self):
-            if (ripa or cam or sym) and self.path.split("?", 1)[0] == "/library.json":
+            if (ripa or cam or sym or ver) and self.path.split("?", 1)[0] == "/library.json":
                 d = json.load(open(self.translate_path("/library.json"), encoding="utf-8"))
                 for b in d.get("books", []):
                     if local.get(b.get("slug")):

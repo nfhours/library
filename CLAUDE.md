@@ -2,6 +2,20 @@
 
 ## Метки отката
 
+### backup-before-verrien-listy
+
+Состояние перед новым Веррьеном на `listy.js` (app.js v325, `= 490276ec`). Метка есть локально и в `origin`. Старая папка `books/verrien` не менялась: после отката книга снова читает её. Репозиторий `nfhours/verrien` можно оставить. Откат новым коммитом; версию поднять (в примере 327; если занята — следующую).
+
+```sh
+# в клоне nfhours/library на ветке main
+git fetch origin --tags
+git checkout backup-before-verrien-listy -- app.js app.css listy.js index.html library.json README.md _docs/shablon-knigi.md tools/serve_local.py tools/playwright-check/check_libhome.js
+git rm --quiet verrien.js verrien.css tools/build_verrien.py tools/verrien_en.json tools/verrien_letters.svg tools/playwright-check/check_verrien.js tools/playwright-check/check_verrien_kadry.js
+sed -i '' 's/app.js?v=[0-9]*/app.js?v=327/' index.html
+sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "327"/' app.js
+git add app.js app.css listy.js index.html library.json README.md _docs tools && git commit -m "Откат к backup-before-verrien-listy" && git push origin main
+```
+
 ### backup-before-ripa-proba
 
 Состояние перед закрытой пробой «Рипа 1677 на новом движке» (`#/ripa-proba`, app.js v324, `= 4623ca8b`). Метка есть локально и в `origin`. `books/iconologie` не менялась. Откат новым коммитом; версию поднять (в примере 326; если занята — следующую).

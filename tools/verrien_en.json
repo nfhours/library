@@ -1,0 +1,4510 @@
+{
+"v1-1-5": {
+"en": "Lion attacked in vain by many",
+"motto_en": "They do not know what they are doing"
+},
+"v1-3-14": {
+"en": "Lion with a serpent around it",
+"motto_en": "Nothing is more fitting than courage and prudence"
+},
+"v1-5-8": {
+"en": "Dead lion eaten by flies",
+"motto_en": "This is what one gains in war"
+},
+"v1-11-1": {
+"en": "Lion lying down",
+"motto_en": "Who will dare to rouse him"
+},
+"v1-11-2": {
+"en": "Lion looking straight ahead",
+"motto_en": "Part of his strength is in his eyes"
+},
+"v1-11-5": {
+"en": "Lion fleeing from a torch",
+"motto_en": "He is all fire, yet he fears the light"
+},
+"v1-11-7": {
+"en": "Lion looking straight ahead",
+"motto_en": "His eyes alone inspire fear"
+},
+"v1-11-9": {
+"en": "Lion opening its jaws",
+"motto_en": "He calls his enemy, but puts him to flight"
+},
+"v1-11-14": {
+"en": "Lion",
+"motto_en": "He does not know what it is to be cold"
+},
+"v1-23-6": {
+"en": "Lion",
+"motto_en": "He has a fiery vigour"
+},
+"v1-23-14": {
+"en": "Peaceful lion",
+"motto_en": "Though not raging, he is invincible"
+},
+"v1-26-3": {
+"en": "A lion breaking the arrow that has wounded it",
+"motto_en": "He will not die unavenged"
+},
+"v1-26-4": {
+"en": "A valiant and watchful lion"
+},
+"v1-31-2": {
+"en": "A lion wounded and bitten by a dog",
+"motto_en": "Wounded as I am, I will not surrender"
+},
+"v1-31-3": {
+"en": "A lion devouring a monkey",
+"motto_en": "It is only to cure myself"
+},
+"v1-31-4": {
+"en": "A lion fleeing from a lighted torch",
+"motto_en": "The great are afraid of trifles"
+},
+"v1-31-5": {
+"en": "A lion with its head covered, tied up",
+"motto_en": "Prudence overcomes anger"
+},
+"v1-33-2": {
+"en": "A lion holding a tiger thrown down beneath it",
+"motto_en": "He strikes it down and pardons it"
+},
+"v1-37-1": {
+"en": "A lion",
+"motto_en": "He leads well, but shares badly"
+},
+"v1-37-3": {
+"en": "A lion",
+"motto_en": "It is not good to have such guests"
+},
+"v1-37-8": {
+"en": "A lioness",
+"motto_en": "I have had only one child"
+},
+"v1-37-10": {
+"en": "A lion seeing its likeness in a mirror",
+"motto_en": "He is always the same"
+},
+"v1-39-8": {
+"en": "A lion",
+"motto_en": "Made of courage and strength"
+},
+"v1-39-9": {
+"en": "A lion’s paw holding a sceptre",
+"motto_en": "Who will take it from me?"
+},
+"v1-39-11": {
+"en": "A lion’s tail",
+"motto_en": "Its lashing is to be feared"
+},
+"v1-39-12": {
+"en": "A sleeping lion",
+"motto_en": "His heart keeps watch"
+},
+"v1-39-13": {
+"en": "A lion skin",
+"motto_en": "It is fit only for virtue"
+},
+"v1-39-15": {
+"en": "A crowned lion’s head",
+"motto_en": "I wear it worthily"
+},
+"v1-42-7": {
+"en": "A lion bringing down another lion",
+"motto_en": "Had he not attacked me, I would not have fought him"
+},
+"v1-42-12": {
+"en": "A lion killing a fox",
+"motto_en": "Virtue overcomes deceit"
+},
+"v1-50-8": {
+"en": "A lion in the middle of a circus arena",
+"motto_en": "Who will dare to attack him?"
+},
+"v1-50-12": {
+"en": "A lion’s skin taken as spoil",
+"motto_en": "These spoils bring me great glory"
+},
+"v1-51-5": {
+"en": "A lion attacked in vain by many small animals",
+"motto_en": "They do not know what they are doing"
+},
+"v1-58-15": {
+"en": "A lion lying before a cockerel",
+"motto_en": "I make the boldest tremble"
+},
+"v1-59-1": {
+"en": "A lion with a sun above it",
+"motto_en": "I am known by my claw and by the sun"
+},
+"v1-1-3": {
+"en": "Elephant",
+"motto_en": "I hope for nothing except from myself"
+},
+"v1-1-9": {
+"en": "Elephant",
+"motto_en": "I have strength and virtue in equal measure"
+},
+"v1-3-10": {
+"en": "Elephant in the water",
+"motto_en": "Purified piety pleases God"
+},
+"v1-3-12": {
+"en": "Elephant at play",
+"motto_en": "The mightiest yield to the humble"
+},
+"v1-29-11": {
+"en": "An elephant",
+"motto_en": "I harm only those who harm me"
+},
+"v1-31-1": {
+"en": "An elephant crushing a serpent that tried to bite it",
+"motto_en": "You will be punished for it"
+},
+"v1-35-7": {
+"en": "An elephant walking on a rope",
+"motto_en": "Neither this way nor that"
+},
+"v1-51-3": {
+"en": "An elephant",
+"motto_en": "I hope for nothing except from myself"
+},
+"v1-51-9": {
+"en": "An elephant",
+"motto_en": "I have strength and virtue in equal measure"
+},
+"v1-6-12": {
+"en": "Greyhound with a hare under it",
+"motto_en": "He looks only to glory"
+},
+"v1-7-7": {
+"en": "Dog barking at the moon",
+"motto_en": "He strives in vain"
+},
+"v1-8-4": {
+"en": "Dog stirring the straw",
+"motto_en": "It is not easy to make me lie down"
+},
+"v1-9-10": {
+"en": "Hourglass",
+"motto_en": "Little by little, force achieves nothing"
+},
+"v1-11-10": {
+"en": "Dog biting a collar",
+"motto_en": "Envy punishes itself"
+},
+"v1-14-5": {
+"en": "Dead dog beside a tomb",
+"motto_en": "We would be happy if we could find such friends"
+},
+"v1-16-7": {
+"en": "Water spaniel holding a heron",
+"motto_en": "Thief though he is, he robs thieves"
+},
+"v1-26-5": {
+"en": "A greyhound holding a hare",
+"motto_en": "He will not obey and give up what he has caught"
+},
+"v1-29-2": {
+"en": "An hourglass",
+"motto_en": "Little by little I will mark the hour"
+},
+"v1-32-14": {
+"en": "Dog running along a road",
+"motto_en": "I am looking for a master"
+},
+"v1-42-14": {
+"en": "A tethered dog",
+"motto_en": "Until I am let loose"
+},
+"v1-50-14": {
+"en": "A dog gnawing a bone",
+"motto_en": "It helps a little"
+},
+"v1-53-4": {
+"en": "A dog scratching at its master’s tomb",
+"motto_en": "Leave the dead in peace"
+},
+"v1-57-15": {
+"en": "A dog beside a flock",
+"motto_en": "The flock sleeps while I keep watch"
+},
+"v1-60-8": {
+"en": "The celestial Dog",
+"motto_en": "None more ardent, none more faithful"
+},
+"v1-63-15": {
+"en": "A dog sitting on its haunches",
+"motto_en": "Whoever attacks me at rest will regret it"
+},
+"v1-1-15": {
+"en": "Wolf about to devour a roe deer",
+"motto_en": "Forgetting what one has to do is the way to become poor"
+},
+"v1-6-8": {
+"en": "Wolf fleeing",
+"motto_en": "I flee when it appears"
+},
+"v1-6-9": {
+"en": "Fox listening on a frozen river",
+"motto_en": "Trust it and distrust it"
+},
+"v1-7-12": {
+"en": "Fox holding a head",
+"motto_en": "Though this head is beautiful, it has no brain"
+},
+"v1-38-7": {
+"en": "A wolf",
+"motto_en": "My conduct comes from my nature"
+},
+"v1-38-8": {
+"en": "A wolf and sheep",
+"motto_en": "Be on your guard"
+},
+"v1-38-11": {
+"en": "A she-wolf",
+"motto_en": "There are many like me"
+},
+"v1-38-13": {
+"en": "A wolf with its tail between its legs",
+"motto_en": "I am always afraid"
+},
+"v1-38-15": {
+"en": "A wolf with its tail held high",
+"motto_en": "I fear nothing"
+},
+"v1-51-15": {
+"en": "A wolf about to devour a roe deer, leaving it to seize a sheep that it misses",
+"motto_en": "Forgetting what one has to do is the way to become poor"
+},
+"v1-6-4": {
+"en": "Stag wounded by an arrow",
+"motto_en": "My pain causes my flight"
+},
+"v1-8-7": {
+"en": "Stag fleeing, wounded by an arrow",
+"motto_en": "Flight will not save him"
+},
+"v1-8-11": {
+"en": "Stag in the water",
+"motto_en": "It is a comfort to him, but not a help"
+},
+"v1-42-4": {
+"en": "A stag uncovering a trap with its foot",
+"motto_en": "No deceit is so well hidden that it is not discovered"
+},
+"v1-52-8": {
+"en": "A hunted doe seeing her stag killed by a sword thrust",
+"motto_en": "I do not know which of my woes is the worst"
+},
+"v1-58-6": {
+"en": "A wounded stag taking a herb to heal its wound",
+"motto_en": "He finds his own remedy"
+},
+"v1-3-15": {
+"en": "Camel stirring with its foot",
+"motto_en": "I like to drink muddy water"
+},
+"v1-6-3": {
+"en": "Camel fallen under its load",
+"motto_en": "One should undertake nothing beyond one’s strength"
+},
+"v1-6-14": {
+"en": "Donkey stung by a fly",
+"motto_en": "The smallest things have their strength"
+},
+"v1-35-9": {
+"en": "A loaded camel walking",
+"motto_en": "Neither the load nor the road daunts me"
+},
+"v1-40-4": {
+"en": "A horse in a riding school enclosed by barriers",
+"motto_en": "I leap, but I do not go beyond my bounds"
+},
+"v1-40-9": {
+"en": "A bare mare running without saddle or bridle",
+"motto_en": "Her noble spirit makes her refuse a master"
+},
+"v1-49-1": {
+"en": "A donkey laden with hay and oats, eating a thistle",
+"motto_en": "It is miserly to live on carrots when one can eat something better"
+},
+"v1-1-11": {
+"en": "Goat being suckled",
+"motto_en": "She works for her own ruin"
+},
+"v1-26-7": {
+"en": "A bull slaughtered at the foot of an altar",
+"motto_en": "His death preserves religion"
+},
+"v1-35-3": {
+"en": "A goat tied to a green bush",
+"motto_en": "I am well off here"
+},
+"v1-36-13": {
+"en": "A bull ready to fight",
+"motto_en": "Victory or death"
+},
+"v1-47-5": {
+"en": "Two sheep butting heads",
+"motto_en": "God’s goodness makes us joyful"
+},
+"v1-51-11": {
+"en": "A goat suckling a young wolf",
+"motto_en": "She works for her own ruin"
+},
+"v1-53-3": {
+"en": "A horned sheep or ram struggling against a rock",
+"motto_en": "One must not fight against one’s destiny"
+},
+"v1-16-14": {
+"en": "Porcupine",
+"motto_en": "He is a whole army by himself"
+},
+"v1-16-15": {
+"en": "Porcupine",
+"motto_en": "Near and far"
+},
+"v1-24-3": {
+"en": "Hedgehog curled up in its skin",
+"motto_en": "I wrap myself in my virtue"
+},
+"v1-26-1": {
+"en": "A porcupine",
+"motto_en": "He is safe everywhere"
+},
+"v1-35-15": {
+"en": "A hedgehog",
+"motto_en": "My beauty and my safety lie in my weapons"
+},
+"v1-45-11": {
+"en": "A hedgehog with fruit stuck on its spines",
+"motto_en": "Thrift is a great source of income"
+},
+"v1-54-5": {
+"en": "A porcupine between two dogs",
+"motto_en": "You attack me in vain"
+},
+"v1-55-6": {
+"en": "A porcupine",
+"motto_en": "Its honour comes from being armed"
+},
+"v1-3-13": {
+"en": "Rhinoceros killing a bear",
+"motto_en": "Anger rouses my strength"
+},
+"v1-6-5": {
+"en": "Fallen boar with a knife in it",
+"motto_en": "It brings no profit otherwise"
+},
+"v1-6-7": {
+"en": "Pig among flowers",
+"motto_en": "They do not suit him"
+},
+"v1-9-4": {
+"en": "Bear attacking bees",
+"motto_en": "I suffer their stings, but I will have their honey"
+},
+"v1-19-3": {
+"en": "Porpoise or dolphin playing on the water",
+"motto_en": "The storm is to be feared"
+},
+"v1-49-11": {
+"en": "A bear",
+"motto_en": "Do not provoke him"
+},
+"v1-55-11": {
+"en": "A bear",
+"motto_en": "He is fiercer when goaded"
+},
+"v1-6-13": {
+"en": "Rabbit",
+"motto_en": "One must keep watch"
+},
+"v1-7-3": {
+"en": "Mouse in a mousetrap",
+"motto_en": "It is right that the greedy should perish"
+},
+"v1-20-3": {
+"en": "Squirrel crossing a river on a small plank with its tail held high",
+"motto_en": "Skill surpasses strength"
+},
+"v1-20-5": {
+"en": "Otter holding a fish",
+"motto_en": "It spares none"
+},
+"v1-30-4": {
+"en": "A squirrel taking a chestnut out of its husk",
+"motto_en": "You will have it only with difficulty"
+},
+"v1-30-5": {
+"en": "A beaver tearing off its testicles for fear of being caught",
+"motto_en": "That is well, provided it does not die of it"
+},
+"v1-30-6": {
+"en": "A mole going into the ground",
+"motto_en": "It is blind and seeks darkness"
+},
+"v1-30-7": {
+"en": "A beaver gnawing a tree at the water’s edge",
+"motto_en": "It will bring it down by perseverance"
+},
+"v1-32-10": {
+"en": "Hare",
+"motto_en": "He is bold only in running"
+},
+"v1-34-12": {
+"en": "A mole with its head in the ground",
+"motto_en": "It grieves me that I cannot see the sky"
+},
+"v1-43-15": {
+"en": "A weasel strangling a panther",
+"motto_en": "We often see the stronger overcome by the weaker"
+},
+"v1-55-5": {
+"en": "A cat and a rat",
+"motto_en": "Company is good only among one’s own kind"
+},
+"v1-58-5": {
+"en": "A weasel",
+"motto_en": "I would rather die than soil myself"
+},
+"v1-3-11": {
+"en": "Rhinoceros rubbing its horn",
+"motto_en": "You will be punished for it"
+},
+"v1-11-8": {
+"en": "Unicorn",
+"motto_en": "Its anger is close at hand, before its eyes"
+},
+"v1-14-15": {
+"en": "Cat",
+"motto_en": "I do only what I want"
+},
+"v1-15-9": {
+"en": "Civet",
+"motto_en": "I will die rather than submit"
+},
+"v1-16-3": {
+"en": "Rhinoceros",
+"motto_en": "If I am not handsome, I have virtue to make up for it"
+},
+"v1-20-1": {
+"en": "Monkey smothering its young as it embraces it",
+"motto_en": "Love for one’s children is blind"
+},
+"v1-24-7": {
+"en": "Chameleon",
+"motto_en": "It changes at every moment"
+},
+"v1-38-3": {
+"en": "A monkey tipping out a bag of pistoles",
+"motto_en": "If they were ill-gotten, they are lost without profit"
+},
+"v1-57-10": {
+"en": "A unicorn",
+"motto_en": "What is pure pleases me"
+},
+"v1-6-1": {
+"en": "Eagle carrying off a wren",
+"motto_en": "I am not used to going so high"
+},
+"v1-6-6": {
+"en": "Eagle carrying a stone",
+"motto_en": "It fortifies it for the time of need"
+},
+"v1-6-10": {
+"en": "Eagle carrying its prey and looking on",
+"motto_en": "It is my provision for bad weather"
+},
+"v1-6-15": {
+"en": "Eagle hiding",
+"motto_en": "It is not easy to catch me"
+},
+"v1-15-1": {
+"en": "Eagle flying in a stormy sky",
+"motto_en": "Its greatness appears in the storm"
+},
+"v1-15-2": {
+"en": "Eagle perched, with this motto",
+"motto_en": "I owe my courage to my ancestors"
+},
+"v1-15-6": {
+"en": "Eagle holding a crown",
+"motto_en": "It deserves them and has not stolen them"
+},
+"v1-15-10": {
+"en": "Eagle high in the air",
+"motto_en": "It is not deceived in its young"
+},
+"v1-17-7": {
+"en": "An eagle that has burned its wings by flying too near the sun",
+"motto_en": "Attempt something great"
+},
+"v1-17-9": {
+"en": "An eagle gazing steadily at the sun",
+"motto_en": "Its rays can neither kill me nor dazzle me"
+},
+"v1-17-15": {
+"en": "An eagle coming out of a spring where it has bathed",
+"motto_en": "It comes out fresher and livelier"
+},
+"v1-28-1": {
+"en": "Eagle beneath a sky full of lightning, flying above a battery of cannon",
+"motto_en": "It fears neither one nor the other"
+},
+"v1-29-3": {
+"en": "An eagle holding a thunderbolt",
+"motto_en": "This thunderbolt brings death to others and glory to me"
+},
+"v1-30-9": {
+"en": "A spread eagle holding a thunderbolt in one talon and an olive branch in the other",
+"motto_en": "Fit for war and for peace"
+},
+"v1-30-10": {
+"en": "A flying eagle",
+"motto_en": "It sees even into the depths"
+},
+"v1-30-11": {
+"en": "An eagle on a stag’s head",
+"motto_en": "He will kill it by his vigour"
+},
+"v1-30-14": {
+"en": "An eagle soaring in a sky full of thunder",
+"motto_en": "It heads for heaven through fire and lightning"
+},
+"v1-30-15": {
+"en": "An eagle",
+"motto_en": "My deeds set me apart, not my voice"
+},
+"v1-33-11": {
+"en": "A young eaglet",
+"motto_en": "I am born for war"
+},
+"v1-36-11": {
+"en": "A flying eagle",
+"motto_en": "He is not afraid, but seeks out his enemies"
+},
+"v1-41-4": {
+"en": "A young eaglet about to begin flying",
+"motto_en": "Virtue does not wait for the number of years"
+},
+"v1-46-11": {
+"en": "An eagle flying towards the sun",
+"motto_en": "What I wish for is divine"
+},
+"v1-50-9": {
+"en": "An eagle in a blazing sky beneath a sun",
+"motto_en": "After rain comes fine weather"
+},
+"v1-50-11": {
+"en": "An eagle holding a thunderbolt in its talons",
+"motto_en": "Keep away, you wicked ones"
+},
+"v1-53-11": {
+"en": "An eagle carrying the thunderbolt through the air, above a tree where several small birds are singing",
+"motto_en": "Idleness is for cowards, making war is for me"
+},
+"v1-54-4": {
+"en": "An eaglet holding a thunderbolt beneath the sun",
+"motto_en": "I serve God alone"
+},
+"v1-54-8": {
+"en": "An eagle looking at the sun",
+"motto_en": "He knows me to be true born"
+},
+"v1-54-10": {
+"en": "An eaglet on a mountaintop, preparing to fly",
+"motto_en": "What have I to fear?"
+},
+"v1-59-6": {
+"en": "An eaglet looking at the sun",
+"motto_en": "It is by my father’s virtue that I look at you"
+},
+"v1-59-8": {
+"en": "An eagle holding itself in the air",
+"motto_en": "He has the upper hand over his enemy"
+},
+"v1-5-6": {
+"en": "Hooded falcon",
+"motto_en": "I hope that I will enjoy the light"
+},
+"v1-7-4": {
+"en": "Falcon soaring and swooping down",
+"motto_en": "We must be content with what is meant for us"
+},
+"v1-11-11": {
+"en": "Falcon tearing off its bells",
+"motto_en": "Noise does harm"
+},
+"v1-16-9": {
+"en": "Falcon",
+"motto_en": "The female is better than the male"
+},
+"v1-20-14": {
+"en": "Falcon in the air swooping on a hare",
+"motto_en": "I come down of my own will"
+},
+"v1-20-15": {
+"en": "Falcon letting go of a sparrow it had caught",
+"motto_en": "I will do nothing unworthy of my faith and my race"
+},
+"v1-21-1": {
+"en": "Falcon on a fallen heron",
+"motto_en": "The outcome of this fight is doubtful"
+},
+"v1-27-3": {
+"en": "A falcon holding a partridge",
+"motto_en": "He has caught it, but it is for his master"
+},
+"v1-27-15": {
+"en": "Falcon on a fallen heron",
+"motto_en": "Virtue fears nothing"
+},
+"v1-40-11": {
+"en": "A falcon on its perch",
+"motto_en": "I am bound as I have bound others"
+},
+"v1-55-7": {
+"en": "A falcon wearing its bells",
+"motto_en": "The noise I make harms me"
+},
+"v1-55-8": {
+"en": "A falcon holding a heron in its talons",
+"motto_en": "I aspire to high things"
+},
+"v1-5-15": {
+"en": "Stork drinking",
+"motto_en": "It cures itself and its parents"
+},
+"v1-7-1": {
+"en": "Stork drinking and taking up water",
+"motto_en": "It taught this remedy to mankind"
+},
+"v1-14-11": {
+"en": "Stork bringing food to its young",
+"motto_en": "We must thank those who do us good and be grateful to them"
+},
+"v1-20-12": {
+"en": "Crane holding a stone in its claw",
+"motto_en": "It will be hard to take me by surprise"
+},
+"v1-20-13": {
+"en": "Crane letting sand fall from its beak",
+"motto_en": "To speak only at the right time and place"
+},
+"v1-21-4": {
+"en": "Stork killing snakes",
+"motto_en": "I care only for my country"
+},
+"v1-26-9": {
+"en": "A heron flying above the clouds",
+"motto_en": "It is above the storm"
+},
+"v1-32-15": {
+"en": "Stork devouring a snake",
+"motto_en": "I wish I could destroy them all"
+},
+"v1-35-2": {
+"en": "A crane holding a stone in its beak",
+"motto_en": "Keep yourself from speaking"
+},
+"v1-35-4": {
+"en": "A crane holding a stone in its claws",
+"motto_en": "It is to keep me from sleeping"
+},
+"v1-39-2": {
+"en": "A stork carrying another stork",
+"motto_en": "It is perfect filial devotion to help one’s father in need"
+},
+"v1-39-3": {
+"en": "A flying crane holding a stone in one claw",
+"motto_en": "It is prudent to want to know where one is"
+},
+"v1-60-15": {
+"en": "A heron carrying off a pansy",
+"motto_en": "You know them all"
+},
+"v1-20-9": {
+"en": "Swan in the water",
+"motto_en": "It is the same all over"
+},
+"v1-20-10": {
+"en": "Swan on a tomb",
+"motto_en": "It sings, or at least announces, its own death and that of others"
+},
+"v1-20-11": {
+"en": "Swan beneath a laurel",
+"motto_en": "My innocence does not fear the thunderbolt"
+},
+"v1-21-13": {
+"en": "Diving duck",
+"motto_en": "I dive only to rise again"
+},
+"v1-24-1": {
+"en": "Duck pulling up a plant with its bill",
+"motto_en": "I will perish in the attempt or succeed"
+},
+"v1-32-13": {
+"en": "Goose on a tower",
+"motto_en": "Beware, the enemy is near"
+},
+"v1-44-15": {
+"en": "A swan in a river",
+"motto_en": "I die sighing"
+},
+"v1-55-2": {
+"en": "A goose with a stone in its bill",
+"motto_en": "My silence saves my life"
+},
+"v1-55-3": {
+"en": "A goose on a kind of fortress",
+"motto_en": "My cries have brought me honour"
+},
+"v1-56-10": {
+"en": "A flying swan",
+"motto_en": "Its flight makes it more beautiful"
+},
+"v1-57-8": {
+"en": "A swan in the water",
+"motto_en": "Nothing is purer"
+},
+"v1-10-4": {
+"en": "Turtledove on a withered branch",
+"motto_en": "My love lasts beyond death"
+},
+"v1-17-14": {
+"en": "A dove with an olive branch",
+"motto_en": "I bring peace"
+},
+"v1-21-15": {
+"en": "Dove carrying an olive branch in its beak",
+"motto_en": "Heaven sends me to announce its mercy"
+},
+"v1-22-1": {
+"en": "Two doves, male and female",
+"motto_en": "Faithfulness unites us"
+},
+"v1-22-2": {
+"en": "Turtledove on a withered branch",
+"motto_en": "My moans and my song are one and the same"
+},
+"v1-24-15": {
+"en": "Turtledove on a withered branch",
+"motto_en": "I sing only to lament"
+},
+"v1-44-7": {
+"en": "A turtledove on a dead tree",
+"motto_en": "O my dear wife"
+},
+"v1-52-15": {
+"en": "A turtledove on a withered branch, near its young, seeing its mate dead",
+"motto_en": "Now I know what it is to love"
+},
+"v1-60-1": {
+"en": "A dove perched on a tree trunk, its companion dead at the foot of the tree",
+"motto_en": "I mourn her death and my own life"
+},
+"v1-62-9": {
+"en": "Two turtledoves kissing in a tree",
+"motto_en": "Nothing is so sweet"
+},
+"v1-9-13": {
+"en": "Cockerel on a trumpet",
+"motto_en": "One must keep watch in peace and in war"
+},
+"v1-10-1": {
+"en": "Cockerel on a laurel",
+"motto_en": "I am sheltered on every side"
+},
+"v1-21-8": {
+"en": "Turkey cock spreading its tail",
+"motto_en": "Swollen with rage"
+},
+"v1-21-9": {
+"en": "Crowing cockerel",
+"motto_en": "Care keeps him from sleeping"
+},
+"v1-21-10": {
+"en": "Scratching hen",
+"motto_en": "She grows fat from her own work"
+},
+"v1-21-11": {
+"en": "Partridge with its head hidden",
+"motto_en": "You are mistaken"
+},
+"v1-21-12": {
+"en": "Hen defending her chicks by covering them",
+"motto_en": "It is sweet and honourable to protect one’s children"
+},
+"v1-22-4": {
+"en": "Young partridge coming out of its shell",
+"motto_en": "No sooner am I born than I am at work"
+},
+"v1-29-15": {
+"en": "Cockerel looking at a diamond without taking it",
+"motto_en": "Through ignorance"
+},
+"v1-34-14": {
+"en": "A hen defending her young against a kite",
+"motto_en": "Love overcomes all"
+},
+"v1-41-7": {
+"en": "A cockerel with its head raised",
+"motto_en": "I am devoted to the Sun and to Mars"
+},
+"v1-42-2": {
+"en": "A hen hiding her chicks under her wings",
+"motto_en": "She guards them and keeps them warm"
+},
+"v1-58-3": {
+"en": "A hen brooding her chicks in sight of the kite",
+"motto_en": "He will not take them from me"
+},
+"v1-60-6": {
+"en": "A cockerel",
+"motto_en": "When this cockerel crows, my love will end"
+},
+"v1-15-5": {
+"en": "Nightingale on a branch",
+"motto_en": "One sings far better when free"
+},
+"v1-22-5": {
+"en": "Nightingale with its young in a tree",
+"motto_en": "Our parents are our best teachers"
+},
+"v1-22-6": {
+"en": "Nightingale with its young",
+"motto_en": "It is no longer time to sing"
+},
+"v1-22-9": {
+"en": "Swallow on a house",
+"motto_en": "I am its friend, not its slave"
+},
+"v1-22-10": {
+"en": "Swallow flying over the sea",
+"motto_en": "I seek lodging elsewhere"
+},
+"v1-33-15": {
+"en": "A nightingale in a cage",
+"motto_en": "I am caged only for my song"
+},
+"v1-35-8": {
+"en": "A swallow",
+"motto_en": "It can never be tamed"
+},
+"v1-39-4": {
+"en": "A nightingale",
+"motto_en": "It announces the spring"
+},
+"v1-41-11": {
+"en": "A swallow flying towards the sun",
+"motto_en": "Its kindly warmth draws me"
+},
+"v1-55-10": {
+"en": "A nightingale pecking at a bunch of grapes",
+"motto_en": "My song will be the sweeter for it"
+},
+"v1-63-3": {
+"en": "A singing nightingale",
+"motto_en": "I sing out of love"
+},
+"v1-9-8": {
+"en": "Ostrich with outspread wings",
+"motto_en": "My feathers are of no use to me, but the use I make of them helps me"
+},
+"v1-20-6": {
+"en": "Ostrich hatching its eggs by breathing on them and gazing at them",
+"motto_en": "Its virtue is unlike that of others"
+},
+"v1-20-7": {
+"en": "Ostrich swallowing a horseshoe",
+"motto_en": "Virtue digests what is most grievous"
+},
+"v1-20-8": {
+"en": "Peacock spreading its tail",
+"motto_en": "He finds his reward in himself"
+},
+"v1-25-15": {
+"en": "A peacock spreading its tail and calling",
+"motto_en": "If he wants to please, he must keep silent"
+},
+"v1-26-12": {
+"en": "An ostrich swallowing a piece of iron",
+"motto_en": "It is hard, but it manages it"
+},
+"v1-26-13": {
+"en": "A peacock spreading its tail",
+"motto_en": "He shows the beauty he has"
+},
+"v1-30-13": {
+"en": "An ostrich running with outspread wings",
+"motto_en": "I do not fly, but I outrun all animals"
+},
+"v1-42-6": {
+"en": "Two ostrich feathers tied together with a knot",
+"motto_en": "Love makes lovers equal"
+},
+"v1-16-11": {
+"en": "Phoenix",
+"motto_en": "It will live in spite of death"
+},
+"v1-21-3": {
+"en": "Pelican drawing its own blood for its young",
+"motto_en": "I shed it for my own"
+},
+"v1-21-6": {
+"en": "The bird of paradise, which has no feet and is always flying",
+"motto_en": "It has no dealings with the earth"
+},
+"v1-25-7": {
+"en": "A bird of paradise flying with its young on its back",
+"motto_en": "I raise my children towards heaven"
+},
+"v1-28-15": {
+"en": "Phoenix",
+"motto_en": "It has no equal"
+},
+"v1-29-12": {
+"en": "A phoenix in a fire",
+"motto_en": "In order to live"
+},
+"v1-53-8": {
+"en": "A phoenix on its pyre",
+"motto_en": "My destiny to be reborn runs contrary to my destiny to die"
+},
+"v1-55-9": {
+"en": "A phoenix rising from its ashes",
+"motto_en": "I shall be as I was"
+},
+"v1-60-12": {
+"en": "A phoenix on its pyre without a sun",
+"motto_en": "I am waiting for my sun"
+},
+"v1-61-5": {
+"en": "A pelican feeding its young",
+"motto_en": "Life in death"
+},
+"v1-61-11": {
+"en": "A bird of paradise",
+"motto_en": "I seek higher things"
+},
+"v1-62-6": {
+"en": "A pelican with its young",
+"motto_en": "The virtue of the forefathers lives on with their blood"
+},
+"v1-5-10": {
+"en": "Owl",
+"motto_en": "It has more discretion than eloquence"
+},
+"v1-7-10": {
+"en": "Raven holding something in its beak",
+"motto_en": "The vengeance is just"
+},
+"v1-9-2": {
+"en": "Owl",
+"motto_en": "The night brings counsel"
+},
+"v1-21-14": {
+"en": "Magpie carrying nest material to a tree",
+"motto_en": "It is for me"
+},
+"v1-22-7": {
+"en": "Crow and an owl fighting",
+"motto_en": "No peace between us"
+},
+"v1-22-8": {
+"en": "Crow that has filled a jar of oil with stones to bring up the oil and drink it",
+"motto_en": "I will profit from it by my wits"
+},
+"v1-1-13": {
+"en": "Birds flying towards a cherry tree",
+"motto_en": "They are parasites or spongers"
+},
+"v1-5-14": {
+"en": "Bird in a cage trap",
+"motto_en": "To deceive its own kind"
+},
+"v1-7-2": {
+"en": "Birds on a bunch of grapes",
+"motto_en": "It is too little for two"
+},
+"v1-21-2": {
+"en": "Vulture perched above a chamber, waiting to pounce on some small bird",
+"motto_en": "I wait impatiently"
+},
+"v1-21-5": {
+"en": "Starling eating hemlock",
+"motto_en": "It is poison to others"
+},
+"v1-21-7": {
+"en": "Parrot in a cage",
+"motto_en": "I say nothing of my own"
+},
+"v1-22-3": {
+"en": "Woodpecker boring into a tree",
+"motto_en": "I am sure my labour will not be wasted"
+},
+"v1-32-6": {
+"en": "Bird tied to a tree trunk",
+"motto_en": "I do not fly when I want to"
+},
+"v1-34-7": {
+"en": "A moulting bird",
+"motto_en": "I renew myself"
+},
+"v1-39-5": {
+"en": "A sparrow",
+"motto_en": "Not everyone who wishes can be a sparrow"
+},
+"v1-51-13": {
+"en": "Several birds flying towards a cherry tree laden with fruit",
+"motto_en": "They are parasites or spongers"
+},
+"v1-54-9": {
+"en": "A bird of prey tied to its perch",
+"motto_en": "If once I can get free, look out"
+},
+"v1-58-11": {
+"en": "A bird on a tree trunk",
+"motto_en": "It sings so as to enchant"
+},
+"v1-3-1": {
+"en": "Snake hidden in the grass",
+"motto_en": "Be on your guard"
+},
+"v1-4-11": {
+"en": "Scorpion",
+"motto_en": "By dying, it heals the wound it made"
+},
+"v1-7-6": {
+"en": "Snake catching a bird",
+"motto_en": "The brave can go anywhere"
+},
+"v1-12-1": {
+"en": "Snake climbing to the top",
+"motto_en": "Nothing is impossible to virtue"
+},
+"v1-12-2": {
+"en": "Snake shedding its skin",
+"motto_en": "It renews itself"
+},
+"v1-12-4": {
+"en": "Snake biting its tail",
+"motto_en": "The end depends on the beginning"
+},
+"v1-12-5": {
+"en": "Scorpion",
+"motto_en": "It is a remedy once it is dead"
+},
+"v1-12-6": {
+"en": "Vipers, the head of one inside the other",
+"motto_en": "Love kills us"
+},
+"v1-12-8": {
+"en": "Viper pierced by its young",
+"motto_en": "It is treated as it treated others"
+},
+"v1-12-10": {
+"en": "Viper eating a spider",
+"motto_en": "The wicked feed on their own kind"
+},
+"v1-17-4": {
+"en": "A dragon at the foot of an apple tree laden with golden apples",
+"motto_en": "I will guard them better"
+},
+"v1-25-14": {
+"en": "A snake cut in two",
+"motto_en": "I have been neither put to death nor left alive"
+},
+"v1-29-13": {
+"en": "A snake stopping its ear with the tip of its tail",
+"motto_en": "It is so that I may live prudently"
+},
+"v1-30-12": {
+"en": "A snake shedding its skin between two stones",
+"motto_en": "I will be more beautiful when I leave my old skin"
+},
+"v1-35-13": {
+"en": "A viper devouring a scorpion",
+"motto_en": "Always worse"
+},
+"v1-37-15": {
+"en": "A scorpion in a sky",
+"motto_en": "It does more harm as a sign in the heavens than as a creature on earth"
+},
+"v1-62-7": {
+"en": "A snake cut in two",
+"motto_en": "To be joined again or to die"
+},
+"v1-5-5": {
+"en": "Beehive",
+"motto_en": "Its secret is penetrated by no one at all"
+},
+"v1-16-10": {
+"en": "Bee on its hive",
+"motto_en": "She defends her house with her weapons"
+},
+"v1-17-5": {
+"en": "A hive with honeybees",
+"motto_en": "There is more sweetness than bitterness"
+},
+"v1-22-11": {
+"en": "Hive with honeybees",
+"motto_en": "They all work at the same task"
+},
+"v1-22-12": {
+"en": "Honeybee on a rose",
+"motto_en": "I do it no harm"
+},
+"v1-27-4": {
+"en": "A bee",
+"motto_en": "I work for the altars and for the sick, or for God and for people"
+},
+"v1-41-12": {
+"en": "A swarm of bees",
+"motto_en": "It seeks a place to enrich"
+},
+"v1-46-3": {
+"en": "A bee on a flower bed",
+"motto_en": "Here I gather what I use elsewhere"
+},
+"v1-57-9": {
+"en": "A bee",
+"motto_en": "A bad smell drives it away"
+},
+"v1-57-14": {
+"en": "A bee",
+"motto_en": "She is always at work"
+},
+"v1-60-5": {
+"en": "An overturned beehive"
+},
+"v1-7-9": {
+"en": "Dolphin cast ashore",
+"motto_en": "I perish through what should have preserved me"
+},
+"v1-13-2": {
+"en": "Fish caught on a line",
+"motto_en": "It wanted to be caught"
+},
+"v1-13-4": {
+"en": "Fish trap",
+"motto_en": "It is shameful not to help those in misfortune"
+},
+"v1-17-3": {
+"en": "A fish or sea monster tied to a rock in a stormy sea",
+"motto_en": "Thus I rest in the midst of the storm"
+},
+"v1-19-2": {
+"en": "A whale stranded on the seashore",
+"motto_en": "Its own size destroys it"
+},
+"v1-19-4": {
+"en": "A dolphin the sea has cast ashore",
+"motto_en": "The sea puts its own creature to death"
+},
+"v1-19-6": {
+"en": "A dolphin looking upward",
+"motto_en": "I look to heaven"
+},
+"v1-19-7": {
+"en": "Several fish carried in by the tide",
+"motto_en": "What feeds us betrays us"
+},
+"v1-19-8": {
+"en": "A fish trap with fish caught inside and others outside trying to get in",
+"motto_en": "They are not all of the same mind"
+},
+"v1-19-9": {
+"en": "Pike eating another pike",
+"motto_en": "It does not spare its own kind"
+},
+"v1-19-11": {
+"en": "Large barbel",
+"motto_en": "It is better when old"
+},
+"v1-19-14": {
+"en": "Tuna, a sea fish",
+"motto_en": "I am strong enough to go alone"
+},
+"v1-19-15": {
+"en": "A frog on the head of a big fish, putting out its eyes",
+"motto_en": "Cunning plays a greater part in it than strength"
+},
+"v1-29-7": {
+"en": "A hook on the end of a line in the water, and a fish",
+"motto_en": "I catch nothing unless I am taken"
+},
+"v1-43-7": {
+"en": "A fish trap with fish inside",
+"motto_en": "It was less love that drew us here than our own mistake"
+},
+"v1-9-3": {
+"en": "Snail crawling on a small branch",
+"motto_en": "I go slowly, but with care"
+},
+"v1-9-12": {
+"en": "Tortoise",
+"motto_en": "I carry all my goods with me"
+},
+"v1-12-9": {
+"en": "Snail shut in its shell",
+"motto_en": "Happy is the one who has not ventured too far"
+},
+"v1-12-11": {
+"en": "Snail climbing a tree",
+"motto_en": "It carries all that is its own"
+},
+"v1-20-2": {
+"en": "Tortoise",
+"motto_en": "The best house is one’s own"
+},
+"v1-20-4": {
+"en": "Tortoise climbing a hill",
+"motto_en": "It will reach the top at last"
+},
+"v1-32-12": {
+"en": "Tortoise",
+"motto_en": "A faithful guardian of its house"
+},
+"v1-60-14": {
+"en": "A tortoise",
+"motto_en": "It is not late if it gets there"
+},
+"v1-8-10": {
+"en": "Salamander in a great fire",
+"motto_en": "I live where others die"
+},
+"v1-13-10": {
+"en": "Crocodile",
+"motto_en": "No span of time limits its growth"
+},
+"v1-13-12": {
+"en": "Crocodile",
+"motto_en": "It weeps in order to devour"
+},
+"v1-19-12": {
+"en": "A salamander in the middle of the fire",
+"motto_en": "My innocence lets me live in it"
+},
+"v1-26-15": {
+"en": "A crocodile",
+"motto_en": "It is astonishing that I am so big, having come from only an egg"
+},
+"v1-30-8": {
+"en": "A crocodile on the bank of the Nile or a river",
+"motto_en": "It knows the place and the time"
+},
+"v1-37-11": {
+"en": "A lizard with its body speckled with stars",
+"motto_en": "It hides venom beneath its glitter"
+},
+"v1-55-4": {
+"en": "A salamander in a fire",
+"motto_en": "I will put it out without its killing me"
+},
+"v1-9-9": {
+"en": "Butterfly burning itself",
+"motto_en": "Pleasure kills me"
+},
+"v1-19-1": {
+"en": "A spider’s web with a hornet breaking out and small flies caught in it",
+"motto_en": "Those who are strong escape"
+},
+"v1-22-13": {
+"en": "Cicada or grasshopper",
+"motto_en": "I am waiting for spring"
+},
+"v1-22-14": {
+"en": "Butterfly burning itself in a candle",
+"motto_en": "My pleasure costs me my life"
+},
+"v1-24-13": {
+"en": "Spider working to repair its torn web",
+"motto_en": "I will mend my interrupted work"
+},
+"v1-38-1": {
+"en": "A butterfly burning itself in a candle",
+"motto_en": "I find death in my pleasure"
+},
+"v1-45-7": {
+"en": "A spider’s web",
+"motto_en": "Yes and no"
+},
+"v1-49-15": {
+"en": "Wasps eating a snake",
+"motto_en": "This meal poisons them"
+},
+"v1-58-7": {
+"en": "A large fly",
+"motto_en": "A honey-making wound"
+},
+"v1-63-8": {
+"en": "A silkworm in its cocoon",
+"motto_en": "Though shut in, it is honoured by its work"
+},
+"v1-13-6": {
+"en": "Crayfish",
+"motto_en": "Forward and backward"
+},
+"v1-13-13": {
+"en": "Seal",
+"motto_en": "It is safe everywhere"
+},
+"v1-19-13": {
+"en": "A frog",
+"motto_en": "Water and land both suit me"
+},
+"v1-39-1": {
+"en": "An ant",
+"motto_en": "I live by my diligence and industry"
+},
+"v1-58-14": {
+"en": "A crayfish walking backwards",
+"motto_en": "So go my loves"
+},
+"v1-63-2": {
+"en": "A leech",
+"motto_en": "Its bite heals"
+},
+"v1-3-8": {
+"en": "Laurel wreath",
+"motto_en": "I must be crowned with it or die"
+},
+"v1-8-3": {
+"en": "Laurel",
+"motto_en": "Few people deserve me"
+},
+"v1-10-2": {
+"en": "Laurel with large branches",
+"motto_en": "I spring from a trunk accustomed to triumphs"
+},
+"v1-15-13": {
+"en": "Tied laurel wreath",
+"motto_en": "It is above the reach of chance"
+},
+"v1-15-14": {
+"en": "Planted laurel",
+"motto_en": "It is not gathered without toil"
+},
+"v1-24-9": {
+"en": "Laurel struck by lightning",
+"motto_en": "I am being stripped of my ancient privilege"
+},
+"v1-26-11": {
+"en": "A laurel",
+"motto_en": "It rewards the learned and the brave"
+},
+"v1-29-9": {
+"en": "A laurel planted beneath a sky from which lightning falls",
+"motto_en": "Virtue is not harmed by it"
+},
+"v1-31-6": {
+"en": "A laurel holding up a vine",
+"motto_en": "You work for others and not for yourselves"
+},
+"v1-36-9": {
+"en": "A newly planted laurel turning towards the sun",
+"motto_en": "Do not forget your first love"
+},
+"v1-40-6": {
+"en": "A laurel wreath",
+"motto_en": "To immortality"
+},
+"v1-43-8": {
+"en": "A laurel wreath",
+"motto_en": "Only the victor deserves it"
+},
+"v1-48-2": {
+"en": "A laurel wreath",
+"motto_en": "It is for you if you do well"
+},
+"v1-59-13": {
+"en": "A laurel wreath",
+"motto_en": "Toil is the reward"
+},
+"v1-60-3": {
+"en": "A laurel tree in the fire",
+"motto_en": "I cannot burn and keep silent"
+},
+"v1-2-6": {
+"en": "Cypress with some caterpillars on the ground",
+"motto_en": "I have nothing to do with you"
+},
+"v1-2-7": {
+"en": "Palm tree on a riverbank",
+"motto_en": "I come no other way"
+},
+"v1-7-13": {
+"en": "Cypress",
+"motto_en": "It is beautiful but barren"
+},
+"v1-18-13": {
+"en": "A palm tree with snakes and frogs at its foot",
+"motto_en": "Envy waits upon integrity"
+},
+"v1-25-4": {
+"en": "Two palm trees, male and female, joining together",
+"motto_en": "No fruit or greenery unless we are united"
+},
+"v1-25-6": {
+"en": "A palm tree standing straight and laden with fruit",
+"motto_en": "I am upright and fruitful"
+},
+"v1-33-3": {
+"en": "A palm tree",
+"motto_en": "It does not give way under the load"
+},
+"v1-55-1": {
+"en": "A palm tree with a sun above it",
+"motto_en": "He alone has all my love"
+},
+"v1-61-6": {
+"en": "Two palm trees joining at the top",
+"motto_en": "One shared leaning unites us"
+},
+"v1-2-11": {
+"en": "Oak",
+"motto_en": "Rare things are an advantage"
+},
+"v1-2-15": {
+"en": "Forked oak",
+"motto_en": "So that I would not be broken entirely"
+},
+"v1-7-5": {
+"en": "Gourd or calabash at the top",
+"motto_en": "Its rise will not last long"
+},
+"v1-7-14": {
+"en": "Oak wreath",
+"motto_en": "It is the reward for love of one’s fellow citizens"
+},
+"v1-18-2": {
+"en": "An oak",
+"motto_en": "It is proud to withstand the winds"
+},
+"v1-18-15": {
+"en": "A pruned and trimmed oak",
+"motto_en": "I sprout again after being wounded"
+},
+"v1-31-8": {
+"en": "Oak and a palm laden with fruit, representing the golden age",
+"motto_en": "We can no longer hope for that time to return"
+},
+"v1-31-11": {
+"en": "A whole pine cone",
+"motto_en": "You will get nothing from it unless you break it"
+},
+"v1-31-13": {
+"en": "A pine entwined with a gourd or calabash plant",
+"motto_en": "What comes up quickly does not last"
+},
+"v1-32-1": {
+"en": "Pine laden with its cones",
+"motto_en": "It is always ripe"
+},
+"v1-32-11": {
+"en": "Dead oak wrapped in ivy",
+"motto_en": "I wither with you"
+},
+"v1-41-3": {
+"en": "A pine high on a rock",
+"motto_en": "Who could uproot it?"
+},
+"v1-61-15": {
+"en": "Pine cone",
+"motto_en": "It yields only to fire"
+},
+"v1-4-13": {
+"en": "Weeping vine",
+"motto_en": "After tears, fruit"
+},
+"v1-10-5": {
+"en": "Vine no longer tied up",
+"motto_en": "It needs support"
+},
+"v1-31-7": {
+"en": "A vine standing upright without a stake",
+"motto_en": "It holds itself up"
+},
+"v1-43-11": {
+"en": "A cabbage beside a vine",
+"motto_en": "It is the remedy for intemperance"
+},
+"v1-48-7": {
+"en": "A ruined building covered in ivy",
+"motto_en": "I will live as long as it stands"
+},
+"v1-52-7": {
+"en": "Ivy creeping on the ground along a felled, dead tree",
+"motto_en": "By living I have overcome my fate"
+},
+"v1-52-11": {
+"en": "A vine laden with fruit leaning on a dead elm",
+"motto_en": "Dead as I am, I care for her just the same"
+},
+"v1-53-1": {
+"en": "A vine trailing on the ground, its stake broken",
+"motto_en": "I will surely die of it"
+},
+"v1-2-3": {
+"en": "Hawthorn",
+"motto_en": "Its scent is more pleasing"
+},
+"v1-9-15": {
+"en": "Open rose",
+"motto_en": "Good things harm the wicked"
+},
+"v1-10-15": {
+"en": "Planted lily",
+"motto_en": "It always has virtue"
+},
+"v1-27-1": {
+"en": "A plucked rose",
+"motto_en": "Though plucked, it keeps its sweet scent"
+},
+"v1-27-2": {
+"en": "A rosebud",
+"motto_en": "The less open, the more beautiful"
+},
+"v1-31-10": {
+"en": "A dry rose bush in winter",
+"motto_en": "Though neglected, I turn green again"
+},
+"v1-37-9": {
+"en": "A rose bush in a pot, with no roses yet",
+"motto_en": "One must bear its thorns and wait for its roses"
+},
+"v1-39-14": {
+"en": "A lily",
+"motto_en": "Its whiteness is not sullied by gold"
+},
+"v1-48-10": {
+"en": "A hundred-petalled rose",
+"motto_en": "Short-lived beauty"
+},
+"v1-52-4": {
+"en": "A rose on its stem in a vase full of water",
+"motto_en": "I am alive, it is true, but I live in tears"
+},
+"v1-53-14": {
+"en": "A rose bush laden with flowers",
+"motto_en": "No roses without thorns. Beautiful things are difficult"
+},
+"v1-56-9": {
+"en": "A rose among thorns",
+"motto_en": "Its modesty makes itself feared"
+},
+"v1-59-3": {
+"en": "A closed rosebud",
+"motto_en": "My scent will grow sweet"
+},
+"v1-1-7": {
+"en": "Marigold or sunflower",
+"motto_en": "I do not seek things of little consequence"
+},
+"v1-4-15": {
+"en": "Sunflower and its sun",
+"motto_en": "Never ungrateful"
+},
+"v1-23-5": {
+"en": "A heliotrope with a sun above it",
+"motto_en": "My desires follow him on his course"
+},
+"v1-25-3": {
+"en": "A heliotrope",
+"motto_en": "I alone always look at the sun"
+},
+"v1-41-5": {
+"en": "A sunflower with a sun",
+"motto_en": "I will follow him everywhere"
+},
+"v1-46-12": {
+"en": "A heliotrope",
+"motto_en": "For the sun alone"
+},
+"v1-48-1": {
+"en": "A heliotrope or sunflower with a sun above it",
+"motto_en": "I would not wish to follow anything less"
+},
+"v1-50-10": {
+"en": "A heliotrope under a sun",
+"motto_en": "For every degree he moves, I make a turn"
+},
+"v1-51-7": {
+"en": "A marigold or sunflower looking at the sun",
+"motto_en": "I do not seek things of little consequence"
+},
+"v1-52-1": {
+"en": "A sunflower",
+"motto_en": "Until he returns"
+},
+"v1-54-7": {
+"en": "A sunflower with its head bowed to the earth towards the setting sun",
+"motto_en": "I wait for him so that I may rise again"
+},
+"v1-58-2": {
+"en": "A weeping sunflower",
+"motto_en": "I am waiting for my sun"
+},
+"v1-61-9": {
+"en": "A heliotrope without a sun",
+"motto_en": "It cannot help but turn about"
+},
+"v1-2-5": {
+"en": "Olive tree and its branches",
+"motto_en": "I will sprout again with more strength"
+},
+"v1-2-8": {
+"en": "Fig tree with fruit",
+"motto_en": "Give your fruit without promising it"
+},
+"v1-2-12": {
+"en": "Apple tree extraordinarily laden with fruit",
+"motto_en": "My abundance destroys me"
+},
+"v1-2-13": {
+"en": "Olive tree",
+"motto_en": "I must be neither pruned nor uprooted"
+},
+"v1-2-14": {
+"en": "Mulberry tree",
+"motto_en": "I gain with time"
+},
+"v1-4-2": {
+"en": "Chestnut tree laden with fruit",
+"motto_en": "Its sweetness has a hard shell"
+},
+"v1-4-14": {
+"en": "Orange tree in its tub",
+"motto_en": "Without you I will die"
+},
+"v1-5-11": {
+"en": "Olive tree bearing a vine",
+"motto_en": "It is useless to join us"
+},
+"v1-8-2": {
+"en": "Mulberry tree",
+"motto_en": "I flower late, but I flower at last"
+},
+"v1-10-3": {
+"en": "Citron tree laden with fruit",
+"motto_en": "I would be nothing without the sun"
+},
+"v1-16-13": {
+"en": "Young citron tree",
+"motto_en": "Small as it is, it bears large fruit"
+},
+"v1-26-6": {
+"en": "An orange tree laden with flowers and fruit",
+"motto_en": "Winter takes nothing from me"
+},
+"v1-36-3": {
+"en": "An orange tree laden with fruit and flowers",
+"motto_en": "I can both promise and give"
+},
+"v1-42-13": {
+"en": "An olive tree on a trophy of arms",
+"motto_en": "These are the best foundations of peace"
+},
+"v1-43-12": {
+"en": "A fig tree surrounded by the herb called rue",
+"motto_en": "Company has taken away my bitterness and made me sweet"
+},
+"v1-45-5": {
+"en": "An olive branch wound around a mace",
+"motto_en": "Peace or war"
+},
+"v1-46-7": {
+"en": "A fig tree under a sun",
+"motto_en": "Winter is over"
+},
+"v1-53-6": {
+"en": "An olive tree sending up shoots from its roots at the foot",
+"motto_en": "They will grow, and so will my love"
+},
+"v1-58-8": {
+"en": "An open pomegranate",
+"motto_en": "I carry my worth with me"
+},
+"v1-58-10": {
+"en": "A pomegranate",
+"motto_en": "The best of me is hidden"
+},
+"v1-3-2": {
+"en": "Sheaf of wheat",
+"motto_en": "A heap made of small parts"
+},
+"v1-3-3": {
+"en": "The herb called houseleek",
+"motto_en": "Though no longer in the earth, it still lives"
+},
+"v1-3-6": {
+"en": "Bundle of hay",
+"motto_en": "All flesh, that is, all human beauty, is like me and is only hay"
+},
+"v1-8-13": {
+"en": "Burning sheaf of straw",
+"motto_en": "It will not last"
+},
+"v1-9-11": {
+"en": "Field of wheat ready for reaping",
+"motto_en": "Small parts will make a great heap"
+},
+"v1-10-8": {
+"en": "Clover with snakes",
+"motto_en": "Keep away, you profane"
+},
+"v1-10-9": {
+"en": "Poppies, the tallest among them",
+"motto_en": "The tallest fear being made equal to the small"
+},
+"v1-10-10": {
+"en": "Sheaf of wheat",
+"motto_en": "It belongs not to the one who cuts it but to the one who sowed it"
+},
+"v1-10-11": {
+"en": "Fern and a reed planted in the ground",
+"motto_en": "Keep away from people who are not in sympathy with you"
+},
+"v1-25-1": {
+"en": "A sheaf of wheat",
+"motto_en": "It is what spurs us to work"
+},
+"v1-36-10": {
+"en": "A reed beaten by the wind but lit by the sun",
+"motto_en": "The sun that raises me up is more powerful"
+},
+"v1-40-5": {
+"en": "A thistle or holly",
+"motto_en": "No one rubs against it"
+},
+"v1-47-3": {
+"en": "An ear of wheat breaking the stalk that cannot hold it up",
+"motto_en": "Too much weighs me down"
+},
+"v1-48-9": {
+"en": "A reed beaten by the winds",
+"motto_en": "Such is my fate"
+},
+"v1-48-11": {
+"en": "An ear of wheat shedding its grain on the ground",
+"motto_en": "This is how it will find new life"
+},
+"v1-48-14": {
+"en": "A nettle",
+"motto_en": "If you touch it lightly, it will sting you"
+},
+"v1-3-7": {
+"en": "Tuberose",
+"motto_en": "All last but a day"
+},
+"v1-10-14": {
+"en": "Planted but drooping tulip",
+"motto_en": "I languish when the sun is absent"
+},
+"v1-30-1": {
+"en": "The flower called crown imperial",
+"motto_en": "Its birth is modest and its old age honourable"
+},
+"v1-30-2": {
+"en": "The sunflower bloom",
+"motto_en": "I am waiting for my sun"
+},
+"v1-30-3": {
+"en": "A root and flowers of violets",
+"motto_en": "There is beauty in humility"
+},
+"v1-31-14": {
+"en": "Rose bush in bloom being eaten by ugly flies",
+"motto_en": "The sweet scent kills foul creatures"
+},
+"v1-34-6": {
+"en": "A stem putting out flowers as it is watered",
+"motto_en": "Little by little"
+},
+"v1-39-6": {
+"en": "A tulip",
+"motto_en": "Without its colours it would be nothing"
+},
+"v1-40-15": {
+"en": "A pomegranate flower",
+"motto_en": "I am waiting for my crown"
+},
+"v1-47-9": {
+"en": "A violet tied to a cypress",
+"motto_en": "I find only that scent sweet"
+},
+"v1-48-3": {
+"en": "Several roses in bloom",
+"motto_en": "Heavenly flowers last far longer"
+},
+"v1-48-6": {
+"en": "A rose bush in bloom with a garlic plant beside it",
+"motto_en": "My scent is the sweeter for it"
+},
+"v1-48-8": {
+"en": "A flower bed full of flowers under a rainy sky",
+"motto_en": "The grace of heaven enriches me"
+},
+"v1-48-13": {
+"en": "A bed of flowers with bees flying over them",
+"motto_en": "It is to draw profit from them"
+},
+"v1-48-15": {
+"en": "An anemone",
+"motto_en": "It does not last long"
+},
+"v1-52-10": {
+"en": "Several flowers in a flower bed blown over by the wind",
+"motto_en": "Thus the most beautiful things perish"
+},
+"v1-58-13": {
+"en": "A pansy",
+"motto_en": "You know it, do not speak of it"
+},
+"v1-2-2": {
+"en": "Pruned tree sprouting again",
+"motto_en": "By the grace of God"
+},
+"v1-2-9": {
+"en": "Willow",
+"motto_en": "I produce nothing"
+},
+"v1-2-10": {
+"en": "Myrrh tree",
+"motto_en": "More fertile through its wounds"
+},
+"v1-4-12": {
+"en": "Balsam tree dripping its balm",
+"motto_en": "I am wounded in order to heal"
+},
+"v1-8-14": {
+"en": "Tree trunk with a graft on it",
+"motto_en": "Skill keeps one alive"
+},
+"v1-9-5": {
+"en": "Tree cut down and toppled",
+"motto_en": "It was not done with a single blow"
+},
+"v1-9-6": {
+"en": "Tree being planted by a hand",
+"motto_en": "It is for my heirs"
+},
+"v1-10-6": {
+"en": "Branches of mulberry and laurel",
+"motto_en": "With enough rubbing, fire comes out"
+},
+"v1-10-7": {
+"en": "Dead elm trunk acting as a support",
+"motto_en": "This is being a friend even after death"
+},
+"v1-11-3": {
+"en": "Branch of coral rising out of the water",
+"motto_en": "It is strong and beautiful"
+},
+"v1-15-8": {
+"en": "Dead tree broken by the wind",
+"motto_en": "Its harm comes from its age"
+},
+"v1-15-11": {
+"en": "Rose branch with a rose",
+"motto_en": "It pleases, but it pricks"
+},
+"v1-16-5": {
+"en": "Pollarded willow",
+"motto_en": "It grows through its wounds"
+},
+"v1-17-1": {
+"en": "A graft set on an old tree",
+"motto_en": "When God wills"
+},
+"v1-18-4": {
+"en": "A dead tree covered in ivy",
+"motto_en": "It is pleasant to die giving life to others"
+},
+"v1-18-8": {
+"en": "An espaliered tree",
+"motto_en": "It must be bent, not broken"
+},
+"v1-18-10": {
+"en": "A caper bush growing out of a rock it has split",
+"motto_en": "It splits marble"
+},
+"v1-18-12": {
+"en": "A palm branch and a cypress branch entwined",
+"motto_en": "They will be each other’s reward"
+},
+"v1-31-12": {
+"en": "The tree called persea, whose leaf resembles a tongue and fruit a heart",
+"motto_en": "The union of heart and mouth"
+},
+"v1-34-13": {
+"en": "A frankincense tree dripping its gum onto a brazier",
+"motto_en": "My tears are precious"
+},
+"v1-35-1": {
+"en": "A juniper plant",
+"motto_en": "What use is scent without flowers?"
+},
+"v1-35-14": {
+"en": "A monogram carved on a young tree",
+"motto_en": "The tree grows, and love is born"
+},
+"v1-41-10": {
+"en": "A laurel branch and a myrtle branch",
+"motto_en": "One is the reward of the other"
+},
+"v1-41-13": {
+"en": "A branch of coral out of the water",
+"motto_en": "I come out to harden"
+},
+"v1-41-14": {
+"en": "A fruit tree in full blossom",
+"motto_en": "If the weather favours me"
+},
+"v1-46-5": {
+"en": "A very old tree trunk with a small shoot coming out of it",
+"motto_en": "It renews hope"
+},
+"v1-48-12": {
+"en": "A branch of coral rising out of the water",
+"motto_en": "It was a soft plant under the water"
+},
+"v1-53-2": {
+"en": "A tree shattered by lightning",
+"motto_en": "Acknowledge the power of God"
+},
+"v1-53-7": {
+"en": "A tree felled to the ground and putting out a few shoots",
+"motto_en": "It is some consolation in our misfortunes"
+},
+"v1-54-6": {
+"en": "A laurel trunk putting out a shoot under the sun",
+"motto_en": "I will draw my life from its death"
+},
+"v1-58-1": {
+"en": "A laurel branch",
+"motto_en": "I change only in dying"
+},
+"v1-58-9": {
+"en": "A branch of lilies",
+"motto_en": "Sweetness draws me"
+},
+"v1-59-7": {
+"en": "A graft sprouting",
+"motto_en": "In time"
+},
+"v1-59-14": {
+"en": "A tree with a vine wound around it",
+"motto_en": "More sweetness than height"
+},
+"v1-60-11": {
+"en": "An everlasting tree",
+"motto_en": "Always the same"
+},
+"v1-3-4": {
+"en": "The flower called marjoram",
+"motto_en": "It is not for you that I smell sweet"
+},
+"v1-3-5": {
+"en": "Plant bearing calabashes",
+"motto_en": "They do it by nature"
+},
+"v1-3-9": {
+"en": "Plant whose seed falls back",
+"motto_en": "We should hope for a second life"
+},
+"v1-8-1": {
+"en": "Box tree with a flute tied to it",
+"motto_en": "Whoever can sing lives long"
+},
+"v1-15-15": {
+"en": "Mushroom",
+"motto_en": "I am young and ripe at once"
+},
+"v1-18-6": {
+"en": "A Spanish broom, whose scent is sweet in the morning",
+"motto_en": "Morning is kind to the Muses"
+},
+"v1-24-5": {
+"en": "Mushroom",
+"motto_en": "What comes quickly soon dies"
+},
+"v1-28-9": {
+"en": "Onion",
+"motto_en": "Whoever bites me weeps"
+},
+"v1-28-10": {
+"en": "Melon",
+"motto_en": "One among many"
+},
+"v1-28-11": {
+"en": "Headed cabbage",
+"motto_en": "My firmness comes from my whiteness"
+},
+"v1-31-9": {
+"en": "Holly or a thorn bush",
+"motto_en": "Either bear being pricked or do not touch me"
+},
+"v1-34-11": {
+"en": "A garden watering can pouring out the water that fills it",
+"motto_en": "I weep and I moan"
+},
+"v1-43-13": {
+"en": "A lily plant",
+"motto_en": "Purity pleases"
+},
+"v1-48-5": {
+"en": "Aaron’s rod in flower",
+"motto_en": "It flowered when no one expected it"
+},
+"v1-53-5": {
+"en": "A felled coppice and cut wheat",
+"motto_en": "Our days are numbered"
+},
+"v1-61-2": {
+"en": "A twin fruit",
+"motto_en": "We are united in the same way"
+},
+"v1-62-2": {
+"en": "A chicory plant",
+"motto_en": "I turn white under my bonds"
+},
+"v1-4-7": {
+"en": "Sun",
+"motto_en": "It shines not for itself but for the universe"
+},
+"v1-11-13": {
+"en": "Rising sun with a bat",
+"motto_en": "Its brightness dazzles me"
+},
+"v1-17-8": {
+"en": "A midday sun above a calm sea",
+"motto_en": "It will never be dried up by the heat"
+},
+"v1-17-10": {
+"en": "A sun surrounded by clouds",
+"motto_en": "It will scatter whatever stands against its light"
+},
+"v1-25-13": {
+"en": "An eclipsed sun",
+"motto_en": "It languishes, but it burns"
+},
+"v1-27-11": {
+"en": "Sun covered by a cloud, with a few rays escaping",
+"motto_en": "It hides many more"
+},
+"v1-33-9": {
+"en": "A sun surrounded by a cloud",
+"motto_en": "Obstacles crown me"
+},
+"v1-40-13": {
+"en": "A sun covered by a cloud",
+"motto_en": "It hides before the storm"
+},
+"v1-42-15": {
+"en": "A sun piercing the clouds",
+"motto_en": "This is how it breaks through obstacles"
+},
+"v1-44-9": {
+"en": "A setting sun whose lengthening shadows mark the hour on a sundial",
+"motto_en": "As the sun sets and draws away, my grief grows"
+},
+"v1-47-1": {
+"en": "A sun",
+"motto_en": "I neither turn back nor stray"
+},
+"v1-55-13": {
+"en": "A sun and a crescent moon",
+"motto_en": "If you look on me, I will grow"
+},
+"v1-55-14": {
+"en": "A sun in the zodiac",
+"motto_en": "It never strays"
+},
+"v1-55-15": {
+"en": "A sun",
+"motto_en": "Its labour has no end"
+},
+"v1-56-3": {
+"en": "A sun",
+"motto_en": "It does good as it passes"
+},
+"v1-57-3": {
+"en": "A sun",
+"motto_en": "It is wholly yours"
+},
+"v1-60-10": {
+"en": "A sun",
+"motto_en": "It shines everywhere"
+},
+"v1-61-4": {
+"en": "A sun and a flaming heart below it",
+"motto_en": "I raise up or I consume"
+},
+"v1-62-5": {
+"en": "A setting sun",
+"motto_en": "It burns even from afar"
+},
+"v1-62-10": {
+"en": "A sun with a dog below it",
+"motto_en": "Nothing more ardent, nothing more faithful"
+},
+"v1-62-12": {
+"en": "A sun",
+"motto_en": "Without you I can do nothing"
+},
+"v1-63-5": {
+"en": "An eclipsed sun",
+"motto_en": "I grow pale, but I do not die"
+},
+"v1-63-11": {
+"en": "A sun surrounded by mist",
+"motto_en": "Made greater by the hatred of its enemies"
+},
+"v1-6-2": {
+"en": "Moon among the stars",
+"motto_en": "One is more to me than a thousand"
+},
+"v1-6-11": {
+"en": "Moon with a dog barking below",
+"motto_en": "Its height makes it scorn fools"
+},
+"v1-12-13": {
+"en": "Full moon",
+"motto_en": "It makes itself felt more at sea than on land"
+},
+"v1-12-15": {
+"en": "Crescent moon",
+"motto_en": "Virtue is always growing"
+},
+"v1-26-2": {
+"en": "A moon",
+"motto_en": "It receives light and gives it back"
+},
+"v1-33-5": {
+"en": "A crescent moon",
+"motto_en": "It is the sun, like a brother, that gives it light"
+},
+"v1-34-10": {
+"en": "The moon moving towards the sun",
+"motto_en": "May I not come near you?"
+},
+"v1-35-5": {
+"en": "A moon in eclipse",
+"motto_en": "Sun, come to my aid"
+},
+"v1-37-13": {
+"en": "A moon accompanied by stars",
+"motto_en": "By the light of the sun, not their own"
+},
+"v1-56-2": {
+"en": "A moon among the stars",
+"motto_en": "One is worth more than so many thousands"
+},
+"v1-63-9": {
+"en": "A new moon",
+"motto_en": "It was hidden, but it did not fail the world"
+},
+"v1-12-3": {
+"en": "Star",
+"motto_en": "It has all its fires"
+},
+"v1-12-7": {
+"en": "Star",
+"motto_en": "Who knows whether it is good or bad?"
+},
+"v1-12-12": {
+"en": "Star",
+"motto_en": "It guides but does not force"
+},
+"v1-14-3": {
+"en": "Comet",
+"motto_en": "It is not innocent of our misfortunes"
+},
+"v1-16-8": {
+"en": "Comet",
+"motto_en": "No one sees me without regretting it"
+},
+"v1-23-15": {
+"en": "Star",
+"motto_en": "It shows where we must go"
+},
+"v1-28-7": {
+"en": "Star in the firmament",
+"motto_en": "It is fixed in the sky and shines on the earth"
+},
+"v1-37-2": {
+"en": "A comet",
+"motto_en": "I do not mind vanishing, so long as I have burned"
+},
+"v1-43-1": {
+"en": "A star",
+"motto_en": "It shines the same but does not have the same influence"
+},
+"v1-53-9": {
+"en": "A star fallen on a tomb",
+"motto_en": "Its death is a happy one"
+},
+"v1-57-13": {
+"en": "The pole star, which never sets",
+"motto_en": "No star is more watchful than this one"
+},
+"v1-14-9": {
+"en": "Sky darkened at night",
+"motto_en": "Our light has been stolen from us"
+},
+"v1-25-8": {
+"en": "A rainbow",
+"motto_en": "It makes the air serene"
+},
+"v1-25-10": {
+"en": "A rainbow",
+"motto_en": "It shines and calms the air"
+},
+"v1-25-12": {
+"en": "A rainbow",
+"motto_en": "Without the sun my beauty is unknown"
+},
+"v1-27-12": {
+"en": "Flash of lightning coming out of a cloud",
+"motto_en": "It is brighter when it appears"
+},
+"v1-29-1": {
+"en": "A windmill",
+"motto_en": "My income lies in the storm"
+},
+"v1-33-1": {
+"en": "A thunderbolt splitting a rock",
+"motto_en": "It breaks it and nothing can prevent it"
+},
+"v1-42-9": {
+"en": "A wind stirring up a sea",
+"motto_en": "It troubles it, but it raises it up"
+},
+"v1-46-1": {
+"en": "A rainbow",
+"motto_en": "No rain without the sun"
+},
+"v1-46-6": {
+"en": "A flash of lightning",
+"motto_en": "Fear what follows me"
+},
+"v1-46-9": {
+"en": "A flash of lightning coming out of a cloud",
+"motto_en": "God never leaves me"
+},
+"v1-56-1": {
+"en": "A flash of lightning",
+"motto_en": "I die as I am born"
+},
+"v1-56-4": {
+"en": "A rainbow",
+"motto_en": "After the rain it will bring fair weather"
+},
+"v1-57-2": {
+"en": "A thunderbolt",
+"motto_en": "Nothing burns more fiercely"
+},
+"v1-57-6": {
+"en": "A wind kindling a fire",
+"motto_en": "It kindles it or revives it"
+},
+"v1-5-1": {
+"en": "Lighted torch",
+"motto_en": "It loses none of its light"
+},
+"v1-9-7": {
+"en": "Crossed firebrands, alight",
+"motto_en": "They set each other on fire"
+},
+"v1-14-7": {
+"en": "Candlestick holding several torches lit together",
+"motto_en": "One and the same fire burns us"
+},
+"v1-15-7": {
+"en": "Rocket in flight",
+"motto_en": "It rises as long as it has life"
+},
+"v1-16-4": {
+"en": "Fire bursting from a bomb",
+"motto_en": "This force cannot be stopped"
+},
+"v1-26-14": {
+"en": "A lighted match cord",
+"motto_en": "It is consumed in war"
+},
+"v1-28-5": {
+"en": "Lighted torch",
+"motto_en": "It gives light in the night"
+},
+"v1-28-6": {
+"en": "Smoking perfume burner",
+"motto_en": "It is useful and pleasant"
+},
+"v1-29-14": {
+"en": "A smoking censer",
+"motto_en": "It smells sweet only when it burns"
+},
+"v1-33-13": {
+"en": "Smoke in the air",
+"motto_en": "It rises to the sky to grow bright"
+},
+"v1-34-8": {
+"en": "A lighted musket match",
+"motto_en": "It burns to the very end"
+},
+"v1-40-8": {
+"en": "An upturned torch going out",
+"motto_en": "What fed me puts me to death"
+},
+"v1-41-8": {
+"en": "A fire in a tree",
+"motto_en": "It will burn itself or burn others"
+},
+"v1-42-1": {
+"en": "A torch held by two hands",
+"motto_en": "A single flame for two people"
+},
+"v1-43-10": {
+"en": "A lighted lamp",
+"motto_en": "One must work more than drink"
+},
+"v1-46-14": {
+"en": "The sphere of fire",
+"motto_en": "Here is the pure source of fire"
+},
+"v1-47-11": {
+"en": "A torch stub burning out as night appears",
+"motto_en": "Favours go and misfortunes come"
+},
+"v1-48-4": {
+"en": "A lighted match cord",
+"motto_en": "To the end"
+},
+"v1-50-3": {
+"en": "A rocket in flight",
+"motto_en": "Fire follows me everywhere"
+},
+"v1-50-5": {
+"en": "A firework burning in the water",
+"motto_en": "I live on what is opposed to me"
+},
+"v1-54-1": {
+"en": "A flame rising into the air",
+"motto_en": "I aspire only to lofty things"
+},
+"v1-54-15": {
+"en": "A lit pyre",
+"motto_en": "Either I will burn or I will be burned"
+},
+"v1-56-14": {
+"en": "A candle in a lantern",
+"motto_en": "It does not fear the wind"
+},
+"v1-59-9": {
+"en": "A skyrocket",
+"motto_en": "Its glory is enclosed within it"
+},
+"v1-62-3": {
+"en": "A fire on an altar",
+"motto_en": "Eternal because pure"
+},
+"v1-62-4": {
+"en": "A large flame",
+"motto_en": "I do not rejoice in going downward"
+},
+"v1-63-6": {
+"en": "A lit torch",
+"motto_en": "If I shone less, I would live longer"
+},
+"v1-63-7": {
+"en": "A rocket in the air throwing out stars",
+"motto_en": "It had hidden its light in its flight"
+},
+"v1-1-1": {
+"en": "Ship at sea",
+"motto_en": "Its wish is about to be fulfilled"
+},
+"v1-19-5": {
+"en": "A ship in full sail stopped by a small fish",
+"motto_en": "What stops me cannot be seen"
+},
+"v1-23-10": {
+"en": "Lighthouse on the seashore",
+"motto_en": "It lights the sea and the land"
+},
+"v1-25-5": {
+"en": "A ship held by two anchors",
+"motto_en": "I stand firm on these two supports"
+},
+"v1-27-6": {
+"en": "A ship tossed by the storm",
+"motto_en": "The wind governs me"
+},
+"v1-32-2": {
+"en": "Two crossed ship’s anchors",
+"motto_en": "A single one would not be enough in a great storm"
+},
+"v1-36-4": {
+"en": "A ship fully rigged to set sail",
+"motto_en": "I hold the hopes of many"
+},
+"v1-41-1": {
+"en": "A blazing fire ship",
+"motto_en": "It threatens and has no fear"
+},
+"v1-42-8": {
+"en": "A ship reaching port in a storm",
+"motto_en": "I will get there in spite of the winds"
+},
+"v1-43-9": {
+"en": "A ship’s tiller",
+"motto_en": "It must be held straight"
+},
+"v1-50-7": {
+"en": "A ship ready to leave",
+"motto_en": "I will leave only with a fair wind"
+},
+"v1-51-1": {
+"en": "A ship at sea coming into port in full sail",
+"motto_en": "Its wish is about to be fulfilled"
+},
+"v1-54-2": {
+"en": "A ship with the Golden Fleece on its mast",
+"motto_en": "Boldness met with good fortune"
+},
+"v1-59-2": {
+"en": "A boat following large ships from afar",
+"motto_en": "I will follow them and catch up with them"
+},
+"v1-59-5": {
+"en": "A galley with sail and oars",
+"motto_en": "Everything serves me"
+},
+"v1-59-10": {
+"en": "A ship battered by the winds",
+"motto_en": "In vain the winds league against me"
+},
+"v1-2-1": {
+"en": "Mountain covered with trees",
+"motto_en": "Provided it is favourable"
+},
+"v1-2-4": {
+"en": "Mountain",
+"motto_en": "The path of virtue is difficult"
+},
+"v1-4-3": {
+"en": "Flaming incense burner",
+"motto_en": "I do not mind being consumed, as long as I am pleasing"
+},
+"v1-8-8": {
+"en": "Lit torch turned upside down",
+"motto_en": "What fed it makes it die"
+},
+"v1-16-1": {
+"en": "Lit stub of a torch",
+"motto_en": "It shines as it dies"
+},
+"v1-17-11": {
+"en": "A rock in the middle of a stormy sea",
+"motto_en": "It is calm in the storm"
+},
+"v1-26-8": {
+"en": "A burning mountain",
+"motto_en": "It spreads terror everywhere"
+},
+"v1-29-4": {
+"en": "A mountain throwing fire from its top",
+"motto_en": "The cause of this fire is hidden"
+},
+"v1-37-14": {
+"en": "A mountain struck by lightning",
+"motto_en": "It is subject to God and his anger"
+},
+"v1-40-10": {
+"en": "A rock in the sea",
+"motto_en": "It breaks those who try to overthrow it"
+},
+"v1-42-3": {
+"en": "A mountain whose summit rises above the clouds",
+"motto_en": "It is above the storms"
+},
+"v1-42-5": {
+"en": "A mountain with a palm tree on its summit",
+"motto_en": "I grow great amid difficulties"
+},
+"v1-42-10": {
+"en": "A rock attacked by four winds",
+"motto_en": "I do not fear them"
+},
+"v1-44-11": {
+"en": "A rock with a spring flowing from it",
+"motto_en": "It will never weep enough"
+},
+"v1-46-15": {
+"en": "A very high mountain",
+"motto_en": "I am raised up to be seen by everyone"
+},
+"v1-52-12": {
+"en": "Mount Etna giving off thick smoke mixed with flames",
+"motto_en": "These are the traces of my old love"
+},
+"v1-54-3": {
+"en": "A bundle of lit match cord",
+"motto_en": "It will last to the end"
+},
+"v1-54-14": {
+"en": "A fountain gushing at the foot of a mountain",
+"motto_en": "I will rise as high as my source"
+},
+"v1-17-6": {
+"en": "A spring flowing from a rock in the middle of the sea",
+"motto_en": "My sweetness is small compared with the salt sea"
+},
+"v1-27-5": {
+"en": "A river",
+"motto_en": "It makes itself famous by its course"
+},
+"v1-29-10": {
+"en": "Water falling drop by drop on a stone and piercing it",
+"motto_en": "That is my hope"
+},
+"v1-33-7": {
+"en": "A winding river flowing to the sea",
+"motto_en": "I make many turns, but I do not stray"
+},
+"v1-33-12": {
+"en": "A river falling into the sea",
+"motto_en": "It is greatest near its end"
+},
+"v1-33-14": {
+"en": "A stream flowing into a river",
+"motto_en": "It loses its name but grows larger"
+},
+"v1-35-12": {
+"en": "A river flowing in many bends",
+"motto_en": "Restless in its rest"
+},
+"v1-36-6": {
+"en": "A torrent that overturns and yet waters",
+"motto_en": "If I do damage, I make amends"
+},
+"v1-36-7": {
+"en": "A pond with several circles traced on its surface",
+"motto_en": "As one ends, another grows"
+},
+"v1-19-10": {
+"en": "Globe of the world on a crayfish",
+"motto_en": "The world is going backwards"
+},
+"v1-25-2": {
+"en": "The globe of the earth held up in the air",
+"motto_en": "It holds itself up"
+},
+"v1-29-6": {
+"en": "A globe of the world divided into the four elements",
+"motto_en": "Now I can bring forth"
+},
+"v1-46-13": {
+"en": "The Ram of the zodiac",
+"motto_en": "It begins the happiness of the years"
+},
+"v1-49-9": {
+"en": "A flaming chariot with its pole pointing up to show that it is rising",
+"motto_en": "I go where piety has led my ancestors"
+},
+"v1-52-9": {
+"en": "A ploughed field where the wheat is beginning to sprout",
+"motto_en": "You must die to live again"
+},
+"v1-61-7": {
+"en": "A world tipped on its side",
+"motto_en": "A fool trusts it"
+},
+"v1-62-14": {
+"en": "Tears",
+"motto_en": "I weep for your absence"
+},
+"v1-13-1": {
+"en": "Cupid holding a flaming heart",
+"motto_en": "To burn and be silent"
+},
+"v1-13-3": {
+"en": "Cupid hiding something with his hand",
+"motto_en": "Neither noise nor show"
+},
+"v1-13-5": {
+"en": "Cupid taking a heart",
+"motto_en": "After sorrows, pleasures"
+},
+"v1-13-7": {
+"en": "Cupid forging a heart",
+"motto_en": "It is made only for you"
+},
+"v1-13-9": {
+"en": "Blind Cupid led by a dog",
+"motto_en": "Faithfulness leads me"
+},
+"v1-13-11": {
+"en": "Cupid choosing a heart",
+"motto_en": "One alone is enough for me"
+},
+"v1-13-14": {
+"en": "Cupid fishing",
+"motto_en": "I attach myself to those who deserve it"
+},
+"v1-18-1": {
+"en": "A Cupid with his mouth bound",
+"motto_en": "I am mute, but I am not blind"
+},
+"v1-18-3": {
+"en": "Two Cupids offering each other their hearts",
+"motto_en": "One for the other"
+},
+"v1-18-5": {
+"en": "A Cupid grafting a tree",
+"motto_en": "Its fruit is all the sweeter"
+},
+"v1-18-7": {
+"en": "A Cupid weeping at the foot of a tomb",
+"motto_en": "I weep for her death and my life"
+},
+"v1-18-11": {
+"en": "A Cupid abandoning his weapons to follow a heart",
+"motto_en": "I have left everything for you"
+},
+"v1-18-14": {
+"en": "A Cupid pouring water on a flaming heart",
+"motto_en": "It will never go out"
+},
+"v1-24-2": {
+"en": "Cupid burning the tips of his arrows in a fire",
+"motto_en": "This fire is slow, but it will last forever"
+},
+"v1-24-4": {
+"en": "Cupid sowing poppy seeds",
+"motto_en": "It is to forget all my woes"
+},
+"v1-24-6": {
+"en": "Cupid sharpening his arrow on a grindstone",
+"motto_en": "I see the rest turn, but my mind is constant"
+},
+"v1-24-8": {
+"en": "Cupid on a garden gate",
+"motto_en": "It is for friends, not for enemies"
+},
+"v1-24-10": {
+"en": "Cupid pouring out a bag of gold coins",
+"motto_en": "It is with gold that I am won over"
+},
+"v1-24-12": {
+"en": "Cupid without quiver, bow or arrows, but blindfolded",
+"motto_en": "The beautiful eyes of the nymphs are my arrows"
+},
+"v1-44-2": {
+"en": "A Cupid shooting an arrow at a heart",
+"motto_en": "In constancy and in love"
+},
+"v1-44-4": {
+"en": "A Cupid holding three hearts",
+"motto_en": "Receive the most faithful"
+},
+"v1-44-6": {
+"en": "A Cupid working at the foot of a rock",
+"motto_en": "With time"
+},
+"v1-44-8": {
+"en": "A Cupid embracing a column topped with a heart",
+"motto_en": "Nothing surpasses constancy"
+},
+"v1-44-10": {
+"en": "A Cupid carrying off a heart",
+"motto_en": "In spite of Envy"
+},
+"v1-44-12": {
+"en": "A Cupid choosing one heart among several",
+"motto_en": "One alone is enough for me"
+},
+"v1-44-14": {
+"en": "A Cupid fighting a dragon",
+"motto_en": "Love alone is the strongest"
+},
+"v1-47-2": {
+"en": "A Cupid holding a torch",
+"motto_en": "It will never go out"
+},
+"v1-47-6": {
+"en": "A Cupid holding a war banner",
+"motto_en": "I will die or I will bring it back"
+},
+"v1-47-8": {
+"en": "A Cupid putting wings on a tortoise",
+"motto_en": "So that it may go faster"
+},
+"v1-47-10": {
+"en": "Cupid crossing the water on his quiver",
+"motto_en": "Love finds a way"
+},
+"v1-47-12": {
+"en": "A Cupid holding a heart",
+"motto_en": "I cannot burn and be silent"
+},
+"v1-47-14": {
+"en": "A Cupid spinning rope",
+"motto_en": "As I move away, my bonds grow"
+},
+"v1-49-4": {
+"en": "A Cupid drawing in a net full of hearts",
+"motto_en": "None will escape"
+},
+"v1-49-6": {
+"en": "A Cupid receiving chains from a woman",
+"motto_en": "They are hard but dear to me"
+},
+"v1-49-10": {
+"en": "A Cupid holding a heart on a pillow",
+"motto_en": "My heart is at its ease"
+},
+"v1-49-12": {
+"en": "A sleeping Cupid",
+"motto_en": "Rest destroys me"
+},
+"v1-49-14": {
+"en": "A Cupid shooting several arrows at a breastplate",
+"motto_en": "Nothing resists Love"
+},
+"v1-62-13": {
+"en": "A Cupid striking a light with flint and steel",
+"motto_en": "At the right moment"
+},
+"v1-23-9": {
+"en": "Heart on the water",
+"motto_en": "It plays after the storm"
+},
+"v1-23-13": {
+"en": "Two flaming hearts",
+"motto_en": "To make the two into one"
+},
+"v1-38-6": {
+"en": "A heart",
+"motto_en": "It is outside what it is inside"
+},
+"v1-44-13": {
+"en": "A heart with a portrait engraved on it",
+"motto_en": "It will remain there as long as I live"
+},
+"v1-49-8": {
+"en": "Two hearts tied by a love knot",
+"motto_en": "It is the same amid diversity"
+},
+"v1-53-12": {
+"en": "A heart between a lily and roses",
+"motto_en": "Grace, purity and love"
+},
+"v1-60-4": {
+"en": "A heart pierced by an arrow, with other arrows beside it",
+"motto_en": "Only one wounds me"
+},
+"v1-60-13": {
+"en": "A heart carried off by wings",
+"motto_en": "They carry it away"
+},
+"v1-61-3": {
+"en": "A heart kindled by the Sun’s rays through a burning mirror",
+"motto_en": "In flames and yet it does not burn"
+},
+"v1-61-8": {
+"en": "Two flaming hearts joining",
+"motto_en": "Of our two hearts Love has made only one"
+},
+"v1-61-10": {
+"en": "A flaming heart between two flowers",
+"motto_en": "Grace, purity and love"
+},
+"v1-62-8": {
+"en": "A heart kindled by the Sun through a burning mirror",
+"motto_en": "Nothing impure sets me alight"
+},
+"v1-1-6": {
+"en": "Hercules seated with his usual weapons",
+"motto_en": "This attack is a rash act"
+},
+"v1-1-14": {
+"en": "Satyr seated at the edge of a wood",
+"motto_en": "Lust"
+},
+"v1-18-9": {
+"en": "A Hercules wounded by an arrow",
+"motto_en": "Virtue grows strong from a wound"
+},
+"v1-24-14": {
+"en": "Vestal virgin tending a fire on an altar, and a Cupid with his torch speaking to her",
+"motto_en": "My fire will last longer than yours"
+},
+"v1-45-2": {
+"en": "Apollo catching Daphne, who is changed into a laurel",
+"motto_en": "He runs after laurels and finds them"
+},
+"v1-45-4": {
+"en": "Apollo, or a Sun in the sky, with the nymph Leucothoe half buried and changed into the tree that bears incense",
+"motto_en": "He prepares himself incense for immortality"
+},
+"v1-45-6": {
+"en": "Apollo flaying Marsyas after defeating him in a singing contest",
+"motto_en": "He avenges the fine arts"
+},
+"v1-45-10": {
+"en": "The nymph Clytie lying faint on the ground and looking at the Sun, with a marigold flower or stalk, or a sunflower, beside her",
+"motto_en": "He deserves to be loved, even at the cost of her life"
+},
+"v1-45-12": {
+"en": "The nymph Coronis pierced by an arrow, with the Sun above",
+"motto_en": "He avenges his offended divinity"
+},
+"v1-45-14": {
+"en": "Apollo killing with his arrows the serpent Python that was laying waste the earth",
+"motto_en": "This is how he is useful to the world"
+},
+"v1-51-6": {
+"en": "A Hercules seated with his usual weapons, and an armed child attacking him",
+"motto_en": "This attack is a rash act"
+},
+"v1-51-14": {
+"en": "A Satyr seated at the edge of a wood",
+"motto_en": "Lust"
+},
+"v1-62-1": {
+"en": "Fortune",
+"motto_en": "Nothing without you"
+},
+"v1-1-2": {
+"en": "Man having himself drawn along",
+"motto_en": "The wise man can tame and overcome the most violent and the most furious"
+},
+"v1-1-4": {
+"en": "Armed man",
+"motto_en": "Neither of the two can do anything alone, but together they can do everything"
+},
+"v1-1-8": {
+"en": "Old man lying down and gazing at the stars",
+"motto_en": "It is idleness"
+},
+"v1-1-10": {
+"en": "Thin woman with snakes for hair",
+"motto_en": "It is Envy"
+},
+"v1-1-12": {
+"en": "Young man looking at his reflection",
+"motto_en": "Self-love"
+},
+"v1-4-4": {
+"en": "Hands holding a knot",
+"motto_en": "As they move apart, they tighten it"
+},
+"v1-5-2": {
+"en": "Hand armed with an iron gauntlet",
+"motto_en": "One needs judgement and strength"
+},
+"v1-8-15": {
+"en": "The head of Janus on a cube",
+"motto_en": "Wisdom is unshakeable"
+},
+"v1-14-2": {
+"en": "Head with two faces",
+"motto_en": "Prudence makes them see on all sides"
+},
+"v1-14-4": {
+"en": "Pallas armed",
+"motto_en": "A girl must be closely watched"
+},
+"v1-14-8": {
+"en": "Naked man walking",
+"motto_en": "I carry with me all that is mine"
+},
+"v1-14-10": {
+"en": "Bodies of men joined into one",
+"motto_en": "Concord is invincible"
+},
+"v1-14-12": {
+"en": "Child trying to pull down the branches",
+"motto_en": "One must strive against difficulties to succeed in one’s undertaking"
+},
+"v1-14-14": {
+"en": "Pallas armed",
+"motto_en": "It is in wine that prudence shows itself"
+},
+"v1-34-2": {
+"en": "A hand dropping a writing quill",
+"motto_en": "Refrain from invective"
+},
+"v1-38-4": {
+"en": "A hand dropping a coin into another hand",
+"motto_en": "To give promptly is to give twice"
+},
+"v1-47-4": {
+"en": "A man embracing a cloud",
+"motto_en": "Pretence is of no use"
+},
+"v1-51-2": {
+"en": "A man having himself drawn in a chariot pulled by two lions",
+"motto_en": "The wise man can tame and overcome the most violent and the most furious"
+},
+"v1-51-4": {
+"en": "An armed man and another dressed as a man of law",
+"motto_en": "Neither of the two can do anything alone, but together they can do everything"
+},
+"v1-51-10": {
+"en": "A thin woman with snakes for hair, holding a thorn stick",
+"motto_en": "It is Envy"
+},
+"v1-51-12": {
+"en": "A young man looking at and admiring himself in a fountain",
+"motto_en": "Self-love"
+},
+"v1-52-14": {
+"en": "Two hands holding, one a stone, the other a fire steel, and striking fire",
+"motto_en": "This is the effect of true faithfulness and perfect love"
+},
+"v1-59-11": {
+"en": "A closed hand holding fleas",
+"motto_en": "They are hard to keep"
+},
+"v1-61-13": {
+"en": "Hand holding a book",
+"motto_en": "No one has the right to open it"
+},
+"v1-7-11": {
+"en": "Sphinx",
+"motto_en": "Who can answer it?"
+},
+"v1-13-15": {
+"en": "Hydra",
+"motto_en": "Hercules would hardly defeat me"
+},
+"v1-41-9": {
+"en": "A Gorgon",
+"motto_en": "Do not look at me"
+},
+"v1-62-15": {
+"en": "An Ethiopian worshipping the Sun",
+"motto_en": "I adore what burns me"
+},
+"v1-4-6": {
+"en": "Clock with counterweights",
+"motto_en": "Its movement comes from its weight"
+},
+"v1-4-8": {
+"en": "Watch",
+"motto_en": "It runs by hidden movements"
+},
+"v1-23-12": {
+"en": "Sundial below some clouds",
+"motto_en": "The clouds rob me of my light"
+},
+"v1-27-7": {
+"en": "A watch",
+"motto_en": "My worth comes from my accuracy"
+},
+"v1-33-4": {
+"en": "A sundial exposed to the Sun",
+"motto_en": "It is always moving"
+},
+"v1-33-10": {
+"en": "A watch",
+"motto_en": "Calm outside and stirring within"
+},
+"v1-36-12": {
+"en": "An open pocket watch",
+"motto_en": "Its movements are hidden"
+},
+"v1-41-15": {
+"en": "A clock dial",
+"motto_en": "I will mark the hours in proportion to my strength"
+},
+"v1-50-2": {
+"en": "A sundial in the Sun",
+"motto_en": "I do not love darkness"
+},
+"v1-52-3": {
+"en": "A sundial in the Sun",
+"motto_en": "Without its return I become useless"
+},
+"v1-52-5": {
+"en": "A watch",
+"motto_en": "The faithful interpreter of the Sun"
+},
+"v1-53-15": {
+"en": "A watch",
+"motto_en": "Calm outside and stirring within"
+},
+"v1-58-12": {
+"en": "An hourglass",
+"motto_en": "So goes my life"
+},
+"v1-59-4": {
+"en": "A sundial without Sun",
+"motto_en": "A blind man without a stick"
+},
+"v1-22-15": {
+"en": "Mirror with a fly falling",
+"motto_en": "It would cling to it better if it were less polished"
+},
+"v1-23-8": {
+"en": "Mirror",
+"motto_en": "I shine more when I am moved"
+},
+"v1-25-9": {
+"en": "A burning mirror exposed to the Sun",
+"motto_en": "I draw my brilliance and my fire from him"
+},
+"v1-27-8": {
+"en": "A mirror",
+"motto_en": "I am loved for my clearness"
+},
+"v1-27-14": {
+"en": "Burning mirror",
+"motto_en": "It catches fire, but with the fire of Heaven"
+},
+"v1-36-5": {
+"en": "A burning mirror exposed to the Sun",
+"motto_en": "I give as much as I receive"
+},
+"v1-40-12": {
+"en": "A mirror",
+"motto_en": "It shows faults and does not take them on"
+},
+"v1-46-4": {
+"en": "A mirror",
+"motto_en": "It spares no fault"
+},
+"v1-56-12": {
+"en": "A mirror",
+"motto_en": "It shows stains and does not take them on"
+},
+"v1-61-12": {
+"en": "A mirror",
+"motto_en": "I tell the truth"
+},
+"v1-13-8": {
+"en": "Pearl in its shell",
+"motto_en": "It shines in the light"
+},
+"v1-27-10": {
+"en": "A large pearl in its mother-of-pearl shell",
+"motto_en": "It will adorn a crown"
+},
+"v1-33-8": {
+"en": "A pearl in its shell",
+"motto_en": "Hardness preserves me"
+},
+"v1-36-1": {
+"en": "A diamond cut in facets",
+"motto_en": "As many fires as faces"
+},
+"v1-37-7": {
+"en": "A pearl in its shell",
+"motto_en": "One need not seek it elsewhere"
+},
+"v1-40-1": {
+"en": "A diamond",
+"motto_en": "More hard than brilliant"
+},
+"v1-44-1": {
+"en": "A diamond under flames and hammers",
+"motto_en": "These things will not break me"
+},
+"v1-50-15": {
+"en": "A diamond on an escutcheon",
+"motto_en": "Either I will dazzle or I will withstand"
+},
+"v1-56-5": {
+"en": "A closed shell of mother-of-pearl",
+"motto_en": "It hides its riches"
+},
+"v1-56-6": {
+"en": "A closed pearl shell",
+"motto_en": "Its modesty preserves it"
+},
+"v1-56-7": {
+"en": "A pearl",
+"motto_en": "It owes nothing to the sea"
+},
+"v1-56-8": {
+"en": "A pearl in its open shell",
+"motto_en": "It feels the effects of Heaven from its mother’s womb"
+},
+"v1-56-11": {
+"en": "A pearl",
+"motto_en": "Its worth lies in its purity"
+},
+"v1-56-13": {
+"en": "A pearl in its shell",
+"motto_en": "Its lustre comes from my youth"
+},
+"v1-56-15": {
+"en": "A pearl in the water",
+"motto_en": "It is good for it to be plunged early"
+},
+"v1-57-1": {
+"en": "A pearl",
+"motto_en": "It has more dealings with Heaven than with the sea"
+},
+"v1-57-5": {
+"en": "A pearl amid the winds and a storm",
+"motto_en": "The waves and the winds do it no harm"
+},
+"v1-57-7": {
+"en": "A pearl",
+"motto_en": "No fall can break it"
+},
+"v1-57-11": {
+"en": "A pearl under the dew",
+"motto_en": "Its whiteness comes from heavenly influences"
+},
+"v1-63-4": {
+"en": "A cut diamond",
+"motto_en": "You make it smaller by shaping it"
+},
+"v1-5-3": {
+"en": "Arrow shot into the air",
+"motto_en": "Either rise or fall"
+},
+"v1-5-7": {
+"en": "Lodestone attracting a sword",
+"motto_en": "I cling to it willingly"
+},
+"v1-8-6": {
+"en": "The club of Hercules",
+"motto_en": "It has served for many victories"
+},
+"v1-11-4": {
+"en": "Aimed cannon",
+"motto_en": "Arms require knowledge"
+},
+"v1-14-1": {
+"en": "Bursting bomb",
+"motto_en": "Woe to whoever is touched by it"
+},
+"v1-59-15": {
+"en": "A flaming grenade",
+"motto_en": "The fire it hides lifts it up"
+},
+"v1-14-13": {
+"en": "Shield with a painting on it",
+"motto_en": "The smaller it is, the more closely one must look at it"
+},
+"v1-16-12": {
+"en": "Shield",
+"motto_en": "It knows how to defend itself"
+},
+"v1-17-13": {
+"en": "A quiver without arrows",
+"motto_en": "They are all stuck fast in my heart"
+},
+"v1-23-11": {
+"en": "Sheaf of arrows tied with a cord",
+"motto_en": "One alone unites them all"
+},
+"v1-27-9": {
+"en": "A torn war banner",
+"motto_en": "The more it is torn, the more it is esteemed"
+},
+"v1-28-8": {
+"en": "Drum",
+"motto_en": "It is useless if it makes no noise"
+},
+"v1-28-14": {
+"en": "Cuirass",
+"motto_en": "Virtue gives the best of all arms"
+},
+"v1-29-5": {
+"en": "A half-drawn steel crossbow",
+"motto_en": "Either I will be broken or I will be drawn"
+},
+"v1-29-8": {
+"en": "An unstrung bow",
+"motto_en": "My rest is only to make me stronger"
+},
+"v1-32-9": {
+"en": "Helmet covered with cobwebs",
+"motto_en": "It is the symbol of peace"
+},
+"v1-33-6": {
+"en": "A loosed arrow",
+"motto_en": "It goes straight and fast"
+},
+"v1-34-3": {
+"en": "An arrow broken at the foot of a block of cut stone",
+"motto_en": "You ruin yourself when you attack someone stronger than you"
+},
+"v1-34-9": {
+"en": "A broken bow with its string whole",
+"motto_en": "Could you leave me alone like this?"
+},
+"v1-36-14": {
+"en": "A gauntlet",
+"motto_en": "It is good for defence and for attack"
+},
+"v1-37-5": {
+"en": "A trophy of arms",
+"motto_en": "From the spoils of enemies"
+},
+"v1-38-2": {
+"en": "A stick on a mask",
+"motto_en": "No wrong is done to one who disguises himself"
+},
+"v1-40-14": {
+"en": "An arrow",
+"motto_en": "If it is shot by Love, the heart will be wounded"
+},
+"v1-41-6": {
+"en": "A sword with its point down",
+"motto_en": "You need only show me laurels"
+},
+"v1-46-8": {
+"en": "A bundle of several different weapons",
+"motto_en": "I give you the choice"
+},
+"v1-50-1": {
+"en": "An upright standard",
+"motto_en": "Where Jupiter commands"
+},
+"v1-50-4": {
+"en": "A lodestone attracting a piece of iron",
+"motto_en": "It is a virtue that is my own"
+},
+"v1-50-6": {
+"en": "An arrow shot into the air",
+"motto_en": "I will climb as long as I have strength"
+},
+"v1-54-12": {
+"en": "A cocked carbine or firearm",
+"motto_en": "It is the fourth Fate"
+},
+"v1-54-13": {
+"en": "A Marshal of France’s baton and a Chancellor’s mace",
+"motto_en": "Who will resist these two?"
+},
+"v1-57-12": {
+"en": "A closed helmet",
+"motto_en": "The more closed it is, the safer it is"
+},
+"v1-60-9": {
+"en": "An arrow aimed at the pole star"
+},
+"v1-61-1": {
+"en": "An arrow turned toward the pole star",
+"motto_en": "One alone is enough for me"
+},
+"v1-63-1": {
+"en": "An arrow",
+"motto_en": "With the sword and the pen"
+},
+"v1-4-1": {
+"en": "Balance with one pan tipping down",
+"motto_en": "It leans to the side that is more heavily laden"
+},
+"v1-4-5": {
+"en": "Circles one inside another",
+"motto_en": "The smallest is nearest the heart"
+},
+"v1-8-12": {
+"en": "Level",
+"motto_en": "Neither this way nor that"
+},
+"v1-15-4": {
+"en": "Balance in equilibrium",
+"motto_en": "It plays when it is not loaded"
+},
+"v1-25-11": {
+"en": "A compass on the North Star",
+"motto_en": "It looks at one star alone"
+},
+"v1-26-10": {
+"en": "A cube",
+"motto_en": "Whichever way I am turned, I will be firmly set"
+},
+"v1-28-12": {
+"en": "Circle",
+"motto_en": "Who will be able to measure it?"
+},
+"v1-28-13": {
+"en": "Set square",
+"motto_en": "I seek only justice"
+},
+"v1-40-2": {
+"en": "A compass turned to the north",
+"motto_en": "I will never do otherwise"
+},
+"v1-47-7": {
+"en": "A level balance",
+"motto_en": "Be neutral in the interests of Justice"
+},
+"v1-52-2": {
+"en": "A pair of compasses drawing a circle",
+"motto_en": "Alpha and omega"
+},
+"v1-53-13": {
+"en": "A compass",
+"motto_en": "To whom would I prefer the Sun?"
+},
+"v1-54-11": {
+"en": "A thermometer",
+"motto_en": "God grant that the weather may always be fine"
+},
+"v1-58-4": {
+"en": "A level",
+"motto_en": "Always straight"
+},
+"v1-59-12": {
+"en": "An alembic",
+"motto_en": "They reveal the ardour"
+},
+"v1-5-4": {
+"en": "Harp",
+"motto_en": "There is union and harmony between the large and small strings"
+},
+"v1-5-9": {
+"en": "Lute on a music book",
+"motto_en": "A true alliance"
+},
+"v1-7-15": {
+"en": "Harp wreathed in ivy",
+"motto_en": "Bacchus improves it"
+},
+"v1-9-1": {
+"en": "The Tables of the Law",
+"motto_en": "The Law governs us, but the sword preserves us"
+},
+"v1-11-12": {
+"en": "Cracked bell",
+"motto_en": "It is known by touching it"
+},
+"v1-24-11": {
+"en": "Swinging bell",
+"motto_en": "It is not for itself that it rings"
+},
+"v1-38-5": {
+"en": "A bagpipe tied to a shepherd’s crook",
+"motto_en": "There is pleasure in knowing oneself safe"
+},
+"v1-38-9": {
+"en": "A closed book",
+"motto_en": "Its merit is within"
+},
+"v1-38-12": {
+"en": "An open book",
+"motto_en": "My lasting life lies in my goodness"
+},
+"v1-55-12": {
+"en": "A book and a sword",
+"motto_en": "One guides and the other preserves"
+},
+"v1-63-12": {
+"en": "A closed book",
+"motto_en": "Open me to judge"
+},
+"v1-4-9": {
+"en": "Horse’s bit",
+"motto_en": "It guides and corrects"
+},
+"v1-9-14": {
+"en": "Interlacing or a knot of rope",
+"motto_en": "Virtue unties it"
+},
+"v1-15-3": {
+"en": "Yoke for ploughing",
+"motto_en": "It is only for beasts"
+},
+"v1-15-12": {
+"en": "Knotted cord",
+"motto_en": "Neither skill nor force will untie me"
+},
+"v1-16-6": {
+"en": "Yoke",
+"motto_en": "It overcomes the wildest"
+},
+"v1-32-3": {
+"en": "Collar studded with nails for a watchdog",
+"motto_en": "Without blame"
+},
+"v1-32-8": {
+"en": "Ring held by two hands",
+"motto_en": "To break faith is a shameful thing"
+},
+"v1-40-3": {
+"en": "A dog collar armed with iron spikes",
+"motto_en": "It wounds, but it defends"
+},
+"v1-41-2": {
+"en": "A love knot",
+"motto_en": "Death alone will untie me"
+},
+"v1-43-4": {
+"en": "A ploughing yoke",
+"motto_en": "I will overcome it by patience"
+},
+"v1-43-5": {
+"en": "A manacle with chains",
+"motto_en": "Love gives them to me"
+},
+"v1-44-5": {
+"en": "A chain with a medal bearing a portrait",
+"motto_en": "It began with you and will end only with you"
+},
+"v1-45-3": {
+"en": "A ploughing yoke",
+"motto_en": "It is easy to bear"
+},
+"v1-49-7": {
+"en": "The Golden Fleece hanging from a chain",
+"motto_en": "A worthy reward for my labours"
+},
+"v1-49-13": {
+"en": "A net holding a fish with a ring between its teeth",
+"motto_en": "Fortune comes without one thinking of it"
+},
+"v1-4-10": {
+"en": "Citadel in the midst of the waters",
+"motto_en": "They strike me and defend me"
+},
+"v1-5-13": {
+"en": "Tomb with an eagle on it",
+"motto_en": "It is a token of valour"
+},
+"v1-17-2": {
+"en": "A well",
+"motto_en": "My water is purer when it is stirred"
+},
+"v1-17-12": {
+"en": "A tomb covered with flowers",
+"motto_en": "To please in life and be praised in death"
+},
+"v1-23-7": {
+"en": "Triumphal arch",
+"motto_en": "The earth is glad to bear me"
+},
+"v1-32-7": {
+"en": "Temple",
+"motto_en": "It is dedicated only to virtue and honour"
+},
+"v1-35-10": {
+"en": "A well with two buckets on a pulley for drawing water",
+"motto_en": "They come and go"
+},
+"v1-42-11": {
+"en": "A pyramid",
+"motto_en": "It is fixed to the earth, but it looks to Heaven"
+},
+"v1-46-10": {
+"en": "An overturned pyramid",
+"motto_en": "If it is raised again, it will be only for glory"
+},
+"v1-50-13": {
+"en": "A tower or lighthouse",
+"motto_en": "Light in the darkness"
+},
+"v1-52-6": {
+"en": "A pyramid laden with a trophy of arms",
+"motto_en": "Virtue has raised me up"
+},
+"v1-52-13": {
+"en": "A tomb covered with flowers and tears",
+"motto_en": "This is the greatest honour of a burial"
+},
+"v1-62-11": {
+"en": "A column wreathed in ivy",
+"motto_en": "While you stand, I will flourish"
+},
+"v1-63-10": {
+"en": "An overturned column",
+"motto_en": "It looks greater once fallen"
+},
+"v1-63-14": {
+"en": "A pyramid in the sea beaten by waves and winds",
+"motto_en": "I am beaten on all sides in vain"
+},
+"v1-5-12": {
+"en": "Chariot drawn by two lions",
+"motto_en": "The most troublesome can be overcome"
+},
+"v1-8-5": {
+"en": "Scythe",
+"motto_en": "Virtue blunts it"
+},
+"v1-10-13": {
+"en": "Wheat laid out and spread",
+"motto_en": "Afflictions are useful"
+},
+"v1-23-2": {
+"en": "Rake",
+"motto_en": "It gathers up what was scattered"
+},
+"v1-34-4": {
+"en": "A whetstone",
+"motto_en": "It wears things away, but it is worn away too"
+},
+"v1-34-15": {
+"en": "A mill whose wheel receives water falling on it from a channel",
+"motto_en": "I will make my labours match my sorrows"
+},
+"v1-36-15": {
+"en": "A saw on a rock",
+"motto_en": "Art will get the better of it"
+},
+"v1-40-7": {
+"en": "A mill wheel in the water",
+"motto_en": "It acts while it is driven"
+},
+"v1-43-14": {
+"en": "A paver’s rammer",
+"motto_en": "The higher it is raised, the more force it will have to strike down"
+},
+"v1-44-3": {
+"en": "A winnowing basket for wheat",
+"motto_en": "I want nothing that is useless"
+},
+"v1-45-9": {
+"en": "A harrow in a ploughed field",
+"motto_en": "It overturns, but it levels"
+},
+"v1-49-2": {
+"en": "A chariot carried over a precipice by two horses, with a man whipping them on",
+"motto_en": "This man is the image of rashness"
+},
+"v1-63-13": {
+"en": "A harrow",
+"motto_en": "It stirs, but it levels"
+},
+"v1-7-8": {
+"en": "Pots, one of iron",
+"motto_en": "This neighbourhood is dangerous"
+},
+"v1-8-9": {
+"en": "Pot boiling on a brazier",
+"motto_en": "We are both being consumed"
+},
+"v1-10-12": {
+"en": "Pot",
+"motto_en": "The more gently I am touched, the sweeter my scent"
+},
+"v1-11-6": {
+"en": "Spyglass on its swivel mount",
+"motto_en": "It makes objects smaller or larger"
+},
+"v1-11-15": {
+"en": "Shears for cropping cloth",
+"motto_en": "I shorten it, but I make it finer"
+},
+"v1-12-14": {
+"en": "Horn of plenty",
+"motto_en": "I owe my riches to my courage"
+},
+"v1-14-6": {
+"en": "Boundary stone or mound of earth",
+"motto_en": "We must take the road God shows us"
+},
+"v1-16-2": {
+"en": "Royal hat",
+"motto_en": "It shelters us from bad weather"
+},
+"v1-23-1": {
+"en": "Chair",
+"motto_en": "I am of no use to one who never rests"
+},
+"v1-23-3": {
+"en": "Empty cage",
+"motto_en": "It always stays empty unless cunning takes a hand"
+},
+"v1-23-4": {
+"en": "Sponge",
+"motto_en": "What I take in from outside weighs me down"
+},
+"v1-27-13": {
+"en": "Fire steel struck by a flint",
+"motto_en": "The blows it receives make it shine"
+},
+"v1-28-2": {
+"en": "Weathervane",
+"motto_en": "It is constant in its inconstancy"
+},
+"v1-28-3": {
+"en": "Weathervane",
+"motto_en": "Good for every wind"
+},
+"v1-28-4": {
+"en": "Closed casket or chest",
+"motto_en": "I hold something better than Homer"
+},
+"v1-31-15": {
+"en": "A table laden with several glasses full of wine",
+"motto_en": "It should be used in moderation"
+},
+"v1-32-4": {
+"en": "Ariadne’s crown strewn with stars",
+"motto_en": "It is the pledge of love"
+},
+"v1-32-5": {
+"en": "Goldsmith’s crucible on burning coals",
+"motto_en": "Goodness is proved in adversity"
+},
+"v1-34-1": {
+"en": "A falconry lure",
+"motto_en": "It is made to deceive"
+},
+"v1-34-5": {
+"en": "A coin",
+"motto_en": "It is the test of fidelity"
+},
+"v1-35-6": {
+"en": "A mask",
+"motto_en": "It is to disguise myself"
+},
+"v1-35-11": {
+"en": "A fire steel and a flint in a fire",
+"motto_en": "I burn what burns others"
+},
+"v1-36-2": {
+"en": "A Dauphin’s crown between a crown of myrtle and a crown of laurel",
+"motto_en": "They are worthy of it"
+},
+"v1-36-8": {
+"en": "A bar of iron in a forge",
+"motto_en": "The profit lies in diligence"
+},
+"v1-37-4": {
+"en": "Two poppy-red ribbons close to each other",
+"motto_en": "They must be set side by side for their beauty to be known"
+},
+"v1-37-6": {
+"en": "A golden crown enclosing a crown of thorns",
+"motto_en": "This good is deceptive"
+},
+"v1-37-12": {
+"en": "An oar in the water, which looks bent although it is straight",
+"motto_en": "Appearances deceive"
+},
+"v1-38-10": {
+"en": "A wig",
+"motto_en": "Once a disgrace, it is now an ornament"
+},
+"v1-38-14": {
+"en": "A snuffbox",
+"motto_en": "One is a slave to it"
+},
+"v1-39-7": {
+"en": "A painter’s easel with a canvas for painting",
+"motto_en": "Fit for anything"
+},
+"v1-39-10": {
+"en": "An inflated ball",
+"motto_en": "The knocks lift me up"
+},
+"v1-43-2": {
+"en": "A key",
+"motto_en": "Let no one open what it has locked away"
+},
+"v1-43-3": {
+"en": "A seal",
+"motto_en": "It is a crime to break it"
+},
+"v1-43-6": {
+"en": "A spindle full of thread hanging from a distaff",
+"motto_en": "If only it pleased fate not to cut it"
+},
+"v1-45-1": {
+"en": "A labyrinth",
+"motto_en": "My destiny will lead me out of it"
+},
+"v1-45-8": {
+"en": "The portrait or bust of a dearly loved person",
+"motto_en": "It is a small consolation for so great a loss"
+},
+"v1-45-13": {
+"en": "A pierced cask spilling water on all sides",
+"motto_en": "I waste away in every way"
+},
+"v1-45-15": {
+"en": "A caltrop",
+"motto_en": "Wherever I fall, I will always stand upright"
+},
+"v1-46-2": {
+"en": "A hero’s head impressed in a seal",
+"motto_en": "I will keep it until death"
+},
+"v1-47-13": {
+"en": "A pot boiling beside a fire",
+"motto_en": "With nothing but water, it is worth nothing"
+},
+"v1-47-15": {
+"en": "A crown",
+"motto_en": "I have asked God for this alone"
+},
+"v1-49-3": {
+"en": "A portcullis set at the gates of towns and citadels",
+"motto_en": "Double security"
+},
+"v1-49-5": {
+"en": "A fire steel on a stone, throwing sparks",
+"motto_en": "It strikes before the fire appears"
+},
+"v1-51-8": {
+"en": "A grave dug for a dead body at the foot of a boundary stone",
+"motto_en": "Here one must stop"
+},
+"v1-53-10": {
+"en": "A canopy for a widowed princess",
+"motto_en": "These relics are precious to me"
+},
+"v1-57-4": {
+"en": "A prop holding up a house",
+"motto_en": "It alone will bear the whole load"
+},
+"v1-60-2": {
+"en": "An engraved seal"
+},
+"v1-60-7": {
+"en": "A shell",
+"motto_en": "It opens for one alone"
+},
+"v1-61-14": {
+"en": "A weathervane",
+"motto_en": "If you change, I will change"
+},
+"v2-4-9": {
+"en": "Goodness"
+},
+"v2-13-6": {
+"en": "Simplicity"
+},
+"v2-20-6": {
+"en": "Temperance"
+},
+"v2-20-11": {
+"en": "Truth"
+},
+"v2-20-15": {
+"en": "Virtue"
+},
+"v2-25-12": {
+"en": "Clemency"
+},
+"v2-30-15": {
+"en": "Steadfastness"
+},
+"v2-32-15": {
+"en": "Innocence"
+},
+"v2-34-13": {
+"en": "Liberality"
+},
+"v2-34-14": {
+"en": "Magnificence"
+},
+"v2-36-8": {
+"en": "Meekness"
+},
+"v2-37-12": {
+"en": "Obedience"
+},
+"v2-39-3": {
+"en": "Wisdom"
+},
+"v2-39-9": {
+"en": "Heroic virtue"
+},
+"v2-41-9": {
+"en": "Kindness"
+},
+"v2-42-15": {
+"en": "Hope"
+},
+"v2-46-9": {
+"en": "Generosity"
+},
+"v2-48-9": {
+"en": "Humility"
+},
+"v2-49-8": {
+"en": "Humility"
+},
+"v2-58-15": {
+"en": "Chastity"
+},
+"v2-65-6": {
+"en": "Loyalty"
+},
+"v2-74-14": {
+"en": "Gravity"
+},
+"v2-78-9": {
+"en": "Merit"
+},
+"v2-79-15": {
+"en": "Patience"
+},
+"v2-80-12": {
+"en": "Wisdom"
+},
+"v2-86-5": {
+"en": "Strength"
+},
+"v2-90-15": {
+"en": "Mercy"
+},
+"v2-91-11": {
+"en": "Prudence"
+},
+"v2-98-3": {
+"en": "Gratitude"
+},
+"v2-98-14": {
+"en": "Hospitality"
+},
+"v2-100-10": {
+"en": "Liberality"
+},
+"v2-101-13": {
+"en": "Obedience"
+},
+"v2-105-9": {
+"en": "Discretion"
+},
+"v2-108-10": {
+"en": "Humanity"
+},
+"v2-114-8": {
+"en": "Diligence"
+},
+"v2-116-1": {
+"en": "Fidelity"
+},
+"v2-121-8": {
+"en": "Constancy"
+},
+"v2-123-10": {
+"en": "Firmness of speech"
+},
+"v2-125-10": {
+"en": "Compassion"
+},
+"v2-126-4": {
+"en": "Modesty"
+},
+"v2-150-1": {
+"en": "Diligence"
+},
+"v2-150-15": {
+"en": "Decency"
+},
+"v2-152-12": {
+"en": "Assiduity"
+},
+"v2-153-8": {
+"en": "Charity"
+},
+"v2-154-10": {
+"en": "Chastity"
+},
+"v2-154-13": {
+"en": "Docility"
+},
+"v2-1-1": {
+"en": "Cupid tamed"
+},
+"v2-17-11": {
+"en": "Love forgotten"
+},
+"v2-28-9": {
+"en": "The power of love"
+},
+"v2-30-14": {
+"en": "The faith of friendship"
+},
+"v2-38-6": {
+"en": "Reconciliation"
+},
+"v2-49-9": {
+"en": "The game of love"
+},
+"v2-68-9": {
+"en": "Friendship"
+},
+"v2-70-15": {
+"en": "Peaceful concord"
+},
+"v2-74-15": {
+"en": "The harmony of love"
+},
+"v2-90-8": {
+"en": "Marriage"
+},
+"v2-97-6": {
+"en": "Steadfast love"
+},
+"v2-102-9": {
+"en": "Courtly love"
+},
+"v2-103-10": {
+"en": "Benevolence"
+},
+"v2-111-4": {
+"en": "The origin of love"
+},
+"v2-118-5": {
+"en": "Concord"
+},
+"v2-132-10": {
+"en": "Love of virtue"
+},
+"v2-134-3": {
+"en": "Concord"
+},
+"v2-137-7": {
+"en": "Military concord"
+},
+"v2-139-2": {
+"en": "Love of one’s country"
+},
+"v2-140-4": {
+"en": "Fortune in love"
+},
+"v2-142-11": {
+"en": "Love of one’s neighbour"
+},
+"v2-143-5": {
+"en": "Conjugal concord"
+},
+"v2-147-11": {
+"en": "The eloquence of love"
+},
+"v2-149-2": {
+"en": "Love of renown"
+},
+"v2-151-13": {
+"en": "Invincible concord"
+},
+"v2-154-1": {
+"en": "Love of glory"
+},
+"v2-3-1": {
+"en": "The blessed soul"
+},
+"v2-9-15": {
+"en": "Christian faith"
+},
+"v2-11-3": {
+"en": "Holy Rome"
+},
+"v2-16-15": {
+"en": "Prayer"
+},
+"v2-18-6": {
+"en": "Restitution"
+},
+"v2-19-8": {
+"en": "Repentance for sins"
+},
+"v2-33-14": {
+"en": "Invocation"
+},
+"v2-80-9": {
+"en": "Religion"
+},
+"v2-82-3": {
+"en": "Heavenly beauty"
+},
+"v2-84-6": {
+"en": "Longing for God"
+},
+"v2-93-8": {
+"en": "Blessed are the merciful"
+},
+"v2-107-15": {
+"en": "Divine grace"
+},
+"v2-111-9": {
+"en": "Piety"
+},
+"v2-111-11": {
+"en": "Divine love"
+},
+"v2-116-11": {
+"en": "The grace of God"
+},
+"v2-118-11": {
+"en": "Canon law"
+},
+"v2-120-10": {
+"en": "Blessed are the poor"
+},
+"v2-122-5": {
+"en": "Divinity"
+},
+"v2-124-12": {
+"en": "Heresy"
+},
+"v2-125-4": {
+"en": "Fasting"
+},
+"v2-133-7": {
+"en": "Blessed are the pure in heart"
+},
+"v2-135-15": {
+"en": "Eternal bliss"
+},
+"v2-138-7": {
+"en": "Blessed are those who suffer"
+},
+"v2-148-1": {
+"en": "The Catholic faith"
+},
+"v2-148-9": {
+"en": "Love towards God"
+},
+"v2-149-9": {
+"en": "Blessed are they"
+},
+"v2-149-15": {
+"en": "Confession"
+},
+"v2-151-7": {
+"en": "Blessed are those who hunger"
+},
+"v2-153-3": {
+"en": "Blessed are they"
+},
+"v2-153-12": {
+"en": "Devotion"
+},
+"v2-154-6": {
+"en": "Blessed are the meek"
+},
+"v2-28-8": {
+"en": "Study"
+},
+"v2-39-8": {
+"en": "Theory"
+},
+"v2-42-14": {
+"en": "Learning"
+},
+"v2-62-15": {
+"en": "Harmony"
+},
+"v2-63-13": {
+"en": "Imagination"
+},
+"v2-75-13": {
+"en": "Instruction"
+},
+"v2-77-6": {
+"en": "Calliope"
+},
+"v2-85-6": {
+"en": "Eloquence"
+},
+"v2-87-15": {
+"en": "History"
+},
+"v2-89-6": {
+"en": "Chorography"
+},
+"v2-91-15": {
+"en": "Comedy"
+},
+"v2-92-5": {
+"en": "Science"
+},
+"v2-101-2": {
+"en": "Metaphysics"
+},
+"v2-110-10": {
+"en": "Music"
+},
+"v2-111-7": {
+"en": "Knowledge"
+},
+"v2-117-5": {
+"en": "Horography"
+},
+"v2-117-13": {
+"en": "Ichnography"
+},
+"v2-119-9": {
+"en": "Polyhymnia"
+},
+"v2-119-11": {
+"en": "Artifice"
+},
+"v2-123-1": {
+"en": "Euterpe"
+},
+"v2-128-5": {
+"en": "Cosmography"
+},
+"v2-129-10": {
+"en": "Erato"
+},
+"v2-130-12": {
+"en": "Grammar"
+},
+"v2-131-4": {
+"en": "Invention"
+},
+"v2-131-15": {
+"en": "Experience"
+},
+"v2-132-4": {
+"en": "Logic"
+},
+"v2-132-7": {
+"en": "Medicine"
+},
+"v2-147-5": {
+"en": "Learning"
+},
+"v2-148-5": {
+"en": "Geography"
+},
+"v2-150-6": {
+"en": "Education"
+},
+"v2-155-9": {
+"en": "Agriculture"
+},
+"v2-155-14": {
+"en": "Astrology"
+},
+"v2-21-8": {
+"en": "Aristocracy"
+},
+"v2-21-11": {
+"en": "Democracy"
+},
+"v2-21-14": {
+"en": "Monarchy"
+},
+"v2-27-2": {
+"en": "Dominion"
+},
+"v2-33-15": {
+"en": "Natural law"
+},
+"v2-54-6": {
+"en": "Reason of state"
+},
+"v2-62-14": {
+"en": "Glory"
+},
+"v2-96-8": {
+"en": "Election"
+},
+"v2-104-10": {
+"en": "Dignity"
+},
+"v2-106-7": {
+"en": "Equality"
+},
+"v2-110-4": {
+"en": "Liberty"
+},
+"v2-110-15": {
+"en": "Nobility"
+},
+"v2-113-10": {
+"en": "Distinction"
+},
+"v2-131-10": {
+"en": "Free will"
+},
+"v2-136-7": {
+"en": "The glory of princes"
+},
+"v2-136-13": {
+"en": "Honour"
+},
+"v2-141-2": {
+"en": "Justice"
+},
+"v2-141-7": {
+"en": "Inviolable justice"
+},
+"v2-141-11": {
+"en": "Rigorous justice"
+},
+"v2-141-14": {
+"en": "Divine justice"
+},
+"v2-144-5": {
+"en": "Equity"
+},
+"v2-150-13": {
+"en": "Government of the republic"
+},
+"v2-15-5": {
+"en": "Autumn"
+},
+"v2-21-4": {
+"en": "Air"
+},
+"v2-21-6": {
+"en": "Spring"
+},
+"v2-21-7": {
+"en": "Water"
+},
+"v2-21-9": {
+"en": "Summer"
+},
+"v2-21-10": {
+"en": "Earth"
+},
+"v2-21-12": {
+"en": "Autumn"
+},
+"v2-21-13": {
+"en": "Fire"
+},
+"v2-21-15": {
+"en": "Winter"
+},
+"v2-28-7": {
+"en": "Eternity"
+},
+"v2-40-3": {
+"en": "Dawn"
+},
+"v2-66-9": {
+"en": "Nature"
+},
+"v2-79-2": {
+"en": "Nature"
+},
+"v2-89-15": {
+"en": "Evening"
+},
+"v2-119-4": {
+"en": "November"
+},
+"v2-119-7": {
+"en": "The East"
+},
+"v2-125-15": {
+"en": "Sight"
+},
+"v2-137-11": {
+"en": "Abundance"
+},
+"v2-142-1": {
+"en": "April"
+},
+"v2-143-13": {
+"en": "December"
+},
+"v2-144-11": {
+"en": "Fertility"
+},
+"v2-8-11": {
+"en": "Exercise"
+},
+"v2-12-5": {
+"en": "Intellect"
+},
+"v2-14-6": {
+"en": "Swiftness"
+},
+"v2-16-3": {
+"en": "Remembrance of benefits received"
+},
+"v2-18-15": {
+"en": "Reformation"
+},
+"v2-27-3": {
+"en": "Magnanimous desire"
+},
+"v2-34-15": {
+"en": "Opportunity"
+},
+"v2-36-9": {
+"en": "Necessity"
+},
+"v2-38-5": {
+"en": "Correction"
+},
+"v2-51-3": {
+"en": "Praise"
+},
+"v2-51-15": {
+"en": "Memory"
+},
+"v2-56-8": {
+"en": "Good renown"
+},
+"v2-56-9": {
+"en": "Consideration"
+},
+"v2-64-10": {
+"en": "Counsel"
+},
+"v2-76-10": {
+"en": "Natural instinct"
+},
+"v2-79-9": {
+"en": "Manifest work"
+},
+"v2-80-15": {
+"en": "Guardianship"
+},
+"v2-83-5": {
+"en": "Self-command"
+},
+"v2-87-3": {
+"en": "Genius"
+},
+"v2-88-11": {
+"en": "Intelligence"
+},
+"v2-91-6": {
+"en": "Perfect work"
+},
+"v2-94-9": {
+"en": "Conscience"
+},
+"v2-99-9": {
+"en": "Inclination"
+},
+"v2-100-2": {
+"en": "Conversation"
+},
+"v2-101-8": {
+"en": "Necessity"
+},
+"v2-102-5": {
+"en": "Confidence"
+},
+"v2-102-7": {
+"en": "Reformation"
+},
+"v2-107-4": {
+"en": "Felicity"
+},
+"v2-115-5": {
+"en": "Household management"
+},
+"v2-126-10": {
+"en": "Virtuous deed"
+},
+"v2-127-8": {
+"en": "Womanly beauty"
+},
+"v2-130-4": {
+"en": "Favour"
+},
+"v2-140-11": {
+"en": "Good fortune"
+},
+"v2-154-15": {
+"en": "The stifling of evil thoughts"
+},
+"v2-7-6": {
+"en": "Despair"
+},
+"v2-19-15": {
+"en": "Regret"
+},
+"v2-29-12": {
+"en": "Fraud"
+},
+"v2-35-12": {
+"en": "Malice"
+},
+"v2-39-15": {
+"en": "Foolishness"
+},
+"v2-45-6": {
+"en": "Error"
+},
+"v2-46-8": {
+"en": "Flattery"
+},
+"v2-51-14": {
+"en": "Weariness"
+},
+"v2-80-5": {
+"en": "Greed"
+},
+"v2-92-3": {
+"en": "Concupiscence"
+},
+"v2-95-9": {
+"en": "Doubt"
+},
+"v2-102-2": {
+"en": "Poverty"
+},
+"v2-109-4": {
+"en": "Inconstancy"
+},
+"v2-109-12": {
+"en": "Curiosity"
+},
+"v2-112-11": {
+"en": "Spy"
+},
+"v2-124-4": {
+"en": "Gluttony"
+},
+"v2-126-7": {
+"en": "Indolence"
+},
+"v2-134-13": {
+"en": "Sorrow"
+},
+"v2-137-3": {
+"en": "Insult"
+},
+"v2-139-11": {
+"en": "Doubt"
+},
+"v2-145-1": {
+"en": "Insufferable pride"
+},
+"v2-145-5": {
+"en": "Obstinacy"
+},
+"v2-145-8": {
+"en": "Wasted effort"
+},
+"v2-145-10": {
+"en": "Treachery"
+},
+"v2-146-4": {
+"en": "Injustice"
+},
+"v2-146-13": {
+"en": "Lust"
+},
+"v2-150-10": {
+"en": "Frailty"
+},
+"v2-152-3": {
+"en": "Discord"
+},
+"v2-152-7": {
+"en": "Ambush"
+},
+"v2-152-10": {
+"en": "Deceit"
+},
+"v2-155-4": {
+"en": "Slander"
+},
+"v2-155-12": {
+"en": "Avarice"
+}
+}

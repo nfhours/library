@@ -1,0 +1,223 @@
+/* Веррьен: стили одобренной пробы. Всё под html.vr-on: этот класс стоит только пока открыта книга, другие книги не задеты. */
+html.vr-on #vr-vm .s,html.vr-on #vr-big .s{display:block;aspect-ratio:1;background-repeat:no-repeat;background-size:500% 300%}
+html.vr-on #vr-vm #vr-hs .s{transition:filter .6s ease}
+html.vr-on.vr-lt #vr-vm #vr-hs .s{filter:brightness(.11)}
+html.vr-on #vr-vm #vr-ms{position:absolute;left:0;right:0;top:0;bottom:calc(var(--dh) + env(safe-area-inset-bottom));display:flex;flex-direction:column;align-items:center;justify-content:center}
+html.vr-on #vr-vm #vr-hero{position:relative;flex:none;width:var(--hw);aspect-ratio:1}
+html.vr-on #vr-vm #vr-hero .s{position:absolute;inset:14.5%}
+html.vr-on #vr-vm #vr-hs{position:absolute;inset:0;transition:opacity .26s ease}
+html.vr-on #vr-vm #vr-hs.sp{opacity:.18}
+html.vr-on #vr-vm #vr-fr{position:absolute;inset:0;border-radius:50%;overflow:hidden;background:#1a1610;box-shadow:0 1px 0 #ffffff14}
+html.vr-on #vr-vm #vr-fr::before{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle,#efe8d8 52%,#d9cfba),#e9e1cf;opacity:0;transition:opacity .6s ease}
+html.vr-on.vr-lt #vr-vm #vr-fr::before{opacity:1}
+html.vr-on #vr-vm #vr-fr::after{content:"";position:absolute;inset:0;border-radius:50%;box-shadow:inset 3px 5px 16px #000000a6,inset -2px -3px 8px #ffffff0d}
+html.vr-on.vr-lt #vr-vm #vr-fr::after{box-shadow:inset 2px 4px 14px #3a2a1266}
+html.vr-on #vr-vm .l,html.vr-on #vr-big .l{display:block;fill:currentColor;height:22px;overflow:visible}
+html.vr-on #vr-vm #vr-name{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;margin:20px 0 0;height:34px}
+html.vr-on #vr-vm #vr-name b,html.vr-on #vr-big #vr-cap b{display:flex;gap:8px}
+html.vr-on #vr-vm #vr-name b .l,html.vr-on #vr-big #vr-cap b .l{height:27px}
+html.vr-on #vr-vm #vr-name span,html.vr-on #vr-big #vr-cap span{font-size:19px;line-height:1.2;color:var(--soft)}
+html.vr-on #vr-vm #vr-name button{height:40px;padding:0 16px;border-radius:12px;background:var(--row);color:#fff;font-size:18px;transition:transform .5s var(--sp)}
+html.vr-on #vr-vm #vr-hint{position:absolute;inset:0;display:grid;place-content:center;text-align:center;padding:17%;font-size:24px;line-height:1.25;transition:color .6s}
+html.vr-on.vr-lt #vr-vm #vr-hint{color:#1f1a14}
+html.vr-on #vr-vm #vr-mo{margin:18px 0 0;height:46px;padding:0 22px;border:1.5px solid var(--line);border-radius:15px;font-size:19px;color:var(--ink);transition:transform .5s var(--sp)}
+html.vr-on #vr-vm #vr-mo:active{transform:scale(.95)}
+html.vr-on #vr-vm #vr-li{position:absolute;z-index:32;inset:0;visibility:hidden;transform:translateY(102%);background:linear-gradient(#2a251df0,#231e17f0),url(img/foxing_n.png) 220px 140px/1400px,url(img/paper_n.jpg) 0 0/1024px,#ddd8ce;transition:transform .46s cubic-bezier(.3,.75,.2,1),visibility 0s .46s}
+html.vr-on #vr-vm.ls #vr-li{visibility:visible;transform:none;transition-delay:0s}
+html.vr-on #vr-vm #vr-li .sc{padding:22px 8px 24px;bottom:calc(72px + env(safe-area-inset-bottom))}
+html.vr-on #vr-vm fieldset{min-width:0;max-width:640px;margin:0 auto;padding:18px 11px 24px;border:1.5px solid var(--line);border-radius:22px}
+html.vr-on #vr-vm legend{margin:0 auto;padding:0}
+html.vr-on #vr-vm h2{margin:0;padding:6px 20px 8px;border:1.5px solid var(--line);border-radius:15px;font-size:22px;line-height:1.2;font-weight:500;text-align:center}
+html.vr-on #vr-vm #vr-bk{position:absolute;left:0;right:0;bottom:0;width:100%;height:calc(72px + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);background:var(--bar);color:#fff;font-size:20px}
+html.vr-on #vr-vm #vr-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:18px 8px}
+html.vr-on #vr-vm #vr-g .s{opacity:0;transition:opacity .34s ease}
+html.vr-on #vr-vm #vr-g .s.ok{opacity:1}
+html.vr-on #vr-vm #vr-g button{display:block;transition:transform .5s var(--sp);}
+html.vr-on #vr-vm #vr-g button:active,html.vr-on #vr-vm #vr-k button:active .l,html.vr-on #vr-vm #vr-name button:active,html.vr-on #vr-big #vr-x:active{transform:scale(.93);transition-duration:.12s}
+html.vr-on #vr-vm #vr-g em{display:block;font-style:normal;font-size:20px;line-height:1.35;letter-spacing:.06em}
+html.vr-on #vr-vm #vr-g em i{font-style:normal;color:var(--red)}
+html.vr-on #vr-vm #vr-dock{position:absolute;z-index:30;left:0;right:0;bottom:0;height:calc(var(--dh) + env(safe-area-inset-bottom));background:var(--bar);color:#efe9db;transition:transform .62s var(--sp)}
+html.vr-on #vr-vm #vr-dock::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:linear-gradient(90deg,transparent,#ffffff2e 20%,#ffffff2e 80%,transparent)}
+html.vr-on #vr-vm #vr-dock::after{content:"";position:absolute;left:0;right:0;top:100%;height:60px;background:var(--bar)}
+html.vr-on #vr-vm #vr-k,html.vr-on #vr-vm #vr-dr{position:absolute;left:10px;right:10px;top:62px;max-width:560px;margin:auto;transition:opacity .22s ease .13s}
+html.vr-on #vr-vm.vr-b1 #vr-dr,html.vr-on #vr-vm.vr-b2 #vr-k{opacity:0;pointer-events:none;transition:opacity .13s ease}
+html.vr-on #vr-vm #vr-k{display:flex;flex-wrap:wrap;justify-content:center}
+html.vr-on #vr-vm #vr-u{position:relative;display:flex;align-items:center;justify-content:space-between;max-width:560px;height:58px;margin:auto;padding:4px 10px 0}
+html.vr-on #vr-vm #vr-u>button{width:48px;height:46px;display:grid;place-content:center;color:#d3cbb9;transition:opacity .3s,transform .5s var(--sp)}
+html.vr-on #vr-vm #vr-u>button:active{transform:scale(.9)}
+html.vr-on #vr-vm #vr-u .no{opacity:.3}
+html.vr-on #vr-vm .u{position:relative;display:flex;padding:3px;border-radius:15px;background:#2c261d}
+html.vr-on #vr-vm .u button{position:relative;z-index:1;height:38px;padding:0 20px;font-size:18px;color:#d3cbb9;transition:color .28s}
+html.vr-on #vr-vm .u>i{top:3px;height:38px;border-radius:12px;background:var(--row)}
+html.vr-on #vr-vm #vr-tg{transform-origin:12px 12px;transition:transform .7s var(--sp)}
+html.vr-on.vr-lt #vr-vm #vr-tg{transform:rotate(180deg)}
+html.vr-on #vr-vm #vr-k button{position:relative;flex:0 0 12.5%;height:55px;display:grid;place-items:center}
+html.vr-on #vr-vm #vr-k button::before{content:"";position:absolute;inset:5px 2px;border-radius:12px;background:#f4f0e6;opacity:0;transform:scale(.8);transition:opacity .25s,transform .5s var(--sp)}
+html.vr-on #vr-vm #vr-k .l,html.vr-on #vr-vm #vr-k svg{position:relative;transition:transform .5s var(--sp),color .25s}
+html.vr-on #vr-vm #vr-k .l{height:24px}
+html.vr-on #vr-vm #vr-k small{position:absolute;left:calc(50% + 9px);top:calc(50% + 1px);font-size:15px;line-height:1;color:#b9b09c}
+html.vr-on #vr-vm #vr-k button.on,html.vr-on #vr-vm #vr-k button.on small{color:#1f1a14}
+html.vr-on #vr-vm #vr-k button.on::before{opacity:1;transform:none}
+html.vr-on #vr-vm #vr-dr{display:flex;justify-content:center;gap:8px;height:172px}
+html.vr-on #vr-vm .q{position:relative;flex:0 0 100px;height:172px;overflow:hidden;transition:flex-basis .62s var(--sp)}
+html.vr-on #vr-vm .q::before{content:"";position:absolute;left:0;right:0;top:57px;height:58px;border-radius:14px;background:var(--row)}
+html.vr-on #vr-vm .q.x{flex-basis:58px}
+html.vr-on #vr-vm .d{position:absolute;left:50%;top:0;width:100px;margin-left:-50px;height:172px;overflow-y:scroll;scroll-snap-type:y mandatory;scrollbar-width:none;overscroll-behavior:contain;padding:57px 0;touch-action:pan-y;transition:opacity .3s ease;-webkit-mask:linear-gradient(transparent,#000 30%,#000 70%,transparent);mask:linear-gradient(transparent,#000 30%,#000 70%,transparent)}
+html.vr-on #vr-vm .q.x .d{opacity:0;pointer-events:none}
+html.vr-on #vr-vm .d::-webkit-scrollbar{display:none}
+html.vr-on #vr-vm .d button{display:block;width:100px;height:58px;scroll-snap-align:center;will-change:transform,opacity}
+html.vr-on #vr-vm .d button>span{display:flex;height:58px;align-items:center;justify-content:center;gap:6px}
+html.vr-on #vr-vm .d .l{height:34px}
+html.vr-on #vr-vm .d small{font-size:19px;color:#c9c0ae}
+html.vr-on #vr-vm .p{position:absolute;inset:0;width:100%;display:grid;place-content:center;opacity:0;pointer-events:none;transition:opacity .3s ease}
+html.vr-on #vr-vm .p .l{height:21px}
+html.vr-on #vr-vm .q.x .p{opacity:1;pointer-events:auto}
+html.vr-on #vr-big{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;position:fixed;inset:0;z-index:50;visibility:hidden;touch-action:none;transition:visibility 0s .5s}
+html.vr-on #vr-big.on{visibility:visible;transition-delay:0s}
+html.vr-on #vr-big #vr-sh{position:absolute;inset:-60px 0;background:#231e17;opacity:0;transition:opacity .3s ease}
+html.vr-on #vr-big.on #vr-sh{opacity:1}
+html.vr-on #vr-big #vr-st{position:absolute;transform-origin:0 0;will-change:transform}
+html.vr-on #vr-big #vr-cap{position:absolute;left:0;right:0;display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;padding:0 16px;opacity:0;transition:opacity .14s ease}
+html.vr-on #vr-big.on #vr-cap{opacity:1;transition:opacity .3s ease .2s}
+html.vr-on #vr-big #vr-x{position:absolute;right:12px;top:12px;width:48px;height:48px;border-radius:14px;background:var(--row);color:#fff;display:grid;place-content:center;opacity:0;transition:opacity .3s,transform .5s var(--sp)}
+html.vr-on #vr-big.on #vr-x{opacity:1}
+html.vr-on{--bar:#16130f;--row:#3f382d;--mark:#2c261d;--dh:240px;--hh:90px;--hw:min(76vw,calc(100svh - var(--hh) - var(--dh) - 176px),460px);--sp:linear(0,.048,.161,.302,.446,.58,.697,.792,.867,.922,.962,.989,1.005,1.015,1.019,1.02,1.019,1.016,1.013,1.01,1.008,1.006,1.004,1.002,1.001,1.001,1)}
+html.vr-on #vr-vm,html.vr-on #vr-big{font:19px/1.4 "EB Garamond",Georgia,serif;--ink:#f0e9da;--soft:#cdc3b0;--red:#e0a390;--line:#6f6552;color:var(--ink)}
+html.vr-on #vr-vm *,html.vr-on #vr-big *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html.vr-on #vr-vm button,html.vr-on #vr-big button{font:inherit;color:inherit;border:0;background:none;padding:0;margin:0;cursor:pointer;touch-action:manipulation}
+html.vr-on #vr-vm{position:relative;display:block;height:calc(100vh - var(--hh));height:calc(100svh - var(--hh));overflow:hidden;contain:layout paint;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;background:linear-gradient(#2a251df0,#231e17f0),url(img/foxing_n.png) 220px 140px/1400px,url(img/paper_n.jpg) 0 0/1024px,#ddd8ce}
+html.vr-on body>#vr-vm{display:none}
+html.vr-on #vr-vm .sc{position:absolute;inset:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain}
+html.vr-on #vr-vm .u>i{position:absolute;left:0;transition:transform .5s var(--sp),width .5s var(--sp)}
+html.vr-on #vr-vm .u .on{color:#fff}
+html.vr-on #vr-vm #vr-k button.on{color:#1f1a14}
+html.vr-on #vr-vm #vr-k button{color:#efe9db}
+html.vr-on #vr-vm #vr-name button{background:var(--row);color:#fff;padding:0 16px}
+html.vr-on #vr-vm #vr-mo{border:1.5px solid var(--line);padding:0 22px;margin:18px 0 0}
+html.vr-on #vr-vm #vr-bk{background:var(--bar);color:#fff;font-size:20px;padding-bottom:env(safe-area-inset-bottom)}
+html.vr-on #vr-big #vr-x{background:var(--row);color:#fff}
+html.vr-on #vr-vm h2{font-family:inherit;color:inherit}
+html.vr-on .ic .ic-wrap.ic-kl.vr-m{max-width:none;padding:0!important}
+html.vr-on .vr-m .ic-kl-sec{margin:0;min-height:0!important}
+html.vr-on:has(#iconologie>.vr-m){overflow:hidden;background:#231e17!important}
+@media (max-height:719px){
+html.vr-on{--hw:min(70vw,calc(100svh - var(--hh) - var(--dh) - 128px),420px)}
+html.vr-on #vr-vm #vr-name{margin-top:12px}
+html.vr-on #vr-vm #vr-mo{margin-top:8px;height:42px}
+html.vr-on #vr-vm #vr-hint{font-size:20px}
+}
+@media (max-height:500px) and (orientation:landscape){
+html.vr-on{--dh:100%;--hw:min(34vw,calc(100vh - var(--hh) - 104px))}
+html.vr-on #vr-vm #vr-ms{right:54%;bottom:0}
+html.vr-on #vr-vm #vr-dock{left:46%;top:0;height:auto}
+html.vr-on #vr-vm #vr-dock::before,html.vr-on #vr-vm #vr-dock::after{display:none}
+html.vr-on #vr-vm #vr-u{position:absolute;left:0;right:0;top:calc(50% - 116px);height:50px}
+html.vr-on #vr-vm #vr-k,html.vr-on #vr-vm #vr-dr{top:calc(50% - 60px)}
+html.vr-on #vr-vm #vr-k button{height:54px}
+html.vr-on #vr-vm #vr-name{margin-top:8px}
+html.vr-on #vr-vm #vr-mo{margin-top:6px;height:38px;font-size:17px;padding:0 16px}
+html.vr-on #vr-vm #vr-hint{font-size:17px}
+}
+html.vr-on .ic .ic-kl-big{margin-top:64px}
+html.vr-on .ic .ic-kl-hd + .ic-kl-secs > .ic-kl-big:first-child{margin-top:44px}
+html.vr-on .ic .ic-kl .ic-kl-big > h2{font-size:34px;line-height:1.1;margin:0 0 6px}
+html.vr-on .ic .ic-kl .ic-kl-big > .ic-kl-lead{margin:0 auto}
+html.vr-on .ic .ic-kl-sub{margin-top:50px}
+html.vr-on .ic .ic-kl-big > .ic-kl-lead + .ic-kl-sub{margin-top:26px}
+html.vr-on .ic .ic-kl-big > .ic-kl-sub{margin-left:-8px;margin-right:-8px}
+html.vr-on .ic .ic-kl .ic-kl-sub > legend h2{font-size:25px;padding:6px 20px 8px}
+html.vr-on .ic .ic-kl-grid .ic-kl-pic{width:min(100%,132px);margin:0 auto}
+html.vr-on .ic .ic-kl-grid .ic-kl-rows{gap:30px 16px}
+@media (min-width:620px){
+html.vr-on .ic .ic-kl-grid .ic-kl-pic{width:150px}
+}
+html.vr-on .ic .ic-kl-tx b,html.vr-on .ic .ic-kl-tx span{text-wrap:pretty}
+html.vr-on .ic .ic-kl.vr-g{padding-top:26px}
+html.vr-on .ic .vr-g .ic-kl-rows{grid-template-columns:1fr;gap:44px}
+html.vr-on .ic .vr-g .ic-kl-row{display:block;text-align:center}
+html.vr-on .ic .vr-g .ic-kl-pic{width:min(100%,330px);margin:0 auto;aspect-ratio:1.24;border-radius:0;background:none}
+html.vr-on .ic .vr-g .ic-kl-pic img{object-fit:contain}
+html.vr-on .ic .vr-g .ic-kl-tx b{margin-top:14px;text-wrap:balance}
+html.vr-on .ic .vr-g .ic-kl-tx span:empty,html.vr-on .ic .ic-kl-tx span:empty{display:none}
+@media (min-width:620px){
+html.vr-on .ic .vr-g .ic-kl-rows{grid-template-columns:1fr 1fr;gap:44px 26px}
+}
+html.vr-on .ic .ic-cam.ic-cam-item .vr-hg{aspect-ratio:1.24;width:100%;border-radius:0;background:none}
+html.vr-on .ic .vr-hg img{object-fit:contain}
+html.vr-on .ic .vr-g.ic-kl-art{padding-top:34px}
+html.vr-on .ic .ic-cam-hw{width:min(88%,calc(100svh*.5))}
+html.vr-on .ic .ic-cam.ic-cam-item h1{font-size:32px;line-height:1.12;text-wrap:balance;margin:6px 0 0}
+html.vr-on .ic .ic-cam-motto{margin:18px 0 0}
+html.vr-on .ic .ic-cam-motto p{font-size:24px;line-height:1.25}
+html.vr-on .ic .ic-cam-motto p + span{font-size:20px;margin-top:8px}
+html.vr-on .ic .vr-st{margin:22px 0 0!important;text-align:center;font-size:18px;color:#4d4536}
+html.vr-on .ic .ic-cam-pic.ic-cam-ok img{transition:none}
+html.vr-on .ic .ic-kl-hd + .ic-kl-secs > .ic-kl-big:first-child{margin-top:0}
+html.vr-on .ic .ic-kl-big > .ic-kl-sub:first-child{margin-top:44px}
+html.vr-on #vr-vm #vr-hs>div{position:absolute;inset:0;transition:opacity .34s ease}
+html.vr-on #vr-vm #vr-hs>.no{opacity:0}
+html.vr-on #vr-vm #vr-hs.sp{opacity:1}
+html.vr-on #vr-vm #vr-k button::before{transition:opacity .16s ease-out,transform .4s var(--sp)}
+html.vr-on #vr-vm #vr-k .l,html.vr-on #vr-vm #vr-k svg{transition:transform .5s var(--sp)}
+html.vr-on #vr-vm #vr-k button,html.vr-on #vr-vm #vr-k button small{transition:color .01s linear .06s}
+html.vr-on #vr-vm.vr-b1 #vr-dr,html.vr-on #vr-vm.vr-b1 #vr-dr *,html.vr-on #vr-vm.vr-b2 #vr-k,html.vr-on #vr-vm.vr-b2 #vr-k *{pointer-events:none!important}
+html.vr-on{--hw:min(76vw,calc(100svh - var(--hh) - var(--dh) - 148px),460px)}
+@media (max-height:719px){
+html.vr-on{--hw:min(70vw,calc(100svh - var(--hh) - var(--dh) - 126px),420px)}
+}
+@media (max-height:500px) and (orientation:landscape){
+html.vr-on{--hw:min(34vw,calc(100vh - var(--hh) - 104px))}
+}
+html.vr-on #vr-vm #vr-k button:has(small) .l{left:-5px}
+html.vr-on #vr-vm #vr-k small{left:calc(50% + 7px)}
+@media (min-width:360px) and (max-width:759px){
+html.vr-on .ic .ic-kl-nav .ic-bt-tabs{margin:0 5px}
+}
+html.vr-on .ic .ic-kl p.ic-kl-lead{text-wrap:balance}
+html.vr-on .ic .ic-cam-hw{width:min(84%,calc(100svh*.4))}
+html.vr-on .ic .ic-wrap.ic-kl.ic-kl-art{padding-top:69px}
+html.vr-on .ic .vr-g.ic-kl-art{padding-top:26px!important}
+html.vr-on .ic .ic-cam.ic-cam-item h1{font-size:30px;margin:0}
+html.vr-on .ic .ic-cam-hw{margin-bottom:16px}
+html.vr-on .ic .ic-cam-motto{margin:12px 0 0}
+html.vr-on .ic .ic-cam-motto p+span{margin-top:6px}
+html.vr-on .ic .ic-cam-motto span:first-child{font-size:22px;color:#443c30;margin:0}
+html.vr-on .ic .vr-st{margin:12px 0 0!important}
+html.vr-on .ic .ic-kl a.ic-kl-next{justify-content:center;text-align:center;margin:40px -8px 0;padding:16px 18px 18px;font-size:26px;background:#ebe7dc80;transition:transform .5s var(--sp)}
+html.vr-on .ic .ic-kl a.ic-kl-next:active{transform:scale(.97);transition-duration:.12s}
+html.vr-on .ic .ic-kl-row{transition:transform .5s var(--sp)}
+html.vr-on .ic .ic-kl-row:active{transform:scale(.98);transition-duration:.12s}
+@media (min-width:620px){
+html.vr-on .ic .ic-cam-hw{width:min(420px,calc(100svh*.46))}
+}
+html.vr-on #vr-vm #vr-hint{text-wrap:balance;padding:15%}
+html.vr-on #vr-vm #vr-k button:has(small) .l{left:-7px}
+html.vr-on #vr-vm #vr-k small{left:calc(50% + 5px)}
+@media (max-height:640px) and (orientation:portrait){
+html.vr-on{--dh:196px;--hw:min(62vw,calc(100svh - var(--hh) - var(--dh) - 92px))}
+html.vr-on #vr-vm #vr-u{height:48px;padding-top:2px}
+html.vr-on #vr-vm #vr-k,html.vr-on #vr-vm #vr-dr{top:50px}
+html.vr-on #vr-vm #vr-k button{height:47px}
+html.vr-on #vr-vm #vr-k .l{height:22px}
+html.vr-on #vr-vm #vr-k button::before{inset:3px 2px}
+html.vr-on #vr-vm #vr-dr{transform:scale(.82);transform-origin:50% 0}
+html.vr-on #vr-vm #vr-name{margin-top:4px;height:32px}
+html.vr-on #vr-vm #vr-mo{margin-top:2px;height:38px;font-size:18px}
+html.vr-on #vr-vm #vr-hint{font-size:18px;padding:11%;line-height:1.2}
+}
+@media (max-width:374px){
+html.vr-on .ic .ic-kl-tx b{font-size:20px}
+html.vr-on .ic .ic-kl-tx i,html.vr-on .ic .ic-kl-tx span{font-size:17px}
+}
+html.vr-on .ic .ic-cam.ic-cam-item h1.vr-l{font-size:25px;line-height:1.16}
+@media (max-height:640px) and (orientation:portrait){
+html.vr-on .ic .ic-cam-hw{width:min(70%,calc(100svh*.37));margin-bottom:10px}
+html.vr-on .ic .ic-cam.ic-cam-item h1{font-size:26px}
+html.vr-on .ic .ic-cam.ic-cam-item h1.vr-l{font-size:22px}
+html.vr-on .ic .ic-cam-motto{margin-top:8px}
+html.vr-on .ic .ic-cam-motto p{font-size:21px}
+html.vr-on .ic .ic-cam-motto p+span,html.vr-on .ic .vr-st{font-size:18px}
+html.vr-on .ic .ic-wrap.ic-kl.ic-kl-art{padding-top:63px}
+}
+html.vr-on .vr-sym{position:absolute;width:0;height:0;overflow:hidden}
+html.vr-on #vr-big:not(.on){pointer-events:none} /* закрытый крупный вид не ловит нажатия, даже пока доходит его visibility */
