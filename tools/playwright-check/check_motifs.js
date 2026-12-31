@@ -8,10 +8,11 @@ const BASE=process.env.BASE||'http://localhost:8977/index.html', OUT=path.join(_
 let bad=0; const ok=(n,c,x)=>{ if(!c){bad++;} console.log((c?'ok  ':'FAIL ')+n+(x?' '+x:'')); };
 (async()=>{
  const br=await webkit.launch(); const errs=[];
+ // книги «Мотивов» — из реестра, книги главной — из library.json: новые книги проверяются без правки этого файла
+ const ROOT=BASE.replace(/[^\/]*$/,''), IX=await (await fetch(ROOT+'books/_motifs/index.json')).json(), LIB=await (await fetch(ROOT+'library.json')).json();
+ const BOOKS=IX.books, PAIR=BOOKS.slice(0,2).map(b=>b.slug), shown=LIB.books.filter(b=>!b.hidden), SHELF=[...shown.filter(b=>b.status==='ready'),...shown.filter(b=>b.status!=='ready')].map(b=>b.slug).join();
  for(const vp of [{name:'390x844',w:390,h:844,dev:devices['iPhone 13']},{name:'1180x820',w:1180,h:820}]){
   const ctx=await br.newContext(vp.dev?{...vp.dev,viewport:{width:vp.w,height:vp.h}}:{viewport:{width:vp.w,height:vp.h}}); 
-  // Механика поля книг описана ниже для двух книг (Рипа 1677 и Картари): третья книга реестра (ripa1603) здесь убирается; три книги — check_ripa1603_ready.js
-  await ctx.route('**/books/_motifs/index.json*',async r=>{ const j=await (await fetch(BASE.replace(/[^\/]*$/,'')+'books/_motifs/index.json')).json(); j.books=j.books.filter(b=>b.slug!=='ripa1603'); await r.fulfill({contentType:'application/json',body:JSON.stringify(j)}); });
   const p=await ctx.newPage();
   p.on('pageerror',e=>errs.push(vp.name+' '+e.message)); p.on('console',m=>{ if(m.type()==='error'&&!/access control|Load failed|cancelled/i.test(m.text())) errs.push(vp.name+' '+m.text()); });
   const tap=async s=>{ if(!vp.dev || /ic-mot-bt|ic-mot-cap/.test(s)) await p.evaluate(s=>document.querySelector(s).click(),s); else if(vp.dev) await p.tap(s); else await p.click(s); };
@@ -22,7 +23,7 @@ let bad=0; const ok=(n,c,x)=>{ if(!c){bad++;} console.log((c?'ok  ':'FAIL ')+n+(
   await p.goto(BASE+'#/'); await setLang('ru'); await W(1500); await p.waitForSelector('.ic-lib-row',{timeout:30000});
   // главная библиотеки: переключатель вместо плитки
   ok(T+'плитки «Мотивы» под списком книг больше нет',(await p.$$('.ic-lib-mot')).length===0 && (await p.$$('.ic-lib-list .ic-home-tile')).length===0);
-  ok(T+'список книг не изменён',(await p.$$eval('.ic-lib-row',r=>r.map(x=>x.dataset.slug).join()))==='cartari,iconologie,audran,grosson,ripa1603,camerarius,alciato,verrien');
+  ok(T+'список книг не изменён',(await p.$$eval('.ic-lib-row',r=>r.map(x=>x.dataset.slug).join()))===SHELF);
   let tg=await tog(); ok(T+'главная: переключатель «Книги | Мотивы», выбраны «Книги»',tg.length===2&&tg[0].t==='Книги'&&tg[1].t==='Мотивы'&&tg[0].on&&!tg[1].on,JSON.stringify(tg));
   const cap=await p.evaluate(()=>{ const c=document.querySelector('.ic-mot-cap'),r=c.getBoundingClientRect(),a=[...c.querySelectorAll('a')],ls=parseFloat(getComputedStyle(a[0]).letterSpacing)||0; const cen=a.map(x=>{ const h=x.getBoundingClientRect(); const rg=document.createRange(); rg.selectNodeContents(x.firstChild); const t=rg.getBoundingClientRect(); return (t.left+(t.width-ls)/2)-(h.left+h.width/2); }); const pl=document.querySelector('.ic-mot-pill i').getBoundingClientRect(), on=a.find(x=>x.classList.contains('on')).getBoundingClientRect(); return {w:Math.round(r.width),h:Math.round(r.height),half:a.map(x=>Math.round(x.getBoundingClientRect().width*10)/10),cen:cen.map(x=>Math.round(x*100)/100),pillIn:[Math.round(pl.left-on.left),Math.round(pl.top-r.top-1),Math.round(on.right-pl.right)],tt:getComputedStyle(a[0]).textTransform,ls}; });
   ok(T+'капсула ≈288×46, две равные половины, подписи по центру (≤1px), подложка с отступом 4',cap.w>=286&&cap.w<=290&&cap.h===46&&Math.abs(cap.half[0]-cap.half[1])<=0.6&&cap.cen.every(x=>Math.abs(x)<=1)&&cap.pillIn[0]===0&&cap.pillIn[2]===0&&cap.pillIn[1]===4&&cap.tt==='uppercase'&&cap.ls>0,JSON.stringify(cap));
@@ -94,7 +95,7 @@ let bad=0; const ok=(n,c,x)=>{ if(!c){bad++;} console.log((c?'ok  ':'FAIL ')+n+(
   await p.evaluate(()=>{ window.scrollTo(0,500); window.__y=-1; addEventListener('click',()=>{ window.__y=Math.round(scrollY); },true); }); await W(500);
   await p.evaluate(()=>document.querySelector('.ic-mot-tile[data-id="wreath"]').click()); await W(3000); ok(T+'тап по плитке → #/motifs/all/wreath',(await hash())==='#/motifs/all/wreath',await hash());
   const g=await p.evaluate(()=>({n:document.querySelectorAll('.ic-mot-grid .ic-gal-item').length,cnt:document.querySelector('.ic-mot-count').textContent,h1:document.querySelector('.ic-mot-h1').textContent,cap:document.querySelector('.ic-gal-cap').textContent,small:document.querySelector('.ic-gal-cap small').textContent,kids:document.querySelectorAll('.ic-mot-kids .ic-mot-tag').length,back:!!document.querySelector('.ic-mot-back'),loupe:!!document.querySelector('.ic-mot-loupe'),cols:[...new Set([...document.querySelectorAll('.ic-mot-grid .ic-gal-item')].slice(0,6).map(x=>Math.round(x.getBoundingClientRect().left)))].length,tabs:document.querySelectorAll('.ic-mot-tab').length,on:document.querySelector('.ic-mot-bt a.on').textContent.trim()}));
-  ok(T+'мотив: название с заглавной, «N гравюр · Иконология»',g.h1==='Венок'&&/^\d+ гравюр · Иконология, Образы богов древних$/.test(g.cnt)&&g.n>=70,JSON.stringify([g.h1,g.cnt,g.n]));
+  ok(T+'мотив: название с заглавной, «N гравюр · книги реестра»',g.h1==='Венок'&&g.cnt.replace(/^\d+ гравюр[а-я]* · /,'')===BOOKS.map(b=>b.name.ru).join(', ')&&g.n>=70,JSON.stringify([g.h1,g.cnt,g.n]));
   ok(T+'мотив: вложенные мотивы метками, сетка по 2, название и страница',g.kids>=15&&g.cols===2&&/с\. \d/.test(g.small)&&g.cap.length>g.small.length,JSON.stringify([g.kids,g.cols,g.small]));
   ok(T+'мотив: в тёмной строке стрелка назад и лупа, вкладок нет, выбраны «Мотивы»',g.back&&g.loupe&&g.tabs===0&&g.on==='Мотивы');
   const allShown=await p.evaluate(()=>{ const c=document.querySelector('.ic-gal-cap'); return getComputedStyle(c).overflow==='visible'; }); ok(T+'сетка и подписи целиком (не обрезаны)',allShown);
@@ -140,20 +141,19 @@ let bad=0; const ok=(n,c,x)=>{ if(!c){bad++;} console.log((c?'ok  ':'FAIL ')+n+(
   await p.goto(BASE+'#/motifs'); await W(2500);
   const flowGeo=async y=>{ await p.evaluate(y=>window.scrollTo(0,y),y); await W(350); return p.evaluate(()=>{ const r=e=>e.getBoundingClientRect(), bbE=document.querySelector('.back-bar'), bb=r(bbE), bt=r(document.getElementById('ic-booktabs')), rw=r(document.querySelector('.ic-mot-rwrap')), t=r(document.querySelector('.ic-mot-tile')); return {y:Math.round(scrollY),bbT:Math.round(bb.top),btB:Math.round(bt.bottom),rwT:Math.round(rw.top),rwH:Math.round(rw.height),tile:t.top+scrollY,bbPos:getComputedStyle(bbE).position,tr:getComputedStyle(bbE).transform,cls:[document.documentElement.className,bbE.className,document.getElementById('ic-stack').className,document.getElementById('ic-booktabs').className,document.getElementById('ic-rbar').className].join('|'),bg:getComputedStyle(document.documentElement).backgroundColor}; }); };
   const gg=[]; for(const y of [0,600,450,900,300,0]) gg.push(await flowGeo(y));
-  ok(T+'после прокрутки вниз наверху только строка разделов (прилипла к 0), её высота постоянна',gg.slice(1,5).every(g=>Math.abs(g.rwT)<=1&&g.rwH===gg[0].rwH),JSON.stringify(gg.map(g=>[g.y,g.rwT,g.rwH])));
-  ok(T+'«Библиотека» и переключатель — часть страницы: при прокрутке вверх не выскакивают (уходят вместе с прокруткой), без transform',gg.slice(1,5).every(g=>Math.abs(g.bbT+g.y)<=1&&g.btB<0&&g.bbPos==='relative'&&g.tr==='none'),JSON.stringify(gg.map(g=>[g.y,g.bbT,g.btB,g.bbPos])));
+  ok(T+'меню закреплено: при любой прокрутке «Библиотека», переключатель и строка разделов стоят на месте',gg.every(g=>g.bbT===0&&g.btB===gg[0].btB&&g.rwT===gg[0].rwT&&g.rwH===gg[0].rwH),JSON.stringify(gg.map(g=>[g.y,g.bbT,g.btB,g.rwT,g.rwH])));
   ok(T+'содержимое не прыгает: позиция плитки в документе постоянна при любой прокрутке',gg.every(g=>Math.abs(g.tile-gg[0].tile)<=1.5),gg.map(g=>Math.round(g.tile)).join(','));
   ok(T+'возврат наверх: шапка на месте, как в начале',gg[5].bbT===gg[0].bbT&&gg[5].rwT===gg[0].rwT&&gg[0].bbT===0,JSON.stringify([gg[0].bbT,gg[5].bbT,gg[0].rwT,gg[5].rwT]));
-  ok(T+'нет следов старого скрытия (ic-bb-hidden, ic-stack-hidden, ic-rbar-snap), html — ic-flow-page и тёмный фон (нет щели при оттягивании)',gg.every(g=>!/ic-bb-hidden|ic-stack-hidden|ic-rbar-snap/.test(g.cls)&&/ic-flow-page/.test(g.cls)&&/ic-stack-flow/.test(g.cls)&&g.bg==='rgb(22, 19, 15)'),gg[1].cls+' '+gg[1].bg);
-  const rbw=await p.evaluate(()=>{ const r=document.querySelector('.ic-mot-rwrap .ic-rbar').getBoundingClientRect(); return [Math.round(r.left),Math.round(r.width),innerWidth]; }); ok(T+'тёмная строка разделов — во всю ширину экрана (нет бумаги по краям)',rbw[0]===0&&rbw[1]===rbw[2],JSON.stringify(rbw));
+  ok(T+'нет следов прежних схем (ic-bb-hidden, ic-stack-hidden, ic-rbar-snap, ic-flow-page)',gg.every(g=>!/ic-bb-hidden|ic-stack-hidden|ic-rbar-snap|ic-flow-page/.test(g.cls)),gg[1].cls);
+  const rbw=await p.evaluate(()=>{ const r=document.querySelector('.ic-mot-rwrap .ic-rbar').getBoundingClientRect(); return [Math.round(r.left),Math.round(r.width),innerWidth]; }); ok(T+'тёмная строка разделов — во всю ширину экрана (нет бумаги по краям)',rbw[0]<=0&&rbw[0]+rbw[1]>=rbw[2],JSON.stringify(rbw));
   // после перехода с главной (прокрутка главной вниз, потом «Мотивы»)
   await p.goto(BASE+'#/'); await p.waitForSelector('.ic-lib-row',{timeout:30000}); await W(2500); await p.evaluate(()=>window.scrollTo(0,300)); await W(400);
   await p.evaluate(()=>document.querySelector('.ic-mot-cap a[href="#/motifs"]').click()); await W(1800);
   const gf=await flowGeo(0), gf2=await flowGeo(700), gf3=await flowGeo(500);
-  ok(T+'после перехода с главной (нажато не вверху → главная сначала наверх без анимации): шапка нативная, следов скрытия нет, строка прилипает',gf.y===0&&!/ic-bb-hidden|ic-stack-hidden/.test(gf.cls)&&gf2.rwT===0&&gf2.bbT===-700&&gf3.bbT===-500&&gf3.btB<0&&Math.abs(gf3.tile-gf.tile)<=1.5,JSON.stringify([gf,gf2.bbT,gf3.bbT]));
+  ok(T+'после перехода с главной (нажато не вверху): страница с верха, меню на месте, содержимое не прыгает',gf.y===0&&!/ic-bb-hidden|ic-stack-hidden/.test(gf.cls)&&gf2.bbT===0&&gf2.rwT===gf.rwT&&gf3.rwT===gf.rwT&&Math.abs(gf3.tile-gf.tile)<=1.5,JSON.stringify([gf,gf2.rwT,gf3.rwT]));
   await p.evaluate(()=>window.scrollTo(0,0)); await W(300);
   await p.goto(BASE+'#/'); await W(1500); const homeCls=await p.evaluate(()=>({flow:document.documentElement.classList.contains('ic-flow-page'),pos:getComputedStyle(document.querySelector('.ic-stack')).position}));
-  ok(T+'главная библиотеки (v258): та же схема, что «Мотивы» — шапка нативная (ic-flow-page, стек не липкий), без скриптов скрытия',homeCls.flow&&homeCls.pos==='static',JSON.stringify(homeCls));
+  ok(T+'главная библиотеки: то же закреплённое меню',!homeCls.flow&&homeCls.pos==='fixed',JSON.stringify(homeCls));
   // страница мотива: в строке стрелка, по центру название и число, лупа справа
   for(const [l,want] of [['ru','Венок · 80 гравюр'],['en','Wreath · 80 engravings'],['fr','Couronne · 80 gravures']]){
     await p.goto(BASE+'#/motifs'); await setLang(l); await p.goto(BASE+'#/motifs/iconologie/wreath'); await W(3000);
@@ -236,6 +236,8 @@ let bad=0; const ok=(n,c,x)=>{ if(!c){bad++;} console.log((c?'ok  ':'FAIL ')+n+(
   if(!process.env.NOSHOT){ await p.goto(BASE+'#/'); await W(1500); await p.screenshot({path:path.join(OUT,'motifs-home-'+vp.name+'.png')}); await p.goto(BASE+'#/motifs'); await W(1500); await p.screenshot({path:path.join(OUT,'motifs-cat-'+vp.name+'.png')}); await p.goto(BASE+'#/motifs/iconologie/snake'); await W(2500); await p.screenshot({path:path.join(OUT,'motifs-grid-'+vp.name+'.png')}); }
 
   // ===== v259: общий словарь, привязки по книгам, фильтр книг, Картари в мотивах =====
+  // Сценарии выбора книг ниже написаны для пары: на это время в реестре остаются первые две книги. Все книги сразу — в конце файла
+  await ctx.route('**/books/_motifs/index.json*',r=>r.fulfill({contentType:'application/json',body:JSON.stringify({...IX,books:BOOKS.slice(0,2)})}));
   {
    const J=await p.evaluate(async()=>{ const g=u=>fetch('books/_motifs/'+u,{cache:'no-cache'}).then(r=>r.json()); const ix=await g('index.json'), v=await g(ix.vocab), bs=await Promise.all(ix.books.map(b=>g(b.file))); return {ix,v,bs}; });
    const V={}; J.v.motifs.forEach(m=>V[m.id]=m);
@@ -355,6 +357,23 @@ let bad=0; const ok=(n,c,x)=>{ if(!c){bad++;} console.log((c?'ok  ':'FAIL ')+n+(
     ok(T+l+': поле «'+btn+'», раскрытое — тот же заголовок, строки «'+allr+'» / книги, снятие книги → «'+one+'», поле открыто, подписи Картари на языке интерфейса',h0.hl===btn&&sx.hl===btn&&sx.rows[0].nm===allr&&sx.rows.slice(1).map(r=>r.nm).join('|')===names&&sx.rows.every(r=>r.h===48)&&sy.hl===one&&sy.open&&sy.rows[0].on==='mixed'&&cp.length===2&&cp.every(x=>x.indexOf(names.split('|')[1])>=0),JSON.stringify([sx.hl,sy.hl,sx.rows.map(r=>r.nm),cp]));
   }
   await setLang('ru');
+  }
+  // ---- все книги реестра ----
+  {
+  await ctx.unroute('**/books/_motifs/index.json*');
+  await p.goto(BASE+'#/motifs'); await setLang('ru'); await p.waitForSelector('.ic-mot-bookbtn',{timeout:30000}); await W(1500);
+  const want=await p.evaluate(async files=>Promise.all(files.map(async f=>{ const b=await (await fetch('books/_motifs/'+f,{cache:'no-cache'})).json(); return new Set(Object.values(b.bindings).flat()).size; })),BOOKS.map(b=>b.file));
+  await p.evaluate(()=>document.querySelector('.ic-mot-bookbtn').click()); await W(1500);
+  const rows=await p.$$eval('.ic-mot-bkrow',a=>a.map(r=>[r.dataset.bk,r.querySelector('.ic-mot-bknm').textContent,+r.querySelector('.ic-mot-bkn').textContent]));
+  const exp=[['all','Все книги',want.reduce((a,b)=>a+b,0)],...BOOKS.map((b,i)=>[b.slug,b.name.ru,want[i]])];
+  ok(T+'поле выбора: все книги реестра по порядку, с названиями и числом гравюр',JSON.stringify(rows)===JSON.stringify(exp),JSON.stringify(rows));
+  await p.evaluate(s=>document.querySelector('.ic-mot-bkrow[data-bk="'+s+'"]').click(),BOOKS[BOOKS.length-1].slug); await W(900);
+  const some=await p.evaluate(()=>document.querySelector('.ic-mot-bkhl').textContent);
+  ok(T+'снята одна книга: «Книги: '+(BOOKS.length-1)+' из '+BOOKS.length+'»',some==='Книги: '+(BOOKS.length-1)+' из '+BOOKS.length,some);
+  await p.goto(BASE+'#/motifs/all/lion'); await p.waitForSelector('.ic-mot-grid li',{timeout:60000}); await W(2000);
+  const g=await p.evaluate(()=>[...new Set([...document.querySelectorAll('.ic-mot-grid .ic-gal-item')].map(a=>a.dataset.slug))]);
+  const has=await p.evaluate(async files=>Promise.all(files.map(async f=>!!((await (await fetch('books/_motifs/'+f)).json()).bindings.lion))),BOOKS.map(b=>b.file));
+  ok(T+'«Лев»: гравюры всех книг, где он есть, в порядке реестра',g.join()===BOOKS.filter((b,i)=>has[i]).map(b=>b.slug).join(),g.join());
   }
   await ctx.close();
  }

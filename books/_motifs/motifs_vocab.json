@@ -60,7 +60,12 @@
     "musket",
     "pike",
     "spear",
-    "sword"
+    "sword",
+    "cannon",
+    "bomb",
+    "sling",
+    "battering-ram",
+    "caltrop"
    ]
   },
   {
@@ -105,7 +110,8 @@
     "swan",
     "turtledove",
     "vulture",
-    "wren"
+    "wren",
+    "turkey"
    ]
   },
   {
@@ -452,7 +458,8 @@
     "grapes",
     "peach",
     "pomegranate",
-    "quince"
+    "quince",
+    "melon"
    ]
   },
   {
@@ -917,7 +924,10 @@
    "children": [
     "elm",
     "oak",
-    "sapling"
+    "sapling",
+    "cypress-tree",
+    "pine-tree",
+    "willow-tree"
    ]
   },
   {
@@ -5893,7 +5903,9 @@
    "fr": "édifice",
    "category": "место и постройка",
    "parent": null,
-   "children": [],
+   "children": [
+    "church"
+   ],
    "syn": {
     "ru": [
      "постройка"
@@ -5977,7 +5989,9 @@
    "fr": "tour",
    "category": "место и постройка",
    "parent": null,
-   "children": []
+   "children": [
+    "lighthouse"
+   ]
   },
   {
    "id": "millet",
@@ -8326,6 +8340,456 @@
    "ru": "Беллерофонт",
    "en": "Bellerophon",
    "fr": "Bellérophon",
+   "category": "персонаж",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "knot",
+   "ru": "узел",
+   "en": "knot",
+   "fr": "nœud",
+   "category": "предмет",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "bridge",
+   "ru": "мост",
+   "en": "bridge",
+   "fr": "pont",
+   "category": "место и постройка",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "cannon",
+   "ru": "пушка",
+   "en": "cannon",
+   "fr": "canon",
+   "category": "оружие",
+   "parent": "weapon",
+   "children": []
+  },
+  {
+   "id": "bomb",
+   "ru": "бомба",
+   "en": "bomb",
+   "fr": "bombe",
+   "category": "оружие",
+   "parent": "weapon",
+   "children": []
+  },
+  {
+   "id": "sling",
+   "ru": "праща",
+   "en": "sling",
+   "fr": "fronde",
+   "category": "оружие",
+   "parent": "weapon",
+   "children": []
+  },
+  {
+   "id": "battering-ram",
+   "ru": "таран",
+   "en": "battering ram",
+   "fr": "bélier de siège",
+   "category": "оружие",
+   "parent": "weapon",
+   "children": []
+  },
+  {
+   "id": "caltrop",
+   "ru": "железный чеснок",
+   "en": "caltrop",
+   "fr": "chausse-trape",
+   "category": "оружие",
+   "parent": "weapon",
+   "children": []
+  },
+  {
+   "id": "hedgehog",
+   "ru": "ёж",
+   "en": "hedgehog",
+   "fr": "hérisson",
+   "category": "животное",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "giraffe",
+   "ru": "жираф",
+   "en": "giraffe",
+   "fr": "girafe",
+   "category": "животное",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "otter",
+   "ru": "выдра",
+   "en": "otter",
+   "fr": "loutre",
+   "category": "животное",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "armadillo",
+   "ru": "броненосец",
+   "en": "armadillo",
+   "fr": "tatou",
+   "category": "животное",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "walrus",
+   "ru": "морж",
+   "en": "walrus",
+   "fr": "morse",
+   "category": "животное",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "seal-animal",
+   "ru": "тюлень",
+   "en": "seal (animal)",
+   "fr": "phoque",
+   "category": "животное",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "turkey",
+   "ru": "индюк",
+   "en": "turkey",
+   "fr": "dindon",
+   "category": "животное",
+   "parent": "bird",
+   "children": []
+  },
+  {
+   "id": "moth",
+   "ru": "мотылёк",
+   "en": "moth",
+   "fr": "papillon de nuit",
+   "category": "животное",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "fly",
+   "ru": "муха, комар",
+   "en": "fly, gnat",
+   "fr": "mouche, moucheron",
+   "category": "животное",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "wasp",
+   "ru": "оса",
+   "en": "wasp",
+   "fr": "guêpe",
+   "category": "животное",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "sea-urchin",
+   "ru": "морской ёж",
+   "en": "sea urchin",
+   "fr": "oursin",
+   "category": "животное",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "animal-with-young",
+   "ru": "зверь с детёнышем",
+   "en": "animal with its young",
+   "fr": "animal et son petit",
+   "category": "животное",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "garden",
+   "ru": "сад",
+   "en": "garden",
+   "fr": "jardin",
+   "category": "место и постройка",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "lighthouse",
+   "ru": "маяк",
+   "en": "lighthouse",
+   "fr": "phare",
+   "category": "место и постройка",
+   "parent": "tower",
+   "children": []
+  },
+  {
+   "id": "church",
+   "ru": "церковь",
+   "en": "church",
+   "fr": "église",
+   "category": "место и постройка",
+   "parent": "building",
+   "children": []
+  },
+  {
+   "id": "triumphal-arch",
+   "ru": "триумфальная арка",
+   "en": "triumphal arch",
+   "fr": "arc de triomphe",
+   "category": "место и постройка",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "labyrinth",
+   "ru": "лабиринт",
+   "en": "labyrinth",
+   "fr": "labyrinthe",
+   "category": "место и постройка",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "mill",
+   "ru": "мельница",
+   "en": "mill",
+   "fr": "moulin",
+   "category": "место и постройка",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "tent",
+   "ru": "шатёр",
+   "en": "tent",
+   "fr": "tente",
+   "category": "место и постройка",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "ice",
+   "ru": "лёд",
+   "en": "ice",
+   "fr": "glace",
+   "category": "небесное",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "rain",
+   "ru": "дождь",
+   "en": "rain",
+   "fr": "pluie",
+   "category": "небесное",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "comet",
+   "ru": "комета",
+   "en": "comet",
+   "fr": "comète",
+   "category": "небесное",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "saw",
+   "ru": "пила",
+   "en": "saw",
+   "fr": "scie",
+   "category": "предмет",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "mousetrap",
+   "ru": "мышеловка",
+   "en": "mousetrap",
+   "fr": "souricière",
+   "category": "предмет",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "fish-trap",
+   "ru": "верша",
+   "en": "fish trap",
+   "fr": "nasse",
+   "category": "предмет",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "telescope",
+   "ru": "подзорная труба",
+   "en": "telescope",
+   "fr": "lunette",
+   "category": "предмет",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "easel",
+   "ru": "мольберт",
+   "en": "easel",
+   "fr": "chevalet",
+   "category": "предмет",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "gallows",
+   "ru": "виселица",
+   "en": "gallows",
+   "fr": "potence",
+   "category": "предмет",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "cloth",
+   "ru": "ткань",
+   "en": "cloth",
+   "fr": "étoffe",
+   "category": "предмет",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "collar",
+   "ru": "ошейник",
+   "en": "collar",
+   "fr": "collier de chien",
+   "category": "предмет",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "canopy",
+   "ru": "балдахин",
+   "en": "canopy",
+   "fr": "dais",
+   "category": "предмет",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "chandelier",
+   "ru": "люстра",
+   "en": "chandelier",
+   "fr": "lustre",
+   "category": "предмет",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "hand-from-cloud",
+   "ru": "рука из облака",
+   "en": "hand from a cloud",
+   "fr": "main sortant d’un nuage",
+   "category": "поза и жест",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "hay",
+   "ru": "сено",
+   "en": "hay",
+   "fr": "foin",
+   "category": "растение",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "mushroom",
+   "ru": "гриб",
+   "en": "mushroom",
+   "fr": "champignon",
+   "category": "растение",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "melon",
+   "ru": "дыня",
+   "en": "melon",
+   "fr": "melon",
+   "category": "растение",
+   "parent": "fruit",
+   "children": []
+  },
+  {
+   "id": "cypress-tree",
+   "ru": "кипарис",
+   "en": "cypress",
+   "fr": "cyprès",
+   "category": "растение",
+   "parent": "tree",
+   "children": []
+  },
+  {
+   "id": "pine-tree",
+   "ru": "сосна",
+   "en": "pine tree",
+   "fr": "pin",
+   "category": "растение",
+   "parent": "tree",
+   "children": []
+  },
+  {
+   "id": "willow-tree",
+   "ru": "ива",
+   "en": "willow",
+   "fr": "saule",
+   "category": "растение",
+   "parent": "tree",
+   "children": []
+  },
+  {
+   "id": "icarus",
+   "ru": "Икар",
+   "en": "Icarus",
+   "fr": "Icare",
+   "category": "персонаж",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "ganymede",
+   "ru": "Ганимед",
+   "en": "Ganymede",
+   "fr": "Ganymède",
+   "category": "персонаж",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "actaeon",
+   "ru": "Актеон",
+   "en": "Actaeon",
+   "fr": "Actéon",
+   "category": "персонаж",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "atlas",
+   "ru": "Атлант",
+   "en": "Atlas",
+   "fr": "Atlas",
    "category": "персонаж",
    "parent": null,
    "children": []

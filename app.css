@@ -2517,3 +2517,8 @@ html[data-menu] .ic h2.ic-mot-sh.ic-mot-sh1{margin-top:26px}
     html[data-menu] #iconologie.ic-has-sv:has(> .ic-stack:not(.ic-stack-flow)) ~ #ic-podl{right:min(560px,calc(100vw - 800px))}   /* скан рядом с текстом: ширина как у меню */
   }
 }
+
+/* «Мотивы» в статьях книг на listy.js */
+.ic .ic-kl-art .ic-kl-mot[hidden]{display:none}
+.ic .ic-kl-mot .ic-mot-tags{justify-content:center;margin:0 0 4px}
+.ic .ic-cam .ic-kl-mcap{margin:22px 0 8px;font-size:18px;color:#5b5245}

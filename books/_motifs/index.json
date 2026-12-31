@@ -28,6 +28,24 @@
     "en": "Iconologia (1603)",
     "fr": "Iconologia (1603)"
    }
+  },
+  {
+   "slug": "camerarius",
+   "file": "motifs_camerarius.json",
+   "name": {
+    "ru": "Камерарий (1605)",
+    "en": "Camerarius (1605)",
+    "fr": "Camerarius (1605)"
+   }
+  },
+  {
+   "slug": "symbola1705",
+   "file": "motifs_symbola1705.json",
+   "name": {
+    "ru": "Символы и эмблемы (1705)",
+    "en": "Symbols and Emblems (1705)",
+    "fr": "Symboles et emblèmes (1705)"
+   }
   }
  ]
 }

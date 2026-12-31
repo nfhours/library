@@ -547,12 +547,15 @@
 
     // ---------- статья: соседние, нижнее меню ----------
     var art = null, near2 = {}, menu = null, queued = 0, aheadT = 0;
-    function beside(d){ var L = plateTab(art) ? D.by[tab].order : ids(tab), i = L.indexOf(art); return L[(i + d + L.length) % L.length]; }
+    function row_(i, t){ return C.order && !plateTab(i) && C.order(i) || (plateTab(i) ? D.by[t].order : ids(t)); }   // порядок листания: из мотива — свой (C.order)
+    function find_(t, i){ var r = item(t, i); if(!r) D.tabs.some(function(T){ var y = !T.pi && item(T.id, i); if(y){ r = {x:y.x, k:null}; return true; } }); return r; }
+    function alone(){ return row_(art, tab).length < 2; }   // в порядке одна гравюра: листать нечего
+    function beside(d){ var L = row_(art, tab), i = L.indexOf(art); return L[(i + d + L.length) % L.length]; }
     function item(t, i){ var r = null, T = D.by[t]; if(T.pi) return T.pi[i] || T.gi[i] || null; names(t).forEach(function(g, k){ (g.items||[]).forEach(function(x){ if(x.id === i) r = {x:x, k:k}; }); }); return r; }
     // две маленькие гравюры в конце статьи
     function nb(t, i){
-      var L = ids(t), n = L.indexOf(i), u = C.menu();
-      return '<div class="ic-kl-nb">'+[-1, 1].map(function(d){ var y = item(t, L[(n + d + L.length) % L.length]).x;
+      var L = row_(i, t), n = L.indexOf(i), u = C.menu(); if(L.length < 2) return "";
+      return '<div class="ic-kl-nb">'+[-1, 1].map(function(d){ var y = find_(t, L[(n + d + L.length) % L.length]).x;
         return '<a href="'+esc(y.href)+'" data-d="'+d+'" aria-label="'+esc((d < 0 ? u.prev : u.next)+": "+y.title.replace(/\u00ad/g, ""))+'" draggable="false"><img src="'+esc(C.thumb(y.id))+'" width="96" height="96" alt="" decoding="sync"><span>'+esc(y.title)+'</span></a>'; }).join("")+'</div>';
     }
     function sheetOf(i){ var T = plateTab(i); return T && T.pi[i].x; }
@@ -562,13 +565,13 @@
     function stopNear(){ clearTimeout(aheadT); for(var d in near2) near2[d].el.remove(); near2 = {}; }
     function side(d){
       var p = near2[d]; if(p) return p;
-      var i = beside(d), el = node("ic ic-kl-pane ic-kl-cov"), k = item(tab, i).k;
+      var i = beside(d), el = node("ic ic-kl-pane ic-kl-cov"), k = find_(tab, i).k; if(k == null) k = seen.k;
       if(!bay){ bay = node("ic-kl-bay"); document.body.appendChild(bay); }
       el.style.width = VW()+"px"; el.style.paddingTop = root.style.paddingTop; el.innerHTML = article(i); all("[data-anchor],[id]", el).forEach(function(e){ e.removeAttribute("data-anchor"); e.removeAttribute("id"); });
       all(".ic-kl-pic", el).forEach(copy); el.style.transform = "translate3d("+d*wide()+"px,0,0)"; bay.appendChild(el);
       p = near2[d] = {el:el, id:i, k:k, d:d}; p.ready = ready(null, el.firstChild.querySelector(C.leafHero) || el); return p;
     }
-    function ahead(){ clearTimeout(aheadT); aheadT = setTimeout(function(){ if(leaf && art && !X && !G && m && m.isConnected){ side(1); side(-1); sheetsBy(art); } }, 200); }
+    function ahead(){ clearTimeout(aheadT); aheadT = setTimeout(function(){ if(leaf && art && !X && !G && m && m.isConnected && !alone()){ side(1); side(-1); sheetsBy(art); } }, 200); }
     // круги соседних листов, по два в обе стороны: грузятся, как только лист поехал, иначе при быстром листании они пустые
     function sheetsBy(i){
       if(!sheetOf(i)) return; var L = plateTab(i).order, n = L.indexOf(i); near_ = [];
@@ -576,7 +579,7 @@
     }
     // соседняя статья: лист уже едет или поехал за пальцем с x0
     function turn(d, x0, ms){
-      if(!(leaf && art) && !(X && !X.turn)) return;
+      if(!(leaf && art) && !(X && !X.turn) || leaf && art && alone()) return;
       if(X && X.released) cancel_();
       if(X && !X.turn){ queued = d; X.finish(); return; }   // ещё идёт вход: ставим статью, за ней и листаем
       if(X){ if(X.turn) X.finish(); queued = d; return; }
@@ -643,6 +646,7 @@
       if(e.cancelable) e.preventDefault();
       dt = e.timeStamp - tch.pt; if(dt > 0){ tch.v = mix(tch.v, (p.clientX - tch.px)/dt, .5); tch.px = p.clientX; tch.pt = e.timeStamp; }
       x = p.clientX - G.x0; d = x < 0 ? 1 : -1;
+      if(G.art && alone()){ G.x = x*.28; m.style.transform = "translate3d("+G.x+"px,0,0)"; return; }   // тянется и возвращается
       if(G.art){
         if(G.cur && G.d !== d) shift(G.cur, G.d*wide()); G.d = d; G.cur = side(d); shift(G.cur, d*wide() + x); G.x = x; m.style.transform = "translate3d("+x+"px,0,0)";
         q = clamp(Math.abs(x)/wide(), 0, 1); W.x = W.tx = mix(W.c[G.k], W.c[G.cur.k], q); W.s = W.ts = fit(W.x); draw(); return;

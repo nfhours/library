@@ -2,6 +2,20 @@
 
 ## Метки отката
 
+### backup-before-motivy
+
+Состояние перед «Мотивами» с Камерарием и «Символами и эмблемами» (app.js v323, `= 17ab5dbf`). Метка есть локально и в `origin`. Данные и вид книг не менялись. Откат новым коммитом; версию поднять (в примере 325; если занята — следующую).
+
+```sh
+# в клоне nfhours/library на ветке main
+git fetch origin --tags
+git checkout backup-before-motivy -- app.js app.css listy.js index.html books/_motifs/index.json books/_motifs/motifs_vocab.json _docs/shablon-knigi.md tools/playwright-check
+git rm --quiet books/_motifs/motifs_camerarius.json books/_motifs/motifs_symbola1705.json
+sed -i '' 's/app.js?v=[0-9]*/app.js?v=325/' index.html
+sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "325"/' app.js
+git add app.js app.css listy.js index.html books/_motifs _docs tools && git commit -m "Откат к backup-before-motivy" && git push origin main
+```
+
 ### backup-before-linii
 
 Состояние перед нижней линией у первой карточки каждого списка на главной и новым названием Петровской на экране загрузки (app.js v322). Метка есть локально и в `origin`: `nfhours/library` = `f6ebce15`, `nfhours/symbola1705` = `b5d1ff7` (там менялся только README, откатывать незачем). Откат новым коммитом; версию поднять (в примере 324; если занята — следующую).

@@ -9,7 +9,7 @@
   // у iOS Safari он относится к записи истории, и новая запись снова «auto».
   function ensureManual(){ try{ if(history.scrollRestoration !== "manual") history.scrollRestoration = "manual"; }catch(e){} }
   ensureManual();
-  var APP_VER = "323";
+  var APP_VER = "324";
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*$/, "") : "./";
   var root = document.getElementById("iconologie");
@@ -4050,7 +4050,8 @@
       thumb:function(id){ return camImg(book, id, true); },
       data:function(){ return camBook(book); },
       leafCls:"ic-cam-item", leafHero:".ic-cam-hw", leafImg:function(id){ return camImg(book, id); }, article:function(id){ return camArticle(book, id); },
-      menu:function(){ var u = camUi(book); return {label:u.pager, prev:u.prev, next:u.next, home:(camSrc()||{}).k === "book" ? u.toBook : u.back}; },
+      order:function(id){ return klOrder(book, id); },
+      menu:function(){ var u = camUi(book); return {label:u.pager, prev:u.prev, next:u.next, home:motFromParse() ? t("rbBack") : (camSrc()||{}).k === "book" ? u.toBook : u.back}; },
       host:camHost(book)
     });
   }
@@ -4128,7 +4129,8 @@
       thumb:function(id){ return camImg(book, id, true); }, cap:"light", air:1, nb:false, even:true, strip:function(id){ var l = state.lang, o = book.byId[id].o; return bookBase(book)+"str/"+(l !== "ru" && o && o[l] ? l+"/" : "")+id+".webp"; },
       data:function(){ return symBook(book); },
       leafCls:"ic-cam-item", leafHero:".ic-cam-hw", leafImg:function(id){ return camImg(book, id); }, article:function(id){ return symArticle(book, id); },
-      menu:function(){ var u = camUi(book); return {label:u.pager, prev:u.prev, next:u.next, home:u.back}; },
+      order:function(id){ return klOrder(book, id); },
+      menu:function(){ var u = camUi(book); return {label:u.pager, prev:u.prev, next:u.next, home:motFromParse() ? t("rbBack") : u.back}; },
       host:camHost(book)
     };
   }
@@ -4158,12 +4160,15 @@
       (it.story ? '<div class="ic-cam-sheet ic-kl-card"><h2 data-anchor="s">'+esc(u.what)+'</h2><p data-anchor="s1">'+esc(bt(it.story))+'</p></div>' : "")+
       '<div class="ic-cam-sheet ic-kl-card"><h2 data-anchor="e">'+esc(u.eight)+'</h2><div class="ic-sym-lg"><span>'+esc(u.ru)+'</span><div data-anchor="m0"><span lang="ru">'+esc(it.mo[0])+'</span>'+(x.title ? "" : '<small>('+esc(bt(it.mean))+')</small>'+(it.guess ? '<small>'+esc(u.guess)+'</small>' : ""))+'</div>'+
         ML.map(function(l, i){ var s = it.mo[i+1]; return s ? '<span>'+esc(u.LN[i])+'</span><div lang="'+l+'" data-anchor="m'+(i+1)+'">'+esc(s)+'</div>' : ""; }).join("")+'</div>'+
-        (it.note ? '</div><div class="ic-cam-sheet ic-kl-card"><h2 data-anchor="n">'+esc(u.note)+'</h2><p data-anchor="n1">'+esc(bt(it.note))+'</p>' : "")+'</div>'};
+        (it.note ? '</div><div class="ic-cam-sheet ic-kl-card"><h2 data-anchor="n">'+esc(u.note)+'</h2><p data-anchor="n1">'+esc(bt(it.note))+'</p>' : "")+'</div>'+klMot(book, id)};
   }
 
   function renderCamRoute(book, p){
     var gen = renderGen, keepPos = (langKeep && langKeep.hash === location.hash) ? langKeep : null; camCur = book; if(isSym(book)) symData(book);
     if(!window.Listy){ camLib(function(){ if(gen !== renderGen) return; if(window.Listy) route(); else root.innerHTML = '<div class="ic-wrap"><p class="ic-empty">'+esc(t("loadError"))+'</p></div>'; }); return; }
+    var mf = p.id && motFromParse();
+    if(mf && !MOT.ready){ motLoad(function(){ if(gen === renderGen) route(); }); return; }
+    if(mf && motSelect(mf.param).sel.some(motNotReady)){ motEnsure(motSelect(mf.param).sel, gen, function(){ if(gen === renderGen) route(); }); return; }
     if(p.view === "part") renderCamTab(book, p.part, gen, keepPos);
     else if(p.id && book.byId[p.id]) renderCamItem(book, book.byId[p.id], gen, keepPos);
     else if(p.view || p.id){ location.replace(coverHref(book)); return; }
@@ -4234,6 +4239,24 @@
     return verse(x.d)+x.t.map(function(b){ return Array.isArray(b) ? verse(b) : camCut(b).map(function(s){ return '<p>'+esc(s)+'</p>'; }).join(""); }).join("");
   }
   // статья эмблемы (без обёртки: её, ряд групп, соседние и меню даёт listy.js). Та же разметка идёт на страницу, в слой перехода и на соседний лист
+  // «Мотивы» внизу статьи и подпись «Лев, 3 из 90», если гравюра открыта из мотива
+  function klMot(book, id){
+    var m = klMotCtx(book, id), tags = MOT.ready ? motTagsInner(book.slug, id) : "";
+    if(!MOT.ready) motLoad(function(){   // данные мотивов пришли позже статьи: блок заполняется на месте
+      [].forEach.call(document.querySelectorAll('.ic-kl-mot[hidden][data-mt="'+book.slug+"|"+id+'"]'), function(e){ var h = motTagsInner(book.slug, id); if(h){ e.querySelector(".ic-mot-tags").innerHTML = h; e.hidden = false; } });
+    });
+    return '<div class="ic-cam-sheet ic-kl-card ic-kl-mot" data-mt="'+esc(book.slug+"|"+id)+'"'+(tags ? "" : " hidden")+'><h2 data-anchor="mt">'+esc(t("motTitle"))+'</h2><div class="ic-mot-tags">'+tags+'</div></div>'+
+      (m ? '<p class="ic-rp-mcap ic-kl-mcap">'+esc(m.name+", "+(m.idx+1)+" "+t("motOf")+" "+m.total)+'</p>' : "");
+  }
+  // мотив, из которого открыли гравюру: порядок листания внутри книги — её гравюры этого мотива
+  function klMotCtx(book, id){
+    var f = motFromParse(), it = book.byId[id]; if(!f || !it || it.sheet || !MOT.ready || motSelect(f.param).sel.some(motNotReady)) return null;
+    return motCardCtx(book, it, f);
+  }
+  function klOrder(book, id){
+    var m = klMotCtx(book, id); if(!m) return null;
+    return m.list.filter(function(x){ return x.book === book; }).map(function(x){ return x.it.id; });
+  }
   function camArticle(book, id){
     var u = camUi(book), it = book.byId[id], name = bt(it.who), st = it.st && (it.st[state.lang] || it.st.ru), T = camTextOf(book, it.part), big = camImg(book, id);
     var ok = camPreL.some(function(k){ return k.gsrc === big && imgDone(k); }), th = !ok && camKl(book).loaded(id);
@@ -4243,10 +4266,11 @@
       '<div class="ic-cam-sheet ic-kl-card"><h2 data-anchor="m">'+esc(u.means)+'</h2><p class="ic-cam-big">'+esc(bt(it.m))+'</p>'+
         (st ? '</div><div class="ic-cam-sheet ic-kl-card"><h2 data-anchor="e">'+esc(u.onEng)+'</h2><p>'+esc(st.w)+'</p></div><div class="ic-cam-sheet ic-kl-card"><h2 data-anchor="s">'+esc(u.story)+'</h2>'+st.p.map(function(s, k){ return '<p class="ic-cam-st" data-anchor="s'+k+'">'+esc(s)+'</p>'; }).join("") : "")+'</div>'+
       '<div class="ic-cam-motto" data-anchor="d"><span>'+esc(u.motto)+'</span><p>'+esc(u.q[0]+bt(it.mo)+u.q[1])+'</p><span lang="la">'+esc(it.la)+'</span></div>'+
-      '<div class="ic-cam-sheet ic-kl-card"><h2 data-anchor="w">'+esc(u.writes)+'</h2>'+(T && T[id] ? '<div class="ic-cam-txt">'+camTextHtml(T[id])+'</div>' : '<div class="ic-cam-txt ic-cam-wait"></div>')+'</div>'};
+      '<div class="ic-cam-sheet ic-kl-card"><h2 data-anchor="w">'+esc(u.writes)+'</h2>'+(T && T[id] ? '<div class="ic-cam-txt">'+camTextHtml(T[id])+'</div>' : '<div class="ic-cam-txt ic-cam-wait"></div>')+'</div>'+klMot(book, id)};
   }
   function renderCamItem(book, it, gen, keepPos){
     var u = camUi(book), L = it.sheet ? symData(book).plates : klItems(book, klPart(book, it)), i = L.indexOf(it), n = L.length;
+    motCameSet();
     camKl(book).leaf(it.id);
     if(it.sheet){ groPageEnd(gen, keepPos, []); camPg = {book:book, L:L}; return; }
     var box = root.querySelector(":scope > .ic-cam .ic-cam-txt"), late = false;
@@ -4276,6 +4300,15 @@
     camPreL.push(im); if(camPreL.length > 6) camPreL.shift();
   }
   var camPg = null;   // {book, L} — пока на экране эмблема
+  // гравюра открыта из сетки мотива, а не по прямой ссылке: тогда «К списку» — шаг истории назад. Помнится в самой записи истории (history.state.motIn):
+  // у прямой ссылки он и остаётся false, даже если с неё сходили по метке в сетку и вернулись; листание (запись заменяется) переносит значение дальше
+  var motCame = false;
+  function motCameSet(){
+    if(!motFromRaw()){ motCame = false; return; }
+    var s = {}, o = history.state, k; for(k in o) s[k] = o[k];
+    if(s.motIn == null){ s.motIn = /^#\/motifs\//.test(cameFromHash) || ctxActiveFor(RIPA_CTX) || /[?&]from=/.test(cameFromHash) && motCame; try{ history.replaceState(s, ""); }catch(e){} }
+    motCame = s.motIn;
+  }
   function camAt(){ var p = camPg && parseHash(), x = p && p.slug === camPg.book.slug && p.id && camPg.book.byId[p.id]; return x ? camPg.L.indexOf(x) : -1; }
   // откуда открыли эмблему: {k:"book"|"list", h:адрес, y:место}. Лежит в записи истории (history.state.camFrom): переживает перезагрузку, у прямой ссылки её нет
   var camMove = null;   // листание: {hash, src} — новой записи достаётся источник прежней
@@ -4284,13 +4317,16 @@
   // соседняя эмблема, по кругу; запись истории заменяется — «назад» ведёт туда, откуда пришли
   function camStep(d){
     var i = camAt(), n; if(i < 0) return;
+    var mo = klOrder(camPg.book, camPg.L[i].id);
+    if(mo){ var mh = hrefFor(camPg.book, mo[(mo.indexOf(camPg.L[i].id)+d+mo.length)%mo.length])+"?from="+motFromRaw(); camMove = {src:camSrc(), hash:mh}; location.replace(mh); return; }
     n = camPg.L.length; i = (i+d+n)%n;
     var h = hrefFor(camPg.book, camPg.L[i].id); camMove = {src:camSrc(), hash:h};
     location.replace(h);
   }
   function camBack(){
     var i = camAt(); if(i < 0) return;
-    var it = camPg.L[i], src = camSrc();
+    var it = camPg.L[i], src = camSrc(), mf = motFromParse();
+    if(mf){ if(motCame) history.back(); else location.hash = motHref(mf.param, mf.mid); return; }
     if(src){ if(namesUi.pos[src.h] == null) namesUi.pos[src.h] = src.y; history.back(); return; }
     camFocus = it.id; location.hash = hrefFor(camPg.book, klPart(camPg.book, it)).replace(/^#/, "");
   }
@@ -5109,6 +5145,7 @@
   }
   function motThumb(book, it){
     if(motIsPlObj(it)) return engBaseOf(book)+"thumb/"+it.file+"_t.webp";
+    if(isKl(book)) return camImg(book, it.id, true);
     var src = (it.img||[])[0]; if(!src) return "";
     return isAlc(book) && book.alc ? alcThumbSrc(book, it) : ripaThumb(book, it);
   }
@@ -5131,7 +5168,7 @@
           (kids.length > 10 ? '<button type="button" class="ic-mot-more">'+esc(t("motMore",{n:kids.length-10}))+'</button>' : "")+'</div>' : "",
         grid: pend ? '<p class="ic-mot-wait">'+esc(t("loading"))+'</p>' : items.length ? '<ul class="ic-gal ic-gal-grid ic-mot-grid">'+items.map(function(x, ix0){
           var th = motThumb(x.book, x.it);
-          var pgS = x.plate ? platePageStr(x.it.page) : (t("pageAbbr")+" "+engPage(x.book, x.it, 0));
+          var pgS = x.plate ? platePageStr(x.it.page) : isKl(x.book) ? motKlPage(x.book, x.it) : (t("pageAbbr")+" "+engPage(x.book, x.it, 0));
           return '<li><a class="ic-gal-item" href="'+esc(motHrefOf(x, fromQ))+'" data-slug="'+esc(x.book.slug)+'" data-id="'+esc(x.it.id)+'" data-anchor="'+esc(x.book.slug+"-"+x.it.id)+'"><span class="ic-gal-img ic-rp-gimg">'+(th ? (ix0 < 4 ? '<img fetchpriority="high" decoding="async" src="'+esc(th)+'" alt="">' : '<img loading="lazy" decoding="async" src="'+esc(th)+'" alt="">') : "")+'</span>'+
             '<span class="ic-gal-cap">'+esc(motTitleAny(x.it))+'<small class="ic-gal-pg">'+(many ? esc(names[x.book.slug]||x.book.slug)+(pgS ? ' · ' : "") : "")+esc(pgS)+'</small></span></a></li>';
         }).join("")+'</ul>' : '<p class="ic-empty">'+esc(t("motNone"))+'</p>'
@@ -5231,7 +5268,9 @@
     items.sort(function(a,b){ return bo.indexOf(a.book.slug) - bo.indexOf(b.book.slug) || a.ord - b.ord; });
     return items;
   }
-  function motTitleAny(it){ return motIsPlObj(it) ? plName(it) : titleOf(it); }
+  function motTitleAny(it){ return motIsPlObj(it) ? plName(it) : it.who ? bt(it.who) : titleOf(it); }
+  // место гравюры в книге на listy.js: у Камерария часть и номер в ней, у «Символов» номер
+  function motKlPage(book, it){ return isCam(book) ? camUi(book).tabs[CAM_P.indexOf(it.part)+1]+", "+it.n : "№ "+(+it.id); }
   // нужные книги (данные статей; для Картари — ещё и plates.json) подгружаются тихо, по очереди
   function motNotReady(sl){ var b = books[sl]; return b === undefined || (b !== "error" && motIsPl(b) && b.chap === undefined); }
   function motEnsure(sel, gen, cb){
@@ -5624,8 +5663,8 @@
       '<div class="ic-rbar-row">'+
         '<button type="button" class="ic-rbar-lbl ic-rbar-lbl-b" data-rb="tolist" aria-label="'+esc(t("rpTabArticles")+": "+titleOf(it))+'"><span class="ic-rbar-pos-ch">'+rpTitle+'</span><span class="ic-rbar-pos-pg">'+(aud ? esc(t("audTblAbbr"))+' '+esc(it.num) : esc(t("pageAbbr"))+' '+esc(alc ? alcPageLbl(it) : it.page))+'</span></button>'+
         (alc ? (alcIsFit(book, it) ? '<button type="button" class="ic-rbar-scan" data-rb="alcorig" aria-pressed="'+(alcMode==="orig")+'">'+esc(t("originalSec"))+'</button>' : "") : aud ? "" : '<button type="button" class="ic-rbar-scan" data-rb="scan" aria-pressed="false"'+(rpHasOrig?"":" disabled")+'>'+esc(t("svScan"))+'</button>')+
-        '<button type="button" class="ic-rbar-nv" data-nav="prev" data-go="'+(prev?prev.id:"")+'"'+(prev?' title="'+esc(titleOf(prev))+'"':" disabled")+'>'+t("navPrev")+'</button>'+
-        '<button type="button" class="ic-rbar-nv" data-nav="next" data-go="'+(next?next.id:"")+'"'+(next?' title="'+esc(titleOf(next))+'"':" disabled")+'>'+t("navNext")+'</button>'+
+        '<button type="button" class="ic-rbar-nv" data-nav="prev" data-go="'+(prev?prev.id:"")+'"'+(prev?' title="'+esc(motTitleAny(prev))+'"':" disabled")+'>'+t("navPrev")+'</button>'+
+        '<button type="button" class="ic-rbar-nv" data-nav="next" data-go="'+(next?next.id:"")+'"'+(next?' title="'+esc(motTitleAny(next))+'"':" disabled")+'>'+t("navNext")+'</button>'+
       '</div>'+langSwitch() : "";
     var rpPager = rp ?
       '<div class="ic-pager ic-rp-pager">'+
