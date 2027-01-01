@@ -713,7 +713,7 @@
       function vis(r){ return r.bottom > E && r.top < h + 80; }
       view = v; try{ localStorage.setItem(C.viewKey, v); }catch(e){} drop();
       all(".ic-kl-sw button", m).forEach(function(b){ var y = b.getAttribute("data-v") === v; b.setAttribute("aria-pressed", y); if(y) pill(b.parentNode, b); });
-      s.pos[was] = window.scrollY; var box = m.querySelector(".ic-kl-secs"); box.classList.remove("ic-kl-"+was); box.classList.add("ic-kl-"+v); measure();
+      s.pos[was] = window.scrollY; var box = m.querySelector(".ic-kl-secs"); box.classList.remove("ic-kl-"+was); box.classList.add("ic-kl-"+v); if(C.fit) C.fit(m); measure();
       H.scroll(s.pos[v] != null ? s.pos[v] : s.a ? anchorY(s.a) : window.scrollY); s.y = window.scrollY; lock = -1; go(W.c[O() + Math.round(place())]);
       if(!H.still()) L.forEach(function(p, i){
         var o = old[i], tx = p.nextElementSibling, n; halt(p); halt(tx); n = p.getBoundingClientRect(); if(!vis(n)) return;
@@ -747,7 +747,7 @@
       if(VW() === W0) return; W0 = VW(); queued = 0;
       if(X && !X.turn && !X.released && X.finish) X.finish();   // поворот посреди перехода: сначала ставим страницу, потом убираем слой
       cancel_(); if(m) halt(m); stopNear(); if(!m || !m.isConnected) return; if(leaf && art){ size(); put(W.c[W.near < 0 ? 0 : W.near]); ahead(); } if(fl) fl.end(); G = tch = null; uncover(); m.style.transform = ""; drop(); if(!on()) return;
-      var k = here(), sw = m.querySelector(".ic-kl-sw"); if(sw) pill(sw, sw.querySelector('[aria-pressed="true"]'), true); size(); measure(); if(k) to(Y(k)); lock = k ? k : -1; put(W.c[O() + k]); idle();
+      var k = here(), sw = m.querySelector(".ic-kl-sw"); if(sw) pill(sw, sw.querySelector('[aria-pressed="true"]'), true); if(C.fit) C.fit(m); size(); measure(); if(k) to(Y(k)); lock = k ? k : -1; put(W.c[O() + k]); idle();
     });
 
     return {

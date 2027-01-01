@@ -2,6 +2,30 @@
 
 ## Метки отката
 
+### backup-before-verrien-open
+
+Состояние перед открытием Веррьена для всех (app.js v329): предлоги не на краю строки, переносы длинных слов по слогам, имя автора на карточке. Метка есть локально и в `origin`: `nfhours/library` = `bea1b8f6`, `nfhours/verrien` = `d81b698` (там менялось только имя автора). Откат новым коммитом; для кода версию поднять (в примере 331; если занята — следующую).
+
+**Только спрятать книгу снова** (самое короткое; в клоне nfhours/library на ветке main, версию не менять):
+
+```sh
+git pull --ff-only origin main && python3 -c 'import re; p="library.json"; s=open(p,encoding="utf-8").read(); n,k=re.subn(r"(\"slug\": \"verrien\".*?\"status\": \")ready",r"\1wip",s,count=1,flags=re.S); assert k==1; open(p,"w",encoding="utf-8").write(n)' && git commit -am "Веррьен: книга снова скрыта" && git push origin main
+```
+
+**Весь шаг целиком** (код, status, README, проверки, имя автора):
+
+```sh
+# в клоне nfhours/library на ветке main
+git fetch origin --tags
+git checkout backup-before-verrien-open -- app.js index.html listy.js verrien.js library.json README.md books/verrien/book.json tools/playwright-check/check_libhome.js tools/playwright-check/check_verrien.js tools/playwright-check/check_verrien_nazvaniya.js
+sed -i '' 's/app.js?v=[0-9]*/app.js?v=331/' index.html
+sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "331"/' app.js
+git add app.js index.html && git commit -m "Откат к backup-before-verrien-open" && git push origin main
+# прежнее имя автора на карточке, если нужно (в клоне nfhours/verrien на ветке main)
+git fetch origin --tags
+git checkout backup-before-verrien-open -- book.json && git commit -m "Откат к backup-before-verrien-open" && git push origin main
+```
+
 ### backup-before-verrien-risunki
 
 Состояние перед 433 рисунками Веррьена, вырезанными заново (326 монограмм, 86 кругов, 21 герб), и последними правками текста (app.js v328). Метка есть локально и в `origin`: `nfhours/library` = `91c5cd79`, `nfhours/verrien` = `047a7c0`. Книга остаётся закрытой (`wip`). Код оставить: только он читает номера листов монограмм, без них у людей останутся новые рисунки из кеша. Каждый откат новым коммитом.

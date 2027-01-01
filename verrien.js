@@ -33,8 +33,51 @@
   };
 
   // предлоги и тире не остаются на краю строки (русский), как в пробе
-  var TIE = /(^|[^\wа-яё-])((?:["«(])?(?:из-под|из-за|без|для|над|под|при|что|во|до|за|из|ко|на|не|ни|но|от|по|со|а|в|и|к|о|с|у|я)|(?:["«(])?(?:Без|Для|Из|До|Не|Ни|От|По|Под|В|И|К|О|С|У|Я)) (?=\S)/g;
-  function tie(s){ return String(s || "").replace(TIE, "$1$2 ").replace(TIE, "$1$2 ").replace(/ —/g, " —"); }
+  var TIE = /(^|[^\wа-яё-])((?:["«(])?(?:из-под|из-за|без|для|над|под|при|что|во|до|за|из|ко|на|не|ни|но|от|по|со|а|в|и|к|о|с|у|я)|(?:["«(])?(?:Без|Для|Над|При|Что|Во|За|Из|До|На|Не|Ни|Но|От|По|Под|Со|А|В|И|К|О|С|У|Я)) (?=\S)/g;
+  // неразрывный пробел только записью \u00a0: набранный знаком, он уже терялся при переносе кода
+  function tie(s){ return String(s || "").replace(TIE, "$1$2\u00a0").replace(TIE, "$1$2\u00a0").replace(/ —/g, "\u00a0—"); }
+  // Слово, которое целиком не влезает в строку плитки, переносится по слогам: мягкий перенос ставится только при выводе и только таким словам.
+  // Длинные слова английских и французских названий — списком, русские делятся правилами: гласная, приставка, неразлучные согласные.
+  var SYL = {"extraordinairement":"extra-ordi-naire-ment", "extraordinarily":"extraor-dinar-ily", "reconciliation":"recon-cili-ation", "réconciliation":"récon-cilia-tion", "commandement":"comman-dement", "commandment":"command-ment", "reconnoissance":"recon-nois-sance", "volontairement":"volon-taire-ment", "поверхность":"поверх-ность", "бодрствовать":"бодр-ство-вать"};
+  function hyph(w){
+    var k = SYL[w.toLowerCase()], V = "аеёиоуыэюя", l = w.toLowerCase(), out = [], i, j, c, n, p;
+    if(k){ for(i = 0, j = 0, c = ""; i < k.length; i++) c += k[i] === "-" ? "\u00ad" : w[j++]; return c; }
+    if(!/^[а-яё]{7,}$/.test(l)) return w;
+    if(p = l.match(/^(?:под|над|пред|рас|раз|вос|воз|бес|без|об|от)(?=[бвгджзклмнпрстфхцчшщ])|^(?:пере|при|про|пре|за|на|вы|по)(?=[бвгджзклмнпрстфхцчшщ])/)) out.push(p[0].length);
+    for(i = 0; i < l.length; i++){
+      if(V.indexOf(l[i]) < 0 || p && i < p[0].length) continue;
+      for(j = i+1; j < l.length && V.indexOf(l[j]) < 0;) j++;
+      if(j === l.length) break;
+      c = l.slice(i+1, j); n = c.length;
+      if(/^.?[ьъй]/.test(c) && n > 1) n = c.search(/[ьъй]/)+1;
+      else if(n < 2 || /^(?:с?[бвгдкпт][рл]|с[ткпвл]|зн|тв)$/.test(c)) n = 0;
+      else n = /^с[тк]./.test(c) ? 2 : 1;
+      out.push(i+1+n);
+    }
+    return w.replace(/./g, function(x, i){ return out.indexOf(i) > -1 && i > 2 && w.length-i > 2 && !/[ьъй]/.test(x) ? "\u00ad"+x : x; });
+  }
+  var ctx = null, softs = {};   // мерка одного слова одна на всю книгу
+  // s — строка; wide — ширина строки текста на экране шириной w. Мерка по узкой стороне экрана: телефон могут повернуть
+  function soft(s, font, wide){
+    var w = Math.min(document.documentElement.clientWidth, screen.width || 1e4, screen.height || 1e4); if(w > 619) return s;
+    var max = wide(w), few = max/(parseInt(font.slice(4), 10)*.8), set = false;   // короткие слова влезают заведомо, их не меряем
+    return s.replace(/[^ -]+-?/g, function(x){
+      if(x.length < few) return x;
+      var k = font+max+x; if(softs[k]) return softs[k];
+      if(!set){ ctx = ctx || document.createElement("canvas").getContext("2d"); ctx.font = font+' "EB Garamond",Georgia,serif'; set = true; }
+      var y = ctx.measureText(x).width*1.02 < max ? x : x.replace(/[a-zа-яёà-ÿ]+/gi, hyph); if(!document.fonts || document.fonts.check(ctx.font)) softs[k] = y; return y;
+    });
+  }
+  function name(book, s){ return book.kl && book.kl.view() === "grid" ? soft(s, "600 20px", inTile) : soft(s, "600 22px", inList); }
+  // сменился вид или ширина, а строки уже нарисованы: переносы ставятся заново
+  function fit(book, m){
+    [].forEach.call(m.querySelectorAll(".ic-kl-row"), function(a){
+      var it = book.byId[a.getAttribute("data-id")], b = a.querySelector("b"), s; if(!it || it.kind === "g" || !b) return;
+      s = name(book, title(it)); if(b.textContent !== s) b.textContent = s;
+    });
+  }
+  function inTile(w){ return (w-70)/2; }
+  function inList(w){ return w < 375 ? w-165 : w-179; }
   function plural(lang, n, f){ var i = lang === "ru" ? (n%10 === 1 && n%100 !== 11 ? 0 : n%10 > 1 && n%10 < 5 && (n%100 < 10 || n%100 > 20) ? 1 : 2) : (lang === "fr" ? n < 2 : n === 1) ? 0 : 1; return n+" "+f[i]; }
 
   var S = null;   // связь с сайтом: {lang(), esc(), calm()}
@@ -268,6 +311,8 @@
       x.alt = x.title;
       if(it.kind === "e"){ x.motto = expl(it); x.text = it.motto; }
       else if(it.kind === "a") x.motto = expl(it) || (L === "fr" ? "" : it.fr);
+      var T = x.title, O = x.motto;   // ширина экрана известна, когда строка рисуется
+      if(it.kind !== "g") Object.defineProperties(x, {title:{get:function(){ return name(book, T); }}, motto:{get:function(){ return soft(O, "400 18px", inList); }}});
       return x;
     }
     var themes = M.themes.map(function(T, g){
@@ -297,7 +342,7 @@
 
   window.Verrien = {
     init:function(site){ S = site; },
-    tab:tabOf, part:part, data:data, article:article, mono:mono,
+    tab:tabOf, part:part, data:data, fit:fit, article:article, mono:mono,
     has:function(){ return !!MONO; },
     menu:function(){ var u = U(); return {label:u.pager, prev:u.prev, next:u.nxt, home:u.back}; },
     isTab:function(t){ return /^(e[1-9]?|a|g)$/.test(t); }

@@ -9,7 +9,7 @@ const src = JSON.parse(fs.readFileSync(process.env.HOME+'/Projects/knigi-novye/v
 const site = JSON.parse(fs.readFileSync(DATA+'entries.json')), book = JSON.parse(fs.readFileSync(DATA+'book.json'));
 let n = 0, bad = [];
 const ok = (name, c, info) => { n++; if(!c) bad.push(name+(info !== undefined ? ' '+JSON.stringify(info).slice(0,300) : '')); };
-const plain = s => String(s == null ? '' : s).replace(/\u00a0/g, ' ');
+const plain = s => String(s == null ? '' : s).replace(/\u00a0/g, ' ').replace(/\u00ad/g, '');
 const tabOf = x => x.kind === 'e' ? 'e'+(x.g || '') : x.kind;
 const TABS = ['e','e1','e2','e3','e4','e5','e6','a','g'];
 

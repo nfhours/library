@@ -870,12 +870,14 @@ e9c36a9|2026-10-25|Fix cartb20 page: 417 -> 378
 - Из «Мотивов» пробы гравюры открываются в нынешней `#/iconologie`. «Подпись:» (6 статей) и пометку у p1-136 проба не выводит.
 - Отчёт и проверки: `_review/ripa-proba/`. Откат: `backup-before-ripa-proba` (CLAUDE.md).
 
-## Веррьен на listy.js (v326, `#/verrien`; закрыт, status "wip")
+## Веррьен на listy.js (v326, `#/verrien`; открыт с v330, status "ready")
 
-**Книгу открывает только владелец.** Финальный прогон (`_docs/verrien-proverka.md`) сделан 31.12.2026, его решения внесены в v328.
+Открыт для всех 2027-01-01 по решению владельца. К «Мотивам» не подключён. Финальный прогон: `_docs/verrien-proverka.md`, решения владельца внесены в v328.
+
+- **v330:** `tie()` снова ставит неразрывный пробел (записан как `\u00a0`, знаком не набирать); слова, которые не влезают в строку списка или плитки целиком, переносятся по слогам (`soft`, `hyph`, `fit` в `verrien.js`, в данных переносов нет). Крючок движка `C.fit(страница)` зовётся после смены вида и ширины; у других книг его нет.
 
 - **v328, находки последней проверки:** `tools/verrien_nahodki.py` берёт решения владельца (`komplekt/popravki/reshenie.json`) и заново собирает `podacha/entries.json` и `tools/verrien_en.json` от прежних данных; журнал `komplekt/popravki/vneseno.json`. Аллегорий 248, вещей 1227. Опечатки книги, оставленные исправленными: `_docs/verrien-opechatki.md`. Пересобранные картинки получают номер в `imgV`/`thumbV` (`IMGV` в `tools/build_verrien.py`; `thumbV` у Веррьена по вещам, у Камерария одно число). Откат: `backup-before-verrien-nahodki`.
-- **Перевырезка рисунков** (326 знаков и 119 картинок): `_review/verrien-vyrezka/`. На сайт не ставить до слова владельца.
+- **Рисунки:** 433 вырезаны заново и стоят на сайте с v329; номера картинок и листов — `tools/verrien_nomera.json`.
 
 - Комплект: `~/Projects/knigi-novye/verrien/komplekt/` (одобренная проба в `podacha/proba/`). Данные: репозиторий `nfhours/verrien`, локально `~/Projects/verrien`, сборка `python3 tools/build_verrien.py`. Английский перевод: `tools/verrien_en.json`.
 - Код: `verrien.js` (экран монограмм, настройки книги, слова), `verrien.css` (всё под `html.vr-on`), в `app.js` — `isVer`, `verKl`, `verArticle`, `verOld`, `klLib`. Движок: `fam`, `subs`, `solo`, `norow`, `nofin`, `host.pane`, `host.seat` (`_docs/shablon-knigi.md`).

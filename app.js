@@ -9,7 +9,7 @@
   // у iOS Safari он относится к записи истории, и новая запись снова «auto».
   function ensureManual(){ try{ if(history.scrollRestoration !== "manual") history.scrollRestoration = "manual"; }catch(e){} }
   ensureManual();
-  var APP_VER = "329";
+  var APP_VER = "330";
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*$/, "") : "./";
   var root = document.getElementById("iconologie");
@@ -4091,7 +4091,7 @@
     return {
       name:"verrien", viewKey:"ic-vr-view", frame:1, end:6, air:1, nb:false, even:true, lazy:true, cap:"light", thumbSize:420,
       colors:{bar:"#16130f", row:"#3f382d", mark:"#2c261d", paper:"#ebe7dc", line:"#a2967d", corner:"#8f8268", motto:"#7c2a1e"},
-      thumb:function(id){ return camImg(book, id, true); }, data:function(){ return V.data(book, href); },
+      thumb:function(id){ return camImg(book, id, true); }, data:function(){ return V.data(book, href); }, fit:function(m){ V.fit(book, m); },
       leafCls:"ic-cam-item", leafHero:".ic-cam-hw", leafImg:function(id){ return camImg(book, id); }, article:function(id){ return verArticle(book, id); },
       menu:V.menu, host:h
     };

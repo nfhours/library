@@ -33,7 +33,7 @@ let n = 0, bad = [];
         const r = await p.evaluate(async id => { location.hash = '#/verrien/'+id;
           for(let i = 0; i < 300; i++){ const m = document.querySelector('#iconologie > .ic-kl-art'), im = m && m.querySelector('.ic-cam-hero'); if(im && im.src.includes('/'+id+'.webp')){ const R = e => e.getBoundingClientRect(), h = m.querySelector('h1'), g = document.createRange(); g.selectNodeContents(h); const q = R(g), d = m.querySelector('.ic-cam-motto');
             return {t:h.textContent, side:q.left < 0 || q.right > innerWidth || h.scrollWidth > h.clientWidth+1, over:d && q.bottom > R(d).top+3, pic:R(m.querySelector('.ic-cam-hw')).bottom > q.top+3}; } await new Promise(f => setTimeout(f, 15)); } return null; }, id);
-        n++; if(!r || r.side || r.over || r.pic || r.t.replace(/\u00a0/g, ' ') !== items.find(x => x.id === id)[lang]) bad.push([w, lang, 'статья', id, JSON.stringify(r)].join(' '));
+        n++; if(!r || r.side || r.over || r.pic || r.t.replace(/\u00a0/g, ' ').replace(/\u00ad/g, '') !== items.find(x => x.id === id)[lang]) bad.push([w, lang, 'статья', id, JSON.stringify(r)].join(' '));
       }
     }
   }));
