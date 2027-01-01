@@ -1946,7 +1946,7 @@ html.ic-hs-lock{overflow:hidden !important}
   mask-image:linear-gradient(90deg,transparent 0,#000 var(--ml),#000 calc(100% - var(--mr)),transparent 100%)}   /* единственная маска «Мотивов»: края прокручиваемой строки вкладок, только в покое */
 .ic-mot-tabs::-webkit-scrollbar{display:none}
 .ic-rbar .ic-mot-bar button{flex:none;border:0;border-left:0;border-radius:8px;background:transparent;box-shadow:none;transform:none;display:flex;align-items:center;justify-content:center;position:relative}
-.ic-rbar .ic-mot-bar .ic-mot-tab{height:36px;padding:0 12px;font-size:12.5px;letter-spacing:.05em;text-transform:uppercase;color:rgba(var(--cream),.62)}
+.ic-rbar .ic-mot-bar .ic-mot-tab{height:36px;padding:0 12px;font-size:14px;letter-spacing:.05em;text-transform:uppercase;color:rgba(var(--cream),.84)}
 .ic-rbar .ic-mot-bar .ic-mot-tab[aria-pressed="true"]{color:rgb(var(--cream));background:rgba(var(--cream),.14);box-shadow:inset 0 0 0 1px rgba(var(--cream),.28)}
 .ic-rbar .ic-mot-bar .ic-mot-loupe,.ic-rbar .ic-mot-bar .ic-mot-back{width:40px;height:38px;padding:0;border-radius:9px;color:rgba(var(--cream),.85)}
 .ic-rbar .ic-mot-bar .ic-mot-loupe::after,.ic-rbar .ic-mot-bar .ic-mot-back::after{content:"";position:absolute;left:0;right:0;top:50%;height:44px;transform:translateY(-50%)}
@@ -1960,15 +1960,15 @@ html.ic-hs-lock{overflow:hidden !important}
 .ic-mot-findin::placeholder{color:rgba(var(--cream),.5)}
 .ic-mot-findin::-webkit-search-cancel-button{display:none}
 /* каталог и вкладка раздела */
-.ic .ic-mot-sub{margin-top:6px}
+.ic .ic-mot-sub{margin-top:6px;font-size:18px;color:#4a4338}
 .ic .ic-mot-sect{margin-top:26px}
-.ic h2.ic-mot-sh{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-family:var(--serif);font-weight:500;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+.ic h2.ic-mot-sh{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-family:var(--serif);font-weight:500;font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
 .ic .ic-mot-sh1{margin-top:20px}
 .ic .ic-mot-shn{font-variant-numeric:tabular-nums}
 .ic .ic-mot-grid2,.ic .ic-mot-fams{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .ic .ic-mot-fam{display:contents}
 .ic .ic-mot-par{grid-column:1/-1}
-.ic .ic-mot-tile{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:52px;box-sizing:border-box;padding:6px 12px;border-radius:8px;
+.ic .ic-mot-tile{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:52px;box-sizing:border-box;padding:6px 12px;border-radius:12px;
   background:var(--sheet);border:1px solid rgba(28,24,19,.22);color:var(--ink);line-height:1.2}
 .ic .ic-mot-tile .ic-mot-nm{min-width:0;overflow-wrap:anywhere}
 .ic .ic-mot-tile .ic-mot-n{flex:none;color:var(--soft);font-variant-numeric:tabular-nums;font-size:.9em}
@@ -1977,15 +1977,21 @@ html.ic-hs-lock{overflow:hidden !important}
 .ic .ic-mot-nf p{margin:0}.ic .ic-mot-nf1{color:var(--ink)}.ic .ic-mot-nf2{margin-top:10px!important}
 .ic .ic-mot-nfl{list-style:none;margin:8px 0 0;padding:0}.ic .ic-mot-nfl li{margin:6px 0}.ic .ic-mot-nfl a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
 .ic .ic-mot-tile:active{background:#e6dec9}
-.ic .ic-mot-allbtn{display:block;width:100%;height:48px;margin-top:8px;border:0;border-radius:8px;background:#16130f;color:rgba(236,229,212,.94);
-  font:inherit;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.ic .ic-mot-allbtn{display:block;width:100%;height:48px;margin-top:8px;border:0;border-radius:12px;background:#16130f;color:rgba(236,229,212,.94);
+  font:inherit;font-size:15px;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
 .ic .ic-mot-allbtn:active{background:#2b2620!important;transform:none!important}
 .ic .ic-empty.ic-mot-none,.ic .ic-mot-body > .ic-empty{margin-top:22px}
 /* страница мотива */
 .ic .ic-mot-h1{font-size:var(--ic-sec-fs);font-style:normal;color:var(--accent);line-height:1.1;margin:6px 0 0}
-.ic .ic-mot-count{margin-top:6px}
-.ic .ic-mot-grid{margin-top:16px}
-.ic .ic-mot-grid .ic-gal-cap{display:block;-webkit-line-clamp:unset;overflow:visible}
+.ic .ic-mot-count{margin-top:6px;font-size:18px;color:#4a4338}
+.ic :is(.ic-mot-grid,.ic-mot-hold){margin-top:18px}
+.ic :is(.ic-mot-grid,.ic-mot-hold) .ic-gal-item{gap:10px}
+.ic :is(.ic-mot-grid,.ic-mot-hold) .ic-gal-img{border:0;border-radius:12px;box-shadow:0 4px 14px #3a2f1a1a}
+.ic :is(.ic-mot-grid,.ic-mot-hold) .ic-gal-cap{display:block;-webkit-line-clamp:unset;overflow:visible;font-size:18px;line-height:1.28;color:#1b1915}
+.ic :is(.ic-mot-grid,.ic-mot-hold) .ic-gal-pg{font-size:16px;line-height:1.35;margin-top:2px;color:#4a4338;opacity:1}
+.ic .ic-mot-hold{pointer-events:none}
+.ic .ic-mot-hold .ic-gal-pg{visibility:hidden}   /* строка держит высоту будущей подписи */
+.ic .ic-mot :is(.ic-mot-tag,.ic-mot-more){border-radius:12px}   /* в статьях книг метки прежние */
 .ic .ic-mot-kids{margin:12px 0 0}
 /* выбор книги: раскрывающееся поле во всю ширину колонки (светлый фон, рамка 1px, скругление 10, как плитки); раскрывается анимацией высоты (app.js, motBkSet) */
 .ic .ic-mot-bk{margin:14px 0 0;border:1px solid rgba(28,24,19,.22);border-radius:10px;background:var(--sheet);overflow:hidden}
@@ -2106,7 +2112,7 @@ html.ic-hs-lock{overflow:hidden !important}
 .ic-stack-flow .ic-mot-rwrap .ic-rbar{position:relative;top:auto}
 .ic-stack-flow .ic-mot-rwrap .ic-rbar::before{display:none}
 /* название мотива и число гравюр в строке страницы мотива: по центру, одна строка, многоточие */
-.ic-rbar .ic-mot-bar .ic-mot-ttl{flex:1 1 0;min-width:0;text-align:center;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:rgba(var(--cream),.92);font-size:15px;line-height:38px;padding:0 4px}
+.ic-rbar .ic-mot-bar .ic-mot-ttl{flex:1 1 0;min-width:0;text-align:center;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:rgba(var(--cream),.92);font-size:18px;line-height:38px;padding:0 4px}
 .ic-stack-flow .ic-mot-rwrap .ic-ch-outer{padding:0;margin:0;max-width:none}   /* .ic-ch-outer — блок (не display:contents), поэтому без боковых полей: тёмная строка во всю ширину */
 
 /* метки вложенных мотивов: первые 10, остальные — по кнопке «ещё N» */
@@ -2114,7 +2120,6 @@ html.ic-hs-lock{overflow:hidden !important}
 .ic .ic-mot-more{display:inline-flex;align-items:center;min-height:44px;box-sizing:border-box;padding:0 14px;border-radius:8px;border:0;font:inherit;font-size:.86em;cursor:pointer;
   background:rgba(28,24,19,.1);box-shadow:inset 0 0 0 1px rgba(28,24,19,.22);color:var(--ink)}
 .ic .ic-mot-more:active{background:rgba(28,24,19,.2)}
-.ic .ic-mot-wait{margin:34px 0;color:var(--soft);text-align:center}
 /* статья из мотива: подпись «Сердце, 5 из 24» над кнопками Пред./След. */
 .ic .ic-rp-mcap{margin:26px 0 -18px;text-align:center;color:var(--soft);font-size:.92em}
 /* нажатая плитка/метка не остаётся серой: без подсветки касания и фокуса */
@@ -2522,35 +2527,3 @@ html[data-menu] .ic h2.ic-mot-sh.ic-mot-sh1{margin-top:26px}
 .ic .ic-kl-art .ic-kl-mot[hidden]{display:none}
 .ic .ic-kl-mot .ic-mot-tags{justify-content:center;margin:0 0 4px}
 .ic .ic-cam .ic-kl-mcap{margin:22px 0 8px;font-size:18px;color:#5b5245}
-
-/* Проба: Рипа 1677 на listy.js */
-.ic .ic-rp2 .ic-cam-pic,.ic .ic-rp2 .ic-kl-pic{border-radius:0;background:none}
-.ic .ic-rp2 .ic-cam-pic.ic-cam-th{background:center/100% 100% no-repeat}
-.ic .ic-rp2 .ic-cam-pic img{object-fit:contain}
-.ic .ic-rp2 .ic-cam-hw{width:min(100%,calc(var(--ic-svh,100svh)*.6))}
-.ic .ic-rp2 .ic-cam-hw.ic-rp2-no{display:none}
-.ic .ic-rp2-more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:0 0 18px}.ic .ic-rp2-more img{width:100%;height:auto}
-.ic .ic-rp2 .ic-cam-p{overflow-wrap:anywhere}
-.ic .ic-rp2 .ic-cam-g i{font-style:italic}
-.ic .ic-rp2-at{margin:0}.ic .ic-rp2-at div+div{margin-top:16px;padding-top:16px;border-top:1px solid #a2967d59}
-.ic .ic-rp2-at dt{font-size:20px;line-height:1.32;font-weight:600;color:#1b1915}.ic .ic-rp2-at dd{margin:5px 0 0;font-size:20px;line-height:1.38;color:#3a3329}
-.ic .ic-rp2-tx p{margin:0 0 13px;font-size:20px;line-height:1.42;text-indent:0;text-align:left;hyphens:manual}.ic .ic-rp2-tx p:last-child{margin-bottom:0}
-.ic .ic-rp2-nt{margin:16px 0 0;font-size:18px;line-height:1.35;color:#5b5245}
-.ic .ic-rp2-sc{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}.ic .ic-rp2-sc button{flex:0 1 calc(50% - 6px);min-width:0;padding:0;border:0;background:none;border-radius:10px;overflow:hidden;box-shadow:0 4px 14px #3a2f1a26;cursor:pointer}
-.ic .ic-rp2-sc img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top}
-.ic .ic-rp2-fr{margin-top:18px}.ic .ic-rp2-fr summary{list-style:none;width:fit-content;margin:0 auto;padding:10px 20px;border-radius:14px;background:#3f382d;color:#f4f0e6;font-size:18px;cursor:pointer}.ic .ic-rp2-fr summary::-webkit-details-marker{display:none}.ic .ic-rp2-fr[open] summary{margin-bottom:16px}
-.ic .ic-rp2-fb{display:flex;align-items:center;justify-content:center;gap:10px;width:min(100%,420px);min-height:48px;margin:4px auto 18px;padding:0 18px;border:1px solid #a2967d;border-radius:16px;background:#f4f0e6;color:#3a3329;font:400 19px/1.2 var(--serif);cursor:pointer;box-shadow:0 4px 14px #3a2f1a14}
-.ic .ic-rp2-or{margin:0 0 2px;text-align:center;font-size:20px;font-style:italic;color:#7c2a1e}.ic .ic-rp2-ed{margin:0 0 18px;text-align:center;font-size:19px;color:#3a3329}
-.ic .ic-rp2-tit{display:block;width:min(78%,340px);height:auto;margin:0 auto 20px}
-.ic .ic-rp2 .ic-kl-sec .ic-mot-grid2{margin:0}.ic .ic-rp2 .ic-cam-lead{text-wrap:pretty}
-.ic.ic-rp2-find{position:fixed;inset:0;z-index:2000;display:flex;flex-direction:column;background:#ebe7dc;opacity:0;transition:opacity .22s;max-width:none;margin:0;padding:0}
-.ic.ic-rp2-find.ic-rp2-on{opacity:1}
-.ic-rp2-fbar{flex:none;display:flex;gap:10px;padding:calc(10px + env(safe-area-inset-top)) 14px 10px;background:#16130f}
-.ic-rp2-fbar input{flex:1;min-width:0;height:46px;padding:0 16px;border:0;border-radius:14px;background:#f4f0e6;color:#1b1915;font:400 19px/1 var(--serif);outline:none!important;box-shadow:none!important;-webkit-appearance:none}
-.ic-rp2-fbar input::-webkit-search-cancel-button{-webkit-appearance:none;width:22px;height:22px;background:#6d6455;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Cpath d='M5 5l12 12M17 5L5 17' stroke='%23000' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center/contain no-repeat;cursor:pointer}
-.ic-rp2-fbar button{flex:none;min-height:46px;padding:0 16px;border:0;border-radius:14px;background:#3f382d;color:#f4f0e6;font:400 18px/1 var(--serif);cursor:pointer}
-.ic-rp2-res{flex:1;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:14px 16px calc(24px + env(safe-area-inset-bottom));width:100%;max-width:720px;margin:0 auto;box-sizing:border-box}
-.ic-rp2-hint{margin:4px 0 12px;font-size:18px;line-height:1.35;color:#5b5245}
-.ic-rp2-res a{display:grid;grid-template-columns:72px minmax(0,1fr);gap:14px;align-items:center;padding:12px 0;border-top:1px solid #a2967d59;color:#1b1915;text-decoration:none}
-.ic-rp2-res b{display:block;font-size:20px;line-height:1.2;font-weight:600}.ic-rp2-res small{display:block;margin-top:4px;font-size:17px;line-height:1.32;color:#3a3329}.ic-rp2-res mark{background:#7c2a1e22;color:#7c2a1e;border-radius:4px}
-@media (prefers-reduced-motion:reduce){.ic.ic-rp2-find{transition:none}}

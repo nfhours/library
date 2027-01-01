@@ -387,8 +387,7 @@
       else if(!p.slug) u = libMetas ? (library||[]).slice(0,5).map(function(x, i){ return x.thumb ? BASE+x.thumb : libMetas[i] ? bookDir(x)+(libMetas[i].libThumb || "lib-thumb.webp") : ""; }) : [];
       else if(b && b.meta){
         var it = p.id && b.byId[p.id], chap = b.chap, imgs = bookBase(b)+"img/";
-        if(isRp2(b)) u = it ? [camImg(b, it.id)] : klItems(b, p.part || "one").slice(0,6).map(function(x){ return camImg(b, x.id, true); });
-        else if(isVer(b)) u = it ? [camImg(b, it.id)] : [];
+        if(isVer(b)) u = it ? [camImg(b, it.id)] : [];
         else if(isCam(b)) u = it ? [camImg(b, it.id)] : p.view === "part" ? camPart(b, p.part).slice(0,6).map(function(x){ return camImg(b, x.id, true); }) : [1,2,3,4].map(function(k){ return bookBase(b)+"kniga/titul"+k+".webp"; });
         else if(isSym(b)) u = it ? it.sheet ? it.sheet.map(function(i){ return camImg(b, i, true); }) : [camImg(b, it.id)] : p.view !== "part" ? [bookBase(b)+"kniga/titul.webp"] : p.part === "sheets" ? klItems(b, "sheets").slice(0,12).map(function(x){ return camImg(b, x.id, true); }) : p.part === "all" ? b.meta.themes.slice(0,6).map(function(k){ return symWall(b, k); }) : klItems(b, p.part).slice(0,6).map(function(x){ return camImg(b, x.id, true); });
         else if(it && isAlc(b)) u = ((b.alc && b.alc.pages[it.id]) || []).slice(0,1).map(function(g){ return alcHeavy(b)+(b.alc.fit && b.alc.fit[g[0]] ? "plates/" : "pages/")+g[0]+".webp"; });
@@ -1344,7 +1343,6 @@
       var ab = {ru:"Пропорции человеческого тела", en:"The Proportions of the Human Body", fr:"Les Proportions du corps humain"};
       return {text: ab[state.lang] || ab.ru, cls:"ic-title"};
     }
-    if(slug === "ripa-proba" && !p.view && !p.id) return {text:{ru:"Иконология", en:"Iconologia", fr:"Iconologie"}[state.lang] || "Иконология", cls:"ic-title"};
     if(slug === "camerarius" && !p.view && !p.id){
       var cm = {ru:"Символы и эмблемы", en:"Symbols and Emblems", fr:"Symboles et emblèmes"};
       return {text: cm[state.lang] || cm.ru, cls:"ic-title"};
@@ -1705,6 +1703,7 @@
       if(segs[0] === forcedBook){ slug = forcedBook; rest = segs.slice(1); }
       else { slug = forcedBook; rest = segs; }
     } else {
+      if(segs[0]==="ripa-proba") return {slug:null};   // убранная проба: старый адрес открывает главную
       if(segs[0]==="motifs") return {motifs:true, mb:segs[1] || "all", mid:segs[2] || null};
       if(segs.length===1 && /^p[12]-\d+$/.test(segs[0])) return {slug:"iconologie", id:segs[0]};
       if(!segs.length) return {slug:null};
@@ -1718,7 +1717,6 @@
     if(slug==="grosson" && rest[0]==="plates") return {slug:slug, view:"plates", part:/^([1-5]|all)$/.test(rest[1]) ? rest[1] : ""};
     if(slug==="grosson" && rest[0]==="finds") return {slug:slug, view:"finds", find:rest[1]};
     if(slug==="camerarius" && CAM_P.indexOf(rest[0]) >= 0) return {slug:slug, view:"part", part:rest[0]};
-    if(slug==="ripa-proba" && RP2_P.indexOf(rest[0]) >= 0) return {slug:slug, view:"part", part:rest[0]};
     if(slug==="verrien" && /^(e[1-6]?|a|g)$/.test(rest[0])) return {slug:slug, view:"part", part:rest[0]};
     if(slug==="symbola1705" && rest[0]==="sheets" && rest[1]) return {slug:slug, id:"sheets/"+rest[1]};   // открытый лист: #/symbola1705/sheets/7-12
     if(slug==="symbola1705" && SYM_P.indexOf(rest[0]) >= 0) return {slug:slug, view:"part", part:rest[0]};
@@ -1867,8 +1865,7 @@
   function navNeeds(p){
     if(p.motifs || !p.slug){
       if(MOT.ready && library && libMetas && libMetas.length === library.length){
-        var ms = p.mid ? motSelect(p.mb).sel : null;   // страница мотива: названия и картинки её книг — до замены, чтобы не строить её дважды
-        return ms && ms.some(motNotReady) ? function(cb){ motEnsure(ms, renderGen, cb); } : null;
+        return null;
       }
       return function(cb){ var n = 2; function one(){ if(--n === 0) cb(); } motLoad(one); libReady(one); };
     }
@@ -3148,9 +3145,8 @@
   function isGro(book){ return !!book && book.slug==="grosson"; }
   function isCam(book){ return !!book && book.slug==="camerarius"; }
   function isSym(book){ return !!book && book.slug==="symbola1705"; }
-  function isRp2(book){ return !!book && book.slug==="ripa-proba"; }   // закрытая проба: Рипа 1677 на listy.js
   function isVer(book){ return !!book && book.slug==="verrien"; }
-  function isKl(book){ return isCam(book) || isSym(book) || isRp2(book) || isVer(book); }   // книги на модуле listy.js
+  function isKl(book){ return isCam(book) || isSym(book) || isVer(book); }   // книги на модуле listy.js
   var RIPA_CTX = {ripa:1};
   // «Найти статью» в новом виде — только названия (RU/EN/FR и оригинальное французское заглавие); предметы и текст ищет лупа
   function ripaFindKey(it){
@@ -4019,14 +4015,14 @@
      Вкладки, ряд групп, листание, рамки, список и плитка, конец части — общий модуль listy.js с настройками книги (camBook; _docs/shablon-knigi.md).
      Здесь — данные, страница «Книга», эмблема с кнопкой листания и связь модуля с адресом страницы. Классы ic-cam-*; чужих книг код не касается. */
   var CAM_P = ["plants","animals","birds","fish"];
-  function camUi(book){ if(isVer(book)) return {}; if(isRp2(book)) return RP2_UI[state.lang] || RP2_UI.ru; var u = book.meta.ui; return u[state.lang] || u.ru; }
+  function camUi(book){ if(isVer(book)) return {}; var u = book.meta.ui; return u[state.lang] || u.ru; }
   // группы части (book.json, groups); порядок эмблем везде один: по группам — в списке, листании и счётчике
   function camGroups(book, part){ var G = book.meta.groups && book.meta.groups[part]; return G || [{n:null, ids:book.items.filter(function(x){ return x.part === part; }).map(function(x){ return x.id; })}]; }
   function camPart(book, part){
     if(!book.camL) book.camL = {};
     return book.camL[part] || (book.camL[part] = [].concat.apply([], camGroups(book, part).map(function(g){ return g.ids.map(function(id){ return book.byId[id]; }); })));
   }
-  function camImg(book, id, small){ if(isVer(book) && book.byId[id].kind === "g") small = false; if(isRp2(book)){ var pi = (book.byId[id].img||[])[0]; return !pi ? BLANK : small ? BASE+"books/ripa-proba/thumb/"+pi : bookBase(book)+"img/"+pi.replace(/\.webp$/, "_display.webp"); } var m = book.meta && book.meta.imgV, t = book.meta && book.meta.thumbV, v = small ? t && typeof t === "object" ? t[id] : t : m && m[id]; return bookBase(book)+(small ? "thumb/" : "img/")+id+".webp"+(v ? "?v="+v : ""); }   // imgV, thumbV: пересобранные после выкладки (старые не должны остаться в кеше)
+  function camImg(book, id, small){ if(isVer(book) && book.byId[id].kind === "g") small = false; var m = book.meta && book.meta.imgV, t = book.meta && book.meta.thumbV, v = small ? t && typeof t === "object" ? t[id] : t : m && m[id]; return bookBase(book)+(small ? "thumb/" : "img/")+id+".webp"+(v ? "?v="+v : ""); }   // imgV, thumbV: пересобранные после выкладки (старые не должны остаться в кеше)
   function camTabHref(book, part){ return part ? hrefFor(book, part) : coverHref(book); }
   function camTextOf(book, part){ return book.camT && book.camT[state.lang+"-"+part]; }
   function camLoadText(book, part, cb){
@@ -4048,7 +4044,8 @@
     var l = document.createElement("link"); l.rel = "stylesheet"; l.href = BASE+"listy.css?v="+APP_VER; l.onload = l.onerror = one; document.head.appendChild(l);
     (function load(k){ var x = document.createElement("script"); x.src = BASE+"listy.js?v="+APP_VER+(k ? "&"+k : ""); x.onload = one; x.onerror = function(){ if(k < 2) setTimeout(function(){ load(k+1); }, 800); else one(); }; document.head.appendChild(x); })(0);
   }
-  if(/^#\/(camerarius|symbola1705|ripa-proba)/.test(location.hash)) camLib();
+  if(/^#\/ripa-proba/.test(location.hash)) try{ history.replaceState(history.state, "", location.href.split("#")[0]+"#/"); }catch(e){}
+  if(/^#\/(camerarius|symbola1705)/.test(location.hash)) camLib();
   // Веррьену сверх модуля нужны свои verrien.js и verrien.css (экран монограмм и настройки книги)
   var verQ = null, verBad = false;
   function klReady(book){ return (window.Listy || camLibBad) && (!isVer(book) || window.Verrien || verBad); }
@@ -4066,7 +4063,7 @@
   // настройки книги для модуля
   function camKl(book){
     if(book.kl) return book.kl;
-    return book.kl = window.Listy(isVer(book) ? verKl(book) : isRp2(book) ? rp2Kl(book) : isSym(book) ? symKl(book) : {
+    return book.kl = window.Listy(isVer(book) ? verKl(book) : isSym(book) ? symKl(book) : {
       name:"camerarius", cap:"light", air:1, nb:false, even:true, viewKey:"ic-cam-view",
       frame:1, end:3,        // вид рамки 1–5 (у «Книги» свой, camBook), вид конца части 1–6 (_docs/shablon-knigi.md)
       colors:{bar:"#16130f", row:"#3f382d", mark:"#2c261d", paper:"#ebe7dc", line:"#a2967d", corner:"#8f8268", motto:"#7c2a1e"},
@@ -4116,97 +4113,12 @@
     return x ? hrefFor(book, x) : coverHref(book);
   }
 
-  /* ---------- Проба: Рипа 1677 на listy.js (#/ripa-proba, нигде не показана). Данные — books/iconologie, только чтение; миниатюры — books/ripa-proba/thumb ----------
-     Книга · Часть первая (по буквам) · Часть вторая (по группам) · Мотивы. Тексты берутся из данных книги и надписей сайта целиком. */
-  var RP2_P = ["one","two","motifs"], BLANK = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7";
-  var RP2_UI = {
-    ru:{tabs:["Книга","Часть первая","Часть вторая","Мотивы"], groups:"Разделы", viewsLabel:"Вид", views:["Списком","Плиткой"], pager:"Листание статей", prev:"Предыдущая статья", next:"Следующая статья", back:"К списку",
-      find:"Поиск по книге", close:"Закрыть", what:"Что изображено", writes:"Рипа пишет", scans:"Страницы книги", orig:"Текст по-французски", copy:"Экземпляр", p1:"{n} статьи, по алфавиту книги", p2:"{n} статей, по темам", p:"с."},
-    en:{tabs:["Book","Part One","Part Two","Motifs"], groups:"Sections", viewsLabel:"View", views:["List","Grid"], pager:"Browse articles", prev:"Previous article", next:"Next article", back:"To the list",
-      find:"Search the book", close:"Close", what:"What is shown", writes:"Ripa writes", scans:"Pages of the book", orig:"French text", copy:"The copy", p1:"{n} articles, in the book’s alphabetical order", p2:"{n} articles, by theme", p:"p."},
-    fr:{tabs:["Livre","Partie première","Partie seconde","Motifs"], groups:"Sections", viewsLabel:"Affichage", views:["Liste","Grille"], pager:"Parcourir les articles", prev:"Article précédent", next:"Article suivant", back:"Vers la liste",
-      find:"Rechercher dans le livre", close:"Fermer", what:"Ce qui est représenté", writes:"Ripa écrit", scans:"Pages du livre", orig:"Texte français", copy:"L’exemplaire", p1:"{n} articles, dans l’ordre alphabétique du livre", p2:"{n} articles, par thèmes", p:"p."}
-  };
-  function rp2Attr(a, k){ return state.lang === "fr" ? a[k+"_frtrans"] || a[k+"_en"] || a[k] : state.lang === "en" && a[k+"_en"] || a[k]; }
-  function rp2Kl(book){
-    return {
-      name:"ripa-proba", viewKey:"ic-rp2-view", frame:1, end:3, cap:"light", air:1, nb:false, even:true, lazy:true,
-      colors:{bar:"#16130f", row:"#3f382d", mark:"#2c261d", paper:"#ebe7dc", line:"#a2967d", corner:"#8f8268", motto:"#7c2a1e"},
-      thumb:function(id){ return camImg(book, id, true); }, data:function(){ return rp2Book(book); },
-      leafCls:"ic-cam-item", leafHero:".ic-cam-hw", leafImg:function(id){ return camImg(book, id); }, article:function(id){ return rp2Article(book, id); },
-      menu:function(){ var u = camUi(book); return {label:u.pager, prev:u.prev, next:u.next, home:motFromParse() ? t("rbBack") : u.back}; },
-      host:camHost(book)
-    };
-  }
-  function rp2Find(book){ return '<button type="button" class="ic-rp2-fb">'+ICON_SEARCH+'<span>'+esc(camUi(book).find)+'</span></button>'; }
-  function rp2Book(book){
-    var u = camUi(book), L = state.lang, C = RIPA_COVERS.iconologie, M = book.meta;
-    function part(n){
-      var G = [], id = RP2_P[n-1], its = book.items.filter(function(x){ return x.part === n; });
-      its.forEach(function(x){ var g = groupOf(x), l = G[G.length-1];
-        if(!l || l.k !== x.group){ l = {k:x.group, name:g.replace(/\s*\(.*\)$/, ""), title:g, items:[]}; G.push(l); }
-        l.items.push({id:x.id, href:hrefFor(book, x.id), alt:t("engravingAlt", {title:titleOf(x)}), title:titleOf(x), motto:x.fr === titleOf(x) ? "" : x.fr, text:x.attrs.length ? rp2Attr(x.attrs[0], "what") : ""}); });
-      return {id:id, href:hrefFor(book, id), label:u.tabs[n], title:u.tabs[n], lead:u["p"+n].replace("{n}", its.length), cls:"ic-cam ic-rp2", groups:G};
-    }
-    var ix = MOT.ready ? motBuild(["iconologie"]) : null;
-    return {
-      navLabel:t("hmNavLabel"), rowLabel:u.groups, viewsLabel:u.viewsLabel, views:u.views, q:["",""], next:"",
-      pre:'<div class="ic-top-row">'+langSwitch()+'</div>'+rp2Find(book),
-      tabs:[{id:"", href:coverHref(book), label:u.tabs[0], title:bt(M.title), cls:"ic-cam ic-rp2 ic-cam-book", frame:5, groups:[
-        {bare:true, name:u.tabs[0], html:'<p class="ic-rp2-or" lang="fr">'+esc(M.title.original)+'</p><h1 data-anchor="h">'+esc(bt(M.title))+'</h1><p class="ic-cam-by">'+esc(C.author[L] || C.author.ru)+'</p><p class="ic-rp2-ed">'+esc((C.edition[L] || C.edition.ru).replace(" · ", ", "))+'</p>'+
-          '<img class="ic-rp2-tit" src="'+esc(bookBase(book)+"img/"+C.hero)+'" width="1000" height="1243" alt="'+esc(t("engravingAlt",{title:bt(M.title)}))+'" decoding="async"><p class="ic-cam-lead">'+esc(bt(M.subtitle))+'</p>'},
-        {title:u.copy, name:u.copy, html:'<p class="ic-cam-p">'+esc(bt(M.source))+'</p>'}
-      ]}, part(1), part(2), {id:"motifs", href:hrefFor(book, "motifs"), label:u.tabs[3], title:u.tabs[3], lead:t("motSub"), cls:"ic-cam ic-rp2", groups:!ix ? [{name:u.tabs[3], html:""}] : MOT_CATS.map(function(c){
-        var l = ix.list.filter(function(n){ return n.category === c; }).sort(motSort);
-        return {name:t(MOT_CAT_KEY[c]), title:t(MOT_CAT_KEY[c]), html:'<div class="ic-mot-grid2">'+l.map(function(n){ return motTile(n, {param:"iconologie"}, ""); }).join("")+'</div>'};
-      })}]
-    };
-  }
-  function rp2Article(book, id){
-    var u = camUi(book), it = book.byId[id], imgs = it.img || [], big = camImg(book, id), name = titleOf(it), note = fieldVal(it, "note"), txt = textFor(it, book), base = bookBase(book);
-    var ok = camPreL.some(function(k){ return k.gsrc === big && imgDone(k); }), th = !ok && imgs.length && camKl(book).loaded(id);
-    return {t:RP2_P[it.part-1], html:'<div class="ic-top-row">'+langSwitch()+'</div>'+
-      '<span class="ic-cam-pic ic-cam-hw'+(!imgs.length ? " ic-rp2-no" : "")+(ok ? " ic-cam-ok" : th ? " ic-cam-th" : "")+'"'+(th ? ' style="background-image:url(\''+esc(camImg(book, id, true))+'\')"' : "")+'><img class="ic-cam-hero" src="'+esc(big)+'" width="1000" height="1000" alt="'+esc(t("engravingAlt",{title:name}))+'" decoding="sync"></span>'+
-      (imgs.length > 1 ? '<div class="ic-rp2-more">'+imgs.slice(1).map(function(f){ return '<img src="'+esc(base+"img/"+f.replace(/\.webp$/, "_display.webp"))+'" alt="" loading="lazy" decoding="async">'; }).join("")+'</div>' : "")+
-      '<h1 data-anchor="h">'+esc(name)+'</h1><p class="ic-cam-g">'+(it.fr !== name ? '<i lang="fr">'+esc(it.fr)+'</i>, ' : "")+esc(u.p+" "+it.page)+'</p>'+
-      (it.attrs.length ? '<div class="ic-cam-sheet ic-kl-card"><h2 data-anchor="w">'+esc(u.what)+'</h2><dl class="ic-rp2-at">'+it.attrs.map(function(a, k){ return '<div data-anchor="a'+k+'"><dt>'+esc(rp2Attr(a, "what"))+'</dt><dd>'+esc(rp2Attr(a, "meaning"))+'</dd></div>'; }).join("")+'</dl></div>' : "")+
-      '<div class="ic-cam-sheet ic-kl-card"><h2 data-anchor="r">'+esc(u.writes)+'</h2><div class="ic-rp2-tx">'+paraHtml(txt)+'</div>'+(note ? '<p class="ic-rp2-nt">'+esc(note)+'</p>' : "")+'</div>'+
-      (it.scans && it.scans.length ? '<div class="ic-cam-sheet ic-kl-card"><h2 data-anchor="s">'+esc(u.scans)+'</h2><div class="ic-rp2-sc" data-n="'+it.scans.length+'">'+it.scans.map(function(f, k){ return '<button type="button" data-k="'+k+'" data-id="'+esc(id)+'"><img src="'+esc(base+"pages/"+f)+'" alt="'+esc(u.scans+", "+(k+1))+'" loading="lazy" decoding="async"></button>'; }).join("")+'</div>'+
-        (state.lang !== "fr" && it.text_fr && it.text_fr.length ? '<details class="ic-rp2-fr"><summary>'+esc(u.orig)+'</summary><div class="ic-rp2-tx" lang="fr">'+paraHtml(it.text_fr)+'</div></details>' : "")+'</div>' : "")+
-      klMot({slug:"iconologie", byId:book.byId}, id)};
-  }
-  document.addEventListener("click", function(e){
-    var b = e.target.closest && e.target.closest(".ic-rp2-sc button,.ic-rp2-fb"), bk = books["ripa-proba"]; if(!b || !bk || !bk.byId) return;
-    if(b.classList.contains("ic-rp2-fb")){ rp2Search(bk); return; }
-    var it = bk.byId[b.getAttribute("data-id")]; openImgFull(it.scans.map(function(f){ return bookBase(bk)+"pages/"+f; }), titleOf(it), {at:+b.getAttribute("data-k")});
-  });
-  // поиск: слой поверх книги, ищет по всему тексту, как лупа нынешней Рипы
-  var rp2Q = "";
-  function rp2Search(book){
-    var u = camUi(book), d = document.createElement("div"), timer = 0, y = window.scrollY, h0 = location.hash; d.className = "ic ic-rp2-find"; d.setAttribute("role", "dialog"); d.setAttribute("aria-label", u.find);
-    d.innerHTML = '<div class="ic-rp2-fbar"><input type="search" enterkeyhint="search" autocomplete="off" aria-label="'+esc(u.find)+'" placeholder="'+esc(u.find)+'"><button type="button">'+esc(u.close)+'</button></div><div class="ic-rp2-res"></div>';
-    var q = d.querySelector("input"), box = d.querySelector(".ic-rp2-res");
-    function shut(){ window.removeEventListener("hashchange", shut); document.removeEventListener("keydown", key); d.classList.remove("ic-rp2-on"); setTimeout(function(){ d.remove(); }, 260); }
-    function key(e){ if(e.key === "Escape") shut(); }
-    function run(){
-      rp2Q = q.value; var nq = norm(q.value.trim()), w = nq.split(/\s+/); if(!nq){ box.innerHTML = '<p class="ic-rp2-hint">'+esc(t("rpSrHint"))+'</p>'; return; }
-      var hit = function(k){ return w.every(function(x){ return wsFind(k, x) > -1; }); }, res = book.items.filter(function(x){ return hit(x.key); });
-      res.sort(function(a, b){ return (hit(a.titleKey) ? 0 : 1) - (hit(b.titleKey) ? 0 : 1) || a.ord - b.ord; });
-      box.innerHTML = !res.length ? '<p class="ic-rp2-hint">'+esc(t("emptySearch"))+'</p>' : '<p class="ic-rp2-hint">'+esc(t("found",{n:res.length}))+'</p>'+res.slice(0, 60).map(function(x){ var s = ripaSnippet(x, w, book);
-        return '<a href="'+esc(hrefFor(book, x.id))+'"><img src="'+esc(camImg(book, x.id, true))+'" width="72" height="72" alt="" loading="lazy" decoding="async"><span><b>'+esc(titleOf(x))+'</b>'+(s ? '<small>'+s+'</small>' : "")+'</span></a>'; }).join("")+(res.length > 60 ? '<p class="ic-rp2-hint">'+esc(t("rpSrMore",{n:res.length-60}))+'</p>' : "");
-      box.scrollTop = 0;
-    }
-    q.value = rp2Q; q.addEventListener("input", function(){ clearTimeout(timer); timer = setTimeout(run, 120); });
-    q.addEventListener("keydown", function(e){ if(e.key === "Enter") q.blur(); });
-    d.querySelector("button").addEventListener("click", shut); window.addEventListener("hashchange", shut); document.addEventListener("keydown", key);
-    document.body.appendChild(d); run(); void d.offsetWidth; d.classList.add("ic-rp2-on"); q.focus();
-  }
   // связь модуля с сайтом, одна на все его книги
   function camHost(book){
     return {
         root:root, key:function(){ return state.lang; }, still:calmStill,
         touch:function(){ return navigator.maxTouchPoints > 0; },
-        busy:function(){ return !!sv || gfBusy() || !!document.querySelector(".ic-svx,.ic-lb,.ic-rp2-find"); },
+        busy:function(){ return !!sv || gfBusy() || !!document.querySelector(".ic-svx,.ic-lb"); },
         scroll:function(y, soft){ hold = {gen:renderGen, y:y}; camPodl(); setAt = performance.now(); if(soft) window.scrollTo({top:y, behavior:"smooth"}); else window.scrollTo(0, y); },
         placed:function(){ imgsReady(); bindLangSwitch(root); var st = pinStack(); if(st && st.classList.contains("ic-stack-hidden")) stackHide(st, false); syncHeaderStack(); headPad(); },
         // листание сменило вкладку: адрес — обычный переход; место оставленной страницы запоминается сейчас, пока она на экране
@@ -4235,7 +4147,6 @@
   // вкладка эмблемы и порядок эмблем в ней. У Камерария часть одна и записана в данных; у «Символов» гравюра есть и в теме, и в «Листах», и, бывает,
   // в «Необычном», поэтому вкладка — та, из которой вошли (history.state.camFrom), а по прямой ссылке — тема
   function klPart(book, it){
-    if(isRp2(book)) return RP2_P[it.part-1];
     if(isVer(book)) return it.kind === "e" ? "e"+(it.g || "") : it.kind;
     if(!isSym(book)) return it.part;
     if(it.sheet) return "sheets";
@@ -4243,7 +4154,7 @@
     if(p && p.slug === book.slug && p.id && book.byId[p.id] && book.byId[p.id].sheet) return "sheets";   // вошли из открытого листа
     return p && p.slug === book.slug && p.view === "part" && klItems(book, p.part).indexOf(it) >= 0 ? p.part : symData(book).theme[it.id];
   }
-  function klItems(book, part){ if(isVer(book)) return window.Verrien.part(book, part); if(isRp2(book)) return book.items.filter(function(x){ return RP2_P[x.part-1] === part; }); return isSym(book) ? symData(book).list[part] || [] : camPart(book, part); }
+  function klItems(book, part){ if(isVer(book)) return window.Verrien.part(book, part); return isSym(book) ? symData(book).list[part] || [] : camPart(book, part); }
 
   /* ---------- «Символы и емблемата», 1705 (symbola1705, данные — nfhours/symbola1705, сборка tools/build_symbola1705.py) ----------
      Книга (#/symbola1705) · Необычное (/odd) · Гравюры (/all — стена из десяти тем, тема — /love, /plant…) · Листы (/sheets), гравюра — /0588.
@@ -4315,9 +4226,8 @@
     var gen = renderGen, keepPos = (langKeep && langKeep.hash === location.hash) ? langKeep : null; camCur = book; if(isSym(book)) symData(book);
     if(!klReady(book) || camLibBad || verBad && isVer(book)){ klLib(book, function(){ if(gen !== renderGen) return; if(window.Listy && (!isVer(book) || window.Verrien)) route(); else root.innerHTML = '<div class="ic-wrap"><p class="ic-empty">'+esc(t("loadError"))+'</p></div>'; }); return; }
     var mf = p.id && motFromParse();
-    if(isRp2(book) && !MOT.ready){ motLoad(function(){ if(gen === renderGen) route(); }); return; }
     if(mf && !MOT.ready){ motLoad(function(){ if(gen === renderGen) route(); }); return; }
-    if(mf && motSelect(mf.param).sel.some(motNotReady)){ motEnsure(motSelect(mf.param).sel, gen, function(){ if(gen === renderGen) route(); }); return; }
+    if(mf && !motG){ motGrid(function(){ if(gen === renderGen) route(); }); return; }
     if(isVer(book) && (p.view ? p.view !== "part" : p.id && !book.byId[p.id])){ location.replace(verOld(book, p)); return; }
     if(p.view === "part") renderCamTab(book, p.part, gen, keepPos);
     else if(p.id && book.byId[p.id]) renderCamItem(book, book.byId[p.id], gen, keepPos);
@@ -4366,7 +4276,7 @@
     L.settle();   // «назад» ставит место ещё раз после замены (calmSwap), тогда settle повторит camPut
     camWarm(book, part);
   }
-  function camWarm(book, part){ if(isRp2(book) || isVer(book)) return; if(isSym(book)){ symWarm(book); return; } if(!part || book.camWarm) return; var gen = renderGen; book.camWarm = 1; setTimeout(function(){ book.camWarm = 0; if(gen === renderGen) camLoadText(book, part, function(){}); }, 1200); }   // полный текст части — заранее, когда список уже показан
+  function camWarm(book, part){ if(isVer(book)) return; if(isSym(book)){ symWarm(book); return; } if(!part || book.camWarm) return; var gen = renderGen; book.camWarm = 1; setTimeout(function(){ book.camWarm = 0; if(gen === renderGen) camLoadText(book, part, function(){}); }, 1200); }   // полный текст части — заранее, когда список уже показан
   // Подложку под меню (#ic-podl) ведёт браузер по прокрутке; когда страницу крутит скрипт, WebKit на несколько кадров роняет её на страницу (HANDOFF, «Подложка под меню»).
   // На это время её не видно (app.css, .ic-cam-jump); общий код не тронут.
   var camPodlT = 0;
@@ -4400,12 +4310,12 @@
   }
   // мотив, из которого открыли гравюру: порядок листания внутри книги — её гравюры этого мотива
   function klMotCtx(book, id){
-    var f = motFromParse(), it = book.byId[id]; if(!f || !it || it.sheet || !MOT.ready || motSelect(f.param).sel.some(motNotReady)) return null;
+    var f = motFromParse(), it = book.byId[id]; if(!f || !it || it.sheet || !MOT.ready || !motG) return null;
     return motCardCtx(book, it, f);
   }
   function klOrder(book, id){
     var m = klMotCtx(book, id); if(!m) return null;
-    return m.list.filter(function(x){ return x.book === book || isRp2(book) && x.book.slug === "iconologie"; }).map(function(x){ return x.it.id; });
+    return m.list.filter(function(x){ return x.book.slug === book.slug; }).map(function(x){ return x.it.id; });
   }
   function camArticle(book, id){
     var u = camUi(book), it = book.byId[id], name = bt(it.who), st = it.st && (it.st[state.lang] || it.st.ru), T = camTextOf(book, it.part), big = camImg(book, id);
@@ -4518,7 +4428,7 @@
   var navigateAll = navigate;
   navigate = function(back, animate){
     var p = parseHash(), b = p.slug && books[p.slug], from = camNow(), own = isKl(b) && b.meta && klReady(b) && window.Listy && from && camCur === b && (p.view === "part" || p.id && b.byId[p.id] || !p.view && !p.id);
-    if(p.slug === "camerarius" || p.slug === "symbola1705" || p.slug === "ripa-proba") camLib(); else if(p.slug === "verrien") klLib({slug:p.slug});
+    if(p.slug === "camerarius" || p.slug === "symbola1705") camLib(); else if(p.slug === "verrien") klLib({slug:p.slug});
     var ua = camUA; camUA = false;
     if(!own){ if(from && window.Listy){ var k0 = camKl(camCur); if(!k0.isLeaf()) camLeave(camCur, cameFromHash); k0.exit(); } camOwn = ""; camLeft = null; camGroup = null; navigateAll(back, animate); return; }
     var L = camKl(b), h = cameFromHash, was = parseHash(h), wasIt = was.id && b.byId[was.id], sh = isSym(b) && back && wasIt && !wasIt.sheet && L.isLeaf() && L.tab() === "sheets" ? symData(b).plateOf[wasIt.id] : null;
@@ -4532,7 +4442,7 @@
     camLeft = null; camOwn = "";
     var y1 = namesUi.pos[h], y0;
     if(p.view !== "part") camFocus = "";
-    else if(back && wasIt && (isSym(b) ? L.isLeaf() && L.tab() : isRp2(b) || isVer(b) ? klPart(b, wasIt) : wasIt.part) === p.part) camFocus = sh ? sh.id : wasIt.id;   // «назад» браузера — как «К списку»
+    else if(back && wasIt && (isSym(b) ? L.isLeaf() && L.tab() : isVer(b) ? klPart(b, wasIt) : wasIt.part) === p.part) camFocus = sh ? sh.id : wasIt.id;   // «назад» браузера — как «К списку»
     if(p.id){ camSrcSet(camMove && camMove.hash === location.hash ? camMove.src : back || wasIt && !(wasIt.sheet && !b.byId[p.id].sheet) ? null : {k:was.view === "part" || wasIt ? "list" : "book", h:h, y:y1 || 0}); camMove = null; }
     navSeq++; y0 = namesUi.pos[location.hash];
     backTo = back && y0 != null ? {hash:calmHash(location.hash), y:y0} : null;
@@ -4773,6 +4683,7 @@
     fr:{"предмет":"Tous les objets","оружие":"Toutes les armes","животное":"Tous les animaux","растение":"Toutes les plantes","небесное":"Tout le céleste","поза и жест":"Toutes les poses et gestes","черта фигуры":"Tous les traits de la figure","место и постройка":"Tous les lieux et édifices","персонаж":"Tous les personnages"}};
   function motLoad(cb){
     if(MOT.ready){ cb(); return; }
+    if(/^#\/motifs\/[^\/]+\/|[?&]from=motif/.test(location.hash)) motGrid(function(){});   // сразу на мотив: указатель едет вместе со словарём
     if(MOT.cbs){ MOT.cbs.push(cb); return; }
     MOT.cbs = [cb];
     function done(){
@@ -4794,6 +4705,24 @@
         done();
       });
     });
+  }
+  // Лёгкий указатель сетки (books/_motifs/setka.json, tools/build_motif_grid.py): названия, места и миниатюры всех гравюр с привязкой, в порядке книг.
+  // Сетка и листание по мотиву строятся по нему; полные данные нужны только у открытой книги
+  var motG = null, motGq = null;   // motG: слаг -> {kind, base, ext, parts, by:{id:{n: порядок, r: строка}}}
+  function motGrid(cb){
+    if(motG){ cb(); return; }
+    if(motGq){ motGq.push(cb); return; }
+    motGq = [cb]; var tries = 0;
+    (function get(){
+      fetch(BASE+"books/_motifs/setka.json",{cache:"no-cache"}).then(function(x){ if(!x.ok) throw 0; return x.json(); }).then(function(d){
+        loadLibrary(function(list){
+          var g = {};
+          Object.keys(d.books).forEach(function(sl){ var o = d.books[sl], lb = (list||[]).filter(function(x){ return x.slug === sl; })[0], by = {};
+            o.items.forEach(function(r, i){ by[r[0]] = {n:i, r:r}; }); g[sl] = {kind:o.kind, base:(lb ? bookDir(lb) : BASE+"books/"+sl+"/")+o.dir, ext:o.ext, parts:o.parts, by:by}; });
+          motG = g; var q = motGq; motGq = null; q.forEach(function(f){ f(); });
+        });
+      }).catch(function(){ if(motG) return; setTimeout(get, Math.min(8000, 800*Math.pow(2, tries++))); });   // связь сорвалась: пробуем, пока не придёт
+    })();
   }
   function motBookName(b){ return b.name[state.lang] || b.name.ru || b.slug; }
   function motName(m){ var x = String(m[state.lang] || m.ru || m.id); return x.charAt(0).toUpperCase()+x.slice(1); }
@@ -5162,10 +5091,7 @@
       if(gen !== renderGen) return;
       var cur = motSelect(p.mb);
       if(!MOT.books.length){ root.innerHTML = motShell("")+'<div class="ic-wrap ic-rp ic-mot"><div class="ic-top-row">'+langSwitch()+'</div><p class="ic-empty">'+esc(t("motNone"))+'</p></div>'; ripaBind(MOT_BOOK, gen, []); return; }
-      // нужные книги (названия статей, картинки) — только для страницы мотива; каталогу хватает данных мотивов
-      var pend = p.mid && cur.sel.some(motNotReady);
-      if(pend) renderMotifGrid(p, cur, gen, true);   // шапка, строка с названием и заголовок — сразу; «Загрузка» только в области сетки
-      motEnsure(p.mid ? cur.sel : [], gen, function(){ renderMotifGrid(p, cur, gen); });
+      renderMotifGrid(p, cur, gen);
     });
   }
   // Каталог «Мотивов»: строка разделов (rbarEl — .ic-rbar в стеке) и панель страницы (pane) заполняются один раз при сборке сессии и дальше живут в DOM
@@ -5293,18 +5219,19 @@
   function engPage(book, it, k){
     return (book.engPg && it.img && book.engPg[String(it.img[k||0]).replace(/\.\w+$/, "")]) || it.page;
   }
-  function motThumb(book, it){
-    if(motIsPlObj(it)) return engBaseOf(book)+"thumb/"+it.file+"_t.webp";
-    if(isKl(book)) return camImg(book, it.id, true);
-    var src = (it.img||[])[0]; if(!src) return "";
-    return isAlc(book) && book.alc ? alcThumbSrc(book, it) : ripaThumb(book, it);
+  function motThumb(x){ if(x.r[5] === 0) return ""; var g = motG[x.book.slug], f = x.r[5]; return g.base+(g.kind === "plate" ? f+g.ext : f || x.r[0]+g.ext); }
+  // место гравюры в книге: число не отрывается от «с.» и «№»
+  function motPage(x){
+    var g = motG[x.book.slug], p = x.r[4], nb = function(z){ return z.replace(/^(с\.|p\.|№) /, "$1\u00a0"); };
+    return g.kind === "plate" ? nb(platePageStr(p)) : g.kind === "part" ? (g.parts[state.lang] || g.parts.ru)[p[0]]+",\u00a0"+p[1] : g.kind === "num" ? "№\u00a0"+p : t("pageAbbr")+"\u00a0"+p;
   }
-  function renderMotifGrid(p, cur, gen, pending){
+  function renderMotifGrid(p, cur, gen){
     var rbSheets = [], names = {}, fromQ = "";
     MOT.books.forEach(function(b){ names[b.slug] = motBookName(b); });
+    function slugN(k){ var sl = k.split("|")[0]; for(var i = 0; i < MOT.books.length; i++) if(MOT.books[i].slug === sl) return i; return 99; }
     // изменяемые части страницы (заголовок строки, число, метки вложенных, сетка) — пересобираются при смене выбора книг
     function dyn(pend){
-      var ix = motBuild(cur.sel), n = ix.nodes[p.mid], items = n ? motItems(cur, n) : [], total = items.length;
+      var ix = motBuild(cur.sel), n = ix.nodes[p.mid], items = n && !pend ? motItems(cur, n) : [], total = items.length;
       fromQ = "?from=motif:"+cur.param+":"+p.mid;
       if(pend) total = n ? n.all.length : 0;
       var used = []; items.forEach(function(x){ if(used.indexOf(x.book.slug) < 0) used.push(x.book.slug); });
@@ -5313,18 +5240,18 @@
       return {
         ttl: n && total ? esc(motName(n)+" · "+motNum(total)) : esc(t("motTitle")),
         head: n && n.all.length ? esc(motName(n)) : esc(t("motTitle")),
-        count: esc(motNum(total))+(used.length ? ' · '+esc(used.map(function(s){ return names[s] || s; }).join(", ")) : ""),
+        count: esc(motNum(total))+(used.length && !cur.all ? ' · '+esc(used.map(function(s){ return names[s] || s; }).join(", ")) : ""),
         kids: kids.length ? '<div class="ic-mot-tags ic-mot-kids">'+kids.map(function(c, ki){ return '<a class="ic-mot-tag'+(ki >= 10 ? " ic-mot-kx" : "")+'" href="'+esc(motHref(cur.param, c.id))+'">'+esc(motName(c))+'</a>'; }).join("")+
           (kids.length > 10 ? '<button type="button" class="ic-mot-more">'+esc(t("motMore",{n:kids.length-10}))+'</button>' : "")+'</div>' : "",
-        grid: pend ? '<p class="ic-mot-wait">'+esc(t("loading"))+'</p>' : items.length ? '<ul class="ic-gal ic-gal-grid ic-mot-grid">'+items.map(function(x, ix0){
-          var th = motThumb(x.book, x.it);
-          var pgS = x.plate ? platePageStr(x.it.page) : isKl(x.book) ? motKlPage(x.book, x.it) : (t("pageAbbr")+" "+engPage(x.book, x.it, 0));
-          return '<li><a class="ic-gal-item" href="'+esc(motHrefOf(x, fromQ))+'" data-slug="'+esc(x.book.slug)+'" data-id="'+esc(x.it.id)+'" data-anchor="'+esc(x.book.slug+"-"+x.it.id)+'"><span class="ic-gal-img ic-rp-gimg">'+(th ? (ix0 < 4 ? '<img fetchpriority="high" decoding="async" src="'+esc(th)+'" alt="">' : '<img loading="lazy" decoding="async" src="'+esc(th)+'" alt="">') : "")+'</span>'+
-            '<span class="ic-gal-cap">'+esc(motTitleAny(x.it))+'<small class="ic-gal-pg">'+(many ? esc(names[x.book.slug]||x.book.slug)+(pgS ? ' · ' : "") : "")+esc(pgS)+'</small></span></a></li>';
+        grid: pend ? (total ? '<ul class="ic-gal ic-gal-grid ic-mot-hold" aria-busy="true" aria-label="'+esc(t("loading"))+'">'+n.all.slice().sort(function(a, b){ return slugN(a) - slugN(b); }).map(function(k){   // указателя ещё нет: мягкие пустые карточки того же размера
+          return '<li aria-hidden="true"><span class="ic-gal-item"><span class="ic-gal-img ic-rp-gimg"></span><span class="ic-gal-cap">\u00a0<small class="ic-gal-pg">'+(many ? esc(names[k.split("|")[0]])+", " : "")+'№\u00a0000</small></span></span></li>'; }).join("")+'</ul>' : "") : items.length ? '<ul class="ic-gal ic-gal-grid ic-mot-grid">'+items.map(function(x, ix0){
+          var th = motThumb(x), pgS = motPage(x);
+          return '<li><a class="ic-gal-item" href="'+esc(motHrefOf(x, fromQ))+'" data-slug="'+esc(x.book.slug)+'" data-id="'+esc(x.it.id)+'" data-anchor="'+esc(x.book.slug+"-"+x.it.id)+'"><span class="ic-gal-img ic-rp-gimg">'+(th ? '<img '+(ix0 < 4 ? 'fetchpriority="high"' : 'loading="lazy"')+' decoding="async" src="'+esc(th)+'" alt="">' : "")+'</span>'+
+            '<span class="ic-gal-cap">'+esc(motTitleAny(x.it))+'<small class="ic-gal-pg">'+(many ? esc(names[x.book.slug]||x.book.slug)+(pgS ? ', ' : "") : "")+esc(pgS)+'</small></span></a></li>';
         }).join("")+'</ul>' : '<p class="ic-empty">'+esc(t("motNone"))+'</p>'
       };
     }
-    var d = dyn(pending);
+    var pending = !motG, d = dyn(pending);
     var strip = '<div class="ic-mot-bar ic-mot-bar-m"><button type="button" class="ic-mot-back" aria-label="'+esc(t("rbBack"))+'">'+ICON_BACK+'</button><span class="ic-mot-ttl">'+d.ttl+'</span>'+motLoupe()+'</div>';
     root.innerHTML = motShell(strip)+
       '<div class="ic-wrap ic-rp ic-mot"><div class="ic-top-row">'+langSwitch()+'</div>'+
@@ -5341,8 +5268,7 @@
     }
     MOT_CUR = cur.param;
     motMountBooks(root.querySelector(".ic-mot-bkhost"), cur, p.mid, function(){   // выбор книг: сетка и числа пересчитываются на месте, поле остаётся раскрытым
-      var pend = cur.sel.some(motNotReady); paint(pend);
-      if(pend) motEnsure(cur.sel, gen, function(){ paint(false); });
+      paint(!motG);
     });
     // назад — в каталог на тот же раздел и место прокрутки (если пришли из каталога — шаг истории назад)
     root.querySelector(".ic-mot-back").addEventListener("click", function(){
@@ -5353,8 +5279,8 @@
       var a = e.target.closest(".ic-gal-item");
       if(a && !e.metaKey && !e.ctrlKey && !e.shiftKey && e.button===0){
         e.preventDefault(); if(a.blur) a.blur();
-        var bk = books[a.getAttribute("data-slug")], id = a.getAttribute("data-id");
-        if(motIsPl(bk)) motOpen({book:bk, it:bk.chap.pl.byId[id], plate:true}, fromQ); else ripaOpen(bk, id, "", fromQ);
+        var id = a.getAttribute("data-id");
+        var sl = a.getAttribute("data-slug"), pl = motG[sl].kind === "plate"; if(pl) motOpen({book:{slug:sl}, it:{id:id}, plate:true}, fromQ); else ripaOpen({slug:sl}, id, "", fromQ);
       }
     });
     kidsBox.addEventListener("click", function(e){   // «ещё N» — раскрыть остальные метки на месте
@@ -5362,9 +5288,12 @@
       moreB.parentNode.classList.add("ic-mot-open"); moreB.parentNode.removeChild(moreB);
     });
     if(document.activeElement && document.activeElement !== document.body && document.activeElement.blur) document.activeElement.blur();
-    if(!pending){ state.scroll = 0; restoreOrTop(gen); }
+    state.scroll = 0; restoreOrTop(gen);
+    if(pending) motGrid(function(){ if(gen === renderGen){ paint(false); motWarm(cur, gen); } }); else motWarm(cur, gen);
     nudgeRepaint();
   }
+  // сетка показана: полные данные выбранных книг подгружаются в фоне, по одной, чтобы гравюра открывалась без ожидания
+  function motWarm(cur, gen){ setTimeout(function(){ if(gen === renderGen) motEnsure(cur.sel.slice(), gen, function(){}); }, 2500); }
   // Метки мотивов на карточке статьи (после «Что изображено»): разметка секции; если данные ещё не загружены — заполняется позже
   // куда ведёт метка: гравюры с мотивом в этой же книге; если их нет (статья без гравюры) — во всех книгах; нет нигде — "" (метки нет)
   function motTagBook(slug, id){
@@ -5403,24 +5332,17 @@
   }
   // книга с «карточками гравюр» (Картари): элементы мотива — гравюры plates.json (book.chap.pl), а не статьи
   function motIsPl(bk){ return !!(bk && bk !== "error" && bk.meta && bk.meta.chapters && bk.meta.chapters.plates); }
-  function motIsPlObj(it){ return !!(it && it.file && Array.isArray(it.expl)); }
+  // гравюры мотива по порядку сетки: {book:{slug}, it:{id, ttl}, plate, r}
   function motItems(cur, n){
-    var items = [];
+    var items = [], bo = MOT.books.map(function(b){ return b.slug; });
     n.all.forEach(function(k){
-      var i = k.indexOf("|"), slug = k.slice(0,i), id = k.slice(i+1), bk = books[slug];
-      if(!bk || bk === "error") return;
-      if(motIsPl(bk)){
-        var pl = bk.chap && bk.chap.pl, p = pl && pl.byId[id];
-        if(p) items.push({book:bk, it:p, plate:true, ord:pl.list.indexOf(p)});
-      } else if(bk.byId && bk.byId[id]) items.push({book:bk, it:bk.byId[id], ord:bk.byId[id].ord});
+      var i = k.indexOf("|"), sl = k.slice(0,i), g = motG && motG[sl], y = g && g.by[k.slice(i+1)]; if(!y) return;
+      items.push({book:{slug:sl}, it:{id:y.r[0], ttl:{ru:y.r[1], en:y.r[2], fr:y.r[3]}}, plate:g.kind === "plate", ord:y.n, r:y.r});
     });
-    var bo = MOT.books.map(function(b){ return b.slug; });
     items.sort(function(a,b){ return bo.indexOf(a.book.slug) - bo.indexOf(b.book.slug) || a.ord - b.ord; });
     return items;
   }
-  function motTitleAny(it){ return motIsPlObj(it) ? plName(it) : it.who ? bt(it.who) : titleOf(it); }
-  // место гравюры в книге на listy.js: у Камерария часть и номер в ней, у «Символов» номер
-  function motKlPage(book, it){ return isCam(book) ? camUi(book).tabs[CAM_P.indexOf(it.part)+1]+", "+it.n : "№ "+(+it.id); }
+  function motTitleAny(it){ return it.ttl ? bt(it.ttl) : titleOf(it); }
   // нужные книги (данные статей; для Картари — ещё и plates.json) подгружаются тихо, по очереди
   function motNotReady(sl){ var b = books[sl]; return b === undefined || (b !== "error" && motIsPl(b) && b.chap === undefined); }
   function motEnsure(sel, gen, cb){
@@ -5450,7 +5372,7 @@
   function motCardCtx(book, it, from){
     var cur = motSelect(from.param), n = motBuild(cur.sel).nodes[from.mid]; if(!n) return null;
     var list = motItems(cur, n), idx = -1;
-    for(var i = 0; i < list.length; i++){ if(list[i].book === book && list[i].it === it){ idx = i; break; } }
+    for(var i = 0; i < list.length; i++){ if(list[i].book.slug === book.slug && list[i].it.id === it.id){ idx = i; break; } }
     if(idx < 0) return null;
     return {list:list, idx:idx, total:list.length, name:motName(n), prev:list[idx-1] || null, next:list[idx+1] || null};
   }
@@ -5744,7 +5666,7 @@
     var mfrom = rp ? motFromParse() : null, mctx = null, prevB = book, nextB = book;
     if(mfrom){
       if(!MOT.ready){ var gen0 = renderGen; motLoad(function(){ if(gen0 === renderGen) route(); }); }
-      else if(motSelect(mfrom.param).sel.some(motNotReady)){ var gen1 = renderGen; motEnsure(motSelect(mfrom.param).sel, gen1, function(){ if(gen1 === renderGen) route(); }); }
+      else if(!motG){ var gen1 = renderGen; motGrid(function(){ if(gen1 === renderGen) route(); }); }
       else mctx = motCardCtx(book, it, mfrom);
     }
     if(mctx){ prev = mctx.prev ? mctx.prev.it : null; prevB = mctx.prev ? mctx.prev.book : book; next = mctx.next ? mctx.next.it : null; nextB = mctx.next ? mctx.next.book : book; }
@@ -7874,7 +7796,7 @@
     // «открыта из мотива»: данные мотивов и книг мотива нужны до отрисовки (подпись «мотив, k из n», Пред./След.)
     motLoad(function(){
       if(gen !== renderGen) return;
-      motEnsure(motSelect(mfrom.param).sel, gen, function(){ renderPlateCard2(book, id, mfrom, gen); });
+      motGrid(function(){ if(gen === renderGen) renderPlateCard2(book, id, mfrom, gen); });
     });
   }
   function renderPlateCard2(book, id, mfrom, gen){
@@ -7962,7 +7884,7 @@
       var pcRead = root.querySelector(".ic-pc-read");
       if(pcRead) pcRead.addEventListener("click",function(){ chCtx = {hash: pcRead.getAttribute("href"), type:"plate", label:""}; });
       var fig = root.querySelector(".ic-pc-fig .ic-fig"); fig.addEventListener("click",function(){ zoomLightbox(src); });
-      [prev,next].forEach(function(n){ if(n && motIsPlObj(n)){ var im = new Image(); im.src = engBase+n.file+"_display.webp"; } });
+      [prev,next].forEach(function(n){ if(n && n.file){ var im = new Image(); im.src = engBase+n.file+"_display.webp"; } });
       function step(n){ if(!n) return; if(mctx) motStep(xOf(n), fq); else location.replace(hrefFor(book, "plate/"+n.id)); }
       // Пред./След. из мотива заменяют запись истории (гравюры мотива не копятся в «назад»)
       if(mctx) root.querySelectorAll(".ic-pc-pill[rel]").forEach(function(a){ a.addEventListener("click", function(e){

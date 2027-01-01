@@ -864,11 +864,9 @@ e9c36a9|2026-10-25|Fix cartb20 page: 417 -> 378
 - Старые опечатки в русских девизах стоят намеренно. Голландский `title` из исходного `entries.json` на сайте не показывается.
 - Проверка: `tools/playwright-check/check_symbola1705.js` (все 840 на трёх языках против `kniga.json`; поведение при 390, 430 и 1280). Отчёт: `_review/symbola1705/otchet.md`.
 
-## Закрытая проба: Рипа 1677 на listy.js (v325, `#/ripa-proba`)
+## Закрытая проба: Рипа 1677 на listy.js
 
-- Комплект: `~/Projects/knigi-novye/ripa-proba/`. Код: `isRp2`, `rp2*`, `RP2_*` в `app.js`; стили `ic-rp2*` в `app.css`; миниатюры `books/ripa-proba/thumb`. Данные читаются из `books/iconologie/` (не менялись). Запись в `library.json` с `hidden: true`, ссылок на пробу нет.
-- Из «Мотивов» пробы гравюры открываются в нынешней `#/iconologie`. «Подпись:» (6 статей) и пометку у p1-136 проба не выводит.
-- Отчёт и проверки: `_review/ripa-proba/`. Откат: `backup-before-ripa-proba` (CLAUDE.md).
+Убрана в выпуске «Мотивы-2». Вернуть: коммит `490276ec`. Комплект: `~/Projects/knigi-novye/ripa-proba/`.
 
 ## Веррьен на listy.js (v326, `#/verrien`; открыт с v330, status "ready")
 

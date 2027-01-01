@@ -122,18 +122,6 @@
           "fr": "840 petites gravures avec des devises en huit langues, imprimées pour la Russie sur ordre de Pierre le Grand"
         }
       }
-    },
-    {
-      "slug": "ripa-proba",
-      "path": "https://library.94hours.com/books/iconologie/",
-      "status": "ready",
-      "hidden": true,
-      "meta": {
-        "title": {
-          "ru": "Иконология (проба)"
-        },
-        "year": 1677
-      }
     }
   ]
 }
