@@ -2,6 +2,25 @@
 
 ## Метки отката
 
+### backup-before-verrien-kniga
+
+Состояние перед вкладкой «Книга» и сохранением монограммы картинкой у Веррьена (app.js v334). Метка есть локально и в `origin`: `nfhours/library` = `48421922`, `nfhours/verrien` = `22322f2`. Достаточно откатить код: лишние поля `ui` и папку `kniga/` прежний код не читает. Данные откатывать только после кода. Каждый откат новым коммитом; для кода версию поднять (в примере 340; если занята — следующую).
+
+```sh
+# КОД (в клоне nfhours/library на ветке main)
+git fetch origin --tags
+git checkout backup-before-verrien-kniga -- app.js index.html listy.js verrien.js verrien.css tools/build_verrien.py tools/playwright-check/check_libhome.js tools/playwright-check/check_verrien.js tools/playwright-check/check_verrien_kadry.js
+git rm --quiet sohranit.js sohranit.css tools/verrien_kniga.json tools/playwright-check/check_verrien_kniga.js
+sed -i '' 's/app.js?v=[0-9]*/app.js?v=340/' index.html
+sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "340"/' app.js
+git add app.js index.html && git commit -m "Откат к backup-before-verrien-kniga" && git push origin main
+
+# ДАННЫЕ, если нужны прежние (в клоне nfhours/verrien на ветке main)
+git fetch origin --tags
+git checkout backup-before-verrien-kniga -- book.json README.md && git rm -r --quiet kniga
+git commit -m "Откат к backup-before-verrien-kniga" && git push origin main
+```
+
 ### backup-before-motivy-2
 
 Состояние перед завершением «Мотивов»: страховка смены вида (v332), лёгкий указатель сетки, новый вид, мягкое движение, удаление пробы Рипы (app.js v331, `= c85a30a8`). Метка есть локально и в `origin`. Данные книг не менялись. Откат новым коммитом; версию поднять (в примере 340; если занята — следующую).

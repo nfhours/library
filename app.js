@@ -9,7 +9,7 @@
   // у iOS Safari он относится к записи истории, и новая запись снова «auto».
   function ensureManual(){ try{ if(history.scrollRestoration !== "manual") history.scrollRestoration = "manual"; }catch(e){} }
   ensureManual();
-  var APP_VER = "334";
+  var APP_VER = "335";
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*$/, "") : "./";
   var root = document.getElementById("iconologie");
@@ -410,7 +410,7 @@
       else if(!p.slug) u = libMetas ? (library||[]).slice(0,5).map(function(x, i){ return x.thumb ? BASE+x.thumb : libMetas[i] ? bookDir(x)+(libMetas[i].libThumb || "lib-thumb.webp") : ""; }) : [];
       else if(b && b.meta){
         var it = p.id && b.byId[p.id], chap = b.chap, imgs = bookBase(b)+"img/";
-        if(isVer(b)) u = it ? [camImg(b, it.id)] : [];
+        if(isVer(b)) u = it ? [camImg(b, it.id)] : p.view !== "part" ? [bookBase(b)+"kniga/portret.webp"] : [];
         else if(isCam(b)) u = it ? [camImg(b, it.id)] : p.view === "part" ? camPart(b, p.part).slice(0,6).map(function(x){ return camImg(b, x.id, true); }) : [1,2,3,4].map(function(k){ return bookBase(b)+"kniga/titul"+k+".webp"; });
         else if(isSym(b)) u = it ? it.sheet ? it.sheet.map(function(i){ return camImg(b, i, true); }) : [camImg(b, it.id)] : p.view !== "part" ? [bookBase(b)+"kniga/titul.webp"] : p.part === "sheets" ? klItems(b, "sheets").slice(0,12).map(function(x){ return camImg(b, x.id, true); }) : p.part === "all" ? b.meta.themes.slice(0,6).map(function(k){ return symWall(b, k); }) : klItems(b, p.part).slice(0,6).map(function(x){ return camImg(b, x.id, true); });
         else if(it && isAlc(b)) u = ((b.alc && b.alc.pages[it.id]) || []).slice(0,1).map(function(g){ return alcHeavy(b)+(b.alc.fit && b.alc.fit[g[0]] ? "plates/" : "pages/")+g[0]+".webp"; });
@@ -1740,7 +1740,7 @@
     if(slug==="grosson" && rest[0]==="plates") return {slug:slug, view:"plates", part:/^([1-5]|all)$/.test(rest[1]) ? rest[1] : ""};
     if(slug==="grosson" && rest[0]==="finds") return {slug:slug, view:"finds", find:rest[1]};
     if(slug==="camerarius" && CAM_P.indexOf(rest[0]) >= 0) return {slug:slug, view:"part", part:rest[0]};
-    if(slug==="verrien" && /^(e[1-6]?|a|g)$/.test(rest[0])) return {slug:slug, view:"part", part:rest[0]};
+    if(slug==="verrien" && /^(m|e[1-6]?|a|g)$/.test(rest[0])) return {slug:slug, view:"part", part:rest[0]};
     if(slug==="symbola1705" && rest[0]==="sheets" && rest[1]) return {slug:slug, id:"sheets/"+rest[1]};   // открытый лист: #/symbola1705/sheets/7-12
     if(slug==="symbola1705" && SYM_P.indexOf(rest[0]) >= 0) return {slug:slug, view:"part", part:rest[0]};
     if(rest[0]==="about") return {slug:slug, view:"about"};
@@ -4078,7 +4078,7 @@
       if(window.Verrien || verBad){ if(cb) cb(); return; }
       if(verQ){ if(cb) verQ.push(cb); return; }
       verQ = cb ? [cb] : []; var left = 2;
-      function one(){ if(--left) return; var q = verQ; verQ = null; if(window.Verrien) window.Verrien.init({lang:function(){ return state.lang; }, esc:esc, calm:calmStill}); else verBad = true; q.forEach(function(f){ f(); }); }
+      function one(){ if(--left) return; var q = verQ; verQ = null; if(window.Verrien) window.Verrien.init({lang:function(){ return state.lang; }, esc:esc, calm:calmStill, layer:svLayer}); else verBad = true; q.forEach(function(f){ f(); }); }
       var l = document.createElement("link"); l.rel = "stylesheet"; l.href = BASE+"verrien.css?v="+APP_VER; l.onload = l.onerror = one; document.head.appendChild(l);
       (function load(k){ var x = document.createElement("script"); x.src = BASE+"verrien.js?v="+APP_VER+(k ? "&"+k : ""); x.onload = one; x.onerror = function(){ if(k < 2) setTimeout(function(){ load(k+1); }, 800); else one(); }; document.head.appendChild(x); })(0);
     });
@@ -4104,8 +4104,8 @@
     var V = window.Verrien, h = camHost(book), placed = h.placed, busy = h.busy;
     function href(x){ return x ? hrefFor(book, x) : coverHref(book); }
     function sit(el){ if(el && el.querySelector && el.querySelector(".vr-mg")) V.mono(book).sit(el); }
-    h.placed = function(first){ placed(first); var p = root.querySelector(":scope > .ic-kl.vr-m"); if(p){ verHead(); sit(p); } };
-    h.pane = function(el, t){ if(t === "") sit(el); };
+    h.placed = function(first){ placed(first); verHead(); var p = root.querySelector(":scope > .ic-kl.vr-m"); if(p) sit(p); };
+    h.pane = function(el, t){ if(t === "m"){ verHead(); sit(el); } };
     h.seat = function(m){ if(m && m.classList.contains("vr-m")) sit(m); };
     h.busy = function(){ return busy() || (V.has() && V.mono(book).busy()); };
     return {
@@ -4113,7 +4113,7 @@
       colors:{bar:"#16130f", row:"#3f382d", mark:"#2c261d", paper:"#ebe7dc", line:"#a2967d", corner:"#8f8268", motto:"#7c2a1e"},
       thumb:function(id){ return camImg(book, id, true); }, data:function(){ return V.data(book, href); }, fit:function(m){ V.fit(book, m); },
       leafCls:"ic-cam-item", leafHero:".ic-cam-hw", leafImg:function(id){ return camImg(book, id); }, article:function(id){ return verArticle(book, id); },
-      menu:V.menu, host:h
+      menu:function(){ return V.menu((camSrc()||{}).k === "book"); }, host:h
     };
   }
   // высота шапки: экран монограмм занимает всё под ней
@@ -4132,7 +4132,7 @@
   }
   // старые адреса (#/verrien/plates, /plate/7, /search, знаки алфавитов) — на ближайшее новое место, пустых страниц нет
   function verOld(book, p){
-    var x = p.view === "plates" ? "e" : p.view === "plate" ? (book.meta.oldPlates || {})[p.plateNum] : "";
+    var x = p.view === "plates" ? "e" : p.view === "plate" ? (book.meta.oldPlates || {})[p.plateNum] || "m" : /^v2-\d+-\d+$|chiffres/.test(p.id || "") ? "m" : "";   // листы алфавитов и отдельные знаки — на монограммы
     return x ? hrefFor(book, x) : coverHref(book);
   }
 
@@ -4539,6 +4539,8 @@
     var leafNow = L.isLeaf(), o, fid;
     if(p.id && leafNow && wasIt && !wasIt.sheet && b.byId[p.id].sheet) o = {kind:"out", id:wasIt.id, to:p.id, t:L.tab(), focus:wasIt.id, y:back ? y0 || 0 : 0};   // гравюра садится на свой лист
     else if(p.id) o = {kind:leafNow && !(wasIt && wasIt.sheet && !b.byId[p.id].sheet) ? "step" : "in", id:p.id};
+    // у Веррьена экран монограмм тёмный, остальные страницы светлые: «назад» между ними — проявлением, а не одним кадром
+    else if(!leafNow && isVer(b) && !ua && !calmStill() && (tab === "m") !== (L.tab() === "m")){ L.go({kind:"list", t:tab, id:"", focus:"", y:back ? y0 || 0 : 0, g:grp}, swap); return; }
     else if(!leafNow){ L.exit(); swap(null); return; }
     else { fid = tab && camFocus || "";   // гравюра садится в строку только по «К списку» и «назад»
       o = {kind:grp == null && fid ? "out" : "list", t:tab, id:fid, focus:fid, y:back ? y0 || 0 : 0, g:grp}; }
@@ -8434,6 +8436,13 @@
     if(o.at){ var im = d.querySelectorAll(".ic-svx-feed img")[o.at], fd = d.querySelector(".ic-svx-feed");
       if(im){ var toAt = function(){ fd.scrollTop = im.offsetTop; }, all = d.querySelectorAll(".ic-svx-feed img");
         for(var q = 0; q <= o.at; q++) all[q].addEventListener("load", toAt); toAt(); } }
+  }
+  // Слой поверх страницы со своей записью истории («назад» закрывает его, адрес тот же) — для модулей. Ответ — чем закрыть; hide убирает сам слой
+  function svLayer(hide){
+    if(sv) sv.close(); var st = {idx:0, panel:false, go:function(){}};
+    st.close = function(fromPop){ if(sv !== st) return; sv = null; if(fromPop !== true && history.state && history.state.sv){ try{ history.back(); }catch(e){} } hide(); };
+    sv = st; try{ histIdx = nextHistIdx(); history.pushState({ic: histIdx, sv: 1}, ""); }catch(e){} ensureManual();
+    return function(){ st.close(); };
   }
   function lightbox(src){
     var d=document.createElement("div"); d.className="ic ic-lb"; d.setAttribute("role","dialog"); d.setAttribute("aria-label",t("lbAlt"));

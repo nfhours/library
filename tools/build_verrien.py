@@ -11,6 +11,8 @@
   book.json    — сведения для карточки на главной (как у прежней books/verrien), темы с группами и группы аллегорий на трёх языках,
                  oldPlates — куда ведут старые адреса #/verrien/plate/N
   entries.json — items: 945 эмблем, 248 аллегорий, 34 герба в порядке страницы; mono: 2062 знака [буквы, лист, место на листе, страница]
+                 ui — страница «Книга» (tab, BOOK) и слова окна сохранения (save), дословно из tools/verrien_kniga.json
+  kniga/       — картинки страницы «Книга» (из ~/Projects/knigi-novye/verrien/kniga)
   img/ thumb/ mono/  — как в комплекте;  letters.svg — буквы интерфейса из Картари;  lib-thumb.webp, title.webp — из books/verrien
 Номер экземпляра и заметки о нём (поле note у знаков) на сайт не идут.
 """
@@ -18,6 +20,7 @@ import json, os, shutil, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 POD = os.path.expanduser("~/Projects/knigi-novye/verrien/komplekt/podacha/")
+KN = os.path.expanduser("~/Projects/knigi-novye/verrien/kniga/")
 OUT = os.path.expanduser("~/Projects/verrien/")
 OLD = os.path.join(ROOT, "books/verrien/")
 
@@ -94,12 +97,18 @@ def main():
             plates.setdefault(str(x["plate"]), x["id"])
     book = {k: old[k] for k in ("slug", "title", "subtitle", "author", "year", "place", "source", "sourceNote", "libThumb", "libTitle", "libAuthor", "libDesc", "coverTitle") if k in old}
     book.update(themes=themes, agroups=agroups, oldPlates=plates, imgV=NOM["img"], thumbV=NOM["thumb"], monoV=NOM["mono"])
+    book["ui"] = json.load(open(os.path.join(ROOT, "tools/verrien_kniga.json"), encoding="utf-8"))
+    for l in ("ru", "en", "fr"):
+        assert len(book["ui"][l]["BOOK"]) == 6, l
     os.makedirs(OUT, exist_ok=True)
     json.dump(book, open(OUT + "book.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump({"items": items, "mono": mono}, open(OUT + "entries.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     shutil.copy(os.path.join(ROOT, "tools/verrien_letters.svg"), OUT + "letters.svg")
     for f in ("lib-thumb.webp", "title.webp"):
         shutil.copy(OLD + f, OUT + f)
+    os.makedirs(OUT + "kniga", exist_ok=True)
+    for f in ("portret", "slava", "mono", "gerb"):
+        shutil.copy(KN + f + ".webp", OUT + "kniga/" + f + ".webp")
     if "text" not in sys.argv[1:]:
         for d in ("img", "thumb", "mono"):
             shutil.rmtree(OUT + d, ignore_errors=True)

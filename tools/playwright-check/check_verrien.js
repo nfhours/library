@@ -18,7 +18,7 @@ async function page(b, w, h, lang){
   const p = await c.newPage(); p.errs = [];
   p.on('pageerror', e => p.errs.push(e.message)); p.on('console', m => { if(m.type() === 'error') p.errs.push(m.text()); });
   p.on('response', r => { if(r.status() >= 400) p.errs.push(r.status()+' '+r.url()); });
-  await p.goto(BASE+'?lang='+lang+'#/verrien'); await p.waitForSelector('#vr-k button'); await p.waitForFunction(() => document.querySelector('#LA'), null, {timeout:30000}); await p.waitForTimeout(400);
+  await p.goto(BASE+'?lang='+lang+'#/verrien/m'); await p.waitForSelector('#vr-k button'); await p.waitForFunction(() => document.querySelector('#LA'), null, {timeout:30000}); await p.waitForTimeout(400);
   return p;
 }
 const go = async (p, h, ms=700) => { await p.evaluate(x => location.hash = x, h); await p.waitForTimeout(ms); };
@@ -73,7 +73,7 @@ async function data(b){
   say('статьи');
   await p.evaluate(() => document.querySelector('#back-bar-lang [data-lang=ru]').click()); await p.waitForTimeout(600);
   // монограммы: каждый набор букв и каждый рисунок к нему
-  await go(p, '#/verrien', 1200);
+  await go(p, '#/verrien/m', 1200);
   const sheets = [...new Set(mono.map(m => m.sheet))];
   const dir = await p.evaluate(async () => { const s = document.querySelector('script[src*="verrien.js"]'); return (await (await fetch(s.src.replace(/verrien\.js.*/, 'library.json'))).json()).books.find(x => x.slug === 'verrien').path; });
   const imgs = [];
@@ -107,7 +107,7 @@ async function data(b){
     await go(p, '#/verrien/'+h, 1200);
     for(let i = 0; i < 60 && await p.evaluate(x => location.hash === '#/verrien/'+x, h) && !/^e9?$/.test(h); i++) await p.waitForTimeout(100);   // после 2062 знаков подряд WebKit один раз замирает на 2–3 с (так и до правок)
     const r = await p.evaluate(() => ({h:location.hash, t:(document.querySelector('#iconologie > .ic-kl')||{}).textContent || '', vm:!!document.querySelector('.vr-mg #vr-vm')}));
-    ok('старый адрес '+h, /^#\/verrien(\/(e[1-6]?|a|g|v\d-\d+-\w+))?$/.test(r.h) && (r.vm || r.t.length > 20), r.h);
+    ok('старый адрес '+h, /^#\/verrien(\/(m|e[1-6]?|a|g|v\d-\d+-\w+))?$/.test(r.h) && (r.vm || r.t.length > 20), r.h);
     await single(p, h);
   }
   ok('без ошибок в консоли', !p.errs.length, p.errs.slice(0,8));
@@ -125,7 +125,7 @@ async function sizes(b){
     for(const lang of ['ru','en','fr']){
       const p = await page(b, w, h, lang), L = T+lang+' ';
       const dock = async name => {
-        ok(L+name+': кнопки', !(await hits(p, '#vr-k button,#vr-u button,#vr-mo,#vr-name button,.q.x .p,.ic-booktabs a,#back-bar-lang button')).length, await hits(p, '#vr-k button,#vr-u button,#vr-mo,#vr-name button,.q.x .p,.ic-booktabs a,#back-bar-lang button'));
+        ok(L+name+': кнопки', !(await hits(p, '#vr-k button,#vr-u button,#vr-mo,#vr-sv,#vr-name button,.q.x .p,.ic-booktabs a,#back-bar-lang button')).length, await hits(p, '#vr-k button,#vr-u button,#vr-mo,#vr-sv,#vr-name button,.q.x .p,.ic-booktabs a,#back-bar-lang button'));
         const r = await p.evaluate(() => { const R = s => document.querySelector(s).getBoundingClientRect(); const d = R('#vr-dock'), hero = R('#vr-hero'), mo = R('#vr-mo'), top = R('.ic-booktabs').bottom;
           const land = d.left > 100; return {ov:!land && mo.bottom > d.top+1, up:hero.top < top-1, side:hero.left < -1 || hero.right > innerWidth+1, hw:Math.round(hero.width), low:d.bottom > innerHeight+1}; });
         ok(L+name+': круг и кнопка помещаются', !r.ov && !r.up && !r.side && !r.low && r.hw > 120, r);
@@ -140,20 +140,20 @@ async function sizes(b){
       await p.click('#vr-mo'); await p.waitForTimeout(900);
       ok(L+'список похожих: кнопки и ширина', !(await hits(p, '#vr-bk,#vr-g button')).filter(x => !/vr-bk/.test(x)).length && (await wide(p)) <= 0, await hits(p, '#vr-bk,#vr-g button'));
       await p.click('#vr-g button >> nth=0'); await p.waitForTimeout(800);
-      ok(L+'крупный знак целиком', await p.evaluate(() => { const r = document.querySelector('#vr-st').getBoundingClientRect(), c = document.querySelector('#vr-cap').getBoundingClientRect(); return r.width > 100 && r.left >= 0 && r.right <= innerWidth && r.top >= 0 && c.bottom <= innerHeight; }) && !(await hits(p, '#vr-x')).length);
+      ok(L+'крупный знак целиком', await p.evaluate(() => { const r = document.querySelector('#vr-st').getBoundingClientRect(), c = document.querySelector('#vr-bs').getBoundingClientRect(); return r.width > 100 && r.left >= 0 && r.right <= innerWidth && r.top >= 0 && c.bottom <= innerHeight; }) && !(await hits(p, '#vr-x,#vr-bs')).length);
       await p.click('#vr-x'); await p.waitForTimeout(600); await p.click('#vr-bk'); await p.waitForTimeout(600);
-      for(const t of ['e','e3','a','g']){
-        await go(p, '#/verrien/'+t, 1300);
+      for(const t of ['','e','e3','a','g']){
+        await go(p, '#/verrien'+(t ? '/'+t : ''), 1300);
         ok(L+t+': без вылета', (await wide(p)) <= 0, await wide(p));
         ok(L+t+': кнопки', !(await hits(p, '.ic-booktabs a,.ic-kl-sw button,#back-bar-lang button')).length, await hits(p, '.ic-booktabs a,.ic-kl-sw button'));
         const tabs = await p.evaluate(() => [...document.querySelectorAll('.ic-booktabs a')].every(a => { const r = a.getBoundingClientRect(); return r.left >= 0 && r.right <= innerWidth+.5; }));
-        ok(L+t+': все четыре вкладки на экране', tabs);
+        ok(L+t+': все пять вкладок на экране', tabs);
       }
       await go(p, '#/verrien/v1-1-5', 1300);
       ok(L+'статья: без вылета и с меню', (await wide(p)) <= 0 && !(await hits(p, '.ic-booktabs a,.ic-kl-menu a,.ic-kl-menu button')).length);
       if(lang === 'ru'){
         // быстрые нажатия оставляют одну страницу
-        for(const t of ['e','a','g','','e','a']){ await p.evaluate(x => { const a = [...document.querySelectorAll('.ic-booktabs a')].find(a => a.getAttribute('href') === '#/verrien'+(x ? '/'+x : '')); a && a.click(); }, t); await p.waitForTimeout(60); }
+        for(const t of ['e','a','','g','m','e','a']){ await p.evaluate(x => { const a = [...document.querySelectorAll('.ic-booktabs a')].find(a => a.getAttribute('href') === '#/verrien'+(x ? '/'+x : '')); a && a.click(); }, t); await p.waitForTimeout(60); }
         await p.waitForTimeout(1800); await single(p, L+'быстрые вкладки');
         ok(L+'быстрые вкладки: открыта последняя', await p.evaluate(() => location.hash === '#/verrien/a' && /Аллегории/.test(document.querySelector('#iconologie > .ic-kl h1').textContent)));
         await p.evaluate(() => { const r = document.querySelector('#iconologie > .ic-kl .ic-kl-row'); r.click(); r.click(); }); await p.waitForTimeout(1500); await single(p, L+'двойное нажатие на строку');
@@ -171,7 +171,7 @@ async function sizes(b){
         const y1 = await p.evaluate(() => scrollY);
         ok(L+'«назад» на то же место', Math.abs(y1-y0) <= 40, [y0, y1]); await single(p, L+'«назад»');
         // буквы и вид экрана монограмм живут при переходах и смене языка
-        await go(p, '#/verrien', 1200);
+        await go(p, '#/verrien/m', 1200);
         const before = await p.evaluate(() => [...document.querySelectorAll('#vr-k .on')].map(e => e.dataset.c).join(''));
         await p.evaluate(() => document.querySelector('#back-bar-lang [data-lang=fr]').click()); await p.waitForTimeout(1200);
         ok(L+'монограммы после смены языка', before === 'AMS' && await p.evaluate(() => [...document.querySelectorAll('#vr-k .on')].map(e => e.dataset.c).join('') === 'AMS' && /page \d/.test(document.querySelector('#vr-name span').textContent) && /Lettres/.test(document.querySelector('#vr-u').textContent)), before);

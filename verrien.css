@@ -22,7 +22,18 @@ html.vr-on #vr-vm #vr-name span,html.vr-on #vr-big #vr-cap span{font-size:19px;l
 html.vr-on #vr-vm #vr-name button{height:40px;padding:0 16px;border-radius:12px;background:var(--row);color:#fff;font-size:18px;transition:transform .5s var(--sp)}
 html.vr-on #vr-vm #vr-hint{position:absolute;inset:0;display:grid;place-content:center;text-align:center;padding:17%;font-size:24px;line-height:1.25;transition:color .6s}
 html.vr-on.vr-lt #vr-vm #vr-hint{color:#1f1a14}
-html.vr-on #vr-vm #vr-mo{margin:18px 0 0;height:46px;padding:0 22px;border:1.5px solid var(--line);border-radius:15px;font-size:19px;color:var(--ink);transition:transform .5s var(--sp)}
+html.vr-on #vr-vm #vr-row{display:flex;justify-content:center;gap:10px;width:100%;margin:18px 0 0;padding:0 12px;height:46px}
+html.vr-on #vr-vm #vr-row button{flex:none;height:100%;padding:0 22px;border:1.5px solid var(--line);border-radius:15px;font-size:19px;white-space:nowrap;color:var(--ink);transition:transform .5s var(--sp)}
+html.vr-on #vr-vm #vr-row.two button{padding:0 15px}
+html.vr-on #vr-vm #vr-sv,html.vr-on #vr-big #vr-bs{display:flex;align-items:center;gap:10px}
+html.vr-on #vr-vm #vr-sv[hidden]{display:none}
+html.vr-on #vr-vm .sm #vr-sv{width:52px;padding:0;justify-content:center}
+html.vr-on #vr-vm .sm #vr-sv span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}   /* подпись остаётся для чтения вслух */
+html.vr-on #vr-vm #vr-row.xs button{font-size:17px}
+html.vr-on #vr-vm #vr-row.xs #vr-mo{padding:0 10px}
+html.vr-on #vr-big #vr-bs{position:absolute;left:0;right:0;width:max-content;height:46px;margin:0 auto;padding:0 20px;border:1.5px solid var(--line);border-radius:15px;font-size:19px;opacity:0;transition:opacity .14s ease,transform .5s var(--sp)}
+html.vr-on #vr-big.on #vr-bs{opacity:1;transition:opacity .3s ease .2s,transform .5s var(--sp)}
+html.vr-on #vr-big #vr-bs:active,html.vr-on #vr-vm #vr-sv:active{transform:scale(.95)}
 html.vr-on #vr-vm #vr-mo:active{transform:scale(.95)}
 html.vr-on #vr-vm #vr-li{position:absolute;z-index:32;inset:0;visibility:hidden;transform:translateY(102%);background:linear-gradient(#2a251df0,#231e17f0),url(img/foxing_n.png) 220px 140px/1400px,url(img/paper_n.jpg) 0 0/1024px,#ddd8ce;transition:transform .46s cubic-bezier(.3,.75,.2,1),visibility 0s .46s}
 html.vr-on #vr-vm.ls #vr-li{visibility:visible;transform:none;transition-delay:0s}
@@ -95,7 +106,6 @@ html.vr-on #vr-vm .u .on{color:#fff}
 html.vr-on #vr-vm #vr-k button.on{color:#1f1a14}
 html.vr-on #vr-vm #vr-k button{color:#efe9db}
 html.vr-on #vr-vm #vr-name button{background:var(--row);color:#fff;padding:0 16px}
-html.vr-on #vr-vm #vr-mo{border:1.5px solid var(--line);padding:0 22px;margin:18px 0 0}
 html.vr-on #vr-vm #vr-bk{background:var(--bar);color:#fff;font-size:20px;padding-bottom:env(safe-area-inset-bottom)}
 html.vr-on #vr-big #vr-x{background:var(--row);color:#fff}
 html.vr-on #vr-vm h2{font-family:inherit;color:inherit}
@@ -105,7 +115,7 @@ html.vr-on:has(#iconologie>.vr-m){overflow:hidden;background:#231e17!important}
 @media (max-height:719px){
 html.vr-on{--hw:min(70vw,calc(100svh - var(--hh) - var(--dh) - 128px),420px)}
 html.vr-on #vr-vm #vr-name{margin-top:12px}
-html.vr-on #vr-vm #vr-mo{margin-top:8px;height:42px}
+html.vr-on #vr-vm #vr-row{margin-top:8px;height:42px}
 html.vr-on #vr-vm #vr-hint{font-size:20px}
 }
 @media (max-height:500px) and (orientation:landscape){
@@ -117,7 +127,8 @@ html.vr-on #vr-vm #vr-u{position:absolute;left:0;right:0;top:calc(50% - 116px);h
 html.vr-on #vr-vm #vr-k,html.vr-on #vr-vm #vr-dr{top:calc(50% - 60px)}
 html.vr-on #vr-vm #vr-k button{height:54px}
 html.vr-on #vr-vm #vr-name{margin-top:8px}
-html.vr-on #vr-vm #vr-mo{margin-top:6px;height:38px;font-size:17px;padding:0 16px}
+html.vr-on #vr-vm #vr-row{margin-top:6px;height:38px}
+html.vr-on #vr-vm #vr-row button{font-size:17px;padding:0 16px}
 html.vr-on #vr-vm #vr-hint{font-size:17px}
 }
 html.vr-on .ic .ic-kl-big{margin-top:64px}
@@ -204,7 +215,8 @@ html.vr-on #vr-vm #vr-k .l{height:22px}
 html.vr-on #vr-vm #vr-k button::before{inset:3px 2px}
 html.vr-on #vr-vm #vr-dr{transform:scale(.82);transform-origin:50% 0}
 html.vr-on #vr-vm #vr-name{margin-top:4px;height:32px}
-html.vr-on #vr-vm #vr-mo{margin-top:2px;height:38px;font-size:18px}
+html.vr-on #vr-vm #vr-row{margin-top:2px;height:38px}
+html.vr-on #vr-vm #vr-row button{font-size:18px}
 html.vr-on #vr-vm #vr-hint{font-size:18px;padding:11%;line-height:1.2}
 }
 @media (max-width:374px){
@@ -221,6 +233,25 @@ html.vr-on .ic .ic-cam-motto p{font-size:21px}
 html.vr-on .ic .ic-cam-motto p+span,html.vr-on .ic .vr-st{font-size:18px}
 html.vr-on .ic .ic-wrap.ic-kl.ic-kl-art{padding-top:63px}
 }
+/* ---------- страница «Книга» ---------- */
+html.vr-on .ic .vr-kn .ic-sym-lead{max-width:22em}
+html.vr-on .ic .vr-por{max-width:330px;margin-top:4px}
+html.vr-on .ic .vr-cap{margin:14px auto 0;max-width:19em;text-align:center;font-size:18px;line-height:1.35;color:#4a4134;text-wrap:balance}
+html.vr-on .ic a.vr-k1{color:inherit;text-decoration:none;grid-template-columns:112px minmax(0,1fr)}
+html.vr-on .ic a.vr-k1 b{color:#7c2a1e;font-size:23px}
+html.vr-on .ic a.vr-k1.vr-sq img{border-radius:0}
+html.vr-on .ic .vr-snake{display:block;width:210px;margin:0 auto}
+html.vr-on .ic .vr-snake img{display:block;width:100%;border-radius:50%}
+/* место под картинку занято до её загрузки: страница не дёргается */
+html.vr-on .ic a.vr-k1 img,html.vr-on .ic .vr-snake img{aspect-ratio:1}
+html.vr-on .ic a.vr-k1 img[src*="kniga/gerb"]{aspect-ratio:700/565}
+html.vr-on .ic .vr-dev{text-align:center;font-size:23px;font-weight:600;line-height:1.25;color:#7c2a1e;margin:14px 0 16px}
+html.vr-on .ic .vr-dev span{display:block;font-weight:400;font-size:19px;color:#4a4134;margin-top:4px}
+html.vr-on .ic .vr-kn .ic-sym-p+.ic-sym-p{margin-top:8px}
+html.vr-on .ic .vr-sl{max-width:300px;margin-top:20px}
+/* пять вкладок на телефоне */
+@media (max-width:759px){html.vr-on .ic .ic-kl-nav .ic-bt-tabs a{font-size:17px;padding:0 5px}}
+@media (max-width:374px){html.vr-on .ic .ic-kl-nav .ic-bt-tabs a{font-size:15px;padding:0 2px}}
 html.vr-on .vr-sym{position:absolute;width:0;height:0;overflow:hidden}
 html.vr-on #vr-big:not(.on){pointer-events:none} /* закрытый крупный вид не ловит нажатия, даже пока доходит его visibility */
 html.vr-on :is(#vr-vm,#vr-big) :focus{outline:none}

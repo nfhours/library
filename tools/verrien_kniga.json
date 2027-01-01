@@ -1,0 +1,128 @@
+{
+ "ru": {
+  "tab": "Книга",
+  "BOOK": [
+   {
+    "n": "О книге",
+    "t": "",
+    "h": "<h1 data-anchor=\"h\">Любопытная и полезная книга</h1><p class=\"ic-sym-lead\">Никола Веррьен, Париж, 1685 год</p><p class=\"ic-sym-lead\">Сборник готовых рисунков для мастеров: инициалы, эмблемы, фигуры и рамки для гербов. На титуле сказано, что всё это придумал, нарисовал и вырезал сам Веррьен, парижский гравёр.</p><img class=\"ic-sym-tt vr-por\" src=\"{base}kniga/portret.webp\" width=\"1100\" height=\"1670\" decoding=\"async\" alt=\"Портрет Никола Веррьена из его книги\"><p class=\"vr-cap\">Никола Веррьен. Портрет из книги. Гравировал Жерар Эделинк по оригиналу Жана Жувене</p>"
+   },
+   {
+    "n": "Что внутри",
+    "t": "Что внутри",
+    "h": "<div class=\"ic-sym-k2\" style=\"margin-top:0\"><a class=\"ic-sym-k1 vr-k1 vr-sq\" href=\"#/verrien/m\"><img src=\"{base}kniga/mono.webp\" decoding=\"async\" loading=\"lazy\" alt=\"\"><div><b>Монограммы</b><span>2062 знака из одной, двух и трёх букв. Наберите свои.</span></div></a><a class=\"ic-sym-k1 vr-k1\" href=\"#/verrien/e\"><img src=\"{base}thumb/v1-15-10.webp\" decoding=\"async\" loading=\"lazy\" alt=\"\"><div><b>Эмблемы</b><span>945 маленьких картинок с девизами: звери, птицы, растения, вещи.</span></div></a><a class=\"ic-sym-k1 vr-k1\" href=\"#/verrien/a\"><img src=\"{base}thumb/v2-2-15.webp\" decoding=\"async\" loading=\"lazy\" alt=\"\"><div><b>Аллегории</b><span>248 фигур. Каждая изображает понятие: рвение, весну, совесть.</span></div></a><a class=\"ic-sym-k1 vr-k1 vr-sq\" href=\"#/verrien/g\"><img src=\"{base}kniga/gerb.webp\" decoding=\"async\" loading=\"lazy\" alt=\"\"><div><b>Гербы</b><span>34 рамки для герба. Щит держат звери, люди и ангелы.</span></div></a></div>"
+   },
+   {
+    "n": "Зачем",
+    "t": "Зачем её сделали",
+    "h": "<p class=\"ic-sym-p\">Это была рабочая книга. В издании 1724 года перечислено, кому она пригодится: гравёрам, художникам, скульпторам, ювелирам, вышивальщикам, слесарям и всем, кто рисует.</p><p class=\"ic-sym-p\">В ней можно было найти буквы заказчика или подходящий девиз и перенести рисунок на вещь. На титуле обещан и указатель, по которому легко отыскать «все имена, какие можно вообразить».</p>"
+   },
+   {
+    "n": "Змея",
+    "t": "Змея и Франклин",
+    "h": "<a class=\"vr-snake\" href=\"#/verrien/v1-62-7\"><img src=\"{base}thumb/v1-62-7.webp\" decoding=\"async\" loading=\"lazy\" alt=\"Змея, разрубленная пополам\"></a><p class=\"vr-dev\">«Соединиться вновь<br>или умереть»<span lang=\"fr\">Se rejoindre ou mourir</span></p><p class=\"ic-sym-p\">9 мая 1754 года Бенджамин Франклин напечатал в своей газете змею, разрезанную на части, с подписью Join, or Die, «Соединиться или умереть». Так он призывал американские колонии объединиться.</p><p class=\"ic-sym-p\">Историки Карен Кук и Лео Лемей связывают его рисунок с этой эмблемой. Это вывод исследователей, а не доказанный факт.</p>"
+   },
+   {
+    "n": "Откуда",
+    "t": "Откуда она",
+    "h": "<p class=\"ic-sym-p\">Книгу продавали в Париже, на набережной Орфевр, то есть Ювелиров, на углу улицы Арле. Веррьен посвятил её дофину, сыну Людовика XIV. Перед посвящением летит Слава с двумя трубами.</p><img class=\"ic-sym-tt vr-sl\" src=\"{base}kniga/slava.webp\" width=\"1000\" height=\"1671\" decoding=\"async\" loading=\"lazy\" alt=\"Слава с двумя трубами, гравюра перед посвящением\">"
+   },
+   {
+    "n": "Здесь",
+    "t": "Что сделано здесь",
+    "h": "<dl class=\"ic-cam-facts\"><div><dt>Переведено</dt><dd>все названия и девизы, с французского, латыни, итальянского и испанского</dd></div><div><dt>Разложено</dt><dd>эмблемы и аллегории по темам. В книге они идут вперемешку</dd></div><div><dt>Исправлено</dt><dd>опечатки в девизах</dd></div><div><dt>Добавлено\nмной</dt><dd>подписи к гербам, в книге их нет</dd></div></dl>"
+   }
+  ],
+  "save": {
+   "btn": "Сохранить",
+   "big": "Сохранить картинку",
+   "sheet": "Картинка для сохранения",
+   "close": "Закрыть",
+   "err": "Не получилось. Попробуйте ещё раз"
+  }
+ },
+ "en": {
+  "tab": "Book",
+  "BOOK": [
+   {
+    "n": "About",
+    "t": "",
+    "h": "<h1 data-anchor=\"h\">A Curious and Useful Book</h1><p class=\"ic-sym-lead\">Nicolas Verrien, Paris, 1685</p><p class=\"ic-sym-lead\">A collection of ready designs for craftsmen: initials, emblems, figures and frames for coats of arms. The title page says that Verrien, a Paris engraver, invented, drew and engraved all of it himself.</p><img class=\"ic-sym-tt vr-por\" src=\"{base}kniga/portret.webp\" width=\"1100\" height=\"1670\" decoding=\"async\" alt=\"Portrait of Nicolas Verrien from his book\"><p class=\"vr-cap\">Nicolas Verrien. Portrait from the book, engraved by Gérard Edelinck after Jean Jouvenet</p>"
+   },
+   {
+    "n": "Inside",
+    "t": "What is inside",
+    "h": "<div class=\"ic-sym-k2\" style=\"margin-top:0\"><a class=\"ic-sym-k1 vr-k1 vr-sq\" href=\"#/verrien/m\"><img src=\"{base}kniga/mono.webp\" decoding=\"async\" loading=\"lazy\" alt=\"\"><div><b>Monograms</b><span>2062 designs of one, two and three letters. Enter your own.</span></div></a><a class=\"ic-sym-k1 vr-k1\" href=\"#/verrien/e\"><img src=\"{base}thumb/v1-15-10.webp\" decoding=\"async\" loading=\"lazy\" alt=\"\"><div><b>Emblems</b><span>945 small pictures with mottoes: beasts, birds, plants, things.</span></div></a><a class=\"ic-sym-k1 vr-k1\" href=\"#/verrien/a\"><img src=\"{base}thumb/v2-2-15.webp\" decoding=\"async\" loading=\"lazy\" alt=\"\"><div><b>Allegories</b><span>248 figures. Each one stands for an idea: zeal, spring, conscience.</span></div></a><a class=\"ic-sym-k1 vr-k1 vr-sq\" href=\"#/verrien/g\"><img src=\"{base}kniga/gerb.webp\" decoding=\"async\" loading=\"lazy\" alt=\"\"><div><b>Arms</b><span>34 frames for a coat of arms. Beasts, people and angels hold the shield.</span></div></a></div>"
+   },
+   {
+    "n": "Purpose",
+    "t": "What it was for",
+    "h": "<p class=\"ic-sym-p\">This was a working book. The 1724 edition lists the people it would serve: engravers, painters, sculptors, goldsmiths, embroiderers, locksmiths and everyone who draws.</p><p class=\"ic-sym-p\">Here one could find a client’s letters or a fitting motto and copy the design onto an object. The title page also promises an index that makes it easy to find “all imaginable names”.</p>"
+   },
+   {
+    "n": "Snake",
+    "t": "The snake and Franklin",
+    "h": "<a class=\"vr-snake\" href=\"#/verrien/v1-62-7\"><img src=\"{base}thumb/v1-62-7.webp\" decoding=\"async\" loading=\"lazy\" alt=\"A snake cut in two\"></a><p class=\"vr-dev\">“To be joined again<br>or to die”<span lang=\"fr\">Se rejoindre ou mourir</span></p><p class=\"ic-sym-p\">On 9 May 1754 Benjamin Franklin printed a snake cut into pieces in his newspaper, with the words Join, or Die. It was his call for the American colonies to unite.</p><p class=\"ic-sym-p\">The historians Karen Cook and Leo Lemay connect his picture with this emblem. This is the conclusion of scholars, not a proven fact.</p>"
+   },
+   {
+    "n": "Origin",
+    "t": "Where it comes from",
+    "h": "<p class=\"ic-sym-p\">The book was sold in Paris on the Quai des Orfèvres, the Goldsmiths’ Quay, at the corner of the rue de Harlay. Verrien dedicated it to the Dauphin, son of Louis XIV. Before the dedication flies Fame with her two trumpets.</p><img class=\"ic-sym-tt vr-sl\" src=\"{base}kniga/slava.webp\" width=\"1000\" height=\"1671\" decoding=\"async\" loading=\"lazy\" alt=\"Fame with two trumpets, the engraving before the dedication\">"
+   },
+   {
+    "n": "Here",
+    "t": "What was done here",
+    "h": "<dl class=\"ic-cam-facts\"><div><dt>Translated</dt><dd>all titles and mottoes, from French, Latin, Italian and Spanish</dd></div><div><dt>Arranged</dt><dd>emblems and allegories by theme. In the book they are mixed</dd></div><div><dt>Corrected</dt><dd>misprints in the mottoes</dd></div><div><dt>Added\nby me</dt><dd>captions for the arms, the book has none</dd></div></dl>"
+   }
+  ],
+  "save": {
+   "btn": "Save",
+   "big": "Save the picture",
+   "sheet": "Picture to save",
+   "close": "Close",
+   "err": "That did not work. Please try again"
+  }
+ },
+ "fr": {
+  "tab": "Livre",
+  "BOOK": [
+   {
+    "n": "Le livre",
+    "t": "",
+    "h": "<h1 data-anchor=\"h\">Livre curieux et utile</h1><p class=\"ic-sym-lead\">Nicolas Verrien, Paris, 1685</p><p class=\"ic-sym-lead\">Un recueil de dessins prêts à l’emploi pour les artisans : initiales, emblèmes, figures et cadres d’armoiries. Le titre dit que Verrien, graveur à Paris, a tout inventé, dessiné et gravé lui-même.</p><img class=\"ic-sym-tt vr-por\" src=\"{base}kniga/portret.webp\" width=\"1100\" height=\"1670\" decoding=\"async\" alt=\"Portrait de Nicolas Verrien, tiré de son livre\"><p class=\"vr-cap\">Nicolas Verrien. Portrait tiré du livre, gravé par Gérard Edelinck d’après Jean Jouvenet</p>"
+   },
+   {
+    "n": "Contenu",
+    "t": "Ce qu’il contient",
+    "h": "<div class=\"ic-sym-k2\" style=\"margin-top:0\"><a class=\"ic-sym-k1 vr-k1 vr-sq\" href=\"#/verrien/m\"><img src=\"{base}kniga/mono.webp\" decoding=\"async\" loading=\"lazy\" alt=\"\"><div><b>Chiffres</b><span>2062 chiffres d’une, deux et trois lettres. Composez le vôtre.</span></div></a><a class=\"ic-sym-k1 vr-k1\" href=\"#/verrien/e\"><img src=\"{base}thumb/v1-15-10.webp\" decoding=\"async\" loading=\"lazy\" alt=\"\"><div><b>Emblèmes</b><span>945 petites images avec devises : bêtes, oiseaux, plantes, objets.</span></div></a><a class=\"ic-sym-k1 vr-k1\" href=\"#/verrien/a\"><img src=\"{base}thumb/v2-2-15.webp\" decoding=\"async\" loading=\"lazy\" alt=\"\"><div><b>Allégories</b><span>248 figures. Chacune représente une idée : le zèle, le printemps, la conscience.</span></div></a><a class=\"ic-sym-k1 vr-k1 vr-sq\" href=\"#/verrien/g\"><img src=\"{base}kniga/gerb.webp\" decoding=\"async\" loading=\"lazy\" alt=\"\"><div><b>Armes</b><span>34 cadres pour des armoiries. Des bêtes, des personnages et des anges tiennent l’écu.</span></div></a></div>"
+   },
+   {
+    "n": "Usage",
+    "t": "À quoi il servait",
+    "h": "<p class=\"ic-sym-p\">C’était un livre de travail. L’édition de 1724 nomme ceux à qui il sera utile : graveurs, peintres, sculpteurs, orfèvres, brodeurs, serruriers et tous ceux qui dessinent.</p><p class=\"ic-sym-p\">On pouvait y trouver les lettres d’un client ou une devise qui convient, et reporter le dessin sur un objet. Le titre promet aussi une table pour trouver facilement « tous les noms imaginables ».</p>"
+   },
+   {
+    "n": "Serpent",
+    "t": "Le serpent et Franklin",
+    "h": "<a class=\"vr-snake\" href=\"#/verrien/v1-62-7\"><img src=\"{base}thumb/v1-62-7.webp\" decoding=\"async\" loading=\"lazy\" alt=\"Un serpent coupé en deux\"></a><p class=\"vr-dev\">« Se rejoindre<br>ou mourir »</p><p class=\"ic-sym-p\">Le 9 mai 1754, Benjamin Franklin imprima dans son journal un serpent coupé en morceaux, avec les mots Join, or Die, « S’unir ou mourir ». Il appelait ainsi les colonies américaines à s’unir.</p><p class=\"ic-sym-p\">Les historiens Karen Cook et Leo Lemay rapprochent son dessin de cet emblème. C’est la conclusion de chercheurs, non un fait prouvé.</p>"
+   },
+   {
+    "n": "Origine",
+    "t": "D’où il vient",
+    "h": "<p class=\"ic-sym-p\">Le livre se vendait à Paris, sur le quai des Orfèvres, au coin de la rue de Harlay. Verrien l’a dédié au Dauphin, fils de Louis XIV. Avant la dédicace vole la Renommée avec ses deux trompettes.</p><img class=\"ic-sym-tt vr-sl\" src=\"{base}kniga/slava.webp\" width=\"1000\" height=\"1671\" decoding=\"async\" loading=\"lazy\" alt=\"La Renommée aux deux trompettes, gravure placée avant la dédicace\">"
+   },
+   {
+    "n": "Ici",
+    "t": "Ce qui a été fait ici",
+    "h": "<dl class=\"ic-cam-facts\"><div><dt>Traduit</dt><dd>tous les titres et devises, du français, du latin, de l’italien et de l’espagnol</dd></div><div><dt>Classé</dt><dd>emblèmes et allégories par thème. Dans le livre, ils sont mêlés</dd></div><div><dt>Corrigé</dt><dd>les fautes d’impression des devises</dd></div><div><dt>Ajouté\npar moi</dt><dd>les légendes des armes, absentes du livre</dd></div></dl>"
+   }
+  ],
+  "save": {
+   "btn": "Enregistrer",
+   "big": "Enregistrer l’image",
+   "sheet": "Image à enregistrer",
+   "close": "Fermer",
+   "err": "Cela n’a pas marché. Réessayez"
+  }
+ }
+}

@@ -136,7 +136,8 @@
     // подложка едет к выбранному сразу, в момент нажатия
     function pill(box, b, now){
       var p = box && box.querySelector(".ic-kl-pl"); if(!p || !b) return;
-      var w1 = b.offsetWidth, x1 = b.offsetLeft; if(now && p.klX === x1 && p.klWd === w1 && p.klA) return;   // уже едет туда же: мерку шрифта ход не сбивает
+      var rb = b.getBoundingClientRect(), rp = p.offsetParent && p.offsetParent.getBoundingClientRect(), w1 = rp && rb.width || b.offsetWidth, x1 = rp && rb.width ? rb.left - rp.left - p.offsetParent.clientLeft : b.offsetLeft; if(   // доли точки не округляются: подложка ровно по слову
+        now && p.klX === x1 && p.klWd === w1 && p.klA) return;   // уже едет туда же: мерку шрифта ход не сбивает
       var had = p.style.width, w0 = had ? p.getBoundingClientRect().width : w1, x0 = had ? xNow(p) : x1; halt(p); p.klA = null; p.klX = x1; p.klWd = w1;
       p.style.width = w1+"px"; p.style.transform = "translateX("+x1+"px)"; if(now || H.still() || !had) return;
       if(w0 !== w1) Pr.run(p, function(q){ return {width:(w0 + (w1 - w0)*q).toFixed(2)+"px"}; }, T_ROW).onfinish = function(){ this.cancel(); };
@@ -153,6 +154,7 @@
       var k = key+"|"+(D.by[t].fam || t), fresh = W.k !== k; tab = t; navOn(t, now); rowShow(!D.by[t].wall && !D.by[t].norow);
       if(fresh){
         W.k = k; stopRow(); clearTimeout(rest); W.drag = null;
+        if(D.by[t].norow && d && !now && W.trk.firstChild) return;   // ряд уходит: слова в нём прежние, пока он гаснет
         W.trk.innerHTML = rows(t).map(function(g, i){ return '<button type="button" data-g="'+i+'">'+esc(g.name)+'</button>'; }).join("");
         W.tr2.innerHTML = rows(t).map(function(g){ return '<span>'+esc(g.name)+'</span>'; }).join("");
         size(); W.near = -1; put(W.c[O(t)]);

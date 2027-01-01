@@ -3,6 +3,7 @@
    Связь с сайтом (адрес, «назад», язык, меню листания) — та же, что у остальных книг на listy.js (app.js, camHost). */
 (function(){
   "use strict";
+  var BASE = document.currentScript.src.replace(/[^\/]*$/, ""), VQ = (document.currentScript.src.match(/\?.*$/) || [""])[0];
   var AL = "ABCDEFGHIKLMNOPQRSTVXYZ".split(""), RH = 58;
   var LW = {A:90, B:77.9, C:88.9, D:99.2, E:72.7, F:69.3, G:94.6, H:93.7, I:40.8, L:75.6, M:124.2, N:103.5, O:95.8, P:70.4, R:87.1, S:55, T:88.3, V:87.9, Z:82.6, X:97.1, Y:94.2, Q:95.8, K:78.5, plus:100};
   var SP = "linear(0,.048,.161,.302,.446,.58,.697,.792,.867,.922,.962,.989,1.005,1.015,1.019,1.02,1.019,1.016,1.013,1.01,1.008,1.006,1.004,1.002,1.001,1.001,1)";
@@ -10,21 +11,21 @@
   // ---------- слова ----------
   var UI = {
     ru:{nav:"Разделы книги", themes:"Темы", viewsLabel:"Вид", views:["Списком","Плиткой"], next:"Дальше", tabs:["Монограммы","Эмблемы","Аллегории","Гербы"], page:"Страница", pg:"страница",
-      pager:"Листание", prev:"Предыдущая", nxt:"Следующая", back:"К списку",
+      pager:"Листание", prev:"Предыдущая", nxt:"Следующая", back:"К списку", toBook:"К книге",
       leadE:["эмблема с девизами","эмблемы с девизами","эмблем с девизами"], leadA:["фигура в круглых рамках: добродетели, науки, страсти","фигуры в круглых рамках: добродетели, науки, страсти","фигур в круглых рамках: добродетели, науки, страсти"],
       leadG:["рамка для герба. По бокам держат щит звери и люди, сверху стоит ещё одна фигура","рамки для герба. По бокам держат щит звери и люди, сверху стоит ещё одна фигура","рамок для герба. По бокам держат щит звери и люди, сверху стоит ещё одна фигура"],
       pick:"Выбор букв", letters:"Буквы", drums:"Барабаны", paper:"Знак на бумаге", dark:"Белым на тёмном", erase:"Стереть", toLetters:"Назад к буквам", big:"Монограмма крупно", close:"Закрыть", mono:"Монограмма", letter:"Буква", empty:"пусто", add:"Добавить букву", other:"Другой рисунок",
       h1:"Наберите свои инициалы: одну, две или три буквы", h2:"Поверните барабаны на свои инициалы", none:"Монограммы {k} в книге нет",
       all:"Все буквы по одной", more1:"Ещё с этой буквой: {n}", more:"Ещё с этими буквами: {n}", pairs:"Эти же буквы парами", like:"Похожие: {n}"},
     en:{nav:"Sections of the book", themes:"Themes", viewsLabel:"View", views:["List","Grid"], next:"Next", tabs:["Monograms","Emblems","Allegories","Arms"], page:"Page", pg:"page",
-      pager:"Browse", prev:"Previous", nxt:"Next", back:"To the list",
+      pager:"Browse", prev:"Previous", nxt:"Next", back:"To the list", toBook:"To the book",
       leadE:["emblem with mottoes","emblems with mottoes"], leadA:["figure in round frames: virtues, sciences, passions","figures in round frames: virtues, sciences, passions"],
       leadG:["frame for a coat of arms. Beasts and people hold the shield at the sides, another figure stands on top","frames for a coat of arms. Beasts and people hold the shield at the sides, another figure stands on top"],
       pick:"Choose letters", letters:"Letters", drums:"Drums", paper:"Sign on paper", dark:"White on dark", erase:"Erase", toLetters:"Back to the letters", big:"Monogram, large", close:"Close", mono:"Monogram", letter:"Letter", empty:"empty", add:"Add a letter", other:"Another design",
       h1:"Enter your initials: one, two or three letters", h2:"Turn the drums to your initials", none:"The book has no monogram {k}",
       all:"All single letters", more1:"More with this letter: {n}", more:"More with these letters: {n}", pairs:"The same letters in pairs", like:"Similar: {n}"},
     fr:{nav:"Parties du livre", themes:"Thèmes", viewsLabel:"Affichage", views:["Liste","Grille"], next:"La suite", tabs:["Chiffres","Emblèmes","Allégories","Armes"], page:"Page", pg:"page",
-      pager:"Feuilleter", prev:"Précédent", nxt:"Suivant", back:"Vers la liste",
+      pager:"Feuilleter", prev:"Précédent", nxt:"Suivant", back:"Vers la liste", toBook:"Au livre",
       leadE:["emblème avec devises","emblèmes avec devises"], leadA:["figure en médaillons : vertus, sciences, passions","figures en médaillons : vertus, sciences, passions"],
       leadG:["cadre pour des armoiries. Des bêtes et des personnages tiennent l’écu, une autre figure le surmonte","cadres pour des armoiries. Des bêtes et des personnages tiennent l’écu, une autre figure le surmonte"],
       pick:"Choisir les lettres", letters:"Lettres", drums:"Molettes", paper:"Signe sur papier", dark:"Blanc sur fond sombre", erase:"Effacer", toLetters:"Retour aux lettres", big:"Chiffre en grand", close:"Fermer", mono:"Chiffre", letter:"Lettre", empty:"vide", add:"Ajouter une lettre", other:"Autre dessin",
@@ -36,6 +37,8 @@
   var TIE = /(^|[^\wа-яё-])((?:["«(])?(?:из-под|из-за|без|для|над|под|при|что|во|до|за|из|ко|на|не|ни|но|от|по|со|а|в|и|к|о|с|у|я)|(?:["«(])?(?:Без|Для|Над|При|Что|Во|За|Из|До|На|Не|Ни|Но|От|По|Под|Со|А|В|И|К|О|С|У|Я)) (?=\S)/g;
   // неразрывный пробел только записью \u00a0: набранный знаком, он уже терялся при переносе кода
   function tie(s){ return String(s || "").replace(TIE, "$1$2\u00a0").replace(TIE, "$1$2\u00a0").replace(/ —/g, "\u00a0—"); }
+  // то же для готовой разметки страницы «Книга»: только текст, не теги. У французского — пробелы перед двойными знаками и у кавычек
+  function tieH(h){ var L = S.lang(); return L === "en" ? h : h.replace(/(^|>)([^<]+)/g, function(x, a, s){ return a+(L === "ru" ? tie(s) : s.replace(/ ([:;!?»])/g, "\u00a0$1").replace(/« /g, "«\u00a0")); }); }
   // Слово, которое целиком не влезает в строку плитки, переносится по слогам: мягкий перенос ставится только при выводе и только таким словам.
   // Длинные слова английских и французских названий — списком, русские делятся правилами: гласная, приставка, неразлучные согласные.
   var SYL = {"extraordinairement":"extra-ordi-naire-ment", "extraordinarily":"extraor-dinar-ily", "reconciliation":"recon-cili-ation", "réconciliation":"récon-cilia-tion", "commandement":"comman-dement", "commandment":"command-ment", "reconnoissance":"recon-nois-sance", "volontairement":"volon-taire-ment", "поверхность":"поверх-ность", "бодрствовать":"бодр-ство-вать"};
@@ -86,14 +89,29 @@
 
   /* ================= экран монограмм: один живой узел на всю книгу ================= */
   var MONO = null;
+  var ARROW = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5v12M7.5 11.2l4.5 4.5 4.5-4.5M4.5 20h15"/></svg>';
+  // окно сохранения (sohranit.js, sohranit.css) — общий модуль, грузится вместе с экраном монограмм
+  var svP = null;
+  function saver(){
+    return svP || (svP = Promise.all([
+      new Promise(function(ok, no){ var x = document.createElement("script"); x.src = BASE+"sohranit.js"+VQ; x.onload = ok; x.onerror = function(){ x.remove(); no(); }; document.head.appendChild(x); }),
+      new Promise(function(ok, no){ var l = document.createElement("link"); l.rel = "stylesheet"; l.href = BASE+"sohranit.css"+VQ; l.onload = ok; l.onerror = function(){ l.remove(); no(); }; document.head.appendChild(l); })
+    ]).then(function(){ return window.Kartinka; }, function(){ svP = null; throw new Error("sohranit"); }));
+  }
+  // удержание 0,45 с на одном месте; сдвиг больше 8 точек отменяет
+  function holder(fire){
+    var t = 0, x = 0, y = 0;
+    function off(){ clearTimeout(t); t = 0; }
+    return {down:function(e){ off(); if(e.button || e.isPrimary === false) return; x = e.clientX; y = e.clientY; t = setTimeout(function(){ t = 0; fire(); }, 450); }, move:function(e){ if(t && Math.hypot(e.clientX-x, e.clientY-y) > 8) off(); }, off:off};
+  }
   function mono(book){
     if(MONO) return MONO;
     var VM = document.createElement("section"); VM.className = "ic-vm vr-b1"; VM.id = "vr-vm";
-    VM.innerHTML = '<div id="vr-ms"><div id="vr-hero"><div id="vr-fr"></div><div id="vr-hs"></div></div><div id="vr-name"></div><button id="vr-mo"></button></div>'+
+    VM.innerHTML = '<div id="vr-ms"><div id="vr-hero"><div id="vr-fr"></div><div id="vr-hs"></div></div><div id="vr-name"></div><div id="vr-row"><button id="vr-sv" hidden>'+ARROW+'<span></span></button><button id="vr-mo"></button></div></div>'+
       '<div id="vr-li"><div class="sc"><fieldset><legend><h2 id="vr-h"></h2></legend><div id="vr-g"></div></fieldset></div><button id="vr-bk"></button></div>'+
       '<nav id="vr-dock"><div id="vr-u"><button id="vr-th"><svg width="24" height="24" viewBox="0 0 24 24"><g id="vr-tg"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></g></svg></button><div class="u"><i></i><button data-t="1" class="on"></button><button data-t="2"></button></div><button id="vr-er"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11v12H9l-6-6zM12 10l4 4M16 10l-4 4"/></svg></button></div><div id="vr-k"></div><div id="vr-dr"></div></nav>';
     var B = document.createElement("div"); B.id = "vr-big"; B.setAttribute("role", "dialog"); B.setAttribute("aria-modal", "true");
-    B.innerHTML = '<div id="vr-sh"></div><div id="vr-st"></div><div id="vr-cap"></div><button id="vr-x"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l14 14M20 6L6 20"/></svg></button>';
+    B.innerHTML = '<div id="vr-sh"></div><div id="vr-st"></div><div id="vr-cap"></div><button id="vr-bs">'+ARROW+'<span></span></button><button id="vr-x"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l14 14M20 6L6 20"/></svg></button>';
     function $(s){ return VM.querySelector(s) || B.querySelector(s); }
     function $$(s){ return [].slice.call(VM.querySelectorAll(s)); }
     var R0 = document.documentElement, base = book.dir, M = [], By = {}, L = [], V = 0, tab = "1", RR = [], DONE = new Set(), SHT = {}, KEEP = {};
@@ -127,8 +145,24 @@
         R = [].concat.apply([], [k[0]+k[1], k[0]+k[2], k[1]+k[2]].map(function(p){ return By[p] || []; })); t = u.pairs;
         if(!m){ R = R.concat(M.filter(function(x){ return x[0].length === 3 && x[0].split("").filter(function(c){ return k.indexOf(c) >= 0; }).length === 2; })); t = fill(u.like, R.length); }
       }
-      RR = R; $("#vr-mo").textContent = t; $("#vr-h").textContent = t; return k;
+      RR = R; $("#vr-mo").textContent = t; fitRow(); $("#vr-h").textContent = t; return k;
     }
+    // «Сохранить» и список похожих в одном ряду; вместе не помещаются — от «Сохранить» остаётся значок
+    var cur = null, hadSv = false;
+    function fitRow(){
+      var r = $("#vr-row"), s = $("#vr-sv"), o = $("#vr-mo"), w; s.hidden = !cur; r.classList.toggle("two", !!cur); r.classList.remove("sm", "xs"); if(!cur){ hadSv = false; return; }
+      w = r.clientWidth - 24; if(w > 0){ if(s.offsetWidth+o.offsetWidth+10 > w) r.classList.add("sm"); if(s.offsetWidth+o.offsetWidth+10 > w) r.classList.add("xs"); }
+      if(!hadSv) anim(s, {opacity:[0,1]}, {duration:300, easing:"ease"}); hadSv = true;
+    }
+    // картинка для сохранения: светлый знак на тёмном или тёмный на бумаге — как сейчас на экране
+    function keep(m, light){
+      if(!m) return; var w = book.meta.ui[S.lang()].save;
+      saver().then(function(K){ K.sheet({name:"verrien-"+m[0]+"-library.94hours.com.png", alt:U().mono+" "+m[0], light:light, words:w, still:S.calm(), layer:S.layer, build:function(){ return K.build({sheet:hu(m[1]), cols:5, rows:3, k:m[2], light:light}); }}); }).catch(function(){});
+    }
+    function lit_(){ return R0.classList.contains("vr-lt"); }
+    $("#vr-sv").addEventListener("click", function(){ keep(cur, lit_()); });
+    (function(){ var h = holder(function(){ keep(cur, lit_()); }), e = $("#vr-hero"); e.addEventListener("pointerdown", function(x){ if(cur) h.down(x); }); window.addEventListener("pointermove", h.move, {passive:true}); ["pointerup","pointercancel"].forEach(function(n){ window.addEventListener(n, h.off); }); e.addEventListener("contextmenu", function(x){ x.preventDefault(); }); })();
+    setTimeout(function(){ saver().then(function(K){ K.warm(); }, function(){}); }, 1200);
     var io = null;
     function watch(box, list){ var o = new IntersectionObserver(function(E){ E.forEach(function(x){ if(!x.isIntersecting) return; o.unobserve(x.target); var el = x.target, u = el.getAttribute("data-u"); sheet(u).then(function(){ el.style.backgroundImage = "url("+u+")"; requestAnimationFrame(function(){ el.classList.add("ok"); }); }); }); }, {root:box, rootMargin:"900px 0px"}); [].forEach.call(list, function(e){ o.observe(e); }); return o; }
     var listK = "";
@@ -159,7 +193,7 @@
       var k = key(L), l = By[k] || [], m = l[V % Math.max(1, l.length)], H = $("#vr-hs"), id = ++tk, u = U();
       $$("#vr-k button").forEach(function(b){ b.classList.toggle("on", L.indexOf(b.getAttribute("data-c")) >= 0); });
       $("#vr-er").classList.toggle("no", !L.length);
-      near(); name(k, m, l.length);
+      cur = m || null; near(); name(k, m, l.length);
       var src = m ? hu(m[1]) : "", hint = !m ? (k ? fill(u.none, k) : tab === "2" ? u.h2 : u.h1) : "", tag = m ? src+m[2] : S.lang()+hint;
       function show(ready){
         if(id !== tk) return;
@@ -211,8 +245,8 @@
     function card(){ var b = $("#vr-g").children[I]; return b && b.firstElementChild; }
     function put(m){
       C.innerHTML = cap(m);
-      var W = innerWidth, H = innerHeight, w = Math.min(W*.9, 620, H-250), h = w, c = C.offsetHeight, t = Math.max(76, (H-h-20-c)/2-10);
-      St.style.cssText = "left:"+(W-w)/2+"px;top:"+t+"px;width:"+w+"px;height:"+h+"px"; C.style.top = t+h+20+"px";
+      var W = innerWidth, H = innerHeight, w = Math.min(W*.9, 620, H-250), h = w, c = C.offsetHeight, t = Math.max(76, Math.min((H-h-20-c)/2-10, H-h-20-c-16-46-24)), bs = $("#vr-bs");
+      St.style.cssText = "left:"+(W-w)/2+"px;top:"+t+"px;width:"+w+"px;height:"+h+"px"; C.style.top = t+h+20+"px"; bs.style.top = t+h+20+c+16+"px";
       var lo = pu(m[1]), hi = hu(m[1]);
       St.innerHTML = '<span class="s" style="background-image:url('+lo+');'+bp(m[2])+'"></span>';
       var a = St.firstChild;
@@ -238,9 +272,13 @@
     }
     $("#vr-g").addEventListener("click", function(e){ var b = e.target.closest("button"); if(b) open(+b.getAttribute("data-i")); });
     $("#vr-x").addEventListener("click", function(){ close(); });
-    B.addEventListener("pointerdown", function(e){ if(e.target.closest("#vr-x") || busy) return; dn = {x:e.clientX, y:e.clientY, dx:0, dy:0, a:""}; B.setPointerCapture(e.pointerId); });
-    B.addEventListener("pointermove", function(e){ if(!dn) return; dn.dx = e.clientX-dn.x; dn.dy = e.clientY-dn.y; if(!dn.a && Math.hypot(dn.dx, dn.dy) > 9) dn.a = Math.abs(dn.dx) > Math.abs(dn.dy) ? "x" : "y"; if(dn.a === "x") St.style.transform = "translateX("+dn.dx+"px)"; if(dn.a === "y") St.style.transform = "translateY("+(dn.dy > 0 ? dn.dy : dn.dy/4)+"px)"; });
-    function up(){ if(!dn) return; var d = dn; dn = null; if(!d.a) return close(); if(d.a === "x"){ if(Math.abs(d.dx) > 54) step(d.dx < 0 ? 1 : -1, d.dx); else step(1e9, d.dx); } else if(d.dy > 80) close(); else { var t = St.style.transform; St.style.transform = ""; anim(St, {transform:[t, "none"]}, {duration:620, easing:OK}); } }
+    $("#vr-bs").addEventListener("click", function(){ if(I >= 0) keep(RR[I], false); });
+    // удержание в крупном виде: то же окно, обычное нажатие (закрыть) после него не срабатывает
+    var hb = holder(function(){ if(I < 0 || busy || !dn || dn.a) return; dn = null; keep(RR[I], false); });
+    B.addEventListener("contextmenu", function(e){ e.preventDefault(); });
+    B.addEventListener("pointerdown", function(e){ if(e.target.closest("#vr-x,#vr-bs") || busy) return; if(e.target.closest("#vr-st")) hb.down(e); dn = {x:e.clientX, y:e.clientY, dx:0, dy:0, a:""}; B.setPointerCapture(e.pointerId); });
+    B.addEventListener("pointermove", function(e){ hb.move(e); if(!dn) return; dn.dx = e.clientX-dn.x; dn.dy = e.clientY-dn.y; if(!dn.a && Math.hypot(dn.dx, dn.dy) > 9) dn.a = Math.abs(dn.dx) > Math.abs(dn.dy) ? "x" : "y"; if(dn.a === "x") St.style.transform = "translateX("+dn.dx+"px)"; if(dn.a === "y") St.style.transform = "translateY("+(dn.dy > 0 ? dn.dy : dn.dy/4)+"px)"; });
+    function up(){ hb.off(); if(!dn) return; var d = dn; dn = null; if(!d.a) return close(); if(d.a === "x"){ if(Math.abs(d.dx) > 54) step(d.dx < 0 ? 1 : -1, d.dx); else step(1e9, d.dx); } else if(d.dy > 80) close(); else { var t = St.style.transform; St.style.transform = ""; anim(St, {transform:[t, "none"]}, {duration:620, easing:OK}); } }
     B.addEventListener("pointerup", up); B.addEventListener("pointercancel", up);
     B.addEventListener("wheel", function(e){ e.preventDefault(); }, {passive:false});
     B.addEventListener("touchmove", function(e){ e.preventDefault(); }, {passive:false});
@@ -256,7 +294,7 @@
     function pill(){ var b = $(".u .on"), i = $(".u>i"); if(b && b.offsetWidth){ i.style.width = b.offsetWidth+"px"; i.style.transform = "translateX("+b.offsetLeft+"px)"; } }
     $("#vr-th").addEventListener("click", function(){ theme(!R0.classList.contains("vr-lt")); });
     $(".u").addEventListener("click", function(e){ var b = e.target.closest("button"); if(!b || !b.getAttribute("data-t") || b.getAttribute("data-t") === tab) return; tab = b.getAttribute("data-t"); $$(".u [data-t]").forEach(function(x){ x.classList.toggle("on", x === b); }); VM.classList.remove("vr-b1", "vr-b2"); VM.classList.add("vr-b"+tab); pill(); if(tab === "2") wheels(); if(!L.length) draw(); });
-    window.addEventListener("resize", function(){ pill(); if(I >= 0) put(RR[I]); });
+    window.addEventListener("resize", function(){ pill(); fitRow(); if(I >= 0) put(RR[I]); });
 
     // слова на выбранном языке; выбранные буквы, вид и место в списке остаются
     var lang = "";
@@ -264,7 +302,7 @@
       var u = U(); if(lang === S.lang()) return; lang = S.lang();
       $("#vr-dock").setAttribute("aria-label", u.pick); $("#vr-bk").textContent = u.toLetters; B.setAttribute("aria-label", u.big);
       $(".u [data-t='1']").textContent = u.letters; $(".u [data-t='2']").textContent = u.drums;
-      $("#vr-er").setAttribute("aria-label", u.erase); $("#vr-x").setAttribute("aria-label", u.close);
+      $("#vr-er").setAttribute("aria-label", u.erase); $("#vr-x").setAttribute("aria-label", u.close); [$("#vr-sv"), $("#vr-bs")].forEach(function(b){ b.querySelector("span").textContent = book.meta.ui[S.lang()].save.btn; });
       $("#vr-th").setAttribute("aria-label", R0.classList.contains("vr-lt") ? u.dark : u.paper);
       D.forEach(function(d, i){ d.setAttribute("aria-label", u.letter+" "+(i+1)); d.firstChild.setAttribute("aria-label", u.empty); });
       $$(".q .p").forEach(function(b){ b.setAttribute("aria-label", u.add); });
@@ -290,9 +328,9 @@
       g.textContent = ""; g.appendChild(VM); hush(200);
       if(c){ was.appendChild(c.el); c.set(); }
       D.forEach(function(d, i){ d.scrollTo({top:s[i] || keepS[i] || 0, behavior:"instant"}); bend(d); });
-      $("#vr-li .sc").scrollTop = l; pill();
+      $("#vr-li .sc").scrollTop = l; pill(); fitRow();
     }
-    if(document.fonts) document.fonts.ready.then(pill);
+    if(document.fonts) document.fonts.ready.then(function(){ pill(); fitRow(); });
     return MONO = {sit:sit, words:words, busy:function(){ return hot || I >= 0; }, has:function(el){ return el.contains(VM); }, leave:function(){ close(true); }};
   }
 
@@ -305,7 +343,7 @@
   function expl(it){ var L = S.lang(); return !it.motto_ru ? "" : L === "ru" ? tie(it.motto_ru) : L === "en" ? it.motto_en || "" : it.motto_fr || ""; }
 
   function data(book, href){
-    var u = U(), L = S.lang(), M = book.meta;
+    var u = U(), L = S.lang(), M = book.meta, K = M.ui[L] || M.ui.ru;
     function row(it){
       var x = {id:it.id, href:href(it.id), title:title(it), motto:"", text:""};
       x.alt = x.title;
@@ -322,7 +360,9 @@
     });
     var A = part(book, "a"), G = part(book, "g");
     return {navLabel:u.nav, rowLabel:u.themes, viewsLabel:u.viewsLabel, views:u.views, q:L === "en" ? ["“","”"] : ["«","»"], next:u.next, pre:"",
-      tabs:[{id:"", href:href(""), label:u.tabs[0], nofin:1, norow:1, cls:"vr vr-m", groups:[{name:u.tabs[0], bare:true, html:'<div class="vr-mg"></div>'}]}].concat(themes, [
+      tabs:[{id:"", href:href(""), label:K.tab, cls:"ic-cam ic-sym ic-cam-book vr vr-kn", frame:5,
+          groups:K.BOOK.map(function(g, i){ return {name:tieH(g.n), title:tieH(g.t), bare:!i, html:tieH(g.h).replace(/\{base\}/g, esc(book.dir))}; })},
+        {id:"m", href:href("m"), label:u.tabs[0], nofin:1, norow:1, cls:"vr vr-m", groups:[{name:u.tabs[0], bare:true, html:'<div class="vr-mg"></div>'}]}].concat(themes, [
         {id:"a", href:href("a"), label:u.tabs[2], title:u.tabs[2], lead:plural(L, A.length, u.leadA), cls:"ic-cam vr vr-a",
           groups:M.agroups.map(function(n, g){ return {name:n[L] || n.ru, items:A.filter(function(x){ return x.g === g; }).map(row)}; })},
         {id:"g", href:href("g"), label:u.tabs[3], title:u.tabs[3], lead:plural(L, G.length, u.leadG), norow:1, view:"list", cls:"ic-cam vr vr-g",
@@ -344,7 +384,7 @@
     init:function(site){ S = site; },
     tab:tabOf, part:part, data:data, fit:fit, article:article, mono:mono,
     has:function(){ return !!MONO; },
-    menu:function(){ var u = U(); return {label:u.pager, prev:u.prev, next:u.nxt, home:u.back}; },
-    isTab:function(t){ return /^(e[1-9]?|a|g)$/.test(t); }
+    menu:function(fromBook){ var u = U(); return {label:u.pager, prev:u.prev, next:u.nxt, home:fromBook ? u.toBook : u.back}; },
+    isTab:function(t){ return /^(m|e[1-9]?|a|g)$/.test(t); }
   };
 })();

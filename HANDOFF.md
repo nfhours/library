@@ -881,6 +881,7 @@ e9c36a9|2026-10-25|Fix cartb20 page: 417 -> 378
 
 Открыт для всех 2027-01-01 по решению владельца. К «Мотивам» не подключён. Финальный прогон: `_docs/verrien-proverka.md`, решения владельца внесены в v328.
 
+- **v335, «Книга» и «Сохранить»:** первая вкладка — «Книга», тексты дословно из `tools/verrien_kniga.json` (сборка кладёт их в `book.json` → `ui`, картинки в `kniga/`); неразрывные пробелы ставит код (`tieH` в `verrien.js`), в данных их нет. Сохранение монограммы картинкой 1600×2000 — отдельный модуль `sohranit.js` + `sohranit.css` (`window.Kartinka`): картинка собирается в Worker (запасной путь — на странице), подпись рисует отдельная функция `sign`, слабые линии усиливаются, чтобы не рвались. Подключён только Веррьен. Окно пишет запись в истории (`svLayer` в `app.js`), поэтому «назад» закрывает его. В `listy.js` подложка вкладки меряется в долях точки. Проверка: `check_verrien_kniga.js` (`PART=ways|size`). Отчёт: `_review/verrien-kniga/otchet.md`.
 - **v330:** `tie()` снова ставит неразрывный пробел (записан как `\u00a0`, знаком не набирать); слова, которые не влезают в строку списка или плитки целиком, переносятся по слогам (`soft`, `hyph`, `fit` в `verrien.js`, в данных переносов нет). Крючок движка `C.fit(страница)` зовётся после смены вида и ширины; у других книг его нет.
 
 - **v328, находки последней проверки:** `tools/verrien_nahodki.py` берёт решения владельца (`komplekt/popravki/reshenie.json`) и заново собирает `podacha/entries.json` и `tools/verrien_en.json` от прежних данных; журнал `komplekt/popravki/vneseno.json`. Аллегорий 248, вещей 1227. Опечатки книги, оставленные исправленными: `_docs/verrien-opechatki.md`. Пересобранные картинки получают номер в `imgV`/`thumbV` (`IMGV` в `tools/build_verrien.py`; `thumbV` у Веррьена по вещам, у Камерария одно число). Откат: `backup-before-verrien-nahodki`.
@@ -888,6 +889,6 @@ e9c36a9|2026-10-25|Fix cartb20 page: 417 -> 378
 
 - Комплект: `~/Projects/knigi-novye/verrien/komplekt/` (одобренная проба в `podacha/proba/`). Данные: репозиторий `nfhours/verrien`, локально `~/Projects/verrien`, сборка `python3 tools/build_verrien.py`. Английский перевод: `tools/verrien_en.json`.
 - Код: `verrien.js` (экран монограмм, настройки книги, слова), `verrien.css` (всё под `html.vr-on`), в `app.js` — `isVer`, `verKl`, `verArticle`, `verOld`, `klLib`. Движок: `fam`, `subs`, `solo`, `norow`, `nofin`, `host.pane`, `host.seat` (`_docs/shablon-knigi.md`).
-- Адреса: `#/verrien` монограммы, `/e` и `/e1`…`/e6` темы, `/a`, `/g`, статья `/{id}`. Старые адреса ведут на ближайшее новое (`oldPlates` в `book.json`).
+- Адреса (с v335): `#/verrien` страница «Книга», `/m` монограммы, `/e` и `/e1`…`/e6` темы, `/a`, `/g`, статья `/{id}`. Старые адреса ведут на ближайшее новое (`oldPlates` в `book.json`).
 - 46 французских названий эмблем в данных обрываются на полуслове (как и в прежней книге): список в `_review/verrien/otchet.md`. Исправлять по скану на финальном прогоне.
 - Проверка: `tools/playwright-check/check_verrien.js`. Отчёт: `_review/verrien/`. Откат: `backup-before-verrien-listy` (CLAUDE.md).

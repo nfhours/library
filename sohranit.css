@@ -1,0 +1,28 @@
+/* Окно «Сохранить картинку» (sohranit.js). Двигаются только transform и opacity; кривая та же, что у списка похожих на экране монограмм */
+.ic-kp{position:fixed;z-index:60;inset:0;visibility:hidden;pointer-events:none;touch-action:none;transition:visibility 0s .5s;font:22px/1.2 "EB Garamond",Georgia,serif;color:#f0e9da;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.ic-kp *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+.ic-kp.ic-kp-on{visibility:visible;pointer-events:auto;transition-delay:0s}
+.ic-kp-sh{position:absolute;inset:-60px 0;background:#0d0b08;opacity:0;transition:opacity .34s ease}
+.ic-kp-on .ic-kp-sh{opacity:.62}
+.ic-kp-pn{--iw:min(100vw - 70px,(100vh - 210px)*.8,400px);--iw:min(100vw - 70px,(100svh - 210px)*.8,400px);position:absolute;left:0;right:0;bottom:0;max-width:480px;margin:0 auto;padding:0 20px calc(26px + env(safe-area-inset-bottom));border-radius:28px 28px 0 0;background:#2c241d;transform:translateY(102%);transition:transform .34s cubic-bezier(.35,.7,.25,1);will-change:transform}
+.ic-kp-on .ic-kp-pn{transform:none;transition:transform .5s cubic-bezier(.3,.75,.2,1)}
+.ic-kp-pn::after{content:"";position:absolute;left:0;right:0;top:100%;height:120px;margin-top:-1px;background:#2c241d}
+.ic-kp button{display:flex;align-items:center;justify-content:center;width:100%;margin:0;padding:0;border:0;background:none;font:inherit;color:inherit;cursor:pointer;touch-action:none}
+.ic-kp .ic-kp-gr{height:35px;padding-bottom:6px}
+.ic-kp-gr i{display:block;width:44px;height:5px;border-radius:3px;background:#6f6552}
+.ic-kp-im{position:relative;width:var(--iw);aspect-ratio:4/5;margin:0 auto 24px;border-radius:10px;overflow:hidden;background:#1b1712;box-shadow:0 6px 26px #00000059}
+.ic-kp-im.ic-kp-lt{background:#dedbd1}
+.ic-kp-im img{display:block;width:100%;height:100%;opacity:0;transition:opacity .22s ease;-webkit-user-drag:none;pointer-events:none}
+.ic-kp-im img.ic-kp-ok{opacity:1}
+.ic-kp .ic-kp-go{position:relative;gap:14px;min-height:54px;padding:4px 14px;border-radius:16px;background:#f0e9da;color:#1b1712;text-align:center;touch-action:manipulation;transition:transform .4s cubic-bezier(.3,1.2,.4,1)}
+.ic-kp .ic-kp-go:active{transform:scale(.97);transition-duration:.12s}
+.ic-kp-go svg{flex:none}
+.ic-kp-go.ic-kp-bad{font-size:20px}
+.ic-kp-go.ic-kp-bad svg{display:none}
+.ic-kp button:focus{outline:none}
+.vr-kb .ic-kp button:focus-visible{outline:2px solid #d3cbb9;outline-offset:3px}
+.vr-kb .ic-kp .ic-kp-gr:focus-visible{outline-offset:-6px;border-radius:14px}
+@media (max-height:500px){.ic-kp-pn{--iw:min(100vw - 70px,(100svh - 132px)*.8)}.ic-kp .ic-kp-gr{height:24px}.ic-kp-im{margin-bottom:12px}.ic-kp .ic-kp-go{min-height:46px}.ic-kp-pn{padding-bottom:calc(12px + env(safe-area-inset-bottom))}}
+/* «меньше движения»: только проявление */
+.ic-kp.ic-kp-st .ic-kp-pn{transform:none;opacity:0;transition:opacity .25s ease}
+.ic-kp.ic-kp-st.ic-kp-on .ic-kp-pn{opacity:1}

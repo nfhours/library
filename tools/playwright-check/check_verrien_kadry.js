@@ -6,7 +6,7 @@ const BASE = process.env.BASE || 'http://localhost:8977/';
   const b = await pw.webkit.launch();
   const p = await (await b.newContext({ viewport: { width: 390, height: 664 }, hasTouch: true })).newPage();
   const errs = []; p.on('pageerror', e => errs.push(e.message));
-  await p.goto(BASE + '?lang=ru#/verrien'); await p.waitForSelector('#vr-k button'); await p.waitForTimeout(2500);
+  await p.goto(BASE + '?lang=ru#/verrien/m'); await p.waitForSelector('#vr-k button'); await p.waitForTimeout(2500);
   let bad = 0;
   const frames = async (name, sel, min) => {
     const n = await p.evaluate(sel => new Promise(done => {
@@ -61,21 +61,22 @@ const BASE = process.env.BASE || 'http://localhost:8977/';
     await p.waitForTimeout(250);
   };
   const T = x => `.ic-booktabs a[href="#/verrien${x}"]`;
-  await p.click(T('')); await p.waitForTimeout(1200);
+  await p.click(T('/m')); await p.waitForTimeout(1200);
   if(!await p.evaluate(() => document.querySelector('#vr-k .on'))) await p.click('#vr-k [data-c="A"]');
   await p.waitForTimeout(700);
-  for (const [n, x] of [['эмблемы', '/e'], ['аллегории', '/a'], ['гербы', '/g']]) {
-    await empty('монограммы -> ' + n, T(x)); await empty(n + ' -> монограммы', T(''));
+  for (const [n, x] of [['книга', ''], ['эмблемы', '/e'], ['аллегории', '/a'], ['гербы', '/g']]) {
+    await empty('монограммы -> ' + n, T(x)); await empty(n + ' -> монограммы', T('/m'));
   }
   await p.click(T('/e')); await p.waitForTimeout(1000); await p.click('#iconologie > .ic-kl .ic-kl-row'); await p.waitForTimeout(1200);
-  await empty('статья -> монограммы', T(''));
+  await empty('статья -> монограммы', T('/m'));
   await empty('монограммы -> эмблемы', T('/e')); await empty('«назад» к монограммам', 'back');
+  await p.click(T('')); await p.waitForTimeout(1000); await empty('книга: «назад» к монограммам', 'back'); await p.click(T('')); await p.waitForTimeout(900); await p.click('#iconologie > .ic-kl a.vr-k1'); await p.waitForTimeout(1100); await empty('монограммы: «назад» к книге', 'back'); await p.click(T('/m')); await p.waitForTimeout(1100);
   // «Стереть»: круг с подсказкой, возврат к нему
   await p.evaluate(() => { while (document.querySelector('#vr-k .on')) document.querySelector('#vr-er').click(); }); await p.waitForTimeout(600);
-  await empty('монограммы без букв -> гербы', T('/g')); await empty('гербы -> монограммы без букв', T(''));
+  await empty('монограммы без букв -> гербы', T('/g')); await empty('гербы -> монограммы без букв', T('/m'));
   // барабаны и место в списке похожих живут при переходе
   await p.click('#vr-k [data-c="M"]'); await p.click('.u [data-t="2"]'); await p.waitForTimeout(700);
-  await empty('барабаны -> эмблемы', T('/e')); await empty('эмблемы -> барабаны', T(''));
+  await empty('барабаны -> эмблемы', T('/e')); await empty('эмблемы -> барабаны', T('/m'));
   const d = await p.evaluate(() => [...document.querySelectorAll('#iconologie .d')].map(e => Math.round(e.scrollTop/58)).join());
   if (d !== '12,0,0') { bad++; console.log('БАРАБАНЫ сбились', d); } else console.log('ok   барабаны на месте');
   // первое нажатие сразу после посадки листа не теряется
@@ -83,7 +84,7 @@ const BASE = process.env.BASE || 'http://localhost:8977/';
   const lost = await p.evaluate(sel => new Promise(done => { document.querySelector(sel).click(); (function w(){
     const v = document.querySelector('#iconologie > .ic-kl.vr-m #vr-vm'); if (!v) return requestAnimationFrame(w);
     const b = v.querySelector('#vr-k [data-c="S"]'), r = b.getBoundingClientRect(), t = document.elementFromPoint(r.left+r.width/2, r.top+r.height/2);
-    if (t) t.dispatchEvent(new MouseEvent('click', {bubbles:true})); setTimeout(() => done(b.classList.contains('on') ? '' : 'попало в ' + (t && (t.id || t.className))), 500); })(); }), T(''));
+    if (t) t.dispatchEvent(new MouseEvent('click', {bubbles:true})); setTimeout(() => done(b.classList.contains('on') ? '' : 'попало в ' + (t && (t.id || t.className))), 500); })(); }), T('/m'));
   if (lost) { bad++; console.log('НАЖАТИЕ потеряно:', lost); } else console.log('ok   нажатие сразу после посадки листа принято');
   console.log('провалов:', bad, 'ошибок страницы:', errs.length, errs.join('; '));
   await b.close(); process.exit(bad || errs.length ? 1 : 0);
