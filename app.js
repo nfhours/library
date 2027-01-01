@@ -9,7 +9,7 @@
   // у iOS Safari он относится к записи истории, и новая запись снова «auto».
   function ensureManual(){ try{ if(history.scrollRestoration !== "manual") history.scrollRestoration = "manual"; }catch(e){} }
   ensureManual();
-  var APP_VER = "332";
+  var APP_VER = "333";
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*$/, "") : "./";
   var root = document.getElementById("iconologie");
@@ -4934,7 +4934,8 @@
   }
   // что стоит ниже e и попадёт на экран, пока оно ездит на h: сетка — карточками, остальное — блоками
   function belowOf(e, h){
-    var o = [], top = window.innerHeight + h; function add(x){ var r = x.getBoundingClientRect(); if(r.top < top && r.bottom > -h && r.height) o.push(x); }
+    var o = [], top = Math.max(window.innerHeight, screen.height) + h;   // innerHeight в Safari не считает место под своей нижней панелью, а там карточки уже видны
+    function add(x){ var r = x.getBoundingClientRect(); if(r.top < top && r.bottom > -h && r.height) o.push(x); }
     while((e = e.nextElementSibling)){ var g = e.querySelector(".ic-mot-grid,.ic-mot-hold"); if(g) [].forEach.call(g.children, add); else if(e.children.length > 1 && !e.classList.contains("ic-mot-kidsbox")) [].forEach.call(e.children, add); else add(e); }
     return o;
   }
@@ -5288,7 +5289,21 @@
         q.onfinish = function(){ if(e.softQ === q && e.parentNode){ e.parentNode.removeChild(e); tabsEl.classList.remove("ic-plt-on"); } };
         tabText(a, b, 0);
       }
-      softLocal(function(){ if(motUi.cat === c){ fill(true); window.scrollTo(0, 0); } });
+      melt();
+    }
+    // прежний раздел тает поверх проступающего нового: пустой бумаги между ними нет
+    function melt(){
+      var r = body.getBoundingClientRect(), y = body.firstElementChild ? body.firstElementChild.getBoundingClientRect().top : r.top, o = document.createElement("div"), kept = body.querySelector(".ic-mot-bk"), q = pane.querySelector(".ic-mot-old"), p, a;
+      if(q) q.parentNode.removeChild(q); body.getAnimations().forEach(function(x){ x.cancel(); });
+      o.className = "ic-mot-old"; o.setAttribute("aria-hidden", "true"); o.inert = true;
+      if(kept) kept.parentNode.replaceChild(kept.cloneNode(true), kept);
+      while(body.firstChild) o.appendChild(body.firstChild); if(kept) body.appendChild(kept);
+      fill(true); window.scrollTo(0, 0);
+      pane.appendChild(o); p = (o.offsetParent || document.documentElement).getBoundingClientRect();
+      o.style.cssText = "top:"+(r.top - p.top)+"px;left:"+(r.left - p.left)+"px;width:"+r.width+"px;height:"+(Math.max(window.innerHeight, screen.height) - r.top)+"px";
+      if(o.firstElementChild) o.style.top = (r.top - p.top + y - o.firstElementChild.getBoundingClientRect().top)+"px";   // отступ первого блока в слое не схлопывается
+      body.animate([{opacity:0},{opacity:1}], {duration:300, easing:"ease"});
+      a = o.animate([{opacity:1},{opacity:0}], {duration:220, easing:"ease", fill:"forwards"}); a.onfinish = function(){ if(o.parentNode) o.parentNode.removeChild(o); };
     }
     function pickCat(c){ if(!calmStill()){ softCat(c); return; } motUi.cat = c; smooth = true; fill(); smooth = false; window.scrollTo(0,0); }
     tabsEl.addEventListener("scroll", maskSync, {passive:true});
@@ -5358,7 +5373,7 @@
     }
     // сетка появляется: карточки поднимаются на место; если их места уже стояли пустыми, проступают только гравюры и подписи
     function rise(quiet){
-      if(calmStill() || fly) return; var h = window.innerHeight, k = 0;
+      if(calmStill() || fly) return; var h = Math.max(window.innerHeight, screen.height), k = 0;
       [].some.call(gridBox.querySelectorAll("li"), function(li){
         var r = li.getBoundingClientRect(); if(r.top > h) return true; if(r.bottom < 0) return false;
         if(quiet){ [".ic-gal-img img",".ic-gal-cap"].forEach(function(q){ var x = li.querySelector(q); if(x) x.animate([{opacity:0},{opacity:1}], {duration:260, easing:"ease"}); }); return false; }
@@ -5366,8 +5381,11 @@
       });
     }
     MOT_CUR = cur.param;
-    motMountBooks(root.querySelector(".ic-mot-bkhost"), cur, p.mid, function(){   // выбор книг: сетка и числа пересчитываются на месте, поле остаётся раскрытым
+    motMountBooks(root.querySelector(".ic-mot-bkhost"), cur, p.mid, function(){   // выбор книг: сетка и числа пересчитываются на месте, поле остаётся раскрытым и на том же месте экрана, сколько бы меток над ним ни стало
+      var bk = root.querySelector(".ic-mot-bkhost"), y = bk.getBoundingClientRect().top, open_ = kidsBox.querySelector(".ic-mot-open"), m, k;
       paint(!motG);
+      if(open_ && (k = kidsBox.querySelector(".ic-mot-kids"))){ k.classList.add("ic-mot-open"); if((m = k.querySelector(".ic-mot-more"))) k.removeChild(m); }
+      y = bk.getBoundingClientRect().top - y; if(Math.abs(y) > .5) window.scrollBy(0, y);
     });
     // назад — в каталог на тот же раздел и место прокрутки (если пришли из каталога — шаг истории назад)
     root.querySelector(".ic-mot-back").addEventListener("click", function(){

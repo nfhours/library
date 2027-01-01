@@ -2004,6 +2004,11 @@ html.ic-hs-lock{overflow:hidden !important}
 .ic .ic-bk-mv .ic-mot-bookbtn{position:relative;z-index:1;width:calc(100% + 2px);height:45px;margin:-1px -1px 0;padding:1px 15px 0;background:var(--sheet);border-radius:10px 10px 0 0;box-shadow:inset 0 0 0 1px rgba(28,24,19,.22)}
 /* переход «сетка мотива, статья»: прежняя страница в слое поверх, гравюра летит (app.js, motFly) */
 .ic-fly-old{position:fixed;z-index:11;left:0;top:0;width:100vw;height:100vh;height:100lvh;overflow:hidden;pointer-events:none;will-change:opacity;background:url(img/foxing_n.png) 220px 140px/1400px repeat,url(img/paper_n.jpg) 0 0/1024px repeat,#ddd8ce}
+/* нажать можно на 44 точках, вид прежний */
+.ic .ic-mot-rwrap .ic-rbar .ic-mot-tabs{height:46px;margin:-5px 0;align-self:center}
+.ic-rbar .ic-mot-bar .ic-mot-tab::after,.ic .ic-mot-cap a::after{content:"";position:absolute;left:0;right:0;top:-4px;bottom:-4px}
+.ic-rbar .ic-mot-bar .ic-mot-loupe::after,.ic-rbar .ic-mot-bar .ic-mot-back::after{left:-2px;right:-2px}
+.ic-mot-old{position:absolute;overflow:hidden;pointer-events:none}
 .ic-fly-old *{animation:none!important;transition:none!important}
 .ic-fly-pic{position:fixed;z-index:12;pointer-events:none;transform-origin:0 0;will-change:transform}
 .ic-fly-pic img{display:block;width:100%;height:100%}

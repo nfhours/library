@@ -13,6 +13,8 @@
 - Задание: `~/Projects/knigi-novye/motivy-2/PROMT.md`. Отчёт, замеры, видео: `_review/motivy-2/`. Откат: CLAUDE.md, `backup-before-motivy-2`.
 - Сетка строится по `books/_motifs/setka.json`; пересборка — `tools/build_motif_grid.py` (`_docs/shablon-knigi.md`, «Подключить книгу»).
 - Движение: `ICPr` (app.js), подхват листа (`grab`, `hold` в listy.js), полёт из сетки (`motFly` в app.js). Описание — в шаблоне книги.
+- Каталог: прежний раздел тает поверх нового (`melt`), пустой бумаги между ними нет. Выбор книг у мотива держит поле на месте экрана. Высоту видимого брать как `Math.max(innerHeight, screen.height)`: innerHeight в Safari не считает место под нижней панелью.
+- Симулятор: точки касания чаще 16 мс XCTest проигрывает мгновенно (свайп без движения); пульт — `_review/motivy-2/sim`.
 
 ## «Мотивы»: Камерарий и «Символы и эмблемы» (v324, 30.12.2026)
 
