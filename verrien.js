@@ -377,7 +377,7 @@
     return {t:tabOf(it), html:(o.top || "")+
       '<span class="ic-cam-pic ic-cam-hw'+(g ? " vr-hg" : "")+(o.ready ? " ic-cam-ok" : o.thumb ? " ic-cam-th" : "")+'"'+(o.thumb ? ' style="background-image:url(\''+esc(o.thumb)+'\')"' : "")+'><img class="ic-cam-hero" src="'+esc(o.src)+'" width="900" height="'+(g ? Math.round(900/it.ratio) : 900)+'" alt="'+esc(name)+'" decoding="sync"></span>'+
       '<h1 data-anchor="h"'+(name.length > 58 ? ' class="vr-l"' : "")+'>'+esc(name)+'</h1>'+(motto ? '<div class="ic-cam-motto" data-anchor="d">'+motto+'</div>' : "")+
-      '<p class="vr-st">'+u.page+" "+esc(it.page)+'</p>'};
+      '<p class="vr-st">'+u.page+" "+esc(it.page)+'</p>'+(o.more || "")};
   }
 
   window.Verrien = {

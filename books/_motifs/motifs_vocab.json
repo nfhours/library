@@ -53,19 +53,21 @@
    "children": [
     "arrow",
     "axe",
+    "battering-ram",
+    "bomb",
     "bow",
+    "caltrop",
+    "cannon",
     "club",
+    "crossbow",
     "dagger",
     "javelin",
+    "mace",
     "musket",
     "pike",
-    "spear",
-    "sword",
-    "cannon",
-    "bomb",
     "sling",
-    "battering-ram",
-    "caltrop"
+    "spear",
+    "sword"
    ]
   },
   {
@@ -85,10 +87,12 @@
    "category": "животное",
    "parent": null,
    "children": [
+    "bird-of-paradise",
     "chick",
     "crane",
     "crow",
     "dove",
+    "duck",
     "eagle",
     "falcon",
     "hen",
@@ -105,13 +109,14 @@
     "raven",
     "rooster",
     "sparrow",
+    "starling",
     "stork",
     "swallow",
     "swan",
+    "turkey",
     "turtledove",
     "vulture",
-    "wren",
-    "turkey"
+    "wren"
    ]
   },
   {
@@ -147,13 +152,17 @@
    "children": [
     "bean-flower",
     "bouquet",
+    "crown-imperial",
     "heliotrope",
     "lily",
     "narcissus",
+    "pansy",
     "poppy",
     "rose",
     "sunflower",
-    "tulip"
+    "tuberose",
+    "tulip",
+    "violet"
    ]
   },
   {
@@ -164,6 +173,7 @@
    "category": "предмет",
    "parent": null,
    "children": [
+    "bagpipe",
     "cornett",
     "flute",
     "harp",
@@ -186,6 +196,7 @@
    "parent": null,
    "children": [
     "cuirass",
+    "gauntlet",
     "helmet"
    ]
   },
@@ -454,12 +465,13 @@
    "parent": null,
    "children": [
     "apple",
+    "chestnut",
     "golden-apple",
     "grapes",
+    "melon",
     "peach",
     "pomegranate",
-    "quince",
-    "melon"
+    "quince"
    ]
   },
   {
@@ -502,7 +514,12 @@
    "category": "предмет",
    "parent": null,
    "children": [
+    "alembic",
+    "bucket",
+    "crucible",
     "fire-vessel",
+    "flowerpot",
+    "pot",
     "urn"
    ]
   },
@@ -543,7 +560,8 @@
    "children": [
     "pebble",
     "touchstone",
-    "triangular-stone"
+    "triangular-stone",
+    "whetstone"
    ]
   },
   {
@@ -777,6 +795,7 @@
    "parent": null,
    "children": [
     "coulter",
+    "harrow",
     "hoe",
     "plowshare",
     "pruning-hook",
@@ -922,11 +941,19 @@
    "category": "растение",
    "parent": null,
    "children": [
-    "elm",
-    "oak",
-    "sapling",
+    "apple-tree",
+    "chestnut-tree",
     "cypress-tree",
+    "dead-tree",
+    "elm",
+    "fig-tree",
+    "lemon-tree",
+    "mulberry-tree",
+    "oak",
+    "orange-tree",
     "pine-tree",
+    "sapling",
+    "tree-stump",
     "willow-tree"
    ]
   },
@@ -3938,7 +3965,9 @@
    "fr": "statue",
    "category": "предмет",
    "parent": null,
-   "children": []
+   "children": [
+    "bust"
+   ]
   },
   {
    "id": "stick",
@@ -5904,6 +5933,7 @@
    "category": "место и постройка",
    "parent": null,
    "children": [
+    "amphitheatre",
     "church"
    ],
    "syn": {
@@ -8791,6 +8821,582 @@
    "en": "Atlas",
    "fr": "Atlas",
    "category": "персонаж",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "lion-skin",
+   "ru": "львиная шкура",
+   "en": "lion skin",
+   "fr": "peau de lion",
+   "category": "предмет",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "amphitheatre",
+   "ru": "амфитеатр",
+   "en": "amphitheatre",
+   "fr": "amphithéâtre",
+   "category": "место и постройка",
+   "parent": "building",
+   "children": []
+  },
+  {
+   "id": "bone",
+   "ru": "кость",
+   "en": "bone",
+   "fr": "os",
+   "category": "предмет",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "thistle",
+   "ru": "чертополох",
+   "en": "thistle",
+   "fr": "chardon",
+   "category": "растение",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "civet",
+   "ru": "циветта",
+   "en": "civet",
+   "fr": "civette",
+   "category": "животное",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "chestnut",
+   "ru": "каштан",
+   "en": "chestnut",
+   "fr": "châtaigne",
+   "category": "растение",
+   "parent": "fruit",
+   "children": []
+  },
+  {
+   "id": "falcon-hood",
+   "ru": "клобучок",
+   "en": "falcon hood",
+   "fr": "chaperon",
+   "category": "предмет",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "falcon-perch",
+   "ru": "присада",
+   "en": "falcon perch",
+   "fr": "perche de fauconnerie",
+   "category": "предмет",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "duck",
+   "ru": "утка",
+   "en": "duck",
+   "fr": "canard",
+   "category": "животное",
+   "parent": "bird",
+   "children": []
+  },
+  {
+   "id": "dead-tree",
+   "ru": "сухое дерево",
+   "en": "dead tree",
+   "fr": "arbre mort",
+   "category": "растение",
+   "parent": "tree",
+   "children": []
+  },
+  {
+   "id": "starling",
+   "ru": "скворец",
+   "en": "starling",
+   "fr": "étourneau",
+   "category": "животное",
+   "parent": "bird",
+   "children": []
+  },
+  {
+   "id": "horseshoe",
+   "ru": "подкова",
+   "en": "horseshoe",
+   "fr": "fer à cheval",
+   "category": "предмет",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "ostrich-feather",
+   "ru": "страусовое перо",
+   "en": "ostrich feather",
+   "fr": "plume d'autruche",
+   "category": "предмет",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "bird-of-paradise",
+   "ru": "райская птица",
+   "en": "bird of paradise",
+   "fr": "oiseau de paradis",
+   "category": "животное",
+   "parent": "bird",
+   "children": []
+  },
+  {
+   "id": "ant",
+   "ru": "муравей",
+   "en": "ant",
+   "fr": "fourmi",
+   "category": "животное",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "caterpillar",
+   "ru": "гусеница",
+   "en": "caterpillar",
+   "fr": "chenille",
+   "category": "животное",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "mistletoe",
+   "ru": "омела",
+   "en": "mistletoe",
+   "fr": "gui",
+   "category": "растение",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "garlic",
+   "ru": "чеснок",
+   "en": "garlic",
+   "fr": "ail",
+   "category": "растение",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "fig-tree",
+   "ru": "смоковница",
+   "en": "fig tree",
+   "fr": "figuier",
+   "category": "растение",
+   "parent": "tree",
+   "children": []
+  },
+  {
+   "id": "apple-tree",
+   "ru": "яблоня",
+   "en": "apple tree",
+   "fr": "pommier",
+   "category": "растение",
+   "parent": "tree",
+   "children": []
+  },
+  {
+   "id": "mulberry-tree",
+   "ru": "шелковица",
+   "en": "mulberry tree",
+   "fr": "mûrier",
+   "category": "растение",
+   "parent": "tree",
+   "children": []
+  },
+  {
+   "id": "chestnut-tree",
+   "ru": "каштановое дерево",
+   "en": "chestnut tree",
+   "fr": "châtaignier",
+   "category": "растение",
+   "parent": "tree",
+   "children": []
+  },
+  {
+   "id": "orange-tree",
+   "ru": "апельсиновое дерево",
+   "en": "orange tree",
+   "fr": "oranger",
+   "category": "растение",
+   "parent": "tree",
+   "children": []
+  },
+  {
+   "id": "lemon-tree",
+   "ru": "лимонное дерево",
+   "en": "lemon tree",
+   "fr": "citronnier",
+   "category": "растение",
+   "parent": "tree",
+   "children": []
+  },
+  {
+   "id": "rue",
+   "ru": "рута",
+   "en": "rue",
+   "fr": "rue",
+   "category": "растение",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "flowerpot",
+   "ru": "цветочный горшок",
+   "en": "flowerpot",
+   "fr": "pot de fleurs",
+   "category": "предмет",
+   "parent": "vessel",
+   "children": []
+  },
+  {
+   "id": "crown-imperial",
+   "ru": "императорский рябчик",
+   "en": "crown imperial",
+   "fr": "couronne impériale",
+   "category": "растение",
+   "parent": "flower",
+   "children": []
+  },
+  {
+   "id": "violet",
+   "ru": "фиалка",
+   "en": "violet",
+   "fr": "violette",
+   "category": "растение",
+   "parent": "flower",
+   "children": []
+  },
+  {
+   "id": "pansy",
+   "ru": "анютины глазки",
+   "en": "pansy",
+   "fr": "pensée",
+   "category": "растение",
+   "parent": "flower",
+   "children": []
+  },
+  {
+   "id": "tree-stump",
+   "ru": "обрубленный ствол",
+   "en": "tree stump",
+   "fr": "tronc coupé",
+   "category": "растение",
+   "parent": "tree",
+   "children": []
+  },
+  {
+   "id": "graft",
+   "ru": "прививка",
+   "en": "graft",
+   "fr": "greffe",
+   "category": "растение",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "holly",
+   "ru": "падуб",
+   "en": "holly",
+   "fr": "houx",
+   "category": "растение",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "monogram",
+   "ru": "вензель",
+   "en": "monogram",
+   "fr": "chiffre",
+   "category": "предмет",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "onion",
+   "ru": "луковица",
+   "en": "onion",
+   "fr": "oignon",
+   "category": "растение",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "firebrand",
+   "ru": "головня",
+   "en": "firebrand",
+   "fr": "tison",
+   "category": "предмет",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "firework-rocket",
+   "ru": "ракета",
+   "en": "rocket",
+   "fr": "fusée",
+   "category": "предмет",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "cushion",
+   "ru": "подушка",
+   "en": "cushion",
+   "fr": "coussin",
+   "category": "предмет",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "flea",
+   "ru": "блоха",
+   "en": "flea",
+   "fr": "puce",
+   "category": "животное",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "crossbow",
+   "ru": "арбалет",
+   "en": "crossbow",
+   "fr": "arbalète",
+   "category": "оружие",
+   "parent": "weapon",
+   "children": []
+  },
+  {
+   "id": "gauntlet",
+   "ru": "латная рукавица",
+   "en": "gauntlet",
+   "fr": "gantelet",
+   "category": "оружие",
+   "parent": "armor",
+   "children": []
+  },
+  {
+   "id": "mace",
+   "ru": "булава",
+   "en": "mace",
+   "fr": "masse",
+   "category": "оружие",
+   "parent": "weapon",
+   "children": []
+  },
+  {
+   "id": "lodestone",
+   "ru": "магнит",
+   "en": "lodestone",
+   "fr": "aimant",
+   "category": "предмет",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "thermometer",
+   "ru": "термометр",
+   "en": "thermometer",
+   "fr": "thermomètre",
+   "category": "предмет",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "alembic",
+   "ru": "перегонный куб",
+   "en": "alembic",
+   "fr": "alambic",
+   "category": "предмет",
+   "parent": "vessel",
+   "children": []
+  },
+  {
+   "id": "bagpipe",
+   "ru": "волынка",
+   "en": "bagpipe",
+   "fr": "musette",
+   "category": "предмет",
+   "parent": "musical-instrument",
+   "children": []
+  },
+  {
+   "id": "well",
+   "ru": "колодец",
+   "en": "well",
+   "fr": "puits",
+   "category": "место и постройка",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "bucket",
+   "ru": "ведро",
+   "en": "bucket",
+   "fr": "seau",
+   "category": "предмет",
+   "parent": "vessel",
+   "children": []
+  },
+  {
+   "id": "portcullis",
+   "ru": "опускная решётка",
+   "en": "portcullis",
+   "fr": "herse",
+   "category": "место и постройка",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "prop",
+   "ru": "подпорка",
+   "en": "prop",
+   "fr": "étai",
+   "category": "предмет",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "whetstone",
+   "ru": "точильный брусок",
+   "en": "whetstone",
+   "fr": "pierre à aiguiser",
+   "category": "предмет",
+   "parent": "stone",
+   "children": []
+  },
+  {
+   "id": "rammer",
+   "ru": "трамбовка",
+   "en": "paving rammer",
+   "fr": "hie",
+   "category": "предмет",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "harrow",
+   "ru": "борона",
+   "en": "harrow",
+   "fr": "herse",
+   "category": "предмет",
+   "parent": "farming-tool",
+   "children": []
+  },
+  {
+   "id": "pot",
+   "ru": "горшок",
+   "en": "pot",
+   "fr": "pot",
+   "category": "предмет",
+   "parent": "vessel",
+   "children": []
+  },
+  {
+   "id": "bust",
+   "ru": "бюст",
+   "en": "bust",
+   "fr": "buste",
+   "category": "предмет",
+   "parent": "statue",
+   "children": []
+  },
+  {
+   "id": "crucible",
+   "ru": "тигель",
+   "en": "crucible",
+   "fr": "creuset",
+   "category": "предмет",
+   "parent": "vessel",
+   "children": []
+  },
+  {
+   "id": "lure",
+   "ru": "вабило",
+   "en": "falconer's lure",
+   "fr": "leurre",
+   "category": "предмет",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "wig",
+   "ru": "парик",
+   "en": "wig",
+   "fr": "perruque",
+   "category": "предмет",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "snuffbox",
+   "ru": "табакерка",
+   "en": "snuffbox",
+   "fr": "tabatière",
+   "category": "предмет",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "portrait",
+   "ru": "портрет",
+   "en": "portrait",
+   "fr": "portrait",
+   "category": "предмет",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "wild-man",
+   "ru": "дикий человек",
+   "en": "wild man",
+   "fr": "homme sauvage",
+   "category": "персонаж",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "native-american",
+   "ru": "индеец",
+   "en": "Native American",
+   "fr": "Amérindien",
+   "category": "персонаж",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "comb",
+   "ru": "гребень",
+   "en": "comb",
+   "fr": "peigne",
+   "category": "предмет",
+   "parent": null,
+   "children": []
+  },
+  {
+   "id": "tuberose",
+   "ru": "тубероза",
+   "en": "tuberose",
+   "fr": "tubéreuse",
+   "category": "растение",
+   "parent": "flower",
+   "children": []
+  },
+  {
+   "id": "mouse",
+   "ru": "мышь",
+   "en": "mouse",
+   "fr": "souris",
+   "category": "животное",
    "parent": null,
    "children": []
   }

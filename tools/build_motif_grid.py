@@ -2,28 +2,35 @@
 # -*- coding: utf-8 -*-
 """Лёгкий указатель сетки «Мотивов»: books/_motifs/setka.json. Данные книг и привязки мотивов только читаются.
 
-  python3 tools/build_motif_grid.py [--ripa1603 ~/Projects/ripa-1603] [--camerarius …] [--symbola1705 …] [--check]
+  python3 tools/build_motif_grid.py [--ripa1603 ~/Projects/ripa-1603] [--camerarius …] [--symbola1705 …] [--verrien …] [--check]
 
 На каждую гравюру с привязкой: [id, RU, EN, FR, место, миниатюра], в порядке книги. Названия, место и порядок — те же, что в самой книге.
-  kind: page — место «с. 96»; plate — гравюра Картари (страница как в plates.json); part — [номер вкладки, номер]; num — «№ 109».
+  kind: page — место «с. 96»; plate — гравюра Картари (страница как в plates.json); part — [номер вкладки, номер]; num — «№ 109»; sec — [раздел, страница]: «Эмблемы, с. 116».
   dir, ext — где миниатюра; пустая миниатюра — её имя совпадает с id, 0 — картинки нет. Запускать после правки названий, страниц, картинок или привязок и при добавлении книги в index.json."""
-import argparse, json, os, sys
+import argparse, json, os, re, sys
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); H = os.path.expanduser("~/Projects/")
 ap = argparse.ArgumentParser(); ap.add_argument("--check", action="store_true")
-for b, d in (("ripa1603", "ripa-1603"), ("camerarius", "camerarius"), ("symbola1705", "symbola1705")): ap.add_argument("--"+b, default=H+d)
+for b, d in (("ripa1603", "ripa-1603"), ("camerarius", "camerarius"), ("symbola1705", "symbola1705"), ("verrien", "verrien")): ap.add_argument("--"+b, default=H+d)
 A = ap.parse_args(); OUT = f"{R}/books/_motifs/setka.json"
 J = lambda f: json.load(open(f, encoding="utf-8"))
 MISPRINT = {135: "110", 138: "113", 283: "262"}   # R3_MISPRINT в app.js
 noext = lambda f: f.rsplit(".", 1)[0]
 
 def book(slug, used):
-    D = {"ripa1603": A.ripa1603, "camerarius": A.camerarius, "symbola1705": A.symbola1705}.get(slug, f"{R}/books/{slug}")+"/"
+    D = {"ripa1603": A.ripa1603, "camerarius": A.camerarius, "symbola1705": A.symbola1705, "verrien": A.verrien}.get(slug, f"{R}/books/{slug}")+"/"
     meta = J(D+"book.json"); rows = []
     if (meta.get("chapters") or {}).get("plates"):
         for p in J(D+meta["chapters"]["plates"])["plates"]:
             if p["id"] in used: rows.append([p["id"], p["title"], p.get("title_en") or p["title"], p.get("title_fr") or p["title"], str(p["page"]), p["file"]])
         return {"kind": "plate", "dir": "engravings/thumb/", "ext": "_t.webp", "items": rows}
     items = J(D+"entries.json")["items"]; kl = slug in ("camerarius", "symbola1705")
+    if slug == "verrien":   # разделы — словами книги (verrien.js)
+        v = meta.get("thumbV") or {}; tabs = re.findall(r'(ru|en|fr):\{nav:.*?tabs:(\[.*?\])', open(f"{R}/verrien.js", encoding="utf-8").read())
+        for x in items:
+            if x["id"] not in used: continue
+            i, g = x["id"], x["kind"] == "g"; n = ((meta.get("imgV") if g else v) or {}).get(i)   # у гербов отдельной миниатюры нет
+            rows.append([i, x["ru"], x["en"], x["fr"], ["eag".index(x["kind"]), x["page"]], ("../img/" if g else "")+i+".webp"+(f"?v={n}" if n else "") if g or n else ""])
+        return {"kind": "sec", "dir": "thumb/", "ext": ".webp", "parts": {l: json.loads(t)[1:] for l, t in tabs}, "items": rows}
     eng = {e["file"]: MISPRINT.get(e["scan"]) or e["printed"] for e in J(D+"engravings.json")} if slug == "ripa1603" else {}
     for x in items:
         if x["id"] not in used: continue

@@ -4,17 +4,19 @@
 
 ### backup-before-motivy-3
 
-Состояние перед переключателем «Книги / Мотивы» без пустой бумаги и плавным текстом при входе в статью (app.js v335). Метка есть локально и в `origin`: `nfhours/library` = `eb12263e`, `nfhours/verrien` = `73ecc2a` (данные Веррьена не менялись). Откат новым коммитом; версию поднять (в примере 340; если занята — следующую).
+Состояние перед переключателем «Книги / Мотивы» без пустой бумаги, плавным текстом при входе в статью (v336) и подключением Веррьена к «Мотивам» (v337); app.js v335. Метка есть локально и в `origin`: `nfhours/library` = `eb12263e`, `nfhours/verrien` = `73ecc2a` (данные Веррьена не менялись). Откат новым коммитом; версию поднять (в примере 340; если занята — следующую).
 
 ```sh
 # в клоне nfhours/library на ветке main
 git fetch origin --tags
-git checkout backup-before-motivy-3 -- app.js app.css index.html listy.js
-git rm --quiet tools/playwright-check/check_motifs_perekl.js
+git checkout backup-before-motivy-3 -- app.js app.css index.html listy.js verrien.js books/_motifs tools/build_motif_grid.py
+git rm --quiet books/_motifs/motifs_verrien.json tools/playwright-check/check_motifs_perekl.js tools/playwright-check/check_verrien_motivy.js
 sed -i '' 's/app.js?v=[0-9]*/app.js?v=340/' index.html
 sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "340"/' app.js
 git add app.js index.html && git commit -m "Откат к backup-before-motivy-3" && git push origin main
 ```
+
+Только отключить Веррьена от «Мотивов», переходы v336 оставить: те же команды, но вместо метки `a7891bf4`, без `check_motifs_perekl.js` в `git rm`.
 
 ### backup-before-verrien-kniga
 

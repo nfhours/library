@@ -46,6 +46,15 @@
     "en": "Symbols and Emblems (1705)",
     "fr": "Symboles et emblèmes (1705)"
    }
+  },
+  {
+   "slug": "verrien",
+   "file": "motifs_verrien.json",
+   "name": {
+    "ru": "Веррьен (1685)",
+    "en": "Verrien (1685)",
+    "fr": "Verrien (1685)"
+   }
   }
  ]
 }

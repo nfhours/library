@@ -9,7 +9,7 @@
   // у iOS Safari он относится к записи истории, и новая запись снова «auto».
   function ensureManual(){ try{ if(history.scrollRestoration !== "manual") history.scrollRestoration = "manual"; }catch(e){} }
   ensureManual();
-  var APP_VER = "336";
+  var APP_VER = "337";
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*$/, "") : "./";
   var root = document.getElementById("iconologie");
@@ -4113,7 +4113,8 @@
       colors:{bar:"#16130f", row:"#3f382d", mark:"#2c261d", paper:"#ebe7dc", line:"#a2967d", corner:"#8f8268", motto:"#7c2a1e"},
       thumb:function(id){ return camImg(book, id, true); }, data:function(){ return V.data(book, href); }, fit:function(m){ V.fit(book, m); },
       leafCls:"ic-cam-item", leafHero:".ic-cam-hw", leafImg:function(id){ return camImg(book, id); }, article:function(id){ return verArticle(book, id); },
-      menu:function(){ return V.menu((camSrc()||{}).k === "book"); }, host:h
+      order:function(id){ return klOrder(book, id); },
+      menu:function(){ var m = V.menu((camSrc()||{}).k === "book"); if(motFromParse()) m.home = t("rbBack"); return m; }, host:h
     };
   }
   // высота шапки: экран монограмм занимает всё под ней
@@ -4128,7 +4129,7 @@
   window.addEventListener("resize", function(){ if(document.documentElement.classList.contains("vr-on")) verHead(); });
   function verArticle(book, id){
     var it = book.byId[id], big = camImg(book, id), ok = camPreL.some(function(k){ return k.gsrc === big && imgDone(k); });
-    return window.Verrien.article(book, it, {src:big, ready:ok, thumb:!ok && camKl(book).loaded(id) ? camImg(book, id, true) : "", top:'<div class="ic-top-row">'+langSwitch()+'</div>'});
+    return window.Verrien.article(book, it, {src:big, ready:ok, thumb:!ok && (camKl(book).loaded(id) || !!klMotCtx(book, id)) ? camImg(book, id, true) : "", more:klMot(book, id), top:'<div class="ic-top-row">'+langSwitch()+'</div>'});
   }
   // старые адреса (#/verrien/plates, /plate/7, /search, знаки алфавитов) — на ближайшее новое место, пустых страниц нет
   function verOld(book, p){
@@ -4451,7 +4452,7 @@
   // ---------- «Мотивы»: гравюра вырастает из своей карточки в статью и возвращается в неё ----------
   // Прежняя страница (сами узлы, не копия) переносится в неподвижный слой поверх, настоящая сразу ставится под ним. Слой гаснет, гравюра летит.
   // Шапка, текст и бумага проступают сами. Двигаются только transform и opacity. Касание посреди полёта сразу ставит страницу: лист под пальцем живой.
-  function flyEnd(){ var f = fly; if(!f) return; fly = null; clearTimeout(f.tm); window.removeEventListener("touchstart", flyEnd, true); document.documentElement.classList.remove("ic-flying"); if(f.hide) f.hide.style.visibility = ""; f.nodes.forEach(function(e){ e.remove(); }); }
+  function flyEnd(){ var f = fly; if(!f) return; fly = null; clearTimeout(f.tm); window.removeEventListener("touchstart", flyEnd, true); document.documentElement.classList.remove("ic-flying"); if(f.vr) document.documentElement.classList.toggle("vr-on", parseHash().slug === "verrien"); if(f.hide) f.hide.style.visibility = ""; f.nodes.forEach(function(e){ e.remove(); }); }
   function flyBox(img, r){   // где в рамке сама картинка (object-fit: contain)
     var w = img.naturalWidth || 1, h = img.naturalHeight || 1, k = Math.min(r.width/w, r.height/h); return {left:r.left + (r.width - w*k)/2, top:r.top + (r.height - h*k)/2, width:w*k, height:h*k};
   }
@@ -4462,7 +4463,7 @@
     b = books[into ? p.slug : was.slug]; id = into ? p.id : was.id; if(!isKl(b) || !b.byId[id] || b.byId[id].sheet || !motG || !MOT.ready) return false;
     function cardOf(){ return root.querySelector('.ic-mot-grid .ic-gal-item[data-slug="'+b.slug+'"][data-id="'+id+'"] .ic-gal-img img'); }
     im = into ? cardOf() : root.querySelector(":scope > .ic-cam .ic-cam-hero"); if(into && !im) return false;
-    a = im && im.complete && im.naturalWidth ? into ? flyBox(im, im.getBoundingClientRect()) : im.getBoundingClientRect() : null; if(a && (a.top + a.height*.6 < top || a.top > h - 30)) a = null;
+    a = im && im.complete && im.naturalWidth ? into || b.byId[id].ratio ? flyBox(im, im.getBoundingClientRect()) : im.getBoundingClientRect() : null; if(a && (a.top + a.height*.6 < top || a.top > h - 30)) a = null;
     src = a && im.currentSrc;
     flyEnd(); old = document.createElement("div"); old.className = "ic-fly-old"; old.setAttribute("aria-hidden", "true"); old.inert = true;
     cs = getComputedStyle(root); inn = document.createElement("div"); inn.className = root.className; inn.style.cssText = root.style.cssText+";min-height:"+root.offsetHeight+"px;background:"+cs.backgroundImage+";background-color:"+(into ? cs.backgroundColor : "transparent")+";background-position:"+cs.backgroundPosition+";background-size:"+cs.backgroundSize+";background-repeat:"+cs.backgroundRepeat;
@@ -4471,8 +4472,10 @@
     f = fly = {nodes:[old]}; document.documentElement.classList.add("ic-flying");
     go();
     if(fly !== f) return true;
-    var hero = into ? root.querySelector(":scope > .ic-cam .ic-cam-hw") : cardOf(), c = hero && hero.getBoundingClientRect(), top2 = flyTop(), F = null, img, sharp;
-    if(hero && !into){ hero.loading = "eager"; c = hero.complete && hero.naturalWidth ? flyBox(hero, c) : a ? {left:c.left, top:c.top + (c.height - c.width)/2, width:c.width, height:c.width} : c; }
+    if(!into && b.slug === "verrien"){ f.vr = true; document.documentElement.classList.add("vr-on"); }   // стили тающей статьи держатся на этом классе: снимается вместе со слоем
+    var hero = into ? root.querySelector(":scope > .ic-cam .ic-cam-hw") : cardOf(), c = hero && hero.getBoundingClientRect(), rt = b.byId[id].ratio, top2 = flyTop(), F = null, img, sharp;
+    if(c && into && rt) c = flyBox({naturalWidth:rt, naturalHeight:1}, c);   // герб: рамка шире листа, картинка в ней целиком
+    if(hero && !into){ hero.loading = "eager"; c = hero.complete && hero.naturalWidth ? flyBox(hero, c) : a ? flyBox({naturalWidth:a.width, naturalHeight:a.height}, c) : c; }
     if(c && (c.top + c.height*.6 < top2 || c.top > h - 30)) c = null;   // карточки не видно: просто мягкая смена
     if(a && c){
       var big = a.width > c.width ? a : c, t = function(z){ return [z.left - big.left, z.top - big.top, z.width/big.width]; }, t0 = t(a), t1 = t(c);
@@ -5359,7 +5362,7 @@
   // место гравюры в книге: число не отрывается от «с.» и «№»
   function motPage(x){
     var g = motG[x.book.slug], p = x.r[4], nb = function(z){ return z.replace(/^(с\.|p\.|№) /, "$1\u00a0"); };
-    return g.kind === "plate" ? nb(platePageStr(p)) : g.kind === "part" ? (g.parts[state.lang] || g.parts.ru)[p[0]]+",\u00a0"+p[1] : g.kind === "num" ? "№\u00a0"+p : t("pageAbbr")+"\u00a0"+p;
+    return g.kind === "plate" ? nb(platePageStr(p)) : g.kind === "part" ? (g.parts[state.lang] || g.parts.ru)[p[0]]+",\u00a0"+p[1] : g.kind === "sec" ? (g.parts[state.lang] || g.parts.ru)[p[0]]+", "+t("pageAbbr")+"\u00a0"+p[1] : g.kind === "num" ? "№\u00a0"+p : t("pageAbbr")+"\u00a0"+p;
   }
   function renderMotifGrid(p, cur, gen){
     var rbSheets = [], names = {}, fromQ = "";
