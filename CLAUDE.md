@@ -2,6 +2,20 @@
 
 ## Метки отката
 
+### backup-before-motivy-3
+
+Состояние перед переключателем «Книги / Мотивы» без пустой бумаги и плавным текстом при входе в статью (app.js v335). Метка есть локально и в `origin`: `nfhours/library` = `eb12263e`, `nfhours/verrien` = `73ecc2a` (данные Веррьена не менялись). Откат новым коммитом; версию поднять (в примере 340; если занята — следующую).
+
+```sh
+# в клоне nfhours/library на ветке main
+git fetch origin --tags
+git checkout backup-before-motivy-3 -- app.js app.css index.html listy.js
+git rm --quiet tools/playwright-check/check_motifs_perekl.js
+sed -i '' 's/app.js?v=[0-9]*/app.js?v=340/' index.html
+sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "340"/' app.js
+git add app.js index.html && git commit -m "Откат к backup-before-motivy-3" && git push origin main
+```
+
 ### backup-before-verrien-kniga
 
 Состояние перед вкладкой «Книга» и сохранением монограммы картинкой у Веррьена (app.js v334). Метка есть локально и в `origin`: `nfhours/library` = `48421922`, `nfhours/verrien` = `22322f2`. Достаточно откатить код: лишние поля `ui` и папку `kniga/` прежний код не читает. Данные откатывать только после кода. Каждый откат новым коммитом; для кода версию поднять (в примере 340; если занята — следующую).

@@ -2165,6 +2165,7 @@ html.ic-flow-page .ic:has(.ic-mot-stack){min-height:calc(100lvh + var(--top2,111
 
 /* Сессия «Книги | Мотивы» (v258): обе панели живут в DOM, скрытая — вне потока, нулевой высоты, раскладка уже посчитана */
 .ic .ic-pane-off{position:absolute;left:0;right:0;top:0;max-height:0;overflow:hidden;visibility:hidden;pointer-events:none}
+.ic .ic-pane-old{position:absolute;z-index:1;margin:0;overflow:hidden;pointer-events:none}   /* «Книги | Мотивы»: прежняя страница тает поверх новой */
 .ic .ic-mot-rwrap.ic-mot-rw-off{display:none}
 
 /* Гроссон: примечание к записи (note_ru/en/fr) — мелким шрифтом под текстом, отделено линией с затуханием к краям */

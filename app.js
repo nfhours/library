@@ -9,7 +9,7 @@
   // у iOS Safari он относится к записи истории, и новая запись снова «auto».
   function ensureManual(){ try{ if(history.scrollRestoration !== "manual") history.scrollRestoration = "manual"; }catch(e){} }
   ensureManual();
-  var APP_VER = "335";
+  var APP_VER = "336";
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*$/, "") : "./";
   var root = document.getElementById("iconologie");
@@ -151,7 +151,7 @@
   // видимость содержимого: одно число на все блоки страницы
   var so = {n:0, from:1, to:1, t0:0, ms:0, list:[], kind:null, h:{}, tab:null};
   function softVis(){ return so.ms ? so.from + (so.to - so.from)*sc((performance.now() - so.t0)/so.ms) : so.to; }
-  function softEls(){ return [].filter.call(root.children, function(e){ return !e.classList.contains("ic-stack") && e.id !== "ic-rb-dim"; }); }
+  function softEls(){ return [].filter.call(root.children, function(e){ return !e.classList.contains("ic-stack") && e.id !== "ic-rb-dim" && !e.classList.contains("ic-pane-old"); }); }
   function softTo(to, ms){
     var from = softVis(), old = so.list, n;
     so.from = from; so.to = to; so.t0 = performance.now(); so.ms = ms;
@@ -168,7 +168,7 @@
   function softHold(){ so.from = so.to = 0; so.ms = 0; softTo(0, 1); }   // новая разметка: пока не видна
   function softClear(){ so.list.forEach(function(a){ a.cancel(); }); so.list = []; so.from = so.to = 1; so.ms = 0; }
   function softOut(cb){
-    var n = ++so.n, ms = Math.round(OUT_MS*softVis());
+    var n = ++so.n, ms = Math.round(OUT_MS*softVis()); if(msOld && !msOld.a) msOldOff();
     softTo(0, ms);
     if(ms < 8) cb(); else setTimeout(function(){ if(n === so.n) cb(); }, ms);
   }
@@ -183,7 +183,7 @@
       requestAnimationFrame(function(){ requestAnimationFrame(function(){
         if(n !== so.n) return;
         if(mv && mv.wait){ mv.wait = false; mv.list.forEach(function(a){ a.play(); }); }
-        softTo(1, IN_MS);
+        softTo(1, IN_MS); msOldGo();
       }); });
     }
     l = l.filter(function(im){ return im.getAttribute("src"); });
@@ -438,7 +438,7 @@
   function onScreen(){
     var l = root.querySelectorAll("img"), H = window.innerHeight, out = [], below = 0;
     for(var i = 0; i < l.length && below < 30; i++){
-      var im = l[i], q; if(!im.getAttribute("src") || im.closest(".ic-pane-off")) continue;
+      var im = l[i], q; if(!im.getAttribute("src") || im.closest(".ic-pane-off,.ic-pane-old")) continue;
       q = im.getBoundingClientRect();
       if(q.top >= H){ below++; continue; }
       if(q.bottom < 0 || !im.getClientRects().length) continue;
@@ -5042,6 +5042,26 @@
   }
   // ---------- «Книги | Мотивы» (HANDOFF, «Мягкие переходы») ----------
   // Обе страницы уже в разметке, поэтому замена — смена панелей; остальное как в обычном переходе. Подложка выбранной половины своя, .ic-mot-pill.
+  // Прежняя страница остаётся на своём месте слоем поверх новой и тает, пока новая проявляется (сумма видимостей — единица): пустой бумаги нет.
+  // Место прокрутки у каждой страницы своё (namesUi.pos).
+  var msOld = null, msT = 0;   // msOld — {el, a}: тающая страница; a — её ход; msT — нажали, замена ещё впереди
+  function msOldPut(el, r, y){   // r и y — место страницы и её первого блока на экране до замены
+    var p = root.getBoundingClientRect(), top = Math.max(0, r.top), f = el.firstElementChild;
+    el.classList.remove("ic-pane-off"); el.classList.add("ic-pane-old"); el.inert = true;
+    el.style.cssText = "top:"+(top - p.top)+"px;left:"+(r.left - p.left)+"px;width:"+r.width+"px;height:"+(Math.max(window.innerHeight, screen.height) - top)+"px";
+    if(f) el.scrollTop = f.getBoundingClientRect().top - y;
+    if(f){ var d = y - f.getBoundingClientRect().top; if(Math.abs(d) > .5) el.style.top = (top - p.top + d)+"px"; }   // отступ первого блока в слое не схлопывается
+    msOld = {el:el, a:null};
+  }
+  function msOldOff(){
+    var o = msOld; if(!o) return; msOld = null; if(o.a) o.a.cancel();
+    o.el.scrollTop = 0; o.el.classList.remove("ic-pane-old"); o.el.removeAttribute("style"); o.el.inert = false;
+    if(msAlive()) msPane(MS.active ? "home" : "motifs").classList.add("ic-pane-off");
+  }
+  function msOldGo(){
+    var o = msOld; if(!o || o.a) return;
+    o.a = tween(o.el, function(p){ return {opacity:1 - p}; }, IN_MS); o.a.onfinish = function(){ if(msOld === o) msOldOff(); };
+  }
   var msPend = 0, cp = null;   // cp — ход подложки: {f, t, t0}
   function capGo(nav, to){
     var cap = nav.querySelector(".ic-mot-cap"), pill = cap.querySelector(".ic-mot-pill"), as = cap.querySelectorAll("a"), f = cp ? cp.f + (cp.t - cp.f)*ICPr.at((performance.now() - cp.t0)/ICPr.ms(PR_TAB)) : 1 - to;
@@ -5057,23 +5077,32 @@
     var y0 = window.scrollY, h0 = calmHash(location.hash), still = calmStill(), k = {shell:"lib", row: to ? "mcat" : "", tab:""};
     if(!so.kind) so.kind = {shell:"lib", row: MS.active ? "mcat" : "", tab:""};   // первый переход после загрузки: адрес сейчас сменится, по нему уже не узнать, откуда ушли
     if(h0 !== calmHash(href)){ namesUi.pos[location.hash] = y0; if(h0 === "#/") namesUi.pos[""] = namesUi.pos["#/"] = y0; msPend++; location.hash = href.replace(/^#/, ""); }
+    var key = calmHash(location.hash), y1 = namesUi.pos[key] || 0, seq = navSeq;
     calmForget();
-    function swap(){
+    function swap(melt){
+      var old = melt && msPane(MS.active ? "motifs" : "home"), r = old && old.getBoundingClientRect(), y = old && old.firstElementChild ? old.firstElementChild.getBoundingClientRect().top : 0;
+      if(melt) namesUi.pos[h0] = window.scrollY;
       var st = pinStack(), off = Math.max(0, -st.getBoundingClientRect().top);
       mvStop(); st.classList.remove("ic-stack-hidden"); calmLate = null;
       msActivate(to);
-      hold = null; setAt = performance.now(); window.scrollTo(0, 0); headPad();
+      hold = null; headPad(); hardScrollTo(y1);
+      if(old) msOldPut(old, r, y);
       if(off > 1 && !still){   // меню было спрятано: возвращается обычным ходом с того же места
         var H = stackPath(st), want = H > 0 ? Math.min(1, off/H) : 0, a = 0, b = 1; for(var i = 0; i < 22; i++){ var x = (a+b)/2; if(sc(x) < want) a = x; else b = x; }
         if(want) calmReturn(a*MV_MS, true); calmLate = null;
         if(mv){ mv.wait = true; mv.list.forEach(function(a){ a.pause(); }); }
       }
     }
-    if(still){ so.n++; plStop(); moStop(); softClear(); swap(); so.kind = k; return; }
-    capGo(nav, to);
+    if(still){ so.n++; plStop(); moStop(); softClear(); clearTimeout(msT); msT = 0; msOldOff(); swap(); so.kind = k; return; }
+    capGo(nav, to); clearTimeout(msT); msT = 0;
     if(MS.active === to){ so.n++; so.same = false; so.was = k; so.next = k; so.t = performance.now() - MENU_MS; menuIn(); softTo(1, Math.round(IN_MS*(1 - softVis()))+1); return; }   // передумали до замены: та же страница проявляется обратно
     menuOut(k);
-    softOut(function(){ swap(); softHold(); menuIn(); softIn(); });
+    // строка разделов гаснет, страница стоит; если прежняя ещё тает, замена ждёт её
+    (function wait(ms){ msT = setTimeout(function(){
+      if(seq !== navSeq || !msAlive() || MS.active === to){ msT = 0; return; }
+      if(msOld){ wait(30); return; }
+      msT = 0; so.n++; swap(true); softHold(); menuIn(); softIn();
+    }, ms); })(ROW_OUT);
   }
   function msActivate(which){
     var home = msPane("home"), mot = msPane("motifs"), rw = root.querySelector(":scope > .ic-stack .ic-mot-rwrap"), cap = root.querySelector(".ic-mot-cap");

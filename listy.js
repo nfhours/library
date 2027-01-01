@@ -513,6 +513,11 @@
       im.alt = ""; im.decoding = "sync"; im.src = src; f.appendChild(im); add(x, f); return f;
     }
     function anim_(e, k, o){ o.fill = "both"; return e.animate(k, o); }
+    // проявление кадрами, ожидание — часть кадров: такой ход Safari отдаёт отрисовке целиком, занятая страница его не держит
+    function fade_(e, ms, wait){
+      var k = [{opacity:0, offset:0}], all = wait + ms, i, t; for(i = wait ? 0 : 1; i <= 16; i++){ t = i/16; k.push({opacity:+(1 - Math.pow(1 - t, 1.75)).toFixed(4), offset:(wait + ms*t)/all}); }
+      return anim_(e, k, {duration:all, easing:"linear"});
+    }
     // o: {kind:"in"|"out"|"list"|"leaf"|"step", id, t, y, g, focus, html, still}; to — лист, в который возвращаются из гравюры (html — его разметка); swap() ставит настоящую страницу, ему передаётся место списка
     function go_(o, swap){
       clearTimeout(idleT); clearTimeout(rest); if(fl) fl.end(); G = null; uncover(); stopNear();
@@ -540,7 +545,7 @@
         if(P_) P_.x.items.forEach(function(z){ pair(prev.querySelector(pidSel(z.id)), mm.querySelector(pidSel(z.id)), has(z.id), o.kind === "in", 8); });
         else if(o.kind === "in"){
           r = pair(prev.querySelector(pidSel(o.id)), mm.querySelector(C.leafHero), has(o.id), true, 8);
-          if(r){ var sharp = new Image(), rf = r.f; sharp.src = C.leafImg(o.id); if(sharp.decode) sharp.decode().then(function(){ if(X !== x) return; sharp.alt = ""; sharp.decoding = "sync"; rf.replaceChild(sharp, rf.firstChild); }, function(){}); }
+          if(r){ var sharp = new Image(), rf = r.f; sharp.src = C.leafImg(o.id); if(sharp.decode) sharp.decode().then(function(){ x.sharp = function(){ x.sharp = null; sharp.alt = ""; sharp.decoding = "sync"; rf.replaceChild(sharp, rf.firstChild); }; if(X === x && (!go || x.clear)) x.sharp(); }, function(){}); }   // крупная гравюра ставится до начала движения или когда текст уже проявился: её отрисовка держит кадр
         } else {
           hero = prev.querySelector(C.leafHero); var hi = hero && hero.querySelector("img"), ok = hi && hi.complete && hi.naturalWidth;
           r = pair(hero, mm.querySelector(pidSel(o.id)), ok ? hi.src : has(o.id), false, 30);
@@ -567,7 +572,8 @@
         if(!F.length){ anim_(veil, {opacity:[0, 1]}, {duration:D_, easing:"ease-in-out"}); last = anim_(el, {opacity:[0, 1]}, {duration:D_, easing:"ease-in-out"}); }
         else if(o.kind === "in"){
           last = soar();
-          anim_(veil, {opacity:[0, 1]}, {duration:D_*.5, easing:"ease-out"}); anim_(el, {opacity:[0, 1]}, {duration:D_*.62, delay:D_*.38, easing:"ease-out"});
+          fade_(veil, D_*.5, 0); fade_(el, D_*.62, D_*.38);
+          later(x, function(){ x.clear = true; if(x.sharp) x.sharp(); }, D_ + 60);
         } else {
           last = soar(); later(x, settle_, D_*.55);
           anim_(veil, {opacity:[0, 1]}, {duration:D_*.55, easing:"ease-in-out"}); anim_(el, {opacity:[0, 1]}, {duration:D_*.8, delay:D_*.2, easing:"ease-in-out"});
