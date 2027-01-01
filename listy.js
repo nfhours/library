@@ -698,6 +698,7 @@
     // ---------- список <-> плитка: видимые гравюры сами переезжают на новые места, текст проявляется ----------
     // Смена вида подряд без прокрутки: эмблема выбрана один раз, а в каждом виде помнится своё место. Выбирать заново нельзя: в плитке вверху
     // первая из двух в ряду, и каждая смена уводила бы на шаг вверх. Человек прокрутил (или другая страница, язык, ширина) — отсчёт заново.
+    var viewT = 0, viewEnd = null;   // конец смены вида по часам
     var stay = null;   // {k: страница, y: где её оставила смена вида, a: эмблема, pos: {вид: прокрутка}}
     function anchor(){
       var l = m ? all(".ic-kl-row", m) : [], e = TOP(), y = window.scrollY, i, r; if(!l[0]) return null;
@@ -715,12 +716,16 @@
       all(".ic-kl-sw button", m).forEach(function(b){ var y = b.getAttribute("data-v") === v; b.setAttribute("aria-pressed", y); if(y) pill(b.parentNode, b); });
       s.pos[was] = window.scrollY; var box = m.querySelector(".ic-kl-secs"); box.classList.remove("ic-kl-"+was); box.classList.add("ic-kl-"+v); if(C.fit) C.fit(m); measure();
       H.scroll(s.pos[v] != null ? s.pos[v] : s.a ? anchorY(s.a) : window.scrollY); s.y = window.scrollY; lock = -1; go(W.c[O() + Math.round(place())]);
+      var A = []; clearTimeout(viewT); if(viewEnd) viewEnd();
       if(!H.still()) L.forEach(function(p, i){
         var o = old[i], tx = p.nextElementSibling, n; halt(p); halt(tx); n = p.getBoundingClientRect(); if(!vis(n)) return;
-        if(vis(o)) p.animate([{transform:"translate("+(o.left-n.left)+"px,"+(o.top-n.top)+"px) scale("+o.width/n.width+")"}, {transform:"none"}], {duration:380, easing:EASE});
-        else p.animate([{opacity:0}, {opacity:1}], {duration:300, delay:80, fill:"backwards"});
-        tx.animate([{opacity:0}, {opacity:0}, {opacity:1}], {duration:380, easing:"ease-out"});
+        if(vis(o)) A.push([p, p.animate([{transform:"translate("+(o.left-n.left)+"px,"+(o.top-n.top)+"px) scale("+o.width/n.width+")"}, {transform:"none"}], {duration:380, easing:EASE})]);
+        else A.push([p, p.animate([{opacity:0}, {opacity:1}], {duration:300, delay:80, fill:"backwards"})]);
+        A.push([tx, tx.animate([{opacity:0}, {opacity:0}, {opacity:1}], {duration:380, easing:"ease-out"})]);
       });
+      // Safari изредка показывает только первый кадр движения и стоит на нём до следующего действия (запись iPhone 17, «Боги и люди»): гравюры на полпути, подписей нет.
+      // Поэтому конец ставится и по часам: движение снимается, а слои перерисовываются заново
+      if(A.length){ viewEnd = function(){ viewEnd = null; A.forEach(function(x){ x[1].cancel(); x[0].style.opacity = ".999"; }); requestAnimationFrame(function(){ requestAnimationFrame(function(){ A.forEach(function(x){ x[0].style.opacity = ""; }); }); }); }; viewT = setTimeout(function(){ if(viewEnd) viewEnd(); }, 460); }
       feed(8); idle();
     }
 

@@ -2,6 +2,19 @@
 
 ## Метки отката
 
+### backup-before-motivy-2
+
+Состояние перед завершением «Мотивов»: страховка смены вида (v332), лёгкий указатель сетки, новый вид, мягкое движение, удаление пробы Рипы (app.js v331, `= c85a30a8`). Метка есть локально и в `origin`. Данные книг не менялись. Откат новым коммитом; версию поднять (в примере 340; если занята — следующую).
+
+```sh
+# в клоне nfhours/library на ветке main
+git fetch origin --tags
+git checkout backup-before-motivy-2 -- app.js app.css index.html listy.js listy.css verrien.js verrien.css library.json books _docs tools
+sed -i '' 's/app.js?v=[0-9]*/app.js?v=340/' index.html
+sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "340"/' app.js
+git add app.js index.html && git commit -m "Откат к backup-before-motivy-2" && git push origin main
+```
+
 ### backup-before-kartochki
 
 Состояние перед описанием Веррьена на карточке и титульными листами Камерария (часть 1) и Петровской на главной (app.js v330). Метка есть локально и в `origin`: `nfhours/library` = `b534ca00`, `nfhours/verrien` = `d30867f`, `nfhours/camerarius` = `fb52fa4`, `nfhours/symbola1705` = `3c3ee03`. Откат новым коммитом; версию поднять (в примере 332; если занята — следующую).
