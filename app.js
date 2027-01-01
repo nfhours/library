@@ -9,7 +9,7 @@
   // у iOS Safari он относится к записи истории, и новая запись снова «auto».
   function ensureManual(){ try{ if(history.scrollRestoration !== "manual") history.scrollRestoration = "manual"; }catch(e){} }
   ensureManual();
-  var APP_VER = "333";
+  var APP_VER = "334";
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*$/, "") : "./";
   var root = document.getElementById("iconologie");
@@ -4235,7 +4235,7 @@
   }
   function symArticle(book, id){
     var u = camUi(book), it = book.byId[id], x = symItem(book, it), big = camImg(book, id), L = camKl(book);
-    var ok = camPreL.some(function(k){ return k.gsrc === big && imgDone(k); }), th = !ok && L.loaded(id), ML = ["la","fr","it","es","nl","en","de"];
+    var ok = camPreL.some(function(k){ return k.gsrc === big && imgDone(k); }), th = !ok && (L.loaded(id) || !!klMotCtx(book, id)), ML = ["la","fr","it","es","nl","en","de"];
     return {t:klPart(book, it), html:
       '<span class="ic-cam-pic ic-cam-hw'+(ok ? " ic-cam-ok" : th ? " ic-cam-th" : "")+'"'+(th ? ' style="background-image:url(\''+esc(camImg(book, id, true))+'\')"' : "")+'><img class="ic-cam-hero" src="'+esc(big)+'" width="'+it.w+'" height="'+it.w+'" alt="'+esc(x.alt)+'" decoding="sync"></span>'+
       L.strip(x)+(x.title ? '<h1 data-anchor="h">('+esc(x.title)+')</h1>'+(x.mark ? '<p class="ic-sym-gs">'+esc(x.mark)+'</p>' : "")+'<p class="ic-sym-who" data-anchor="o">'+esc(x.text)+'</p>' : '<h1 class="ic-sym-hw" data-anchor="o">'+esc(x.text)+'</h1>')+
@@ -4342,7 +4342,7 @@
   }
   function camArticle(book, id){
     var u = camUi(book), it = book.byId[id], name = bt(it.who), st = it.st && (it.st[state.lang] || it.st.ru), T = camTextOf(book, it.part), big = camImg(book, id);
-    var ok = camPreL.some(function(k){ return k.gsrc === big && imgDone(k); }), th = !ok && camKl(book).loaded(id);
+    var ok = camPreL.some(function(k){ return k.gsrc === big && imgDone(k); }), th = !ok && (camKl(book).loaded(id) || !!klMotCtx(book, id));   // пришли из сетки мотива: миниатюра у читателя уже есть
     return {t:it.part, html:'<div class="ic-top-row">'+langSwitch()+'</div>'+
       '<span class="ic-cam-pic ic-cam-hw'+(ok ? " ic-cam-ok" : th ? " ic-cam-th" : "")+'"'+(th ? ' style="background-image:url(\''+esc(camImg(book, id, true))+'\')"' : "")+'><img class="ic-cam-hero" src="'+esc(big)+'" width="'+it.w+'" height="'+it.w+'" alt="'+esc(u.engAlt.replace("{t}", name))+'" decoding="sync"></span>'+
       '<h1 data-anchor="h">'+esc(name)+'</h1><p class="ic-cam-g">'+esc(bt(it.g))+'</p>'+
