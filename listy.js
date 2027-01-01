@@ -7,13 +7,17 @@
    на то же место (она в это время не видна), и лист снимается: на экране не меняется ни одной точки. */
 (function(){
   "use strict";
-  var EASE = "cubic-bezier(.3,.7,.2,1)", PAD = 12, EDGE = 24, GAP = 14, B = 150;
+  var PAD = 12, EDGE = 24, GAP = 14, B = 150;
   function clamp(v, a, b){ return Math.min(b, Math.max(a, v)); }
   function mix(a, b, p){ return a + (b - a)*p; }
   function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
   function all(s, e){ return [].slice.call(e.querySelectorAll(s)); }
   function halt(e){ if(e && e.getAnimations) e.getAnimations().forEach(function(a){ a.cancel(); }); }
   function topOf(e){ var y = 0; while(e){ y += e.offsetTop; e = e.offsetParent; } return y; }   // место на странице; сдвиг идущей анимации в него не входит
+  // пружина общая с «Мотивами» (app.js, ICPr): длительности ходов
+  var Pr = window.ICPr, T_LIST = 640, T_BACK = 560, T_ROW = 600;
+  function xNow(e){ return new DOMMatrix(getComputedStyle(e).transform).m41; }
+  function ride(e, a, b, ms, v){ return Pr.run(e, function(p){ return {transform:"translate3d("+(a + (b - a)*p).toFixed(2)+"px,0,0)"}; }, ms, v); }   // v — скорость пальца, доля пути за мс
   function VW(){ return document.documentElement.clientWidth; }                                  // не innerWidth: он меняется, пока сбоку едет лист
 
   window.Listy = function(C){
@@ -132,9 +136,11 @@
     // подложка едет к выбранному сразу, в момент нажатия
     function pill(box, b, now){
       var p = box && box.querySelector(".ic-kl-pl"); if(!p || !b) return;
-      if(now) p.style.transition = "none";
-      p.style.width = b.offsetWidth+"px"; p.style.transform = "translateX("+b.offsetLeft+"px)";
-      if(now){ void p.offsetWidth; p.style.transition = ""; }
+      var w1 = b.offsetWidth, x1 = b.offsetLeft; if(now && p.klX === x1 && p.klWd === w1 && p.klA) return;   // уже едет туда же: мерку шрифта ход не сбивает
+      var had = p.style.width, w0 = had ? p.getBoundingClientRect().width : w1, x0 = had ? xNow(p) : x1; halt(p); p.klA = null; p.klX = x1; p.klWd = w1;
+      p.style.width = w1+"px"; p.style.transform = "translateX("+x1+"px)"; if(now || H.still() || !had) return;
+      if(w0 !== w1) Pr.run(p, function(q){ return {width:(w0 + (w1 - w0)*q).toFixed(2)+"px"}; }, T_ROW).onfinish = function(){ this.cancel(); };
+      var a = p.klA = Pr.run(p, function(q){ return {transform:"translateX("+(x0 + (x1 - x0)*q).toFixed(2)+"px)"}; }, T_ROW); a.onfinish = function(){ a.cancel(); if(p.klA === a) p.klA = null; };
     }
     function navOn(t, now){
       var box = stack().querySelector(".ic-bt-tabs"), on, n = navT(t);
@@ -150,7 +156,7 @@
         W.trk.innerHTML = rows(t).map(function(g, i){ return '<button type="button" data-g="'+i+'">'+esc(g.name)+'</button>'; }).join("");
         W.tr2.innerHTML = rows(t).map(function(g){ return '<span>'+esc(g.name)+'</span>'; }).join("");
         size(); W.near = -1; put(W.c[O(t)]);
-        if(d && !now && !H.still()){ halt(W.inn); W.inn.animate({opacity:[0,1], translate:[d*46+"px 0", "0 0"]}, {duration:380, easing:EASE}); }   // обёртка шириной в экран, не длинная лента
+        if(d && !now && !H.still()){ halt(W.inn); W.inn.animate({opacity:[0,1]}, {duration:300, easing:"ease"}); Pr.run(W.inn, function(q){ return {transform:"translateX("+(d*46*(1 - q)).toFixed(2)+"px)"}; }, T_ROW).onfinish = function(){ this.cancel(); }; }   // обёртка шириной в экран, не длинная лента
       }
     }
     function bindNav(nav){
@@ -193,12 +199,13 @@
     function anim(step){ cancelAnimationFrame(W.raf); var p = performance.now(); W.raf = requestAnimationFrame(function f(t){ if(step(t, clamp(t-p, 0, 50))){ p = t; W.raf = requestAnimationFrame(f); } else W.raf = 0; }); }
     // go — мягко догнать (прокрутка страницы), spin — доехать за заданное время (нажатие, листание)
     function go(x){
-      W.tx = x; W.ts = fit(x); if(H.still()){ put(x); return; } if(W.raf && W.soft) return; stopRow(); W.soft = 1;
+      W.tx = x; W.ts = fit(x); if(H.still()){ put(x); return; } if(W.raf && (W.soft || performance.now() < softRow + T_ROW)) return; stopRow(); W.soft = 1;   // ряд уже едет: место назначения поправлено на ходу
+     
       anim(function(t, d){ var q = 1 - Math.exp(-d/45), on; W.x += (W.tx - W.x)*q; W.s += (W.ts - W.s)*q; on = Math.abs(W.tx - W.x) > .3 || Math.abs(W.ts - W.s) > .3; if(!on){ W.x = W.tx; W.s = W.ts; W.soft = 0; } draw(); return on; });
     }
     function spin(x, ms){
-      if(H.still()){ put(x); return; } stopRow(); W.tx = x; W.ts = fit(x); var a = W.x, b = W.s, t0 = 0;
-      anim(function(t){ t0 = t0 || t - 8; var p = clamp((t - t0)/ms, 0, 1), e = 1 - Math.pow(1 - p, 3.4); W.x = mix(a, W.tx, e); W.s = mix(b, W.ts, e); draw(); return p < 1; });
+      if(H.still()){ put(x); return; } stopRow(); W.tx = x; W.ts = fit(x); var a = W.x, b = W.s, t0 = 8;
+      anim(function(t, d){ t0 += Math.min(d, 34); var p = clamp(t0/ms, 0, 1), e = Pr.at(p); W.x = mix(a, W.tx, e); W.s = mix(b, W.ts, e); draw(); return p < 1; });   // длинный кадр (страница собирается) ход не перескакивает
     }
     function bindRow(el){
       W.el = el; W.inn = el.firstChild; W.trk = W.inn.firstChild; W.lens = W.inn.lastChild; W.tr2 = W.lens.firstChild; W.k = ""; W.drag = null;
@@ -280,7 +287,7 @@
     function parts(){ return all(".ic-kl-sec > *,.ic-kl-sec > legend > h2,.ic-kl-hd > *", m); }
     function sig(){ return m.offsetWidth+parts().map(function(e){ return "|"+e.offsetWidth+","+e.offsetHeight; }).join(""); }
     // стена помнит своё место, пока ходят по её темам; ушли на другую вкладку — снова с верха
-    var wallY = 0;
+    var wallY = 0, softRow = 0;   // softRow — до какого времени ряд едет на место, а не ставится (пришли из статьи той же вкладки)
     function wallKeep(t){ var w = D.by[tab]; if(D.by[t].wall) return; if(!D.by[t].under) wallY = 0; else if(w && w.wall && !leaf && on()) wallY = window.scrollY; }
     function Y(k){ return k ? Math.max(0, Math.round(hs[k] - TOP() - GAP)) : 0; }
     function place(){   // где мы: число с дробью; последние 150 точек перед новым заголовком его название плавно въезжает на место
@@ -295,6 +302,7 @@
     var fedAt = 0;
     function here(){ return lock >= 0 ? lock : clamp(W.near - O(), 0, names(tab).length-1); }   // группа, от которой листаем, — та, что выделена
     window.addEventListener("scroll", function(){
+      if(cover && cover.leaf && !G && Math.abs(window.scrollY - cover.y) > 1) uncover();
       if(!on()) return; if(m.klH && hs.length) hydrate(); if(m.klW) wallPics(); if(cover && Math.abs(window.scrollY - cover.y) > 1 && !cover.hush) uncover();
       if(!hs.length || fl || G) return; unlock(); if(W.drag && W.drag.on) return; clearTimeout(rest);
       rest = setTimeout(function(){ if(!on() || fl || G) return; if(lock < 0 && !W.drag && !W.fling) go(W.c[O() + Math.round(place())]); feed(8); idle(); }, 170);
@@ -383,7 +391,20 @@
         a.forEach(function(x){ var p = pane(x[0][0], x[0][1], x[1]); near_ = near_.concat(D.by[p.t].plates ? p.ids.slice(0, 6*cols(p.t)) : p.ids); });   // у стены листов заранее — только верхняя строка if(near_.length) feed(4);
       }, 120);
     }
-    function uncover(){ if(!cover) return; var c = cover; cover = null; if(H.seat) H.seat(m); clearTimeout(c.tm); c.el.remove(); delete P[id(c.t, c.k)]; if(m) m.style.opacity = ""; }
+    function uncover(){ if(!cover) return; var c = cover; cover = null; if(H.seat && !c.leaf) H.seat(m); clearTimeout(c.tm); c.el.remove(); if(!c.leaf) delete P[id(c.t, c.k)]; if(m) m.style.opacity = ""; }
+    // страница и лист, который её пока закрывает, едут вместе
+    function mv(x){ m.style.transform = x ? "translate3d("+x+"px,0,0)" : ""; if(cover) shift(cover, x); }
+    function back(x, v, p, d){   // недотянули: всё возвращается
+      var w = wide(), E = [[m, 0]]; if(cover) E.push([cover.el, 0]); if(p) E.push([p.el, d*w]);
+      m.style.transform = ""; if(cover) shift(cover, 0); if(p) shift(p, d*w); if(H.still() || Math.abs(x) < .5) return;
+      E.forEach(function(e){ halt(e[0]); ride(e[0], e[1] + x, e[1], T_BACK, v ? v/-x : 0).onfinish = function(){ this.cancel(); }; });
+    }
+    // лист ещё едет, а его тронули: он остаётся под пальцем там, где его застали. Ответ — место новой страницы
+    function grab(){
+      var f = fl, x = 0, i, n, was = {t:seen.t, k:seen.k}; if(!f) return 0;
+      if(f.p && !leaf && want.t === f.p.t && want.k === f.p.k){ x = f.go ? xNow(f.p.el) : f.d*wide(); n = near(f.p.t, f.p.k, -f.d); if(!n || n[0] !== was.t || n[1] !== was.k) x = 0; }
+      for(i = 0; fl && i < 4; i++) fl.end(); return fl || Math.abs(x) < 2 ? 0 : x;
+    }
     // лист встал: ставим под него страницу
     function land(p){
       var y, c, other = p.t !== seen.t || leaf, old = m; if(leaf){ menuShow(false); stopNear(); }
@@ -396,26 +417,27 @@
       c.tm = setTimeout(function(){ requestAnimationFrame(function(){ requestAnimationFrame(function(){ if(cover === c){ uncover(); idle(); } }); }); }, 160);
       feed(8); if(H.shown && other) H.shown(p.t); sync();
     }
-    function slide(p, d, x0, ms){
-      var o = {duration:ms, easing:"cubic-bezier(.22,.8,.2,1)", fill:"forwards"}, w = wide(), done = 0, f, a;
-      a = p.el.animate({transform:["translate3d("+(d*w + x0)+"px,0,0)", "translate3d(0,0,0)"]}, o); m.animate({transform:["translate3d("+x0+"px,0,0)", "translate3d("+(-d*w)+"px,0,0)"]}, o);
-      f = fl = {end:function(){ if(done) return; done = 1; if(fl === f) land(p); }}; a.onfinish = f.end; setTimeout(f.end, ms + 150);
+    function slide(p, d, x0, v){
+      var w = wide(), done = 0, f, a, ex = null, n, dist = -d*w - x0; uncover();
+      if(x0*d > 0){ n = near(seen.t, seen.k, -d); if(n && !(n[0] === p.t && n[1] === p.k)) ex = pane(n[0], n[1], -d); }   // подхвачен на полпути: с другого края ещё виден прежний лист, он уезжает вместе со всеми
+      a = ride(p.el, d*w + x0, 0, T_LIST, v/dist); ride(m, x0, -d*w, T_LIST, v/dist); if(ex) ride(ex.el, x0 - d*w, -2*d*w, T_LIST, v/dist);
+      f = fl = {p:p, d:d, go:true, end:function(){ if(done) return; done = 1; if(ex){ halt(ex.el); shift(ex, -d*w); } if(fl === f) land(p); }}; a.onfinish = f.end; setTimeout(f.end, T_LIST + 150);
     }
-    function sync(){
+    function sync(x0){
       if(fl || G || !leaf && want.t === seen.t && want.k === seen.k) return; uncover();
       var t = want.t, k = want.k, d = t !== seen.t ? Math.sign(D.by[t].i - D.by[seen.t].i) : leaf ? -1 : Math.sign(k - seen.k), p = pane(t, k, d), f, gone = 0; near_ = p.ids.concat(near_); feed(8);
       if(H.still()){ land(p); uncover(); return; }
-      f = fl = {end:function(){ if(gone) return; gone = 1; if(fl === f) land(p); }};
+      f = fl = {p:p, d:d, end:function(){ if(gone) return; gone = 1; if(fl === f) land(p); }}; if(x0){ m.style.transform = "translate3d("+x0+"px,0,0)"; var nb_ = x0*d > 0 && near(seen.t, seen.k, -d); if(nb_) shift(pane(nb_[0], nb_[1], -d), x0 - d*wide()); else shift(p, d*wide() + x0); }
       Promise.race([p.ready, new Promise(function(r){ setTimeout(r, 120); })]).then(function(){
-        if(gone || fl !== f) return; gone = 1; if(want.t !== t || want.k !== k){ fl = null; shift(p, d*wide()); sync(); } else slide(p, d, 0, 400);   // передумали, пока лист готовился
+        if(gone || fl !== f) return; gone = 1; if(want.t !== t || want.k !== k){ fl = null; shift(p, d*wide()); sync(x0); } else slide(p, d, x0 || 0, 0);   // передумали, пока лист готовился
       });
     }
     function jump(k){
       var K = kin(tab); if(K){ k = clamp(k, 0, K.length-1); if(leaf && !fl && K[k].id === tab) H.toGroup(tab, 0); else press(K[k].id); return; }
       if(!on() && !fl){ if(rowOn()) H.toGroup(tab, clamp(k, 0, W.n-1)); return; } k = clamp(k, 0, W.n-1);
-      if(!fl && !leaf && want.t === seen.t) seen.k = here(); lock = k; want.k = k;
-      if(!fl && !leaf && want.t === seen.t && k === seen.k){ spin(W.c[k], 380); to(Y(k), !H.still()); return; }
-      spin(W.c[k], 380); sync();
+      var x0 = k !== want.k && !leaf ? grab() : 0; if(!fl && !leaf && want.t === seen.t) seen.k = here(); lock = k; want.k = k;
+      if(!fl && !leaf && want.t === seen.t && k === seen.k){ spin(W.c[k], T_ROW); to(Y(k), !H.still()); return; }
+      spin(W.c[k], T_ROW); sync(x0);
     }
     // нажатие на вкладку: шапка отвечает сразу, адрес меняет сайт (H.go), лист едет
     function press(t){
@@ -425,8 +447,8 @@
       show(t); H.go(D.by[t].href, seen.t, true);
     }
     function show(t){
-      if(want.t === t && !(leaf && !fl) && tab === t) return; if(!fl && !leaf) seen.k = here(); wallKeep(t);
-      var same = W.k === key+"|"+(D.by[t].fam || t), fam_ = same && !!D.by[t].fam; mark(t, D.by[tab] ? Math.sign(D.by[t].i - D.by[tab].i) : 0); if(same && (leaf || fam_)) spin(W.c[O(t)], 380); if(leaf){ art = null; queued = 0; stopNear(); menuShow(false); }   /* из статьи на вкладку: соседних у неё больше нет */ lock = 0; want.t = t; want.k = 0; if(!fl) sync();
+      if(want.t === t && !(leaf && !fl) && tab === t) return; var x0 = fl ? grab() : 0; if(!fl && !leaf) seen.k = here(); wallKeep(t);
+      var same = W.k === key+"|"+(D.by[t].fam || t), fam_ = same && !!D.by[t].fam; mark(t, D.by[tab] ? Math.sign(D.by[t].i - D.by[tab].i) : 0); if(same && (leaf || fam_)) spin(W.c[O(t)], T_ROW); if(leaf){ art = null; queued = 0; stopNear(); menuShow(false); }   /* из статьи на вкладку: соседних у неё больше нет */ lock = 0; want.t = t; want.k = 0; if(!fl) sync(x0);
     }
 
     // ---------- переход «список, статья, список» ----------
@@ -434,7 +456,7 @@
     // декодировано и два кадра нарисовано почти прозрачным — только тогда движение. Настоящая страница ставится, когда слой уже закрывает экран, и он снимается
     // через 200 мс и два кадра. Анимируются только transform и opacity, прозрачность — у окна, не у длинной страницы.
     var X = null;   // идущий переход: {nodes, timers, turn}
-    var FLY_IN = 420, FLY_OUT = 480, IO = "cubic-bezier(.45,.05,.15,1)";
+    var FLY = 660, FLY_IN = 420, FLY_OUT = 480;
     function two(f){ requestAnimationFrame(function(){ requestAnimationFrame(f); }); }
     function node(cls){ var e = document.createElement("div"); e.className = cls; e.setAttribute("aria-hidden", "true"); e.inert = true; return e; }
     function begin(){
@@ -448,7 +470,8 @@
     function cancel_(){ var x = X; if(!x) return; X = null; x.timers.forEach(clearTimeout); x.nodes.forEach(function(e){ e.remove(); }); if(x.undo) x.undo(); }
     // страница поставлена под слой: слой снимается, когда она нарисована
     function release(x, swap){
-      swap(); if(X !== x) return; x.released = true;
+      var q0 = tch; swap(); tch = q0; if(X !== x) return; x.released = true;   // постановка страницы касание не сбрасывает: раньше второй свайп терялся здесь
+      if(x.held && leaf){ seatHeld(x); return; }
       if(queued && leaf){ var q = queued; queued = 0; cancel_(); turn(q); return; }   // нажали ещё раз, пока ставилась: листаем дальше сразу
       var off = function(){ if(X !== x) return; cancel_(); settled(); };
       later(x, function(){ two(off); }, 190); later(x, off, 450);   // во вкладке без кадров requestAnimationFrame молчит: слой не остаётся
@@ -487,7 +510,6 @@
       var f = node("ic-kl-fly"+(C.round ? " ic-kl-round" : "")), im = new Image(); f.style.cssText = "left:"+r.left+"px;top:"+r.top+"px;width:"+r.width+"px;height:"+r.height+"px";
       im.alt = ""; im.decoding = "sync"; im.src = src; f.appendChild(im); add(x, f); return f;
     }
-    function tr(a, b){ return "translate("+(a.left - b.left)+"px,"+(a.top - b.top)+"px) scale("+a.width/b.width+")"; }
     function anim_(e, k, o){ o.fill = "both"; return e.animate(k, o); }
     // o: {kind:"in"|"out"|"list"|"leaf"|"step", id, t, y, g, focus, html, still}; to — лист, в который возвращаются из гравюры (html — его разметка); swap() ставит настоящую страницу, ему передаётся место списка
     function go_(o, swap){
@@ -506,9 +528,9 @@
       veil.style.opacity = el.style.opacity = ".001";
       // гравюра (на листе их шесть) летит со своего места на старой странице на своё место в новой. a — откуда, b — куда; размер слоя — больший из двух
       function pair(a, b, src, grow, low){
-        if(!a || !b || !src) return null; var r0 = a.getBoundingClientRect(), r1 = b.getBoundingClientRect(), p; if(r0.bottom <= TOP() + low || r0.top >= window.innerHeight) return null;
+        if(!a || !b || !src) return null; var r0 = a.getBoundingClientRect(), r1 = b.getBoundingClientRect(), p, b0; if(r0.bottom <= TOP() + low || r0.top >= window.innerHeight) return null;
         if(!grow && (r1.bottom <= TOP() || r1.top >= window.innerHeight)) return null;
-        p = {f:flyer(x, src, grow ? r1 : r0), src:a, from:grow ? tr(r0, r1) : "none", to:grow ? "none" : tr(r1, r0), land:null}; p.f.style.transform = p.from; b.style.visibility = "hidden"; F.push(p); return p;
+        b0 = grow ? r1 : r0; p = {f:flyer(x, src, b0), src:a, land:null, at:function(q){ return "translate3d("+mix(r0.left - b0.left, r1.left - b0.left, q).toFixed(2)+"px,"+mix(r0.top - b0.top, r1.top - b0.top, q).toFixed(2)+"px,0) scale("+mix(r0.width/b0.width, r1.width/b0.width, q).toFixed(4)+")"; }}; p.to = p.at(1); p.f.style.transform = p.at(0); b.style.visibility = "hidden"; F.push(p); return p;
       }
       function has(i){ return loadedPic(i) ? pics[i].src : ""; }
       if(shown && !still && (o.kind === "in" || o.kind === "out")){
@@ -523,13 +545,14 @@
           if(r && ok && loadedPic(o.id)){ r.land = new Image(); r.land.src = pics[o.id].src; r.land.alt = ""; r.land.decoding = "sync"; if(r.land.decode) r.land.decode().catch(function(){}); }
         }
       }
-      menuShow(o.kind === "in" || o.kind === "leaf" || o.kind === "step" || !!o.to);
+      menuShow(o.kind === "in" || o.kind === "leaf" || o.kind === "step" || !!o.to, o.to ? "" : o.id);
       // Гравюры прозрачные: две друг на друге темнеют. Поэтому летящая проявляется в том же кадре, в котором прячется та, из которой она вылетает,
       // а гравюра в копии под ней не показывается до конца: летящая снимается вместе со слоем
       // садится в строку та же миниатюра, что стоит в списке (уменьшенная большая на вид чуть светлее); подмена — на ходу, пока гравюра движется
       function settle_(){ F.forEach(function(p){ if(p.land && p.land.parentNode !== p.f) p.f.replaceChild(p.land, p.f.firstChild); }); }
       function lift_(){ F.forEach(function(p){ p.f.style.opacity = ""; p.src.style.visibility = "hidden"; }); }
       F.forEach(function(p){ p.f.style.opacity = ".001"; }); x.undo = function(){ F.forEach(function(p){ p.src.style.visibility = ""; }); };
+      function soar(){ var a; lift_(); F.forEach(function(p){ a = Pr.run(p.f, function(q){ return {transform:p.at(q)}; }, FLY); }); return a; }   // прозрачности короче: страница уже проступила, а гравюра мягко садится
       var go = false, done = function(){ if(X !== x || x.done) return; x.done = true; veil.style.opacity = el.style.opacity = "1";
         if(!go){ lift_(); F.forEach(function(p){ p.f.style.transform = p.to; }); }   // нажали ещё раз до начала движения: гравюра сразу на новом месте
         go = true; settle_(); release(x, function(){ swap(y); }); };
@@ -541,13 +564,13 @@
         var D_ = !F.length ? 220 : o.kind === "in" ? FLY_IN : FLY_OUT, last;
         if(!F.length){ anim_(veil, {opacity:[0, 1]}, {duration:D_, easing:"ease-in-out"}); last = anim_(el, {opacity:[0, 1]}, {duration:D_, easing:"ease-in-out"}); }
         else if(o.kind === "in"){
-          lift_(); F.forEach(function(p){ anim_(p.f, {transform:[p.from, p.to]}, {duration:D_, easing:EASE}); });
-          anim_(veil, {opacity:[0, 1]}, {duration:D_*.5, easing:"ease-out"}); last = anim_(el, {opacity:[0, 1]}, {duration:D_*.62, delay:D_*.38, easing:"ease-out"});
+          last = soar();
+          anim_(veil, {opacity:[0, 1]}, {duration:D_*.5, easing:"ease-out"}); anim_(el, {opacity:[0, 1]}, {duration:D_*.62, delay:D_*.38, easing:"ease-out"});
         } else {
-          lift_(); F.forEach(function(p){ anim_(p.f, {transform:[p.from, p.to]}, {duration:D_, easing:IO}); }); later(x, settle_, D_*.55);
-          anim_(veil, {opacity:[0, 1]}, {duration:D_*.55, easing:"ease-in-out"}); last = anim_(el, {opacity:[0, 1]}, {duration:D_*.8, delay:D_*.2, easing:"ease-in-out"});
+          last = soar(); later(x, settle_, D_*.55);
+          anim_(veil, {opacity:[0, 1]}, {duration:D_*.55, easing:"ease-in-out"}); anim_(el, {opacity:[0, 1]}, {duration:D_*.8, delay:D_*.2, easing:"ease-in-out"});
         }
-        last.onfinish = done; later(x, done, D_ + 150);
+        last.onfinish = done; later(x, done, (F.length ? FLY : D_) + 150);
       };
       ready(x, el).then(run); later(x, run, 260);
     }
@@ -586,32 +609,43 @@
       [0, 1, -1, 2, -2].forEach(function(d){ sheetOf(L[(n + d + L.length) % L.length]).items.forEach(function(y){ near_.push(y.id); }); }); feed(12);
     }
     // соседняя статья: лист уже едет или поехал за пальцем с x0
-    function turn(d, x0, ms){
+    function turn(d, x0, v){
       if(!(leaf && art) && !(X && !X.turn) || leaf && art && alone()) return;
       if(X && X.released) cancel_();
       if(X && !X.turn){ queued = d; X.finish(); return; }   // ещё идёт вход: ставим статью, за ней и листаем
-      if(X){ if(X.turn) X.finish(); queued = d; return; }
+      if(X){ if(X.turn) hold(); queued = d; return; }   // лист ещё едет: следующий поедет с этого же места
       if(!leaf || !art) return;   // уже уходим из статьи на вкладку
-      var p = side(d), x = begin(), still = H.still(), w = wide(), el = m, o; delete near2[d]; stopNear(); x.turn = true; sheetsBy(p.id); x0 = x0 || 0; ms = ms || 400;
-      x.nodes.push(p.el);
+      x0 = x0 || 0; var ex = x0*d > 0 ? side(-d) : null, p = side(d), x = begin(), still = H.still(), w = wide(), el = m, c = cover, dist = -d*w - x0; delete near2[d]; if(ex) delete near2[-d]; stopNear(); x.turn = true; x.p = p; x.d = d; sheetsBy(p.id);
+      cover = null; if(c){ clearTimeout(c.tm); x.nodes.push(c.el); el.style.opacity = ".001"; }
+      x.nodes.push(p.el); if(ex) x.nodes.push(ex.el); el.style.transform = x0 ? "translate3d("+x0+"px,0,0)" : ""; shift(p, d*w + x0); if(ex) shift(ex, x0 - d*w);
       var done = false; x.finish = function(){
         if(done || X !== x) return; done = true;
-        var veil = node("ic-kl-veil"); x.nodes.push(veil); bay.insertBefore(veil, p.el); halt(p.el); shift(p, 0);
+        if(x.held){ halt(p.el); halt(el); shift(p, x.held.x); el.style.transform = "translate3d("+(x.held.x - d*w)+"px,0,0)"; if(c){ halt(c.el); shift(c, x.held.x - d*w); } }   // лист под пальцем: стоит, где застали, прежняя страница рядом с ним
+        else { var veil = node("ic-kl-veil"); x.nodes.push(veil); bay.insertBefore(veil, p.el); halt(p.el); shift(p, 0); }
         later(x, function(){ x.turn = false; cancel_(); settled(); }, 1500);   // адрес так и не сменился: слой не остаётся
         H.step(d);
       };
-      spin(W.c[O() + p.k], ms); lock = p.k;
+      spin(W.c[O() + p.k], T_ROW); lock = p.k;
       if(still){ x.finish(); return; }
-      later(x, function(){ x.finish(); }, ms + 320);
+      later(x, function(){ x.finish(); }, T_LIST + 320);
       Promise.race([p.ready, new Promise(function(r){ setTimeout(r, 200); })]).then(function(){
-        if(X !== x || done) return; o = {duration:ms, easing:"cubic-bezier(.22,.8,.2,1)", fill:"forwards"};
-        el.animate({transform:["translate3d("+x0+"px,0,0)", "translate3d("+(-d*w)+"px,0,0)"]}, o);
-        p.el.animate({transform:["translate3d("+(d*w + x0)+"px,0,0)", "translate3d(0,0,0)"]}, o).onfinish = x.finish;
+        if(X !== x || done) return; x.go = true; v = (v || 0)/dist;
+        ride(el, x0, -d*w, T_LIST, v); if(c) ride(c.el, x0, -d*w, T_LIST, v); if(ex) ride(ex.el, x0 - d*w, -2*d*w, T_LIST, v);
+        ride(p.el, d*w + x0, 0, T_LIST, v).onfinish = x.finish;
       });
     }
+    // статья едет, а её тронули: лист остаётся на месте, страницу под него ставит release
+    function hold(){ var x = X; if(!x || !x.turn || x.held) return; var at = x.go ? xNow(x.p.el) : x.d*wide(); x.held = Math.abs(at) < 2 ? null : {x:at, x0:at}; x.finish(); }
+    function seatHeld(x){   // настоящая страница встала: лист закрывает её, пока она не нарисована, и дальше они едут вместе
+      var at = x.held.x, c = x.p.el, q = queued; x.nodes.splice(x.nodes.indexOf(c), 1); queued = 0; cancel_(); halt(m); uncover();
+      cover = {el:c, leaf:true, y:window.scrollY}; m.style.opacity = ".001"; mv(at); c = cover; c.tm = setTimeout(function(){ two(function(){ if(cover === c) uncover(); }); }, 160);
+      if(q){ turn(q, at, x.held.v); return; }
+      if(tch){ base(x.held.x0); tch.cut = true; if(x.held.moved) pull(tch.px); return; }
+      var sd = at > 0 ? -1 : 1, nbr = alone() ? null : side(sd); if(nbr) shift(nbr, at + sd*wide()); back(at, 0, nbr, sd); ahead();
+    }
     // ---------- меню статьи: в body, стоит, пока читают и листают ----------
-    function menuShow(on){
-      var u;
+    function menuShow(on, i){
+      var u, one;
       if(!on){ if(menu){ var e = menu; menu = null; e.classList.remove("ic-kl-up"); e.classList.add("ic-kl-gone"); setTimeout(function(){ e.remove(); }, FLY_OUT); } return; }
       u = C.menu();
       if(!menu){
@@ -623,6 +657,7 @@
       }
       var b = menu.querySelectorAll("button"); menu.setAttribute("aria-label", u.label);
       b[0].setAttribute("aria-label", u.prev); b[1].setAttribute("aria-label", u.home); b[2].setAttribute("aria-label", u.next);
+      one = !!i && !!C.order && !plateTab(i) && (C.order(i) || [0, 0]).length < 2; b[0].hidden = b[2].hidden = one;   // в мотиве одна гравюра: листать нечего, остаётся кнопка списка
     }
 
     // ---------- пальцем по странице ----------
@@ -632,59 +667,71 @@
       if(e.touches.length > 1){ if(G) lift({type:"touchcancel"}); return; }
       if(!m || !m.isConnected || leaf && !fl && !art || X && !X.turn && !X.released || !q || !q.closest || !q.closest("#iconologie,.ic-kl-bay,.ic-kl-shield") || q.closest(".ic-stack") || H.busy()) return;
       if(p.clientX < EDGE || p.clientX > VW() - EDGE || vv && vv.scale > 1.02) return;   // у края — жест Safari «назад»
-      var cut = !!fl, i; for(i = 0; fl && i < 4; i++) fl.end(); if(fl) return;
-      if(X && X.turn) X.finish();   // статья ещё едет: ставим её, а это касание листает дальше
-      if(X && q.classList.contains("ic-kl-shield")) follow(e.target);   // щит сейчас снимут   // лист ещё едет: сразу ставим его, за ним и последнее нажатое
+      var cut = !!fl, at = grab(); if(fl) return;   // лист ещё едет: остаётся под пальцем
+      if(X && X.turn) hold();
+      if(X && q.classList.contains("ic-kl-shield")) follow(e.target);   // щит сейчас снимут
       if(!q.isConnected) follow(e.target);   // страницу под пальцем только что сменили: дальше касание приходит лишь на убранный узел
       tch = {id:p.identifier, x:p.clientX, y:p.clientY, px:p.clientX, pt:e.timeStamp, v:0, cut:cut};
+      if(at) base(at); else if(leaf && cover && !X){ at = xNow(m); if(Math.abs(at) > 2){ halt(m); halt(cover.el); base(at); } }
+    }
+    // начало движения: at — где сейчас страница (0 — на месте). un — куда поведут, ещё неизвестно
+    function base(at){
+      clearTimeout(rest); clearTimeout(idleT); clearTimeout(aheadT); stopRow();
+      if(leaf) G = {art:true, k:W.near, ox:0, os:0}; else { var k = here(); seen.k = want.k = k; want.t = seen.t; lock = k; G = {k:k, ox:W.x - W.c[O()+k], os:W.s - fit(W.c[O()+k])}; }
+      G.x = at; G.b = at; G.un = true; G.d = 0; G.cur = null; G.x0 = tch.x - at; if(at) pull(tch.x);
     }
     function mine(e){ return tch && [].filter.call(e.changedTouches, function(t){ return t.identifier === tch.id; })[0]; }
     function move(e){
       var p = mine(e), dx, dy, d, x, n, dt, q, s; if(!p) return; dx = p.clientX - tch.x; dy = p.clientY - tch.y;
-      if(!G){
-        if(Math.sqrt(dx*dx + dy*dy) < 7) return; s = window.getSelection && window.getSelection();
-        if(leaf && X){ if(X.released) cancel_(); else { tch.wait = true; return; } }   // соседняя ещё ставится: подождать следующего движения
-        if(Math.abs(dy)*1 > Math.abs(dx)/1.1 || fl || !(on() || leaf && art && !X) || s && !s.isCollapsed){ tch = null; return; }   // вверх или вниз: обычная прокрутка
-        if(leaf){ clearTimeout(aheadT); stopRow(); G = {art:true, x0:tch.wait ? tch.x : p.clientX, x:0, d:0, cur:null, k:W.near, ox:0, os:0}; }
-        else {
-        uncover(); clearTimeout(rest); clearTimeout(idleT); stopRow(); var k = here(); seen.k = want.k = k; want.t = seen.t;
-        G = {k:k, x0:p.clientX, x:0, d:0, cur:null, ox:W.x - W.c[O()+k], os:W.s - fit(W.c[O()+k])}; lock = k;
-        }
+      dt = e.timeStamp - tch.pt; if(dt > 0){ tch.v = mix(tch.v, (p.clientX - tch.px)/dt, .5); tch.px = p.clientX; tch.pt = e.timeStamp; }
+      if(leaf && X){   // соседняя статья ещё ставится: лист уже идёт за пальцем
+        if(X.released) cancel_();
+        else { tch.wait = true; if(X.held && Math.abs(dx) > Math.abs(dy)){ X.held.moved = true; X.held.x = X.held.x0 + dx; shift(X.p, X.held.x); m.style.transform = "translate3d("+(X.held.x - X.d*wide())+"px,0,0)"; if(e.cancelable) e.preventDefault(); } return; }
+      }
+      if(!G || G.un){
+        if(!tch.wait && Math.sqrt(dx*dx + dy*dy) < 7) return; s = window.getSelection && window.getSelection();
+        if(Math.abs(dy)*1 > Math.abs(dx)/1.1 || fl || !(on() || leaf && art && !X) || s && !s.isCollapsed){ var g = G; G = null; tch = null; if(g && g.b) back(g.x, 0, g.cur, g.d); return; }   // вверх или вниз: обычная прокрутка
+        if(!G){ base(0); G.x0 = tch.wait ? tch.x : p.clientX; } G.un = false;
       }
       if(e.cancelable) e.preventDefault();
-      dt = e.timeStamp - tch.pt; if(dt > 0){ tch.v = mix(tch.v, (p.clientX - tch.px)/dt, .5); tch.px = p.clientX; tch.pt = e.timeStamp; }
-      x = p.clientX - G.x0; d = x < 0 ? 1 : -1;
-      if(G.art && alone()){ G.x = x*.28; m.style.transform = "translate3d("+G.x+"px,0,0)"; return; }   // тянется и возвращается
+      pull(p.clientX);
+    }
+    // лист под пальцем, 1:1
+    function pull(cx){
+      var x = cx - G.x0, d = x < 0 ? 1 : -1, n, q, s; tch.moved = true;
+      if(G.art && alone()){ G.x = x*.28; mv(G.x); return; }   // тянется и возвращается
       if(G.art){
-        if(G.cur && G.d !== d) shift(G.cur, G.d*wide()); G.d = d; G.cur = side(d); shift(G.cur, d*wide() + x); G.x = x; m.style.transform = "translate3d("+x+"px,0,0)";
+        if(G.cur && G.d !== d) shift(G.cur, G.d*wide()); G.d = d; G.cur = side(d); shift(G.cur, d*wide() + x); G.x = x; mv(x);
         q = clamp(Math.abs(x)/wide(), 0, 1); W.x = W.tx = mix(W.c[G.k], W.c[O() + G.cur.k], q); W.s = W.ts = fit(W.x); draw(); return;
       }
       n = near(seen.t, G.k, d);
       if(G.cur && G.d !== d) shift(G.cur, G.d*wide()); G.d = d;
       if(!n){ x *= .28; G.cur = null; } else { G.cur = pane(n[0], n[1], d); shift(G.cur, d*wide() + x); }
-      G.x = x; m.style.transform = "translate3d("+x+"px,0,0)";
+      G.x = x; mv(x);
       // ряд идёт вместе с пальцем; если он был сдвинут, возвращается к своему месту по ходу
       q = clamp(Math.abs(x)/wide(), 0, 1); s = Math.max(0, 1 - q*4); W.x = W.tx = (n && (n[0] === seen.t || D.by[seen.t].fam && D.by[n[0]].fam === D.by[seen.t].fam) ? mix(W.c[O()+G.k], W.c[O(n[0])+n[1]], q) : W.c[O()+G.k]) + G.ox*s; W.ts = fit(W.x); W.s = W.ts + G.os*s; draw();
     }
     function lift(e){
-      var g = G, q = tch, x, d, p, v, w = wide(), yes, ms, o, el = m; tch = null;
-      if(!g){ if(q && q.cut) skip = performance.now(); return; }
-      G = null; skip = performance.now(); x = g.x; d = g.d; p = g.cur; v = !q || e.timeStamp - q.pt > 80 ? 0 : q.v; m.style.transform = "";
-      yes = p && e.type !== "touchcancel" && (Math.abs(x) > w*.3 || -d*v > .3) && -d*v > -.15;
-      if(g.art){
-        if(yes){ turn(d, x, clamp((w - Math.abs(x))/Math.max(Math.abs(v), 1.1)*1.5, 220, 420)); return; }
-        spin(W.c[g.k], 260); if(H.still()){ if(p) shift(p, d*w); return; }
-        o = {duration:260, easing:EASE}; el.animate({transform:["translate3d("+x+"px,0,0)", "none"]}, o); if(p){ shift(p, d*w); p.el.animate({transform:["translate3d("+(d*w + x)+"px,0,0)", "translate3d("+d*w+"px,0,0)"]}, o); }
+      var g = G, q = tch, x, v, w = wide(), D_, n, p; tch = null;
+      v = !q || e.timeStamp - q.pt > 80 ? 0 : q.v; if(e.type === "touchcancel") v = 0;
+      if(!g){
+        if(q && q.cut) skip = performance.now();
+        if(q && X && X.held && !X.released && X.held.moved){ skip = performance.now(); X.held.v = v; if(e.type !== "touchcancel") queued = way(X.held.x, v, w, true); }   // быстрый второй свайп: страница ещё не встала, листаем дальше, как только встанет
         return;
       }
-      if(yes){
-        ms = clamp((w - Math.abs(x))/Math.max(Math.abs(v), 1.1)*1.5, 220, 420); want.t = p.t; want.k = p.k; lock = p.k;
-        if(p.t !== seen.t){ var was = seen.t; wallKeep(p.t); var sf = D.by[was].fam && D.by[was].fam === D.by[p.t].fam; mark(p.t, d); if(sf) spin(W.c[O(p.t)], ms); else put(W.c[O(p.t) + p.k]); H.go(D.by[p.t].href, was, true); } else spin(W.c[O() + p.k], ms);
-        if(H.still()){ land(p); uncover(); } else slide(p, d, x, ms); return;
-      }
-      spin(W.c[g.k], 260); if(H.still()){ if(p) shift(p, d*w); idle(); return; }
-      o = {duration:260, easing:EASE}; el.animate({transform:["translate3d("+x+"px,0,0)", "none"]}, o); if(p){ shift(p, d*w); p.el.animate({transform:["translate3d("+(d*w + x)+"px,0,0)", "translate3d("+d*w+"px,0,0)"]}, o); }
-      setTimeout(function(){ if(!G && !fl) idle(); }, 300);
+      G = null; skip = performance.now(); x = g.x;
+      D_ = g.un || e.type === "touchcancel" ? 0 : way(x, v, w, g.b);
+      if(D_ && !(g.art ? !alone() : (n = near(seen.t, g.k, D_)))) D_ = 0;
+      if(!D_){ if(g.art && alone() || !g.cur) v *= .28; spin(W.c[O() + (g.art ? g.k - O() : g.k)], T_BACK); back(x, v, g.cur, g.d); if(g.art) ahead(); else if(H.still()) idle(); else setTimeout(function(){ if(!G && !fl) idle(); }, T_BACK + 40); return; }
+      if(g.art){ turn(D_, x, v); return; }
+      if(g.cur && g.d !== D_) shift(g.cur, g.d*w + x); p = pane(n[0], n[1], D_); shift(p, D_*w + x); want.t = p.t; want.k = p.k; lock = p.k;
+      if(p.t !== seen.t){ var was = seen.t; wallKeep(p.t); var sf = D.by[was].fam && D.by[was].fam === D.by[p.t].fam; mark(p.t, D_); if(sf) spin(W.c[O(p.t)], T_ROW); else put(W.c[O(p.t) + p.k]); H.go(D.by[p.t].href, was, true); } else spin(W.c[O() + p.k], T_ROW);
+      if(H.still()){ land(p); uncover(); } else slide(p, D_, x, v);
+    }
+    // куда листать: быстрый палец или больше трети экрана; 0 — вернуть. hot — лист подхвачен на ходу, тогда хватает направления
+    function way(x, v, w, hot){
+      var d = Math.abs(v) > .3 ? (v < 0 ? 1 : -1) : Math.abs(x) > w*.3 ? (x < 0 ? 1 : -1) : 0;
+      if(d && (v*d > .15 || !hot && x*d > 0)) return 0; return d;
     }
     function follow(n){ n.addEventListener("touchmove", move, {passive:false}); ["touchend","touchcancel"].forEach(function(k){ n.addEventListener(k, up, {passive:true}); }); }
     function up(e){ if(mine(e)) lift(e); }
@@ -719,13 +766,13 @@
       var A = []; clearTimeout(viewT); if(viewEnd) viewEnd();
       if(!H.still()) L.forEach(function(p, i){
         var o = old[i], tx = p.nextElementSibling, n; halt(p); halt(tx); n = p.getBoundingClientRect(); if(!vis(n)) return;
-        if(vis(o)) A.push([p, p.animate([{transform:"translate("+(o.left-n.left)+"px,"+(o.top-n.top)+"px) scale("+o.width/n.width+")"}, {transform:"none"}], {duration:380, easing:EASE})]);
+        if(vis(o)) A.push([p, Pr.run(p, function(q){ return {transform:"translate("+((o.left-n.left)*(1-q)).toFixed(2)+"px,"+((o.top-n.top)*(1-q)).toFixed(2)+"px) scale("+mix(o.width/n.width, 1, q).toFixed(4)+")"}; }, 640)]);
         else A.push([p, p.animate([{opacity:0}, {opacity:1}], {duration:300, delay:80, fill:"backwards"})]);
         A.push([tx, tx.animate([{opacity:0}, {opacity:0}, {opacity:1}], {duration:380, easing:"ease-out"})]);
       });
       // Safari изредка показывает только первый кадр движения и стоит на нём до следующего действия (запись iPhone 17, «Боги и люди»): гравюры на полпути, подписей нет.
       // Поэтому конец ставится и по часам: движение снимается, а слои перерисовываются заново
-      if(A.length){ viewEnd = function(){ viewEnd = null; A.forEach(function(x){ x[1].cancel(); x[0].style.opacity = ".999"; }); requestAnimationFrame(function(){ requestAnimationFrame(function(){ A.forEach(function(x){ x[0].style.opacity = ""; }); }); }); }; viewT = setTimeout(function(){ if(viewEnd) viewEnd(); }, 460); }
+      if(A.length){ viewEnd = function(){ viewEnd = null; A.forEach(function(x){ x[1].cancel(); x[0].style.opacity = ".999"; }); requestAnimationFrame(function(){ requestAnimationFrame(function(){ A.forEach(function(x){ x[0].style.opacity = ""; }); }); }); }; viewT = setTimeout(function(){ if(viewEnd) viewEnd(); }, 720); }
       feed(8); idle();
     }
 
@@ -757,10 +804,10 @@
 
     return {
       // страница вкладки целиком и сразу: прямой заход, «назад», возврат, смена языка. Место ставит сайт, потом settle()
-      mount:function(t, full){ var d; data(); wallKeep(t); halt_(); d = D.by[tab] && D.by[t] ? Math.sign(D.by[t].i - D.by[tab].i) : 0; var had = !!stack() && !!W.el && W.el.isConnected; art = null; queued = 0; menuShow(false); build(t, full); mark(t, d, !had); lock = -1; seen = {t:t, k:0}; want = {t:t, k:0}; measure(); feed(8); },
-      settle:function(){ if(!on() || fl) return; if(!hs.length) measure(); hydrate(); lock = -1; wallPics(); put(at(O() + Math.round(place()))); seen.k = W.near - O(); feed(8); idle(); },
+      mount:function(t, full){ var d, rk = leaf && W.k; data(); wallKeep(t); halt_(); d = D.by[tab] && D.by[t] ? Math.sign(D.by[t].i - D.by[tab].i) : 0; var had = !!stack() && !!W.el && W.el.isConnected; art = null; queued = 0; menuShow(false); build(t, full); mark(t, d, !had); if(had && rk && rk === W.k) softRow = performance.now() + 400; lock = -1; seen = {t:t, k:0}; want = {t:t, k:0}; measure(); feed(8); },
+      settle:function(){ if(!on() || fl) return; if(!hs.length) measure(); hydrate(); lock = -1; wallPics(); var x_ = at(O() + Math.round(place())); if(performance.now() < softRow) spin(x_, T_ROW); else put(x_); seen.k = W.near - O(); feed(8); idle(); },
       // статья (эмблема i): вкладка выбрана, ряд групп на месте, выделена её группа, внизу меню
-      leaf:function(i){ data(); halt_(); var s = sheetOf(i), t = s ? plateTab(i).id : C.article(i).t, was = leaf && tab === t, now = insert(article(i), t); leaf = true; art = i; tab = t; hs = []; cur.forEach(function(i){ var x = pics[i]; if(x && x.st === 1 && !(s && s.items.some(function(y){ return y.id === i; }))){ x.st = 0; x.removeAttribute("src"); } }); cur = s ? s.items.map(function(y){ return y.id; }) : []; if(s) pics_(m, t); var k = item(t, i).k; seen = {t:t, k:k}; want = {t:t, k:k}; mark(t, 0, now); lock = k; if(was) spin(W.c[O() + k], 300); else put(W.c[O() + k]); menuShow(true); if(s) sheetsBy(i); if(!X) ahead(); },
+      leaf:function(i){ data(); halt_(); var s = sheetOf(i), t = s ? plateTab(i).id : C.article(i).t, rk = W.k, had = !!W.el && W.el.isConnected, now = insert(article(i), t); leaf = true; art = i; tab = t; hs = []; cur.forEach(function(i){ var x = pics[i]; if(x && x.st === 1 && !(s && s.items.some(function(y){ return y.id === i; }))){ x.st = 0; x.removeAttribute("src"); } }); cur = s ? s.items.map(function(y){ return y.id; }) : []; if(s) pics_(m, t); var k = item(t, i).k; seen = {t:t, k:k}; want = {t:t, k:k}; mark(t, 0, now); lock = k; if(had && rk === W.k && !now) spin(W.c[O() + k], T_ROW); else put(W.c[O() + k]); menuShow(true, s ? "" : i); if(s) sheetsBy(i); if(!X) ahead(); },
       // переход: что показать (o) и чем поставить настоящую страницу (swap)
       go:function(o, swap){ data(); if(o.kind === "in" || o.kind === "leaf" || o.kind === "step") o.html = article(o.id); if(o.to) o.html = article(o.to); go_(o, swap); },
       turn:function(d){ turn(d); },

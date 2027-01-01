@@ -125,6 +125,29 @@
     var o = {duration:all, easing:"linear", fill:"both"}; if(pseudo) o.pseudoElement = pseudo;
     return el.animate(k, o);
   }
+  // ---------- пружина: одна кривая на все движения «Мотивов» и книг на listy.js ----------
+  // Перелёт 2 %, дальше тихо оседает. Кривая задаётся кадрами, а не easing:"linear(…)": Safari ведёт linear() главным потоком, и движение стоит, пока страница
+  // собирается; кадры он отдаёт отрисовке целиком. v — скорость пальца (доля пути за мс), с неё движение и начинается. Браузер без linear() — прежняя плавная
+  var ICPr = window.ICPr = (function(){
+    var ok = !!(window.CSS && CSS.supports && CSS.supports("transition-timing-function", "linear(0,1)")), A = 6.786, W = 5.445;
+    function make(v){   // v — доля пути за всё время хода
+      var a = A, w = W, k, f, top, i; v = v || 0;
+      for(k = 0; k < 12; k++){
+        f = (function(w, v){ return function(t){ return 1 - Math.exp(-a*t)*(Math.cos(w*t) + (a - v)/w*Math.sin(w*t)); }; })(w, v);
+        for(top = 0, i = 1; i <= 50; i++) top = Math.max(top, f(i/50)); if(top <= 1.0205) break;
+        if(w > 1) w *= .7; else v = Math.min(v, a)*.9;
+      }
+      return function(t){ return t <= 0 ? 0 : t >= 1 ? 1 : f(t); };
+    }
+    var base = make(0);
+    return {ok:ok, at:function(t){ return ok ? base(t) : sc(t); }, ms:function(ms){ return ok ? ms : Math.round(ms*.6); },
+      run:function(el, fn, ms, v){
+        if(!ok) return tween(el, fn, ms*.6);
+        var f = v ? make(Math.max(-8, Math.min(14, v*ms))) : base, n = Math.ceil(ms/16), k = [], i; for(i = 0; i <= n; i++) k.push(fn(f(i/n)));
+        return el.animate(k, {duration:ms, easing:"linear", fill:"both"});
+      }};
+  })();
+  var PR_TAB = 600, PR_FLY = 660, PR_BOX = 560;
   // видимость содержимого: одно число на все блоки страницы
   var so = {n:0, from:1, to:1, t0:0, ms:0, list:[], kind:null, h:{}, tab:null};
   function softVis(){ return so.ms ? so.from + (so.to - so.from)*sc((performance.now() - so.t0)/so.ms) : so.to; }
@@ -4425,11 +4448,69 @@
     function ok(){ return gen === renderGen && hold === h && touchAt < t0; }
     requestAnimationFrame(function(){ if(!ok()) return; setAt = performance.now(); window.scrollTo(0, h.y ? h.y - 1 : 1); requestAnimationFrame(function(){ if(gen === renderGen && hold === h){ setAt = performance.now(); window.scrollTo(0, h.y); } }); });
   }
+  // ---------- «Мотивы»: гравюра вырастает из своей карточки в статью и возвращается в неё ----------
+  // Прежняя страница (сами узлы, не копия) переносится в неподвижный слой поверх, настоящая сразу ставится под ним. Слой гаснет, гравюра летит.
+  // Шапка, текст и бумага проступают сами. Двигаются только transform и opacity. Касание посреди полёта сразу ставит страницу: лист под пальцем живой.
+  function flyEnd(){ var f = fly; if(!f) return; fly = null; clearTimeout(f.tm); window.removeEventListener("touchstart", flyEnd, true); document.documentElement.classList.remove("ic-flying"); if(f.hide) f.hide.style.visibility = ""; f.nodes.forEach(function(e){ e.remove(); }); }
+  function flyBox(img, r){   // где в рамке сама картинка (object-fit: contain)
+    var w = img.naturalWidth || 1, h = img.naturalHeight || 1, k = Math.min(r.width/w, r.height/h); return {left:r.left + (r.width - w*k)/2, top:r.top + (r.height - h*k)/2, width:w*k, height:h*k};
+  }
+  function flyTop(){ var st = pinStack(); return st ? Math.max.apply(null, [st].concat([].slice.call(st.querySelectorAll(".ic-kl-gr:not(.ic-kl-off),.ic-mot-rwrap"))).map(function(e){ return e.getBoundingClientRect().bottom; })) : 0; }
+  function motFly(back, go){
+    var p = parseHash(), was = parseHash(cameFromHash), b, id, card, im, src, a, y = window.scrollY, h = window.innerHeight, top = flyTop(), old, inn, cs, f, into;
+    into = !back && p.id && /[?&]from=motif/.test(location.hash) && was.motifs && was.mid; if(!into && !(p.motifs && p.mid && was.id && /[?&]from=motif/.test(cameFromHash) && camNow())) return false;
+    b = books[into ? p.slug : was.slug]; id = into ? p.id : was.id; if(!isKl(b) || !b.byId[id] || b.byId[id].sheet || !motG || !MOT.ready) return false;
+    function cardOf(){ return root.querySelector('.ic-mot-grid .ic-gal-item[data-slug="'+b.slug+'"][data-id="'+id+'"] .ic-gal-img img'); }
+    im = into ? cardOf() : root.querySelector(":scope > .ic-cam .ic-cam-hero"); if(into && !im) return false;
+    a = im && im.complete && im.naturalWidth ? into ? flyBox(im, im.getBoundingClientRect()) : im.getBoundingClientRect() : null; if(a && (a.top + a.height*.6 < top || a.top > h - 30)) a = null;
+    src = a && im.currentSrc;
+    flyEnd(); old = document.createElement("div"); old.className = "ic-fly-old"; old.setAttribute("aria-hidden", "true"); old.inert = true;
+    cs = getComputedStyle(root); inn = document.createElement("div"); inn.className = root.className; inn.style.cssText = root.style.cssText+";min-height:"+root.offsetHeight+"px;background:"+cs.backgroundImage+";background-color:"+(into ? cs.backgroundColor : "transparent")+";background-position:"+cs.backgroundPosition+";background-size:"+cs.backgroundSize+";background-repeat:"+cs.backgroundRepeat;
+    old.appendChild(inn); document.body.appendChild(old); while(root.firstChild) inn.appendChild(root.firstChild); old.scrollTop = y;
+    var bb = inn.querySelector(".back-bar"); if(bb){ var bc = bb.cloneNode(true); bb.replaceWith(bc); root.appendChild(bb); }   // строка «Library» у сайта одна и переедет в новую шапку: в слое остаётся её копия
+    f = fly = {nodes:[old]}; document.documentElement.classList.add("ic-flying");
+    go();
+    if(fly !== f) return true;
+    var hero = into ? root.querySelector(":scope > .ic-cam .ic-cam-hw") : cardOf(), c = hero && hero.getBoundingClientRect(), top2 = flyTop(), F = null, img, sharp;
+    if(hero && !into){ hero.loading = "eager"; c = hero.complete && hero.naturalWidth ? flyBox(hero, c) : a ? {left:c.left, top:c.top + (c.height - c.width)/2, width:c.width, height:c.width} : c; }
+    if(c && (c.top + c.height*.6 < top2 || c.top > h - 30)) c = null;   // карточки не видно: просто мягкая смена
+    if(a && c){
+      var big = a.width > c.width ? a : c, t = function(z){ return [z.left - big.left, z.top - big.top, z.width/big.width]; }, t0 = t(a), t1 = t(c);
+      F = document.createElement("div"); F.className = "ic-fly-pic"; F.style.cssText = "left:"+big.left+"px;top:"+big.top+"px;width:"+big.width+"px;height:"+big.height+"px";
+      img = new Image(); img.alt = ""; img.decoding = "sync"; img.src = src; F.appendChild(img); document.body.appendChild(F); f.nodes.push(F); f.hide = hero; hero.style.visibility = "hidden"; im.style.visibility = "hidden";
+      var tr = function(q){ return {transform:"translate3d("+(t0[0] + (t1[0] - t0[0])*q).toFixed(2)+"px,"+(t0[1] + (t1[1] - t0[1])*q).toFixed(2)+"px,0) scale("+(t0[2] + (t1[2] - t0[2])*q).toFixed(4)+")"}; }; F.style.transform = tr(0).transform;
+      // на место садится та же картинка, что стоит там: большая в статье, маленькая в карточке; подмена на ходу, когда уже декодирована
+      sharp = new Image(); sharp.alt = ""; sharp.decoding = "sync"; sharp.src = into ? camImg(b, id) : hero.getAttribute("src"); var put = function(){ if(fly === f && img.parentNode === F) F.replaceChild(sharp, img); };
+      if(sharp.decode) sharp.decode().then(function(){ if(into) put(); else f.land = put; if(f.half) put(); }, function(){});
+    }
+    window.addEventListener("touchstart", flyEnd, {capture:true, passive:true});
+    requestAnimationFrame(function(){ requestAnimationFrame(function(){
+      if(fly !== f) return; var D = F ? PR_FLY : 260, x;
+      x = old.animate([{opacity:1},{opacity:0}], {duration:F ? D*.55 : D, easing:"ease", fill:"both"});
+      if(F){ ICPr.run(F, tr, D).onfinish = function(){ if(fly === f) flyEnd(); }; setTimeout(function(){ f.half = true; if(f.land) f.land(); }, D*.35); } else x.onfinish = function(){ if(fly === f) flyEnd(); };
+    }); });
+    f.tm = setTimeout(function(){ if(fly === f) flyEnd(); }, PR_FLY + 500);
+    return true;
+  }
+  var fly = null, flyWait = 0;
   var navigateAll = navigate;
-  navigate = function(back, animate){
+  navigate = function(back, animate, again){
     var p = parseHash(), b = p.slug && books[p.slug], from = camNow(), own = isKl(b) && b.meta && klReady(b) && window.Listy && from && camCur === b && (p.view === "part" || p.id && b.byId[p.id] || !p.view && !p.id);
     if(p.slug === "camerarius" || p.slug === "symbola1705") camLib(); else if(p.slug === "verrien") klLib({slug:p.slug});
     var ua = camUA; camUA = false;
+    if(!own && !calmStill() && !ua){
+      var into = p.id && !back && /[?&]from=motif/.test(location.hash), h1 = location.hash, sq;
+      // книга ещё грузится: страница мотива остаётся на месте, ждём недолго и летим; не успела — обычный переход
+      if(into && isKl({slug:p.slug}) && !(b && b !== "error" && klReady(b)) && !again && root.querySelector(":scope > .ic-mot")){
+        sq = ++flyWait; var ready = false, go1 = function(){ if(ready || sq !== flyWait) return; ready = true; if(location.hash === h1) navigate(back, animate, true); };
+        setTimeout(go1, 1500); openBook(p.slug, {silent:true}, function(bk){ if(bk) klLib(bk, go1); else go1(); }); return;
+      }
+      if(motFly(back, function(){
+        if(from && window.Listy) camKl(camCur).exit();
+        camOwn = ""; camLeft = null; camGroup = null; navSeq++; var y2 = namesUi.pos[location.hash]; backTo = back && y2 != null ? {hash:calmHash(location.hash), y:y2} : null; if(!back) calmForget();
+        camPodl(); calmSwap(function(){ navBack = back; route(); navBack = false; }, true); if(p.id) camNudge();
+      })) return;
+    }
     if(!own){ if(from && window.Listy){ var k0 = camKl(camCur); if(!k0.isLeaf()) camLeave(camCur, cameFromHash); k0.exit(); } camOwn = ""; camLeft = null; camGroup = null; navigateAll(back, animate); return; }
     var L = camKl(b), h = cameFromHash, was = parseHash(h), wasIt = was.id && b.byId[was.id], sh = isSym(b) && back && wasIt && !wasIt.sheet && L.isLeaf() && L.tab() === "sheets" ? symData(b).plateOf[wasIt.id] : null;
     // из гравюры назад на лист: если до неё долистали с другого листа, открывается тот, где она стоит
@@ -4782,7 +4863,6 @@
   var MOT_CHEV = '<svg class="ic-mot-chev" width="12" height="8" viewBox="0 0 12 8" fill="none" aria-hidden="true"><path d="M1.5 1.5 6 6l4.5-4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
   var MOT_CHK = '<svg class="ic-mot-chk" width="16" height="12" viewBox="0 0 16 12" fill="none" aria-hidden="true"><path d="M1.5 6.5 5.5 10.5 14.5 1.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
   var MOT_DASH = '<svg class="ic-mot-dash" width="12" height="2" viewBox="0 0 12 2" fill="none" aria-hidden="true"><path d="M1 1h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
-  var T_BK = 280;
   function motBookLabel(cur){
     var n = MOT.books.length, b;
     if(cur.all) return t("motBkBtn",{b: t("motBkAllS")});
@@ -4840,18 +4920,23 @@
     var hd = box.querySelector(".ic-mot-bookbtn"), body = box.querySelector(".ic-mot-bkbody");
     if(box.classList.contains("ic-open") === open){ if(done) done(); return; }
     box.classList.toggle("ic-open", open); hd.setAttribute("aria-expanded", open ? "true" : "false");
-    body.getAnimations().forEach(function(a){ a.cancel(); });
-    var rows = [].slice.call(body.querySelectorAll(".ic-mot-bkrow"));
-    rows.forEach(function(r){ r.getAnimations().forEach(function(a){ a.cancel(); }); });
     if(motBkReduce()){ body.hidden = !open; if(done) done(); return; }
-    var H = open ? (body.hidden = false, body.scrollHeight) : body.offsetHeight;
-    var a = body.animate([{height:(open ? 0 : H)+"px"},{height:(open ? H : 0)+"px"}], {duration:T_BK, easing:"cubic-bezier(0,0,.2,1)", fill:"both"});
-    rows.forEach(function(r){ r.animate([{opacity:open ? 0 : 1},{opacity:open ? 1 : 0}], {duration:T_BK, easing:"cubic-bezier(0,0,.2,1)", fill:"both"}); });
-    a.onfinish = function(){
-      a.cancel(); rows.forEach(function(r){ r.getAnimations().forEach(function(x){ x.cancel(); }); });
-      if(!open) body.hidden = true;
-      if(done) done();
-    };
+    // Высота стоит сразу, а едут готовые слои: поле выезжает из-под своей строки, всё, что ниже, съезжает вместе с ним
+    var host = box.parentNode, now = box.bkD ? box.bkD() : open ? 1 : 0; (box.bkA || []).forEach(function(a){ a.cancel(); });
+    body.hidden = false; var H = body.offsetHeight, rows = [].slice.call(body.querySelectorAll(".ic-mot-bkrow")), L = belowOf(host, H), to = open ? 0 : 1, t0 = performance.now(), me;
+    function d(p){ p = open ? p : Math.min(1, p); return now + (to - now)*p; }   // d — какая часть списка спрятана
+    host.classList.add("ic-bk-mv");
+    me = box.bkA = [ICPr.run(box, function(p){ return {transform:"translateY("+(-H*d(p)).toFixed(2)+"px)"}; }, PR_BOX), ICPr.run(hd, function(p){ return {transform:"translateY("+(H*d(p)).toFixed(2)+"px)"}; }, PR_BOX)]
+      .concat(L.map(function(e){ return ICPr.run(e, function(p){ return {transform:"translateY("+(-H*d(p)).toFixed(2)+"px)"}; }, PR_BOX); }),
+        rows.map(function(r){ return r.animate([{opacity:1 - now},{opacity:1 - to}], {duration:open ? 320 : 220, easing:"ease", fill:"both"}); }));
+    box.bkD = function(){ return d(ICPr.at((performance.now() - t0)/ICPr.ms(PR_BOX))); };
+    me[0].onfinish = function(){ if(box.bkA !== me) return; if(!open) body.hidden = true; me.forEach(function(a){ a.cancel(); }); box.bkA = box.bkD = null; host.classList.remove("ic-bk-mv"); if(done) done(); };
+  }
+  // что стоит ниже e и попадёт на экран, пока оно ездит на h: сетка — карточками, остальное — блоками
+  function belowOf(e, h){
+    var o = [], top = window.innerHeight + h; function add(x){ var r = x.getBoundingClientRect(); if(r.top < top && r.bottom > -h && r.height) o.push(x); }
+    while((e = e.nextElementSibling)){ var g = e.querySelector(".ic-mot-grid,.ic-mot-hold"); if(g) [].forEach.call(g.children, add); else if(e.children.length > 1 && !e.classList.contains("ic-mot-kidsbox")) [].forEach.call(e.children, add); else add(e); }
+    return o;
   }
   var motBkDoc = false;
   // host — контейнер со всеми такими полями страницы (делегирование); cur — выбранные книги (меняется на месте), mid — мотив (или null), onChange — перерисовать страницу под новый выбор
@@ -4956,11 +5041,11 @@
   // Обе страницы уже в разметке, поэтому замена — смена панелей; остальное как в обычном переходе. Подложка выбранной половины своя, .ic-mot-pill.
   var msPend = 0, cp = null;   // cp — ход подложки: {f, t, t0}
   function capGo(nav, to){
-    var cap = nav.querySelector(".ic-mot-cap"), pill = cap.querySelector(".ic-mot-pill"), as = cap.querySelectorAll("a"), f = cp ? cp.f + (cp.t - cp.f)*sc((performance.now() - cp.t0)/MENU_MS) : 1 - to;
+    var cap = nav.querySelector(".ic-mot-cap"), pill = cap.querySelector(".ic-mot-pill"), as = cap.querySelectorAll("a"), f = cp ? cp.f + (cp.t - cp.f)*ICPr.at((performance.now() - cp.t0)/ICPr.ms(PR_TAB)) : 1 - to;
     function mix(p){ return "rgba(236,229,212,"+(.62 + .38*p).toFixed(3)+")"; }
     cap.setAttribute("data-pos", to); [].forEach.call(as, function(a, i){ a.classList.toggle("on", i === to); });
     [pill, as[0], as[1]].forEach(function(e){ if(e.softA) e.softA.cancel(); });
-    pill.softA = tween(pill, function(p){ return {transform:"translate3d("+(100*(f + (to - f)*p)).toFixed(2)+"%,0,0)"}; }, MENU_MS);
+    pill.softA = ICPr.run(pill, function(p){ return {transform:"translate3d("+(100*(f + (to - f)*p)).toFixed(2)+"%,0,0)"}; }, PR_TAB);
     as[0].softA = tween(as[0], function(p){ return {color:mix(1 - (f + (to - f)*p))}; }, MENU_MS); as[1].softA = tween(as[1], function(p){ return {color:mix(f + (to - f)*p)}; }, MENU_MS);
     var me = cp = {f:f, t:to, t0:performance.now()};
     pill.softA.onfinish = function(){ if(cp !== me) return; cp = null; [pill, as[0], as[1]].forEach(function(e){ if(e.softA) e.softA.cancel(); e.softA = null; }); };
@@ -5189,14 +5274,19 @@
       var a = tabsEl.querySelector('[aria-pressed="true"]'), b = tabsEl.querySelector('[data-cat="'+c+'"]'), e = tabsEl.querySelector(".ic-plt"), f;
       motUi.cat = c;
       if(a && b && a !== b){
-        f = e ? {x:e.offsetLeft + (new DOMMatrix(getComputedStyle(e).transform)).m41, w:e.offsetWidth} : {x:a.offsetLeft, w:a.offsetWidth};
+        f = e ? {x:e.offsetLeft + (new DOMMatrix(getComputedStyle(e).transform)).m41, w:e.getBoundingClientRect().width} : {x:a.offsetLeft, w:a.offsetWidth};
         [a, b].forEach(function(x){ var on = x === b; x.setAttribute("aria-pressed", on); x.setAttribute("aria-selected", on); });
         if(!e){ e = document.createElement("i"); e.className = "ic-plt"; tabsEl.appendChild(e); tabsEl.classList.add("ic-plt-on"); } else e.getAnimations().forEach(function(q){ q.cancel(); });
         e.style.width = b.offsetWidth+"px"; e.style.height = b.offsetHeight+"px"; e.style.top = b.offsetTop+"px";
-        var t = {x:b.offsetLeft, w:b.offsetWidth}, q = tween(e, function(p){ return {transform:"translateX("+(f.x + (t.x - f.x)*p).toFixed(2)+"px)", width:(f.w + (t.w - f.w)*p).toFixed(2)+"px"}; }, MENU_MS); e.softQ = q;
+        // край: раньше ленту крутил сам браузер, а подсветка ехала своим ходом, и у края они расходились рывком. Теперь лента ставится сразу, всё едет вместе
+        var t = {x:b.offsetLeft, w:b.offsetWidth}, l0 = tabsEl.scrollLeft, dl, q;
+        [].forEach.call(tabsEl.children, function(x){ if(x.softM){ if(x === b) l0 -= (new DOMMatrix(getComputedStyle(x).transform)).m41; x.softM.cancel(); x.softM = null; } });
+        tabsEl.scrollLeft = Math.max(0, b.offsetLeft - (tabsEl.clientWidth - b.offsetWidth)/2); dl = tabsEl.scrollLeft - l0;
+        if(Math.abs(dl) > .5) [].forEach.call(tabsEl.children, function(x){ if(x === e) return; var m_ = x.softM = ICPr.run(x, function(p){ return {transform:"translateX("+(dl*(1 - p)).toFixed(2)+"px)"}; }, PR_TAB); m_.onfinish = function(){ m_.cancel(); if(x.softM === m_) x.softM = null; }; });
+        q = ICPr.run(e, function(p){ return {transform:"translateX("+(f.x + dl + (t.x - f.x - dl)*p).toFixed(2)+"px)"}; }, PR_TAB); e.softQ = q;
+        ICPr.run(e, function(p){ return {width:(f.w + (t.w - f.w)*p).toFixed(2)+"px"}; }, PR_TAB);
         q.onfinish = function(){ if(e.softQ === q && e.parentNode){ e.parentNode.removeChild(e); tabsEl.classList.remove("ic-plt-on"); } };
         tabText(a, b, 0);
-        tabsEl.scrollTo({left:Math.max(0, b.offsetLeft - (tabsEl.clientWidth - b.offsetWidth)/2), behavior:"smooth"});
       }
       softLocal(function(){ if(motUi.cat === c){ fill(true); window.scrollTo(0, 0); } });
     }
@@ -5264,7 +5354,16 @@
     function paint(pend){
       var d2 = dyn(pend);
       root.querySelector(".ic-mot-ttl").innerHTML = d2.ttl; root.querySelector(".ic-mot-h1").innerHTML = d2.head; root.querySelector(".ic-mot-count").innerHTML = d2.count;
-      kidsBox.innerHTML = d2.kids; gridBox.innerHTML = d2.grid;
+      kidsBox.innerHTML = d2.kids; var hold_ = gridBox.querySelector(".ic-mot-hold"); gridBox.innerHTML = d2.grid; if(!pend) rise(hold_);
+    }
+    // сетка появляется: карточки поднимаются на место; если их места уже стояли пустыми, проступают только гравюры и подписи
+    function rise(quiet){
+      if(calmStill() || fly) return; var h = window.innerHeight, k = 0;
+      [].some.call(gridBox.querySelectorAll("li"), function(li){
+        var r = li.getBoundingClientRect(); if(r.top > h) return true; if(r.bottom < 0) return false;
+        if(quiet){ [".ic-gal-img img",".ic-gal-cap"].forEach(function(q){ var x = li.querySelector(q); if(x) x.animate([{opacity:0},{opacity:1}], {duration:260, easing:"ease"}); }); return false; }
+        var y = 16 + 5*Math.min(6, k++); ICPr.run(li, function(p){ return {transform:"translateY("+(y*(1 - p)).toFixed(2)+"px)"}; }, PR_TAB).onfinish = function(){ this.cancel(); }; li.animate([{opacity:.35},{opacity:1}], {duration:260, easing:"ease"});
+      });
     }
     MOT_CUR = cur.param;
     motMountBooks(root.querySelector(".ic-mot-bkhost"), cur, p.mid, function(){   // выбор книг: сетка и числа пересчитываются на месте, поле остаётся раскрытым
@@ -5285,15 +5384,18 @@
     });
     kidsBox.addEventListener("click", function(e){   // «ещё N» — раскрыть остальные метки на месте
       var moreB = e.target.closest(".ic-mot-more"); if(!moreB) return;
-      moreB.parentNode.classList.add("ic-mot-open"); moreB.parentNode.removeChild(moreB);
+      var box = moreB.parentNode, h = kidsBox.offsetHeight; box.classList.add("ic-mot-open"); box.removeChild(moreB); h = kidsBox.offsetHeight - h;
+      if(calmStill()) return;
+      belowOf(kidsBox, h).forEach(function(x){ ICPr.run(x, function(p){ return {transform:"translateY("+(-h*(1 - p)).toFixed(2)+"px)"}; }, PR_BOX).onfinish = function(){ this.cancel(); }; });
+      [].forEach.call(box.querySelectorAll(".ic-mot-kx"), function(x){ ICPr.run(x, function(p){ return {transform:"scale("+(.9 + .1*p).toFixed(4)+")"}; }, PR_BOX).onfinish = function(){ this.cancel(); }; x.animate([{opacity:0},{opacity:1}], {duration:260, easing:"ease"}); });
     });
     if(document.activeElement && document.activeElement !== document.body && document.activeElement.blur) document.activeElement.blur();
-    state.scroll = 0; restoreOrTop(gen);
+    state.scroll = 0; var back_ = namesUi.pos[location.hash] != null; restoreOrTop(gen); if(!pending && !back_) rise();
     if(pending) motGrid(function(){ if(gen === renderGen){ paint(false); motWarm(cur, gen); } }); else motWarm(cur, gen);
     nudgeRepaint();
   }
   // сетка показана: полные данные выбранных книг подгружаются в фоне, по одной, чтобы гравюра открывалась без ожидания
-  function motWarm(cur, gen){ setTimeout(function(){ if(gen === renderGen) motEnsure(cur.sel.slice(), gen, function(){}); }, 2500); }
+  function motWarm(cur, gen){ setTimeout(function(){ if(gen === renderGen) { if(cur.sel.some(function(b){ return b === "camerarius" || b === "symbola1705"; })) camLib(); motEnsure(cur.sel.slice(), gen, function(){}); } }, 1200); }
   // Метки мотивов на карточке статьи (после «Что изображено»): разметка секции; если данные ещё не загружены — заполняется позже
   // куда ведёт метка: гравюры с мотивом в этой же книге; если их нет (статья без гравюры) — во всех книгах; нет нигде — "" (метки нет)
   function motTagBook(slug, id){

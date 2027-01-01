@@ -12,7 +12,7 @@ html[data-menu] .ic .ic-stack.ic-kl-stack:not(.ic-stack-flow){background-color:v
 .ic .ic-kl-stack :is(.back-bar,.ic-kl-nav){background-color:var(--kl-bar)}
 /* подложка выбранной вкладки едет сама; со рядом групп она одного цвета, внутренние углы на стыке скруглены */
 .ic-kl-nav{--kl-pb:9px}
-.ic-kl-pl{position:absolute;left:0;top:0;height:100%;border-radius:12px;background:var(--kl-row);pointer-events:none;transition:transform .3s cubic-bezier(.3,.7,.2,1),width .3s cubic-bezier(.3,.7,.2,1);will-change:transform}
+.ic-kl-pl{position:absolute;left:0;top:0;height:100%;border-radius:12px;background:var(--kl-row);pointer-events:none;will-change:transform}
 .ic-kl-gron .ic-kl-nav .ic-kl-pl{height:calc(100% + var(--kl-pb) + 2px);border-radius:12px 12px 0 0}
 .ic-kl-nav .ic-kl-pl::before,.ic-kl-nav .ic-kl-pl::after{content:"";position:absolute;bottom:2px;width:12px;height:12px;opacity:0;transition:opacity .2s}
 .ic-kl-nav .ic-kl-pl::before{right:100%;background:radial-gradient(circle at 0 0,transparent 11.5px,var(--kl-row) 12px)}
@@ -25,7 +25,7 @@ html[data-menu] .ic .ic-stack.ic-kl-stack:not(.ic-stack-flow){background-color:v
 /* ---------- шапка: ряд групп ---------- */
 /* приклеен снизу к вкладкам, без групп прячется под шапку (z -1). clip, а не hidden: фокус не сдвинет */
 .ic .ic-kl-gr{position:absolute;z-index:-1;left:0;right:0;top:100%;height:51px;margin-top:-1px;overflow:hidden;overflow:clip;background:var(--kl-row);will-change:transform;touch-action:pan-y;-webkit-user-select:none;user-select:none;
-  font-family:var(--serif);transition:transform .3s cubic-bezier(.3,.7,.2,1),visibility .3s}
+  font-family:var(--serif);transition:transform .5s var(--pr),visibility .3s}
 .ic .ic-kl-gr.ic-kl-off{transform:translateY(-100%);visibility:hidden}
 /* слой только у ряда, он шириной в экран; у ленты названий слоя быть не должно (listy.js, «ряд групп») */
 .ic .ic-kl-gin{position:absolute;inset:0;overflow:hidden;overflow:clip;isolation:isolate}
@@ -190,14 +190,16 @@ html:has(#iconologie > .ic-kl-in),.ic .ic-kl{overflow-anchor:none}
 .ic-kl-cov img,.ic-kl-shield ~ .ic-kl-pane img{transition:none!important}
 
 /* нижнее меню: тёмная полоса цвета ряда групп, посередине круглая кнопка списка */
-.ic-kl-menu{position:fixed;z-index:9;left:0;right:0;bottom:0;display:flex;justify-content:center;align-items:flex-start;gap:40px;height:calc(64px + env(safe-area-inset-bottom));background:var(--kl-row);box-shadow:0 -4px 16px #0000002e;
-  transform:translateY(calc(100% + 24px));transition:transform .42s cubic-bezier(.3,.7,.2,1);-webkit-user-select:none;user-select:none}
+.ic-kl-menu{position:fixed;z-index:9;left:0;right:0;bottom:0;display:flex;justify-content:center;align-items:flex-start;gap:40px;height:calc(64px + env(safe-area-inset-bottom));background:var(--kl-row);box-shadow:0 -4px 16px #0000002e,0 16px 0 var(--kl-row);
+  transform:translateY(calc(100% + 24px));transition:transform .62s var(--pr);-webkit-user-select:none;user-select:none}
 .ic-kl-menu.ic-kl-up{transform:none}
 .ic-kl-menu.ic-kl-gone{pointer-events:none;transition:transform .48s cubic-bezier(.45,.05,.15,1)}
 .ic-kl-menu button{display:flex;align-items:center;justify-content:center;flex:none;width:52px;height:52px;margin:7px 0 0;padding:0;border:0;border-radius:50%;background:#5a5040;color:#f4f0e6;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 .ic-kl-menu button.ic-kl-home{width:74px;height:74px;margin-top:-17px;border:4px solid var(--kl-row);background:#efe9db;color:#1f1a14}
 .ic-kl-menu svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.ic-kl-menu button:active{opacity:.6}
+.ic-kl-menu button[hidden]{display:none}
+.ic-kl-menu button{transition:transform .48s var(--pr)}
+.ic-kl-menu button:active{transform:scale(.94);transition:transform .12s ease-out}
 .ic-kl-menu button:focus-visible{outline:2px solid #f4f0e6;outline-offset:3px}
 body:has(.ic-svx,.ic-lb,.ic-rb-sheet-open) .ic-kl-menu{visibility:hidden;pointer-events:none}
 
