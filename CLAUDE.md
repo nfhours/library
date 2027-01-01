@@ -2,6 +2,24 @@
 
 ## Метки отката
 
+### backup-before-verrien-risunki
+
+Состояние перед 433 рисунками Веррьена, вырезанными заново (326 монограмм, 86 кругов, 21 герб), и последними правками текста (app.js v328). Метка есть локально и в `origin`: `nfhours/library` = `91c5cd79`, `nfhours/verrien` = `047a7c0`. Книга остаётся закрытой (`wip`). Код оставить: только он читает номера листов монограмм, без них у людей останутся новые рисунки из кеша. Каждый откат новым коммитом.
+
+```sh
+# РИСУНКИ И ТЕКСТЫ (в клоне nfhours/verrien на ветке main). Номера картинок и листов поднять, а не убрать
+git fetch origin --tags
+python3 -c 'import json; json.dump({k:json.load(open("book.json"))[k] for k in ("imgV","thumbV","monoV")},open("/tmp/vr-nomera.json","w"))'
+git checkout backup-before-verrien-risunki -- entries.json img thumb mono
+python3 -c 'import json; n=json.load(open("/tmp/vr-nomera.json")); b=json.load(open("book.json")); b.update({k:{i:v+1 for i,v in d.items()} for k,d in n.items()}); json.dump(b,open("book.json","w"),ensure_ascii=False,indent=1)'
+git add book.json && git commit -m "Откат к backup-before-verrien-risunki" && git push origin main
+# и источники сборки, иначе следующая сборка вернёт новое
+cd ~/Projects/knigi-novye/verrien/komplekt/podacha && cp entries-do-risunkov.json entries.json && for d in img thumb mono; do cp ~/Projects/verrien/$d/*.webp $d/; done
+python3 -c 'import json; b=json.load(open("/Users/andreystepin/Projects/verrien/book.json")); json.dump({"img":b["imgV"],"thumb":b["thumbV"],"mono":b["monoV"]},open("/Users/andreystepin/Projects/library-ripa1603/tools/verrien_nomera.json","w"),separators=(",",":"))'
+
+# Только рисунки, тексты оставить: в первой части вместо «entries.json img thumb mono» назвать «img thumb mono» и у гербов в entries.json вернуть прежний ratio из метки
+```
+
 ### backup-before-verrien-nahodki
 
 Состояние перед внесением находок последней проверки Веррьена (app.js v327): 4 новые аллегории, обмен картинок 53-6 и 53-7, правки текстов, правописание книги, 93 перемещения по группам. Метка есть локально и в `origin`: `nfhours/library` = `955a27fb`, `nfhours/verrien` = `e9831f5`. Код и данные откатываются независимо, новым коммитом; для кода версию поднять (в примере 329; если занята — следующую). Книга остаётся закрытой (`wip`).

@@ -61,7 +61,8 @@ AGROUPS = {
 
 
 # пересобранные после выкладки картинки: номер в адресе, чтобы у людей не осталась старая из кеша
-IMGV = {"v1-53-6": 2, "v1-53-7": 2}
+# (img — крупные, thumb — миниатюры, mono — листы монограмм, общий номер у pN и hN); пишет tools/verrien_risunki.py
+NOM = json.load(open(os.path.join(ROOT, "tools/verrien_nomera.json"), encoding="utf-8"))
 
 
 def main():
@@ -92,7 +93,7 @@ def main():
         if x.get("plate") is not None and x["id"] in new:
             plates.setdefault(str(x["plate"]), x["id"])
     book = {k: old[k] for k in ("slug", "title", "subtitle", "author", "year", "place", "source", "sourceNote", "libThumb", "libTitle", "libAuthor", "libDesc", "coverTitle") if k in old}
-    book.update(themes=themes, agroups=agroups, oldPlates=plates, imgV=IMGV, thumbV=IMGV)
+    book.update(themes=themes, agroups=agroups, oldPlates=plates, imgV=NOM["img"], thumbV=NOM["thumb"], monoV=NOM["mono"])
     os.makedirs(OUT, exist_ok=True)
     json.dump(book, open(OUT + "book.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump({"items": items, "mono": mono}, open(OUT + "entries.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))

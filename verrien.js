@@ -59,8 +59,9 @@
     var sym = document.createElement("div"); sym.className = "vr-sym"; document.body.appendChild(sym);
     (function load(k){ fetch(base+"letters.svg").then(function(r){ if(!r.ok) throw 0; return r.text(); }).then(function(t){ sym.innerHTML = t; }).catch(function(){ if(k < 3) setTimeout(function(){ load(k+1); }, 900); }); })(0);
     function sheet(u){ return SHT[u] || (SHT[u] = new Promise(function(ok){ var i = new Image(); i.onload = function(){ var f = function(){ DONE.add(u); KEEP[u] = i; ok(); }; if(i.decode) i.decode().then(f, f); else f(); }; i.onerror = function(){ delete SHT[u]; ok(); }; i.src = u; })); }
-    function pu(g){ return base+"mono/p"+g+".webp"; }
-    function hu(g){ return base+"mono/h"+g+".webp"; }
+    var MV = book.meta && book.meta.monoV || {};   // номер пересобранного листа в адресе: без него у людей осталась бы старая картинка
+    function pu(g){ return base+"mono/p"+g+".webp"+(MV[g] ? "?v="+MV[g] : ""); }
+    function hu(g){ return base+"mono/h"+g+".webp"+(MV[g] ? "?v="+MV[g] : ""); }
     function bp(k){ return "background-position:"+(k%5*25)+"% "+((k/5|0)*50)+"%"; }
     // знак в круге — картинкой с decoding="sync": фон Safari раскодирует после показа, и на первых кадрах листа круг стоял пустым
     function big(u, k){ return '<span class="s"><img src="'+u+'" alt="" decoding="sync" draggable="false" style="left:'+(-(k%5)*100)+'%;top:'+(-(k/5|0)*100)+'%"></span>'; }

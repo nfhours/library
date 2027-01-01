@@ -4,6 +4,7 @@
 
 | Вещь | В книге | На сайте |
 |---|---|---|
+| v1-2-6 | vobiscam | vobiscum |
 | v1-10-2 | sort | sors |
 | v1-13-10 | croscit | crescit |
 | v1-17-10 | dissipepera | dissipera |
@@ -52,4 +53,5 @@
 | v1-58-11 | Talcanta che in | Tal canta che incanta |
 | v1-59-15 | en cubre lalevanta | encubre la levanta |
 | v1-60-14 | sil lega | si llega |
+| v1-61-7 | sie | fie |
 | v1-63-15 | lacescet | lacesset |

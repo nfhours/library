@@ -6,7 +6,8 @@
 
 Читает podacha/entries-do-nahodok.json и английский перевод из метки backup-before-verrien-nahodki, пишет podacha/entries.json,
 tools/verrien_en.json, _docs/verrien-opechatki.md и журнал popravki/vneseno.json (строка решения -> изменённые поля).
-Запускать можно сколько угодно раз: каждый раз считает от прежних данных.
+Запускать можно сколько угодно раз: каждый раз считает от прежних данных. После него нужен tools/verrien_risunki.py (рисунки и последние
+правки текста), а в список опечаток вернуть строки v1-2-6 и v1-61-7.
 """
 import json, os, re, subprocess
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
