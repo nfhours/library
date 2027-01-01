@@ -27,7 +27,6 @@ LANGS = ("ru", "en", "fr")
 THEMES = ("love", "plant", "bird", "beast", "thing", "arms", "hero", "snake", "sky", "sea")
 MOTTO = ("ru", "la", "fr", "it", "es", "nl", "en", "de")
 KN = {"k43.webp": 43, "k8.webp": 8, "k627.webp": 627}     # круги страницы «Книга»
-CARD = 43                                                  # карточка: орёл над пушкой
 META = {
     "title": {"original": "Symbola et emblemata", "ru": "Символы и эмблемы (1705)", "en": "Symbols and Emblems (1705)", "fr": "Symboles et emblèmes (1705)"},
     "author": "", "place": "Amsterdam", "year": 1705, "libThumb": "lib-thumb.webp",
@@ -130,10 +129,10 @@ def pics():
         shutil.copyfile(POD + "kniga/" + f, OUT + "kniga/" + f)
     for i in sorted(set(K["wall"].values()) | set(KN.values())):
         Image.open(POD + "big/%s.webp" % nn(i)).convert("RGBA").resize((560, 560), Image.LANCZOS).save(OUT + "stena/%s.webp" % nn(i), quality=40, alpha_quality=70, method=6)
-    c = Image.new("RGB", (220, 322), (240, 234, 219))     # как у соседних карточек: рисунок на бумаге
-    g = Image.open(POD + "big/%s.webp" % nn(CARD)).convert("RGBA").resize((204, 204), Image.LANCZOS)
-    c.paste(g, (8, 59), g)
-    c.save(OUT + "lib-thumb.webp", quality=88, method=6)
+    g = Image.open(OUT + "kniga/titul.webp").convert("RGBA")     # карточка: титульный лист, как у всех книг
+    c = Image.alpha_composite(Image.new("RGBA", g.size, (240, 234, 219, 255)), g).convert("RGB")
+    k = min(250 / c.width, 330 / c.height)
+    c.resize((round(c.width * k), round(c.height * k)), Image.LANCZOS).save(OUT + "lib-thumb.webp", quality=88, method=6)
     shutil.copyfile(OUT + "lib-thumb.webp", LIB)
     print("картинки: 840 × 3, строки en и fr, стена, «Книга», карточка")
 

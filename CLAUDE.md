@@ -2,6 +2,22 @@
 
 ## Метки отката
 
+### backup-before-kartochki
+
+Состояние перед описанием Веррьена на карточке и титульными листами Камерария (часть 1) и Петровской на главной (app.js v330). Метка есть локально и в `origin`: `nfhours/library` = `b534ca00`, `nfhours/verrien` = `d30867f`, `nfhours/camerarius` = `fb52fa4`, `nfhours/symbola1705` = `3c3ee03`. Откат новым коммитом; версию поднять (в примере 332; если занята — следующую).
+
+```sh
+# в клоне nfhours/library на ветке main: прежние картинки карточек
+git fetch origin --tags
+git checkout backup-before-kartochki -- books/_lib books/verrien/book.json tools/build_lib_thumbs.py tools/build_symbola1705.py tools/playwright-check/check_libhome.js
+sed -i '' 's/app.js?v=[0-9]*/app.js?v=332/' index.html
+sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "332"/' app.js
+git add app.js index.html && git commit -m "Откат к backup-before-kartochki" && git push origin main
+# убрать описание Веррьена (в клоне nfhours/verrien на ветке main)
+git fetch origin --tags
+git checkout backup-before-kartochki -- book.json && git commit -m "Откат к backup-before-kartochki" && git push origin main
+```
+
 ### backup-before-verrien-open
 
 Состояние перед открытием Веррьена для всех (app.js v329): предлоги не на краю строки, переносы длинных слов по слогам, имя автора на карточке. Метка есть локально и в `origin`: `nfhours/library` = `bea1b8f6`, `nfhours/verrien` = `d81b698` (там менялось только имя автора). Откат новым коммитом; для кода версию поднять (в примере 331; если занята — следующую).
