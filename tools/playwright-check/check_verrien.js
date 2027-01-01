@@ -28,7 +28,7 @@ const single = async (p, name) => { let r = await one(p); for(let i = 0; i < 28 
 
 async function data(b){
   const items = src.items, mono = src.mono;
-  ok('945 + 244 + 34', ['e','a','g'].map(k => items.filter(x => x.kind === k).length).join() === '945,244,34');
+  ok('945 + 248 + 34', ['e','a','g'].map(k => items.filter(x => x.kind === k).length).join() === '945,248,34');
   ok('2062 знака', mono.length === 2062 && site.mono.length === 2062);
   ok('темы и группы', JSON.stringify(book.themes.map(t => [t.name.ru, t.groups.map(g => g.ru)])) === JSON.stringify(src.themes));
   ok('группы аллегорий', JSON.stringify(book.agroups.map(g => g.ru)) === JSON.stringify(src.agroups));
@@ -53,7 +53,7 @@ async function data(b){
     }
     await single(p, t); say('вкладка '+t);
   }
-  ok('все 1223 на вкладках', seen === 1223, seen);
+  ok('все 1227 на вкладках', seen === 1227, seen);
   // статьи: каждая по прямому адресу
   for(const lang of ['ru','en','fr']){
     if(lang !== 'ru'){ await p.evaluate(l => document.querySelector('#back-bar-lang [data-lang='+l+']').click(), lang); await p.waitForTimeout(900); }

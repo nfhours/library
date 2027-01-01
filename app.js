@@ -9,7 +9,7 @@
   // у iOS Safari он относится к записи истории, и новая запись снова «auto».
   function ensureManual(){ try{ if(history.scrollRestoration !== "manual") history.scrollRestoration = "manual"; }catch(e){} }
   ensureManual();
-  var APP_VER = "327";
+  var APP_VER = "328";
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*$/, "") : "./";
   var root = document.getElementById("iconologie");
@@ -4026,7 +4026,7 @@
     if(!book.camL) book.camL = {};
     return book.camL[part] || (book.camL[part] = [].concat.apply([], camGroups(book, part).map(function(g){ return g.ids.map(function(id){ return book.byId[id]; }); })));
   }
-  function camImg(book, id, small){ if(isVer(book) && book.byId[id].kind === "g") small = false; if(isRp2(book)){ var pi = (book.byId[id].img||[])[0]; return !pi ? BLANK : small ? BASE+"books/ripa-proba/thumb/"+pi : bookBase(book)+"img/"+pi.replace(/\.webp$/, "_display.webp"); } var m = book.meta && book.meta.imgV, v = small ? book.meta && book.meta.thumbV : m && m[id]; return bookBase(book)+(small ? "thumb/" : "img/")+id+".webp"+(v ? "?v="+v : ""); }   // imgV, thumbV: пересобранные после выкладки (старые не должны остаться в кеше)
+  function camImg(book, id, small){ if(isVer(book) && book.byId[id].kind === "g") small = false; if(isRp2(book)){ var pi = (book.byId[id].img||[])[0]; return !pi ? BLANK : small ? BASE+"books/ripa-proba/thumb/"+pi : bookBase(book)+"img/"+pi.replace(/\.webp$/, "_display.webp"); } var m = book.meta && book.meta.imgV, t = book.meta && book.meta.thumbV, v = small ? t && typeof t === "object" ? t[id] : t : m && m[id]; return bookBase(book)+(small ? "thumb/" : "img/")+id+".webp"+(v ? "?v="+v : ""); }   // imgV, thumbV: пересобранные после выкладки (старые не должны остаться в кеше)
   function camTabHref(book, part){ return part ? hrefFor(book, part) : coverHref(book); }
   function camTextOf(book, part){ return book.camT && book.camT[state.lang+"-"+part]; }
   function camLoadText(book, part, cb){

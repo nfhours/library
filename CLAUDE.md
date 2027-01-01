@@ -2,6 +2,29 @@
 
 ## Метки отката
 
+### backup-before-verrien-nahodki
+
+Состояние перед внесением находок последней проверки Веррьена (app.js v327): 4 новые аллегории, обмен картинок 53-6 и 53-7, правки текстов, правописание книги, 93 перемещения по группам. Метка есть локально и в `origin`: `nfhours/library` = `955a27fb`, `nfhours/verrien` = `e9831f5`. Код и данные откатываются независимо, новым коммитом; для кода версию поднять (в примере 329; если занята — следующую). Книга остаётся закрытой (`wip`).
+
+```sh
+# ДАННЫЕ И КАРТИНКИ (в клоне nfhours/verrien на ветке main). Номер картинок 53-6 и 53-7 поднять, а не убрать, иначе у людей останутся новые из кеша
+git fetch origin --tags
+git checkout backup-before-verrien-nahodki -- book.json entries.json README.md img thumb
+git rm --quiet img/v2-2-15.webp img/v2-135-7.webp img/v2-146-12.webp img/v2-155-7.webp thumb/v2-2-15.webp thumb/v2-135-7.webp thumb/v2-146-12.webp thumb/v2-155-7.webp
+python3 -c 'import json; b=json.load(open("book.json")); b["imgV"]=b["thumbV"]={"v1-53-6":3,"v1-53-7":3}; json.dump(b,open("book.json","w"),ensure_ascii=False,indent=1)'
+git add book.json && git commit -m "Откат к backup-before-verrien-nahodki" && git push origin main
+# и источники сборки, иначе следующая сборка вернёт правки
+cd ~/Projects/knigi-novye/verrien/komplekt/podacha && cp entries-do-nahodok.json entries.json && cp perestanovka-do-nahodok.json perestanovka.json && for q in img thumb; do for k in 6 7; do git -C ~/Projects/verrien show backup-before-verrien-nahodki:$q/v1-53-$k.webp > $q/v1-53-$k.webp; done; done
+
+# КОД И АНГЛИЙСКИЙ (в клоне nfhours/library на ветке main). Только после отката данных: прежний код не знает номеров картинок, но работает
+git fetch origin --tags
+git checkout backup-before-verrien-nahodki -- app.js index.html verrien.js tools/build_verrien.py tools/verrien_en.json tools/playwright-check/check_verrien.js
+git rm --quiet tools/verrien_nahodki.py _docs/verrien-opechatki.md
+sed -i '' 's/app.js?v=[0-9]*/app.js?v=329/' index.html
+sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "329"/' app.js
+git add app.js index.html verrien.js tools && git commit -m "Откат к backup-before-verrien-nahodki" && git push origin main
+```
+
 ### backup-before-verrien-pravki
 
 Состояние перед правками Веррьена после переноса (app.js v326): 240 французских, 234 английских и 67 русских названий, переходы к монограммам и от них без пустой бумаги, обводка крестика. Метка есть локально и в `origin`: `nfhours/library` = `98a974a7`, `nfhours/verrien` = `07c195d`. Код и названия откатываются независимо, новым коммитом; для кода версию поднять (в примере 328; если занята — следующую). Книга остаётся закрытой (`wip`).

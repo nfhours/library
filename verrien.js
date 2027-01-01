@@ -25,7 +25,7 @@
       all:"All single letters", more1:"More with this letter: {n}", more:"More with these letters: {n}", pairs:"The same letters in pairs", like:"Similar: {n}"},
     fr:{nav:"Parties du livre", themes:"Thèmes", viewsLabel:"Affichage", views:["Liste","Grille"], next:"La suite", tabs:["Chiffres","Emblèmes","Allégories","Armes"], page:"Page", pg:"page",
       pager:"Feuilleter", prev:"Précédent", nxt:"Suivant", back:"Vers la liste",
-      leadE:["emblème avec devises","emblèmes avec devises"], leadA:["figure en médaillons : vertus, sciences, passions","figures en médaillons : vertus, sciences, passions"],
+      leadE:["emblème avec devises","emblèmes avec devises"], leadA:["figure en médaillons : vertus, sciences, passions","figures en médaillons : vertus, sciences, passions"],
       leadG:["cadre pour des armoiries. Des bêtes et des personnages tiennent l’écu, une autre figure le surmonte","cadres pour des armoiries. Des bêtes et des personnages tiennent l’écu, une autre figure le surmonte"],
       pick:"Choisir les lettres", letters:"Lettres", drums:"Molettes", paper:"Signe sur papier", dark:"Blanc sur fond sombre", erase:"Effacer", toLetters:"Retour aux lettres", big:"Chiffre en grand", close:"Fermer", mono:"Chiffre", letter:"Lettre", empty:"vide", add:"Ajouter une lettre", other:"Autre dessin",
       h1:"Composez vos initiales : une, deux ou trois lettres", h2:"Tournez les molettes sur vos initiales", none:"Le livre n’a pas de chiffre {k}",

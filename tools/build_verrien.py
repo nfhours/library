@@ -10,7 +10,7 @@
 Пишет в репозиторий данных ~/Projects/verrien (GitHub Pages, nfhours/verrien):
   book.json    — сведения для карточки на главной (как у прежней books/verrien), темы с группами и группы аллегорий на трёх языках,
                  oldPlates — куда ведут старые адреса #/verrien/plate/N
-  entries.json — items: 945 эмблем, 244 аллегории, 34 герба в порядке страницы; mono: 2062 знака [буквы, лист, место на листе, страница]
+  entries.json — items: 945 эмблем, 248 аллегорий, 34 герба в порядке страницы; mono: 2062 знака [буквы, лист, место на листе, страница]
   img/ thumb/ mono/  — как в комплекте;  letters.svg — буквы интерфейса из Картари;  lib-thumb.webp, title.webp — из books/verrien
 Номер экземпляра и заметки о нём (поле note у знаков) на сайт не идут.
 """
@@ -60,6 +60,10 @@ AGROUPS = {
     "Пороки и беды": ("Vices and woes", "Vices et maux")}
 
 
+# пересобранные после выкладки картинки: номер в адресе, чтобы у людей не осталась старая из кеша
+IMGV = {"v1-53-6": 2, "v1-53-7": 2}
+
+
 def main():
     D = json.load(open(POD + "entries.json", encoding="utf-8"))
     EN = json.load(open(os.path.join(ROOT, "tools/verrien_en.json"), encoding="utf-8"))
@@ -76,7 +80,7 @@ def main():
         assert x["ru"] and x["fr"] and x["en"] and x["page"], x["id"]
         items.append(x)
     kinds = [x["kind"] for x in items]
-    assert (kinds.count("e"), kinds.count("a"), kinds.count("g"), len(D["mono"])) == (945, 244, 34, 2062)
+    assert (kinds.count("e"), kinds.count("a"), kinds.count("g"), len(D["mono"])) == (945, 248, 34, 2062)
     assert len({x["id"] for x in items}) == len(items)
     themes = [{"name": L(n, *THEMES[n]), "groups": [L(g, *GROUPS[g]) for g in gs]} for n, gs in D["themes"]]
     agroups = [L(n, *AGROUPS[n]) for n in D["agroups"]]
@@ -88,7 +92,7 @@ def main():
         if x.get("plate") is not None and x["id"] in new:
             plates.setdefault(str(x["plate"]), x["id"])
     book = {k: old[k] for k in ("slug", "title", "subtitle", "author", "year", "place", "source", "sourceNote", "libThumb", "libTitle", "libAuthor", "libDesc", "coverTitle") if k in old}
-    book.update(themes=themes, agroups=agroups, oldPlates=plates)
+    book.update(themes=themes, agroups=agroups, oldPlates=plates, imgV=IMGV, thumbV=IMGV)
     os.makedirs(OUT, exist_ok=True)
     json.dump(book, open(OUT + "book.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump({"items": items, "mono": mono}, open(OUT + "entries.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))

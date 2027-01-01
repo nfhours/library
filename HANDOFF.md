@@ -872,7 +872,10 @@ e9c36a9|2026-10-25|Fix cartb20 page: 417 -> 378
 
 ## Веррьен на listy.js (v326, `#/verrien`; закрыт, status "wip")
 
-**Книгу не открывать, пока не сделан финальный прогон: `_docs/verrien-proverka.md`.** Сам прогон ещё не делался.
+**Книгу открывает только владелец.** Финальный прогон (`_docs/verrien-proverka.md`) сделан 31.12.2026, его решения внесены в v328.
+
+- **v328, находки последней проверки:** `tools/verrien_nahodki.py` берёт решения владельца (`komplekt/popravki/reshenie.json`) и заново собирает `podacha/entries.json` и `tools/verrien_en.json` от прежних данных; журнал `komplekt/popravki/vneseno.json`. Аллегорий 248, вещей 1227. Опечатки книги, оставленные исправленными: `_docs/verrien-opechatki.md`. Пересобранные картинки получают номер в `imgV`/`thumbV` (`IMGV` в `tools/build_verrien.py`; `thumbV` у Веррьена по вещам, у Камерария одно число). Откат: `backup-before-verrien-nahodki`.
+- **Перевырезка рисунков** (326 знаков и 119 картинок): `_review/verrien-vyrezka/`. На сайт не ставить до слова владельца.
 
 - Комплект: `~/Projects/knigi-novye/verrien/komplekt/` (одобренная проба в `podacha/proba/`). Данные: репозиторий `nfhours/verrien`, локально `~/Projects/verrien`, сборка `python3 tools/build_verrien.py`. Английский перевод: `tools/verrien_en.json`.
 - Код: `verrien.js` (экран монограмм, настройки книги, слова), `verrien.css` (всё под `html.vr-on`), в `app.js` — `isVer`, `verKl`, `verArticle`, `verOld`, `klLib`. Движок: `fam`, `subs`, `solo`, `norow`, `nofin`, `host.pane`, `host.seat` (`_docs/shablon-knigi.md`).
