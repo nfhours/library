@@ -2,6 +2,20 @@
 
 ## Метки отката
 
+### backup-before-knopki
+
+Состояние перед v338: окна Веррьена (`#vr-big`, `.vr-sym`) не остаются внизу других страниц; app.js v337. Метка есть локально и в `origin`: `nfhours/library` = `77b1d6e1`. Данные книг не менялись. Откат новым коммитом; версию поднять (в примере 340; если занята — следующую).
+
+```sh
+# в клоне nfhours/library на ветке main
+git fetch origin --tags
+git checkout backup-before-knopki -- app.js index.html listy.css verrien.js verrien.css
+git rm --quiet tools/playwright-check/check_chuzhoe.js
+sed -i '' 's/app.js?v=[0-9]*/app.js?v=340/' index.html
+sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "340"/' app.js
+git add app.js index.html && git commit -m "Откат к backup-before-knopki" && git push origin main
+```
+
 ### backup-before-motivy-3
 
 Состояние перед переключателем «Книги / Мотивы» без пустой бумаги, плавным текстом при входе в статью (v336) и подключением Веррьена к «Мотивам» (v337); app.js v335. Метка есть локально и в `origin`: `nfhours/library` = `eb12263e`, `nfhours/verrien` = `73ecc2a` (данные Веррьена не менялись). Откат новым коммитом; версию поднять (в примере 340; если занята — следующую).

@@ -255,11 +255,12 @@
     }
     function from(){ var c = card(); if(!c) return "scale(.9)"; var r = c.getBoundingClientRect(), l = parseFloat(St.style.left), t = parseFloat(St.style.top), k = r.width/parseFloat(St.style.width); return "translate("+(r.left-l)+"px,"+(r.top-t)+"px) scale("+k+")"; }
     function open(i){ if(busy || I >= 0) return; I = i; put(RR[i]); B.classList.add("on"); var c = card(); anim(St, {transform:[from(), "none"]}, {duration:460, easing:"cubic-bezier(.3,.9,.25,1)"}); c.style.visibility = "hidden"; $("#vr-x").focus({preventScroll:true}); }
-    function close(now){
+    // now — сразу; away — ушли из книги: тает вместе со страницей (OUT_MS в app.js), потом его прячет index.html
+    function close(now, away){
       if(I < 0 || (busy && !now)) return;
       var c = card(), t0 = St.style.transform || "none"; St.style.transform = ""; var t = from(); busy = 1; B.classList.remove("on");
       function end(){ if(c) c.style.visibility = ""; St.innerHTML = ""; I = -1; busy = 0; }
-      var a = now ? null : anim(St, {transform:[t0, t]}, {duration:340, easing:"cubic-bezier(.35,.7,.25,1)", fill:"forwards"});
+      var a = away ? anim(St, {opacity:[1,0]}, {duration:110, fill:"forwards"}) : now ? null : anim(St, {transform:[t0, t]}, {duration:340, easing:"cubic-bezier(.35,.7,.25,1)", fill:"forwards"});
       if(a) a.onfinish = function(){ end(); a.cancel(); }; else end();
       if(document.activeElement && B.contains(document.activeElement)) document.activeElement.blur();
     }
@@ -281,9 +282,11 @@
     function up(){ hb.off(); if(!dn) return; var d = dn; dn = null; if(!d.a) return close(); if(d.a === "x"){ if(Math.abs(d.dx) > 54) step(d.dx < 0 ? 1 : -1, d.dx); else step(1e9, d.dx); } else if(d.dy > 80) close(); else { var t = St.style.transform; St.style.transform = ""; anim(St, {transform:[t, "none"]}, {duration:620, easing:OK}); } }
     B.addEventListener("pointerup", up); B.addEventListener("pointercancel", up);
     B.addEventListener("wheel", function(e){ e.preventDefault(); }, {passive:false});
-    B.addEventListener("touchmove", function(e){ e.preventDefault(); }, {passive:false});
+    // на кнопке дрожь пальца не отменяется: после отменённого touchmove iPhone не присылает click, и «×» не срабатывал (то же в sohranit.js)
+    var tx = 0, ty = 0; B.addEventListener("touchstart", function(e){ tx = e.touches[0].clientX; ty = e.touches[0].clientY; }, {passive:true});
+    B.addEventListener("touchmove", function(e){ var q = e.touches[0]; if(e.cancelable && (e.touches.length > 1 || !e.target.closest("button") || Math.hypot(q.clientX-tx, q.clientY-ty) > 10)) e.preventDefault(); }, {passive:false});
     document.addEventListener("keydown", function(e){ if(I < 0) return; if(e.key === "Escape") close(); if(e.key === "ArrowRight") step(1); if(e.key === "ArrowLeft") step(-1); if(e.key === "Tab") e.preventDefault(); });
-    window.addEventListener("hashchange", function(){ close(true); });
+    window.addEventListener("hashchange", function(){ var away = !/^#\/verrien(?![^\/?])/.test(location.hash); B.classList.toggle("go", away); close(true, away); });
 
     // обводка — только когда ходят клавишами: после пальца Safari рисовал её на крестике
     ["pointerdown","touchstart","mousedown"].forEach(function(n){ window.addEventListener(n, function(){ R0.classList.remove("vr-kb"); }, {passive:true, capture:true}); });

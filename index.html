@@ -24,6 +24,8 @@
   html[data-menu]{background:url(img/foxing_n.png) 220px 140px/1400px repeat,url(img/paper_n.jpg) 0 0/1024px repeat,#ddd8ce}
   html[data-menu]:has(.ic-home){background:url(img/paper_n.jpg) 0 0/1024px repeat,#ddd8ce}
   html[data-menu] body{background:none}
+  /* Крупный вид и буквы монограмм Веррьена лежат прямо в body. Вне его страниц их нет вовсе; правило здесь, чтобы не ждать verrien.css */
+  html:not(.vr-on) :is(#vr-big,.vr-sym){display:none!important}
   :where(#iconologie){min-height:100vh;min-height:100lvh;background:#e9e6df}
   /* Верхняя строка шапки — один в один как верхняя строка шапки 94hours.com (Header.astro, .r1): высота 37px на телефоне /
      61px от 900px, фон #16130f, поля 20px / 40px, слева вордмарк LIBRARY (16px / 18px высотой, как ANDREY STEPIN),
@@ -80,6 +82,6 @@
 <div class="back-bar"><span class="back-bar-brand" id="back-bar-brand"></span><span id="back-bar-lang"></span></div>
 <div id="iconologie" data-book="library" data-top="52px"></div>
 <div id="ic-podl" aria-hidden="true"></div>
-<script src="app.js?v=337"></script>
+<script src="app.js?v=338"></script>
 </body>
 </html>

@@ -8,6 +8,14 @@
 
 ---
 
+## Чужие кнопки внизу страниц (v338, 02.01.2027)
+
+- Задание: `~/Projects/knigi-novye/verrien/knopki/PROMT.md`. Отчёт: `_review/knopki/`. Откат: CLAUDE.md, `backup-before-knopki`.
+- `#vr-big` и `.vr-sym` лежат в body; без `html.vr-on` их прячет правило в `index.html` (не в `verrien.css`). Новый узел книги в body — прятать так же и прогнать `check_chuzhoe.js`.
+- Пустой слой листания `.ic-kl-bay` на других страницах — `display:none`.
+- Уход с открытым крупным видом: класс `go`, тает 110 мс вместе со страницей.
+- Крупный вид: на кнопках сдвиг пальца до 10 точек не отменяется, иначе iPhone не присылает `click`.
+
 ## «Мотивы»: Веррьен, переключатель без пустой бумаги (v336–v337, 01.01.2027)
 
 - Задание: `~/Projects/knigi-novye/motivy-3/PROMT.md`. Отчёт, доски, видео: `_review/motivy-3/`. Откат: CLAUDE.md, `backup-before-motivy-3`.

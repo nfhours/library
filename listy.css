@@ -50,6 +50,7 @@ html:has(#iconologie > .ic-kl-in),.ic .ic-kl{overflow-anchor:none}
 #iconologie:has(> .ic-kl-in){overflow-x:clip}
 #iconologie > .ic-kl{touch-action:pan-y pinch-zoom}
 .ic-kl-bay{position:fixed;z-index:3;inset:0;overflow:hidden;pointer-events:none}
+.ic-kl-bay:empty{display:none} /* слой остаётся в body и после ухода из книги: пустой на других страницах не нужен */
 .ic.ic-kl-pane{position:absolute;left:0;top:0;height:100%;min-height:0;overflow:hidden;background:none;will-change:transform;animation:none}
 .ic .ic-kl{animation:none!important}
 
