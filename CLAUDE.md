@@ -2,6 +2,20 @@
 
 ## Метки отката
 
+### backup-before-sohranit-vezde
+
+Состояние перед v340 (выход из всех книг на главную и вход в них без пустой бумаги) и v341 (сохранение гравюр во всех книгах); app.js v339. Метка есть локально и в `origin`: `nfhours/library` = `4770cb79`. Данные книг не менялись. Откат новым коммитом; версию поднять (в примере 343; если занята — следующую).
+
+```sh
+# в клоне nfhours/library на ветке main. Обе части:
+git fetch origin --tags
+git checkout backup-before-sohranit-vezde -- app.js index.html
+git rm --quiet tools/playwright-check/check_vyhod.js
+sed -i '' 's/app.js?v=[0-9]*/app.js?v=343/' index.html
+sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "343"/' app.js
+git add app.js index.html && git commit -m "Откат к backup-before-sohranit-vezde" && git push origin main
+```
+
 ### backup-before-perehody
 
 Состояние перед v339: вход в Веррьена и выход на главную без пустой бумаги, нижняя панель Safari не темнеет, экран монограмм готов заранее; app.js v338. Метка есть локально и в `origin`: `nfhours/library` = `8b47fa83`. Данные книг не менялись. Откат новым коммитом; версию поднять (в примере 341; если занята — следующую).

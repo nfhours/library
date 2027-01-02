@@ -8,6 +8,13 @@
 
 ---
 
+## Все книги: вход и выход без пустой бумаги (v340, 02.01.2027)
+
+- Задание: `~/Projects/knigi-novye/sohranit-vezde/PROMT.md`, часть 1. Откат: CLAUDE.md, `backup-before-sohranit-vezde`.
+- Приём тот же, `calmMelt` (ниже, v339), теперь для любой книги. Страница книги — узел `.ic-wrap` или `.ic-ch-outer` в корне. Логотип открывает главную на прежнем месте.
+- Карточка Картари вела на старый адрес `#/cartari/home`, оттуда шёл второй переход; теперь сразу `#/cartari`.
+- Проверка: `check_vyhod.js [адрес] [webkit|chromium] [ширина] [книги]`.
+
 ## Веррьен: вход и выход без пустой бумаги (v339, 02.01.2027)
 
 - Задание: `~/Projects/knigi-novye/verrien/perehody/PROMT.md`. Отчёт, видео, замеры: `_review/perehody/`. Откат: CLAUDE.md, `backup-before-perehody`.

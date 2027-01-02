@@ -9,7 +9,7 @@
   // у iOS Safari он относится к записи истории, и новая запись снова «auto».
   function ensureManual(){ try{ if(history.scrollRestoration !== "manual") history.scrollRestoration = "manual"; }catch(e){} }
   ensureManual();
-  var APP_VER = "339";
+  var APP_VER = "340";
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*$/, "") : "./";
   var root = document.getElementById("iconologie");
@@ -2883,7 +2883,7 @@
     var title = m.libTitle ? (m.libTitle[L] || m.libTitle.ru) : bt(m.title);
     var desc = !wip && m.libDesc ? (m.libDesc[L] || m.libDesc.ru) : "";
     return '<li class="ic-lib-row'+(wip ? " ic-lib-wip" : "")+'" data-slug="'+esc(b.slug)+'"'+
-        (wip ? ' aria-disabled="true"' : ' tabindex="0" role="link"'+(m.home && m.chapters ? ' data-home="1"' : ""))+'>'+
+        (wip ? ' aria-disabled="true"' : ' tabindex="0" role="link"')+'>'+
       '<div class="ic-lib-thumb"><img src="'+esc(thumb)+'"'+whAttr(thumb)+' alt="" decoding="async"></div>'+
       '<div class="ic-lib-txt">'+
         (orig ? '<span class="ic-lib-orig">'+esc(orig)+'</span>' : "")+
@@ -4517,14 +4517,14 @@
       })) return;
     }
     if(!own){
-      var ver = from && camCur && isVer(camCur), lib = !p.slug && !p.motifs; if(ver) document.documentElement.classList.add("vr-go");   // фон под нижней панелью Safari светлеет сразу (verrien.css)
+      var ver = from && camCur && isVer(camCur), out = !p.slug && !p.motifs && !!parseHash(cameFromHash).slug; if(ver) document.documentElement.classList.add("vr-go");   // фон под нижней панелью Safari светлеет сразу (verrien.css)
       if(from && window.Listy){ var k0 = camKl(camCur); if(!k0.isLeaf()) camLeave(camCur, cameFromHash); k0.exit(); } camOwn = ""; camLeft = null; camGroup = null;
-      // Веррьен и главная: прежняя страница тает поверх новой. Жест Safari от края уже показал свою смену; где он о себе не сообщает, верим общему animate
-      if((ver && lib || p.slug === "verrien" && msAlive() && MS.active === 0) && !calmStill() && !ua && (animate || "hasUAVisualTransition" in PopStateEvent.prototype)){
-        navSeq++; var yh = namesUi.pos[location.hash]; backTo = (back || lib) && yh != null ? {hash:calmHash(location.hash), y:yh} : null; if(!back && !lib) calmForget();   // главная открывается там, где её оставили
+      // книга и главная: прежняя страница тает поверх новой. Жест Safari от края уже показал свою смену; где он о себе не сообщает, верим общему animate
+      if((out || p.slug && msAlive() && MS.active === 0) && !calmStill() && !ua && (animate || "hasUAVisualTransition" in PopStateEvent.prototype)){
+        navSeq++; var yh = namesUi.pos[location.hash]; backTo = (back || out) && yh != null ? {hash:calmHash(location.hash), y:yh} : null; if(!back && !out) calmForget();   // главная открывается там, где её оставили
         calmMelt(back); return;
       }
-      navigateAll(back || ver && lib, animate); return;
+      navigateAll(back || out, animate); return;
     }
     var L = camKl(b), h = cameFromHash, was = parseHash(h), wasIt = was.id && b.byId[was.id], sh = isSym(b) && back && wasIt && !wasIt.sheet && L.isLeaf() && L.tab() === "sheets" ? symData(b).plateOf[wasIt.id] : null;
     // из гравюры назад на лист: если до неё долистали с другого листа, открывается тот, где она стоит
@@ -5026,7 +5026,7 @@
       (wip.length ? '<h2 class="ic-lib-sect">'+esc(t("libWip"))+'</h2><ul class="ic-lib-list">'+wip.join("")+'</ul>' : "")+
       sigHtml();
     pane.querySelectorAll(".ic-lib-row:not(.ic-lib-wip)").forEach(function(c){
-      function go(){ location.hash = "#/"+c.getAttribute("data-slug")+(c.hasAttribute("data-home") ? "/home" : ""); }
+      function go(){ location.hash = "#/"+c.getAttribute("data-slug"); }
       c.addEventListener("click", go);
       c.addEventListener("keydown",function(e){ if(e.key==="Enter"||e.key===" "){ e.preventDefault(); go(); } });
     });
@@ -5077,8 +5077,8 @@
     var o = msOld; if(!o || o.a) return; if(o.out && o.el.classList.contains("vr-m")) meltEdge(false);
     o.a = tween(o.el, function(p){ return {opacity:1 - p}; }, IN_MS); o.a.onfinish = function(){ if(msOld === o) msOldOff(); };
   }
-  // То же для входа в Веррьена с главной и выхода на неё: страницы не живут в разметке вместе, поэтому прежняя остаётся слоем, пока строится новая.
-  // Ждёт данных новой страницы, стоя на месте; Веррьен в первый раз грузится дольше, ему 1,5 с
+  // То же для входа в книгу с главной и выхода на неё: страницы не живут в разметке вместе, поэтому прежняя остаётся слоем, пока строится новая.
+  // Ждёт данных новой страницы, стоя на месте; книга в первый раз грузится дольше, ей 1,5 с
   // Нижняя панель Safari непрозрачна и держит свой цвет, пока у края экрана есть закреплённый слой с фоном или содержимым: у книги это слой листания (listy.js).
   // Без него сквозь панель видна страница под ней (портрет на «Книге» — тёмным пятном). На время замены слой свой, почти прозрачный. Экран монограмм под панель
   // не заходит: при уходе с него слой снимается, как только страница начала таять, и панель светлеет вместе с ней
@@ -5092,7 +5092,7 @@
     function put(){
       if(seq !== navSeq) return; if(location.hash !== h0){ meltEdge(false); return; }   // ушли дальше, на «Мотивы» (calmSwitch)
       if(msOld){ setTimeout(put, 30); return; }   // прежняя замена ещё тает
-      var el = [].filter.call(root.children, function(e){ return e.classList.contains("ic-wrap") && !e.classList.contains("ic-pane-off"); })[0], r = el && el.getBoundingClientRect(), f = el && el.firstElementChild, y = f ? f.getBoundingClientRect().top : 0;
+      var el = [].filter.call(root.children, function(e){ return /(^| )ic-(wrap|ch-outer)( |$)/.test(e.className) && !e.classList.contains("ic-pane-off"); })[0], r = el && el.getBoundingClientRect(), f = el && el.firstElementChild, y = f ? f.getBoundingClientRect().top : 0;
       camPodl();
       calmSwap(function(){
         if(el){ msOld = {el:el, a:null, out:true, vr:D.classList.contains("vr-on") && parseHash().slug !== "verrien"}; el.classList.remove("ic-kl-in"); el.classList.add("ic-pane-old"); }
