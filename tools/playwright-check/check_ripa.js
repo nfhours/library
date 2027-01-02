@@ -230,12 +230,12 @@ const W = ms => new Promise(r => setTimeout(r, ms));
     res.fig = g; ok('figure height <= 55%', g.h <= g.cap + 1, g); ok('figure centered', g.cx < 3, g);
     await page.evaluate(() => scrollTo(0, 120)); await W(300); const y1 = await page.evaluate(() => scrollY);
     await page.evaluate(() => document.querySelector('.ic-fig').click()); await W(700);
-    ok('viewer open', await page.evaluate(() => !!document.querySelector('.ic-svx-one img')));
+    ok('viewer open', await page.evaluate(() => !!document.querySelector('.ic-big-fig img')));
     await page.goBack(); await W(700);
-    ok('viewer closed by back', await page.evaluate(() => !document.querySelector('.ic-svx-one') && location.hash === '#/iconologie/p1-5'));
+    ok('viewer closed by back', await page.evaluate(() => !document.querySelector('.ic-big') && location.hash === '#/iconologie/p1-5'));
     ok('article position kept after viewer', Math.abs((await page.evaluate(() => scrollY)) - y1) < 4, y1);
-    await page.evaluate(() => document.querySelector('.ic-fig').click()); await W(500); await page.click('.ic-svx-back'); await W(600);
-    ok('viewer closed by corner', await page.evaluate(() => !document.querySelector('.ic-svx-one')));
+    await page.evaluate(() => document.querySelector('.ic-fig').click()); await W(500); await page.click('.ic-big-x'); await W(600);
+    ok('viewer closed by corner', await page.evaluate(() => !document.querySelector('.ic-big')));
     // подписи соседних статей
     res.pagerLbl = await page.$$eval('.ic-rp-nb small', els => els.map(e => e.textContent)); ok('pager labels', res.pagerLbl.join() === 'Предыдущая,Следующая', res.pagerLbl);
     // нет кириллицы в EN/FR на обложке, списке и в шторках

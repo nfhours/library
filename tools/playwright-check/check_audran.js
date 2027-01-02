@@ -30,9 +30,9 @@ let bad=0; const ok=(n,c,x)=>{ if(!c) bad++; console.log((c?'ok  ':'FAIL ')+n+(x
   if(L==='ru'){ await p.screenshot({path:path.join(OUT,'audran-plate-ru.png')}); }
   // full screen
   await p.tap('.ic-fig'); await W(1500);
-  const fs=await p.evaluate(()=>{ const i=document.querySelector('.ic-svx-one img'); return {open:!!i,nat:i?i.naturalWidth:0,src:i?i.src:''}; });
+  const fs=await p.evaluate(()=>{ const d=document.querySelector('.ic-big'),i=d&&d.querySelector('.ic-big-b'); return {open:!!i,nat:i?i.width:0,src:d?d.kpK.src:''}; });
   ok(L+' fullscreen opens (hi-res)',fs.open&&fs.nat>=1400,fs.nat+' '+fs.src.slice(-20)); if(L==='ru'){ await p.screenshot({path:path.join(OUT,'audran-full-ru.png')}); }
-  await p.tap('.ic-svx-back'); await W(800); ok(L+' fullscreen closes with back',await p.evaluate(()=>!document.querySelector('.ic-svx-one')&&/audran\/aud15/.test(location.hash)));
+  await p.tap('.ic-big-x'); await W(800); ok(L+' fullscreen closes with back',await p.evaluate(()=>!document.querySelector('.ic-big')&&/audran\/aud15/.test(location.hash)));
   // back corner returns to grid at same place
   await p.tap('.ic-bt-back'); await W(2000); const y1=await p.evaluate(()=>Math.round(window.scrollY)); const onGrid=await p.evaluate(()=>/audran\/plates/.test(location.hash)); ok(L+' back → grid, same place',onGrid&&Math.abs(y1-y0)<120,y0+'→'+y1);
   // language switch keeps place (опорный блок остаётся на месте)

@@ -104,11 +104,11 @@ const ok = (n, c, x) => { if (!c) bad++; console.log((c ? 'ok   ' : 'FAIL ') + n
     const fig = await p.evaluate(() => { const f = document.querySelector('.ic-figs .ic-fig'), i = f.querySelector('img'), s = getComputedStyle(f); return { cls: f.className, src: i.src, data: f.getAttribute('data-src'), bg: s.backgroundColor, bw: s.borderTopWidth, pad: s.paddingTop }; });
     ok('card r184: shows the _display file, no frame or backing (ic-fig-eng)', /ic-fig-eng/.test(fig.cls) && fig.src === disp && fig.bg === 'rgba(0, 0, 0, 0)' && fig.bw === '0px' && fig.pad === '0px', fig);
     await p.evaluate(() => document.querySelector('.ic-figs .ic-fig').click());
-    await p.waitForFunction(() => { const i = document.querySelector('.ic-lb-zoom img'); return i && i.naturalWidth > 0; }, null, { timeout: 15000 }).catch(() => {});
-    const fs = await p.evaluate(() => { const d = document.querySelector('.ic-lb-zoom'), i = d && d.querySelector('img'); return d && { src: i.src, w: i.naturalWidth, bg: getComputedStyle(d).backgroundColor, dark: !!document.querySelector('.ic-svx-one') }; });
-    ok('card r184: full screen opens the _display file on the light background', fs && fs.src === disp && fs.w > 0 && /^rgba?\(236, 229, 212/.test(fs.bg) && !fs.dark, fs);
-    await p.evaluate(() => { const b = document.querySelector('.ic-lb-zoom button'); if (b) b.click(); }); await W(300);
-    ok('card r184: full screen closes', await p.evaluate(() => !document.querySelector('.ic-lb')));
+    await p.waitForFunction(() => { const i = document.querySelector('.ic-big-fig img'); return i && i.naturalWidth > 0; }, null, { timeout: 15000 }).catch(() => {});
+    const fs = await p.evaluate(() => { const d = document.querySelector('.ic-big'), i = d && d.querySelector('img'); return d && { src: i.src, w: i.naturalWidth, bg: getComputedStyle(d.querySelector('.ic-big-bg')).backgroundImage, dark: !!document.querySelector('.ic-svx-one') }; });
+    ok('card r184: full screen opens the _display file on the site paper', fs && fs.src === disp && fs.w > 0 && /paper_n/.test(fs.bg) && !fs.dark, fs);
+    await p.evaluate(() => { const b = document.querySelector('.ic-big-x'); if (b) b.click(); }); await W(900);
+    ok('card r184: full screen closes', await p.evaluate(() => !document.querySelector('.ic-big')));
     ok('card r184: «Перевод», no duplicate title subhead, § subheads as h3', c.sec === 'Перевод' && c.first === 'P' && c.subs.length >= 1 && c.subs.every(s => s === 'Вечность' || s.length > 0), c);
     ok('card r184: «Что изображено» = attrs (этап 4а)', c.what.length === (byId.r184.attrs || []).length && c.what.every((w, k) => w === byId.r184.attrs[k].what), c.what.length);
     ok('card r184: [?N] rendered as °', !c.lit && (await p.evaluate(() => document.querySelectorAll('.ic-sec .ic-text .ic-qm').length)) === (byId.r184.text_ru.join(' ').match(/\[\?\d+\]/g) || []).length);

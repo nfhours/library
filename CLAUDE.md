@@ -2,6 +2,20 @@
 
 ## Метки отката
 
+### backup-before-krupnyj-vid
+
+Состояние перед v342 (крупный вид гравюры: один на все книги, чистая бумага); app.js v341. Метка есть локально и в `origin`: `nfhours/library` = `b5297db0`. Данные книг не менялись. Откат новым коммитом; версию поднять (в примере 344; если занята — следующую).
+
+```sh
+# в клоне nfhours/library на ветке main
+git fetch origin --tags
+git checkout backup-before-krupnyj-vid -- app.js app.css index.html sohranit.js tools/playwright-check
+git rm --quiet tools/playwright-check/check_krupno.js
+sed -i '' 's/app.js?v=[0-9]*/app.js?v=344/' index.html
+sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "344"/' app.js
+git add app.js index.html && git commit -m "Откат к backup-before-krupnyj-vid" && git push origin main
+```
+
 ### backup-before-sohranit-vezde
 
 Состояние перед v340 (выход из всех книг на главную и вход в них без пустой бумаги) и v341 (сохранение гравюр во всех книгах); app.js v339. Метка есть локально и в `origin`: `nfhours/library` = `4770cb79`. Данные книг не менялись. Откат новым коммитом; версию поднять (в примере 343; если занята — следующую).
@@ -10,7 +24,7 @@
 # в клоне nfhours/library на ветке main. Обе части:
 git fetch origin --tags
 git checkout backup-before-sohranit-vezde -- app.js app.css index.html sohranit.js sohranit.css verrien.js tools/playwright-check/check_chuzhoe.js
-git rm --quiet tools/playwright-check/check_vyhod.js tools/playwright-check/check_sohranit.js
+git rm --quiet --ignore-unmatch tools/playwright-check/check_vyhod.js tools/playwright-check/check_sohranit.js tools/playwright-check/check_krupno.js
 sed -i '' 's/app.js?v=[0-9]*/app.js?v=343/' index.html
 sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "343"/' app.js
 git add app.js index.html && git commit -m "Откат к backup-before-sohranit-vezde" && git push origin main
@@ -21,7 +35,7 @@ git add app.js index.html && git commit -m "Откат к backup-before-sohranit
 ```sh
 git fetch origin --tags
 git checkout 99b15c70 -- app.js app.css index.html sohranit.js sohranit.css verrien.js tools/playwright-check/check_chuzhoe.js
-git rm --quiet tools/playwright-check/check_sohranit.js
+git rm --quiet --ignore-unmatch tools/playwright-check/check_sohranit.js tools/playwright-check/check_krupno.js
 sed -i '' 's/app.js?v=[0-9]*/app.js?v=343/' index.html
 sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "343"/' app.js
 git add app.js index.html && git commit -m "Откат сохранения гравюр" && git push origin main

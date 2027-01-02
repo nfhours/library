@@ -1298,21 +1298,28 @@ button.ic-sr-more{display:block;margin:14px 0 0;padding:8px 16px;font:inherit;fo
   .ic-pc-title{font-size:1.7em}
   .ic .ic-pc-read{display:block;text-align:center}
 }
-.ic-lb-zoom{display:block}
-.ic-lbz-sc{position:absolute;inset:0;overflow:auto;display:flex;touch-action:pan-x pan-y pinch-zoom;-webkit-overflow-scrolling:touch}
-.ic-lbz-sc img{margin:auto;max-width:100%;max-height:100%;object-fit:contain;cursor:zoom-in;box-shadow:none;flex:none}
-.ic-lbz-sc.zoomed img{max-width:none;max-height:none;height:auto;cursor:zoom-out}
-/* «Сохранить» под гравюрой в крупном виде (app.js, kpBtn): место под кнопку оставлено снизу, 26 + 50 + 20 и безопасная зона */
-.ic-kpz{--kp:calc(96px + env(safe-area-inset-bottom,0px))}
-.ic-kpz.ic-lb:not(.ic-lb-zoom),.ic-svx-one.ic-kpz .ic-svx-feed{box-sizing:border-box;padding-bottom:var(--kp)}
-.ic.ic-svx-one.ic-kpz .ic-svx-feed img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
-.ic-kpz .ic-lbz-sc:not(.zoomed){box-sizing:border-box;padding-bottom:var(--kp)}
-.ic.ic-kpz button.ic-kpb{position:absolute;left:50%;right:auto;top:0;display:flex;align-items:center;justify-content:center;gap:12px;width:auto;min-width:0;height:50px;min-height:0;margin:0;padding:0 24px 0 20px;border:1.5px solid #6f6552;border-radius:16px;background:#ece5d4;box-shadow:none;
+/* крупный вид гравюры, один на все книги (app.js, bigOpen): бумага сайта, гравюра прямо на ней */
+.ic.ic-big{position:fixed;inset:0;z-index:99999;margin:0;padding:0;background:none;outline:none;touch-action:none;cursor:default;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+.ic-big-bg{position:absolute;inset:0 0 -160px;background:#ddd9ce url(img/paper_n.jpg) 0 0/1024px repeat}
+/* место за нижней панелью Safari красит по верхнему закреплённому слою у края; без полоски брал бы тёмный цвет нижнего меню книги. Меняется один раз, на середине проявления бумаги */
+.ic-big-bt{display:none}
+@media (hover:none){.ic-big-bt{display:block;position:fixed;z-index:3;left:0;right:0;bottom:0;height:6px;background:#ddd9ce;visibility:hidden;pointer-events:none}.ic-big-pa .ic-big-bt{visibility:visible;transition:visibility 0s .2s}}
+.ic-big-fig{position:absolute;transform-origin:0 0;will-change:transform;cursor:zoom-in}
+.ic-big-zo .ic-big-fig{cursor:grab}
+.ic-big-un{position:absolute;inset:0;background:#ddd9ce url(img/paper_n.jpg) 0 0/1024px repeat}
+.ic-big-un[hidden]{display:none}
+.ic.ic-big :is(.ic-big-a,.ic-big-b){position:absolute;inset:0;display:block;width:100%;height:100%;max-width:none;max-height:none;object-fit:contain;margin:0;padding:0;border:0;border-radius:0;background:none;box-shadow:none;-webkit-user-drag:none}
+.ic.ic-big button.ic-big-x{position:absolute;z-index:2;top:calc(12px + env(safe-area-inset-top,0px));right:14px;margin:0 0 env(safe-area-inset-bottom,0px);width:48px;height:48px;min-width:0;min-height:0;padding:0;border:0;border-radius:14px;background:#3f382d;color:#fff;display:grid;place-content:center;box-shadow:none;cursor:pointer;touch-action:none;opacity:0;transition:opacity .25s ease,transform .3s ease}
+.ic.ic-big.ic-big-on button.ic-big-x{opacity:1}
+.ic.ic-big button.ic-big-x:active{transform:scale(.93)}
+.ic.ic-big button:focus{outline:none}
+.ic.ic-big.ic-big-kb button:focus-visible{outline:2px solid #6f6552;outline-offset:3px}
+/* «Сохранить» под гравюрой (app.js, kpBtn) */
+.ic.ic-kpz button.ic-kpb{position:absolute;left:50%;right:auto;top:0;display:flex;align-items:center;justify-content:center;gap:12px;width:auto;min-width:0;height:50px;min-height:0;margin:0;padding:0 24px 0 20px;border:1.5px solid #6f6552;border-radius:16px;background:none;box-shadow:none;z-index:2;
   font:400 21px/1 "EB Garamond",Georgia,serif;letter-spacing:0;text-transform:none;color:#1c1711;white-space:nowrap;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none;transform:translateX(-50%);opacity:0;pointer-events:none;transition:opacity .25s ease}
 .ic.ic-kpz button.ic-kpb-on{opacity:1;pointer-events:auto}
-.ic.ic-kpz button.ic-kpb-d{color:#f0e9da;background:none}
 .ic.ic-kpz button.ic-kpb:active{opacity:.6}
-.ic-kpz img,.ic .ic-cam-hw,.ic .ic-pc-fig .ic-fig,.ic .ic-ch-fig .ic-fig,.ic .ic-rp:not(.ic-rp-alc) > .ic-figs > .ic-fig,.ic .ic-gf-img,.ic .ic-obj-img{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+.ic .ic-cam-hw,.ic .ic-pc-fig .ic-fig,.ic .ic-ch-fig .ic-fig,.ic .ic-rp:not(.ic-rp-alc) > .ic-figs > .ic-fig,.ic .ic-gf-img,.ic .ic-obj-img{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
 .ic .ic-cam-hw,.ic .ic-obj-img{cursor:zoom-in}
 @media (max-width:760px){
   /* .ic-wrap.ic-home{padding-top:14px} — убрано (пункт 9/17 этого раунда):
@@ -2444,7 +2451,6 @@ html[data-menu] .ic h2.ic-mot-sh.ic-mot-sh1{margin-top:26px}
 .ic .ic-gro-cols > .ic-gal{grid-template-columns:minmax(0,1fr);gap:22px;margin:0}
 .ic .ic-gf-pref{margin-top:26px}
 /* гравюра крупно: рисунок на прозрачном, поэтому под ним бумага */
-.ic-svx-gf .ic-svx-feed img{background:var(--sheet)}
 
 /* ---------- Камерарий (app.js, renderCamRoute): страница «Книга», эмблема, кнопка листания. Вкладки, ряд групп, рамки, список и плитка — listy.css. Всё под ic-cam: других книг не касается ---------- */
 .ic .ic-wrap.ic-cam-item{max-width:652px;font-size:19px;line-height:1.4;color:#1f1a14;touch-action:pan-y pinch-zoom;animation:none}   /* кнопка листания висит над низом, под ней запас */

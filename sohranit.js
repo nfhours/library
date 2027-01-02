@@ -82,6 +82,7 @@
         }
       }
       x.putImageData(I, 0, 0); src = c;
+      if(o.only) return c;   // только гравюра без бумаги скана — для крупного вида
     }
     var q = Math.min(o.w/pw, o.h/ph, 2), w = Math.round(pw*q), t = Math.round(ph*q), oc = mk(o.W, o.H), z = oc.getContext("2d");
     z.fillStyle = o.bg; z.fillRect(0, 0, o.W, o.H); z.imageSmoothingQuality = "high"; if(paper) for(j = 0; j < o.H; j += o.W) z.drawImage(paper, 0, j, o.W, o.W);
@@ -113,8 +114,8 @@
     function pic(u){ return fetch(u).then(function(r){ if(!r.ok) throw new Error(r.status+" "+u); return r.blob(); }).then(function(b){ return createImageBitmap(b); }); }
     self.onmessage = function(e){
       var o = e.data; if(o.paper && !paperP[o.paper]){ paperP[o.paper] = pic(o.paper); paperP[o.paper].catch(function(){ delete paperP[o.paper]; }); }
-      Promise.all([pic(o.sheet), o.paper ? paperP[o.paper] : null]).then(function(r){ return (o.plate ? plate : paint)(o, r[0], r[1], o.sig, function(w, h){ return new OffscreenCanvas(w, h); }).convertToBlob({type:"image/png"}); })
-        .then(function(b){ self.postMessage({id:o.id, blob:b}); }, function(x){ self.postMessage({id:o.id, err:String(x && x.message || x)}); });
+      Promise.all([pic(o.sheet), o.paper ? paperP[o.paper] : null]).then(function(r){ return (o.plate ? plate : paint)(o, r[0], r[1], o.sig, function(w, h){ return new OffscreenCanvas(w, h); }); }).then(function(c){ return o.only ? c.transferToImageBitmap() : c.convertToBlob({type:"image/png"}); })
+        .then(function(b){ self.postMessage({id:o.id, blob:b}, o.only ? [b] : []); }, function(x){ self.postMessage({id:o.id, err:String(x && x.message || x)}); });
     };
   }
   var wk = null, wkBad = false, wait = {}, num = 0;
@@ -129,7 +130,7 @@
   function pic(u){ return fetch(u).then(function(r){ if(!r.ok) throw new Error(r.status+" "+u); return r.blob(); }).then(function(b){ return new Promise(function(ok, no){ var i = new Image(), a = URL.createObjectURL(b); i.onload = function(){ URL.revokeObjectURL(a); ok(i); }; i.onerror = function(){ URL.revokeObjectURL(a); no(new Error("image")); }; i.src = a; }); }); }
   // p — что рисовать, sigP — подпись (холст): в отдельном потоке, а где его нет — здесь
   function run(p, sigP){
-    function here(){ return Promise.all([pic(p.sheet), p.paper ? pic(p.paper) : null, sigP]).then(function(r){ var c = (p.plate ? plate : paint)(p, r[0], r[1], r[2], function(w, h){ var c = document.createElement("canvas"); c.width = w; c.height = h; return c; }); return new Promise(function(ok, no){ c.toBlob(function(b){ b ? ok(b) : no(new Error("blob")); }, "image/png"); }); }); }
+    function here(){ return Promise.all([pic(p.sheet), p.paper ? pic(p.paper) : null, sigP]).then(function(r){ var c = (p.plate ? plate : paint)(p, r[0], r[1], r[2], function(w, h){ var c = document.createElement("canvas"); c.width = w; c.height = h; return c; }); if(p.only) return c; return new Promise(function(ok, no){ c.toBlob(function(b){ b ? ok(b) : no(new Error("blob")); }, "image/png"); }); }); }
     if(!worker()) return here();
     return sigP.then(createImageBitmap).then(function(s){ return new Promise(function(ok, no){ p.id = ++num; p.sig = s; wait[p.id] = function(a){ a.blob ? ok(a.blob) : no(new Error(a.err)); }; var w = worker(); if(!w){ no(new Error("worker")); return; } w.postMessage(p, [s]); }); })
       .catch(function(e){ if(wkBad) return here(); throw e; });
@@ -142,6 +143,16 @@
   // o: {src — адрес гравюры, scan — она на бумаге скана, title, by}
   function buildPlate(o){
     return foot(o).then(function(f){ return run({plate:true, scan:!!o.scan, W:W, H:H, top:120, w:1300, h:f.h, bg:"#dedbd1", sheet:new URL(o.src, location.href).href, paper:BASE+"img/paper_n.jpg"}, Promise.resolve(f.canvas)); });
+  }
+
+  // гравюра со скана на прозрачном: тот же перевод, что на сохранённой картинке. Ответ — холст; последний помнится
+  var clr = null;
+  function clear(u){
+    u = new URL(u, location.href).href; if(clr && clr.u === u) return clr.p;
+    var none = document.createElement("canvas"); none.width = none.height = 1;
+    var me = clr = {u:u, p:run({plate:true, scan:true, only:true, sheet:u, paper:""}, Promise.resolve(none)).then(function(b){
+      if(b.getContext) return b; var c = document.createElement("canvas"); c.width = b.width; c.height = b.height; c.getContext("2d").drawImage(b, 0, 0); if(b.close) b.close(); return c; })};
+    me.p.catch(function(){ if(clr === me) clr = null; }); return me.p;
   }
 
   // ---------- окно ----------
@@ -207,5 +218,5 @@
     if(n.file){ give(n.file).catch(bad); return; }   // готовый файл отдаётся прямо в нажатии: позже iPhone окно не откроет
     if(!n.p) start(n); n.p.then(function(f){ if(now === n) return give(f); }).catch(bad);
   }
-  window.Kartinka = {sign:sign, build:build, plate:buildPlate, sheet:sheet, arrow:ARROW, warm:function(){ worker(); mark().catch(function(){}); font().catch(function(){}); }};
+  window.Kartinka = {sign:sign, build:build, plate:buildPlate, sheet:sheet, clear:clear, arrow:ARROW, warm:function(){ worker(); mark().catch(function(){}); font().catch(function(){}); }};
 })();
