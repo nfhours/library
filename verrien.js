@@ -118,7 +118,8 @@
     book.mono.forEach(function(m){ var a = [m[0], m[1], m[2], m[3]]; M.push(a); (By[a[0]] = By[a[0]] || []).push(a); });
     // буквы из титула Картари: рисунки лежат в данных книги
     var sym = document.createElement("div"); sym.className = "vr-sym"; document.body.appendChild(sym);
-    (function load(k){ fetch(base+"letters.svg").then(function(r){ if(!r.ok) throw 0; return r.text(); }).then(function(t){ sym.innerHTML = t; }).catch(function(){ if(k < 3) setTimeout(function(){ load(k+1); }, 900); }); })(0);
+    var abc, abcQ = new Promise(function(ok){ abc = ok; });
+    (function load(k){ fetch(base+"letters.svg").then(function(r){ if(!r.ok) throw 0; return r.text(); }).then(function(t){ sym.innerHTML = t; abc(); }).catch(function(){ if(k < 3) setTimeout(function(){ load(k+1); }, 900); }); })(0);
     function sheet(u){ return SHT[u] || (SHT[u] = new Promise(function(ok){ var i = new Image(); i.onload = function(){ var f = function(){ DONE.add(u); KEEP[u] = i; ok(); }; if(i.decode) i.decode().then(f, f); else f(); }; i.onerror = function(){ delete SHT[u]; ok(); }; i.src = u; })); }
     var MV = book.meta && book.meta.monoV || {};   // номер пересобранного листа в адресе: без него у людей осталась бы старая картинка
     function pu(g){ return base+"mono/p"+g+".webp"+(MV[g] ? "?v="+MV[g] : ""); }
@@ -334,7 +335,7 @@
       $("#vr-li .sc").scrollTop = l; pill(); fitRow();
     }
     if(document.fonts) document.fonts.ready.then(function(){ pill(); fitRow(); });
-    return MONO = {sit:sit, words:words, busy:function(){ return hot || I >= 0; }, has:function(el){ return el.contains(VM); }, leave:function(){ close(true); }};
+    return MONO = {ready:abcQ, sit:sit, words:words, busy:function(){ return hot || I >= 0; }, has:function(el){ return el.contains(VM); }, leave:function(){ close(true); }};
   }
 
   /* ================= книга на listy.js ================= */

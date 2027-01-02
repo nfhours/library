@@ -2167,6 +2167,7 @@ html.ic-flow-page .ic:has(.ic-mot-stack){min-height:calc(100lvh + var(--top2,111
 .ic .ic-pane-off{position:absolute;left:0;right:0;top:0;max-height:0;overflow:hidden;visibility:hidden;pointer-events:none}
 .ic .ic-pane-old{position:absolute;z-index:1;margin:0;overflow:hidden;pointer-events:none}   /* «Книги | Мотивы»: прежняя страница тает поверх новой */
 .ic .ic-mot-rwrap.ic-mot-rw-off{display:none}
+.ic-melt{position:fixed;z-index:3;inset:0;pointer-events:none;background:rgba(221,216,206,.01)}   /* вход в Веррьена и выход на главную (app.js, calmMelt) */
 
 /* Гроссон: примечание к записи (note_ru/en/fr) — мелким шрифтом под текстом, отделено линией с затуханием к краям */
 .ic .ic-gro-note{margin:14px 0 0;padding-top:10px;font-size:.78em;line-height:1.45;color:var(--soft);background:linear-gradient(90deg,transparent,var(--rule) 18%,var(--rule) 82%,transparent) top/100% 1px no-repeat}

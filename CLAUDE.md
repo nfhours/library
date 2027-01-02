@@ -2,6 +2,20 @@
 
 ## Метки отката
 
+### backup-before-perehody
+
+Состояние перед v339: вход в Веррьена и выход на главную без пустой бумаги, нижняя панель Safari не темнеет, экран монограмм готов заранее; app.js v338. Метка есть локально и в `origin`: `nfhours/library` = `8b47fa83`. Данные книг не менялись. Откат новым коммитом; версию поднять (в примере 341; если занята — следующую).
+
+```sh
+# в клоне nfhours/library на ветке main
+git fetch origin --tags
+git checkout backup-before-perehody -- app.js app.css index.html listy.js verrien.js verrien.css
+git rm --quiet tools/playwright-check/check_perehody.js
+sed -i '' 's/app.js?v=[0-9]*/app.js?v=341/' index.html
+sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "341"/' app.js
+git add app.js index.html && git commit -m "Откат к backup-before-perehody" && git push origin main
+```
+
 ### backup-before-knopki
 
 Состояние перед v338: окна Веррьена (`#vr-big`, `.vr-sym`) не остаются внизу других страниц; app.js v337. Метка есть локально и в `origin`: `nfhours/library` = `77b1d6e1`. Данные книг не менялись. Откат новым коммитом; версию поднять (в примере 340; если занята — следующую).

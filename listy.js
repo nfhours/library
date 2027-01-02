@@ -381,7 +381,26 @@
           .then(function(){ return new Promise(function(r){ requestAnimationFrame(function(){ requestAnimationFrame(r); }); }); });
       }
       if(D.by[t].wall) p.el.firstChild.style.transform = "translateY("+(-wallY)+"px)";
-      shift(p, d*wide()); if(H.pane) H.pane(p.el, t); return p;
+      p.el.style.opacity = ""; p.soak = 0; shift(p, d*wide()); if(H.pane) H.pane(p.el, t);
+      if(t === C.warm && !p.abc){ p.abc = 1; var q = p.ready; p.ready = Promise.all([q, H.warm().ready]).then(function(){ return new Promise(two); }); }
+      return p;
+    }
+    // Тяжёлая вкладка (C.warm, у Веррьена экран монограмм) собирается заранее, пока страница свободна, и два кадра рисуется на месте почти прозрачной:
+    // за краем экрана Safari её не рисует, и первый её ход пропадал. Без C.warm здесь ничего не происходит
+    var warmT = 0, movedAt = 0;
+    window.addEventListener("scroll", function(){ movedAt = performance.now(); }, {passive:true});
+    function soak(p){ if(p.wet) return; var k = p.soak = (p.soak||0) + 1; p.el.style.opacity = ".001"; shift(p, 0); p.ready.then(calm3).then(function(){ if(p.soak !== k) return; p.wet = true; }); return p.ready.then(calm3); }
+    // экран действительно нарисован, когда кадры снова идут ровно: три подряд без задержки. Просто двух кадров Safari не хватало, он дорисовывал посреди хода
+    function calm3(){ return new Promise(function(ok){ var n = 0, t0 = 0; (function f(t){ if(t0){ n = t - t0 < 26 ? n + 1 : 0; } t0 = t; if(n >= 3) ok(); else requestAnimationFrame(f); })(0); }); }
+    function unsoak(p, x){ p.soak = 0; p.el.style.opacity = ""; shift(p, x); }
+    function warm_(ms){
+      clearTimeout(warmT); if(!C.warm || tab === C.warm) return;
+      warmT = setTimeout(function(){
+        if(!on() || fl || G || cover || tab === C.warm) return; if(tch || performance.now() - movedAt < 300){ warm_(300); return; }
+        if(!H.warm().had){ warm_(60); return; }   // сначала сам экран, отдельным заходом: одна долгая работа делится на две
+        var p = P[id(C.warm, 0)], d = Math.sign(D.by[C.warm].i - D.by[tab].i); if(p && p.wet) return; if(!p) p = pane(C.warm, 0, d);
+        soak(p).then(function(){ if(p.soak) unsoak(p, d*wide()); });
+      }, ms);
     }
     function drop(keep){ for(var i in P) if((!keep || keep.indexOf(i) < 0) && P[i] !== cover){ P[i].el.remove(); delete P[i]; } }
     // соседние листы собираются, когда всё стоит
@@ -389,7 +408,7 @@
       clearTimeout(idleT); idleT = setTimeout(function(){
         if(!on() || fl || G || cover || document.readyState === "loading") return; if(W.late && !W.drag){ W.late = false; size(); put(W.c[O() + here()]); }
         var k = here(), a = [-1, 1].map(function(d){ return [near(tab, k, d), d]; }).filter(function(x){ return x[0]; });
-        drop(a.map(function(x){ return id(x[0][0], x[0][1]); })); near_ = [];
+        drop(a.map(function(x){ return id(x[0][0], x[0][1]); }).concat(C.warm && tab !== C.warm ? id(C.warm, 0) : [])); near_ = []; warm_(300);
         a.forEach(function(x){ var p = pane(x[0][0], x[0][1], x[1]); near_ = near_.concat(D.by[p.t].plates ? p.ids.slice(0, 6*cols(p.t)) : p.ids); });   // у стены листов заранее — только верхняя строка if(near_.length) feed(4);
       }, 120);
     }
@@ -427,10 +446,11 @@
     }
     function sync(x0){
       if(fl || G || !leaf && want.t === seen.t && want.k === seen.k) return; uncover();
-      var t = want.t, k = want.k, d = t !== seen.t ? Math.sign(D.by[t].i - D.by[seen.t].i) : leaf ? -1 : Math.sign(k - seen.k), p = pane(t, k, d), f, gone = 0; near_ = p.ids.concat(near_); feed(8);
+      var t = want.t, k = want.k, d = t !== seen.t ? Math.sign(D.by[t].i - D.by[seen.t].i) : leaf ? -1 : Math.sign(k - seen.k), p = pane(t, k, d), f, q, gone = 0; near_ = p.ids.concat(near_); feed(8);
       if(H.still()){ land(p); uncover(); return; }
-      f = fl = {p:p, d:d, end:function(){ if(gone) return; gone = 1; if(fl === f) land(p); }}; if(x0){ m.style.transform = "translate3d("+x0+"px,0,0)"; var nb_ = x0*d > 0 && near(seen.t, seen.k, -d); if(nb_) shift(pane(nb_[0], nb_[1], -d), x0 - d*wide()); else shift(p, d*wide() + x0); }
-      Promise.race([p.ready, new Promise(function(r){ setTimeout(r, 120); })]).then(function(){
+      f = fl = {p:p, d:d, end:function(){ if(gone) return; gone = 1; if(fl === f) land(p); }}; if(x0){ m.style.transform = "translate3d("+x0+"px,0,0)"; var nb_ = x0*d > 0 && near(seen.t, seen.k, -d); if(nb_) shift(pane(nb_[0], nb_[1], -d), x0 - d*wide()); else shift(p, d*wide() + x0); } else if(t === C.warm && !p.wet) q = soak(p).then(function(){ if(p.soak) unsoak(p, d*wide()); return calm3(); });   // отвести лист за край — тоже долгий кадр: ждём и его, иначе он съедает начало хода
+      Promise.race([q || p.ready, new Promise(function(r){ setTimeout(r, q ? 700 : 120); })]).then(function(){
+        if(p.soak) unsoak(p, d*wide());
         if(gone || fl !== f) return; gone = 1; if(want.t !== t || want.k !== k){ fl = null; shift(p, d*wide()); sync(x0); } else slide(p, d, x0 || 0, 0);   // передумали, пока лист готовился
       });
     }
@@ -802,7 +822,7 @@
       function ok(){ return !(fl || G || cover || leaf || sig() === sized); }
       if(window.ResizeObserver){ var ro = new ResizeObserver(function(){ if(m !== me){ ro.disconnect(); return; } if(!ok()) return; requestAnimationFrame(function(){ if(m !== me || !ok()) return; var k = lock; drop(); if(m.klH) hydrate(true); measure(); if(k > 0) to(Y(k)); put(k >= 0 ? W.c[O() + k] : at(O() + place())); idle(); }); }); parts().forEach(function(e){ ro.observe(e); }); }   // шрифт пришёл позже разметки
     }
-    function halt_(){ clearTimeout(idleT); clearTimeout(rest); stopNear(); fl = null; G = null; tch = null; uncover(); if(m){ halt(m); m.style.transform = m.style.opacity = ""; } drop(); near_ = []; }
+    function halt_(){ clearTimeout(idleT); clearTimeout(warmT); clearTimeout(rest); stopNear(); fl = null; G = null; tch = null; uncover(); if(m){ halt(m); m.style.transform = m.style.opacity = ""; } drop(); near_ = []; }
     var W0 = VW(); window.addEventListener("resize", function(){
       if(VW() === W0) return; W0 = VW(); queued = 0;
       if(X && !X.turn && !X.released && X.finish) X.finish();   // поворот посреди перехода: сначала ставим страницу, потом убираем слой

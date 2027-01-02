@@ -9,7 +9,7 @@
   // у iOS Safari он относится к записи истории, и новая запись снова «auto».
   function ensureManual(){ try{ if(history.scrollRestoration !== "manual") history.scrollRestoration = "manual"; }catch(e){} }
   ensureManual();
-  var APP_VER = "338";
+  var APP_VER = "339";
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*$/, "") : "./";
   var root = document.getElementById("iconologie");
@@ -372,9 +372,10 @@
     return ms;
   }
   // замена содержимого: при нулевой видимости или сразу (жест Safari, «Уменьшение движения»)
-  function calmSwap(update, still){
+  function calmSwap(update, still, melt){   // melt — замена из calmMelt: её слой под панелью Safari остаётся
     var drift = coasting = performance.now() - movedAt < 120, gen0;
     document.documentElement.classList.add("ic-navd");
+    msOldOff(); if(!melt) meltEdge(false);
     if(still){ plStop(); moStop(); }
     lv = {from:1, to:1, t0:0, ms:0, list:[]};
     so.swap = true; try{ update(); }finally{ so.swap = false; } calmBack(); swapAt = performance.now(); coasting = false; gen0 = renderGen;
@@ -497,8 +498,8 @@
       var neu = [].filter.call(tpl.content.children, function(e){ return e.classList.contains("ic-stack"); })[0];
       // страница без меню (экран загрузки первого входа в книгу, Веррьен): в том же стеке остаётся одна строка LIBRARY — прилипает так же, как в body
       if(!neu){ neu = document.createElement("div"); neu.id = "ic-stack"; neu.className = "ic-stack"; tpl.content.insertBefore(neu, tpl.content.firstChild); }
-      while(root.firstChild !== old) root.removeChild(root.firstChild);
-      while(old.nextSibling) root.removeChild(old.nextSibling);
+      var melt = msOld && msOld.out && msOld.el.parentNode === root ? msOld.el : null;   // тающая страница (calmMelt) из документа не вынимается: прокрутка внутри неё цела
+      [].slice.call(root.childNodes).forEach(function(e){ if(e !== old && e !== melt) root.removeChild(e); });
       [].slice.call(old.childNodes).forEach(function(e){ if(e !== bb && !(e.classList && e.classList.contains("ic-keep"))) old.removeChild(e); });
       old.style.transition = "none";   // спрятанный прокруткой стек не должен «выезжать» на новой странице
       [].slice.call(old.attributes).forEach(function(a){ if(a.name !== "style") old.removeAttribute(a.name); });
@@ -508,7 +509,7 @@
       while(neu.firstChild) old.appendChild(neu.firstChild);
       while(tpl.content.firstChild !== neu) root.insertBefore(tpl.content.firstChild, old);
       tpl.content.removeChild(neu);
-      root.appendChild(tpl.content);
+      root.insertBefore(tpl.content, melt);
       imgsReady();
       void old.offsetHeight;
       old.style.removeProperty("transition"); if(!old.getAttribute("style")) old.removeAttribute("style");
@@ -1774,7 +1775,7 @@
     if(activeSheetClose){ activeSheetClose(); }
     if(sv) sv.close();
     var p = parseHash(), gen = renderGen;
-    document.documentElement.classList.toggle("vr-on", p.slug === "verrien");
+    document.documentElement.classList.toggle("vr-on", p.slug === "verrien" || !!(msOld && msOld.vr));
     renderBackBarBrand(!p.slug && !p.motifs);
     // .back-bar-fixed/.ic-booktabs-fixed (index.html/app.css) — фикс
     // мигания sticky при частых программных scrollTo в жесте по рейлу букв
@@ -4106,10 +4107,11 @@
     function sit(el){ if(el && el.querySelector && el.querySelector(".vr-mg")) V.mono(book).sit(el); }
     h.placed = function(first){ placed(first); verHead(); var p = root.querySelector(":scope > .ic-kl.vr-m"); if(p) sit(p); };
     h.pane = function(el, t){ if(t === "m"){ verHead(); sit(el); } };
+    h.warm = function(){ var had = V.has(), M = V.mono(book); return {had:had, ready:M.ready}; };   // экран монограмм — заранее (listy.js, warm)
     h.seat = function(m){ if(m && m.classList.contains("vr-m")) sit(m); };
     h.busy = function(){ return busy() || (V.has() && V.mono(book).busy()); };
     return {
-      name:"verrien", viewKey:"ic-vr-view", frame:1, end:6, air:1, nb:false, even:true, lazy:true, cap:"light", thumbSize:420,
+      name:"verrien", warm:"m", viewKey:"ic-vr-view", frame:1, end:6, air:1, nb:false, even:true, lazy:true, cap:"light", thumbSize:420,
       colors:{bar:"#16130f", row:"#3f382d", mark:"#2c261d", paper:"#ebe7dc", line:"#a2967d", corner:"#8f8268", motto:"#7c2a1e"},
       thumb:function(id){ return camImg(book, id, true); }, data:function(){ return V.data(book, href); }, fit:function(m){ V.fit(book, m); },
       leafCls:"ic-cam-item", leafHero:".ic-cam-hw", leafImg:function(id){ return camImg(book, id); }, article:function(id){ return verArticle(book, id); },
@@ -4122,7 +4124,7 @@
   var verRO = null, verSt = null;
   function verHead(){
     var st = root.querySelector(":scope > .ic-stack"); if(!st) return;
-    function put(){ if(st.isConnected && st.offsetHeight) document.documentElement.style.setProperty("--hh", st.offsetHeight+"px"); }
+    function put(){ if(st.isConnected && st.offsetHeight && !root.querySelector(":scope > .ic-kl.ic-pane-old")) document.documentElement.style.setProperty("--hh", st.offsetHeight+"px"); }
     put();
     if(window.ResizeObserver && st !== verSt){ if(verRO) verRO.disconnect(); verSt = st; verRO = new ResizeObserver(function(){ requestAnimationFrame(put); }); verRO.observe(st); }
   }
@@ -4438,7 +4440,7 @@
   window.addEventListener("popstate", function(e){ camUA = !!e.hasUAVisualTransition; }, true);
   var camOwn = "";       // адрес, который листание поставило само: страница уже едет
   var camLeft = null;    // {h, y}: где оставлена страница, с которой ушло листание
-  function camNow(){ return root.querySelector(":scope > .ic-cam,:scope > .ic-kl.vr-m"); }   // у экрана монограмм Веррьена класса ic-cam нет: без него уход с монограмм шёл общим путём, через пустую бумагу
+  function camNow(){ return root.querySelector(":scope > .ic-cam:not(.ic-pane-old),:scope > .ic-kl.vr-m:not(.ic-pane-old)"); }   // у экрана монограмм Веррьена класса ic-cam нет: без него уход с монограмм шёл общим путём, через пустую бумагу
   function camLeave(book, h){ var L = camKl(book); camAnch[calmHash(h)] = {v:L.view(), a:L.anchor()}; }
   function camPut(book, put){ camPodl(); calmSwap(put, true); camKl(book).settle(); camNudge(); }
   // На записи с iPhone новая страница осталась на прокрутке старой, хотя для скрипта уже стояла вверху: повторная команда «наверх» ничего не меняла и до экрана не дошла,
@@ -4500,7 +4502,7 @@
   navigate = function(back, animate, again){
     var p = parseHash(), b = p.slug && books[p.slug], from = camNow(), own = isKl(b) && b.meta && klReady(b) && window.Listy && from && camCur === b && (p.view === "part" || p.id && b.byId[p.id] || !p.view && !p.id);
     if(p.slug === "camerarius" || p.slug === "symbola1705") camLib(); else if(p.slug === "verrien") klLib({slug:p.slug});
-    var ua = camUA; camUA = false;
+    var ua = camUA; camUA = false; if(p.slug === "verrien") document.documentElement.classList.remove("vr-go");
     if(!own && !calmStill() && !ua){
       var into = p.id && !back && /[?&]from=motif/.test(location.hash), h1 = location.hash, sq;
       // книга ещё грузится: страница мотива остаётся на месте, ждём недолго и летим; не успела — обычный переход
@@ -4514,7 +4516,16 @@
         camPodl(); calmSwap(function(){ navBack = back; route(); navBack = false; }, true); if(p.id) camNudge();
       })) return;
     }
-    if(!own){ if(from && window.Listy){ var k0 = camKl(camCur); if(!k0.isLeaf()) camLeave(camCur, cameFromHash); k0.exit(); } camOwn = ""; camLeft = null; camGroup = null; navigateAll(back, animate); return; }
+    if(!own){
+      var ver = from && camCur && isVer(camCur), lib = !p.slug && !p.motifs; if(ver) document.documentElement.classList.add("vr-go");   // фон под нижней панелью Safari светлеет сразу (verrien.css)
+      if(from && window.Listy){ var k0 = camKl(camCur); if(!k0.isLeaf()) camLeave(camCur, cameFromHash); k0.exit(); } camOwn = ""; camLeft = null; camGroup = null;
+      // Веррьен и главная: прежняя страница тает поверх новой. Жест Safari от края уже показал свою смену; где он о себе не сообщает, верим общему animate
+      if((ver && lib || p.slug === "verrien" && msAlive() && MS.active === 0) && !calmStill() && !ua && (animate || "hasUAVisualTransition" in PopStateEvent.prototype)){
+        navSeq++; var yh = namesUi.pos[location.hash]; backTo = (back || lib) && yh != null ? {hash:calmHash(location.hash), y:yh} : null; if(!back && !lib) calmForget();   // главная открывается там, где её оставили
+        calmMelt(back); return;
+      }
+      navigateAll(back || ver && lib, animate); return;
+    }
     var L = camKl(b), h = cameFromHash, was = parseHash(h), wasIt = was.id && b.byId[was.id], sh = isSym(b) && back && wasIt && !wasIt.sheet && L.isLeaf() && L.tab() === "sheets" ? symData(b).plateOf[wasIt.id] : null;
     // из гравюры назад на лист: если до неё долистали с другого листа, открывается тот, где она стоит
     if(sh && p.id && b.byId[p.id].sheet && p.id !== sh.id){ try{ history.replaceState(history.state, "", hrefFor(b, sh.id)); p = parseHash(); }catch(e){} }
@@ -5054,16 +5065,43 @@
     el.style.cssText = "top:"+(top - p.top)+"px;left:"+(r.left - p.left)+"px;width:"+r.width+"px;height:"+(Math.max(window.innerHeight, screen.height) - top)+"px";
     if(f) el.scrollTop = f.getBoundingClientRect().top - y;
     if(f){ var d = y - f.getBoundingClientRect().top; if(Math.abs(d) > .5) el.style.top = (top - p.top + d)+"px"; }   // отступ первого блока в слое не схлопывается
-    msOld = {el:el, a:null};
+    if(!msOld || msOld.el !== el) msOld = {el:el, a:null};
   }
   function msOldOff(){
     var o = msOld; if(!o) return; msOld = null; if(o.a) o.a.cancel();
+    if(o.out){ meltEdge(false); o.el.remove(); if(o.vr) document.documentElement.classList.toggle("vr-on", parseHash().slug === "verrien"); return; }
     o.el.scrollTop = 0; o.el.classList.remove("ic-pane-old"); o.el.removeAttribute("style"); o.el.inert = false;
     if(msAlive()) msPane(MS.active ? "home" : "motifs").classList.add("ic-pane-off");
   }
   function msOldGo(){
-    var o = msOld; if(!o || o.a) return;
+    var o = msOld; if(!o || o.a) return; if(o.out && o.el.classList.contains("vr-m")) meltEdge(false);
     o.a = tween(o.el, function(p){ return {opacity:1 - p}; }, IN_MS); o.a.onfinish = function(){ if(msOld === o) msOldOff(); };
+  }
+  // То же для входа в Веррьена с главной и выхода на неё: страницы не живут в разметке вместе, поэтому прежняя остаётся слоем, пока строится новая.
+  // Ждёт данных новой страницы, стоя на месте; Веррьен в первый раз грузится дольше, ему 1,5 с
+  // Нижняя панель Safari непрозрачна и держит свой цвет, пока у края экрана есть закреплённый слой с фоном или содержимым: у книги это слой листания (listy.js).
+  // Без него сквозь панель видна страница под ней (портрет на «Книге» — тёмным пятном). На время замены слой свой, почти прозрачный. Экран монограмм под панель
+  // не заходит: при уходе с него слой снимается, как только страница начала таять, и панель светлеет вместе с ней
+  var edge = null;
+  function meltEdge(on){ if(!on){ if(edge) edge.remove(); edge = null; } else if(!edge){ edge = document.createElement("div"); edge.className = "ic-melt"; edge.setAttribute("aria-hidden", "true"); document.body.appendChild(edge); } }
+  function calmMelt(back){
+    var mono = parseHash(); mono = mono.slug === "verrien" && mono.part === "m"; meltEdge(!mono);
+    var seq = navSeq, h0 = location.hash, need = navNeeds(parseHash()), left = 2, ready = false, tm = 0, D = document.documentElement;
+    function one(){ if(--left === 0) put(); }
+    function data(){ if(ready) return; ready = true; clearTimeout(tm); one(); }
+    function put(){
+      if(seq !== navSeq) return; if(location.hash !== h0){ meltEdge(false); return; }   // ушли дальше, на «Мотивы» (calmSwitch)
+      if(msOld){ setTimeout(put, 30); return; }   // прежняя замена ещё тает
+      var el = [].filter.call(root.children, function(e){ return e.classList.contains("ic-wrap") && !e.classList.contains("ic-pane-off"); })[0], r = el && el.getBoundingClientRect(), f = el && el.firstElementChild, y = f ? f.getBoundingClientRect().top : 0;
+      camPodl();
+      calmSwap(function(){
+        if(el){ msOld = {el:el, a:null, out:true, vr:D.classList.contains("vr-on") && parseHash().slug !== "verrien"}; el.classList.remove("ic-kl-in"); el.classList.add("ic-pane-old"); }
+        navBack = back; route(); navBack = false;
+      }, false, true);
+      if(msOld && msOld.el === el) msOldPut(el, r, y); else meltEdge(false);
+    }
+    navImgs(parseHash()); menuOut(kindOf(parseHash())); setTimeout(one, ROW_OUT);
+    if(need){ tm = setTimeout(data, 1500); need(data); } else data();
   }
   var msPend = 0, cp = null;   // cp — ход подложки: {f, t, t0}
   function capGo(nav, to){
