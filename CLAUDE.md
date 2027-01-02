@@ -9,12 +9,25 @@
 ```sh
 # в клоне nfhours/library на ветке main. Обе части:
 git fetch origin --tags
-git checkout backup-before-sohranit-vezde -- app.js index.html
-git rm --quiet tools/playwright-check/check_vyhod.js
+git checkout backup-before-sohranit-vezde -- app.js app.css index.html sohranit.js sohranit.css verrien.js tools/playwright-check/check_chuzhoe.js
+git rm --quiet tools/playwright-check/check_vyhod.js tools/playwright-check/check_sohranit.js
 sed -i '' 's/app.js?v=[0-9]*/app.js?v=343/' index.html
 sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "343"/' app.js
 git add app.js index.html && git commit -m "Откат к backup-before-sohranit-vezde" && git push origin main
 ```
+
+Только сохранение гравюр (v341), выход на главную v340 оставить:
+
+```sh
+git fetch origin --tags
+git checkout 99b15c70 -- app.js app.css index.html sohranit.js sohranit.css verrien.js tools/playwright-check/check_chuzhoe.js
+git rm --quiet tools/playwright-check/check_sohranit.js
+sed -i '' 's/app.js?v=[0-9]*/app.js?v=343/' index.html
+sed -i '' 's/APP_VER = "[0-9]*"/APP_VER = "343"/' app.js
+git add app.js index.html && git commit -m "Откат сохранения гравюр" && git push origin main
+```
+
+Только выход на главную (v340), сохранение гравюр оставить: `git revert --no-commit 99b15c70`, при конфликте в `CLAUDE.md`, `HANDOFF.md`, `index.html` и строке `APP_VER` оставить текущие, дальше поднять версию, коммит и push теми же строками.
 
 ### backup-before-perehody
 

@@ -1302,6 +1302,18 @@ button.ic-sr-more{display:block;margin:14px 0 0;padding:8px 16px;font:inherit;fo
 .ic-lbz-sc{position:absolute;inset:0;overflow:auto;display:flex;touch-action:pan-x pan-y pinch-zoom;-webkit-overflow-scrolling:touch}
 .ic-lbz-sc img{margin:auto;max-width:100%;max-height:100%;object-fit:contain;cursor:zoom-in;box-shadow:none;flex:none}
 .ic-lbz-sc.zoomed img{max-width:none;max-height:none;height:auto;cursor:zoom-out}
+/* «Сохранить» под гравюрой в крупном виде (app.js, kpBtn): место под кнопку оставлено снизу, 26 + 50 + 20 и безопасная зона */
+.ic-kpz{--kp:calc(96px + env(safe-area-inset-bottom,0px))}
+.ic-kpz.ic-lb:not(.ic-lb-zoom),.ic-svx-one.ic-kpz .ic-svx-feed{box-sizing:border-box;padding-bottom:var(--kp)}
+.ic.ic-svx-one.ic-kpz .ic-svx-feed img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
+.ic-kpz .ic-lbz-sc:not(.zoomed){box-sizing:border-box;padding-bottom:var(--kp)}
+.ic.ic-kpz button.ic-kpb{position:absolute;left:50%;right:auto;top:0;display:flex;align-items:center;justify-content:center;gap:12px;width:auto;min-width:0;height:50px;min-height:0;margin:0;padding:0 24px 0 20px;border:1.5px solid #6f6552;border-radius:16px;background:#ece5d4;box-shadow:none;
+  font:400 21px/1 "EB Garamond",Georgia,serif;letter-spacing:0;text-transform:none;color:#1c1711;white-space:nowrap;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none;transform:translateX(-50%);opacity:0;pointer-events:none;transition:opacity .25s ease}
+.ic.ic-kpz button.ic-kpb-on{opacity:1;pointer-events:auto}
+.ic.ic-kpz button.ic-kpb-d{color:#f0e9da;background:none}
+.ic.ic-kpz button.ic-kpb:active{opacity:.6}
+.ic-kpz img,.ic .ic-cam-hw,.ic .ic-pc-fig .ic-fig,.ic .ic-ch-fig .ic-fig,.ic .ic-rp:not(.ic-rp-alc) > .ic-figs > .ic-fig,.ic .ic-gf-img,.ic .ic-obj-img{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+.ic .ic-cam-hw,.ic .ic-obj-img{cursor:zoom-in}
 @media (max-width:760px){
   /* .ic-wrap.ic-home{padding-top:14px} — убрано (пункт 9/17 этого раунда):
      давало обложке/карточке гравюры заметно меньший отступ под меню книги

@@ -9,7 +9,7 @@
   // у iOS Safari он относится к записи истории, и новая запись снова «auto».
   function ensureManual(){ try{ if(history.scrollRestoration !== "manual") history.scrollRestoration = "manual"; }catch(e){} }
   ensureManual();
-  var APP_VER = "340";
+  var APP_VER = "341";
   var me = document.currentScript;
   var BASE = (me && me.src) ? me.src.replace(/[^\/]*$/, "") : "./";
   var root = document.getElementById("iconologie");
@@ -635,6 +635,10 @@
     homeSite:     {ru:"На главную 94hours.com", en:"94hours.com home", fr:"Accueil de 94hours.com"},
     sigText:      {ru:"Собрал и перевёл Андрей\u00a0Степин, тату-мастер. Оттава, Онтарио.", en:"Collected and translated by Andrey\u00a0Stepin, a tattoo artist based in Ottawa,\u00a0ON.", fr:"Rassemblée et traduite par Andrey\u00a0Stepin, tatoueur établi à\u00a0Ottawa (Ontario)."},
     sigBtn:       {ru:"Обо мне", en:"About me", fr:"Ma bio"},
+    kpBtn:        {ru:"Сохранить", en:"Save", fr:"Enregistrer"},
+    kpBig:        {ru:"Сохранить картинку", en:"Save the picture", fr:"Enregistrer l’image"},
+    kpSheet:      {ru:"Картинка для сохранения", en:"Picture to save", fr:"Image à enregistrer"},
+    kpErr:        {ru:"Не получилось. Попробуйте ещё раз", en:"That did not work. Please try again", fr:"Cela n’a pas marché. Réessayez"},
     libSub:       {ru:"Старые книги об образах и древностях, с переводом на русский, английский и французский.",
                     en:"Old books on allegory and antiquities, translated into Russian, English and French.",
                     fr:"D'anciens livres sur les emblèmes et les antiquités, traduits en russe, en anglais et en français."},
@@ -1773,7 +1777,8 @@
     renderGen++;
     flowPage(false);   // схема «шапка уезжает нативно» снимается
     if(activeSheetClose){ activeSheetClose(); }
-    if(sv) sv.close();
+    for(var sk = 0; sv && sk < 3; sk++) sv.close();
+    if(lbShut) lbShut();   // крупный вид без своей записи истории: страница под ним сменилась
     var p = parseHash(), gen = renderGen;
     document.documentElement.classList.toggle("vr-on", p.slug === "verrien" || !!(msOld && msOld.vr));
     renderBackBarBrand(!p.slug && !p.motifs);
@@ -1940,7 +1945,7 @@
     // hashchange не отличит «назад» от нового перехода и глава не вернёт
     // место) — только при снятии записи просмотра скана, где хэш не меняется.
     var st = history.state;
-    if(sv && sv.panel !== true && !(st && st.sv)){
+    while(sv && sv.panel !== true && (st && st.sv || 0) < (sv.depth || 1)){   // окно сохранения может лежать поверх крупного вида: «назад» снимает верхнее
       if(st && st.ic != null) histIdx = st.ic;
       sv.close(true);
     }
@@ -3954,7 +3959,7 @@
       '</div>';
     root.querySelectorAll(".ic-gf-orig > p").forEach(function(p, k){ p.setAttribute("data-anchor", "t"+k); });
     ripaBind(book, gen, rbSheets);
-    root.querySelector(".ic-gf-img").addEventListener("click", function(){ openImgFull(src, name, {cls:"ic-svx-gf"}); });
+    root.querySelector(".ic-gf-img").addEventListener("click", function(){ openImgFull(src, name, {cls:"ic-svx-gf", keep:kpOf(this)}); });
     var more = root.querySelector(".ic-gf-more");
     if(more) more.addEventListener("click", function(){ groFindFull = x.slug; root.querySelector(".ic-gf-txt").classList.remove("ic-gf-cut"); more.remove(); });
     // соседние гравюры — заранее, когда своя уже есть
@@ -4079,7 +4084,7 @@
       if(window.Verrien || verBad){ if(cb) cb(); return; }
       if(verQ){ if(cb) verQ.push(cb); return; }
       verQ = cb ? [cb] : []; var left = 2;
-      function one(){ if(--left) return; var q = verQ; verQ = null; if(window.Verrien) window.Verrien.init({lang:function(){ return state.lang; }, esc:esc, calm:calmStill, layer:svLayer}); else verBad = true; q.forEach(function(f){ f(); }); }
+      function one(){ if(--left) return; var q = verQ; verQ = null; if(window.Verrien) window.Verrien.init({lang:function(){ return state.lang; }, esc:esc, calm:calmStill, layer:svLayer, saver:kpLoad}); else verBad = true; q.forEach(function(f){ f(); }); }
       var l = document.createElement("link"); l.rel = "stylesheet"; l.href = BASE+"verrien.css?v="+APP_VER; l.onload = l.onerror = one; document.head.appendChild(l);
       (function load(k){ var x = document.createElement("script"); x.src = BASE+"verrien.js?v="+APP_VER+(k ? "&"+k : ""); x.onload = one; x.onerror = function(){ if(k < 2) setTimeout(function(){ load(k+1); }, 800); else one(); }; document.head.appendChild(x); })(0);
     });
@@ -5082,15 +5087,16 @@
   // Нижняя панель Safari непрозрачна и держит свой цвет, пока у края экрана есть закреплённый слой с фоном или содержимым: у книги это слой листания (listy.js).
   // Без него сквозь панель видна страница под ней (портрет на «Книге» — тёмным пятном). На время замены слой свой, почти прозрачный. Экран монограмм под панель
   // не заходит: при уходе с него слой снимается, как только страница начала таять, и панель светлеет вместе с ней
-  var edge = null;
+  var edge = null, edgeBy = 0;   // edgeBy — чей переход поставил слой: перебитый снимает за собой
   function meltEdge(on){ if(!on){ if(edge) edge.remove(); edge = null; } else if(!edge){ edge = document.createElement("div"); edge.className = "ic-melt"; edge.setAttribute("aria-hidden", "true"); document.body.appendChild(edge); } }
   function calmMelt(back){
     var mono = parseHash(); mono = mono.slug === "verrien" && mono.part === "m"; meltEdge(!mono);
     var seq = navSeq, h0 = location.hash, need = navNeeds(parseHash()), left = 2, ready = false, tm = 0, D = document.documentElement;
+    edgeBy = seq;
     function one(){ if(--left === 0) put(); }
     function data(){ if(ready) return; ready = true; clearTimeout(tm); one(); }
     function put(){
-      if(seq !== navSeq) return; if(location.hash !== h0){ meltEdge(false); return; }   // ушли дальше, на «Мотивы» (calmSwitch)
+      if(seq !== navSeq){ if(edgeBy === seq && !msOld) meltEdge(false); return; } if(location.hash !== h0){ meltEdge(false); return; }   // ушли дальше, на «Мотивы» (calmSwitch)
       if(msOld){ setTimeout(put, 30); return; }   // прежняя замена ещё тает
       var el = [].filter.call(root.children, function(e){ return /(^| )ic-(wrap|ch-outer)( |$)/.test(e.className) && !e.classList.contains("ic-pane-off"); })[0], r = el && el.getBoundingClientRect(), f = el && el.firstElementChild, y = f ? f.getBoundingClientRect().top : 0;
       camPodl();
@@ -5985,8 +5991,8 @@
     root.querySelectorAll(".ic-fig").forEach(function(f){ f.addEventListener("click",function(e){
       if(alc && e.target.closest && e.target.closest(".ic-alc-fld")) return; // текст перевода выделяется, не открывает просмотр
       if(alc){ openImgFull((book.alc.pages[it.id]||[]).map(function(pg){ return alcHeavy(book)+"pages/"+pg[0]+"_full.webp"; }), titleOf(it), {at:+f.getAttribute("data-k"), cls:"ic-svx-alc"}); return; }
-      if(isR3(book)){ zoomLightbox(f.getAttribute("data-src")); return; }
-      if(rp) openImgFull(f.getAttribute("data-src"), titleOf(it)); else lightbox(f.getAttribute("data-src")); }); });
+      if(isR3(book)){ zoomLightbox(f.getAttribute("data-src"), kpOf(f)); return; }
+      if(rp) openImgFull(f.getAttribute("data-src"), titleOf(it), {keep:kpOf(f)}); else lightbox(f.getAttribute("data-src")); }); });
     if(showOrig && (hasScans||hasFr)) bindOriginal(it, pagesBase, null, book);
     if(isR3(book)) r3Decorate(book, it, root.querySelector(".ic-rp .ic-sec .ic-text"), pend ? "it" : state.lang);
     if(rp){
@@ -6527,7 +6533,7 @@
         return rbSheets.some(function(s){ return s.isOpen() || s.isAnimating(); });
       }});
       root.querySelectorAll("[data-ch]").forEach(function(b){ b.addEventListener("click",function(){ location.hash = chapterHref(book, b.getAttribute("data-ch")).replace(/^#/,""); }); });
-      root.querySelectorAll(".ic-fig").forEach(function(f){ f.addEventListener("click",function(){ lightbox(f.getAttribute("data-src")); }); });
+      root.querySelectorAll(".ic-fig").forEach(function(f){ f.addEventListener("click",function(){ lightbox(f.getAttribute("data-src"), kpOf(f)); }); });
       root.querySelectorAll(".ic-ch-aside a").forEach(function(a){ a.addEventListener("click",function(){ namesUi.chVia = a.getAttribute("href"); }); });
       root.querySelectorAll(".ic-pgm-b").forEach(function(b){ b.addEventListener("click",function(){ openSv(book, pmRows, +b.getAttribute("data-pi")); }); });
       // figs — отдельная гравюра БЕЗ собственной подписи, стоящая перед найденным блоком (см.
@@ -7957,11 +7963,12 @@
     var h = inl(b.text, qmState(b));
     return b.text.indexOf("\n")>=0 ? '<p class="ic-ch-lines">'+h.replace(/\n/g,"<br>")+'</p>' : '<p>'+h+'</p>';
   }
-  function zoomLightbox(src){
+  function zoomLightbox(src, keep, layer){   // keep — что сохранит кнопка (kpOf); layer — со своей записью истории: «назад» закрывает
     var d = document.createElement("div"); d.className = "ic ic-lb ic-lb-zoom"; d.setAttribute("role","dialog"); d.setAttribute("aria-label",t("plZoomLabel"));
     d.innerHTML = '<div class="ic-lbz-sc"><img src="'+esc(src)+'" alt=""></div><button type="button" aria-label="'+esc(t("close"))+'">×</button>';
-    var sc = d.firstChild, img = sc.firstChild, zoomed = false;
-    function close(){ d.remove(); document.removeEventListener("keydown",onKey); document.documentElement.style.overflow=""; }
+    var sc = d.firstChild, img = sc.firstChild, zoomed = false, put;
+    function hide(){ lbShut = null; d.remove(); document.removeEventListener("keydown",onKey); document.documentElement.style.overflow=""; }
+    var close = layer ? svLayer(hide) : hide; if(!layer) lbShut = hide;
     function onKey(e){ if(e.key==="Escape") close(); }
     img.addEventListener("click",function(e){
       e.stopPropagation();
@@ -7974,12 +7981,14 @@
         sc.scrollLeft = fx*r2.width - sc.clientWidth/2;
         sc.scrollTop = fy*r2.height - sc.clientHeight/2;
       } else img.style.width = "";
+      put();
     });
     sc.addEventListener("click",close);
     d.querySelector("button").addEventListener("click",close);
     document.addEventListener("keydown",onKey);
     document.documentElement.style.overflow = "hidden";
     document.body.appendChild(d); d.querySelector("button").focus();
+    put = kpBtn(d, img, keep, false, function(){ return zoomed; });
   }
   var plateKeyHandler = null;
   function renderPlateCard(book, id){
@@ -8075,7 +8084,7 @@
       // History.back(), а не просто показать обычную кнопку «К оглавлению».
       var pcRead = root.querySelector(".ic-pc-read");
       if(pcRead) pcRead.addEventListener("click",function(){ chCtx = {hash: pcRead.getAttribute("href"), type:"plate", label:""}; });
-      var fig = root.querySelector(".ic-pc-fig .ic-fig"); fig.addEventListener("click",function(){ zoomLightbox(src); });
+      var fig = root.querySelector(".ic-pc-fig .ic-fig"); fig.addEventListener("click",function(){ zoomLightbox(src, kpOf(fig)); });
       [prev,next].forEach(function(n){ if(n && n.file){ var im = new Image(); im.src = engBase+n.file+"_display.webp"; } });
       function step(n){ if(!n) return; if(mctx) motStep(xOf(n), fq); else location.replace(hrefFor(book, "plate/"+n.id)); }
       // Пред./След. из мотива заменяют запись истории (гравюры мотива не копятся в «назад»)
@@ -8503,25 +8512,101 @@
     ensureManual();
     document.addEventListener("keydown", onKey);
     document.body.appendChild(d);
+    if(o.keep) kpBtn(d, d.querySelector(".ic-svx-feed img"), o.keep, true);
     if(o.at){ var im = d.querySelectorAll(".ic-svx-feed img")[o.at], fd = d.querySelector(".ic-svx-feed");
       if(im){ var toAt = function(){ fd.scrollTop = im.offsetTop; }, all = d.querySelectorAll(".ic-svx-feed img");
         for(var q = 0; q <= o.at; q++) all[q].addEventListener("load", toAt); toAt(); } }
   }
   // Слой поверх страницы со своей записью истории («назад» закрывает его, адрес тот же) — для модулей. Ответ — чем закрыть; hide убирает сам слой
   function svLayer(hide){
-    if(sv) sv.close(); var st = {idx:0, panel:false, go:function(){}};
-    st.close = function(fromPop){ if(sv !== st) return; sv = null; if(fromPop !== true && history.state && history.state.sv){ try{ history.back(); }catch(e){} } hide(); };
-    sv = st; try{ histIdx = nextHistIdx(); history.pushState({ic: histIdx, sv: 1}, ""); }catch(e){} ensureManual();
+    var up = sv, st = {idx:0, panel:false, go:function(){}, depth:(up && up.panel !== true ? up.depth || 1 : 0) + 1};
+    st.close = function(fromPop){ if(sv !== st) return; sv = up; if(fromPop !== true && history.state && history.state.sv){ try{ history.back(); }catch(e){} } hide(); };
+    sv = st; try{ histIdx = nextHistIdx(); history.pushState({ic: histIdx, sv: st.depth}, ""); }catch(e){} ensureManual();
     return function(){ st.close(); };
   }
-  function lightbox(src){
+  // ---------- сохранить гравюру (sohranit.js) ----------
+  // Кнопка только в крупном виде; удержание 0,45 с — и там, и на гравюре страницы. kpOf говорит, что за гравюра под пальцем; листы, сканы и титулы — null
+  var KP_CODE = {cartari:"cartari1626", iconologie:"ripa1677", ripa1603:"ripa1603", camerarius:"camerarius1605", symbola1705:"symbola1705", verrien:"verrien1685", grosson:"grosson1773", audran:"audran1683"};
+  var KP_AT = ".ic-cam-hw,.ic-pc-fig .ic-fig,.ic-ch-fig .ic-fig,.ic-rp:not(.ic-rp-alc) > .ic-figs > .ic-fig,.ic-gf-img,.ic-obj-img";
+  var kpP = null, lbShut = null;
+  function kpLoad(){
+    return kpP || (kpP = Promise.all([
+      new Promise(function(ok, no){ var x = document.createElement("script"); x.src = BASE+"sohranit.js?v="+APP_VER; x.onload = ok; x.onerror = function(){ x.remove(); no(); }; document.head.appendChild(x); }),
+      new Promise(function(ok, no){ var l = document.createElement("link"); l.rel = "stylesheet"; l.href = BASE+"sohranit.css?v="+APP_VER; l.onload = ok; l.onerror = function(){ l.remove(); no(); }; document.head.appendChild(l); })
+    ]).then(function(){ return window.Kartinka; }, function(){ kpP = null; throw new Error("sohranit"); }));
+  }
+  function kpSlug(x){
+    var m = {а:"a",б:"b",в:"v",г:"g",д:"d",е:"e",ё:"e",ж:"zh",з:"z",и:"i",й:"y",к:"k",л:"l",м:"m",н:"n",о:"o",п:"p",р:"r",с:"s",т:"t",у:"u",ф:"f",х:"kh",ц:"ts",ч:"ch",ш:"sh",щ:"shch",ъ:"",ы:"y",ь:"",э:"e",ю:"yu",я:"ya",œ:"oe",æ:"ae"};
+    x = x.toLowerCase().replace(/[а-яёœæ]/g, function(c){ return m[c]; }).normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+    return x.length <= 60 ? x : x.slice(0, 61).replace(/-[^-]*$/, "");   // по слову
+  }
+  function kpOf(el){
+    var p = parseHash(), b = p.slug && books[p.slug], f = el && el.closest && el.closest(KP_AT), im, src, it, name, scan = false;
+    if(!f || !b || !b.meta || !KP_CODE[b.slug] || f.closest(".ic-pane-old")) return null;
+    im = f.tagName === "IMG" ? f : f.querySelector("img"); src = im && im.getAttribute("src"); if(!src) return null;
+    if(f.matches(".ic-cam-hw")){ it = p.id && b.byId[p.id]; if(!it || it.sheet) return null; src = camImg(b, it.id); name = isVer(b) ? im.alt : bt(it.who); }
+    else if(f.closest(".ic-pc-fig,.ic-ch-fig")){ it = b.chap && b.chap.pl && b.chap.pl.list.filter(function(x){ return src.indexOf("/"+x.file+"_display.") > 0; })[0]; name = it && plName(it); }
+    else if(f.matches(".ic-gf-img")){ it = b.finds && b.finds.by[p.find]; name = it && bt(it.name); }
+    else if(f.matches(".ic-obj-img")){ it = b.items.filter(function(x){ return x.img && x.img[0] && src.slice(-x.img[0].length-1) === "/"+x.img[0]; })[0]; scan = true;
+      var fd = it && b.finds && b.finds.list.filter(function(x){ return x.id === it.id; })[0]; name = fd ? bt(fd.name) : it && titleOf(it); if(fd){ src = groFindSrc(b, fd); scan = false; } }   // вещь есть в «Находках»: её имя и рисунок без бумаги
+    else { it = p.id && b.byId[p.id]; name = it && titleOf(it); if(isAud(b)){ scan = true; src = f.getAttribute("data-src"); } }
+    if(!name) return null;
+    var au = b.meta.libAuthor, by = (au ? bt(au) : bt(b.meta.libTitle || b.meta.title).replace(/\s*\(\d{4}\)\s*$/, ""))+", "+b.meta.year;
+    return {src:src, scan:scan, title:name, by:by, name:KP_CODE[b.slug]+"-"+kpSlug(name)+"-library.94hours.com.png"};
+  }
+  function kpOpen(k){
+    kpLoad().then(function(K){ K.sheet({name:k.name, alt:k.title, light:true, over:!!document.querySelector(".ic-kpz,.ic-kl-bay"), words:{big:t("kpBig"), sheet:t("kpSheet"), close:t("close"), err:t("kpErr")}, still:calmStill(), layer:svLayer, build:function(){ return K.plate(k); }}); }).catch(function(){});
+  }
+  // крупный вид: кнопка под гравюрой. img — сама гравюра; zoomed() — увеличена ли она нажатием. Ответ — пересчитать место
+  function kpBtn(d, img, k, dark, zoomed){
+    if(!k) return function(){};
+    kpLoad().then(function(K){ K.warm(); }, function(){});
+    d.classList.add("ic-kpz"); d.kpK = k;
+    var b = document.createElement("button"), T = null, V = window.visualViewport; b.type = "button"; b.className = "ic-kpb"+(dark ? " ic-kpb-d" : "");
+    b.innerHTML = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5v12M7.5 11.2l4.5 4.5 4.5-4.5M4.5 20h15"/></svg><span>'+esc(t("kpBtn"))+'</span>';
+    function put(){
+      if(!d.isConnected){ if(V) V.removeEventListener("resize", put); window.removeEventListener("resize", put); return; }
+      var big = zoomed && zoomed() || V && V.scale > 1.05, r;
+      if(!big && img.complete && img.naturalWidth){ r = img.getBoundingClientRect(); b.style.top = Math.round(r.bottom - d.getBoundingClientRect().top + 26)+"px"; }
+      b.classList.toggle("ic-kpb-on", !big && !!b.style.top); b.inert = !!big;
+    }
+    b.addEventListener("click", function(e){ e.stopPropagation(); if(!T) kpOpen(k); });
+    // палец всегда чуть дрожит: сдвиг до 10 точек — всё ещё нажатие
+    b.addEventListener("touchstart", function(e){ T = null; var q = e.touches[0]; b.kpT = e.touches.length === 1 ? [q.clientX, q.clientY] : null; }, {passive:true});
+    b.addEventListener("touchend", function(e){ var q = e.changedTouches[0], s = b.kpT; b.kpT = null; if(!s || Math.hypot(q.clientX - s[0], q.clientY - s[1]) > 10) return; if(e.cancelable) e.preventDefault(); T = setTimeout(function(){ T = null; }, 500); kpOpen(k); });
+    d.appendChild(b); img.addEventListener("load", put); window.addEventListener("resize", put); if(V) V.addEventListener("resize", put);
+    requestAnimationFrame(function(){ requestAnimationFrame(put); });
+    return put;
+  }
+  // удержание. После него обычное нажатие не срабатывает
+  (function(){
+    var tm = 0, x = 0, y = 0, k = null, ate = -1e9, down = null;
+    function off(){ clearTimeout(tm); tm = 0; k = null; }
+    document.addEventListener("pointerdown", function(e){
+      off(); down = [e.clientX, e.clientY]; if(e.button || e.isPrimary === false || !e.target.closest) return;
+      var z = e.target.closest(".ic-kpz"); k = z ? e.target.tagName === "IMG" && z.kpK : kpOf(e.target); if(!k) return;
+      x = e.clientX; y = e.clientY; kpLoad().catch(function(){}); tm = setTimeout(function(){ var q = k; off(); if(!q) return; ate = Infinity; kpOpen(q); }, 450);
+    }, true);
+    window.addEventListener("pointermove", function(e){ if(tm && Math.hypot(e.clientX - x, e.clientY - y) > 10) off(); }, {capture:true, passive:true});
+    ["pointerup","pointercancel"].forEach(function(n){ window.addEventListener(n, function(){ off(); if(ate === Infinity) ate = performance.now(); }, true); });
+    window.addEventListener("scroll", function(){ if(tm) off(); }, {capture:true, passive:true});
+    window.addEventListener("click", function(e){ if(ate === Infinity || performance.now() - ate < 400){ ate = -1e9; e.preventDefault(); e.stopPropagation(); } }, true);
+    document.addEventListener("contextmenu", function(e){ if(ate === Infinity || tm || performance.now() - ate < 400) e.preventDefault(); });
+    // книги на listy.js и предметы Гроссона: нажатие на гравюру открывает её крупно, как у соседних книг
+    document.addEventListener("click", function(e){
+      var f = e.target.closest && e.target.closest(".ic-cam-hw,.ic-obj-img"), q; if(!f || e.defaultPrevented || down && Math.hypot(e.clientX - down[0], e.clientY - down[1]) > 10 || !(q = kpOf(f))) return;
+      if(f.matches(".ic-obj-img")) openImgFull(f.getAttribute("src"), q.title, {cls:"ic-svx-gf", keep:q}); else zoomLightbox(q.src, q, true);
+    });
+  })();
+  function lightbox(src, keep){
     var d=document.createElement("div"); d.className="ic ic-lb"; d.setAttribute("role","dialog"); d.setAttribute("aria-label",t("lbAlt"));
     d.innerHTML='<img src="'+esc(src)+'" alt=""><button type="button" aria-label="'+esc(t("close"))+'">×</button>';
-    function close(){ d.remove(); document.removeEventListener("keydown",onKey); document.documentElement.style.overflow=""; }
+    function close(){ lbShut = null; d.remove(); document.removeEventListener("keydown",onKey); document.documentElement.style.overflow=""; }
     function onKey(e){ if(e.key==="Escape") close(); }
     d.addEventListener("click",close); document.addEventListener("keydown",onKey);
     document.documentElement.style.overflow="hidden";
-    document.body.appendChild(d); d.querySelector("button").focus();
+    document.body.appendChild(d); d.querySelector("button").focus(); lbShut = close;
+    kpBtn(d, d.firstChild, keep, false);
   }
 
 

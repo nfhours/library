@@ -1,7 +1,8 @@
 /* Сохранение гравюры картинкой: сборка файла, подпись сайта и окно «Сохранить картинку».
-   Про книги ничего не знает: лист, место знака на нём, имя файла и слова приходят снаружи. Сейчас подключён только экран монограмм Веррьена (verrien.js, saver).
+   Про книги ничего не знает: лист, место знака на нём, имя файла и слова приходят снаружи. Подключены экран монограмм Веррьена (verrien.js, keep) и гравюры всех книг (app.js, kpOf).
    Kartinka.sign(цвет)  — подпись LIBRARY / library.94hours.com, одна на все книги
-   Kartinka.build(o)    — файл PNG 1600 × 2000
+   Kartinka.build(o)    — файл PNG 1600 × 2000 с монограммой
+   Kartinka.plate(o)    — то же с гравюрой, её названием, автором и годом
    Kartinka.sheet(o)    — окно снизу с готовой картинкой и кнопкой */
 (function(){
   "use strict";
@@ -12,8 +13,8 @@
   // Низ букв подписи — у нижнего края холста, ширина по содержимому: ставить по центру, холстом вниз на LOW от края картинки.
   var markP = null;
   function mark(){ return markP || (markP = new Promise(function(ok, no){ var i = new Image(); i.onload = function(){ ok(i); }; i.onerror = function(){ markP = null; no(new Error("wordmark")); }; i.src = BASE+"img/wordmark_library_light.png"; })); }
-  function font(){   // без ожидания холст взял бы чужой шрифт
-    var f = '74px "EB Garamond"', s = "library.94hours.com"; if(!document.fonts || !document.fonts.load) return Promise.resolve();
+  function font(f, s){   // без ожидания холст взял бы чужой шрифт
+    f = f || '74px "EB Garamond"'; s = s || "library.94hours.com"; if(!document.fonts || !document.fonts.load) return Promise.resolve();
     return Promise.race([document.fonts.load(f, s), new Promise(function(r, no){ setTimeout(function(){ no(new Error("font")); }, 8000); })]).then(function(l){ if(!l.length) throw new Error("font"); });
   }
   function sign(color){
@@ -60,32 +61,87 @@
     q.drawImage(zc, Math.round(o.W/2 - w/2), Math.round(870 - h/2)); q.drawImage(sig, Math.round(o.W/2 - sig.width/2), o.H - o.low - sig.height);
     return oc;
   }
-  function job(paint){   // тело отдельного потока
+  // ---------- гравюра ----------
+  // o: {scan — рисунок на бумаге скана, top, w, h — поле; ink, bg, W, H}; foot — готовые подписи во весь лист. Тоже без внешних имён
+  function plate(o, pic, paper, foot, mk){
+    var pw = pic.width, ph = pic.height, src = pic, c, x, I, d, i, j, n;
+    if(o.scan){
+      // бумага скана: в каждой клетке берётся светлое (95 из 100), между клетками плавно; темнее бумаги — краска, и чем темнее, тем плотнее. Полутона остаются
+      c = mk(pw, ph); x = c.getContext("2d", {willReadFrequently:true}); x.drawImage(pic, 0, 0, pw, ph); I = x.getImageData(0, 0, pw, ph); d = I.data;
+      var L = new Float32Array(pw*ph), S = Math.max(40, Math.round(Math.max(pw, ph)/22)), gw = Math.ceil(pw/S), gh = Math.ceil(ph/S), G = new Float32Array(gw*gh), all = new Uint32Array(256), h, a, b, k;
+      for(n = 0; n < L.length; n++){ L[n] = .299*d[n*4] + .587*d[n*4+1] + .114*d[n*4+2]; all[L[n]|0]++; }
+      function part(H, N, q){ var s = 0, v = 0; for(; v < 255; v++){ s += H[v]; if(s >= N*q) break; } return v; }
+      var white = part(all, L.length, .9), black = Math.min(part(all, L.length, .01), white*.5);
+      for(j = 0; j < gh; j++) for(i = 0; i < gw; i++){ h = new Uint32Array(256); k = 0; for(b = j*S; b < Math.min(ph, j*S+S); b++) for(a = i*S; a < Math.min(pw, i*S+S); a++){ h[L[b*pw+a]|0]++; k++; } G[j*gw+i] = Math.max(part(h, k, .95), white*.86); }   // сплошная штриховка — не бумага
+      for(j = n = 0; j < ph; j++){
+        var fy = Math.max(0, Math.min(gh-1, j/S - .5)), y0 = fy|0, y1 = Math.min(gh-1, y0+1), ty = fy - y0;
+        for(i = 0; i < pw; i++, n++){
+          var fx = Math.max(0, Math.min(gw-1, i/S - .5)), x0 = fx|0, x1 = Math.min(gw-1, x0+1), tx = fx - x0;
+          var B = ((G[y0*gw+x0]*(1-tx) + G[y0*gw+x1]*tx)*(1-ty) + (G[y1*gw+x0]*(1-tx) + G[y1*gw+x1]*tx)*ty)*.93;
+          a = (B - L[n])/(B - black); a = a < 0 ? 0 : a > 1 ? 1 : a; d[n*4] = 28; d[n*4+1] = 23; d[n*4+2] = 17; d[n*4+3] = Math.round(a*255);
+        }
+      }
+      x.putImageData(I, 0, 0); src = c;
+    }
+    var q = Math.min(o.w/pw, o.h/ph, 2), w = Math.round(pw*q), t = Math.round(ph*q), oc = mk(o.W, o.H), z = oc.getContext("2d");
+    z.fillStyle = o.bg; z.fillRect(0, 0, o.W, o.H); z.imageSmoothingQuality = "high"; if(paper) for(j = 0; j < o.H; j += o.W) z.drawImage(paper, 0, j, o.W, o.W);
+    z.drawImage(src, Math.round((o.W - w)/2), Math.round(o.top + (o.h - t)/2), w, t); z.drawImage(foot, 0, 0);
+    return oc;
+  }
+  // подписи снизу вверх: знак сайта, автор и год, название. Название в одну или две строки, от 84 до 64; самые длинные в две не входят и при 64 — им три строки
+  function foot(o){
+    var F = '"EB Garamond"', name = String(o.title).replace(/\s+/g, " ").trim();
+    return Promise.all([sign(INK), font('500 84px '+F, name), font('62px '+F, o.by)]).then(function(r){
+      var c = document.createElement("canvas"), x = c.getContext("2d"), MAX = W - 240, words = name.split(" "), px, lines = null; c.width = W; c.height = H;
+      function wid(a, b){ return x.measureText(words.slice(a, b).join(" ")).width; }
+      function cut(n){   // n строк, самая длинная как можно короче
+        var best = null; (function go(a, left, acc, m){ if(left === 1){ m = Math.max(m, wid(a, words.length)); if(m <= MAX && (!best || m < best.m)) best = {m:m, l:acc.concat(words.slice(a).join(" "))}; return; }
+          for(var b = a+1; b <= words.length-left+1; b++){ var w = wid(a, b); if(w > MAX) break; go(b, left-1, acc.concat(words.slice(a, b).join(" ")), Math.max(m, w)); } })(0, n, [], 0); return best && best.l;
+      }
+      for(px = 84; px >= 64 && !lines; px -= 2){ x.font = "500 "+px+"px "+F; lines = cut(1) || cut(2); if(lines) break; }
+      if(!lines){ px = 64; x.font = "500 64px "+F; lines = cut(3) || [name]; }
+      var top = H - 100 - r[0].height, y = top - 74, m, step = px*1.08;
+      x.textAlign = "center"; x.drawImage(r[0], Math.round((W - r[0].width)/2), top);
+      x.font = "62px "+F; x.fillStyle = "#4a4134"; m = x.measureText("р,у"); y -= Math.ceil(m.actualBoundingBoxDescent); x.fillText(o.by, W/2, y);
+      y -= 85; x.font = "500 "+px+"px "+F; x.fillStyle = INK; for(var i = lines.length-1; i >= 0; i--) x.fillText(lines[i], W/2, y - (lines.length-1-i)*step);
+      return {canvas:c, h:1240 - Math.round((lines.length-1)*step)};
+    });
+  }
+
+  function job(paint, plate){   // тело отдельного потока
     var paperP = {};
     function pic(u){ return fetch(u).then(function(r){ if(!r.ok) throw new Error(r.status+" "+u); return r.blob(); }).then(function(b){ return createImageBitmap(b); }); }
     self.onmessage = function(e){
       var o = e.data; if(o.paper && !paperP[o.paper]){ paperP[o.paper] = pic(o.paper); paperP[o.paper].catch(function(){ delete paperP[o.paper]; }); }
-      Promise.all([pic(o.sheet), o.paper ? paperP[o.paper] : null]).then(function(r){ return paint(o, r[0], r[1], o.sig, function(w, h){ return new OffscreenCanvas(w, h); }).convertToBlob({type:"image/png"}); })
+      Promise.all([pic(o.sheet), o.paper ? paperP[o.paper] : null]).then(function(r){ return (o.plate ? plate : paint)(o, r[0], r[1], o.sig, function(w, h){ return new OffscreenCanvas(w, h); }).convertToBlob({type:"image/png"}); })
         .then(function(b){ self.postMessage({id:o.id, blob:b}); }, function(x){ self.postMessage({id:o.id, err:String(x && x.message || x)}); });
     };
   }
   var wk = null, wkBad = false, wait = {}, num = 0;
   function worker(){
     if(wk || wkBad) return wk; if(!window.OffscreenCanvas || !window.createImageBitmap || !window.Worker){ wkBad = true; return null; }
-    try{ if(!new OffscreenCanvas(1, 1).getContext("2d")) throw 0; wk = new Worker(URL.createObjectURL(new Blob(["("+job+")("+paint+")"], {type:"text/javascript"}))); }catch(e){ wkBad = true; wk = null; return null; }
+    try{ if(!new OffscreenCanvas(1, 1).getContext("2d")) throw 0; wk = new Worker(URL.createObjectURL(new Blob(["("+job+")("+paint+","+plate+")"], {type:"text/javascript"}))); }catch(e){ wkBad = true; wk = null; return null; }
     wk.onmessage = function(e){ var f = wait[e.data.id]; delete wait[e.data.id]; if(f) f(e.data); };
     wk.onerror = function(){ wkBad = true; wk = null; for(var i in wait){ wait[i]({err:"worker"}); delete wait[i]; } };
     return wk;
   }
   // через fetch и blob: листы лежат на другом адресе, нарисованные прямо с него закрыли бы холст для сохранения
   function pic(u){ return fetch(u).then(function(r){ if(!r.ok) throw new Error(r.status+" "+u); return r.blob(); }).then(function(b){ return new Promise(function(ok, no){ var i = new Image(), a = URL.createObjectURL(b); i.onload = function(){ URL.revokeObjectURL(a); ok(i); }; i.onerror = function(){ URL.revokeObjectURL(a); no(new Error("image")); }; i.src = a; }); }); }
+  // p — что рисовать, sigP — подпись (холст): в отдельном потоке, а где его нет — здесь
+  function run(p, sigP){
+    function here(){ return Promise.all([pic(p.sheet), p.paper ? pic(p.paper) : null, sigP]).then(function(r){ var c = (p.plate ? plate : paint)(p, r[0], r[1], r[2], function(w, h){ var c = document.createElement("canvas"); c.width = w; c.height = h; return c; }); return new Promise(function(ok, no){ c.toBlob(function(b){ b ? ok(b) : no(new Error("blob")); }, "image/png"); }); }); }
+    if(!worker()) return here();
+    return sigP.then(createImageBitmap).then(function(s){ return new Promise(function(ok, no){ p.id = ++num; p.sig = s; wait[p.id] = function(a){ a.blob ? ok(a.blob) : no(new Error(a.err)); }; var w = worker(); if(!w){ no(new Error("worker")); return; } w.postMessage(p, [s]); }); })
+      .catch(function(e){ if(wkBad) return here(); throw e; });
+  }
   // o: {sheet — адрес листа, cols, rows, k, light — тёмный знак на бумаге, иначе светлый на тёмном}
   function build(o){
     var p = {cols:o.cols, rows:o.rows, k:o.k, W:W, H:H, low:LOW, ink:o.light ? INK : LIGHT, bg:o.light ? "#dedbd1" : DARK, sheet:new URL(o.sheet, location.href).href, paper:o.light ? BASE+"img/paper_n.jpg" : ""};
-    function here(){ return Promise.all([pic(p.sheet), p.paper ? pic(p.paper) : null, sign(p.ink)]).then(function(r){ var c = paint(p, r[0], r[1], r[2], function(w, h){ var c = document.createElement("canvas"); c.width = w; c.height = h; return c; }); return new Promise(function(ok, no){ c.toBlob(function(b){ b ? ok(b) : no(new Error("blob")); }, "image/png"); }); }); }
-    if(!worker()) return here();
-    return sign(p.ink).then(createImageBitmap).then(function(s){ return new Promise(function(ok, no){ p.id = ++num; p.sig = s; wait[p.id] = function(a){ a.blob ? ok(a.blob) : no(new Error(a.err)); }; var w = worker(); if(!w){ no(new Error("worker")); return; } w.postMessage(p, [s]); }); })
-      .catch(function(e){ if(wkBad) return here(); throw e; });
+    return run(p, sign(p.ink));
+  }
+  // o: {src — адрес гравюры, scan — она на бумаге скана, title, by}
+  function buildPlate(o){
+    return foot(o).then(function(f){ return run({plate:true, scan:!!o.scan, W:W, H:H, top:120, w:1300, h:f.h, bg:"#dedbd1", sheet:new URL(o.src, location.href).href, paper:BASE+"img/paper_n.jpg"}, Promise.resolve(f.canvas)); });
   }
 
   // ---------- окно ----------
@@ -94,8 +150,7 @@
   function el(s){ return B.querySelector(s); }
   function make(){
     B = document.createElement("div"); B.className = "ic-kp"; B.setAttribute("role", "dialog"); B.setAttribute("aria-modal", "true");
-    B.innerHTML = '<div class="ic-kp-sh"></div><div class="ic-kp-pn"><button type="button" class="ic-kp-gr"><i></i></button><div class="ic-kp-im"></div><button type="button" class="ic-kp-go">'+ARROW+'<span aria-live="polite"></span></button></div>';
-    document.body.appendChild(B);
+    B.innerHTML = '<div class="ic-kp-sh"></div><div class="ic-kp-pn"><button type="button" class="ic-kp-gr"><i></i></button><div class="ic-kp-im"></div><button type="button" class="ic-kp-go">'+ARROW+'<span aria-live="polite"></span></button></div><i class="ic-kp-bt"></i>';
     el(".ic-kp-sh").addEventListener("click", close); el(".ic-kp-gr").addEventListener("click", function(){ if(!moved) close(); }); el(".ic-kp-go").addEventListener("click", save);
     // потянуть вниз
     var g = null, moved = false, pn = el(".ic-kp-pn");
@@ -111,7 +166,7 @@
     B.addEventListener("touchmove", function(e){ var q = e.touches[0]; if(e.cancelable && (e.touches.length > 1 || Math.hypot(q.clientX-sx, q.clientY-sy) > 10)) e.preventDefault(); }, {passive:false}); B.addEventListener("wheel", function(e){ e.preventDefault(); }, {passive:false});
     window.addEventListener("keydown", function(e){
       if(!now) return; if(e.key === "Escape"){ e.preventDefault(); close(); }
-      if(e.key === "Tab"){ e.preventDefault(); (document.activeElement === el(".ic-kp-go") ? el(".ic-kp-gr") : el(".ic-kp-go")).focus(); }
+      if(e.key === "Tab"){ e.preventDefault(); B.classList.add("ic-kp-kb"); (document.activeElement === el(".ic-kp-go") ? el(".ic-kp-gr") : el(".ic-kp-go")).focus(); }
       if(!/^(Enter| )$/.test(e.key)) e.stopImmediatePropagation();
     }, true);
   }
@@ -124,11 +179,12 @@
     });
     n.p.catch(function(){ n.p = null; if(now === n) label(n.o.words.err, true); });
   }
+  // over — окно лежит поверх другого закреплённого вида: полоска у нижнего края, по ней Safari красит место за своей панелью
   // o: {build, name, alt, light, words:{big, sheet, close, err}, still, layer(закрыть) — запись истории сайта, closed()}
   function sheet(o){
-    if(now) return; if(!B) make(); var n = now = {o:o, was:document.activeElement};
+    if(now) return; if(!B) make(); if(!B.isConnected) document.body.appendChild(B); var n = now = {o:o, was:document.activeElement};
     B.setAttribute("aria-label", o.words.sheet); el(".ic-kp-gr").setAttribute("aria-label", o.words.close); label(o.words.big);
-    var x = el(".ic-kp-im"), pn = el(".ic-kp-pn"); x.textContent = ""; x.classList.toggle("ic-kp-lt", !!o.light); B.classList.toggle("ic-kp-st", !!o.still); pn.style.transform = pn.style.transition = "";
+    var x = el(".ic-kp-im"), pn = el(".ic-kp-pn"); x.textContent = ""; x.classList.toggle("ic-kp-lt", !!o.light); B.classList.toggle("ic-kp-st", !!o.still); B.classList.toggle("ic-kp-over", !!o.over); pn.style.transform = pn.style.transition = "";
     n.shut = o.layer ? o.layer(hide) : hide; start(n);
     void B.offsetWidth; B.classList.add("ic-kp-on"); el(".ic-kp-go").focus({preventScroll:true}); eat();
   }
@@ -136,7 +192,7 @@
   function hide(){
     var n = now; if(!n) return; now = null; B.classList.remove("ic-kp-on"); el(".ic-kp-pn").style.transform = "";
     if(document.activeElement && B.contains(document.activeElement)) document.activeElement.blur(); if(n.was && n.was !== document.body && n.was.isConnected) n.was.focus({preventScroll:true});
-    setTimeout(function(){ if(n.url) URL.revokeObjectURL(n.url); if(!now) el(".ic-kp-im").textContent = ""; }, 1000); if(n.o.closed) n.o.closed();
+    setTimeout(function(){ if(n.url) URL.revokeObjectURL(n.url); if(!now){ el(".ic-kp-im").textContent = ""; B.remove(); } }, 1000); if(n.o.closed) n.o.closed();
   }
   // окно открыло удержание: палец ещё на экране, его движение страницу под окном не листает
   function eat(){ function no(e){ e.stopPropagation(); if(e.cancelable) e.preventDefault(); } function off(){ ["touchend","touchcancel","touchstart"].forEach(function(k){ window.removeEventListener(k, off, true); }); window.removeEventListener("touchmove", no, true); }
@@ -151,5 +207,5 @@
     if(n.file){ give(n.file).catch(bad); return; }   // готовый файл отдаётся прямо в нажатии: позже iPhone окно не откроет
     if(!n.p) start(n); n.p.then(function(f){ if(now === n) return give(f); }).catch(bad);
   }
-  window.Kartinka = {sign:sign, build:build, sheet:sheet, arrow:ARROW, warm:function(){ worker(); mark().catch(function(){}); font().catch(function(){}); }};
+  window.Kartinka = {sign:sign, build:build, plate:buildPlate, sheet:sheet, arrow:ARROW, warm:function(){ worker(); mark().catch(function(){}); font().catch(function(){}); }};
 })();

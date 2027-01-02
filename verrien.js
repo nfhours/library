@@ -90,14 +90,7 @@
   /* ================= экран монограмм: один живой узел на всю книгу ================= */
   var MONO = null;
   var ARROW = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5v12M7.5 11.2l4.5 4.5 4.5-4.5M4.5 20h15"/></svg>';
-  // окно сохранения (sohranit.js, sohranit.css) — общий модуль, грузится вместе с экраном монограмм
-  var svP = null;
-  function saver(){
-    return svP || (svP = Promise.all([
-      new Promise(function(ok, no){ var x = document.createElement("script"); x.src = BASE+"sohranit.js"+VQ; x.onload = ok; x.onerror = function(){ x.remove(); no(); }; document.head.appendChild(x); }),
-      new Promise(function(ok, no){ var l = document.createElement("link"); l.rel = "stylesheet"; l.href = BASE+"sohranit.css"+VQ; l.onload = ok; l.onerror = function(){ l.remove(); no(); }; document.head.appendChild(l); })
-    ]).then(function(){ return window.Kartinka; }, function(){ svP = null; throw new Error("sohranit"); }));
-  }
+  function saver(){ return S.saver(); }   // окно сохранения (sohranit.js) — общий модуль сайта, грузится вместе с экраном монограмм
   // удержание 0,45 с на одном месте; сдвиг больше 8 точек отменяет
   function holder(fire){
     var t = 0, x = 0, y = 0;
